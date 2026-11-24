@@ -1,0 +1,293 @@
+// 📏 Regras do Robô Giro 60 — tudo aqui é código puro: não usa internet nem IA, por isso dá para testar.
+// A IA escolhe, checa e escreve; estas regras conferem o trabalho dela e SÓ endurecem, nunca afrouxam.
+// Base: checagem de veículos do Robô Jararaca + travas de roteiro do Robô Sabia Não?
+
+// ------------------------------------------------------------------ texto
+const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
+  .replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+const palavras = s => String(s || '').trim().split(/\s+/).filter(Boolean).length;
+const host = u => { try { return new URL(u).hostname.replace(/^www\d*\./, '').toLowerCase(); } catch (e) { return ''; } };
+const limpa = t => String(t || '').replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/[#*_>|`]+/g, ' ').replace(/\s+/g, ' ').trim();
+
+// ------------------------------------------------------------------ sites
+// Não contam como fonte: redes sociais, vídeos, fóruns, agregadores e a Wikipedia.
+const NAO_CONTA = ['wikipedia.org', 'wikimedia.org', 'instagram.com', 'facebook.com', 'fb.com', 'reddit.com', 'x.com',
+  'twitter.com', 'tiktok.com', 'youtube.com', 'youtu.be', 'threads.net', 'threads.com', 'linkedin.com', 'kwai.com',
+  'pinterest.com', 'quora.com', 'medium.com', 'blogspot.com', 'wordpress.com', 't.me', 'telegram.me', 'whatsapp.com',
+  'news.google.com', 'msn.com', 'yahoo.com', 'tavily.com', 'brainly.com.br'];
+const ehDe = (dominio, lista) => lista.some(d => dominio === d || dominio.endsWith('.' + d));
+const naoConta = (dominio, extras = []) => ehDe(String(dominio || '').toLowerCase(), NAO_CONTA.concat(extras));
+
+// Fonte oficial: confirma sozinha o que diz respeito a ela (ato publicado, dado divulgado).
+const OFICIAIS = ['gov.br', 'leg.br', 'jus.br', 'mp.br', 'ibge.gov.br', 'bcb.gov.br', 'in.gov.br', 'planalto.gov.br',
+  'who.int', 'un.org', 'unicef.org', 'imf.org', 'worldbank.org', 'europa.eu', 'whitehouse.gov', 'nasa.gov', 'fifa.com', 'cbf.com.br'];
+const ehOficial = dominio => ehDe(String(dominio || '').toLowerCase(), OFICIAIS) || /\.(gov|mil)(\.[a-z]{2})?$/.test(String(dominio || ''));
+
+// Grupo do site: g1.globo.com e oglobo.globo.com são o mesmo grupo (contam como 1 veículo)
+function grupoSite(dominio) {
+  const p = String(dominio || '').toLowerCase().split('.');
+  if (p.length >= 3 && p[p.length - 1].length === 2 &&
+    /^(com|org|net|gov|jus|leg|edu|mil|art|blog|tv|ac|co|mp)$/.test(p[p.length - 2])) return p.slice(-3).join('.');
+  return p.slice(-2).join('.');
+}
+// Nome de exibição dos veículos mais comuns (os outros aparecem pelo endereço)
+const NOMES_VEICULO = { 'g1.globo.com': 'g1', 'oglobo.globo.com': 'O Globo', 'valor.globo.com': 'Valor', 'ge.globo.com': 'ge', 'globo.com': 'Globo',
+  'folha.uol.com.br': 'Folha', 'uol.com.br': 'UOL', 'estadao.com.br': 'Estadão', 'r7.com': 'R7', 'ebc.com.br': 'Agência Brasil',
+  'agenciabrasil.ebc.com.br': 'Agência Brasil', 'gazetadopovo.com.br': 'Gazeta do Povo', 'poder360.com.br': 'Poder360',
+  'cnnbrasil.com.br': 'CNN Brasil', 'metropoles.com': 'Metrópoles', 'infomoney.com.br': 'InfoMoney', 'exame.com': 'Exame',
+  'abril.com.br': 'Veja', 'terra.com.br': 'Terra', 'correiobraziliense.com.br': 'Correio Braziliense', 'bbc.com': 'BBC',
+  'band.uol.com.br': 'Band', 'sbtnews.sbt.com.br': 'SBT News', 'reuters.com': 'Reuters', 'apnews.com': 'AP',
+  'camara.leg.br': 'Câmara', 'senado.leg.br': 'Senado', 'stf.jus.br': 'STF', 'in.gov.br': 'Diário Oficial',
+  'planalto.gov.br': 'Planalto', 'ibge.gov.br': 'IBGE', 'bcb.gov.br': 'Banco Central', 'gov.br': 'gov.br' };
+function nomeVeiculo(dominio) {
+  const d = String(dominio || '').replace(/^www\d*\./, '').toLowerCase();
+  return NOMES_VEICULO[d] || NOMES_VEICULO[grupoSite(d)] || grupoSite(d);
+}
+
+// O texto está em português? (a busca às vezes devolve matéria em outra língua sobre outro país)
+const PT_GERAL = new Set('de que para nao com uma dos das pelo pela pelos sobre entre apos segundo governo ao aos sao ate'.split(' '));
+const PT_SO = new Set('nao uma com pelo pela das ao aos sao ate'.split(' '));
+function emPortugues(texto) {
+  const w = norm(texto).split(' ');
+  return w.filter(x => PT_GERAL.has(x)).length >= 3 && w.some(x => PT_SO.has(x));
+}
+
+// ------------------------------------------------------------------ assunto repetido
+const VAZIAS = new Set(('para pela pelo pelos pelas com sem sobre entre apos ante como mais menos muito pode podem deve devem esta este essa esse isso ' +
+  'aquele aquela brasil brasileiro brasileira diz dizem ainda sera serao ser foi sao tem ter vai vao que qual quais quando onde porque uma umas uns ' +
+  'dos das nos nas aos anos novo nova novos novas veja entenda saiba hoje ontem amanha segunda terca quarta quinta sexta sabado domingo ' +
+  'federal nacional governo aprova aprovou projeto proposta ministro ministra presidente decide decidiu decisao medida estado estados ' +
+  'reais milhoes milhao bilhoes bilhao contra agora pais cento valor por ate nao sim seu sua seus suas ele ela eles elas ano dia mes ' +
+  'lei leis via tambem depois antes durante desde mil giro noticia noticias').split(' '));
+// radical: as 5 primeiras letras (importação = importados = importar); números sozinhos não identificam assunto
+const chaves = t => new Set(norm(t).split(' ').filter(w => w.length >= 3 && !/^\d+$/.test(w) && !VAZIAS.has(w)).map(w => w.slice(0, 5)));
+const emComum = (a, b) => { let n = 0; for (const w of a) if (b.has(w)) n++; return n; };
+function mesmoAssunto(a, b) {
+  const ka = a instanceof Set ? a : chaves(a), kb = b instanceof Set ? b : chaves(b);
+  const n = emComum(ka, kb), menor = Math.min(ka.size, kb.size) || 1;
+  return n >= 4 || (n >= 3 && n / menor >= 0.6) || (n >= 2 && n === menor);
+}
+// só aproveita resultados de busca que falam do mesmo assunto da manchete
+function relevantes(lista, referencia) {
+  const k = chaves(referencia);
+  const minimo = Math.min(2, k.size);
+  return lista.filter(m => emComum(k, chaves(m.titulo + ' ' + m.trecho)) >= minimo);
+}
+
+// ------------------------------------------------------------------ RSS
+// Decodifica o texto de um item de RSS (CDATA, tags HTML e entidades &amp; &#8220; &#x201C;)
+const dec = s => String(s || '')
+  .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/<[^>]+>/g, ' ')
+  .replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'")
+  .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ')
+  .replace(/&#(\d+);/g, (m, n) => { try { return String.fromCodePoint(Number(n)); } catch (e) { return ' '; } })
+  .replace(/&#x([0-9a-f]+);/gi, (m, n) => { try { return String.fromCodePoint(parseInt(n, 16)); } catch (e) { return ' '; } })
+  .replace(/\s+/g, ' ').trim();
+// Lê os itens de um feed RSS: [{ titulo, link, data (ms), veiculo }]
+function lerRss(xml, nomeFonte) {
+  const itens = [];
+  for (const b of (String(xml).match(/<item[\s>][\s\S]*?<\/item>/g) || [])) {
+    const tag = n => { const m = b.match(new RegExp('<' + n + '(?:\\s[^>]*)?>([\\s\\S]*?)<\\/' + n + '>')); return m ? dec(m[1]) : ''; };
+    let titulo = tag('title'); const link = tag('link'); const data = new Date(tag('pubDate')).getTime();
+    let veiculo = tag('source');
+    if (veiculo && titulo.endsWith(' - ' + veiculo)) titulo = titulo.slice(0, -(veiculo.length + 3)).trim();
+    if (!veiculo) veiculo = nomeFonte;
+    if (!titulo || !link || isNaN(data)) continue;
+    if (/^(instagram|facebook|x|twitter|youtube|tiktok|threads|linkedin|kwai)(\.com)?$/i.test(veiculo.trim())) continue;   // rede social não é veículo
+    itens.push({ titulo, link, data, veiculo });
+  }
+  return itens;
+}
+// manchetes que nunca são notícia (coluna, publicidade, serviço, vídeo de programa): saem antes de gastar IA
+const NAO_E_NOTICIA = /\b(horoscopo|signo|patrocinado|publieditorial|oferta|cupom|desconto|promocao|resultado da (mega|lotofacil|quina)|ao vivo|assista|opiniao|editorial|coluna|podcast|quiz)\b/;
+const naoENoticia = titulo => NAO_E_NOTICIA.test(norm(titulo)) || /^videos?\b/.test(norm(titulo));
+
+// Rodízio entre listas: 1º de cada fonte, depois o 2º de cada… (cada lista já vem da mais nova para a mais velha)
+function intercalar(listas) {
+  const saida = [];
+  const maior = Math.max(0, ...listas.map(l => l.length));
+  for (let i = 0; i < maior; i++) for (const l of listas) if (i < l.length) saida.push(l[i]);
+  return saida;
+}
+
+// ------------------------------------------------------------------ checagem
+const STATUS = ['CONFIRMADO', 'FONTE ÚNICA', 'DIVERGENTE', 'NÃO ENCONTRADO'];
+// Confere a resposta da IA: CONFIRMADO só com 2 veículos independentes OU 1 fonte oficial.
+// Texto de agência republicado em vários sites (mesmo começo ou mesmo título) conta como 1 veículo só.
+// O fato central (o primeiro) precisa estar CONFIRMADO, senão a notícia cai.
+function aplicarRegras(c, fontes) {
+  const porN = new Map(fontes.map(f => [f.n, f]));
+  const ajustes = [];
+  const assinatura = f => { const t = norm(f.trecho || '').slice(0, 120); return t.length >= 60 ? 'A:' + t : ''; };
+  const tituloIgual = f => { const t = norm(f.titulo || '').slice(0, 50); return t.length >= 30 ? 'T:' + t : ''; };
+  c.afirmacoes = c.afirmacoes || [];
+  for (const a of c.afirmacoes) {
+    a.fontes = [...new Set((a.fontes || []).filter(n => porN.has(n) && !naoConta(porN.get(n).dominio)))];
+    const grupos = new Set(); const textos = new Map();
+    for (const n of a.fontes) {
+      const f = porN.get(n); let g = grupoSite(f.dominio);
+      const iguais = [assinatura(f), tituloIgual(f)].filter(Boolean);
+      const ja = iguais.find(t => textos.has(t));
+      if (ja) g = textos.get(ja);
+      for (const t of iguais) if (!textos.has(t)) textos.set(t, g);
+      grupos.add(g);
+    }
+    const oficial = a.fontes.some(n => ehOficial(porN.get(n).dominio));
+    a.independentes = grupos.size;
+    a.oficial = oficial;
+    a.veiculos = [...new Set(a.fontes.map(n => nomeVeiculo(porN.get(n).dominio)))];
+    if (a.status === 'CONFIRMADO' && grupos.size < 2 && !oficial) {
+      a.status = grupos.size === 1 ? 'FONTE ÚNICA' : 'NÃO ENCONTRADO';
+      ajustes.push('rebaixei "' + String(a.texto).slice(0, 50) + '…" (só ' + grupos.size + ' veículo independente, sem fonte oficial)');
+    }
+    if (a.status === 'FONTE ÚNICA' && grupos.size === 0) a.status = 'NÃO ENCONTRADO';
+  }
+  const central = c.afirmacoes[0];
+  if (c.veredito === 'PASSA' && (!central || central.status !== 'CONFIRMADO')) {
+    c.veredito = 'NÃO PUBLICAR';
+    c.motivo = 'O fato central não foi confirmado (2 veículos independentes ou 1 fonte oficial). ' + (c.motivo || '');
+    ajustes.push('veredito trocado para NÃO PUBLICAR');
+  }
+  // o veto da IA (NÃO PUBLICAR) é sempre respeitado
+  c.ajustes = ajustes;
+  return c;
+}
+// Fontes que sustentam as afirmações confirmadas de uma notícia
+function fontesUsadas(checagem, fontes) {
+  const ns = new Set();
+  for (const a of (checagem && checagem.afirmacoes) || []) if (a.status === 'CONFIRMADO') for (const n of a.fontes) ns.add(n);
+  return (fontes || []).filter(f => ns.has(f.n));
+}
+
+// ------------------------------------------------------------------ montar o giro
+// Das notícias que passaram na checagem (já em ordem de nota), escolhe até "quantas",
+// com no máximo 2 da mesma editoria e sem duas sobre o mesmo assunto.
+function escolherNoticias(aprovadas, quantas, maxPorEditoria = 2) {
+  const escolhidas = [], conta = {};
+  for (const n of aprovadas) {
+    if (escolhidas.length >= quantas) break;
+    const ed = norm(n.editoria) || 'outras';
+    if ((conta[ed] || 0) >= maxPorEditoria) continue;
+    if (escolhidas.some(e => mesmoAssunto(e.assunto + ' ' + e.manchete, n.assunto + ' ' + n.manchete))) continue;
+    conta[ed] = (conta[ed] || 0) + 1;
+    escolhidas.push(n);
+  }
+  // completa sem a trava de editoria se faltou (melhor 3 de economia do que um giro curto)
+  for (const n of aprovadas) {
+    if (escolhidas.length >= quantas) break;
+    if (escolhidas.includes(n) || escolhidas.some(e => mesmoAssunto(e.assunto + ' ' + e.manchete, n.assunto + ' ' + n.manchete))) continue;
+    escolhidas.push(n);
+  }
+  return escolhidas.map((n, i) => Object.assign(n, { n: i + 1 }));
+}
+
+// ------------------------------------------------------------------ roteiro
+// Fala em português: uns 2,5 palavras por segundo. Mais 1,5 s de respiro no fim.
+const PALAVRAS_POR_SEG = 2.5;
+const FECHAMENTO_FALA = 'Esse foi o Giro 60. Siga o canal para o próximo giro.';
+const FECHAMENTO_TELA = 'Siga o *Giro 60*';
+const falas = r => [r.gancho_fala].concat((r.cenas || []).map(c => c.fala), [r.fechamento_fala]).filter(Boolean);
+const telas = r => [r.gancho_tela, r.titulo].concat((r.cenas || []).map(c => c.tela)).filter(Boolean);
+function estimarDuracao(roteiro) {
+  return Math.round(palavras(falas(roteiro).join(' ')) / PALAVRAS_POR_SEG + 1.5);
+}
+
+// Números de um texto, normalizados: "1.000" e "1,000" viram 1000; "3,5" vira 3.5; "70%" vira 70.
+function numeros(texto) {
+  const saida = new Set();
+  for (const m of String(texto || '').matchAll(/\d+(?:[.,]\d+)*/g)) {
+    let s = m[0];
+    if (/^\d{1,3}([.,]\d{3})+$/.test(s)) s = s.replace(/[.,]/g, '');   // separador de milhar
+    else s = s.replace(',', '.');                                       // vírgula decimal
+    const v = parseFloat(s);
+    if (!isNaN(v)) saida.add(v);
+  }
+  return saida;
+}
+
+// Travas: devolvem a lista de alertas (⚠️) que aparecem no Telegram. Não bloqueiam: quem decide é você.
+function travas(roteiro, noticias, cfg) {
+  const alertas = [];
+  const dur = estimarDuracao(roteiro);
+  if (dur < cfg.duracao_min_seg || dur > cfg.duracao_max_seg)
+    alertas.push('duração estimada de ' + dur + ' s, fora da faixa de ' + cfg.duracao_min_seg + ' a ' + cfg.duracao_max_seg + ' s');
+  if (palavras(roteiro.gancho_fala) > 12) alertas.push('abertura longa (' + palavras(roteiro.gancho_fala) + ' palavras; o ideal é até 10)');
+  // o nome do canal ("Giro 60") é a única exceção: as vozes leem "Giro sessenta" sem problema
+  const comDigito = falas(roteiro).filter(f => /\d/.test(f.replace(/giro\s*60/gi, '')));
+  if (comDigito.length) alertas.push('número em algarismo na fala (a voz precisa de número por extenso): "' + comDigito[0].slice(0, 60) + '"');
+  // cada notícia tem a sua cena, e o número da tela tem que aparecer nas matérias DAQUELA notícia
+  const cenas = roteiro.cenas || [];
+  const porN = new Map((noticias || []).map(n => [n.n, n]));
+  for (const n of noticias || []) if (!cenas.some(c => Number(c.noticia) === n.n)) alertas.push('a notícia ' + n.n + ' ficou sem cena no roteiro');
+  for (const [i, c] of cenas.entries()) {
+    const n = porN.get(Number(c.noticia));
+    if (!n) { alertas.push('a cena ' + (i + 1) + ' não diz de qual notícia é'); continue; }
+    const nasFontes = numeros((n.fontes || []).map(f => f.titulo + ' ' + f.trecho + ' ' + (f.completo || '')).join(' '));
+    for (const v of numeros(c.tela)) if (!nasFontes.has(v)) alertas.push('cena ' + (i + 1) + ': o número ' + v + ' da tela não aparece nas matérias: confira');
+    if (!String(c.imagem_prompt || '').trim()) alertas.push('cena ' + (i + 1) + ' sem termos de busca da foto');
+  }
+  if (!cenas.length) alertas.push('roteiro sem cenas');
+  // palavras proibidas (opinião e imputação de crime)
+  const tudo = norm(falas(roteiro).concat(telas(roteiro), [roteiro.descricao, roteiro.pergunta]).join(' '));
+  for (const p of cfg.palavras_proibidas || []) {
+    if ((' ' + tudo + ' ').includes(' ' + norm(p) + ' ')) alertas.push('palavra proibida: "' + p + '"');
+  }
+  return [...new Set(alertas)];
+}
+
+// ------------------------------------------------------------------ legenda de cada rede
+// Instagram, Facebook e TikTok: link na legenda NÃO abre, então as fontes vão só com o nome do veículo.
+// YouTube: o título vai em campo próprio (não repete) e os links abrem, então as fontes vão com o link.
+const AVISO_IA = 'Vídeo narrado por IA. Cada notícia foi checada em 2 veículos (ou fonte oficial) antes da publicação. Imagens ilustrativas.';
+const TAG_MARCA = 'giro60';
+const LIMITE_LEGENDA = { youtube: 5000, instagram: 2200, facebook: 2200, tiktok: 2200 };
+
+// até 4 hashtags do assunto + a da marca no fim (sem repetir, sem espaço nem pontuação)
+function hashtagsFinais(hashtags) {
+  const vistas = new Set(), saida = [];
+  for (const h of (hashtags || []).concat([TAG_MARCA])) {
+    const tag = String(h || '').replace(/^#+/, '').replace(/[^\p{L}\p{N}_]/gu, '');
+    const chave = norm(tag).replace(/\s/g, '');
+    if (!tag || vistas.has(chave)) continue;
+    if (saida.length >= 4 && chave !== TAG_MARCA) continue;
+    vistas.add(chave); saida.push('#' + tag);
+  }
+  return saida;
+}
+
+// todas as fontes confirmadas do giro, sem repetir o mesmo veículo
+function fontesDoGiro(pauta) {
+  const grupos = new Set(), saida = [];
+  for (const n of pauta.noticias || []) for (const f of fontesUsadas(n.checagem, n.fontes)) {
+    const g = grupoSite(f.dominio);
+    if (grupos.has(g)) continue;
+    grupos.add(g); saida.push(Object.assign({ noticia: n.n }, f));
+  }
+  return saida;
+}
+
+const semAsterisco = s => String(s || '').replace(/\*/g, '');
+function legendaRede(pauta, rede) {
+  const k = pauta.roteiro || {};
+  const linhas = [];
+  if (rede !== 'youtube') linhas.push(String(k.titulo || '').trim(), '');
+  linhas.push(String(k.descricao || '').trim(), '');
+  linhas.push('📰 Neste giro:');
+  for (const c of k.cenas || []) linhas.push('• ' + semAsterisco(c.tela));
+  if (String(k.pergunta || '').trim()) linhas.push('', String(k.pergunta).trim());
+  linhas.push('');
+  const fontes = fontesDoGiro(pauta);
+  if (rede === 'youtube') { linhas.push('Fontes:'); for (const f of fontes) linhas.push('• ' + nomeVeiculo(f.dominio) + ' — ' + f.url); }
+  else linhas.push('Fontes: ' + [...new Set(fontes.map(f => nomeVeiculo(f.dominio)))].join(', '));
+  linhas.push('', AVISO_IA, '', hashtagsFinais(k.hashtags).join(' '));
+  let texto = linhas.join('\n');
+  if (rede === 'youtube') texto = texto.replace(/[<>]/g, '');   // o YouTube recusa descrição com < ou >
+  return texto.slice(0, LIMITE_LEGENDA[rede] || 2200);
+}
+
+module.exports = {
+  norm, palavras, host, limpa, naoConta, ehOficial, grupoSite, nomeVeiculo, emPortugues, chaves, mesmoAssunto, relevantes,
+  dec, lerRss, naoENoticia, intercalar, STATUS, aplicarRegras, fontesUsadas, escolherNoticias,
+  PALAVRAS_POR_SEG, FECHAMENTO_FALA, FECHAMENTO_TELA, estimarDuracao, numeros, travas,
+  legendaRede, hashtagsFinais, fontesDoGiro, AVISO_IA,
+};

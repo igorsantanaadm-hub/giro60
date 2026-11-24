@@ -1,0 +1,113 @@
+# ⚙️ CONFIGURAÇÃO DO ROBÔ GIRO 60
+# Pode editar pelo próprio site do GitHub: clique no lápis ✏️ e depois em "Commit changes".
+# Cuidado: mantenha os espaços do começo das linhas e os ":" como estão.
+
+# ---------------------------------------------------------------- IA
+modelo: gemini-3.5-flash-lite     # modelo principal do Google AI Studio
+modelo_reserva: gemini-3.6-flash  # usado quando o principal está sobrecarregado (deixe vazio para não usar)
+pausa_ia_seg: 4                   # pausa entre chamadas à IA (evita o limite por minuto da cota grátis)
+
+# ---------------------------------------------------------------- edições (2 giros por dia)
+# "publica": horário da edição no Instagram, Facebook, YouTube e TikTok (botão 📅 do agendamento).
+# As pautas chegam no Telegram umas 2 horas antes (horários fixos nos workflows: 5h37 e 15h37).
+# Se mudar o horário aqui, mude também o cron do .github/workflows/pautas.yml.
+edicoes:
+  - nome: manhã
+    publica: "07:30"
+  - nome: noite
+    publica: "18:30"
+validade_horas: 9                 # giro não publicado X horas depois de criado vira notícia velha: o robô não publica
+
+# ---------------------------------------------------------------- pautas
+noticias_por_giro: 5              # quantas notícias entram em cada giro de 60 s
+noticias_minimo: 3                # com menos notícias checadas do que isso, o giro não sai (avisa no Telegram)
+candidatas_checadas: 8            # quantas notícias o robô checa, no máximo, para chegar no giro (1 crédito da Tavily cada)
+janela_horas: 14                  # só notícias publicadas nas últimas X horas
+max_candidatos: 120               # quantas manchetes a IA analisa na triagem
+dias_busca: 2                     # a Tavily procura matérias dos últimos X dias
+materias_texto_completo: 3        # quantas matérias a IA lê inteiras na checagem (as outras, só o trecho)
+memoria_horas: 30                 # não repete assunto já usado num giro nas últimas X horas (a não ser que haja fato novo)
+
+# Editorias: o giro tenta misturar assuntos (no máximo 2 notícias da mesma editoria)
+editorias:
+  - Brasil
+  - política
+  - economia
+  - mundo
+  - saúde e ciência
+  - tecnologia
+  - esportes
+  - cultura
+
+# Fontes de notícia. "url" = feed RSS; "busca" = busca no Google News (últimas 24 h).
+fontes:
+  - nome: Google News – Principais
+    url: https://news.google.com/rss?hl=pt-BR&gl=BR&ceid=BR:pt-419
+  - nome: Google News – Brasil
+    url: https://news.google.com/rss/headlines/section/topic/NATION?hl=pt-BR&gl=BR&ceid=BR:pt-419
+  - nome: Google News – Mundo
+    url: https://news.google.com/rss/headlines/section/topic/WORLD?hl=pt-BR&gl=BR&ceid=BR:pt-419
+  - nome: Google News – Economia
+    url: https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=pt-BR&gl=BR&ceid=BR:pt-419
+  - nome: Google News – Ciência e Tecnologia
+    url: https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=pt-BR&gl=BR&ceid=BR:pt-419
+  - nome: Google News – Saúde
+    url: https://news.google.com/rss/headlines/section/topic/HEALTH?hl=pt-BR&gl=BR&ceid=BR:pt-419
+  - nome: Google News – Esportes
+    url: https://news.google.com/rss/headlines/section/topic/SPORTS?hl=pt-BR&gl=BR&ceid=BR:pt-419
+  - nome: Agência Brasil
+    url: https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml
+  - nome: g1 Política
+    url: https://g1.globo.com/rss/g1/politica/
+  - nome: g1 Economia
+    url: https://g1.globo.com/rss/g1/economia/
+  - nome: g1 Mundo
+    url: https://g1.globo.com/rss/g1/mundo/
+  - nome: BBC News Brasil
+    url: https://feeds.bbci.co.uk/portuguese/rss.xml
+
+# Sites que NÃO contam como veículo (fóruns e agregadores que só repetem notícia dos outros)
+fontes_ignoradas:
+  - bcharts.com.br
+
+# ---------------------------------------------------------------- vídeo
+duracao_min_seg: 45
+duracao_max_seg: 62
+# Voz: "gemini" (mais natural; 1 pedido por vídeo na cota grátis) ou "kokoro" (roda no servidor).
+# Se o Gemini falhar, o vídeo sai com o Kokoro (avisa no Telegram). Rode "Amostras de voz" para ouvir as opções.
+voz_motor: gemini
+voz_gemini_modelo: gemini-3.1-flash-tts-preview
+voz_gemini: Charon                # voz "informativa"; outras: Kore, Puck, Aoede, Orus...
+voz_gemini_estilo: "Narre em português do Brasil como apresentador de telejornal: voz firme, clara e neutra, ritmo ágil de boletim de notícias, sem dramatizar. Faça uma pausa curta entre as notícias."
+voz: pm_alex                      # voz do Kokoro (reserva). Outras em português: pf_dora, pm_santa
+velocidade_voz: 1.08              # velocidade do Kokoro (1.0 = normal)
+
+# ---------------------------------------------------------------- publicação
+# Buffer (YouTube e TikTok). Instagram e Facebook o robô publica direto, pela Meta.
+# buffer_auto: rede → NOME da conta como aparece no "Teste do Buffer". Vazio = não agenda sozinho.
+# ⚠️ Preencha só depois de rodar o "Teste do Buffer" e conferir o nome (proteção contra postar na conta errada).
+buffer_auto:
+  tiktok: ""
+  youtube: ""
+# redes que vão no pacote manual (você sobe no Buffer e toca em "✅ Agendado no Buffer")
+buffer_manual: [youtube, tiktok]
+
+# ---------------------------------------------------------------- travas
+# Palavras que geram ALERTA (o Giro 60 é neutro: nada de adjetivo de opinião nem imputação de crime sem condenação)
+palavras_proibidas:
+  - absurdo
+  - absurda
+  - vergonha
+  - vergonhoso
+  - lamentável
+  - escandaloso
+  - golpista
+  - genocida
+  - bandido
+  - ladrão
+  - corrupto
+  - mentiu
+  - mentiroso
+  - criminoso
+  - chocante
+  - inacreditável

@@ -1,0 +1,27 @@
+# Custos e limites grátis — Giro 60
+
+Tudo no plano grátis, sem cartão. **Atenção:** várias cotas são **por conta**, não por robô: o Giro 60 divide
+com o Jararaca e o Sabia Não? tudo o que usa a mesma conta ou a mesma chave. Estimativas para 2 giros por dia.
+
+| Serviço | Plano | Limite grátis | Uso estimado do Giro 60 | Anotado em |
+|---|---|---|---|---|
+| Telegram (bot próprio) | grátis | sem limite prático | — | 24/11/2026 |
+| Gemini (texto) | grátis, chave compartilhada | cota por minuto e por dia do modelo | ~12 chamadas por edição (triagem, até 8 checagens, roteiro, revisão) ≈ 25/dia | 24/11/2026 |
+| Gemini TTS (voz principal) | grátis, mesma chave | cota não publicada (relatos de ~10 pedidos/dia) | 2 por dia (1 por vídeo); se acabar, o Kokoro grava | 24/11/2026 |
+| Kokoro (voz reserva) | grátis | roda no servidor do Actions (modelo em cache) | — | 24/11/2026 |
+| **Tavily** (busca das matérias) | grátis | **1.000 créditos/mês por conta** | 1 a 2 créditos por notícia checada, até 8 por edição ≈ **300 a 500/mês** | 24/11/2026 |
+| **GitHub Actions** | grátis (repo privado) | **2.000 min/mês por conta, somando todos os robôs** | pautas ~4 min × 2, produção ~6 min × 2, cliques ~1 min × ~12, segurança 8/dia ≈ **900 a 1.200 min/mês** | 24/11/2026 |
+| Pexels / Pixabay (fotos) | grátis, mesmas chaves do Jararaca | Pexels: 200 pedidos/hora; Pixabay: 100 por minuto | ~5 a 10 por vídeo | 24/11/2026 |
+| Google News e feeds RSS | grátis, sem chave | o Google recusa muitos pedidos juntos (por isso o robô espera 1,5 s entre os feeds) | 12 feeds × 2 | 24/11/2026 |
+| Meta Graph API (Reels) | grátis, app do Jararaca | 50 publicações por 24 h por conta | 2 por dia | 24/11/2026 |
+| Cloudflare Workers (recepção) | grátis, mesma conta | 100 mil chamadas/dia | algumas dezenas | 24/11/2026 |
+| Buffer (YouTube e TikTok) | Free | 3 canais por organização; 10 posts na fila por canal | 2 posts por dia por rede | 24/11/2026 |
+
+## Os dois limites que apertam
+
+1. **Minutos do GitHub.** Os três robôs juntos podem passar de 2.000 por mês. Confira em GitHub → foto →
+   Settings → Billing and plans → Usage antes de ligar o Giro 60 e de novo depois de uma semana.
+   Repositório **público** não gasta minutos (mas o histórico de pautas fica visível; segredos continuam protegidos).
+2. **Tavily.** Se o Giro 60 usar a mesma chave do Jararaca e do Sabia, os três somados podem passar de 1.000 créditos.
+   Saída grátis: uma conta Tavily só do Giro 60 (e-mail `industria.digital.go+giro60@gmail.com`) e o segredo
+   `TAVILY_API_KEY` deste repositório com a chave nova.

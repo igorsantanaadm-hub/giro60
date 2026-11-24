@@ -1,0 +1,439 @@
+// ✅ Testes do Robô Giro 60 — rodam sem internet e sem chaves. Rodar: npm test
+// Se um teste falhar, o workflow para antes de rodar o robô.
+const assert = require('assert');
+const fs = require('fs');
+const os = require('os');
+const path = require('path');
+const c = require('./comum');
+const r = require('./regras');
+const agd = require('./agenda');
+const k = require('./cliques');
+const pa = require('./pautas');
+const pr = require('./producao');
+const vz = require('./voz');
+const v = require('./visual');
+const ft = require('./fotos');
+const rt = require('./rotina');
+
+let n = 0;
+const t = (nome, f) => { f(); n++; console.log('✅ ' + nome); };
+const cfg = c.lerConfig();
+
+// ------------------------------------------------------------------ um giro de exemplo (3 notícias)
+const fonte = (n, dominio, titulo, trecho) => ({ n, dominio, url: 'https://' + dominio + '/materia-' + n, titulo, trecho, completo: '' });
+function noticiaTeste(num, editoria, assunto, fontes) {
+  return { n: num, manchete: assunto, veiculo: 'g1', link: 'https://g1.globo.com/x', assunto, editoria, nota: 8, fontes,
+    checagem: { fato_central: assunto + '.', ressalvas: '', lados: '', data_do_fato: 'hoje', veredito: 'PASSA', motivo: '',
+      afirmacoes: [{ texto: assunto, status: 'CONFIRMADO', fontes: fontes.map(f => f.n) }] } };
+}
+function pautaTeste() {
+  const noticias = [
+    noticiaTeste(1, 'economia', 'Inflação de outubro fica em 0,4%', [fonte(1, 'g1.globo.com', 'Inflação de outubro é de 0,4%', 'O IPCA subiu 0,4% em outubro, segundo o IBGE.'),
+      fonte(2, 'folha.uol.com.br', 'IPCA de outubro: 0,4%', 'A inflação oficial ficou em 0,4% no mês.')]),
+    noticiaTeste(2, 'política', 'Senado aprova projeto da reforma do setor elétrico', [fonte(1, 'agenciabrasil.ebc.com.br', 'Senado aprova reforma elétrica', 'Placar de 52 a 18.'),
+      fonte(2, 'senado.leg.br', 'Plenário aprova reforma do setor elétrico', 'O projeto teve 52 votos favoráveis.')]),
+    noticiaTeste(3, 'esportes', 'Seleção vence amistoso por 2 a 0', [fonte(1, 'ge.globo.com', 'Seleção vence por 2 a 0', 'Gols no segundo tempo.'),
+      fonte(2, 'cnnbrasil.com.br', 'Brasil bate rival por 2 a 0', 'Vitória no amistoso.')]),
+  ];
+  return {
+    id: 'G261124-1', criada_em: '2026-11-24T08:37:00.000Z', status: 'aguardando', categoria: 'giro',
+    edicao: { nome: 'manhã', texto: '07:30', publicar_em: '2026-11-24T10:30:00.000Z' }, vence_em: '2026-11-24T17:37:00.000Z',
+    tema: 'teste', noticias, duracao_estimada: 50, alertas: [], historico: [],
+    roteiro: {
+      gancho_fala: 'Inflação desacelera, Senado aprova reforma e mais no Giro 60.', gancho_tela: 'Giro da manhã',
+      cenas: [
+        { noticia: 1, editoria: 'economia', fala: 'A inflação de outubro ficou em zero vírgula quatro por cento, segundo o IBGE. É a menor taxa para o mês em três anos.', tela: 'Inflação de outubro: 0,4%', imagem_prompt: 'supermarket shelves prices' },
+        { noticia: 2, editoria: 'política', fala: 'O Senado aprovou a reforma do setor elétrico por cinquenta e dois votos a dezoito. O texto segue para a Câmara.', tela: 'Senado aprova reforma elétrica', imagem_prompt: 'power lines sunset' },
+        { noticia: 3, editoria: 'esportes', fala: 'A seleção brasileira venceu o amistoso por dois a zero, com gols no segundo tempo.', tela: 'Seleção vence por 2 a 0', imagem_prompt: 'soccer stadium night' },
+      ],
+      fechamento_fala: r.FECHAMENTO_FALA, fechamento_tela: r.FECHAMENTO_TELA,
+      titulo: 'Inflação desacelera e Senado aprova reforma | Giro 60', descricao: 'As principais notícias desta terça em 60 segundos.',
+      pergunta: 'Qual notícia de hoje mais afeta você? 👇', hashtags: ['noticias', 'economia', 'brasil'],
+    },
+  };
+}
+
+// ================================================================== configuração e datas
+t('config.yml: tem os campos que o robô precisa', () => {
+  for (const campo of ['modelo', 'edicoes', 'validade_horas', 'noticias_por_giro', 'noticias_minimo', 'candidatas_checadas', 'editorias',
+    'fontes', 'duracao_min_seg', 'duracao_max_seg', 'palavras_proibidas'])
+    assert.ok(cfg[campo] !== undefined, 'falta "' + campo + '" no config.yml');
+  assert.ok(cfg.editorias.length >= 4, 'poucas editorias');
+  assert.ok(cfg.fontes.length >= 3 && cfg.fontes.every(f => f.nome && (f.url || f.busca)), 'fonte de notícia sem nome ou sem url/busca');
+  assert.ok(cfg.noticias_minimo <= cfg.noticias_por_giro && cfg.noticias_por_giro <= cfg.candidatas_checadas);
+  assert.ok(cfg.duracao_min_seg < cfg.duracao_max_seg, 'duração mínima maior que a máxima');
+  for (const e of cfg.edicoes) assert.match(String(e.publica), /^\d{2}:\d{2}$/, 'horário da edição ' + e.nome + ' fora do formato HH:MM');
+});
+
+t('ID do giro: padrão G<AAMMDD>-<n> no dia de Brasília', () => {
+  assert.strictEqual(c.novoId(2, new Date('2026-11-20T15:00:00Z')), 'G261120-2');
+  assert.strictEqual(c.novoId(1, new Date('2026-11-21T01:30:00Z')), 'G261120-1');   // 22h30 do dia 20 em Brasília
+  assert.ok(c.ID_VALIDO.test('G261120-12'));
+  assert.ok(!c.ID_VALIDO.test('S261120-1') && !c.ID_VALIDO.test('../segredo'));
+});
+
+t('datas: formato brasileiro', () => {
+  assert.strictEqual(c.dataBR(new Date('2026-11-20T15:00:00Z')), '20/11/2026');
+  assert.strictEqual(c.horaBR(new Date('2026-11-20T15:07:00Z')), '12h07');
+});
+
+t('JSONL: grava, lê e pula linha estragada sem travar', () => {
+  const pasta = fs.mkdtempSync(path.join(os.tmpdir(), 'giro-'));
+  const arq = path.join(pasta, 'dados', 'teste.jsonl');
+  assert.deepStrictEqual(c.lerJsonl(arq), []);
+  c.acrescentarJsonl(arq, { id: 'G261120-1', assunto: 'inflação' });
+  fs.appendFileSync(arq, '{isso não é json\n');
+  c.acrescentarJsonl(arq, { id: 'G261120-2', assunto: 'Senado' });
+  const linhas = c.lerJsonl(arq);
+  assert.strictEqual(linhas.length, 2);
+  assert.strictEqual(linhas[1].assunto, 'Senado');
+  fs.rmSync(pasta, { recursive: true, force: true });
+});
+
+t('Telegram: mensagem longa é dividida em partes de até 3900 caracteres, sem cortar linha', () => {
+  const texto = Array(100).fill('x'.repeat(100)).join('\n');
+  const partes = c.dividirMensagem(texto);
+  assert.ok(partes.length >= 3);
+  for (const p of partes) assert.ok(p.length <= 3900);
+  assert.strictEqual(partes.join('\n'), texto);
+});
+
+t('segredo: falta de segredo dá erro claro (sem mostrar valor nenhum)', () => {
+  delete process.env.SEGREDO_QUE_NAO_EXISTE;
+  assert.throws(() => c.segredo('SEGREDO_QUE_NAO_EXISTE'), /falta o segredo SEGREDO_QUE_NAO_EXISTE/);
+});
+
+// ================================================================== edições e agenda
+t('edições: pautas das 5h37 são da manhã (7h30); das 15h37 são da noite (18h30)', () => {
+  const manha = agd.edicaoDaRodada(cfg, new Date('2026-11-24T08:37:00Z'));      // 5h37 de Brasília
+  assert.deepStrictEqual([manha.nome, manha.publicar_em], ['manhã', '2026-11-24T10:30:00.000Z']);
+  const noite = agd.edicaoDaRodada(cfg, new Date('2026-11-24T18:37:00Z'));      // 15h37
+  assert.deepStrictEqual([noite.nome, noite.publicar_em], ['noite', '2026-11-24T21:30:00.000Z']);
+  const tarde = agd.edicaoDaRodada(cfg, new Date('2026-11-25T00:00:00Z'));      // 21h: a próxima é a manhã de amanhã
+  assert.deepStrictEqual([tarde.nome, tarde.publicar_em], ['manhã', '2026-11-25T10:30:00.000Z']);
+});
+
+t('agenda: entende horário escrito no fuso de Brasília', () => {
+  const agora = new Date('2026-11-20T15:00:00Z');   // sexta 20/11, 12h00 de Brasília
+  assert.strictEqual(agd.interpretarHorario('19h', agora).iso, '2026-11-20T22:00:00.000Z');
+  assert.strictEqual(agd.interpretarHorario('9h', agora).iso, '2026-11-21T12:00:00.000Z');
+  assert.strictEqual(agd.interpretarHorario('amanhã 8h30', agora).iso, '2026-11-21T11:30:00.000Z');
+  assert.strictEqual(agd.interpretarHorario('25/12 9:15', agora).iso, '2026-12-25T12:15:00.000Z');
+  assert.ok(agd.interpretarHorario('qualquer hora', agora).erro);
+  assert.ok(agd.interpretarHorario('31/02 9h', agora).erro);
+});
+
+t('agenda: próximo horário de edição livre pula o que já está agendado', () => {
+  const agora = new Date('2026-11-24T12:00:00Z');   // 9h: a manhã já passou
+  const noite = agd.proximoLivre(cfg, [], agora);
+  assert.strictEqual(noite, '2026-11-24T21:30:00.000Z');
+  assert.strictEqual(agd.proximoLivre(cfg, [noite], agora), '2026-11-25T10:30:00.000Z');
+  assert.strictEqual(agd.quandoHora(7, agora, 30), '2026-11-25T10:30:00.000Z');
+});
+
+// ================================================================== coleta e regras de checagem
+t('RSS: lê título, link, data e veículo; tira " - Veículo" do título e pula rede social', () => {
+  const xml = '<rss><channel>' +
+    '<item><title>Senado aprova reforma &amp; segue &#8220;rápido&#8221; - g1</title><link>https://g1.globo.com/a</link>' +
+    '<pubDate>Tue, 24 Nov 2026 08:00:00 GMT</pubDate><source url="https://g1.globo.com">g1</source></item>' +
+    '<item><title><![CDATA[Dólar cai 1%]]></title><link>https://x.com/b</link><pubDate>Tue, 24 Nov 2026 07:00:00 GMT</pubDate><source>X</source></item>' +
+    '<item><title>Sem data</title><link>https://a.com</link></item></channel></rss>';
+  const itens = r.lerRss(xml, 'Feed');
+  assert.strictEqual(itens.length, 1);
+  assert.strictEqual(itens[0].titulo, 'Senado aprova reforma & segue “rápido”');
+  assert.strictEqual(itens[0].veiculo, 'g1');
+  assert.strictEqual(itens[0].data, Date.parse('2026-11-24T08:00:00Z'));
+});
+
+t('coleta: rodízio entre os feeds (um feed grande não toma todas as vagas)', () => {
+  assert.deepStrictEqual(r.intercalar([['a1', 'a2', 'a3'], ['b1'], [], ['c1', 'c2']]), ['a1', 'b1', 'c1', 'a2', 'c2', 'a3']);
+  assert.deepStrictEqual(r.intercalar([]), []);
+});
+
+t('coleta: coluna, horóscopo e publicidade nunca viram notícia', () => {
+  assert.ok(r.naoENoticia('VÍDEOS: Bom Dia DF de terça-feira'));
+  assert.ok(r.naoENoticia('Horóscopo do dia: veja o seu signo'));
+  assert.ok(r.naoENoticia('Opinião: o governo errou'));
+  assert.ok(r.naoENoticia('Conteúdo patrocinado: conheça o novo carro'));
+  assert.ok(!r.naoENoticia('Senado aprova reforma do setor elétrico'));
+});
+
+t('sites: redes sociais não contam; .gov.br e .leg.br são oficiais; subdomínios contam como 1 veículo', () => {
+  assert.ok(r.naoConta('pt.wikipedia.org') && r.naoConta('instagram.com') && !r.naoConta('g1.globo.com'));
+  assert.ok(r.naoConta('bcharts.com.br', ['bcharts.com.br']));
+  assert.ok(r.ehOficial('www12.senado.leg.br') && r.ehOficial('agenciagov.ebc.gov.br') && r.ehOficial('ibge.gov.br'));
+  assert.ok(!r.ehOficial('g1.globo.com'));
+  assert.strictEqual(r.grupoSite('g1.globo.com'), r.grupoSite('oglobo.globo.com'));
+  assert.strictEqual(r.nomeVeiculo('www.folha.uol.com.br'), 'Folha');
+  assert.strictEqual(r.nomeVeiculo('ge.globo.com'), 'ge');
+});
+
+t('checagem: 2 veículos independentes confirmam; 1 veículo só rebaixa e derruba o fato central', () => {
+  const fontes = [fonte(1, 'g1.globo.com', 'A', 'texto um'), fonte(2, 'oglobo.globo.com', 'B', 'texto dois'), fonte(3, 'folha.uol.com.br', 'C', 'texto três')];
+  const so1 = r.aplicarRegras({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [1, 2] }] }, fontes);
+  assert.strictEqual(so1.afirmacoes[0].status, 'FONTE ÚNICA');
+  assert.strictEqual(so1.veredito, 'NÃO PUBLICAR');
+  const dois = r.aplicarRegras({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [1, 3] }] }, fontes);
+  assert.strictEqual(dois.veredito, 'PASSA');
+  assert.deepStrictEqual(dois.afirmacoes[0].veiculos, ['g1', 'Folha']);
+});
+
+t('checagem: texto de agência republicado em 2 sites conta como 1; fonte oficial confirma sozinha; veto da IA vale', () => {
+  const igual = 'Brasília - O Senado aprovou nesta terça-feira o projeto que reorganiza o setor elétrico, com 52 votos a favor e 18 contra.';
+  const fontes = [fonte(1, 'istoe.com.br', 'Senado aprova', igual), fonte(2, 'terra.com.br', 'Senado aprova', igual), fonte(3, 'senado.leg.br', 'Plenário aprova', 'outro texto')];
+  const agencia = r.aplicarRegras({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [1, 2] }] }, fontes);
+  assert.strictEqual(agencia.veredito, 'NÃO PUBLICAR');
+  const oficial = r.aplicarRegras({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [3] }] }, fontes);
+  assert.strictEqual(oficial.veredito, 'PASSA');
+  const veto = r.aplicarRegras({ veredito: 'NÃO PUBLICAR', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [1, 3] }] }, fontes);
+  assert.strictEqual(veto.veredito, 'NÃO PUBLICAR');
+  const inventada = r.aplicarRegras({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [9] }] }, fontes);
+  assert.strictEqual(inventada.veredito, 'NÃO PUBLICAR');
+});
+
+t('assunto repetido: mesma notícia com outras palavras é barrada; outra notícia não', () => {
+  assert.ok(r.mesmoAssunto('Senado aprova reforma do setor elétrico', 'Reforma do setor elétrico é aprovada pelo Senado'));
+  assert.ok(!r.mesmoAssunto('Senado aprova reforma do setor elétrico', 'Seleção vence amistoso contra o Japão'));
+  const lista = [{ titulo: 'Senado aprova reforma elétrica', trecho: 'reforma do setor elétrico' }, { titulo: 'Receita de bolo', trecho: 'farinha' }];
+  assert.strictEqual(r.relevantes(lista, 'Senado aprova reforma do setor elétrico').length, 1);
+  assert.ok(r.emPortugues('O governo anunciou nesta terça que a taxa de juros não vai mudar até o fim do ano'));
+  assert.ok(!r.emPortugues('The government announced on Tuesday that interest rates will not change'));
+});
+
+t('montar o giro: até N notícias, no máximo 2 da mesma editoria, sem assunto repetido; completa se faltar', () => {
+  const a = (assunto, editoria) => ({ assunto, manchete: assunto, editoria });
+  const lista = [a('Inflação de outubro fica em 0,4%', 'economia'), a('Dólar cai e fecha em R$ 5', 'economia'), a('Petrobras anuncia dividendos', 'economia'),
+    a('Inflação oficial de outubro é 0,4%', 'economia'), a('Senado aprova reforma', 'política'), a('Seleção vence amistoso', 'esportes')];
+  const giro = r.escolherNoticias(lista.map(x => Object.assign({}, x)), 4);
+  assert.deepStrictEqual(giro.map(x => x.assunto), ['Inflação de outubro fica em 0,4%', 'Dólar cai e fecha em R$ 5', 'Senado aprova reforma', 'Seleção vence amistoso']);
+  assert.deepStrictEqual(giro.map(x => x.n), [1, 2, 3, 4]);
+  // só economia disponível: completa com a 3ª de economia (melhor do que giro curto)
+  const so = r.escolherNoticias([a('Dólar cai', 'economia'), a('Bolsa sobe', 'economia'), a('Petrobras lucra', 'economia')], 3);
+  assert.strictEqual(so.length, 3);
+});
+
+t('ordem de checagem: equilibra editorias antes de gastar crédito com a 3ª da mesma', () => {
+  const x = (titulo, editoria) => ({ titulo, editoria });
+  const ordem = pa.ordemDeChecagem([x('a', 'economia'), x('b', 'economia'), x('c', 'economia'), x('d', 'mundo')], 3);
+  assert.deepStrictEqual(ordem.map(o => o.titulo), ['a', 'b', 'd']);
+});
+
+// ================================================================== roteiro e travas
+t('roteiro: duração estimada pela quantidade de palavras', () => {
+  assert.strictEqual(r.estimarDuracao({ gancho_fala: 'um dois três quatro cinco', cenas: [{ fala: 'seis sete oito nove dez' }], fechamento_fala: '' }), 6);
+});
+
+t('travas: giro certo passa sem alerta de número, opinião ou cena faltando', () => {
+  const p = pautaTeste();
+  const alertas = r.travas(p.roteiro, p.noticias, Object.assign({}, cfg, { duracao_min_seg: 10 }));
+  assert.deepStrictEqual(alertas, []);
+});
+
+t('travas: algarismo na fala, número inventado na tela, opinião e notícia sem cena dão alerta', () => {
+  const p = pautaTeste();
+  p.roteiro.cenas[0].fala = 'A inflação foi de 0,4% em outubro, um absurdo.';
+  p.roteiro.cenas[1].tela = 'Senado aprova por 60 votos';
+  p.roteiro.cenas.pop();
+  const alertas = r.travas(p.roteiro, p.noticias, cfg).join(' | ');
+  assert.ok(alertas.includes('algarismo'), alertas);
+  assert.ok(alertas.includes('número 60'), alertas);
+  assert.ok(alertas.includes('"absurdo"'), alertas);
+  assert.ok(alertas.includes('notícia 3 ficou sem cena'), alertas);
+});
+
+t('números: formatos brasileiro e inglês são entendidos', () => {
+  assert.deepStrictEqual([...r.numeros('1.000 pessoas, 3,5% e 2,000 metros')], [1000, 3.5, 2000]);
+});
+
+// ================================================================== legenda
+t('legenda por rede: lista as manchetes, veículos sem link no Instagram, link no YouTube, aviso de IA e #giro60', () => {
+  const p = pautaTeste();
+  const ig = r.legendaRede(p, 'instagram'), yt = r.legendaRede(p, 'youtube');
+  assert.ok(ig.startsWith(p.roteiro.titulo) && !yt.includes(p.roteiro.titulo));
+  assert.ok(ig.includes('• Inflação de outubro: 0,4%') && ig.includes('• Seleção vence por 2 a 0'));
+  assert.ok(ig.includes('Fontes: g1, Folha, Agência Brasil, Senado, CNN Brasil'), ig);
+  assert.ok(!ig.includes('https://') && yt.includes('https://g1.globo.com/materia-1'));
+  // g1 e ge são do mesmo grupo (globo.com): aparece uma vez só
+  assert.strictEqual((ig.match(/\bg1\b/g) || []).length, 1);
+  for (const l of [ig, yt]) assert.ok(l.includes(r.AVISO_IA) && l.includes('#giro60') && l.length <= 2200);
+  assert.deepStrictEqual(r.hashtagsFinais(['#Notícias', 'brasil', 'Giro60']), ['#Notícias', '#brasil', '#Giro60']);
+});
+
+// ================================================================== Telegram e cliques
+t('Telegram: mensagem do giro mostra edição, validade, cada notícia com checagem e fontes, roteiro e alertas', () => {
+  const p = pautaTeste();
+  p.alertas = ['teste de alerta'];
+  p.duracao_estimada = 52;
+  const msg = pa.formatarPauta(p);
+  for (const trecho of ['edição da manhã', 'Vale até', '1️⃣ [economia]', '✅ Inflação', 'g1 https://g1.globo.com/materia-1', 'ABERTURA:', 'FIM:', '⚠️ Alertas', 'teste de alerta'])
+    assert.ok(msg.includes(trecho), 'faltou "' + trecho + '"');
+});
+
+t('cliques: só aceita botões no formato certo (prefixo G)', () => {
+  assert.deepStrictEqual(k.lerCallback('ap|G261124-1'), { acao: 'ap', id: 'G261124-1' });
+  assert.strictEqual(k.lerCallback('ap|S261124-1'), null);
+  assert.strictEqual(k.lerCallback('xx|G261124-1'), null);
+  assert.strictEqual(k.lerCallback('ap|../../x'), null);
+});
+
+t('cliques: aprovar grava as notícias (com fontes) e pede o vídeo; descartar fecha o giro', () => {
+  const p = pautaTeste();
+  const res = k.aplicarAcao(p, 'ap', '06h10', '2026-11-24T09:10:00.000Z');
+  assert.strictEqual(p.status, 'aprovada');
+  assert.ok(res.produzir && pr.precisaVideo(p, '2026-11-24T09:10:00.000Z'));
+  const noticias = res.registros.filter(x => x.arquivo === 'noticias');
+  assert.strictEqual(noticias.length, 3);
+  assert.deepStrictEqual(noticias[0].dados.fontes.map(f => f.veiculo), ['g1', 'Folha']);
+  assert.ok(res.registros.some(x => x.arquivo === 'temas' && x.dados.status === 'no_giro'));
+  assert.ok(k.aplicarAcao(p, 'de', '06h11').aviso.includes('já aprovada'));
+  const d = pautaTeste();
+  k.aplicarAcao(d, 'de', '06h10', '2026-11-24T09:10:00.000Z');
+  assert.strictEqual(d.status, 'descartada');
+  assert.ok(k.aplicarAcao(null, 'ap', '06h10').aviso.includes('não encontrada'));
+});
+
+t('cliques: giro vencido não é aprovado nem publicado (notícia velha)', () => {
+  const p = pautaTeste();
+  assert.ok(k.aplicarAcao(p, 'ap', '15h00', '2026-11-24T18:00:00.000Z').aviso.includes('venceu'));
+  assert.strictEqual(p.status, 'aguardando');
+  const pronto = Object.assign(pautaTeste(), { status: 'video_aprovado', video: {} });
+  assert.ok(k.aplicarAcao(pronto, 'pb', '15h00', '2026-11-24T18:00:00.000Z').aviso.includes('venceu'));
+  assert.ok(k.aplicarAcao(pronto, 'pb', '06h50', '2026-11-24T09:50:00.000Z').publicar);
+  // agendar para depois da validade é recusado
+  const tarde = k.aplicarAcao(pronto, 'a2', '06h50', '2026-11-24T09:50:00.000Z', { cfg, ocupados: [] });   // noite 18h30 > vence 14h37
+  assert.ok(tarde.aviso && tarde.aviso.includes('validade'));
+  assert.strictEqual(pronto.agendado, undefined);
+});
+
+t('publicação: 📅 agenda no horário da edição do giro; cancelar tira o agendamento', () => {
+  const p = Object.assign(pautaTeste(), { status: 'video_aprovado', video: {} });
+  const res = k.aplicarAcao(p, 'a3', '06h50', '2026-11-24T09:50:00.000Z', { cfg, ocupados: [] });
+  assert.strictEqual(p.agendado, '2026-11-24T10:30:00.000Z');
+  assert.strictEqual(res.agenda, p.agendado);
+  const r0 = k.aplicarAcao(p, 'a0', '06h55', '2026-11-24T09:55:00.000Z');
+  assert.strictEqual(p.agendado, undefined);
+  assert.strictEqual(r0.agenda, null);
+  const teclado = k.AGENDA('G261124-1', 'ter., 24/11, 07:30 (edição)', agd.edicoes(cfg));
+  assert.deepStrictEqual(teclado.inline_keyboard[1].map(b => b.text), ['🌅 07:30', '🌆 18:30', '⌨️ Outro']);
+});
+
+t('cliques: ajustar abre o submenu; "cena 2: ..." troca a busca da foto; resposta de horário é entendida', () => {
+  const p = pautaTeste();
+  assert.strictEqual(k.aplicarAcao(p, 'aj', '06h10').botoes, 'submenu');
+  assert.ok(k.aplicarAcao(p, 'gc', '06h10').reescrever.includes('abertura'));
+  assert.ok(k.trocarImagem(p, 'cena 2: wind turbines').includes('cena 2'));
+  assert.strictEqual(p.roteiro.cenas[1].imagem_prompt, 'wind turbines');
+  assert.ok(k.trocarImagem(p, 'abertura: newspaper').includes('abertura'));
+  assert.strictEqual(p.roteiro.cenas[0].imagem_prompt, 'newspaper');
+  assert.ok(k.trocarImagem(p, 'cena 9: x').includes('não achei'));
+  assert.strictEqual(k.trocarImagem(p, 'fale mais do Senado'), null);
+  const m = { text: 'hoje 8h', reply_to_message: { text: '🕗 horário para G261124-1\n\nResponda…' } };
+  assert.deepStrictEqual(k.lerHorarioEscrito(m), { id: 'G261124-1', texto: 'hoje 8h' });
+  assert.deepStrictEqual(k.lerComando('/fila'), { comando: 'fila', resto: '' });
+});
+
+t('Buffer: pacote com horário, título e legenda de cada rede; "Agendado no Buffer" registra as redes', () => {
+  const p = Object.assign(pautaTeste(), { status: 'video_aprovado', video: {}, agendado: '2026-11-24T10:30:00.000Z' });
+  const txt = k.textoBuffer(p, p.agendado);
+  assert.ok(txt.includes('07:30') && txt.includes('TÍTULO DO YOUTUBE') && txt.includes(p.roteiro.titulo));
+  const r1 = k.aplicarAcao(p, 'bf', '06h50', '2026-11-24T09:50:00.000Z');
+  assert.deepStrictEqual(r1.registros.map(x => x.dados.rede), ['youtube', 'tiktok']);
+  assert.ok(k.aplicarAcao(p, 'bf', '06h51').aviso.includes('já estava'));
+});
+
+t('Buffer automático: post agendado com marcação de IA; só rede com conta configurada', () => {
+  const b = require('./buffer');
+  const e = b.montarEntrada({ canalId: 'c1', servico: 'tiktok', texto: 'oi', titulo: 'T', videoUrl: 'https://w/midia/x.mp4', quando: '2026-11-24T10:30:00.000Z' });
+  assert.strictEqual(e.mode, 'customScheduled');
+  assert.deepStrictEqual(e.metadata, { tiktok: { isAiGenerated: true } });
+  assert.deepStrictEqual(b.redesAutomaticas({ buffer_auto: { tiktok: '', youtube: ' canal ' } }), [{ servico: 'youtube', nome: 'canal' }]);
+  assert.deepStrictEqual(b.redesAutomaticas(cfg), [], 'buffer_auto deve começar vazio até o Teste do Buffer confirmar as contas');
+});
+
+t('Meta: legenda do Instagram é a do giro; aviso claro quando o token não é "nunca expira"', () => {
+  const meta = require('./meta');
+  const leg = meta.legendaDaPauta(pautaTeste());
+  assert.ok(leg.startsWith('Inflação desacelera') && leg.includes(r.AVISO_IA));
+  assert.ok(meta.textoValidade({ valido: true, nunca: true }).includes('nunca expira'));
+  assert.ok(meta.textoValidade({ valido: false, erro: 'Session has expired' }).includes('vencido'));
+});
+
+// ================================================================== produção, voz, visual, fotos
+t('produção: roteiro vira frases (áudio) e segmentos (legendas) com zoom contínuo; fechamento fixo', () => {
+  const frases = pr.montarFrases(pautaTeste().roteiro);
+  assert.strictEqual(frases[0].tipo, 'gancho');
+  assert.strictEqual(frases[frases.length - 1].tipo, 'fechamento');
+  assert.strictEqual(frases[frases.length - 1].tela, r.FECHAMENTO_TELA);
+  frases.forEach(f => { f.duracao = 2; });
+  const segs = pr.calcularZoom(pr.montarSegmentos(frases));
+  for (let i = 1; i < segs.length; i++) if (segs[i].cena === segs[i - 1].cena)
+    assert.ok(Math.abs(segs[i].zoomInicio - segs[i - 1].zoomFim) < 0.001, 'zoom pula entre segmentos');
+  const bl = pr.montarBlocos(pautaTeste().roteiro);
+  assert.deepStrictEqual(bl.map(b => b.tipo + b.cena), ['gancho-1', 'cena0', 'cena1', 'cena2', 'fechamento-2']);
+});
+
+t('produção: fila pega aprovados sem vídeo e pedidos de refazer, na ordem do pedido; giro vencido fica de fora', () => {
+  const agora = '2026-11-24T09:30:00Z';
+  const ap = Object.assign(pautaTeste(), { id: 'G261124-1', status: 'aprovada', aprovada_em: '2026-11-24T09:00:00Z' });
+  const ok = Object.assign(pautaTeste(), { id: 'G261124-2', status: 'com_video', video: { produzido_em: '2026-11-24T08:00:00Z' } });
+  const refazer = Object.assign(pautaTeste(), { id: 'G261124-3', status: 'com_video', video: { produzido_em: '2026-11-24T08:00:00Z' }, producao_pedida: '2026-11-24T08:50:00Z' });
+  const velho = Object.assign(pautaTeste(), { id: 'G261123-1', status: 'aprovada', aprovada_em: '2026-11-23T09:00:00Z', vence_em: '2026-11-23T17:00:00Z' });
+  assert.deepStrictEqual(pr.filaDeProducao([ok, ap, refazer, velho], agora).map(p => p.id), ['G261124-3', 'G261124-1']);
+});
+
+t('voz: separa frases, corta a legenda em lugar natural e reparte a duração', () => {
+  assert.deepStrictEqual(vz.frases('Primeira frase. Segunda frase! Terceira?'), ['Primeira frase.', 'Segunda frase!', 'Terceira?']);
+  const pedacos = vz.dividirLegenda('O Senado aprovou a reforma do setor elétrico por cinquenta e dois votos a dezoito nesta terça.');
+  for (const p2 of pedacos.slice(0, -1)) {
+    const ultima = p2.split(' ').pop().toLowerCase().normalize('NFD').replace(/[^a-z]/g, '');
+    assert.ok(!['de', 'da', 'do', 'que', 'em', 'por', 'com', 'a', 'o', 'e'].includes(ultima), 'legenda termina em "' + ultima + '"');
+  }
+  const d = vz.repartirDuracao(['abc', 'defghij', 'kl'], 5);
+  assert.strictEqual(Math.round(d.reduce((a, b) => a + b, 0) * 1000) / 1000, 5);
+  const sil = vz.lerSilencios('silence_start: 2.1\nsilence_end: 2.5\nsilence_start: 9.8\nsilence_end: 10.2\n');
+  assert.deepStrictEqual(vz.escolherCortes(sil, 12, [20, 60, 20]), [2.3, 10]);
+});
+
+t('visual: tela mostra manchete, editoria, progresso, foto com crédito; texto perigoso é neutralizado', () => {
+  const h = v.htmlTela('cena', { tela: 'Inflação de *outubro*: 0,4%', legenda: 'segundo o IBGE', imagem: '/tmp/f.jpg', credito: 'Pexels / Ana',
+    editoria: 'economia', indice: 2, total: 5, rotulo: 'ter., 24/11 · manhã' });
+  assert.ok(h.includes('<b class="am">outubro</b>') && h.includes('<b class="am">0,4%</b>'));
+  assert.ok(h.includes('Imagem ilustrativa · Pexels / Ana') && h.includes('economia') && h.includes(v.corEditoria('economia')));
+  assert.strictEqual((h.match(/<i class="agora">/g) || []).length, 1);
+  assert.strictEqual((h.match(/<i class="feito">/g) || []).length, 1);
+  const sem = v.htmlTela('cena', { tela: 'x', editoria: 'mundo', indice: 3, total: 5 });
+  assert.ok(sem.includes('class="semfoto"'));
+  const ataque = v.htmlTela('cena', { tela: '<script>alert(1)</script>', indice: 1, total: 3 });
+  assert.ok(!ataque.includes('<script>alert') && ataque.includes('&lt;script&gt;'));
+  assert.ok(v.htmlTela('fechamento', { rotulo: 'às 07h30 e 18h30' }).includes('07h30'));
+  assert.strictEqual(v.corEditoria('Política'), v.corEditoria('politica'));
+});
+
+t('fotos: retrato posado e comida fora de contexto são recusados; a foto precisa ser do assunto', () => {
+  assert.ok(ft.fotoServe('empty senate chamber seats', 'senate chamber empty seats'));
+  assert.ok(!ft.fotoServe('young woman portrait smiling', 'hospital corridor'));
+  assert.ok(!ft.fotoServe('pancakes with honey', 'stack of coins'));
+  assert.ok(!ft.fotoServe('beach sunset', 'hospital corridor'));
+  assert.ok(ft.fotoServe('Soccer stadium lights at night', 'soccer stadium night'));
+  assert.deepStrictEqual(ft.termosDeBusca('brazilian real banknotes'), ['brazilian real banknotes', 'real banknotes']);
+});
+
+t('trilhas: catálogo só com músicas próprias que existem na pasta; sorteio não repete a última', () => {
+  const tr = require('./trilhas');
+  const cat = tr.lerCatalogo();
+  assert.ok(cat.length >= 2);
+  for (const x of cat) assert.ok(fs.existsSync(path.join(tr.PASTA, x.arquivo)) && /própria/.test(x.licenca), x.arquivo);
+  for (let i = 0; i < 20; i++) assert.notStrictEqual(tr.sortearTrilha(cat, [cat[0].arquivo]).arquivo, cat[0].arquivo);
+  assert.strictEqual(tr.sortearTrilha([], []), null);
+});
+
+t('resumo diário: mostra os giros do dia e avisa aprovado sem vídeo', () => {
+  const noAr = Object.assign(pautaTeste(), { id: 'G261124-1', status: 'video_aprovado', redes: { instagram: {} } });
+  const travada = Object.assign(pautaTeste(), { id: 'G261124-2', status: 'aprovada', aprovada_em: '2026-11-24T19:00:00Z',
+    criada_em: '2026-11-24T18:37:00Z', vence_em: '2026-11-25T03:37:00Z', edicao: { nome: 'noite', publicar_em: '2026-11-24T21:30:00Z' } });
+  const txt = rt.resumo([noAr, travada], cfg, new Date('2026-11-25T00:37:00Z'));
+  assert.ok(txt.includes('Giros de hoje: 2 de 2') && txt.includes('G261124-1 (manhã): 🚀 no ar'));
+  assert.ok(txt.includes('sem vídeo: G261124-2'), txt);
+});
+
+console.log('\n' + n + ' testes passaram.');
