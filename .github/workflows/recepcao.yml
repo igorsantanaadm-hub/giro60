@@ -68,17 +68,22 @@ jobs:
           printf '%s' "$WEBHOOK_SECRET"   | npx --yes wrangler@4.20.0 secret put WEBHOOK_SECRET
           echo "$URL" > endereco.txt
           rm -f deploy.log
-          sleep 5
           echo "--- ligando o webhook do Telegram"
-          RESP=$(curl -s --max-time 30 "$URL/instalar?chave=$ROBO_SECRET")
-          echo "$RESP"
-          echo "$RESP" | grep -q "webhook ligado" || { echo "::error::o webhook não ligou"; exit 1; }
+          # a senha vai codificada (caractere especial não quebra o endereço) e há 4 tentativas:
+          # a Cloudflare leva alguns segundos para o segredo recém-gravado valer no Worker
+          for t in 1 2 3 4; do
+            sleep $((t * 8))
+            RESP=$(curl -s --max-time 30 -G "$URL/instalar" --data-urlencode "chave=$ROBO_SECRET")
+            echo "tentativa $t: $RESP"
+            echo "$RESP" | grep -q "webhook ligado" && break
+          done
+          echo "$RESP" | grep -q "webhook ligado" || { echo "::error::o webhook não ligou (se a resposta for 'chave errada' nas 4 tentativas, regrave o GIRO_WORKER_SECRET só com letras e números)"; exit 1; }
 
       - name: Desligar o webhook
         if: inputs.acao == 'desinstalar'
         run: |
           URL=$(cat cloudflare/endereco.txt 2>/dev/null || true)
-          [ -n "$URL" ] && curl -s --max-time 30 "$URL/desinstalar?chave=$ROBO_SECRET" || true
+          [ -n "$URL" ] && curl -s --max-time 30 -G "$URL/desinstalar" --data-urlencode "chave=$ROBO_SECRET" || true
           rm -f cloudflare/endereco.txt
           curl -s --max-time 30 -X POST "https://api.telegram.org/bot$TELEGRAM_TOKEN/deleteWebhook" -d drop_pending_updates=false > /dev/null
 
