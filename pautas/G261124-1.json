@@ -1,0 +1,473 @@
+{
+  "id": "G261124-1",
+  "criada_em": "2026-11-24T19:51:14.770Z",
+  "status": "aguardando",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-11-24T21:30:00.000Z"
+  },
+  "vence_em": "2026-11-25T04:51:14.770Z",
+  "tema": "Lula sanciona lei de ajuste fiscal aprovada pela Câmara dos Deputados · Conmebol confirma Copa América de 2028 nos Estados Unidos · Estados Unidos preparam aumento de tarifas comerciais internacionais · MEC publica regras para repasse de verbas complementares do Fundeb",
+  "noticias": [
+    {
+      "manchete": "Ajuste fiscal: horas depois de aprovação na Câmara, Lula sanciona lei que pode gerar economia de até R$ 56 bilhões",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNa0FVUEZELTVDTEVhNG1RRFJlMTBQQ1p4Si16bFN3TkEzRHN0Q3RfMmdxdlpvclk2b1htcDNvdG52ZmxQYjJMdEswcmJtcHExbENFeGZJb1M1OWNhd1Nta3hDTVdVZjJubnUtVW8tQWw5QmZubHM0bnZRMWtMMkhrdnZRWHQ0Vjh0bExxc0VSelVQVl9zWkI2ZlVIaUVWY3NrS09Ralo4ZkVFUVdZY1pCaGtOLWNSUWdZVjg4QmpvTlNfT2FIMjNSSWhpMEQ2ZUZGUmRNSzhhSDZQQktRMXo1NWlPa1piMDlpWGZKN3o3dFROaUh3a3NVR9IBhwJBVV95cUxNRVpZTWJybnNTaEpGSWdiR3hJMGFiVC16TnF1OUg0TFFQWjh5S0ZlVEh1ejJUVVB2ZkkzN2h5OXByXzdkVDQ3d1llMHhCT3ZJVzhKc0FiUnRrSXhySDBiR3lfSFRfd0tsb3UwLW9pdkdfU0VieUYtYWZiVkZicDRLSlIxUXBrN2NIOEI2QzR6Smh5MEl1WEw4YzljckhVZ2JHdEFSa2h5STg4TnI1VkZIbmdRS0hYOFEweWJld09pS0YtSEV0M1FpYUtvbERnWkEtUnQzMm5UcEE4elExZHBraHVSa1JxNkotLUtMUmsySHdaOTZaVVk5TFJaZkFOR2s5MlY1RjVDTQ?oc=5",
+      "assunto": "Lula sanciona lei de ajuste fiscal aprovada pela Câmara dos Deputados",
+      "editoria": "economia",
+      "nota": 10,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O presidente Luiz Inácio Lula da Silva sancionou o pacote de ajuste fiscal aprovado pela Câmara dos Deputados, sem vetos, com projeção de economia de até R$ 56,1 bilhões em 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "band.com.br",
+              "Gazeta do Povo"
+            ]
+          },
+          {
+            "texto": "A Câmara dos Deputados aprovou o projeto de ajuste fiscal (PLP 299/2026) com 353 votos favoráveis, 128 contrários e 5 abstenções.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "band.com.br",
+              "Veja",
+              "Exame",
+              "InfoMoney",
+              "Agência Brasil"
+            ]
+          }
+        ],
+        "fato_central": "O presidente Luiz Inácio Lula da Silva sancionou, nesta terça-feira (24), o pacote de ajuste fiscal aprovado horas antes pela Câmara dos Deputados, com projeção de impacto de até R$ 56,1 bilhões no resultado primário de 2027.",
+        "ressalvas": "A matéria foi sancionada conforme publicado no Diário Oficial da União sem vetos.",
+        "lados": "",
+        "data_do_fato": "24/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está totalmente confirmado pelas fontes primárias e secundárias fornecidas, tratando-se de evento recente e verificado.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Lula sanciona pacote de ajuste fiscal que prevê economia de até R$ 56 bi",
+          "url": "https://www.band.com.br/politica/lula-sanciona-pacote-de-ajuste-fiscal-que-preve-economia-de-ate-r-56-bi",
+          "dominio": "band.com.br",
+          "data": "Tue, 24 Nov 2026 18:17:40 GMT",
+          "trecho": "O presidente Luiz Inácio Lula da Silva (PT) sancionou, nesta terça-feira (24), o pacote de ajuste fiscal aprovado poucas horas antes pela Câmara dos Deputados, onde recebeu 353 votos favoraveis, 128 votos contrários e cinco abstenções. O texto, publicado no Diário Oficial da União (DOU), não teve veto. Continua depois da publicidade [...] O texto também fixa em 80% o limite máximo para o aproveitamento de créditos tributários, extinguindo os 20% restantes. A aprovação no plenário da Câmara ocorre após o Senado ter chancelado o texto-base do Projeto de Lei Complementar (PLP) 299/2026 por 45 votos a 31. A matéria aprovada na Câmara Alta foi o parecer substitutivo do relator, senador Eduardo Braga (MDB-AM), sobre a proposta original do líder do governo, senador Jaques Wagner (PT-BA). Continua depois da publicidade [...] Para 2026, o projeto estabelece o abatimento extraordinário de até R$ 1",
+          "completo": "Lula sanciona pacote de ajuste fiscal que prevê economia de até R$ 56 bi Texto, publicado no Diário Oficial da União (DOU), não teve veto Da redação Da redação • Lula sanciona pacote de ajuste fiscal que prevê economia de até R$ 56 bi Lula Ricardo Stuckert/ PR O presidente Luiz Inácio Lula da Silva (PT) sancionou, nesta terça-feira (24), o pacote de ajuste fiscal aprovado poucas horas antes pela Câmara dos Deputados, onde recebeu 353 votos favoraveis, 128 votos contrários e cinco abstenções. O texto, publicado no Diário Oficial da União (DOU) , não teve veto. Continua depois da publicidade De acordo com projeções oficiais do governo federal, o conjunto de medidas projeta um ganho no resultado primário de 2027 entre R$ 45,1 bilhões e R$ 56,1 bilhões . O impacto financeiro está dividido em quatro eixos: - Contenção direta de gastos: limitação de empenho que gera uma economia entre R$ 12,8 bilhões e R$ 18,3 bilhões; - Fim de compensações tributárias excessivas: restrição ao abatimento de débitos e créditos junto à Receita Federal (R$ 12,8 bilhões a R$ 18,3 bilhões); - Corte em renúncias fiscais: redução linear de 10% nos incentivos tributários (ganho de R$ 15,0 bilhões); - Teto de incentivos fiscais: limitação dos benefícios aos valores corrigidos pela inflação (R$ 4,5 bilhões). O texto também fixa em 80% o limite máximo para o aproveitamento de créditos tributários , extinguindo os 20% restantes. A aprovação no plenário da Câmara ocorre após o Senado ter chancelado o texto-base do Projeto de Lei Complementar (PLP) 299/2026 por 45 votos a 31 . A matéria aprovada na Câmara Alta foi o parecer substitutivo do relator, senador Eduardo Braga (MDB-AM) , sobre a proposta original do líder do governo, senador Jaques Wagner (PT-BA) . Continua depois da publicidade O ponto central do projeto autoriza o Poder Executivo a aplicar contingenciamentos orçamentários com base na meta de resultado primário da Lei de Diretrizes Orçamentárias (LDO). Nos anos em que a limitação de empenho for ativada, o crescimento real das despesas primárias fica limitado a 2% ao ano —teto mais rígido do que a margem de 2,5% estipulada no Arcabouço Fiscal. Folga na regra de ouro, óleo diesel e supersalários No âmbito da gestão das contas públicas, a proposta libera o uso de superávits financeiros de anos anteriores , criando uma folga de R$ 100 bilhões para o cumprimento da regra de ouro em 2027 sem necessidade de emissão de dívida. Continua depois da publicidade Para 2026, o projeto estabelece o abatimento extraordinário de até R$ 10,5 bilhões da meta fiscal para cobrir subvenções ao óleo diesel. Além disso, impõe um prazo de 120 dias para o Congresso regulamentar o teto dos supersalários no funcionalismo público e limita os repasses ao Programa de Financiamento às Exportações (Proex) a R$ 1 bilhão por ano até 2030."
+        },
+        {
+          "n": 2,
+          "titulo": "Lula sanciona ajuste fiscal sem vetos horas após aprovação pela Câmara",
+          "url": "https://www.gazetadopovo.com.br/republica/lula-sanciona-ajuste-fiscal-sem-vetos-horas-aprovacao-camara",
+          "dominio": "gazetadopovo.com.br",
+          "data": "Tue, 24 Nov 2026 19:00:00 GMT",
+          "trecho": "Lei prevê economia de R$ 50 bilhões em 2027, com corte de benefícios fiscais, restrições a créditos tributários e mudanças nas regras de gastos.",
+          "completo": ""
+        },
+        {
+          "n": 3,
+          "titulo": "Câmara aprova projeto de ajuste fiscal do governo Lula; texto vai à sanção | VEJA",
+          "url": "https://veja.abril.com.br/economia/camara-aprova-ajuste-fiscal-do-governo-lula",
+          "dominio": "veja.abril.com.br",
+          "data": "Tue, 24 Nov 2026 01:34:49 GMT",
+          "trecho": "A Câmara dos Deputados aprovou nesta segunda-feira, 23, por 353 votos favoráveis e 128 contrários, o projeto de ajuste fiscal do governo Lula. Os deputados mantiveram a versão final aprovada pelo Senado, sem alterações no conteúdo principal do Projeto de Lei Complementar (PLP) 299/2026. Os deputados rejeitaram todos os destaques, propostas que poderiam alterar o texto final. Agora, a matéria vai à sanção presidencial. [...] O PLP 299/2026 reúne medidas para conter o crescimento das despesas públicas e rever benefícios tributários, com o objetivo de ampliar o espaço fiscal da União. Uma das principais mudanças reduz de 2,5% para 2% acima da inflação o limite de crescimento real dos gastos federais. Na prática, segundo o relator da proposta na Câmara, deputado Mauro Benevides Filho (União-CE), a regra restringe a expansão das despesas em relação ao modelo atual. [...] esse acordo e foi man",
+          "completo": "Câmara aprova projeto de ajuste fiscal do governo Lula; texto vai à sanção Deputados mantiveram a versão aprovada pelo Senado para o projeto que busca abrir espaço de até 56 bilhões de reais no Orçamento de 2027 Câmara dos Deputados A Câmara dos Deputados aprovou nesta segunda-feira, 23, por 353 votos favoráveis e 128 contrários, o projeto de ajuste fiscal do governo Lula. Os deputados mantiveram a versão final aprovada pelo Senado, sem alterações no conteúdo principal do Projeto de Lei Complementar (PLP) 299/2026. Os deputados rejeitaram todos os destaques, propostas que poderiam alterar o texto final. Agora, a matéria vai à sanção presidencial. O projeto reúne medidas para ampliar o espaço fiscal do governo federal e reorganizar despesas e regras orçamentárias. Pelas estimativas apresentadas pelo Executivo durante a tramitação, as medidas podem abrir espaço de 56 bilhões de reais no Orçamento de 2027. O que prevê o projeto de ajuste fiscal? O PLP 299/2026 reúne medidas para conter o crescimento das despesas públicas e rever benefícios tributários, com o objetivo de ampliar o espaço fiscal da União. Uma das principais mudanças reduz de 2,5% para 2% acima da inflação o limite de crescimento real dos gastos federais. Na prática, segundo o relator da proposta na Câmara, deputado Mauro Benevides Filho (União-CE), a regra restringe a expansão das despesas em relação ao modelo atual. Outra frente do projeto trata das renúncias fiscais. O Brasil concede cerca de 800 bilhões de reais em incentivos tributários, segundo números apresentados por Benevides Filho no VEJA em Foco . O deputado afirmou que 77% desses benefícios não têm prazo de validade. A proposta prevê reduzir parte dessas desonerações, com cortes de 10% em determinados dispositivos, para diminuir o volume de receitas que a União deixa de arrecadar. O texto também restringe a chamada compensação tributária cruzada, mecanismo que permite a uma empresa utilizar créditos de um tributo para abater débitos de outro. Na entrevista, Benevides Filho explicou que bancos compravam créditos de impostos como PIS, Cofins e IPI com desconto para utilizá-los no pagamento de outros tributos, como o Imposto de Renda. Segundo o relator, a limitação dessa prática representa uma economia de cerca de 20 bilhões de reais para o governo. A medida foi um dos pontos de maior resistência durante a tramitação no Senado. A proposta ainda altera regras relacionadas à compensação previdenciária entre a União, estados e municípios e aos repasses previstos na Lei Kandir. Nesse último caso, houve negociação no Senado para flexibilizar a redução das transferências aos governos locais. O texto também estabelece um prazo de 120 dias para que o governo encaminhe ao Congresso uma proposta sobre as indenizações que permitem pagamentos acima do teto constitucional, especialmente no Poder Judiciário. Durante a tramitação no Senado, parlamentares apresentaram destaques para tentar modificar pontos como o limite de crescimento das despesas, a compensação tributária e os repasses a estados e municípios. As propostas para reduzir o limite de crescimento real dos gastos de 2% para 0,6% e para impedir restrições ao uso de créditos tributários foram rejeitadas. O trecho relativo à Lei Kandir, por sua vez, foi negociado e flexibilizado. A versão que chegou à Câmara incorporou esse acordo e foi mantida pelos deputados. VEJA+IA: Conteúdo produzido com auxílio de inteligência artificial e supervisão humana."
+        },
+        {
+          "n": 4,
+          "titulo": "Pacote fiscal aprovado na Câmara: o que falta para as medidas entrarem em vigor? | Exame",
+          "url": "https://exame.com/brasil/pacote-fiscal-aprovado-na-camara-o-que-falta-para-as-medidas-entrarem-em-vigor",
+          "dominio": "exame.com",
+          "data": "Tue, 24 Nov 2026 11:00:00 GMT",
+          "trecho": "ACâmara dos Deputados aprovou nesta segunda-feira, 23, por 353 votos a 128, o texto do pacote de ajuste fiscal apresentado pelo governo Lula (PLP 299/2026), que deverá ter impacto de até R$ 56,1 bilhões nas contas públicas em 2027. Agora, para que as medidas comecem a produzir efeitos, o projeto precisa ser sancionado pelo presidente Luiz Inácio Lula da Silva (PT). [...] (Vinicius Loures/Câmara dos Deputados/Divulgação) Estagiária da Homepage Publicado em 24 de novembro de 2026 às08h47. A Câmara dos Deputados aprovou o pacote de ajuste fiscal do governo Lula, que prevê mudanças nas regras de gastos públicos, tributos e repasses a estados. O projeto agora segue para sanção presidencial antes de virar lei. As medidas incluem limites mais rígidos para crescimento de despesas e cortes em benefícios tributários. [...] Após receber o texto aprovado pelo Congresso, Lula poderá sancionar integra",
+          "completo": ""
+        },
+        {
+          "n": 5,
+          "titulo": "Câmara aprova texto do projeto de ajuste fiscal proposto pelo governo Lula",
+          "url": "https://www.infomoney.com.br/politica/camara-aprova-pacote-fiscal-proposto-pelo-governo-lula",
+          "dominio": "infomoney.com.br",
+          "data": "Tue, 24 Nov 2026 01:35:28 GMT",
+          "trecho": "Publicidade A Câmara dos deputados aprovou o texto-base do projeto de lei complementar do governo federal com medidas de ajuste fiscal (PLP 299/2026). O texto teve o voto favorável de 353 parlamentares, contra 128 e a abstenção de 5. Na sequência, o texto seguiu para a votação dos sete destaques apresentados e teve todos rejeitados. Como não houve mudança na redação, o texto segue para a sanção do presidente Luiz Inácio Lula da Silva (PT). [...] Como o projeto altera regras fiscais por meio de lei complementar, eram necessários pelo menos 257 votos favoráveis para a aprovação na Casa Baixa (maioria absoluta dos 513 deputados). O texto pôde ser votado diretamente em plenário após a maioria dos parlamentares também terem votado um pedido de urgência da matéria. Votação no Senado [...] A expectativa do governo era concluir todas as etapas de votação ainda nesta segunda-feira, para sancionar",
+          "completo": ""
+        },
+        {
+          "n": 6,
+          "titulo": "Pacote de ajuste fiscal; veja o que muda nos gastos e supersalários | Radioagência Nacional",
+          "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-11/pacote-de-ajuste-fiscal-veja-o-que-muda-nos-gastos-e-supersalarios",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Tue, 24 Nov 2026 17:53:00 GMT",
+          "trecho": "Agora, é com o presidente Lula pra sancionar essa proposta. E outras poderão vir. É o que defendeu Hugo Motta. “Um ajuste econômico importante, quem sabe ainda nesse ano, para que o Brasil entre o ano 2027 com um novo cenário”, disse o presidente da Câmara. Câmara aprova ajuste fiscal sem alterações; projeto segue para sanção Brasília – 18/11/2026 – Sessão da Câmara dos Deputados que votou o projeto de ajuste fiscal do governo. Foto: Lula Marques/ Agência Brasil [...] Política Pacote de ajuste fiscal; veja o que muda nos gastos e supersalários Brasília – 18/11/2026 – Sessão da Câmara dos Deputados que votou o projeto de ajuste fiscal do governo. Foto: Lula Marques/ Agência Brasil Foram 353 votos a favor, 128 contra, cinco abstenções e todos os destaques rejeitados. Assim, a Câmara concluiu a votação do pacote de ajuste fiscal. Texto vai, agora, para sanção presidencial. [...] Câmara apro",
+          "completo": ""
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Conmebol anuncia Copa América de 2028 nos Estados Unidos",
+      "veiculo": "ge",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaV81bU1feG9UTEJPTUdNRlpFUTRTX2tHeml4c3R2aGNxTHNqZVJld0Zla1Y2MHdONjRuYi0zYXRjQkx5RDBiSDU5c2dVb0FOMXNYd1RldmQ3LWdGZzRBaVlOUjAwT25iMnVvX1ZfZ21kN3REbW9wQVl3Yi1yQkRvOGw4Zm9hd0tVb3BIOGR3Znh3Y0lRbUh2azlOcmFpakJmejZpQ0haWFhMUjFlN1JBaXNJMVZsb1lmZVMzanBzb1RSb2JQOHRWT2RrQTRfd9IB3AFBVV95cUxNeEQyZkxjRHVWZmZkLVNuTVlBNXJQeW1UWEN0Mk55U0xPdnhVVkZYbmxNbmphRFc2dDNLVkJBcXdLRHJWUlhsS0hKVUVjUjRfWkt3ZGdwQVFyWkE0UGRrdmZFV3kwUXVVSndjT1F0WW13bHprejVIYzRIYkpkQ3ZPT3ZiZFB3WjMyODk5NktkNnZJcURna3NVWHZfWXBKX2xQaFBMTEF2enRmaTk3T0ZjN1ctUW0zSlZFNnFDOG92NFduMFZZSTVxb1prNU56Q0ZJNW1kSV9ibENuamd4?oc=5",
+      "assunto": "Conmebol confirma Copa América de 2028 nos Estados Unidos",
+      "editoria": "esportes",
+      "nota": 9,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Conmebol anunciou a realização da Copa América de 2028 nos Estados Unidos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "UOL"
+            ]
+          },
+          {
+            "texto": "O torneio será disputado entre 9 de junho e 9 de julho de 2028.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "UOL"
+            ]
+          },
+          {
+            "texto": "A competição terá uma programação que inclui 25 dias de jogos, sendo a 49ª edição do torneio.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ge"
+            ]
+          }
+        ],
+        "fato_central": "Segundo a Conmebol, a Copa América de 2028 será realizada nos Estados Unidos entre 9 de junho e 9 de julho de 2028.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "24/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central foi anunciado hoje e está confirmado por múltiplas fontes confiáveis sem divergências.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Conmebol anuncia Copa América de 2028 nos Estados Unidos",
+          "url": "https://ge.globo.com/futebol/futebol-internacional/noticia/2026/11/24/conmebol-confirma-copa-america-de-2028-nos-estados-unidos.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Tue, 24 Nov 2026 14:00:00 GMT",
+          "trecho": "— A 49ª edição da Copa América da Conmebol será disputada entre 9 de junho e 9 de julho de 2028, com uma programação que inclui 25 dias de jogos. O torneio",
+          "completo": ""
+        },
+        {
+          "n": 2,
+          "titulo": "Conmebol anuncia mais uma edição da Copa América nos Estados Unidos",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/11/24/conmebol-anuncia-mais-uma-edicao-da-copa-america-nos-estados-unidos.ghtm",
+          "dominio": "uol.com.br",
+          "data": "Tue, 24 Nov 2026 15:00:00 GMT",
+          "trecho": "A competição já tem também data confirmada: será de 9 de junho a 9 de julho de 2028.",
+          "completo": ""
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "EUA preparam aumento de tarifas contra China, União Europeia e outras economias",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpdFYxeFRzclYwNmc3c2prSElKUXh2TUo2Ulp0MTJUR0ZOdVVfS2czR3d0UWNuVXN3cmFrVEsxcWdNZnVDZzB4Zlc0cE43RkY5WnV6UTR6ODhfQzE5X0phX1k2LXpEaC1YX19uTEprQjVUSHdq0gGDAUFVX3lxTE5GNTFoblRKSFhmc1RRUnY0OWJrVGNxNTZVb1hvbFZDa0NJUmVUV0oxZkJnZjExYkM3RnlzRHMtY3lQV1g5QjNkTTJIU2N0enhDQnVtYUU0X1g0YlNNdlZ4MjJpRG0zbmFfWE00bWprQXMzMDdaazFPV0l2X3BJaU1mdmdn?oc=5",
+      "assunto": "Estados Unidos preparam aumento de tarifas comerciais internacionais",
+      "editoria": "mundo",
+      "nota": 9,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Os Estados Unidos estão preparando um novo aumento de tarifas comerciais sobre produtos da China, da União Europeia e de outras economias.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "InfoMoney",
+              "tvbetim.com.br",
+              "forbes.com.br"
+            ]
+          },
+          {
+            "texto": "A medida visa atingir um total de 16 parceiros comerciais acusados pelo governo americano de subsidiar fabricantes e gerar excesso de capacidade industrial.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "forbes.com.br"
+            ]
+          },
+          {
+            "texto": "As novas tarifas buscam substituir parte das taxas que haviam sido derrubadas pela Suprema Corte dos Estados Unidos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "tvbetim.com.br"
+            ]
+          },
+          {
+            "texto": "Ainda não há definição sobre as alíquotas, os produtos atingidos ou a data exata de entrada em vigor das novas tarifas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "forbes.com.br"
+            ]
+          }
+        ],
+        "fato_central": "Segundo reportagens internacionais, os Estados Unidos preparam um novo aumento de tarifas comerciais contra 16 economias, incluindo China e União Europeia, com base em investigações sobre subsídios e excesso de capacidade industrial.",
+        "ressalvas": "Ainda não foram detalhados os produtos afetados, as alíquotas nem a data de início da vigência das novas tarifas, que ainda aguardam anúncio oficial do governo americano.",
+        "lados": "O governo de Donald Trump defende que as medidas tarifárias apoiam a indústria nacional e atraem investimentos para os EUA, enquanto críticos alegam que as tarifas podem aumentar os custos e os preços pagos pelos consumidores americanos.",
+        "data_do_fato": "24/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas fontes confiáveis, trata-se de um acontecimento recente (24/11/2026) e as ressalvas e atribuições foram mantidas rigorosamente de acordo com as matérias.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Tarifaço: EUA preparam aumento de tarifas contra China, UE e mais | G1",
+          "url": "https://g1.globo.com/economia/noticia/2026/11/24/eua-tarifas.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Tue, 24 Nov 2026 15:03:32 GMT",
+          "trecho": "Segundo Greer, a investigação do USTR deve ser concluída “muito em breve”. O órgão abriu a apuração em março, após a Suprema Corte dos EUA derrubar tarifas globais impostas pelo governo Trump com base em outra legislação. A investigação que deve embasar as novas tarifas é diferente da que levou às cobranças anunciadas em julho, quando os EUA anunciaram taxas sobre importações provenientes de cerca de 60 parceiros comerciais, entre eles o Brasil. [...] O anúncio deve ocorrer após a conclusão de uma investigação do Escritório do Representante Comercial dos Estados Unidos (USTR) sobre o excesso de capacidade produtiva nessas economias. As novas tarifas devem ter como base a Seção 301 da Lei de Comércio dos EUA, mecanismo que permite ao governo americano adotar medidas comerciais contra práticas estrangeiras consideradas prejudiciais aos interesses do país. Agora no g1 Agora no g1 [...] As a",
+          "completo": "O presidente Donald Trump se reúne com o presidente chinês Xi Jinping e o presidente russo Vladimir Putin na Vila Kylin em Shenzhen, na província de Guangdong, no sul da China, na quinta-feira, 19 de novembro de 2026 — Foto: Mark Schiefelbein/AP Os Estados Unidos se preparam para aplicar novas tarifas sobre produtos da China, da União Europeia e de outras 14 economias, segundo o jornal americano “The Wall Street Journal” e a Bloomberg News. As reportagens não detalham quais seriam todas as demais economias atingidas. A expectativa é que o anúncio aconteça ainda nesta semana. Segundo as reportagens, as novas tarifas seriam uma tentativa do governo de Donald Trump de substituir parte das taxas derrubadas pela Suprema Corte dos EUA. A medida teria como alvo economias acusadas pelo governo americano de prejudicar a indústria do país ao subsidiar seus fabricantes e contribuir para um excesso de capacidade produtiva. O anúncio deve ocorrer após a conclusão de uma investigação do Escritório do Representante Comercial dos Estados Unidos (USTR) sobre o excesso de capacidade produtiva nessas economias. As novas tarifas devem ter como base a Seção 301 da Lei de Comércio dos EUA, mecanismo que permite ao governo americano adotar medidas comerciais contra práticas estrangeiras consideradas prejudiciais aos interesses do país. Agora no g1 Agora no g1 Ainda não há informações sobre as alíquotas, os produtos que serão atingidos nem a data em que as novas tarifas entrarão em vigor. Segundo a Bloomberg, as novas tarifas são preparadas em um momento de crescente pressão política sobre Trump. Além das críticas aos possíveis efeitos das tarifas sobre os preços pagos pelos consumidores americanos, Trump também enfrenta questionamentos por sua atuação na volta de Jensen Huang ao comando da Nvidia. Trump, por sua vez, afirma que suas políticas tarifárias ajudam os fabricantes americanos e atraem novos investimentos para os Estados Unidos. Em entrevista à Bloomberg na semana passada, o representante comercial dos EUA, Jamieson Greer, afirmou que China, União Europeia e outras economias prejudicam os produtores americanos ao abastecer o mercado dos EUA com produtos baratos em excesso. Segundo Greer, a investigação do USTR deve ser concluída “muito em breve”. O órgão abriu a apuração em março, após a Suprema Corte dos EUA derrubar tarifas globais impostas pelo governo Trump com base em outra legislação. A investigação que deve embasar as novas tarifas é diferente da que levou às cobranças anunciadas em julho, quando os EUA anunciaram taxas sobre importações provenientes de cerca de 60 parceiros comerciais, entre eles o Brasil. As alíquotas variam de 10% a 12,5% e também foram implementadas com base na Seção 301, após uma investigação do USTR sobre como esses parceiros comerciais combatem a importação de produtos fabricados com trabalho forçado. O governo americano considerou insuficientes as medidas adotadas por essas economias. EUA bloqueiam pedido do Brasil para que OMC analise tarifaço Mais cedo, os EUA bloquearam a primeira tentativa do Brasil para abrir um painel na Organização Mundial do Comércio (OMC), grupo de especialistas que analisaria se as tarifas adicionais impostas pelo governo americano a produtos brasileiros violam as regras do comércio internacional. O pedido brasileiro buscava levar a disputa para julgamento formal dentro da organização, por meio de um painel de especialistas. O objetivo é verificar se as cobranças feitas pelos EUA estão de acordo com as regras do comércio internacional assumidas pelos países membros da OMC. 🔎 O bloqueio dos EUA não encerra a disputa. O Brasil deve reapresentar o pedido de abertura do painel em uma próxima reunião da OMC. Na segunda análise, os Estados Unidos não poderão barrar a criação do grupo sozinhos: seria necessário haver consenso entre os membros da organização contra a medida. Entenda mais na reportagem abaixo:"
+        },
+        {
+          "n": 2,
+          "titulo": "EUA preparam aumento de tarifas sobre produtos da China e da UE já ...",
+          "url": "https://www.infomoney.com.br/mundo/eua-preparam-aumento-de-tarifas-sobre-produtos-da-china-e-da-ue-ja-nesta-terca",
+          "dominio": "infomoney.com.br",
+          "data": "Tue, 24 Nov 2026 15:00:00 GMT",
+          "trecho": "Em julho, o governo decidiu aplicar tarifas entre 10% e 12,5% sobre produtos de cerca de 60 economias, após uma investigação sobre a alegada falha dessas nações",
+          "completo": ""
+        },
+        {
+          "n": 3,
+          "titulo": "EUA preparam aumento de tarifas contra China, União",
+          "url": "https://tvbetim.com.br/eua-preparam-aumento-tarifas-de/amp",
+          "dominio": "tvbetim.com.br",
+          "data": "Tue, 24 Nov 2026 14:00:00 GMT",
+          "trecho": "Segundo as reportagens, as novas tarifas seriam uma tentativa do governo de Donald Trump de substituir parte das taxas derrubadas pela Suprema Corte dos EUA",
+          "completo": ""
+        },
+        {
+          "n": 4,
+          "titulo": "EUA preparam novas tarifas contra 16 parceiros comerciais, incluindo ...",
+          "url": "https://forbes.com.br/forbes-money/2026/11/eua-preparam-novas-tarifas-contra-16-parceiros-comerciais-incluindo-china-e-ue",
+          "dominio": "forbes.com.br",
+          "data": "Tue, 24 Nov 2026 17:00:00 GMT",
+          "trecho": "Investigação do governo americano mira supostos subsídios e excesso de produção industrial; alíquotas e produtos afetados ainda não foram definidos.",
+          "completo": ""
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "MEC divulga regras para distribuição de verbas adicionais do Fundeb",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/mec-divulga-regras-para-distribuicao-de-verbas-adicionais-do-fundeb",
+      "assunto": "MEC publica regras para repasse de verbas complementares do Fundeb",
+      "editoria": "Brasil",
+      "nota": 8,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Ministério da Educação (MEC) divulgou as regras para a distribuição de verbas adicionais do Fundeb.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "cenariomt.com.br"
+            ]
+          },
+          {
+            "texto": "A consulta já está disponível no Simec para todas as 5.596 redes de ensino do país, tendo sido divulgadas três das cinco condicionalidades nesta etapa.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil"
+            ]
+          },
+          {
+            "texto": "Para participar da distribuição do VAAR, cada rede de ensino precisa atender às cinco condicionalidades previstas e demonstrar avanços posteriormente.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "cenariomt.com.br"
+            ]
+          }
+        ],
+        "fato_central": "O Ministério da Educação divulgou as regras para a distribuição de verbas adicionais do Fundeb.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "24/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias da Agência Brasil e do Cenário MT, que tratam do mesmo assunto recente de forma consistente.",
+        "ajustes": [
+          "rebaixei \"A consulta já está disponível no Simec para todas …\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"Para participar da distribuição do VAAR, cada rede…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "ESTADO DO RIO GRANDE DO NORTE",
+          "url": "https://www-storage.voxtecnologia.com.br?m=sigpub.publicacao&f=296&i=publicado_117720_2026-11-18_3c950637bbb53c4d8c1203c59b2751d7.pdf",
+          "dominio": "www-storage.voxtecnologia.com.br",
+          "data": "Thu, 19 Nov 2026 04:00:00 GMT",
+          "trecho": "e Transferências de Impostos 5.1.1 - Principal 5.1.2 - Rendimentos de Aplicações Financeiras 5.1.3 - Ressarcimento de recursos do Fundeb 5.2 - FUNDEB-Complementação da União-VAAF 5.2.1 - Principal 5.2.2 - Rendimentos de Aplicações Financeiras 5.2.3 - Ressarcimento de recursos do Fundeb 5.3 - FUNDEB-Complementação da União-VAAT 5.3.1 - Principal 5.3.2 - Rendimentos de Aplicações Financeiras 5.3.3 - Ressarcimento de recursos do Fundeb 5.4 - FUNDEB-Complementação da União-VAAR 5.4.1 - Principal [...] Art. 34. O FUNDEB reger-se-á pela Lei Federal nº 14.113, de 25 de dezembro de 2020. Art. 35. O CACS-FUNDEB, o Conselho Municipal de Educação e o Conselho de Alimentação Escolar atuarão em conformidade com suas legislações específicas, resoluções e documentos orientadores lançados pelo MEC/FNDE. Art. 36. O Município desenvolverá programas suplementares de: I – alimentação escolar; II – transport",
+          "completo": "Rio Grande do Norte, 19 de Novembro de 2026 • Diário Oficial dos Municípios do Estado do Rio Grande do Norte • ANO XVIII Nº 3922 --- --- --- Expediente: FEDERAÇÃO DOS MUNICÍPIOS DO ESTADO DO RIO GRANDE DO NORTE (FEMURN) ome: DIRETORIA BIÊNIO 2025-2027 Data: 16/01/2025 Texto: Federação dos Municípios do Rio Grande do Norte-FEMURN DIRETORIABIÊNIO2025-2027. PRESIDENTE:JOSÉ AUGUSTO DE FREITAS RÊGO – Prefeito de Portalegre/ RN 1º Vice-Presidente:VAGO 2º Vice-Presidente: FERNANDO ANTÔNIO BEZERRA-Prefeito de Acari/ RN 3º Vice-Presidente: JUSSARA SALES DE SOUZA – Prefeita Municipal de Extremoz/ RN 4º Vice-Presidente: AUGUSTO CÉSAR EMMANUEL PINHEIRO E ALVES-Prefeito de Tangará/ RN 5º Vice-Presidente: LEONARDO TEIXEIRA DA CUNHA-Prefeito de São Miguel do Gostoso/ RN Secretário Geral: ARTHUR RODRIGUES DO VALE-Prefeito de Governador Dix- Sept Rosado/ RN 2ª Secretária: MARINA TEODORO DA TRINDADE- Prefeita de Pedro Avelino/ RN Tesoureiro Geral (1º Tesoureiro): CLEITOM JÁCOME DA COSTA – Prefeito de Venha Ver/RN 2º Tesoureiro: FRANCISCO ANDRÉ REGIS JÚNIOR- Prefeito de Itaú/ RN 1º Conselheira Fiscal: MARIA ELCI MAFALDO DE PAIVA FERNANDES-Prefeita de Major Sales/ RN 2º Conselheira Fiscal: MARIA ERENIR FREITAS DE LIMA- Prefeita de Maxaranguape/ RN 3º Conselheiro Fiscal: JOSÉ NILDO GALDINO- Prefeito de Lagoa de Velhos/RN O Diário Oficial dos Municípios do Estado do Rio Grande do Norte é uma solução voltada à modernização e transparência da gestão municipal. Consórcio Público, CONVOCA os Chefes do Poder Executivo dos municípios consorciados para participarem da ASSEMBLEIA GERAL ORDINÁRIA – AGO, a ser realizada dia 02 de dezembro de 2026, às 11h, no auditório da AMSO-TR, localizado na Av. Teotônio Freire, 1296, JK, Currais Novos/RN, para tratar da seguinte pauta: 1. Ingresso do município de Sítio Novo no Consórcio; 2. Proposta do Orçamento Anual para o Exercício 2027; 3. Eleição do Conselho Administrativo e do Conselho Fiscal (efetivo e suplente) para o biênio 2027/2028; 4. Outros assuntos de interesse do Consórcio. Currais Novos/RN, 18 de novembro de 2026. FERNANDO ANTONIO BEZERRA Presidente do CIS SERIDÓ Publicado por: Verônica Juliana Garcia Geraldo Código Identificador: EA6E0791 ESTADO DO RIO GRANDE DO NORTE PREFEITURA MUNICIPAL DE ACARI COMISSÃO PERMANENTE DE LICITAÇÃO-CPL EXTRATO DO SEGUNDO TERMO ADITIVO AO CONTRATO Nº 189/2024 – DISPENSA ELETRÔNICA Nº 067/2024 EXTRATO DO SEGUNDO TERMO ADITIVO EXTRATO DO SEGUNDO TERMO ADITIVO AO CONTRATO Nº 189/2024 – DISPENSA ELETRÔNICA Nº 067/2024. CONTRATANTE: Município de Acari/RN, CNPJ nº 08.097.008/0001-20, por intermédio da Secretaria Municipal de Administração e Transportes. CONTRATADA: R J Assessoria a Municípios Ltda., CNPJ nº 07.830.095/0001-10. OBJETO DO CONTRATO: prestação de serviços de assessoria e consultoria técnica no âmbito de projetos e convênios firmados entre o Município de Acari com a União e o Governo do Estado. OBJETO DO ADITIVO: prorrogação de vigência e reajuste de preços. VIGÊNCIA: de 19/11/2026 a 18/11/2027. REAJUSTE: 4,617804% pelo IPCA-E [novembro/2025 a novembro/2026]; valor mensal de R$ 4.848,04, com efeitos a partir de 01/11/2026. VALOR GLOBAL ESTIMADO DO PERÍODO: R$ 58.176,48. DOTAÇÃO: Unidade Orçamentária: SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO E TRANSPORTES; Funcional Programática: 04.122.0004.2008 – MANUTENÇÃO DA SECRETARIA DE ADMINISTRAÇÃO E TRANSPORTES; Elemento de Despesa: ESTADO DO RIO GRANDE DO NORTE ASSOCIAÇÃO DOS MUNICÍPIOS DO SERIDÓ ORIENTAL E TRAIRI( AMSO-TR) CONSÓRCIO INTERMUNICIPAL DE SAÚDE DOS MUNICÍPIOS DA MICRORREGIÃO DO SERIDÓ ORIENTAL EDITAL DE CONVOCAÇÃO ASSEMBLEIA GERAL ORDINÁRIA – 02/12/2026 O Presidente do Consórcio Intermunicipal de Saúde do Seridó, no uso das atribuições que lhe são conferidas pelo Contrato de 3.3.90.39 – OUTROS SERVIÇOS DE TERCEIROS – (PJ); Fonte de Recursos: 500 – Recursos não Vinculados de Impostos. FUNDAMENTO LEGAL: art. 107 c/c arts. 25, §7º, e 92, §3º, da Lei Federal nº 14.133/2021. Acari/RN, 18 de novembro de 2026. ROSISTER MEDEIROS FILHO – Secretário Municipal de Administração e Transportes – Contratante. RITA AZENETTE DE MEDEIROS – Representante Legal – Contratada. Publicado por: Virgínia Lélia Cunha Galvão Código Identificador: 4FA1A79E www.diariomunicipal.com.br/femurn Rio Grande do Norte, 19 de Novembro de 2026 • Diário Oficial dos Municípios do Estado do Rio Grande do Norte • ANO XVIII Nº 3922 Executivo no Município de Acari, na forma do Anexo Único deste Decreto. Art. 2º este Decreto entra em vigor na data de sua publicação, revogadas as disposições em contrário. Acari/RN, 18 de novembro de 2026. COMISSÃO PERMANENTE DE LICITAÇÃO-CPL TERMO DE ADJUDICAÇÃO-PREGÃO ELETRÔNICO 035/2026 PROCESSO ADMINISTRATIVO: 000528/2026 PREGÃO ELETRÔNICO Nº 035/2026 OBJETO : REGISTRO DE PREÇO PARA FUTURA E EVENTUAL AQUISIÇÃO DE REAGENTES, PRODUTOS, MATERIAIS E UTENSÍLIOS DE USO LABORATORIAL, DESTINADOS AO LABORATÓRIO DE ANÁLISES CLÍNICAS DO MUNICÍPIO DE ACARI/RN. TERMO DE ADJUDICAÇÃO ADJUDICO OS VENCEDORES DO PREGÃO ELETRÔ"
+        },
+        {
+          "n": 2,
+          "titulo": "MEC divulga regras para distribuição de verbas adicionais do Fundeb",
+          "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/mec-divulga-regras-para-distribuicao-de-verbas-adicionais-do-fundeb",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Tue, 24 Nov 2026 18:00:00 GMT",
+          "trecho": "Consulta já está disponível no Simec para todas as 5.596 redes de ensino do país. Nesta etapa, foram divulgadas três das cinco condicionalidades.",
+          "completo": ""
+        },
+        {
+          "n": 3,
+          "titulo": "Fundeb: MEC divulga regras para repasse extra de recursos em 2027",
+          "url": "https://cenariomt.com.br/mundo/fundeb-mec-divulga-regras-para-repasse-extra-de-recursos-em-2027",
+          "dominio": "cenariomt.com.br",
+          "data": "Tue, 24 Nov 2026 18:00:00 GMT",
+          "trecho": "Para participar da distribuição do VAAR, cada rede de ensino precisa atender às cinco condicionalidades previstas pelo MEC e, posteriormente, demonstrar avanços",
+          "completo": ""
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Lula sanciona ajuste fiscal e mais no Giro 60.",
+    "gancho_tela": "Lula sanciona ajuste fiscal",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "O presidente Lula sancionou o pacote de ajuste fiscal aprovado pela Câmara. A projeção de economia é de até cinquenta e seis bilhões e cem milhões de reais em dois mil e vinte e sete.",
+        "tela": "Lula sanciona ajuste fiscal",
+        "editoria": "economia",
+        "imagem_prompt": "brazilian presidential palace brasilia"
+      },
+      {
+        "noticia": 2,
+        "fala": "A Conmebol anunciou que a Copa América de dois mil e vinte e oito será realizada nos Estados Unidos. O torneio ocorrerá entre nove de junho e nove de julho daquele ano.",
+        "tela": "Copa América em 2028 nos EUA",
+        "editoria": "esportes",
+        "imagem_prompt": "soccer stadium usa night"
+      },
+      {
+        "noticia": 3,
+        "fala": "Os Estados Unidos preparam tarifas comerciais contra dezesseis economias, incluindo China e União Europeia. O governo americano defende a medida para a indústria, enquanto críticos apontam alta de preços.",
+        "tela": "EUA preparam novas tarifas comerciais",
+        "editoria": "mundo",
+        "imagem_prompt": "cargo ships port containers"
+      },
+      {
+        "noticia": 4,
+        "fala": "O Ministério da Educação divulgou as regras oficiais para a distribuição de verbas adicionais do Fundeb em todo o país.",
+        "tela": "MEC divulga regras do Fundeb",
+        "editoria": "Brasil",
+        "imagem_prompt": "modern school building exterior"
+      }
+    ],
+    "titulo": "Lula sanciona ajuste fiscal e novas tarifas nos EUA | Giro 60",
+    "descricao": "Confira as principais notícias do dia, incluindo a sanção do ajuste fiscal no Brasil, a Copa América de 2028 e as novas tarifas comerciais dos EUA.",
+    "pergunta": "Qual notícia de hoje mais chamou sua atenção? 👇",
+    "hashtags": [
+      "noticias",
+      "economia",
+      "brasil",
+      "mundo"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60. Siga o canal para o próximo giro.",
+    "fechamento_tela": "Siga o *Giro 60*"
+  },
+  "duracao_estimada": 56,
+  "alertas": [
+    "detalhe sem fonte: em todo o país"
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-24T19:51:14.770Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 17,
+  "mensagens": [
+    16,
+    17
+  ]
+}
