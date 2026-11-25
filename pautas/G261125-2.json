@@ -1,7 +1,7 @@
 {
   "id": "G261125-2",
   "criada_em": "2026-11-25T10:20:46.267Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -608,6 +608,10 @@
     {
       "ts": "2026-11-25T10:20:46.267Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-11-25T11:02:35.539Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 25,
@@ -615,5 +619,7 @@
     23,
     24,
     25
-  ]
+  ],
+  "aprovada_em": "2026-11-25T11:02:35.539Z",
+  "producao_pedida": "2026-11-25T11:02:35.539Z"
 }
