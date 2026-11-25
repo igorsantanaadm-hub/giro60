@@ -65,8 +65,16 @@ async function publicarInstagram(arquivo, legenda) {
   const { ig } = await contas();
   const ja = await jaNoInstagram(legenda);
   if (ja) { c.log('Instagram: já estava no ar (' + ja.permalink + ')'); return Object.assign(ja, { repetido: true }); }
-  const cont = await api('/' + ig + '/media', { media_type: 'REELS', upload_type: 'resumable', caption: legenda, share_to_feed: 'true' }, 'POST');
-  await enviarArquivo(cont.uri || 'https://rupload.facebook.com/ig-api-upload/' + VERSAO + '/' + cont.id, arquivo, token());
+  let cont = await api('/' + ig + '/media', { media_type: 'REELS', upload_type: 'resumable', caption: legenda, share_to_feed: 'true' }, 'POST');
+  try {
+    await enviarArquivo(cont.uri || 'https://rupload.facebook.com/ig-api-upload/' + VERSAO + '/' + cont.id, arquivo, token());
+  } catch (e) {
+    // Plano B (25/11/2026: conta @giro.60 recém-ligada devolveu "Request processing failed" no upload direto):
+    // o Instagram baixa o vídeo de um link público (o mesmo da Cloudflare que o Buffer usa)
+    c.log('Instagram: upload direto falhou (' + e.message + '); tentando pelo link público');
+    const url = await require('./buffer').linkPublico(arquivo, 'ig-' + Date.now() + '.mp4');
+    cont = await api('/' + ig + '/media', { media_type: 'REELS', video_url: url, caption: legenda, share_to_feed: 'true' }, 'POST');
+  }
   // a Meta processa o vídeo: pode levar 1 a 3 minutos
   for (let i = 1; ; i++) {
     const s = await api('/' + cont.id, { fields: 'status_code,status' });
