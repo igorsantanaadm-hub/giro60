@@ -1,0 +1,619 @@
+{
+  "id": "G261125-2",
+  "criada_em": "2026-11-25T10:20:46.267Z",
+  "status": "aguardando",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-11-25T21:30:00.000Z"
+  },
+  "vence_em": "2026-11-25T22:30:00.000Z",
+  "tema": "Major da PM condenado por morte de Marielle e demitido · Governo cria protocolo policial com diretrizes de raca e genero · Russia se prepara para lancar satelite armado com ogiva nuclear · Colômbia resgata todos os reféns mantidos em supermercado · Especialistas apontam crescimento acelerado de casos de Covid no país",
+  "noticias": [
+    {
+      "manchete": "Condenado pela morte de Marielle, major Ronald é demitido da PM",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/condenado-pela-morte-de-marielle-major-ronald-e-demitido-da-pm",
+      "assunto": "Major da PM condenado por morte de Marielle e demitido",
+      "editoria": "Brasil",
+      "nota": 8,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O governador em exercício do Rio de Janeiro, Ricardo Couto, determinou a demissão do major da PM Ronald Paulo Alves Pereira, condenado pelo STF por envolvimento no assassinato da vereadora Marielle Franco.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "mancheterio.com.br",
+              "cartacapital.com.br",
+              "O Globo",
+              "Agência Brasil"
+            ]
+          },
+          {
+            "texto": "O ato publicado no Diário Oficial nesta terça-feira também determinou a demissão do tenente Maurício Silva da Costa, conhecido como Maurição.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "mancheterio.com.br",
+              "cartacapital.com.br",
+              "O Globo",
+              "Agência Brasil"
+            ]
+          },
+          {
+            "texto": "A demissão ocorreu após a 4ª Câmara Criminal do TJRJ rejeitar recurso da defesa e manter a decisão de que os policiais eram indignos para o oficialato.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "mancheterio.com.br",
+              "O Globo"
+            ]
+          }
+        ],
+        "fato_central": "O governador em exercício do Rio de Janeiro, Ricardo Couto, determinou a demissão do major da PM Ronald Paulo Alves Pereira, condenado pelo STF pelo envolvimento no assassinato da vereadora Marielle Franco.",
+        "ressalvas": "A medida cumpre decisões judiciais e de tribunais relativas a processos anteriores transitados no âmbito estadual e do STF.",
+        "lados": "",
+        "data_do_fato": "24/11/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, amplamente confirmada por múltiplas fontes jornalísticas e sem contradições entre os fatos relatados.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Ricardo Couto expulsa da PM major condenado pelo assassinato de Marielle Franco | Rádio Manchete Rio",
+          "url": "https://mancheterio.com.br/ricardo-couto-expulsa-da-pm-major-condenado-pelo-assassinato-de-marielle-franco",
+          "dominio": "mancheterio.com.br",
+          "data": "Tue, 24 Nov 2026 13:02:44 GMT",
+          "trecho": "O governador em exercício do Rio de Janeiro, desembargador Ricardo Couto, determinou a demissão do major Ronald Paulo Alves Pereira, conhecido como Major Ronald, condenado pelo Supremo Tribunal Federal (STF) por envolvimento no assassinato da vereadora Marielle Franco. A medida foi divulgada nesta terça-feira (24) e estabelece a perda do posto e da patente do oficial da Polícia Militar. [...] O ex-major foi condenado pelo STF no processo relacionado ao assassinato de Marielle Franco e do motorista Anderson Gomes, ocorrido em março de 2018. O crime desencadeou uma investigação sobre a participação de agentes públicos e integrantes de organizações criminosas. Ex-chefe de milícia também é demitido [...] O decreto também determina que Ronald perca as condecorações recebidas ao longo de sua carreira na corporação. A decisão ocorre após a Justiça do Rio rejeitar um recurso apresentado pela def",
+          "completo": "O governador em exercício do Rio de Janeiro, desembargador Ricardo Couto, determinou a demissão do major Ronald Paulo Alves Pereira, conhecido como Major Ronald, condenado pelo Supremo Tribunal Federal (STF) por envolvimento no assassinato da vereadora Marielle Franco. A medida foi divulgada nesta terça-feira (24) e estabelece a perda do posto e da patente do oficial da Polícia Militar. O decreto também determina que Ronald perca as condecorações recebidas ao longo de sua carreira na corporação. A decisão ocorre após a Justiça do Rio rejeitar um recurso apresentado pela defesa do militar contra sua expulsão. No mesmo ato, Couto determinou a demissão do tenente Maurício Silva da Costa, conhecido como Maurição, apontado como ex-chefe da milícia que atuava nas comunidades da Muzema e de Rio das Pedras, na Zona Sudoeste da capital fluminense. Justiça manteve expulsão de major A medida adotada pelo governo estadual ocorre após a 4ª Câmara Criminal do Tribunal de Justiça do Rio de Janeiro (TJRJ) rejeitar o recurso da defesa de Major Ronald, mantendo a decisão que determinou seu desligamento da Polícia Militar. Com o decreto, o governo estadual formaliza a exclusão do oficial dos quadros da corporação. Além de perder a patente, Ronald deixa de ter direito às distinções honoríficas concedidas pela instituição durante sua trajetória profissional. O ex-major foi condenado pelo STF no processo relacionado ao assassinato de Marielle Franco e do motorista Anderson Gomes, ocorrido em março de 2018. O crime desencadeou uma investigação sobre a participação de agentes públicos e integrantes de organizações criminosas. Ex-chefe de milícia também é demitido A decisão de Ricardo Couto também atingiu Maurício Silva da Costa, identificado como uma antiga liderança de grupos paramilitares com atuação em Rio das Pedras e na Muzema, regiões historicamente afetadas pela presença de milícias. A exclusão dos dois oficiais representa um desdobramento, no âmbito da administração estadual, dos processos judiciais envolvendo integrantes das forças de segurança do Rio de Janeiro. Condenação a 56 anos de prisão Major Ronald foi condenado em fevereiro deste ano pela Primeira Turma do STF a 56 anos de prisão pelos crimes de duplo homicídio e tentativa de homicídio contra Fernanda Chaves, ex-assessora de Marielle que sobreviveu ao atentado. No mesmo julgamento, os irmãos Domingos e Chiquinho Brazão foram condenados a 76 anos e três meses de prisão cada, como mandantes do crime. O ex-chefe da Polícia Civil Rivaldo Barbosa e o ex-assessor Robson Calixto Fonseca, conhecido como Peixe, também foram condenados. Segundo a Procuradoria-Geral da República (PGR), o assassinato foi motivado pela atuação política de Marielle, que contrariava interesses relacionados à regularização de áreas dominadas por milícias no Rio de Janeiro."
+        },
+        {
+          "n": 2,
+          "titulo": "Major Ronald, condenado pela morte de Marielle, é demitido da PM",
+          "url": "https://www.cartacapital.com.br/sociedade/major-ronald-condenado-pela-morte-de-marielle-e-demitido-da-pm",
+          "dominio": "cartacapital.com.br",
+          "data": "Wed, 25 Nov 2026 01:58:47 GMT",
+          "trecho": "O governador em exercício do Rio de Janeiro, desembargador Ricardo Couto, determinou nesta terça-feira 24 a demissão do major da Polícia Militar (PM) Ronald Paulo Alves Pereira, condenado pelo Supremo Tribunal Federal por envolvimento no assassinato da vereadora Marielle Franco, morta no dia 14 de março de 2018. [...] A condenação do major Ronald pelo STF ocorreu no dia 25 de fevereiro de 2026, quando a Primeira Turma concluiu o julgamento do caso. Ele foi condenado a 56 anos de prisão, por participação nos assassinatos da vereadora Marielle Franco e do motorista Anderson Gomes e na tentativa de homicídio contra a assessora da parlamentar, Fernanda Chaves, que também estava no carro e escapou dos tiros. [...] Em junho deste ano, o Supremo rejeitou recursos das defesas e manteve a condenação do major e de mais quatro acusados de participação no crime: Domingos Brazão, ex-conselheiro do Tr",
+          "completo": "Sociedade Major Ronald, condenado pela morte de Marielle, é demitido da PM Decisão foi do governador em exercício do Rio de Janeiro, desembargador Ricardo Couto 24.11.2026 22h58 CartaCapitalMajor Ronald, condenado pela morte de Marielle, é demitido da PM Major Ronald, condenado pela morte de Marielle, é demitido da PM ApoieSiga-nos no Seguir no Google News O governador em exercício do Rio de Janeiro, desembargador Ricardo Couto, determinou nesta terça-feira 24 a demissão do major da Polícia Militar (PM) Ronald Paulo Alves Pereira , condenado pelo Supremo Tribunal Federal por envolvimento no assassinato da vereadora Marielle Franco, morta no dia 14 de março de 2018. A condenação do major Ronald pelo STF ocorreu no dia 25 de fevereiro de 2026, quando a Primeira Turma concluiu o julgamento do caso. Ele foi condenado a 56 anos de prisão, por participação nos assassinatos da vereadora Marielle Franco e do motorista Anderson Gomes e na tentativa de homicídio contra a assessora da parlamentar, Fernanda Chaves, que também estava no carro e escapou dos tiros. O veículo, um Cobalt, usado para o crime foi dirigido pelo ex-PM Élcio de Queiroz, enquanto o sargento da PM Ronnie Lessa efetuou os disparos. Segundo as investigações, o major Ronald monitorou a rotina de Marielle e repassou informações aos executores. Em junho deste ano, o Supremo rejeitou recursos das defesas e manteve a condenação do major e de mais quatro acusados de participação no crime: Domingos Brazão, ex-conselheiro do Tribunal de Contas do Rio de Janeiro; Chiquinho Brazão, ex-deputado federal; Rivaldo Barbosa, ex-chefe da Polícia Civil do Rio de Janeiro; e Robson Calixto, ex-policial militar. No mesmo ato, o desembargador Ricardo Couto determinou a demissão do tenente reformado da Polícia Militar Maurício Silva da Costa, conhecido como Maurição, apontado como integrante da milícia que atuava nas comunidades da Muzema e Rio das Pedras, na zona sudoeste da capital fluminense, da qual Ronnie Lessa também fazia parte. Em nota, a Secretaria de Estado de Polícia Militar afirmou que “adotará todos os trâmites administrativos necessários ao cumprimento da decisão, em conformidade com a legislação vigente”. \\ Com informações da Agência Brasil Apoie o jornalismo que chama as coisas pelo nome Muita gente esqueceu o que escreveu, disse ou defendeu. Nós não. O compromisso de CartaCapital com os princípios do bom jornalismo permanece o mesmo. O combate à desigualdade nos importa. A denúncia das injustiças importa. Importa uma democracia digna do nome. Importa o apego à verdade factual e a honestidade. Estamos aqui, há mais de 30 anos, porque nos importamos. Como nossos fiéis leitores, CartaCapital segue atenta. Se o bom jornalismo também importa para você, nos ajude a seguir lutando. Assine a edição semanal de CartaCapital ou contribua com o quanto puder. Leia também Justiça Justiça aumenta penas de Ronnie Lessa e Élcio de Queiroz, assassinos de Marielle Por Wendal Carmo Justiça STF mantém condenações dos 5 acusados pela morte de Marielle Por Agência Brasil CartaExpressa Moraes autoriza entrevista do atirador de Marielle à TV Record Por Maiara Marinho"
+        },
+        {
+          "n": 3,
+          "titulo": "Condenado há 9 meses no caso Marielle, Major Ronald é demitido da PM pelo governador do Rio",
+          "url": "https://oglobo.globo.com/rio/noticia/2026/11/24/condenado-ha-9-meses-no-caso-marielle-major-ronald-e-demitido-da-pm-pelo-governador-do-rio.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Tue, 24 Nov 2026 15:00:00 GMT",
+          "trecho": "Nove meses após o Supremo Tribunal Federal (STF) condenar o major reformado da PM Ronald Paulo Alves Pereira pela morte da vereadora Marielle Franco (PSOL), o agente foi demitido dos quadros da corporação. O ato foi assinado pelo governador interino Ricardo Couto, que determinou ainda as perdas de patente e condecorações. A medida foi publicada em Diário Oficial nesta terça-feira, em ato que também demitiu o tenente Maurício Silva da Costa, o Maurição. Ambos foram condenados por envolvimento [...] Preso desde a Intocáveis, Major Ronald foi condenado dois anos depois por organização criminosa. Sua pena foi de 17 anos e seis meses de prisão, pelo júri entender que o militar comandava a milícia de Rio das Pedras. Já em 2022, uma nova pena foi aplicada ao policial: 76 anos e oito meses pelo sequestro e morte de quatro jovens em São João de Meriti, em 2003. [...] Em fevereiro deste ano, Major",
+          "completo": "Condenado há 9 meses no caso Marielle, Major Ronald é demitido da PM pelo governador do Rio Ato assinado por Ricardo Couto também exclui dos quadros da corporação Maurício Silva da Costa, o Maurição; ambos foram condenados por envolvimento com a milícia de Rio das Pedras O major Ronald Alves Pereira: o oficial da PM teria monitorado Marielle Franco Nove meses após o Supremo Tribunal Federal (STF) condenar o major reformado da PM Ronald Paulo Alves Pereira pela morte da vereadora Marielle Franco (PSOL), o agente foi demitido dos quadros da corporação. O ato foi assinado pelo governador interino Ricardo Couto, que determinou ainda as perdas de patente e condecorações. A medida foi publicada em Diário Oficial nesta terça-feira, em ato que também demitiu o tenente Maurício Silva da Costa, o Maurição. Ambos foram condenados por envolvimento com a milícia de Rio das Pedras. - Ex-padrasto de jovem carbonizado em São Gonçalo é preso por suspeita de participação no crime - Doca, Gardenal e outros dois réus seguem foragidos às vésperas de julgamento pela morte de médicos na Barra Os dois agentes reformados foram alvos da Operação Intocáveis em 2019, ação do Ministério Público do Rio — por meio do Grupo de Atuação Especial no Combate ao Crime Organizado (Gaeco) —, além da Delegacia de Repressão às Ações Criminosas Organizadas (Draco) e a Coordenadoria de Recursos Especiais (Core) da Polícia Civil. Na ocasião, a ação que colocou lupa sobre a milícia se deu a partir da investigação dos assassinatos de Marielle e do seu motorista, Anderson Gomes, crime ocorrido em março de 2018. Em seu ato, ao decretar a demissão \"ex officio\" — por decisão do governo, sem pedido do militar —, Ricardo Couto se refere a um processo em que Maurição e Major Ronald foram considerados \"indignos para o oficialato\", após decisão da 4ª Câmara Criminal do Tribunal de Justiça do Rio, em abril do ano passado. Maurício Silva da Costa, vulgo Maurição, também perdeu cargo, patente e condecorações da PM — Foto: Márcia Foletto / Agência O Globo / 22-01-2019 - Cortes na Prefeitura do Rio: diferença entre receitas e despesas empenhadas passa de R$ 1 bilhão As defesas recorreram, mas a pena pôde ser aplicada após os recursos acabarem negados no último mês de agosto. Ao decidir pela negativa, a desembargadora Gizelda Leitão Teixeira, relatora do caso, reforçou a \"incompatibilidade com as honrosas atribuições inerentes ao posto\" para determinar perda de posto, patente e condecorações dos dois agentes, mencionando não haver dúvidas sobre as \"práticas delituosas perpetradas pelos Justificantes, incompatíveis com o decoro e a honra policial militar\", após ambos passarem pelo Conselho de Justificação — como é chamado o procedimento na PM para decidir pela exclusão ou não de oficiais. Então, ainda em agosto, foi aberto um processo administrativo para tratar das demissões, concluído nesta terça-feira com a publicação em Diário Oficial. Em nota, a Polícia Militar informa que \"adotará todos os trâmites administrativos necessários ao cumprimento da decisão, em conformidade com a legislação vigente\". - Polícia Civil investiga origem e autoria de disparo que atingiu mulher dentro de casa no Parque Guinle Histórico de condenações Preso desde a Intocáveis, Major Ronald foi condenado dois anos depois por organização criminosa. Sua pena foi de 17 anos e seis meses de prisão, pelo júri entender que o militar comandava a milícia de Rio das Pedras. Já em 2022, uma nova pena foi aplicada ao policial: 76 anos e oito meses pelo sequestro e morte de quatro jovens em São João de Meriti, em 2003. Em fevereiro deste ano, Major Ronald voltou a ser condenado. A Primeira Turma do STF o condenou a 56 anos de prisão, por dois homicídios qualificados — os de Marielle e Anderson — e um homicídio tentado, da assessora Fernanda Chaves, sobrevivente do atentado no Estácio. Sua função foi a de monitorar os passos da parlamentar. Como consequência da condenação, a Corte decretou ainda a perda do seu cargo público. - Niterói tem posição de destaque em novo mapa de ciência e inovação O GLOBO consultou o Portal da Transparência, mas não encontrou remunerações em nome de Ronald neste ano. Já Maurição foi condenado a 30 anos de prisão por homicídio e organização criminosa. Apontado como chefe da milícia em Rio das Pedras, ele foi julgado em 2021. Consulta ao Portal da Transparência mostra que o policial reformado — que consta na lista de servidores inativos — recebeu salário de R$ 12.131,80 até outubro, pelo cargo de 1º tenente da Polícia Militar. Mais recente Próxima Vereador promete revelar lista de secretários de São Gonçalo acusados de agressão contra mulheres Notícias do Rio Recomendadas para você Foto da Recomendação Onda de calor aquece piscina do Maracanã a 32°C e suspende etapa de campeonatos de natação Foto da Recomendação Réveillon em Balneário Camboriú terá show de Shakira na praia com venda de ingressos, camarotes e telões para área gratuita Foto da Recomendação Por quanto tempo Bolsonar"
+        },
+        {
+          "n": 4,
+          "titulo": "Condenado pela morte de Marielle, major Ronald é demitido da PM | Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/condenado-pela-morte-de-marielle-major-ronald-e-demitido-da-pm",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Wed, 25 Nov 2026 00:54:00 GMT",
+          "trecho": "O governador em exercício do Rio de Janeiro, desembargador Ricardo Couto, determinou a demissão do major da Polícia Militar (PM) Ronald Paulo Alves Pereira, condenado pelo Supremo Tribunal Federal (STF) por envolvimento no assassinato da vereadora Marielle Franco. O ato do governador em exercício foi publicado no Diário Oficial do Estado, na edição desta terça-feira (24). [...] Em nota, a Secretaria de Estado de Polícia Militar informa que, por meio de decreto do governador em exercício, datado de 19 de novembro de 2026, foi determinada a demissão ex officio do major Ronald Paulo Alves Pereira e do primeiro-tenente Maurício Silva da Costa, com a perda dos respectivos postos, patentes e condecorações, em cumprimento à decisão da Quarta Câmara Criminal do Tribunal de Justiça do Estado do Rio de Janeiro. [...] A condenação do major Ronald pelo STF ocorreu no dia 25 de fevereiro de 2026, qua",
+          "completo": ""
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Ministério cria protocolo policial com foco em raça e gênero",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/ministerio-cria-protocolo-policial-com-foco-em-raca-e-genero",
+      "assunto": "Governo cria protocolo policial com diretrizes de raca e genero",
+      "editoria": "Brasil",
+      "nota": 8,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Ministério da Justiça e Segurança Pública divulgou um caderno temático com diretrizes para incorporar as perspectivas racial e de gênero às investigações policiais em todo o Brasil.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "R7",
+              "cenariomt.com.br"
+            ]
+          },
+          {
+            "texto": "A iniciativa é uma resposta às obrigações que a Corte Interamericana de Direitos Humanos impôs ao Estado brasileiro em 2025 no caso 'Dos Santos Nascimento e Ferreira Gomes versus Brasil'.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "R7"
+            ]
+          }
+        ],
+        "fato_central": "O Ministério da Justiça e Segurança Pública divulgou uma publicação com diretrizes para incorporar as perspectivas racial e de gênero às investigações policiais no Brasil.",
+        "ressalvas": "O documento atua como orientador e depende de sua incorporação prática na formação policial e nas rotinas das delegacias.",
+        "lados": "",
+        "data_do_fato": "24/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por fontes confiáveis e é recente.",
+        "ajustes": [
+          "rebaixei \"A iniciativa é uma resposta às obrigações que a Co…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Ministério cria protocolo policial com foco em raça e gênero | Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/ministerio-cria-protocolo-policial-com-foco-em-raca-e-genero",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Wed, 25 Nov 2026 00:31:00 GMT",
+          "trecho": "De acordo com o ministério, o protocolo oferece diretrizes técnicas e orientações práticas para qualificar investigações criminais em todo o país, incorporando as perspectivas racial e de gênero ao trabalho policial. A pasta também garante que o objetivo com o protocolo é orientar melhorias nos registros de ocorrências, prevenir vieses e promover uma escuta humanizada das vítimas de discriminação de gênero e raça, evitando a revitimização. [...] O Ministério da Justiça e Segurança Pública divulgou nesta terça-feira (24) uma publicação com diretrizes para incorporar as perspectivas racial e de gênero às investigações policiais. [...] Protocolo Da condenação do Estado brasileiro pela Corte IDH, nasceu o Caderno Temático de Referência Protocolo Nacional de Investigação Criminal com Perspectiva Racial e de Gênero, que o Ministério da Justiça e Segurança Pública lançou esta manhã.",
+          "completo": "Direitos Humanos Ministério cria protocolo policial com foco em raça e gênero Brasília (DF), 24/11/2026 - Gisele Ana Ferreira Gomes durante a cerimônia de lançamento do Caderno Temático de Referência – Protocolo Nacional de Investigação Criminal com Perspectiva Racial e de Gênero. Foto: Israel Rodrigues/Senasp/MJSP O Ministério da Justiça e Segurança Pública divulgou nesta terça-feira (24) uma publicação com diretrizes para incorporar as perspectivas racial e de gênero às investigações policiais. O Caderno Temático de Referência Protocolo Nacional de Investigação Criminal com Perspectiva Racial e de Gênero orienta os órgãos de segurança pública de todo o Brasil e seus agentes a considerarem esses aspectos para evitar que preconceitos e estereótipos prejudiquem o atendimento à população, o registro de ocorrências ou a produção de provas. O documento trata a apuração criminal como um fluxo contínuo — do registro inicial da ocorrência e dos exames periciais ao envio do caso ao Ministério Público. Para isso, exige atuação coordenada de polícias, guardas municipais e peritos a fim de combater vieses, qualificar registros com dados de autodeclaração e garantir uma escuta humanizada que evite a revitimização, com apoio de capacitação e supervisão permanentes. \"O Caderno constitui, assim, instrumento orientador para a qualificação das decisões e das práticas investigativas em todo o Sistema Único de Segurança Pública (SUSP)\", apontam os autores do texto. Segundo eles, tirar as orientações do papel pressupõe que o protocolo seja incorporado à formação dos policiais, às rotinas das delegacias e aos mecanismos de acompanhamento contínuo dos órgãos de segurança. A iniciativa é uma resposta às obrigações que a Corte Interamericana de Direitos Humanos (Corte IDH) impôs ao Estado brasileiro em 2025, quando condenou o país no caso que ficou internacionalmente conhecido como \"Dos Santos Nascimento e Ferreira Gomes versus Brasil\" e que envolveu duas mulheres negras barradas em uma seleção de emprego. Discriminação Em 26 de março de 1998, Neusa dos Santos Nascimento, então com 27 anos, e Gisele Ana Ferreira Gomes, 22, foram ao escritório de uma operadora de assistência médica, na cidade de São Paulo, para se candidatar a uma vaga de pesquisadora que a empresa havia anunciado em um jornal de grande circulação. Elas tinham experiência e cumpriam as exigências explicitadas no anúncio - que informava que a seleção ocorreria entre os dias 23 e 27 de março. Ao chegarem à sede da empresa, as duas foram recebidas por um funcionário encarregado de entrevistar as candidatas e foram informadas de que todas as vagas já tinham sido preenchidas, embora outras mulheres estivessem visivelmente à espera de serem atendidas. Neusa e Gisele retornaram para suas casas sem sequer conseguir deixar uma cópia de seus currículos ou preencher as fichas de inscrição. Poucas horas depois, o acaso as colocou em contato com uma amiga em comum, que não só fora admitida a participar do mesmo processo seletivo depois que as duas já tinham sido recusadas, como fora contratada e ainda recebeu do mesmo recrutador um pedido: que ela avisasse outras colegas com experiência que a empresa tinha vagas e seguia aceitando currículos. As três ficaram atônitas e não tiveram dúvidas de que o episódio foi motivado por racismo: Neusa e Gisele são negras; a amiga contratada, branca. Condenação Gisele retornou à empresa no dia seguinte. Recebida por outro funcionário, pôde preencher uma ficha, mas nunca recebeu resposta. Passados dez dias, ela e Neusa foram à 14ª Delegacia de Polícia de São Paulo prestar queixas contra o recrutador da empresa. A denúncia foi acolhida pela Promotoria, que acusou o homem de negar ou dificultar acesso à vaga de trabalho em empresa privada por discriminação ou preconceito. Quase um ano depois, o recrutador foi absolvido pela 24ª Vara Criminal do Fórum Central da Capital de São Paulo, que considerou não haver provas suficientes. Neusa e Gisele recorreram da decisão. Em 2004, a Quinta Câmara Penal Extraordinária do Tribunal de Justiça do Estado de São Paulo julgou procedente o recurso e condenou o recrutador a dois anos de reclusão, mas admitiu a prescrição da pena devido ao tempo transcorrido. O MP voltou a recorrer da decisão. Após idas e vindas judiciais, em 2005, a Justiça manteve a condenação do acusado, sentenciando-o a cumprir a pena em regime semiaberto - decisão que só começou a ser executada em setembro de 2006. Pouco tempo depois, porém, o recrutador conseguiu progredir para o regime aberto, alegando, entre outras coisas, que sua conduta havia sido determinada por seus chefes diretos. Em 2020, a Justiça foi informada de que o recrutador havia falecido. Antes do desfecho nos tribunais brasileiros, o caso de Neusa e Gisele já tinha se transformado em uma das mais emblemáticas ações judiciais por reparação e justiça contra a discriminação racial e de gênero do país. Ainda em 2003, o Instituto da Mulher Negra - Geledés já tinha denunciado o "
+        },
+        {
+          "n": 2,
+          "titulo": "Ministério da Justiça cria protocolo policial com foco em raça e gênero – R7 Notícias",
+          "url": "https://noticias.r7.com/brasilia/ministerio-cria-protocolo-policial-com-foco-em-raca-e-genero-24112026",
+          "dominio": "noticias.r7.com",
+          "data": "Tue, 24 Nov 2026 22:25:24 GMT",
+          "trecho": "De acordo com o ministério, o protocolo oferece diretrizes técnicas e orientações práticas para qualificar investigações criminais em todo o país, incorporando as perspectivas racial e de gênero ao trabalho policial. A pasta também garante que o objetivo com o protocolo é orientar melhorias nos registros de ocorrências, prevenir vieses e promover uma escuta humanizada das vítimas de discriminação de gênero e raça, evitando a revitimização. [...] Ministério da Justiça cria protocolo policial com foco em raça e gênero Documento orienta a atuação coordenada, promovendo uma escuta humanizada e prevenindo a revitimização Brasília Da Agência Brasil LEIA AQUI O RESUMO DA NOTÍCIA Produzido pela Ri7a - a Inteligência Artificial do R7 MULHER O Ministério da Justiça e Segurança Pública divulgou nesta terça-feira (24) uma publicação com diretrizes para incorporar as perspectivas racial e de gênero à",
+          "completo": "Ministério da Justiça cria protocolo policial com foco em raça e gênero Documento orienta a atuação coordenada, promovendo uma escuta humanizada e prevenindo a revitimização Brasília Da Agência Brasil LEIA AQUI O RESUMO DA NOTÍCIA Produzido pela Ri7a - a Inteligência Artificial do R7 MULHER O Ministério da Justiça e Segurança Pública divulgou nesta terça-feira (24) uma publicação com diretrizes para incorporar as perspectivas racial e de gênero às investigações policiais. O Caderno Temático de Referência Protocolo Nacional de Investigação Criminal com Perspectiva Racial e de Gênero orienta os órgãos de segurança pública de todo o Brasil e seus agentes a considerarem esses aspectos para evitar que preconceitos e estereótipos prejudiquem o atendimento à população, o registro de ocorrências ou a produção de provas. O documento trata a apuração criminal como um fluxo contínuo — do registro inicial da ocorrência e dos exames periciais ao envio do caso ao Ministério Público. Para isso, exige atuação coordenada de polícias, guardas municipais e peritos a fim de combater vieses, qualificar registros com dados de autodeclaração e garantir uma escuta humanizada que evite a revitimização, com apoio de capacitação e supervisão permanente. “O Caderno constitui, assim, instrumento orientador para a qualificação das decisões e das práticas investigativas em todo o Sistema Único de Segurança Pública (SUSP)”, apontam os autores do texto. Segundo eles, tirar as orientações do papel pressupõe que o protocolo seja incorporado à formação dos policiais, às rotinas das delegacias e aos mecanismos de acompanhamento contínuo dos órgãos de segurança. A iniciativa é uma resposta às obrigações que a Corte Interamericana de Direitos Humanos (Corte IDH) impôs ao Estado brasileiro em 2025, quando condenou o país no caso que ficou internacionalmente conhecido como “Dos Santos Nascimento e Ferreira Gomes versus Brasil”, que envolveu duas mulheres negras barradas em uma seleção de emprego. Discriminação Em 26 de março de 1998, Neusa dos Santos Nascimento, então com 27 anos, e Gisele Ana Ferreira Gomes, 22, foram ao escritório de uma operadora de assistência médica, na cidade de São Paulo, para se candidatar a uma vaga de pesquisadora que a empresa havia anunciado em um jornal de grande circulação. Elas tinham experiência e cumpriam as exigências explicitadas no anúncio — que informava que a seleção ocorreria entre os dias 23 e 27 de março. Ao chegarem à sede da empresa, as duas foram recebidas por um funcionário encarregado de entrevistar as candidatas e foram informadas de que todas as vagas já tinham sido preenchidas, embora outras mulheres estivessem visivelmente à espera de serem atendidas. Neusa e Gisele retornaram para suas casas sem sequer conseguir deixar uma cópia de seus currículos ou preencher as fichas de inscrição. Poucas horas depois, o acaso as colocou em contato com uma amiga em comum, que não só fora admitida a participar do mesmo processo seletivo depois que as duas já tinham sido recusadas, como fora contratada e ainda recebeu do mesmo recrutador um pedido: que ela avisasse outras colegas com experiência de que a empresa tinha vagas e seguia aceitando currículos. As três ficaram atônitas e não tiveram dúvidas de que o episódio foi motivado por racismo: Neusa e Gisele são negras; a amiga contratada, branca. Condenação Gisele retornou à empresa no dia seguinte. Recebida por outro funcionário, pôde preencher uma ficha, mas nunca recebeu resposta. Passados dez dias, ela e Neusa foram à 14ª Delegacia de Polícia de São Paulo prestar queixas contra o recrutador da empresa. A denúncia foi acolhida pela Promotoria, que acusou o homem de negar ou dificultar acesso à vaga de trabalho em empresa privada por discriminação ou preconceito. Quase um ano depois, o recrutador foi absolvido pela 24ª Vara Criminal do Fórum Central da Capital de São Paulo, que considerou não haver provas suficientes. Neusa e Gisele recorreram da decisão. Em 2004, a Quinta Câmara Penal Extraordinária do Tribunal de Justiça do Estado de São Paulo julgou procedente o recurso e condenou o recrutador a dois anos de reclusão, mas admitiu a prescrição da pena devido ao tempo transcorrido. O MP voltou a recorrer da decisão. Após idas e vindas judiciais, em 2005, a Justiça manteve a condenação do acusado, sentenciando-o a cumprir a pena em regime semiaberto — decisão que só começou a ser executada em setembro de 2006. Pouco tempo depois, porém, o recrutador conseguiu progredir para o regime aberto, alegando, entre outras coisas, que sua conduta havia sido determinada por seus chefes diretos. Em 2020, a Justiça foi informada de que o recrutador havia falecido. Antes do desfecho nos tribunais brasileiros, o caso de Neusa e Gisele já tinha se transformado em uma das mais emblemáticas ações judiciais por reparação e justiça contra a discriminação racial e de gênero do país. Ainda em 2003, o Instituto da Mulher Negra - Geledés já tinha denunciado o Estado brasileiro à Comi"
+        },
+        {
+          "n": 3,
+          "titulo": "Protocolo nacional orienta investigações policiais com foco em raça e gênero",
+          "url": "https://cenariomt.com.br/mundo/protocolo-nacional-orienta-investigacoes-policiais-com-foco-em-raca-e-genero",
+          "dominio": "cenariomt.com.br",
+          "data": "Tue, 24 Nov 2026 21:00:00 GMT",
+          "trecho": "O documento estabelece diretrizes para evitar que preconceitos e estereótipos interfiram no atendimento às vítimas, no registro de ocorrências e na coleta de",
+          "completo": ""
+        },
+        {
+          "n": 4,
+          "titulo": "Ministério das Mulheres vai criar política de proteção contra violência política de gênero e raça - Folha",
+          "url": "https://www1.folha.uol.com.br/poder/2026/11/ministerio-das-mulheres-vai-criar-politica-de-protecao-contra-violencia-politica-de-genero-e-raca.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Sun, 22 Nov 2026 10:00:00 GMT",
+          "trecho": "Ministério das Mulheres vai criar política de proteção contra violência política de gênero e raça. Proposta vai intregrar Plano Nacional de Políticas para",
+          "completo": ""
+        },
+        {
+          "n": 5,
+          "titulo": "Políticas de gênero e raça precisam estar na execução orçamentária, mostra debate",
+          "url": "https://momentomt.com.br/politicas-de-genero-e-raca-precisam-estar-na-execucao-orcamentaria-mostra-debate",
+          "dominio": "momentomt.com.br",
+          "data": "Tue, 24 Nov 2026 20:00:00 GMT",
+          "trecho": "Apesar da inclusão das agendas de gênero e raça no planejamento dos orçamentos públicos, ainda é preciso garantir os recursos para que essas políticas sejam",
+          "completo": ""
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Rússia está se preparando para lançar satélite com ogiva nuclear",
+      "veiculo": "R7",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaGdxQVJLRjg4RGt5cGZkWUZGTHl0US14NHZwOVNrM2FBOElRbjJMQXItT0tjcndKZXE1ZTlPdldNUUdhaHpJaWZNMHlwNzBUYTRIOHpqX2pxYUJkUy1aUHJCUng2cm9Bajh5ODM1aTdTd05oMGV6MmZ6NjQzVTR4ZWc0OHBJMnhHOFh1ck9hdkZfVnBjcE1tN094SmhtOWFNcjNzYmpFZHhtOVZTLXV6NzQxNzBMTUhzRE1VXzZHVHhsWUhMcEFWUXFKbWlPNlJkV1E?oc=5",
+      "assunto": "Russia se prepara para lancar satelite armado com ogiva nuclear",
+      "editoria": "mundo",
+      "nota": 8,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Rússia estaria se preparando para lançar um satélite chamado Sputnik-S projetado para transportar uma ogiva nuclear ao espaço ainda neste ano, segundo investigações da imprensa alemã e agências de inteligência do Ocidente.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "dw.com",
+              "CNN Brasil"
+            ]
+          },
+          {
+            "texto": "O secretário-geral da Otan, Mark Rutte, afirmou que o bloco se defenderá contra quaisquer ameaças no espaço após os relatos.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil"
+            ]
+          },
+          {
+            "texto": "A embaixada russa em Berlim declarou não ter conhecimento dos fatos e rejeitou as alegações, classificando-as como propaganda contra a Rússia.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "dw.com",
+              "CNN Brasil"
+            ]
+          }
+        ],
+        "fato_central": "Segundo investigações da imprensa alemã e serviços de inteligência ocidentais, a Rússia estaria se preparando para lançar nos próximos meses um satélite equipado com uma ogiva nuclear.",
+        "ressalvas": "A imprensa relata que não existem provas públicas definitivas de que o satélite esteja prestes a ser lançado, e autoridades como o ministro da Defesa da Alemanha afirmaram que é cedo demais para especular sobre o armamento e seus efeitos.",
+        "lados": "Agências de inteligência do Ocidente e relatórios citados pela imprensa apontam que a Rússia prepara o lançamento de um satélite com arma nuclear; por sua vez, a embaixada russa em Berlim classificou as acusações como propaganda infundada.",
+        "data_do_fato": "23/11/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, sustentada por múltiplas fontes confiáveis de imprensa e declarações oficiais de autoridades da Otan, mantendo estrita fidelidade aos fatos relatados sem extrapolações.",
+        "ajustes": [
+          "rebaixei \"O secretário-geral da Otan, Mark Rutte, afirmou qu…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Rússia está prestes a posicionar bomba atômica no espaço, diz imprensa | G1",
+          "url": "https://g1.globo.com/mundo/noticia/2026/11/24/russia-esta-prestes-a-posicionar-bomba-atomica-no-espaco-diz-imprensa-alema.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Tue, 24 Nov 2026 07:00:00 GMT",
+          "trecho": "Satélite da Rússia e da China em órbita, em imagem de 2025. — Foto: Reuters via DW A Rússia está planejando posicionar no espaço ainda neste ano uma bomba atômica, revelou uma investigação conjunta do jornal alemão \"Süddeutsche Zeitung\", e das emissoras alemães NDR e WDR. A ogiva nuclear seria colocada em órbita dentro de um satélite, ainda de acordo com os jornais, que se basearam em informações de agências de inteligência da Alemanha e de outros países do Ocidente. [...] Segundo a reportagem conjunta, publicada na segunda-feira (23), militares e agências de inteligência do Ocidente acreditam que Moscou possa estar se preparando para lançar o satélite Sputnik-S, projetado para transportar uma arma nuclear ao espaço. [...] Sputnik-S Imagem do Ministério da Defesa da Rússia mostra lançamento de míssil intercontinental balístico Sarmat em exercício na base de Plesetsk, em 2022 — Foto: Mini",
+          "completo": "Satélite da Rússia e da China em órbita, em imagem de 2025. — Foto: Reuters via DW A Rússia está planejando posicionar no espaço ainda neste ano uma bomba atômica , revelou uma investigação conjunta do jornal alemão \"Süddeutsche Zeitung\", e das emissoras alemães NDR e WDR. A ogiva nuclear seria colocada em órbita dentro de um satélite, ainda de acordo com os jornais, que se basearam em informações de agências de inteligência da Alemanha e de outros países do Ocidente. Segundo a reportagem conjunta, publicada na segunda-feira (23), militares e agências de inteligência do Ocidente acreditam que Moscou possa estar se preparando para lançar o satélite Sputnik-S, projetado para transportar uma arma nuclear ao espaço . A informação foi repassada em um alerta emitido por serviços secretos no início de novembro, que afirmava que o lançamento poderia ocorrer nos próximos 60 dias , de acordo com a emissora ARD. E foi compartilhada recentemente entre países da Organização do Tratado do Atlântico Norte (Otan), ainda de acordo com a reportagem. Segundo os joransi, especialistas da Bundeswehr, as Forças Armadas alemãs, também informaram membros do governo alemão, incluindo o ministro da Defesa, Boris Pistorius, sobre os riscos representados pelo projeto russo. O Ministério da Defesa da Alemanha evitou comentar diretamente as informações, limitando-se a afirmar que acompanha continuamente os desenvolvimentos globais no espaço e as atividades de outros países. Já a embaixada russa em Berlim declarou não ter conhecimento dos fatos relatados e rejeitou as alegações, classificado-as como \"propaganda\" contra a Rússia. Agora no g1 Agora no g1 Sputnik-S Imagem do Ministério da Defesa da Rússia mostra lançamento de míssil intercontinental balístico Sarmat em exercício na base de Plesetsk, em 2022 — Foto: Ministério da Defesa da Rússia/AP Photo Segundo os veículos alemães, o Sputnik-S está armazenado há anos na região de Moscou e pronto para ser lançado . Em outubro, a Agência de Inteligência de Defesa dos Estados Unidos (DIA) já havia alertado que a Rússia desenvolvia um satélite destinado ao transporte de uma arma nuclear . Caso o projeto se concretize, a Rússia estaria rompendo o Tratado do Espaço Exterior, assinado em 1967 e que proíbe a colocação em órbita de objetos que transportem armas nucleares ou outras armas de destruição em massa. 👉 Em dezembro de 2024, a Assembleia Geral da ONU votou pela manutenção do tratado, mas a Rússia posicionou-se contra a resolução. Para analistas de segurança, a possível colocação de uma arma nuclear em órbita representaria um novo patamar da competição militar entre grandes potências . Embora não existam provas públicas de que o Sputnik-S esteja prestes a ser lançado, a hipótese é considerada suficientemente séria para mobilizar governos, militares e serviços de inteligência de diversos países ocidentais. Impacto Governo dos EUA admite que já tem armas no espaço Governo dos EUA admite que já tem armas no espaço Segundo a inteligência militar dos EUA, dificilmente haveria contramedidas eficazes uma vez que um satélite com armamento nuclear estivesse em órbita. O principal temor dos serviços de inteligência é que uma arma nuclear detonada em órbita provoque uma reação em cadeia capaz de inutilizar grande parte dos satélites que operam em baixa altitude terrestre. Além da falha de satélites civis e militares, a detonação de uma bomba nuclear no espaço provavelmente criaria uma nuvem de detritos que também colocaria em risco satélites não diretamente afetados pela explosão. Outro desafio seria o pulso eletromagnético muito forte de uma explosão nuclear no espaço, que provavelmente também poderia levar a uma falha generalizada dos sistemas técnicos na Terra . Nesse cenário, sistemas fundamentais para a vida moderna seriam afetados. Serviços de navegação por GPS, comunicações via satélite, internet, previsões meteorológicas, monitoramento climático e diversas operações financeiras poderiam sofrer interrupções prolongadas. Especialistas consultados pelos veículos alemães afirmam que, em poucos meses, praticamente todos os satélites localizados na região afetada poderiam deixar de funcionar . O chefe do Comando Espacial dos EUA, Stephen Whiting, afirmou recentemente que \"provavelmente cerca de um terço de todos os satélites em órbita baixa da Terra falhariam imediatamente, nas primeiras horas ou dias. E então, ao longo dos meses seguintes, os satélites restantes falhariam gradualmente.\" As consequências também seriam significativas para a área militar. Países da Otan dependem fortemente de satélites para comunicações, reconhecimento, vigilância e coordenação de operações . Um apagão espacial reduziria capacidades consideradas essenciais para as forças ocidentais. Em contrapartida, a marinha russa conseguiria navegar na região do Mar Báltico, por exemplo, mesmo sem o suporte de satélites. Isso porque, utilizando embarcações disfarçadas de navios de pesquisa, Moscou mapeou o Mar Báltico com precisão "
+        },
+        {
+          "n": 2,
+          "titulo": "Rússia estaria prestes a posicionar bomba atômica no espaço",
+          "url": "https://amp.dw.com/pt-br/r%C3%BAssia-pretende-posicionar-bomba-at%C3%B4mica-no-espa%C3%A7o-neste-ano-diz-imprensa-alem%C3%A3/a-80018509",
+          "dominio": "amp.dw.com",
+          "data": "Mon, 23 Nov 2026 12:16:49 GMT",
+          "trecho": "A Rússia estaria planejando posicionar no espaço ainda neste ano uma bomba atômica, revelou nesta segunda-feira (23/11) uma investigação conjunta do jornal alemão Süddeutsche Zeitung, e das emissoras alemães NDR e WDR. A ogiva nuclear seria colocada em órbita dentro de um satélite. [...] Segundo a reportagem, militares e agências de inteligência do Ocidente acreditam que Moscou possa estar se preparando para lançar o satélite Sputnik-S, projetado para transportar uma arma nuclear ao espaço. A informação teria sido repassada num alerta emitido por serviços secretos no início de novembro, que afirmava que o lançamento poderia ocorrer nos próximos 60 dias, de acordo com a emissora ARD. [...] Segundo os veículos alemães, o Sputnik-S estaria armazenado há anos na região de Moscou e pronto para ser lançado. Em outubro, a Agência de Inteligência de Defesa dos Estados Unidos (DIA) já havia alert",
+          "completo": "Rússia estaria prestes a posicionar bomba atômica no espaço 23 de novembro de 2026Lançamento de um foguete espacial Soyuz em uma plataforma de lançamento durante a noite em 18 de setembro de 2026 no cosmódromo de Plesetsk, no norte da Rússia A Rússia estaria planejando posicionar no espaço ainda neste ano uma bomba atômica, revelou nesta segunda-feira (23/11) uma investigação conjunta do jornal alemão Süddeutsche Zeitung , e das emissoras alemães NDR e WDR. A ogiva nuclear seria colocada em órbita dentro de um satélite. Segundo a reportagem, militares e agências de inteligência do Ocidente acreditam que Moscou possa estar se preparando para lançar o satélite Sputnik-S, projetado para transportar uma arma nuclear ao espaço. A informação teria sido repassada num alerta emitido por serviços secretos no início de novembro, que afirmava que o lançamento poderia ocorrer nos próximos 60 dias, de acordo com a emissora ARD. Informações sobre o possível lançamento teriam sido compartilhadas recentemente entre países da Organização do Tratado do Atlântico Norte (Otan). Especialistas da Bundeswehr, as Forças Armadas alemãs, também teriam informado membros do governo alemão, incluindo o ministro da Defesa, Boris Pistorius, sobre os riscos representados pelo projeto russo. O Ministério da Defesa da Alemanha evitou comentar diretamente as informações, limitando-se a afirmar que acompanha continuamente os desenvolvimentos globais no espaço e as atividades de outros países. Já a embaixada russa em Berlim declarou não ter conhecimento dos fatos relatados e rejeitou as alegações, classificado-as como \"propaganda\" contra a Rússia. Segundo os veículos alemães, o Sputnik-S estaria armazenado há anos na região de Moscou e pronto para ser lançado. Em outubro, a Agência de Inteligência de Defesa dos Estados Unidos (DIA) já havia alertado que a Rússia desenvolvia um satélite destinado ao transporte de uma arma nuclear. Caso o projeto se concretize, a Rússia estaria rompendo o Tratado do Espaço Exterior, assinado em 1967 e que proíbe a colocação em órbita de objetos que transportem armas nucleares ou outras armas de destruição em massa. Em dezembro de 2024, a Assembleia Geral da ONU votou pela manutenção do tratado, mas a Rússia posicionou-se contra a resolução. Para analistas de segurança, a possível colocação de uma arma nuclear em órbita representaria um novo patamar da competição militar entre grandes potências. Embora não existam provas públicas de que o Sputnik-S esteja prestes a ser lançado, a hipótese é considerada suficientemente séria para mobilizar governos, militares e serviços de inteligência de diversos países ocidentais. Qual seria o impacto Segundo a inteligência militar dos EUA, dificilmente haveria contramedidas eficazes uma vez que um satélite com armamento nuclear estivesse em órbita. O principal temor dos serviços de inteligência é que uma arma nuclear detonada em órbita provoque uma reação em cadeia capaz de inutilizar grande parte dos satélites que operam em baixa altitude terrestre. Além da falha de satélites civis e militares, a detonação de uma bomba nuclear no espaço provavelmente criaria uma nuvem de detritos que também colocaria em risco satélites não diretamente afetados pela explosão. Outro desafio seria o pulso eletromagnético muito forte de uma explosão nuclear no espaço, que provavelmente também poderia levar a uma falha generalizada dos sistemas técnicos na Terra. Nesse cenário, sistemas fundamentais para a vida moderna seriam afetados. Serviços de navegação por GPS, comunicações via satélite, internet, previsões meteorológicas, monitoramento climático e diversas operações financeiras poderiam sofrer interrupções prolongadas. Especialistas consultados pelos veículos alemães afirmam que, em poucos meses, praticamente todos os satélites localizados na região afetada poderiam deixar de funcionar. O chefe do Comando Espacial dos EUA, Stephen Whiting, afirmou recentemente que \"provavelmente cerca de um terço de todos os satélites em órbita baixa da Terra falhariam imediatamente, nas primeiras horas ou dias. E então, ao longo dos meses seguintes, os satélites restantes falhariam gradualmente.\" As consequências também seriam significativas para a área militar. Países da Otan dependem fortemente de satélites para comunicações, reconhecimento, vigilância e coordenação de operações. Um apagão espacial reduziria capacidades consideradas essenciais para as forças ocidentais. Em contrapartida, a marinha russa conseguiria navegar na região do Mar Báltico, por exemplo, mesmo sem o suporte de satélites. Isso porque, utilizando embarcações disfarçadas de navios de pesquisa, Moscou mapeou o Mar Báltico com precisão milimétrica nos últimos anos. Satélite sob suspeita De acordo com o Süddeutsche Zeitung , desde 2022, agências de inteligência acompanham o satélite russo Kosmos-2553, lançado pouco antes da invasão da Ucrânia. Oficialmente, Moscou afirma que o equipamento tem fins científicos e serve para estudar os efeit"
+        },
+        {
+          "n": 3,
+          "titulo": "Otan diz que se defenderá no espaço após relatos de satélite nuclear russo | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/otan-diz-que-se-defendera-no-espaco-apos-relatos-de-satelite-nuclear-russo",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Tue, 24 Nov 2026 20:15:47 GMT",
+          "trecho": "O secretário-geral da Otan, a aliança militar ocidental, Mark Rutte, afirmou que o bloco se defenderá contra quaisquer ameaças no espaço, após relatos na mídia alemã de que a Rússia estaria se preparando para lançar um satélite equipado com uma ogiva nuclear. Relatórios de inteligência sobre o possível lançamento de um satélite equipado com armamento nuclear foram compartilhados com os países da Otan neste mês. [...] Otan diz que se defenderá no espaço após relatos de satélite nuclear russo Fala de Mark Rutte, secretário-geral da organização, foi feita após mídia alemã afirmar que Moscou estaria se preparando para lançar um dispositivo espacial equipado com ogiva nuclear em dezembro deste ano Lauren Kente Benjamin Brown, da CNN Secretário-geral da Otan Mark Rutte em Praga [...] Especialistas haviam dito anteriormente à CNN que um satélite equipado com armamento nuclear poderia ser utiliz",
+          "completo": "Otan diz que se defenderá no espaço após relatos de satélite nuclear russo Fala de Mark Rutte, secretário-geral da organização, foi feita após mídia alemã afirmar que Moscou estaria se preparando para lançar um dispositivo espacial equipado com ogiva nuclear em dezembro deste ano Lauren Kente Benjamin Brown, da CNN Secretário-geral da Otan Mark Rutte em Praga O secretário-geral da Otan, a aliança militar ocidental, Mark Rutte, afirmou que o bloco se defenderá contra quaisquer ameaças no espaço, após relatos na mídia alemã de que a Rússia estaria se preparando para lançar um satélite equipado com uma ogiva nuclear. Relatórios de inteligência sobre o possível lançamento de um satélite equipado com armamento nuclear foram compartilhados com os países da Otan neste mês . Segundo informações divulgadas pelas emissoras públicas alemãs NDR e WDR, bem como pelo jornal Süddeutscher Zeitung, as nações discutiram as descobertas. O satélite, batizado de \"Sputnik-S\", teria sido montado há alguns anos e poderia ser lançado já em dezembro, informaram os veículos alemães, citando relatórios de inteligência. Especialistas haviam dito anteriormente à CNN que um satélite equipado com armamento nuclear poderia ser utilizado para neutralizar outros satélites, tanto comerciais quanto governamentais. Os veículos de imprensa não especificaram qual país elaborou esses relatórios de inteligência. Questionado sobre os relatos durante uma visita a Berlim na segunda-feira, Rutte declarou: \"Posso garantir que sempre asseguraremos a defesa de cada centímetro do território da Otan. Isso inclui garantir nossa segurança no que diz respeito ao domínio espacial\". Ao lado de Rutte, o chanceler alemão, Friedrich Merz, afirmou que as informações \"não são novas, mas nem por isso deixam de ser chocantes\". Enquanto isso, o ministro da Defesa da Alemanha, Boris Pistorius, pediu calma. \"Vamos manter a calma. É verdade que existem relatos, mas não está claro que tipo de armamento seria esse; além disso, o efeito que poderia causar depende, por sua vez, de onde ele for posicionado\", disse Pistorius a jornalistas. \"É cedo demais para especular publicamente sobre isso. Estamos realizando consultas internas e tomando as medidas necessárias\", adicionou. A e mbaixada da Rússia em Berlim declarou à mídia alemã que os relatos contêm \"alegações infundadas\" e fazem parte de uma campanha de propaganda. A CNN entrou em contato com a Embaixada da Rússia em busca de mais esclarecimentos."
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Colômbia resgata todos os reféns de supermercado, diz presidente",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWmlpN19icXF0TTEzUDhEb0MzWnhyM2ZEYzdpamh4N3BKUzlwRTVUUzUwUVdBVUJGV0RYdnhiaWs4c1Z5Mk9ENGdSQzg3cjdOdVAyWDN0NEFtQkZ4UmoySjBQam50b3ZxYUp4Wkt0d0hadXRGaHhNVjNuNlhieGlkVEFnb05VamkxMWhoSHNtM2nSAZ8BQVVfeXFMUFE2alZJU0wwbFNkZDVHaDhzMl90bWhtZUJWQ2w1R3Q2TnZPcjNkQ05XQjlUcG1iSngwTlhwNURDZFBnZEY4YVIwOW1EVlBvYVJ4cUJZUm85QWgybHpJYWdqajJBd2EyZE5Wb041TFZFLW5zRkh2eUNMU3VuTzRseDR2Q00wczB3UkdySEtHME9EaVMxeVJnaDZCVHpDdUgw?oc=5",
+      "assunto": "Colômbia resgata todos os reféns mantidos em supermercado",
+      "editoria": "mundo",
+      "nota": 7,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O presidente da Colômbia, Abelardo de la Espriella, afirmou que todos os reféns mantidos em um supermercado em Cartagena foram resgatados na madrugada desta quarta-feira.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "O Globo",
+              "agendadopoder.com.br"
+            ]
+          },
+          {
+            "texto": "O sequestro durou cerca de 17 horas e terminou com a morte de um dos sequestradores durante a operação policial.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "O Globo"
+            ]
+          },
+          {
+            "texto": "O presidente informou que os criminosos recusaram a oportunidade de se entregar e libertar os reféns, levando à ação contundente das forças de segurança.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ]
+          }
+        ],
+        "fato_central": "O presidente da Colômbia, Abelardo de la Espriella, afirmou que todos os reféns mantidos por cerca de 17 horas em um supermercado em Cartagena foram resgatados com sucesso na madrugada desta quarta-feira, após uma operação policial que resultou na morte de um dos sequestradores.",
+        "ressalvas": "O presidente não informou o estado de saúde das pessoas libertadas.",
+        "lados": "",
+        "data_do_fato": "25/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente, amplamente confirmado pelas matérias com detalhes oficiais e sem contradições.",
+        "ajustes": [
+          "rebaixei \"O sequestro durou cerca de 17 horas e terminou com…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"O presidente informou que os criminosos recusaram …\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Colômbia resgata todos os reféns de supermercado, diz presidente | G1",
+          "url": "https://g1.globo.com/mundo/noticia/2026/11/25/supermercado-com-refens-na-colombia.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Wed, 25 Nov 2026 06:21:06 GMT",
+          "trecho": "“Obtivemos sucesso no resgate de todos os sequestrados em uma operação impecável e extraordinária da polícia com as Forças Armadas. (...) Foi dada a oportunidade para que se entregassem e libertassem os reféns. Eles rejeitaram essa oportunidade e agimos com contundência”, afirmou o presidente em um vídeo publicado nas redes sociais. [...] O episódio havia começado na terça-feira, quando dois criminosos fizeram cerca de 30 pessoas reféns no estabelecimento. Parte delas foi libertada durante as negociações com a polícia. Policiais participam de operação em supermercado com pessoas mantidas reféns em Cartagena, na Colômbia. — Foto: Alexander Urzola Cuadrado/Reuters [...] Colômbia: reféns mantidos em supermercados são resgatados Colômbia: reféns mantidos em supermercados são resgatados Adicione o g1 como Fonte Preferida no Google Adicionar O presidente da Colômbia, Abelardo de la Espriella, ",
+          "completo": "Colômbia: reféns mantidos em supermercados são resgatados Colômbia: reféns mantidos em supermercados são resgatados Adicione o g1 como Fonte Preferida no Google Adicionar O presidente da Colômbia, Abelardo de la Espriella, afirmou que todos os reféns mantidos por cerca de 17 horas em um supermercado de Cartagena foram resgatados na madrugada desta quarta-feira (25). O presidente não informou o estado de saúde das pessoas libertadas. De la Espriella, que chegou ao local da operação policial na noite de terça-feira (24), também afirmou que um dos sequestradores foi morto durante a ação. Segundo ele, os criminosos tiveram a oportunidade de se entregar e libertar os reféns, mas recusaram. “Obtivemos sucesso no resgate de todos os sequestrados em uma operação impecável e extraordinária da polícia com as Forças Armadas. (...) Foi dada a oportunidade para que se entregassem e libertassem os reféns. Eles rejeitaram essa oportunidade e agimos com contundência”, afirmou o presidente em um vídeo publicado nas redes sociais. O episódio havia começado na terça-feira, quando dois criminosos fizeram cerca de 30 pessoas reféns no estabelecimento. Parte delas foi libertada durante as negociações com a polícia. Policiais participam de operação em supermercado com pessoas mantidas reféns em Cartagena, na Colômbia. — Foto: Alexander Urzola Cuadrado/Reuters Antes da operação que encerrou o sequestro, policiais, atiradores de elite e unidades especiais haviam sido mobilizados nos arredores do supermercado. Imagens do local mostravam homens encapuzados e armados no interior do estabelecimento. Segundo o jornal colombiano \"El Tiempo\", os criminosos tentavam assaltar o supermercado quando foram surpreendidos pela chegada da polícia. Diante dos agentes, eles se trancaram no estabelecimento com os clientes. O episódio chegou a provocar a suspensão das chegadas de voos no aeroporto de Cartagena, uma turística cidade no norte do país, mas as operações foram posteriormente retomadas. Sequestradores fazem reféns em supermercado em Cartagena, na Colômbia Sequestradores fazem reféns em supermercado em Cartagena, na Colômbia Segundo o jornal espanhol \"El País\", os sequestradores exigiam 7 bilhões de pesos colombianos (cerca de R$ 9,5 milhões), além de carros de fuga e livre passagem para seguir até Barranquilla, a cerca de 130 quilômetros de Cartagena. No entanto, não houve acordo entre as partes. ➡️ Na noite de segunda-feira (23), um carro-bomba explodiu na cidade de Villavicencio, na região central da Colômbia. Ainda não havia informação, até a última atualização desta reportagem, de ligação entre os dois episódios, que ocorreram exatos dez anos após o acordo de paz entre as Farc e o governo colombiano. Onda de violência Mulher é amparada por policial após ser libertada de supermercado em Cartagena, Colômbia, onde bandidos fizeram dezenas de pessoas reféns, em 24 de novembro de 2026. — Foto: Alexander Urzola Cuadrado/ Reuters A tomada de reféns ocorre em um momento de escalada da violência na Colômbia. Na segunda-feira (23), um carro-bomba explodiu em Villavicencio, na região central do país, deixando 25 feridos. Espriella atribuiu o ataque à principal dissidência das Farc. Até a última atualização, no entanto, não havia informação sobre uma ligação entre a explosão em Villavicencio e a tomada de reféns em Cartagena. Os episódios coincidem com os dez anos do acordo de paz de 2016, que levou à desmobilização das Farc como organização guerrilheira. Mesmo após o acordo, grupos ilegais continuam disputando áreas de mineração ilegal e rotas do tráfico de drogas. Durante a madrugada, o ministro da Defesa, Jorge Mora, anunciou o reforço das forças de segurança para proteger a infraestrutura energética do país após ocorrências no sudoeste colombiano. Segundo o Ministério da Defesa, foram articuladas medidas de proteção junto às forças de segurança e à pasta de Energia para reforçar a segurança das redes de eletricidade e gás e garantir o restabelecimento dos serviços. \\ Com informações da France Press e AFP. Nas redes sociais, presidente da Colômbia comunica que os reféns foram libertos e um dos sequestradores morreu na operação. — Foto: Reprodução/X Carro-bomba explode na Colômbia Carro-bomba explode na Colômbia"
+        },
+        {
+          "n": 2,
+          "titulo": "Últimos reféns são resgatados após 17 horas de sequestro em ...",
+          "url": "https://oglobo.globo.com/mundo/noticia/2026/11/25/refens-sao-resgatados-apos-17-horas-de-sequestro-em-supermercado-na-colombia.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Wed, 25 Nov 2026 08:00:00 GMT",
+          "trecho": "Todos os reféns mantidos por cerca de 17 horas em um supermercado de Cartagena, no norte da Colômbia, foram resgatados na madrugada desta quarta-feira,",
+          "completo": ""
+        },
+        {
+          "n": 3,
+          "titulo": "Colômbia resgata reféns de supermercado após mais de 15 ...",
+          "url": "https://agendadopoder.com.br/colombia-resgata-refens-de-supermercado-apos-mais-de-15-horas-de-sequestro-videos",
+          "dominio": "agendadopoder.com.br",
+          "data": "Wed, 25 Nov 2026 07:00:00 GMT",
+          "trecho": "Colômbia resgata reféns de supermercado após mais de 15 horas de sequestro; vídeos. Operação das forças de segurança em Cartagena terminou na madrugada desta",
+          "completo": ""
+        },
+        {
+          "n": 4,
+          "titulo": "Colômbia: Tentativa de sequestro de carro-forte falha, homens armados ...",
+          "url": "https://www.vietnam.vn/pt/colombia-cuop-xe-cho-tien-that-bai-cac-tay-sung-bat-giu-hang-chuc-con-tin",
+          "dominio": "vietnam.vn",
+          "data": "Wed, 25 Nov 2026 07:00:00 GMT",
+          "trecho": "Segundo o presidente De La Espriella, os reféns estavam sendo mantidos em cativeiro por um grupo armado em uma filial da rede de supermercados Éxito. Você",
+          "completo": ""
+        },
+        {
+          "n": 5,
+          "titulo": "Reféns são mantidos em supermercado em Cartagena, na ...",
+          "url": "https://www.terra.com.br/noticias/mundo/refens-sao-mantidos-em-supermercado-em-cartagena-na-colombia,27c21641c3a6a94cace5f230b657e1faf34zrstd.html",
+          "dominio": "terra.com.br",
+          "data": "Tue, 24 Nov 2026 20:00:00 GMT",
+          "trecho": "Após uma tentativa frustrada de assalto a um carro-forte em Cartagena, criminosos invadiram um supermercado Éxito e fizeram 30 reféns; cinco idosas já foram",
+          "completo": ""
+        }
+      ],
+      "n": 4
+    },
+    {
+      "manchete": "Covid: o crescimento acelerado no número de casos - O Assunto #1852",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQkRiY294THR1YnZVVk5EaE5IVVpPTVRGa19DWF9MNmw5ZXdoelViSFdwS2hQWUhzUWRTNjJKYllYSzR3aXVVT2lMRnBfTkRRbUIwRV9MbHdzSUdyMzZTb3BkYVA0ZlJnOVBLYnFxUFViUUxjSl81OEJZaEM2MTI3OXlSaXpPWTVVT1owTWhGNnlIaEtCeFFKY1VnakZIcVBGSktOSFVUR3ppNXNvV2pCYzFIWmZwYzJVV0FqSlNIN3NZOUV5Q0HSAdQBQVVfeXFMTUkwNGE5VFNHRlZLN0ZnREZiaDhyRmZJaUVHUFRwLXpIOGFneE5BZ2trM09wVHRJM2g2cnNGUWJ5dUFFV3A0TnMyY0VLR3NsdjRSSmlzb2hFcG8wb25tR2JSUWk0ZmdrZW0tOGo0VjNmSERMejlJNE9lUUxYM2V2c3NXT3BrdklmU25sa1FxYUM4YUY4VFZqcDBEUVBYMEZSWFZGVHRtWUphRV8xQnl0ZlJfY19LczUwR3huaVpnT2w1UkxSUnhHU3l0cTVvb2hnQTljNmo?oc=5",
+      "assunto": "Especialistas apontam crescimento acelerado de casos de Covid no país",
+      "editoria": "saúde e ciência",
+      "nota": 7,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Dados do Ministério da Saúde indicam crescimento acelerado e tendência de alta na curva de novos casos de Covid-19 no país.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "jor.br",
+              "jornalismoverdade.com.br"
+            ]
+          },
+          {
+            "texto": "O número de notificações semanais passou de cerca de 1 mil no fim de setembro para cerca de 17 mil na última quinzena de novembro.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ]
+          },
+          {
+            "texto": "O índice de testes positivos subiu de 1% para 17% em três meses.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ]
+          },
+          {
+            "texto": "A alta nos casos pode ser explicada pela nova variante PJ.2.1, que é mais transmissível, mas sem evidências de causar sintomas mais graves, segundo o epidemiologista Julio Croda.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ]
+          }
+        ],
+        "fato_central": "Dados do Ministério da Saúde indicam um crescimento acelerado e alta rápida no número de novos casos de Covid-19 no país, saltando de uma estabilidade em torno de 1 mil casos semanais em setembro para cerca de 17 mil na última quinzena de novembro.",
+        "ressalvas": "O texto aponta que os números atuais ainda estão muito distantes daqueles registrados durante o ápice da pandemia.",
+        "lados": "",
+        "data_do_fato": "25/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias com dados recentes e oficiais do Ministério da Saúde.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Covid: o crescimento acelerado no número de casos - O Assunto #1852 | G1",
+          "url": "https://g1.globo.com/podcast/o-assunto/noticia/2026/11/25/covid-o-crescimento-acelerado-no-numero-de-casos-o-assunto-1852.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Wed, 25 Nov 2026 03:30:00 GMT",
+          "trecho": "Os dados do Ministério da Saúde indicam uma tendência: a curva de novos casos de Covid está subindo, e rápido. Havia estabilidade até o fim de setembro, em torno de 1 mil novos casos semanais. Agora, na última quinzena de novembro, já são cerca de 17 mil novas notificações. Em três meses, o índice de testes positivos disparou de 1% para 17%. São números muito distantes daqueles registrados durante o ápice da pandemia, mas ainda assim preocupam especialistas. A alta nos casos pode ser explicada [...] Adicionar Neste episódio, Natuza Nery entrevista o epidemiologista Julio Croda para explicar onde e por que os casos de Covid estão crescendo com mais velocidade nas últimas semanas. Croda analisa também a cobertura vacinal no país e comenta os riscos relacionados a outras doenças: a mpox (que registra, em novembro, o maior número de casos do ano) e a dengue (um problema antigo que os estados",
+          "completo": "Os dados do Ministério da Saúde indicam uma tendência: a curva de novos casos de Covid está subindo, e rápido. Havia estabilidade até o fim de setembro, em torno de 1 mil novos casos semanais. Agora, na última quinzena de novembro, já são cerca de 17 mil novas notificações. Em três meses, o índice de testes positivos disparou de 1% para 17%. São números muito distantes daqueles registrados durante o ápice da pandemia, mas ainda assim preocupam especialistas. A alta nos casos pode ser explicada pela nova variante PJ.2.1: ela é mais facilmente transmissível, mas não há evidências de que cause sintomas mais graves. Adicione o g1 como Fonte Preferida no Google Adicionar Neste episódio, Natuza Nery entrevista o epidemiologista Julio Croda para explicar onde e por que os casos de Covid estão crescendo com mais velocidade nas últimas semanas. Croda analisa também a cobertura vacinal no país e comenta os riscos relacionados a outras doenças: a mpox (que registra, em novembro, o maior número de casos do ano) e a dengue (um problema antigo que os estados do Centro-Sul do país encaram com mais gravidade durante o verão). Convidado: Julio Croda, médico infectologista, pesquisador na Fiocruz e professor da UFMS. O podcast O Assunto é produzido por: Luiz Felipe Silva, Luiz Gabriel Franco, Juliene Moretti, Stéphanie Nascimento, Marco Antônio Martins e Thomé Granemann. Na apresentação: Natuza Nery. Vigilância detecta alta de Covid, mas comunicação falha Vigilância detecta alta de Covid, mas comunicação falha O que você precisa saber: O Assunto é o podcast diário produzido pelo g1, disponível em todas as plataformas de áudio e no YouTube. Desde a estreia, em agosto de 2019, o podcast O Assunto soma mais de 168 milhões de downloads em todas as plataformas de áudio. Teste de covid-19 — Foto: Alexsander Ferraz/A Tribuna Jornal"
+        },
+        {
+          "n": 2,
+          "titulo": "Covid: o crescimento acelerado no número de casos - O Assunto #1852",
+          "url": "https://e-acontece.jor.br/amp/noticia/32626/covid-o-crescimento-acelerado-no-numero-de-casos-o-assunto-1852",
+          "dominio": "e-acontece.jor.br",
+          "data": "Wed, 25 Nov 2026 03:00:00 GMT",
+          "trecho": "Os dados do Ministério da Saúde indicam uma tendência: a curva de novos casos de Covid está subindo, e rápido. Havia estabilidade até o fim de setembro,",
+          "completo": ""
+        },
+        {
+          "n": 3,
+          "titulo": "Previsão do tempo hoje para Maringá (PR): sol com algumas nuvens",
+          "url": "https://jornalismoverdade.com.br/noticia/8544/previsao-do-tempo-hoje-para-maringa-pr-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.html",
+          "dominio": "jornalismoverdade.com.br",
+          "data": "Wed, 25 Nov 2026 05:00:00 GMT",
+          "trecho": "Covid: o crescimento acelerado no número de casos - O Assunto 1852 … a curva de novos casos de Covid está subindo, e rápido.",
+          "completo": ""
+        },
+        {
+          "n": 4,
+          "titulo": "Vídeos do g1 e TV Bahia - quarta-feira, 25 de novembro de 2026",
+          "url": "https://g1.globo.com/ba/bahia/edicao/2026/11/25/videos-do-g1-e-tv-bahia-quarta-feira-25-de-novembro-de-2026.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Wed, 25 Nov 2026 08:00:00 GMT",
+          "trecho": "Covid: o crescimento acelerado no número de casos - O Assunto 1852. Os dados do Ministério da Saúde indicam uma tendência: a curva de novos casos de Covid",
+          "completo": ""
+        },
+        {
+          "n": 5,
+          "titulo": "Aliado da família Bolsonaro, assessor de Trump para o Brasil deixa cargo ...",
+          "url": "https://e-acontece.jor.br/amp/noticia/32623/aliado-da-familia-bolsonaro-assessor-de-trump-para-o-brasil-deixa-cargo-no-departamento-de-estado-do",
+          "dominio": "e-acontece.jor.br",
+          "data": "Wed, 25 Nov 2026 02:00:00 GMT",
+          "trecho": "Covid: o crescimento acelerado no número de casos - O Assunto 1852 Rio O que se sabe do caso do jovem morto em São Gonçalo após sair para festa;",
+          "completo": ""
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Governo demite policial condenado, casos de covid sobem e mais no Giro sessenta.",
+    "gancho_tela": "Governo demite policial e covid sobe",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "O governo do Rio de Janeiro demitiu um major da Polícia Militar condenado pelo Supremo Tribunal Federal por envolvimento na morte da vereadora Marielle Franco.",
+        "tela": "PM condenado por morte de Marielle é demitido",
+        "editoria": "Brasil",
+        "imagem_prompt": "police badge and official documents"
+      },
+      {
+        "noticia": 2,
+        "fala": "O Ministério da Justiça lançou diretrizes para incluir perspectivas de gênero e raça nas investigações policiais de todo o país.",
+        "tela": "Novas diretrizes para investigações policiais",
+        "editoria": "Brasil",
+        "imagem_prompt": "brazilian police department building"
+      },
+      {
+        "noticia": 3,
+        "fala": "Serviços de inteligência apontam que a Rússia prepararia um satélite com ogiva nuclear. A embaixada russa negou e chamou a acusação de propaganda.",
+        "tela": "Rússia nega plano de satélite com ogiva",
+        "editoria": "Mundo",
+        "imagem_prompt": "satellite in space orbit"
+      },
+      {
+        "noticia": 4,
+        "fala": "Reféns mantidos em um supermercado em Cartagena foram resgatados na madrugada após operação policial que terminou com a morte de um sequestrador, segundo o presidente da Colômbia.",
+        "tela": "Reféns resgatados em supermercado na Colômbia",
+        "editoria": "Mundo",
+        "imagem_prompt": "police lights at night supermarket"
+      },
+      {
+        "noticia": 5,
+        "fala": "Dados do Ministério da Saúde apontam alta rápida nos novos casos de Covid-19, passando de cerca de mil para dezessete mil semanais.",
+        "tela": "Ministério da Saúde aponta alta de Covid",
+        "editoria": "Saúde e Ciência",
+        "imagem_prompt": "medical laboratory microscope research"
+      }
+    ],
+    "titulo": "PM demitido e alta de Covid no Brasil | Giro sessenta",
+    "descricao": "Confira as principais notícias do Brasil e do mundo nesta edição do Giro sessenta.",
+    "pergunta": "Qual destas notícias chamou mais a sua atenção hoje? 👇",
+    "hashtags": [
+      "noticias",
+      "brasil",
+      "mundo",
+      "saude"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60. Siga o canal para o próximo giro.",
+    "fechamento_tela": "Siga o *Giro 60*"
+  },
+  "duracao_estimada": 58,
+  "alertas": [
+    "abertura longa (13 palavras; o ideal é até 10)",
+    "número em algarismo na fala (a voz precisa de número por extenso): \"Dados do Ministério da Saúde apontam alta rápida nos novos c\"",
+    "detalhe sem fonte: CENA 4: morte de um sequestrador"
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-25T10:20:46.267Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 25,
+  "mensagens": [
+    23,
+    24,
+    25
+  ]
+}
