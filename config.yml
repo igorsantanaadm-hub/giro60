@@ -87,10 +87,10 @@ velocidade_voz: 1.08              # velocidade do Kokoro (1.0 = normal)
 # buffer_auto: rede → NOME da conta como aparece no "Teste do Buffer". Vazio = não agenda sozinho.
 # ⚠️ Preencha só depois de rodar o "Teste do Buffer" e conferir o nome (proteção contra postar na conta errada).
 buffer_auto:
-  tiktok: ""
-  youtube: ""
+  tiktok: "canalgiro60"           # confirmado no Teste do Buffer em 25/11/2026
+  youtube: "Giro 60"              # confirmado no Teste do Buffer em 25/11/2026
 # redes que vão no pacote manual (você sobe no Buffer e toca em "✅ Agendado no Buffer")
-buffer_manual: [youtube, tiktok]
+buffer_manual: []                 # vazio: YouTube e TikTok vão no automático, no mesmo horário do Instagram
 
 # ---------------------------------------------------------------- travas
 # Palavras que geram ALERTA (o Giro 60 é neutro: nada de adjetivo de opinião nem imputação de crime sem condenação)

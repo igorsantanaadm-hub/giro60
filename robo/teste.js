@@ -354,7 +354,8 @@ t('Buffer automático: post agendado com marcação de IA; só rede com conta co
   assert.strictEqual(e.mode, 'customScheduled');
   assert.deepStrictEqual(e.metadata, { tiktok: { isAiGenerated: true } });
   assert.deepStrictEqual(b.redesAutomaticas({ buffer_auto: { tiktok: '', youtube: ' canal ' } }), [{ servico: 'youtube', nome: 'canal' }]);
-  assert.deepStrictEqual(b.redesAutomaticas(cfg), [], 'buffer_auto deve começar vazio até o Teste do Buffer confirmar as contas');
+  // proteção: o automático só posta nas contas do Giro 60 (nunca nas do Jararaca, que já esteve na mesma chave)
+  for (const x of b.redesAutomaticas(cfg)) assert.ok(!/jararaca|sabia/i.test(x.nome), 'buffer_auto aponta para conta de outro canal: ' + x.nome);
 });
 
 t('Meta: legenda do Instagram é a do giro; aviso claro quando o token não é "nunca expira"', () => {
