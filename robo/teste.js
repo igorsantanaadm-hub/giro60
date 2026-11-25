@@ -453,6 +453,38 @@ t('fotos: retrato posado e comida fora de contexto são recusados; a foto precis
   assert.ok(ft.fotoServe('satellite orbiting the earth', 'satellite in space orbit'));
 });
 
+// ================================================================== métricas (25/11)
+const mt = require('./metricas');
+t('métricas: nomes de cada rede viram os mesmos campos; tempo do Instagram em segundos', () => {
+  assert.deepStrictEqual(mt.normalizar({ views: 120, reach: 90, likes: 7, comments: 2, shares: 3, saved: 1, ig_reels_avg_watch_time: 18400 }),
+    { visualizacoes: 120, alcance: 90, curtidas: 7, comentarios: 2, compartilhamentos: 3, salvamentos: 1, tempo_medio_s: 18.4 });
+  assert.deepStrictEqual(mt.normalizar({ blue_reels_play_count: 50, post_impressions_unique: 40 }), { visualizacoes: 50, alcance: 40 });
+  assert.deepStrictEqual(mt.lerInsights({ data: [{ name: 'views', values: [{ value: 9 }] }, { name: 'reach', total_value: { value: 4 } }] }), { views: 9, reach: 4 });
+  assert.deepStrictEqual(mt.lerMetricasBuffer([{ name: 'views', value: 30 }, { type: 'likes', value: 2 }]), { views: 30, likes: 2 });
+});
+
+t('métricas: acha os posts de cada rede (Meta e Buffer) e para de medir depois de 14 dias', () => {
+  const p = Object.assign(pautaTeste(), { status: 'video_aprovado', video: { duracao: 50 },
+    redes: { instagram: { id: 'ig1', quando: '2026-11-25T13:00:00Z' }, facebook: { id: 'fb1', quando: '2026-11-25T12:00:00Z' } },
+    buffer_auto: { tiktok: { id: 'tt1', quando: null, criado_em: '2026-11-25T13:00:00Z' } } });
+  const ps = mt.postsPublicados([p], Date.parse('2026-11-26T00:00:00Z'));
+  assert.deepStrictEqual(ps.map(x => x.rede + ':' + x.post).sort(), ['facebook:fb1', 'instagram:ig1', 'tiktok:tt1']);
+  assert.strictEqual(ps[0].duracao, 50);
+  assert.strictEqual(mt.postsPublicados([p], Date.parse('2026-12-20T00:00:00Z')).length, 0);
+});
+
+t('métricas: relatório soma as redes por giro, compara edições e mostra retenção em %', () => {
+  const l = (id, rede, edicao, views, tempo) => ({ data: '2026-11-25T22:17:00Z', id, rede, edicao, editoria: 'economia', titulo: 'T ' + id, duracao: 50,
+    numeros: { visualizacoes: views, curtidas: 1, tempo_medio_s: tempo } });
+  const txt = mt.relatorio([l('G1', 'instagram', 'manhã', 100, 25), l('G1', 'tiktok', 'manhã', 300), l('G2', 'instagram', 'noite', 50, 10),
+    Object.assign(l('G1', 'instagram', 'manhã', 1), { data: '2026-11-24T22:17:00Z' })], new Date('2026-11-25T23:00:00Z'));
+  assert.ok(txt.includes('450 visualizações no total'), txt);
+  assert.ok(txt.includes('Instagram: 75 views · assistem 35% do vídeo'), txt);
+  assert.ok(txt.includes('manhã 400 (1) · noite 50 (1)'), txt);
+  assert.ok(txt.indexOf('G1') < txt.indexOf('G2'));
+  assert.ok(mt.relatorio([]).includes('ainda não há números'));
+});
+
 t('trilhas: catálogo só com músicas próprias que existem na pasta; sorteio não repete a última', () => {
   const tr = require('./trilhas');
   const cat = tr.lerCatalogo();
