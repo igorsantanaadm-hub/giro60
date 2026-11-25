@@ -1,7 +1,7 @@
 {
   "id": "G261125-2",
   "criada_em": "2026-11-25T10:20:46.267Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -616,6 +616,10 @@
     {
       "ts": "2026-11-25T11:05:06.711Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-11-25T11:05:53.001Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 25,
@@ -652,6 +656,7 @@
       "adicionada_em": "2026-11-24T00:00:00.000Z"
     },
     "problemas": [],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-11-25T11:05:53.001Z"
   }
 }
