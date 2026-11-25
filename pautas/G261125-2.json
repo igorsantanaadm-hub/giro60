@@ -632,6 +632,10 @@
     {
       "ts": "2026-11-25T13:24:29.633Z",
       "acao": "youtube agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-11-25T13:31:27.173Z",
+      "acao": "publicado no instagram"
     }
   ],
   "telegram_msg": 25,
@@ -676,9 +680,13 @@
       "id": "1483255133139547",
       "permalink": "",
       "quando": "2026-11-25T12:19:44.758Z"
+    },
+    "instagram": {
+      "id": "17991247112878604",
+      "permalink": "https://www.instagram.com/reel/DgKpETUK0KV/",
+      "quando": "2026-11-25T13:31:21+0000"
     }
   },
-  "falhas_publicacao": 0,
   "buffer_auto": {
     "tiktok": {
       "id": "6b06e17f608f8f2e33d6bb96",
