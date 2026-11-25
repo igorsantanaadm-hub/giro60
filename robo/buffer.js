@@ -45,19 +45,21 @@ async function linkPublico(arquivo, nome) {
 
 // ------------------------------------------------------------------ criar e apagar posts (nomes confirmados no Teste do Buffer, 22/11)
 // Monta a entrada do createPost (pura, testável). quando = ISO (agendado) ou null (publica agora).
-function montarEntrada({ canalId, servico, texto, titulo, videoUrl, quando }) {
+// categoria: o YouTube exige (o Buffer recusa sem ela). 25 = Notícias e política (config.yml → youtube_categoria)
+function montarEntrada({ canalId, servico, texto, titulo, videoUrl, quando, categoria }) {
   const entrada = { channelId: canalId, text: String(texto || ''), assets: [{ video: { url: videoUrl } }],
     schedulingType: 'automatic', mode: quando ? 'customScheduled' : 'shareNow', needsApproval: false, tagIds: [] };
   if (quando) entrada.dueAt = new Date(quando).toISOString();
   // marcação "conteúdo gerado por IA" da própria rede (regra do canal: sempre avisar que o vídeo é feito com IA)
   if (servico === 'tiktok') entrada.metadata = { tiktok: { isAiGenerated: true } };
-  if (servico === 'youtube') entrada.metadata = { youtube: { title: String(titulo || '').slice(0, 100), isAiGenerated: true, madeForKids: false } };
+  if (servico === 'youtube') entrada.metadata = { youtube: { title: String(titulo || '').slice(0, 100), isAiGenerated: true, madeForKids: false,
+    categoryId: String(categoria || '25') } };
   return entrada;
 }
 async function criarPost(dados) {
   const d = await api('mutation ($input: CreatePostInput!) { createPost(input: $input) { __typename ' +
     '... on PostActionSuccess { post { id dueAt status } } ... on InvalidInputError { message } ... on LimitReachedError { message } } }',
-  { input: montarEntrada(dados) });
+  { input: montarEntrada(Object.assign({ categoria: c.lerConfig().youtube_categoria }, dados)) });
   const r = d.createPost || {};
   if (r.__typename !== 'PostActionSuccess') throw new Error('o Buffer recusou o post (' + r.__typename + ')' + (r.message ? ': ' + r.message : '') +
     (r.__typename === 'LimitReachedError' ? ' → a fila do plano grátis (10 por canal) está cheia' : ''));

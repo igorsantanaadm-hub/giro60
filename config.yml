@@ -90,6 +90,7 @@ buffer_auto:
   tiktok: "canalgiro60"           # confirmado no Teste do Buffer em 25/11/2026
   youtube: "Giro 60"              # confirmado no Teste do Buffer em 25/11/2026
 # redes que vão no pacote manual (você sobe no Buffer e toca em "✅ Agendado no Buffer")
+youtube_categoria: "25"           # categoria do vídeo no YouTube (obrigatória no Buffer): 25 = Notícias e política
 buffer_manual: []                 # vazio: YouTube e TikTok vão no automático, no mesmo horário do Instagram
 
 # ---------------------------------------------------------------- travas

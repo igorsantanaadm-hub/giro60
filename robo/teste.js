@@ -353,6 +353,9 @@ t('Buffer automático: post agendado com marcação de IA; só rede com conta co
   const e = b.montarEntrada({ canalId: 'c1', servico: 'tiktok', texto: 'oi', titulo: 'T', videoUrl: 'https://w/midia/x.mp4', quando: '2026-11-24T10:30:00.000Z' });
   assert.strictEqual(e.mode, 'customScheduled');
   assert.deepStrictEqual(e.metadata, { tiktok: { isAiGenerated: true } });
+  const yt = b.montarEntrada({ canalId: 'c2', servico: 'youtube', texto: 'oi', titulo: 'T', videoUrl: 'u', quando: null });
+  assert.strictEqual(yt.metadata.youtube.categoryId, '25', 'o YouTube exige categoria (o Buffer recusa sem ela)');
+  assert.strictEqual(String(cfg.youtube_categoria), '25');
   assert.deepStrictEqual(b.redesAutomaticas({ buffer_auto: { tiktok: '', youtube: ' canal ' } }), [{ servico: 'youtube', nome: 'canal' }]);
   // proteção: o automático só posta nas contas do Giro 60 (nunca nas do Jararaca, que já esteve na mesma chave)
   for (const x of b.redesAutomaticas(cfg)) assert.ok(!/jararaca|sabia/i.test(x.nome), 'buffer_auto aponta para conta de outro canal: ' + x.nome);
