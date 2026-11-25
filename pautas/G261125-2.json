@@ -620,6 +620,10 @@
     {
       "ts": "2026-11-25T11:05:53.001Z",
       "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-11-25T12:19:44.758Z",
+      "acao": "publicado no facebook"
     }
   ],
   "telegram_msg": 25,
@@ -659,6 +663,12 @@
     "versao": 1,
     "aprovado_em": "2026-11-25T11:05:53.001Z"
   },
-  "redes": {},
+  "redes": {
+    "facebook": {
+      "id": "1483255133139547",
+      "permalink": "",
+      "quando": "2026-11-25T12:19:44.758Z"
+    }
+  },
   "falhas_publicacao": 0
 }
