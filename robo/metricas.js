@@ -28,7 +28,7 @@ function lerInsights(resposta) {
 // Cada rede chama a mesma coisa de um jeito. Aqui tudo vira o mesmo nome em português.
 // (Métrica desconhecida fica guardada em "bruto", para não perder nada.)
 const SINONIMOS = {
-  visualizacoes: ['views', 'plays', 'video_views', 'blue_reels_play_count', 'fb_reels_total_plays', 'total_video_views', 'impressions', 'view_count', 'videoViews'],
+  visualizacoes: ['views', 'plays', 'video_views', 'blue_reels_play_count', 'fb_reels_total_plays', 'total_video_views', 'impressions', 'view_count', 'videoViews', 'Video Views'],
   alcance: ['reach', 'post_impressions_unique', 'unique_viewers', 'uniqueViewers'],
   curtidas: ['likes', 'like_count', 'reactions', 'post_reactions_like_total', 'likeCount'],
   comentarios: ['comments', 'comment_count', 'commentCount'],
@@ -46,6 +46,9 @@ function normalizar(bruto) {
   // tempo médio assistido: o Instagram manda em milissegundos; o Facebook, em ms também (post_video_avg_time_watched)
   const ms = bruto && (bruto.ig_reels_avg_watch_time != null ? bruto.ig_reels_avg_watch_time : bruto.post_video_avg_time_watched);
   if (ms != null && Number.isFinite(Number(ms))) n.tempo_medio_s = Math.round(Number(ms) / 100) / 10;
+  // o Buffer (TikTok) já manda em segundos, com nome "de tela"
+  const seg = bruto && bruto['Avg. Watch Time (sec)'];
+  if (n.tempo_medio_s == null && seg != null && Number(seg) > 0) n.tempo_medio_s = Math.round(Number(seg) * 10) / 10;
   return n;
 }
 
