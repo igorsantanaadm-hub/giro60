@@ -181,12 +181,15 @@ function fontesUsadas(checagem, fontes) {
 // ------------------------------------------------------------------ montar o giro
 // Das notícias que passaram na checagem (já em ordem de nota), escolhe até "quantas",
 // com no máximo 2 da mesma editoria e sem duas sobre o mesmo assunto.
+// Também: no máximo 1 notícia de violência (crime, morte, guerra, tragédia) por giro — decisão de 25/11/2026.
 function escolherNoticias(aprovadas, quantas, maxPorEditoria = 2) {
   const escolhidas = [], conta = {};
+  const violentas = () => escolhidas.filter(e => e.violencia).length;
   for (const n of aprovadas) {
     if (escolhidas.length >= quantas) break;
     const ed = norm(n.editoria) || 'outras';
     if ((conta[ed] || 0) >= maxPorEditoria) continue;
+    if (n.violencia && violentas() >= 1) continue;
     if (escolhidas.some(e => mesmoAssunto(e.assunto + ' ' + e.manchete, n.assunto + ' ' + n.manchete))) continue;
     conta[ed] = (conta[ed] || 0) + 1;
     escolhidas.push(n);
@@ -195,6 +198,7 @@ function escolherNoticias(aprovadas, quantas, maxPorEditoria = 2) {
   for (const n of aprovadas) {
     if (escolhidas.length >= quantas) break;
     if (escolhidas.includes(n) || escolhidas.some(e => mesmoAssunto(e.assunto + ' ' + e.manchete, n.assunto + ' ' + n.manchete))) continue;
+    if (n.violencia && violentas() >= 1) continue;   // a trava de violência vale mesmo para completar
     escolhidas.push(n);
   }
   return escolhidas.map((n, i) => Object.assign(n, { n: i + 1 }));
@@ -204,6 +208,13 @@ function escolherNoticias(aprovadas, quantas, maxPorEditoria = 2) {
 // Fala em português: uns 2,5 palavras por segundo. Mais 1,5 s de respiro no fim.
 const PALAVRAS_POR_SEG = 2.5;
 const FECHAMENTO_FALA = 'Esse foi o Giro 60. Siga o canal para o próximo giro.';
+// Séries (decisão de 25/11/2026): manhã = "Giro da manhã"; noite = "Resumo do dia". Cada uma com a sua despedida,
+// que chama para a próxima edição (o código põe; a IA não escreve o fechamento).
+const SERIES = {
+  manha: { nome: 'Giro da manhã', fala: 'Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.', tela: 'À noite tem o *resumo do dia*' },
+  noite: { nome: 'Resumo do dia', fala: 'Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.', tela: 'Amanhã cedo tem *mais*' },
+};
+const serieDaEdicao = nomeEdicao => /manh/.test(norm(nomeEdicao)) ? SERIES.manha : SERIES.noite;
 const FECHAMENTO_TELA = 'Siga o *Giro 60*';
 // O nome do canal é sempre "Giro 60": a regra de "número por extenso" fazia a IA escrever "Giro sessenta" no título
 const corrigeNome = s => typeof s === 'string' ? s.replace(/giro\s+sessenta/gi, 'Giro 60') : s;
@@ -237,14 +248,17 @@ function travas(roteiro, noticias, cfg) {
   const dur = estimarDuracao(roteiro);
   if (dur < cfg.duracao_min_seg || dur > cfg.duracao_max_seg)
     alertas.push('duração estimada de ' + dur + ' s, fora da faixa de ' + cfg.duracao_min_seg + ' a ' + cfg.duracao_max_seg + ' s');
-  if (palavras(roteiro.gancho_fala) > 12) alertas.push('abertura longa (' + palavras(roteiro.gancho_fala) + ' palavras; o ideal é até 10)');
+  if (palavras(roteiro.gancho_fala) > 10) alertas.push('abertura longa (' + palavras(roteiro.gancho_fala) + ' palavras; o ideal é até 9)');
+  // abertura em forma de lista ("X, Y e mais") não prende: tem de ser 1 fato só
+  if (/\be mais\b/i.test(roteiro.gancho_fala || '') || (String(roteiro.gancho_fala || '').match(/,/g) || []).length >= 2)
+    alertas.push('abertura em forma de lista: o ideal é 1 fato só, o mais forte');
   // exceções: o nome do canal ("Giro 60") e "Covid-19" (as vozes leem "Giro sessenta" e "Covid dezenove" sem problema)
   const comDigito = falas(roteiro).filter(f => /\d/.test(f.replace(/giro\s*60/gi, '').replace(/covid-19/gi, '')));
   if (comDigito.length) alertas.push('número em algarismo na fala (a voz precisa de número por extenso): "' + comDigito[0].slice(0, 60) + '"');
   // cada notícia tem a sua cena, e o número da tela tem que aparecer nas matérias DAQUELA notícia
   const cenas = roteiro.cenas || [];
   const porN = new Map((noticias || []).map(n => [n.n, n]));
-  for (const n of noticias || []) if (!cenas.some(c => Number(c.noticia) === n.n)) alertas.push('a notícia ' + n.n + ' ficou sem cena no roteiro');
+  if (cenas.length && cenas.length < (cfg.noticias_minimo || 3)) alertas.push('só ' + cenas.length + ' notícia(s) no roteiro (mínimo ' + (cfg.noticias_minimo || 3) + ')');
   for (const [i, c] of cenas.entries()) {
     const n = porN.get(Number(c.noticia));
     if (!n) { alertas.push('a cena ' + (i + 1) + ' não diz de qual notícia é'); continue; }
@@ -314,6 +328,6 @@ function legendaRede(pauta, rede) {
 module.exports = {
   norm, palavras, host, limpa, naoConta, ehOficial, ehReconhecido, RECONHECIDOS, grupoSite, nomeVeiculo, emPortugues, chaves, mesmoAssunto, relevantes,
   dec, lerRss, naoENoticia, intercalar, STATUS, aplicarRegras, fontesUsadas, escolherNoticias,
-  PALAVRAS_POR_SEG, FECHAMENTO_FALA, FECHAMENTO_TELA, nomeDoCanal, estimarDuracao, numeros, travas,
+  PALAVRAS_POR_SEG, FECHAMENTO_FALA, FECHAMENTO_TELA, SERIES, serieDaEdicao, nomeDoCanal, estimarDuracao, numeros, travas,
   legendaRede, hashtagsFinais, fontesDoGiro, AVISO_IA,
 };

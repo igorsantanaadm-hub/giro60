@@ -46,6 +46,10 @@ body{font-family:Archivo,'Liberation Sans',Arial,sans-serif;color:${COR.branco};
 .foto img{width:100%;height:100%;object-fit:cover;display:block}
 .foto .credito{position:absolute;left:0;right:0;bottom:0;padding:14px 22px;font-size:26px;font-weight:500;color:#fff;
   background:linear-gradient(transparent, rgba(0,0,0,.7))}
+.foto .credito{display:flex;justify-content:space-between;gap:20px}
+.foto .credito b{font-weight:800;white-space:nowrap}
+.destaque{position:absolute;left:34px;top:34px;max-width:880px;background:${COR.amarelo};color:${COR.noite};font-size:92px;font-weight:900;
+  line-height:1;padding:16px 30px;border-radius:18px;box-shadow:0 14px 40px rgba(0,0,0,.45);letter-spacing:-1px}
 .semfoto{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:230px;font-weight:900;opacity:.25}
 .legenda{position:absolute;left:60px;right:60px;top:1385px;height:220px;display:flex;align-items:center;justify-content:center}
 .legenda div{font-size:64px;font-weight:800;line-height:1.12;text-align:center;background:rgba(7,20,40,.82);
@@ -75,7 +79,7 @@ function htmlTela(tipo, dados) {
     h += logo(190, 560, 150);
     h += `<div class="manchete" data-caber style="top:860px;height:260px;justify-content:center;text-align:center"><div style="font-size:96px">${destacar(dados.tela || 'Siga o *Giro 60*')}</div></div>`;
     h += `<div style="position:absolute;left:80px;right:80px;top:1170px;text-align:center;font-size:44px;font-weight:600;color:${COR.cinza};line-height:1.3">` +
-      `As notícias que importam em 60 segundos.<br>Checadas em 2 veículos, ${esc(dados.rotulo || 'duas vezes por dia')}.</div>`;
+      `As notícias que importam, rápido.<br>Checadas em 2 veículos, ${esc(dados.rotulo || 'duas vezes por dia')}.</div>`;
     if (dados.legenda) h += `<div class="legenda" data-caber style="top:1420px"><div>${destacar(dados.legenda)}</div></div>`;
     return h + AJUSTE;
   }
@@ -85,12 +89,18 @@ function htmlTela(tipo, dados) {
     h += '<div class="pontos">' + Array.from({ length: dados.total }, (_, i) =>
       `<i class="${i + 1 < dados.indice ? 'feito' : i + 1 === dados.indice ? 'agora' : ''}"></i>`).join('') + '</div>';
   }
-  const etiqueta = tipo === 'gancho' ? 'Giro de notícias' : dados.editoria;
+  const etiqueta = tipo === 'gancho' ? (dados.serie || 'Giro de notícias') : dados.editoria;
   if (etiqueta) h += `<div class="etiqueta" style="background:${tipo === 'gancho' ? COR.vermelho : corEditoria(dados.editoria)}">${esc(etiqueta)}</div>`;
   h += `<div class="manchete" data-caber><div>${destacar(dados.tela)}</div></div>`;
+  // destaque: o dado mais forte da notícia (número ou até 3 palavras), grande, em amarelo, sobre a foto
+  // fonte: os veículos que confirmaram a notícia (o diferencial do canal aparecendo na tela)
+  // texto longo diminui (até 12 letras: 92 px; até 20: 70 px; mais que isso: 54 px) para nunca estourar a foto
+  const tamDestaque = String(dados.destaque || '').length <= 12 ? '' : String(dados.destaque).length <= 20 ? ' style="font-size:70px"' : ' style="font-size:54px"';
+  const destaque = dados.destaque ? `<div class="destaque"${tamDestaque}>${esc(dados.destaque)}</div>` : '';
+  const fonte = dados.fonte ? `<b>Fonte: ${esc(dados.fonte)}</b>` : '';
   h += '<div class="foto">' + (dados.imagem
-    ? `<img src="${arq(dados.imagem)}"><div class="credito">Imagem ilustrativa${dados.credito ? ' · ' + esc(dados.credito) : ''}</div>`
-    : `<div class="semfoto" style="color:${corEditoria(dados.editoria)}">${tipo === 'cena' ? dados.indice : '60'}</div>`) + '</div>';
+    ? `<img src="${arq(dados.imagem)}"><div class="credito"><span>Imagem ilustrativa${dados.credito ? ' · ' + esc(dados.credito) : ''}</span>${fonte}</div>`
+    : `<div class="semfoto" style="color:${corEditoria(dados.editoria)}">${tipo === 'cena' ? dados.indice : '60'}</div>${fonte ? '<div class="credito"><span></span>' + fonte + '</div>' : ''}`) + destaque + '</div>';
   if (dados.legenda) h += `<div class="legenda" data-caber><div>${destacar(dados.legenda)}</div></div>`;
   return h + AJUSTE;
 }

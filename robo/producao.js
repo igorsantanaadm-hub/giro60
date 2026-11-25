@@ -51,16 +51,39 @@ function montarSegmentos(frases) {
   return segs;
 }
 
-// Zoom contínuo dentro de cada cena (e alternando o sentido, para variar)
-function calcularZoom(segs) {
-  const porCena = new Map();
-  for (const s of segs) porCena.set(s.cena, (porCena.get(s.cena) || 0) + s.duracao);
+// Quantas fotos cada notícia ganha: uma a cada ~5 s de fala, de 1 a 3 (puro, testável).
+// Devolve, para cada segmento (legenda), o número da foto dentro da cena (0, 1, 2) e o grupo de zoom.
+const SEGUNDOS_POR_FOTO = 5;
+function planoDeFotos(segs) {
+  const durCena = new Map();
+  for (const s of segs) if (s.tipo === 'cena') durCena.set(s.cena, (durCena.get(s.cena) || 0) + s.duracao);
+  const nFotos = new Map([...durCena].map(([cena, d]) => [cena, Math.max(1, Math.min(3, Math.round(d / SEGUNDOS_POR_FOTO)))]));
   const andado = new Map();
-  segs.forEach(s => {
-    const total = porCena.get(s.cena) || s.duracao;
+  for (const s of segs) {
+    if (s.tipo !== 'cena') { s.foto = 0; s.zoomGrupo = String(s.cena); continue; }
     const antes = andado.get(s.cena) || 0;
     andado.set(s.cena, antes + s.duracao);
-    const paraFora = s.cena % 2 === 1;   // cenas ímpares afastam, pares aproximam
+    // a foto é a do momento em que a legenda começa (a legenda nunca é cortada no meio)
+    s.foto = Math.min(nFotos.get(s.cena) - 1, Math.floor(antes / durCena.get(s.cena) * nFotos.get(s.cena) + 1e-9));
+    s.zoomGrupo = s.cena + '-' + s.foto;
+  }
+  return nFotos;
+}
+
+// Zoom contínuo dentro de cada foto (e alternando o sentido, para variar)
+function calcularZoom(segs) {
+  const grupo = s => s.zoomGrupo != null ? s.zoomGrupo : String(s.cena);
+  const porCena = new Map();
+  for (const s of segs) porCena.set(grupo(s), (porCena.get(grupo(s)) || 0) + s.duracao);
+  const andado = new Map();
+  let ordem = 0; const sentido = new Map();
+  segs.forEach(s => {
+    const g = grupo(s);
+    if (!sentido.has(g)) sentido.set(g, ordem++ % 2 === 1);   // grupos alternados afastam / aproximam
+    const total = porCena.get(g) || s.duracao;
+    const antes = andado.get(g) || 0;
+    andado.set(g, antes + s.duracao);
+    const paraFora = sentido.get(g);
     const a = antes / total, b = (antes + s.duracao) / total;
     s.zoomInicio = paraFora ? 1 - a : a;
     s.zoomFim = paraFora ? 1 - b : b;
@@ -81,20 +104,36 @@ async function produzir(pauta, pasta, opcoes = {}) {
     const durs = voz.repartirDuracao(b.frases.map(f => f.texto), narr.audios[i].duracao);
     b.frases.forEach((f, j) => { f.duracao = durs[j]; frases.push(f); });
   });
-  const segs = calcularZoom(montarSegmentos(frases));
+  const segs = montarSegmentos(frases);
+  const nFotos = planoDeFotos(segs);
+  calcularZoom(segs);
 
-  // 2. fotos ilustrativas: uma por notícia (a abertura usa a da primeira notícia). Sem repetir foto no mesmo vídeo.
-  const prompts = (k.cenas || []).map(x => x.imagem_prompt);
-  const fotos = [];
+  // 2. fotos ilustrativas: de 1 a 3 por notícia, conforme a duração (a abertura usa a 1ª da primeira notícia).
+  // Os termos da cena são usados em rodízio; o mesmo termo repetido traz outra foto (nunca repete foto no vídeo).
+  const prompts = [];
+  const fotos = [];   // fotos[cena][n]
   const usadas = new Set();
-  for (const [i, termo] of prompts.entries()) {
-    const destino = path.join(pasta, 'foto' + i + '.jpg');
-    const pronta = (opcoes.imagensProntas || {})[i];
-    if (pronta && fs.existsSync(pronta)) { fs.copyFileSync(pronta, destino); fotos.push({ arquivo: destino, credito: '' }); continue; }
-    c.log('2/4 foto ' + (i + 1) + '/' + prompts.length + ': ' + termo);
-    fotos.push(await fotosBanco.buscarFoto(termo, destino, usadas));
+  for (const [i, cena] of (k.cenas || []).entries()) {
+    const termos = (cena.imagens && cena.imagens.length ? cena.imagens : [cena.imagem_prompt]).filter(Boolean);
+    fotos[i] = [];
+    for (let n = 0; n < (nFotos.get(i) || 1); n++) {
+      const termo = termos[n % termos.length];
+      prompts.push(termo);
+      const destino = path.join(pasta, 'foto' + i + '-' + n + '.jpg');
+      const pronta = n === 0 && (opcoes.imagensProntas || {})[i];
+      if (pronta && fs.existsSync(pronta)) { fs.copyFileSync(pronta, destino); fotos[i].push({ arquivo: destino, credito: '' }); continue; }
+      c.log('2/4 foto da notícia ' + (i + 1) + ' (' + (n + 1) + '/' + nFotos.get(i) + '): ' + termo);
+      // se a 2ª ou 3ª não vier, a cena continua com a anterior (nunca fica sem nada se a 1ª veio)
+      fotos[i].push((await fotosBanco.buscarFoto(termo, destino, usadas)) || fotos[i][n - 1] || null);
+    }
   }
-  const fotoDoSegmento = s => s.tipo === 'fechamento' ? null : fotos[s.tipo === 'gancho' ? 0 : s.cena] || null;
+  const fotoDoSegmento = s => s.tipo === 'fechamento' ? null : ((fotos[s.tipo === 'gancho' ? 0 : s.cena] || [])[s.tipo === 'gancho' ? 0 : s.foto] || null);
+  // fonte na tela: os 2 veículos principais de cada notícia (o diferencial do canal: checagem aparecendo)
+  const fonteDaCena = cena => {
+    const n = (pauta.noticias || []).find(x => x.n === cena.noticia);
+    const a = n && n.checagem && n.checagem.afirmacoes && n.checagem.afirmacoes[0];
+    return a && a.veiculos ? a.veiculos.slice(0, 2).join(' · ') : '';
+  };
 
   // 3. telas (uma por legenda)
   const total = (k.cenas || []).length;
@@ -106,9 +145,12 @@ async function produzir(pauta, pasta, opcoes = {}) {
   await v.renderizar(segs.map((s, i) => {
     const foto = fotoDoSegmento(s);
     const cena = s.tipo === 'cena' ? k.cenas[s.cena] : null;
+    const principal = (k.cenas || [])[0] || {};
     return {
       html: v.htmlTela(s.tipo, { tela: s.tela, legenda: s.legenda, imagem: foto && foto.arquivo, credito: foto && foto.credito,
-        editoria: cena ? cena.editoria : '', indice: s.cena + 1, total, rotulo: s.tipo === 'fechamento' ? rotuloFechamento : rotulo }),
+        editoria: cena ? cena.editoria : '', indice: s.cena + 1, total, rotulo: s.tipo === 'fechamento' ? rotuloFechamento : rotulo,
+        serie: k.serie || '', destaque: cena ? cena.destaque : (s.tipo === 'gancho' ? principal.destaque : ''),
+        fonte: cena ? fonteDaCena(cena) : '' }),
       destino: (s.tela_png = path.join(pasta, 'tela' + String(i).padStart(2, '0') + '.png')),
     };
   }));
@@ -118,7 +160,8 @@ async function produzir(pauta, pasta, opcoes = {}) {
   c.log('4/4 montagem');
   const trilha = opcoes.semTrilha ? null : video.acharTrilha();
   const mp4 = video.montar(segs, narr.audios.map(a => a.destino), pasta, path.join(pasta, pauta.id + '.mp4'), trilha);
-  return { mp4, segs, frases, prompts, imagens: fotos.filter(Boolean).map(f => f.arquivo), semFoto: fotos.filter(f => !f).length,
+  const todas = [].concat(...fotos);
+  return { mp4, segs, frases, prompts, imagens: [...new Set(todas.filter(Boolean).map(f => f.arquivo))], semFoto: fotos.filter(l => !l[0]).length,
     voz: narr.motor, trilha: trilha && trilha.info, checagem: video.conferir(mp4, c.lerConfig()) };
 }
 
@@ -212,4 +255,4 @@ async function principal() {
 }
 
 if (require.main === module) principal();
-module.exports = { montarFrases, montarBlocos, montarSegmentos, calcularZoom, produzir, precisaVideo, filaDeProducao, BOTOES_VIDEO };
+module.exports = { planoDeFotos, SEGUNDOS_POR_FOTO, montarFrases, montarBlocos, montarSegmentos, calcularZoom, produzir, precisaVideo, filaDeProducao, BOTOES_VIDEO };

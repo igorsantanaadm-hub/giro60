@@ -71,7 +71,8 @@ async function coletar(cfg, usados, agora = Date.now()) {
 async function triagem(cfg, candidatos, usados) {
   const schema = { type: 'OBJECT', properties: { itens: { type: 'ARRAY', items: { type: 'OBJECT', properties: {
     id: { type: 'INTEGER' }, nota: { type: 'INTEGER' }, assunto: { type: 'STRING' }, editoria: { type: 'STRING', enum: cfg.editorias },
-  }, required: ['id', 'nota', 'assunto', 'editoria'] } } }, required: ['itens'] };
+    violencia: { type: 'BOOLEAN' },
+  }, required: ['id', 'nota', 'assunto', 'editoria', 'violencia'] } } }, required: ['itens'] };
   const notas = new Map();
   const LOTE = 60;
   let lotes = 0, falhas = 0;
@@ -88,7 +89,7 @@ async function triagem(cfg, candidatos, usados) {
   if (lotes && falhas === lotes) throw new Error('a triagem falhou em todos os lotes (a IA não respondeu). Não é falta de notícia: rode de novo mais tarde.');
   // ordena por nota (empate: a mais recente) e fica com 1 manchete por assunto
   const ordenadas = candidatos.filter(x => notas.has(x.id)).map(x => Object.assign(x, {
-    nota: Number(notas.get(x.id).nota) || 0, assunto: notas.get(x.id).assunto || x.titulo, editoria: notas.get(x.id).editoria || '',
+    nota: Number(notas.get(x.id).nota) || 0, assunto: notas.get(x.id).assunto || x.titulo, editoria: notas.get(x.id).editoria || '', violencia: !!notas.get(x.id).violencia,
   })).filter(x => x.nota >= 5).sort((a, b) => b.nota - a.nota || b.data - a.data);
   const escolhidas = [];
   for (const x of ordenadas) {
@@ -101,10 +102,13 @@ async function triagem(cfg, candidatos, usados) {
 
 // Ordem de checagem: primeiro as que equilibram as editorias (até 2 de cada), depois o resto
 function ordemDeChecagem(escolhidas, limite) {
+  // e só 1 de violência na frente (o giro só usa 1; checar outras gasta crédito à toa)
   const conta = {}, primeiro = [], depois = [];
+  let violentas = 0;
   for (const x of escolhidas) {
     const ed = r.norm(x.editoria) || 'outras';
-    if ((conta[ed] || 0) < 2) { conta[ed] = (conta[ed] || 0) + 1; primeiro.push(x); } else depois.push(x);
+    if ((conta[ed] || 0) < 2 && !(x.violencia && violentas >= 1)) { conta[ed] = (conta[ed] || 0) + 1; if (x.violencia) violentas++; primeiro.push(x); }
+    else depois.push(x);
   }
   return primeiro.concat(depois).slice(0, limite);
 }
@@ -158,27 +162,52 @@ async function escrever(cfg, noticias, edicao, extra) {
   const schema = { type: 'OBJECT', properties: {
     gancho_fala: { type: 'STRING' }, gancho_tela: { type: 'STRING' },
     cenas: { type: 'ARRAY', items: { type: 'OBJECT', properties: {
-      noticia: { type: 'INTEGER' }, fala: { type: 'STRING' }, tela: { type: 'STRING' }, editoria: { type: 'STRING' }, imagem_prompt: { type: 'STRING' },
-    }, required: ['noticia', 'fala', 'tela', 'editoria', 'imagem_prompt'] } },
+      noticia: { type: 'INTEGER' }, fala: { type: 'STRING' }, tela: { type: 'STRING' }, editoria: { type: 'STRING' },
+      destaque: { type: 'STRING' }, imagens: { type: 'ARRAY', items: { type: 'STRING' } },
+    }, required: ['noticia', 'fala', 'tela', 'editoria', 'destaque', 'imagens'] } },
     titulo: { type: 'STRING' }, descricao: { type: 'STRING' }, pergunta: { type: 'STRING' }, hashtags: { type: 'ARRAY', items: { type: 'STRING' } },
   }, required: ['gancho_fala', 'gancho_tela', 'cenas', 'titulo', 'descricao', 'pergunta', 'hashtags'] };
-  const pedido = 'EDIÇÃO: ' + (edicao ? edicao.nome + ' de ' + c.dataBR(new Date(edicao.publicar_em)) : c.dataBR()) +
-    '\nFECHAMENTO FIXO (já incluído pelo sistema, conte no tempo): "' + r.FECHAMENTO_FALA + '"\n\n' + blocoNoticias(noticias) + (extra ? '\n\n' + extra : '');
-  const sistema = P.ROTEIRO.replace('{MAX}', cfg.duracao_max_seg || 62);
-  const k = await s.gemini(cfg, sistema, pedido, schema, 0.5, 'Roteiro');
-  // o código garante a ordem das cenas e o fechamento (a IA às vezes embaralha ou inventa outro CTA)
-  k.cenas = (k.cenas || []).filter(x => noticias.some(n => n.n === Number(x.noticia))).sort((a, b) => a.noticia - b.noticia);
-  k.fechamento_fala = r.FECHAMENTO_FALA;
-  k.fechamento_tela = r.FECHAMENTO_TELA;
+  const serie = r.serieDaEdicao(edicao && edicao.nome);
+  const pedido = 'SÉRIE: ' + serie.nome + ' de ' + c.dataBR(edicao ? new Date(edicao.publicar_em) : new Date()) +
+    '\nFECHAMENTO FIXO (já incluído pelo sistema, conte no tempo): "' + serie.fala + '"\n\n' + blocoNoticias(noticias) + (extra ? '\n\n' + extra : '');
+  const nmax = Math.min(noticias.length, cfg.noticias_por_giro || 5);
+  const sistema = P.ROTEIRO.replace('{MIN}', cfg.duracao_min_seg || 30).replace('{MAX}', cfg.duracao_max_seg || 75)
+    .replace('{NMIN}', Math.min(cfg.noticias_minimo || 3, nmax)).replace('{NMAX}', nmax);
+  return arrumarRoteiro(await s.gemini(cfg, sistema, pedido, schema, 0.6, 'Roteiro'), noticias, serie);
+}
+
+// O código confere o que a IA devolveu (puro, testável): só notícias que existem, sem repetir, na ordem de impacto
+// que a IA escolheu; termos de foto em lista (1 a 3); fechamento da série; nome do canal.
+function arrumarRoteiro(k, noticias, serie) {
+  const vistas = new Set();
+  k.cenas = (k.cenas || []).filter(x => {
+    const n = Number(x.noticia);
+    if (!noticias.some(y => y.n === n) || vistas.has(n)) return false;
+    vistas.add(n); x.noticia = n; return true;
+  });
+  for (const x of k.cenas) {
+    x.imagens = (Array.isArray(x.imagens) ? x.imagens : [x.imagem_prompt]).map(s2 => String(s2 || '').trim()).filter(Boolean).slice(0, 3);
+    x.imagem_prompt = x.imagens[0] || '';   // compatível com o resto do robô ("cena 2: ..." troca esta)
+    x.destaque = String(x.destaque || '').trim().slice(0, 30);
+  }
+  k.fechamento_fala = serie.fala;
+  k.fechamento_tela = serie.tela;
+  k.serie = serie.nome;
   return r.nomeDoCanal(k);
+}
+
+// Notícias que entraram no roteiro (na ordem dele) e as que a IA deixou de fora (ficam guardadas para um ajuste)
+function separarNoticias(todas, roteiro) {
+  const usadas = (roteiro.cenas || []).map(x => todas.find(n => n.n === x.noticia)).filter(Boolean);
+  return { usadas, fora: todas.filter(n => !usadas.includes(n)) };
 }
 
 // ------------------------------------------------------------------ 5. revisão do roteiro
 async function revisar(cfg, roteiro, noticias) {
   const schema = { type: 'OBJECT', properties: {
     detalhes_sem_fonte: { type: 'ARRAY', items: { type: 'STRING' } }, opiniao: { type: 'ARRAY', items: { type: 'STRING' } },
-    troca_de_noticia: { type: 'ARRAY', items: { type: 'STRING' } },
-  }, required: ['detalhes_sem_fonte', 'opiniao', 'troca_de_noticia'] };
+    troca_de_noticia: { type: 'ARRAY', items: { type: 'STRING' } }, impacto_sem_fonte: { type: 'ARRAY', items: { type: 'STRING' } },
+  }, required: ['detalhes_sem_fonte', 'opiniao', 'troca_de_noticia', 'impacto_sem_fonte'] };
   const texto = ['ABERTURA: "' + roteiro.gancho_fala + '" | tela "' + roteiro.gancho_tela + '"']
     .concat((roteiro.cenas || []).map((x, i) => 'CENA ' + (i + 1) + ' (notícia ' + x.noticia + '): "' + x.fala + '" | tela "' + x.tela + '"'))
     .concat(['TÍTULO: ' + roteiro.titulo, 'PERGUNTA: ' + roteiro.pergunta]).join('\n');
@@ -186,7 +215,8 @@ async function revisar(cfg, roteiro, noticias) {
     const v = await s.gemini(cfg, P.REVISAO, 'FATOS CHECADOS:\n' + blocoNoticias(noticias) + '\n\nROTEIRO:\n' + texto, schema, 0, 'Revisão');
     return (v.detalhes_sem_fonte || []).map(d => 'detalhe sem fonte: ' + d)
       .concat((v.opiniao || []).map(d => 'opinião/adjetivo: ' + d))
-      .concat((v.troca_de_noticia || []).map(d => 'notícias misturadas: ' + d));
+      .concat((v.troca_de_noticia || []).map(d => 'notícias misturadas: ' + d))
+      .concat((v.impacto_sem_fonte || []).map(d => 'impacto sem fonte: ' + d));
   } catch (e) {
     return ['revisão automática não rodou (' + e.message.slice(0, 80) + '): confira o roteiro com atenção'];
   }
@@ -195,9 +225,13 @@ async function revisar(cfg, roteiro, noticias) {
 // Ajuste pedido pelo Telegram (novo gancho, mais curto, instrução livre): reescreve e reconfere.
 // Os fatos e as fontes nunca mudam: só o texto.
 async function refazerRoteiro(cfg, pauta, instrucao) {
-  const novo = await escrever(cfg, pauta.noticias, pauta.edicao,
+  const todas = (pauta.noticias || []).concat(pauta.noticias_fora || []);   // pode trazer de volta uma que ficou de fora
+  const novo = await escrever(cfg, todas, pauta.edicao,
     'ROTEIRO ATUAL (JSON):\n' + JSON.stringify(pauta.roteiro) + '\n\nPEDIDO DE AJUSTE DO DONO DO CANAL: ' + instrucao +
-    '\nMantenha todas as regras (só os fatos checados, números por extenso na fala, tom neutro).');
+    '\nMantenha todas as regras (só os fatos checados, números por extenso na fala, sem tomar lado).');
+  const sep = separarNoticias(todas, novo);
+  pauta.noticias = sep.usadas;
+  pauta.noticias_fora = sep.fora;
   pauta.roteiro = novo;
   pauta.versao = (pauta.versao || 1) + 1;
   pauta.duracao_estimada = r.estimarDuracao(novo);
@@ -210,7 +244,7 @@ async function refazerRoteiro(cfg, pauta, instrucao) {
 function formatarPauta(p) {
   const k = p.roteiro;
   const l = [];
-  l.push('📰 GIRO 60 — edição da ' + p.edicao.nome + ' (' + ag.diaHoraBR(p.edicao.publicar_em) + ') · ' + p.id);
+  l.push('📰 GIRO 60 — ' + (k.serie || 'edição da ' + p.edicao.nome) + ' (' + ag.diaHoraBR(p.edicao.publicar_em) + ') · ' + p.id);
   l.push('⏳ Vale até ' + ag.diaHoraBR(p.vence_em) + ' (depois disso vira notícia velha e o robô não publica)');
   for (const n of p.noticias) {
     l.push('');
@@ -223,8 +257,11 @@ function formatarPauta(p) {
   l.push('');
   l.push('🎬 Roteiro (~' + p.duracao_estimada + ' s):');
   l.push('ABERTURA: ' + k.gancho_fala + '  |  tela: ' + k.gancho_tela);
-  for (const x of k.cenas || []) l.push((NUM[x.noticia] || x.noticia) + ' ' + x.fala + '  |  tela: ' + x.tela + '  |  foto: ' + x.imagem_prompt);
+  for (const x of k.cenas || []) l.push((NUM[x.noticia] || x.noticia) + ' ' + x.fala + '  |  tela: ' + x.tela +
+    (x.destaque ? '  |  destaque: ' + x.destaque : '') + '  |  fotos: ' + (x.imagens || [x.imagem_prompt]).join(' / '));
   l.push('FIM: ' + k.fechamento_fala);
+  if ((p.noticias_fora || []).length) l.push('🗂️ Checadas, mas fora do roteiro: ' + p.noticias_fora.map(n => n.assunto).join(' · ') +
+    ' (para incluir, responda pedindo)');
   l.push('');
   l.push('📝 Título: ' + k.titulo);
   if (p.alertas.length) { l.push(''); l.push('⚠️ Alertas:'); for (const a of p.alertas) l.push('• ' + a); }
@@ -266,7 +303,7 @@ async function principal() {
         c.acrescentarJsonl(c.ARQ.temas, Object.assign(registro, { status: 'barrada', motivo: 'checagem: ' + String(checagem.motivo).slice(0, 200) }));
         continue;
       }
-      aprovadas.push({ manchete: x.titulo, veiculo: x.veiculo, link: x.link, assunto: x.assunto, editoria: x.editoria, nota: x.nota, checagem,
+      aprovadas.push({ manchete: x.titulo, veiculo: x.veiculo, link: x.link, assunto: x.assunto, editoria: x.editoria, nota: x.nota, violencia: !!x.violencia, checagem,
         fontes: fontes.map(({ n, titulo, url, dominio, data, trecho, completo }) => ({ n, titulo, url, dominio, data, trecho, completo })) });
     }
     if (aprovadas.length < (cfg.noticias_minimo || 3)) {
@@ -277,15 +314,17 @@ async function principal() {
 
     // 4 e 5. roteiro e revisão
     passo = 'roteiro';
-    const noticias = r.escolherNoticias(aprovadas, meta);
-    const roteiro = await escrever(cfg, noticias, edicao);
+    const candidatas = r.escolherNoticias(aprovadas, meta);
+    const roteiro = await escrever(cfg, candidatas, edicao);
+    // a IA escolhe de 3 a 5 e a ordem de impacto: o giro guarda as usadas (na ordem dela) e as que ficaram de fora
+    const { usadas: noticias, fora: noticiasFora } = separarNoticias(candidatas, roteiro);
     const id = c.novoId(proximoNumero(agora), agora);
     const pauta = {
       id, criada_em: hoje, status: 'aguardando', categoria: 'giro', edicao,
       // vale X horas depois de criado, e nunca menos que 1 h depois do horário da edição (giro feito à mão de manhã para a noite)
       vence_em: new Date(Math.max(agora.getTime() + (cfg.validade_horas || 9) * 3600000, Date.parse(edicao.publicar_em) + 3600000)).toISOString(),
       tema: noticias.map(n => n.assunto).join(' · '),
-      noticias, roteiro, duracao_estimada: r.estimarDuracao(roteiro),
+      noticias, noticias_fora: noticiasFora, roteiro, duracao_estimada: r.estimarDuracao(roteiro),
       alertas: r.travas(roteiro, noticias, cfg).concat(await revisar(cfg, roteiro, noticias)),
       historico: [{ ts: hoje, acao: 'criada' }],
     };
@@ -311,4 +350,4 @@ async function principal() {
 }
 
 if (require.main === module) principal();
-module.exports = { principal, coletar, formatarPauta, escrever, revisar, refazerRoteiro, assuntosUsados, proximoNumero, ordemDeChecagem, jaTemGiro, blocoNoticias };
+module.exports = { arrumarRoteiro, separarNoticias, principal, coletar, formatarPauta, escrever, revisar, refazerRoteiro, assuntosUsados, proximoNumero, ordemDeChecagem, jaTemGiro, blocoNoticias };

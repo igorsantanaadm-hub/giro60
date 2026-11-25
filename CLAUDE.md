@@ -2,7 +2,7 @@
 
 ## O que é este repositório
 Robô que produz **2 giros de notícias por dia** (manhã e noite) para o canal **Giro 60**: um vídeo vertical de ~60 s
-com as 5 notícias mais importantes, narrado por IA, com fotos ilustrativas de banco de imagens.
+com 3 a 5 notícias, na ordem de impacto, narrado por IA, com fotos ilustrativas de banco de imagens.
 Publica no Instagram e no Facebook (API da Meta) e no YouTube e no TikTok (Buffer). O Igor só aprova pelo Telegram.
 
 Nasceu de dois robôs irmãos: o **motor** (Telegram, cliques, Cloudflare, produção, voz, Meta, Buffer) é do
@@ -26,7 +26,11 @@ Igor: pouca experiência com programação, constrói com IA. Portanto:
 7. **Notícia estraga.** Cada giro tem `vence_em` (config `validade_horas`); depois disso o robô não produz nem publica.
 
 ## Linha editorial (checada por código, não só por prompt)
-- **Neutro e factual**, como telejornal. Sem opinião, ironia ou adjetivo de valor (lista em `palavras_proibidas`).
+- **Factual e sem tomar lado, com linguagem que prende** (decisão de 25/11/2026: objetivo é crescer seguidores, público
+  brasileiro geral). Frases de impacto ("isso mexe no seu bolso") só quando a checagem sustenta. Sem opinião, ironia,
+  torcida ou adjetivo de valor (lista em `palavras_proibidas`).
+- Abertura: 1 fato só, o mais forte, até 9 palavras (nunca lista). De 3 a 5 notícias na ordem de impacto, 30 a 75 s.
+  Séries: manhã = "Giro da manhã", noite = "Resumo do dia". No máximo 1 notícia de violência por giro.
 - **Nunca imputar crime sem condenação**: "investigado", "suspeito", "acusado de".
 - Cada notícia: fato central confirmado por **2 veículos independentes** ou **1 fonte oficial** (.gov.br, .leg.br, .jus.br…).
   Texto de agência republicado em vários sites conta como 1 veículo (`regras.js → aplicarRegras`).

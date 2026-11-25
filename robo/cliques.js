@@ -251,6 +251,7 @@ function trocarImagem(pauta, texto) {
   const i = m[2] ? Number(m[2]) - 1 : 0;
   if (!(i >= 0 && i < cenas.length)) return 'O giro tem ' + cenas.length + ' cenas; não achei a cena ' + m[2] + '.';
   cenas[i].imagem_prompt = desc;
+  cenas[i].imagens = [desc];   // a lista de fotos da cena passa a ser só esta
   return 'Foto da cena ' + (i + 1) + ' trocada' + (i === 0 ? ' (vale também para a abertura)' : '') + '.';
 }
 

@@ -19,7 +19,7 @@ edicoes:
 validade_horas: 9                 # giro não publicado X horas depois de criado vira notícia velha: o robô não publica
 
 # ---------------------------------------------------------------- pautas
-noticias_por_giro: 5              # quantas notícias entram em cada giro de 60 s
+noticias_por_giro: 5              # MÁXIMO de notícias num giro: a IA escolhe de noticias_minimo a este número, na ordem de impacto
 noticias_minimo: 3                # com menos notícias checadas do que isso, o giro não sai (avisa no Telegram)
 candidatas_checadas: 10           # quantas notícias o robô checa, no máximo, para chegar no giro (1 crédito da Tavily cada)
 janela_horas: 14                  # só notícias publicadas nas últimas X horas
@@ -75,8 +75,8 @@ fontes_ignoradas:
   - bcharts.com.br
 
 # ---------------------------------------------------------------- vídeo
-duracao_min_seg: 45
-duracao_max_seg: 62
+duracao_min_seg: 30               # a duração varia com o dia: dia fraco, vídeo curto (decisão de 25/11/2026)
+duracao_max_seg: 75
 # Voz: "gemini" (mais natural; 1 pedido por vídeo na cota grátis) ou "kokoro" (roda no servidor).
 # Se o Gemini falhar, o vídeo sai com o Kokoro (avisa no Telegram). Rode "Amostras de voz" para ouvir as opções.
 voz_motor: gemini

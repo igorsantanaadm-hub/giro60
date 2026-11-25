@@ -40,7 +40,7 @@ function pautaTeste() {
     edicao: { nome: 'manhã', texto: '07:30', publicar_em: '2026-11-24T10:30:00.000Z' }, vence_em: '2026-11-24T17:37:00.000Z',
     tema: 'teste', noticias, duracao_estimada: 50, alertas: [], historico: [],
     roteiro: {
-      gancho_fala: 'Inflação desacelera, Senado aprova reforma e mais no Giro 60.', gancho_tela: 'Giro da manhã',
+      gancho_fala: 'Inflação desacelera: zero vírgula quatro por cento em outubro.', gancho_tela: 'Giro da manhã',
       cenas: [
         { noticia: 1, editoria: 'economia', fala: 'A inflação de outubro ficou em zero vírgula quatro por cento, segundo o IBGE. É a menor taxa para o mês em três anos.', tela: 'Inflação de outubro: 0,4%', imagem_prompt: 'supermarket shelves prices' },
         { noticia: 2, editoria: 'política', fala: 'O Senado aprovou a reforma do setor elétrico por cinquenta e dois votos a dezoito. O texto segue para a Câmara.', tela: 'Senado aprova reforma elétrica', imagem_prompt: 'power lines sunset' },
@@ -258,7 +258,67 @@ t('travas: algarismo na fala, número inventado na tela, opinião e notícia sem
   assert.ok(alertas.includes('algarismo'), alertas);
   assert.ok(alertas.includes('número 60'), alertas);
   assert.ok(alertas.includes('"absurdo"'), alertas);
-  assert.ok(alertas.includes('notícia 3 ficou sem cena'), alertas);
+  assert.ok(alertas.includes('só 2 notícia(s) no roteiro'), alertas);
+});
+
+// ================================================================== conteúdo, fase 1 (25/11)
+t('abertura: lista ("X, Y e mais") e abertura longa dão alerta; 1 fato curto passa', () => {
+  const base = pautaTeste();
+  const al = g => r.travas(Object.assign({}, base.roteiro, { gancho_fala: g }), base.noticias, Object.assign({}, cfg, { duracao_min_seg: 10 })).join(' | ');
+  assert.ok(al('Governo demite policial, casos de covid sobem e mais no Giro 60.').includes('forma de lista'));
+  assert.ok(al('Inflação desacelera e Senado aprova reforma e mais coisas hoje no país.').includes('abertura longa'));
+  assert.strictEqual(al('Covid volta a subir: dezessete mil casos por semana.'), '');
+});
+
+t('roteiro flexível: a IA escolhe 3 a 5 na ordem de impacto; o código tira repetida e inventada, põe fechamento da série', () => {
+  const p = pautaTeste();
+  const k = pa.arrumarRoteiro({ gancho_fala: 'x', cenas: [
+    { noticia: 3, fala: 'a', tela: 'a', imagens: ['soccer stadium', 'football fans', 'trophy', 'extra'], destaque: '2 a 0' },
+    { noticia: 1, fala: 'b', tela: 'b', imagem_prompt: 'supermarket' },
+    { noticia: 3, fala: 'repetida', tela: 'c', imagens: ['x'] },
+    { noticia: 9, fala: 'inventada', tela: 'd', imagens: ['y'] }] }, p.noticias, r.serieDaEdicao('noite'));
+  assert.deepStrictEqual(k.cenas.map(x => x.noticia), [3, 1], 'mantém a ordem de impacto da IA, sem repetida nem inventada');
+  assert.deepStrictEqual(k.cenas[0].imagens, ['soccer stadium', 'football fans', 'trophy']);
+  assert.strictEqual(k.cenas[0].imagem_prompt, 'soccer stadium');
+  assert.deepStrictEqual(k.cenas[1].imagens, ['supermarket']);
+  assert.strictEqual(k.serie, 'Resumo do dia');
+  assert.ok(k.fechamento_fala.includes('resumo do dia') && k.fechamento_fala.includes('Amanhã cedo'));
+  assert.strictEqual(r.serieDaEdicao('manhã').nome, 'Giro da manhã');
+  const sep = pa.separarNoticias(p.noticias, k);
+  assert.deepStrictEqual(sep.usadas.map(n => n.n), [3, 1]);
+  assert.deepStrictEqual(sep.fora.map(n => n.n), [2]);
+});
+
+t('seleção: no máximo 1 notícia de violência por giro (na escolha e na ordem de checagem)', () => {
+  const a = (assunto, editoria, violencia) => ({ assunto, manchete: assunto, editoria, violencia });
+  const giro = r.escolherNoticias([a('Ataque em escola deixa feridos', 'Brasil', true), a('Guerra: bombardeio em cidade', 'mundo', true),
+    a('Inflação de outubro fica em 0,4%', 'economia', false), a('Vacina nova contra dengue aprovada', 'saúde e ciência', false)], 4);
+  assert.strictEqual(giro.filter(x => x.violencia).length, 1);
+  assert.strictEqual(giro.length, 3);
+  const ordem = pa.ordemDeChecagem([{ titulo: 'a', editoria: 'Brasil', violencia: true }, { titulo: 'b', editoria: 'mundo', violencia: true },
+    { titulo: 'c', editoria: 'economia' }], 3);
+  assert.deepStrictEqual(ordem.map(o => o.titulo), ['a', 'c', 'b']);
+});
+
+t('fotos por notícia: 1 a cada ~5 s (até 3), trocando no começo de uma legenda; o zoom recomeça a cada foto', () => {
+  const seg = (tipo, cena, duracao) => ({ tipo, cena, duracao });
+  const segs = [seg('gancho', -1, 2), seg('cena', 0, 4), seg('cena', 0, 4), seg('cena', 0, 4), seg('cena', 1, 3), seg('cena', 2, 30), seg('fechamento', -2, 3)];
+  const n = pr.planoDeFotos(segs);
+  assert.deepStrictEqual([n.get(0), n.get(1), n.get(2)], [2, 1, 3]);
+  assert.deepStrictEqual(segs.map(s => s.foto), [0, 0, 0, 1, 0, 0, 0]);
+  pr.calcularZoom(segs);
+  assert.strictEqual(segs[3].zoomGrupo, '0-1');
+  assert.ok(segs[3].zoomInicio === 0 || segs[3].zoomInicio === 1, 'foto nova começa o zoom do zero');
+});
+
+t('visual: destaque grande, fonte na tela e nome da série na abertura', () => {
+  const h = v.htmlTela('cena', { tela: 'Covid volta a subir', destaque: '17 mil', fonte: 'g1 · Folha', imagem: '/tmp/f.jpg', credito: 'Pexels', editoria: 'saúde e ciência', indice: 1, total: 4 });
+  assert.ok(h.includes('<div class="destaque">17 mil</div>') && h.includes('Fonte: g1 · Folha'));
+  assert.ok(v.htmlTela('cena', { tela: 'x', destaque: 'Reforma da previdência aprovada', indice: 1, total: 1 }).includes('font-size:54px'), 'destaque longo diminui');
+  const sem = v.htmlTela('cena', { tela: 'x', fonte: 'Agência Brasil', indice: 2, total: 4 });
+  assert.ok(sem.includes('Fonte: Agência Brasil') && !sem.includes('class="destaque"'));
+  assert.ok(v.htmlTela('gancho', { tela: 'x', serie: 'Resumo do dia' }).includes('>Resumo do dia<'));
+  assert.ok(!v.htmlTela('cena', { tela: 'x', destaque: '<b>oi</b>', indice: 1, total: 1 }).includes('<b>oi</b>'), 'destaque é texto, nunca HTML');
 });
 
 t('nome do canal: "Giro sessenta" vira "Giro 60" no título, na tela e na fala', () => {
