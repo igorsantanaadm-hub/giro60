@@ -363,6 +363,9 @@ async function bufferAutomatico(pauta, quandoIso, auto) {
   for (const a of auto) {
     const atual = pauta.buffer_auto[a.servico];
     if (atual && quandoIso && atual.quando === quandoIso) continue;              // já está agendado nesse horário
+    // já foi como "publicar agora" (quando = null): já saiu, nunca refaz. Sem isto, um novo 📤 (para tentar de novo
+    // só o Instagram) apagava e recriava o post, duplicando no TikTok e no YouTube (achado em 25/11/2026)
+    if (atual && atual.quando === null) continue;
     if (atual && atual.id) { try { await b.apagarPost(atual.id); } catch (e) { c.log('não apaguei o post antigo ' + atual.id + ': ' + e.message); } }
     delete pauta.buffer_auto[a.servico];
     pendentes.push(a);
