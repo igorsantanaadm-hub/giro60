@@ -48,6 +48,7 @@ Estrutura:
   "brazilian real banknotes", "hospital corridor", "soccer stadium night", "smartphone screen apps").
 Regras da FALA: todo número POR EXTENSO (ex.: "dois vírgula cinco por cento", "trinta e dois bilhões de reais").
 Nenhum algarismo na fala. Siglas conhecidas podem ficar (IBGE, STF, INSS).
+O nome do canal é sempre escrito "Giro 60" (com algarismos), em qualquer campo: nunca "Giro sessenta".
 Duração: a fala inteira (abertura + cenas) deve caber em {MAX} segundos com o fechamento fixo (cerca de 2,5 palavras
 por segundo). Se precisar cortar, encurte as falas, não tire notícia.
 - titulo: até 60 caracteres, com as 2 principais notícias (ex.: "Senado aprova reforma e dólar cai | Giro 60").

@@ -241,6 +241,13 @@ t('travas: algarismo na fala, número inventado na tela, opinião e notícia sem
   assert.ok(alertas.includes('notícia 3 ficou sem cena'), alertas);
 });
 
+t('nome do canal: "Giro sessenta" vira "Giro 60" no título, na tela e na fala', () => {
+  const k = r.nomeDoCanal({ titulo: 'PM demitido | Giro sessenta', gancho_fala: 'Tudo no giro sessenta.', cenas: [{ fala: 'x', tela: 'Giro Sessenta hoje' }] });
+  assert.strictEqual(k.titulo, 'PM demitido | Giro 60');
+  assert.strictEqual(k.gancho_fala, 'Tudo no Giro 60.');
+  assert.strictEqual(k.cenas[0].tela, 'Giro 60 hoje');
+});
+
 t('números: formatos brasileiro e inglês são entendidos', () => {
   assert.deepStrictEqual([...r.numeros('1.000 pessoas, 3,5% e 2,000 metros')], [1000, 3.5, 2000]);
 });

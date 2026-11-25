@@ -162,7 +162,7 @@ async function escrever(cfg, noticias, edicao, extra) {
   k.cenas = (k.cenas || []).filter(x => noticias.some(n => n.n === Number(x.noticia))).sort((a, b) => a.noticia - b.noticia);
   k.fechamento_fala = r.FECHAMENTO_FALA;
   k.fechamento_tela = r.FECHAMENTO_TELA;
-  return k;
+  return r.nomeDoCanal(k);
 }
 
 // ------------------------------------------------------------------ 5. revisão do roteiro

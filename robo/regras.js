@@ -186,6 +186,13 @@ function escolherNoticias(aprovadas, quantas, maxPorEditoria = 2) {
 const PALAVRAS_POR_SEG = 2.5;
 const FECHAMENTO_FALA = 'Esse foi o Giro 60. Siga o canal para o próximo giro.';
 const FECHAMENTO_TELA = 'Siga o *Giro 60*';
+// O nome do canal é sempre "Giro 60": a regra de "número por extenso" fazia a IA escrever "Giro sessenta" no título
+const corrigeNome = s => typeof s === 'string' ? s.replace(/giro\s+sessenta/gi, 'Giro 60') : s;
+function nomeDoCanal(k) {
+  for (const campo of ['gancho_fala', 'gancho_tela', 'titulo', 'descricao', 'pergunta']) k[campo] = corrigeNome(k[campo]);
+  for (const c of k.cenas || []) { c.fala = corrigeNome(c.fala); c.tela = corrigeNome(c.tela); }
+  return k;
+}
 const falas = r => [r.gancho_fala].concat((r.cenas || []).map(c => c.fala), [r.fechamento_fala]).filter(Boolean);
 const telas = r => [r.gancho_tela, r.titulo].concat((r.cenas || []).map(c => c.tela)).filter(Boolean);
 function estimarDuracao(roteiro) {
@@ -288,6 +295,6 @@ function legendaRede(pauta, rede) {
 module.exports = {
   norm, palavras, host, limpa, naoConta, ehOficial, grupoSite, nomeVeiculo, emPortugues, chaves, mesmoAssunto, relevantes,
   dec, lerRss, naoENoticia, intercalar, STATUS, aplicarRegras, fontesUsadas, escolherNoticias,
-  PALAVRAS_POR_SEG, FECHAMENTO_FALA, FECHAMENTO_TELA, estimarDuracao, numeros, travas,
+  PALAVRAS_POR_SEG, FECHAMENTO_FALA, FECHAMENTO_TELA, nomeDoCanal, estimarDuracao, numeros, travas,
   legendaRede, hashtagsFinais, fontesDoGiro, AVISO_IA,
 };
