@@ -112,7 +112,7 @@ async function teste() {
     c.log('esquema: ' + await campos(tipo));
   // link público: guarda um vídeo pequeno de teste e confere que dá para baixar sem senha
   try {
-    const mp4 = path.join(c.RAIZ, 'assets', 'marca', 'logo-texto.png');   // qualquer arquivo serve para o teste
+    const mp4 = path.join(c.RAIZ, 'assets', 'trilhas', 'catalogo.json');   // qualquer arquivo pequeno serve para o teste
     const url = await linkPublico(mp4, 'teste-link.png');
     const r = await c.buscar(url, {}, 30000);
     linhas.push(r.ok ? '🔗 Link público do vídeo: funcionando' : '⚠️ Link público respondeu HTTP ' + r.status);
