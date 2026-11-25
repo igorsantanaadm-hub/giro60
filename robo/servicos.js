@@ -57,14 +57,15 @@ async function gemini(cfg, sistema, pedido, schema, _temperatura, rotulo) {
 // ------------------------------------------------------------------ Tavily
 // Busca de NOTÍCIA: só os últimos dias (config dias_busca), só matéria em português, sem redes sociais.
 // Busca básica = 1 crédito (cota grátis: 1.000 por mês, somando todos os robôs que usam a mesma chave).
-async function pesquisar(consulta, cfg = {}) {
+// dominios (opcional): procura só nesses sites (ex.: a lista de veículos reconhecidos)
+async function pesquisar(consulta, cfg = {}, dominios) {
   const q = String(consulta || '').slice(0, 380);
   if (!q.trim()) return [];
   USO.tavily += 1;
   const resp = await c.buscar('https://api.tavily.com/search', {
     method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + c.segredo('TAVILY_API_KEY') },
     body: JSON.stringify({ query: q, topic: 'news', days: cfg.dias_busca || 2, search_depth: 'basic', max_results: 8,
-      include_answer: false, include_raw_content: true }),
+      include_answer: false, include_raw_content: true, ...(dominios && dominios.length ? { include_domains: dominios } : {}) }),
   }, 90000);
   if (!resp.ok) {
     const txt = (await resp.text()).slice(0, 200);

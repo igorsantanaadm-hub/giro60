@@ -21,7 +21,7 @@ validade_horas: 9                 # giro não publicado X horas depois de criado
 # ---------------------------------------------------------------- pautas
 noticias_por_giro: 5              # quantas notícias entram em cada giro de 60 s
 noticias_minimo: 3                # com menos notícias checadas do que isso, o giro não sai (avisa no Telegram)
-candidatas_checadas: 8            # quantas notícias o robô checa, no máximo, para chegar no giro (1 crédito da Tavily cada)
+candidatas_checadas: 10           # quantas notícias o robô checa, no máximo, para chegar no giro (1 crédito da Tavily cada)
 janela_horas: 14                  # só notícias publicadas nas últimas X horas
 max_candidatos: 120               # quantas manchetes a IA analisa na triagem
 dias_busca: 2                     # a Tavily procura matérias dos últimos X dias
@@ -65,6 +65,10 @@ fontes:
     url: https://g1.globo.com/rss/g1/mundo/
   - nome: BBC News Brasil
     url: https://feeds.bbci.co.uk/portuguese/rss.xml
+
+# Veículos reconhecidos a mais (o robô já conhece a grande imprensa; veja RECONHECIDOS em robo/regras.js).
+# Uma notícia só é confirmada com pelo menos 1 veículo reconhecido ou fonte oficial. Escreva o endereço sem www.
+veiculos_extras: []
 
 # Sites que NÃO contam como veículo (fóruns e agregadores que só repetem notícia dos outros)
 fontes_ignoradas:

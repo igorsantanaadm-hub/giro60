@@ -39,6 +39,17 @@ const NOMES_VEICULO = { 'g1.globo.com': 'g1', 'oglobo.globo.com': 'O Globo', 'va
   'band.uol.com.br': 'Band', 'sbtnews.sbt.com.br': 'SBT News', 'reuters.com': 'Reuters', 'apnews.com': 'AP',
   'camara.leg.br': 'Câmara', 'senado.leg.br': 'Senado', 'stf.jus.br': 'STF', 'in.gov.br': 'Diário Oficial',
   'planalto.gov.br': 'Planalto', 'ibge.gov.br': 'IBGE', 'bcb.gov.br': 'Banco Central', 'gov.br': 'gov.br' };
+// Veículos reconhecidos (grupo do site): imprensa com redação própria e responsável conhecido.
+// Para CONFIRMAR uma notícia são precisos 2 deles, de grupos diferentes (ou 1 fonte oficial). Site desconhecido aparece, mas não confirma.
+// Motivo (25/11/2026): vietnam.vn, agendadopoder.com.br, jornalismoverdade.com.br e outros contavam como "veículo".
+// Para acrescentar sem mexer no código: config.yml → veiculos_extras.
+const RECONHECIDOS = ['globo.com', 'uol.com.br', 'estadao.com.br', 'r7.com', 'ebc.com.br', 'gazetadopovo.com.br', 'poder360.com.br',
+  'cnnbrasil.com.br', 'metropoles.com', 'infomoney.com.br', 'exame.com', 'abril.com.br', 'terra.com.br', 'correiobraziliense.com.br',
+  'bbc.com', 'bbc.co.uk', 'sbt.com.br', 'band.com.br', 'jovempan.com.br', 'cartacapital.com.br', 'istoe.com.br', 'jota.info',
+  'em.com.br', 'otempo.com.br', 'clicrbs.com.br', 'opovo.com.br', 'correio24horas.com.br', 'jc.com.br', 'diariodepernambuco.com.br',
+  'reuters.com', 'apnews.com', 'afp.com', 'dw.com', 'elpais.com', 'bloomberg.com', 'bloomberglinea.com', 'nytimes.com',
+  'theguardian.com', 'washingtonpost.com', 'france24.com', 'rfi.fr', 'euronews.com', 'aljazeera.com', 'cnn.com', 'ft.com', 'wsj.com'];
+const ehReconhecido = (dominio, extras = []) => RECONHECIDOS.concat(extras || []).includes(grupoSite(String(dominio || '').replace(/^www\d*\./, '')));
 function nomeVeiculo(dominio) {
   const d = String(dominio || '').replace(/^www\d*\./, '').toLowerCase();
   return NOMES_VEICULO[d] || NOMES_VEICULO[grupoSite(d)] || grupoSite(d);
@@ -100,7 +111,10 @@ function lerRss(xml, nomeFonte) {
 }
 // manchetes que nunca são notícia (coluna, publicidade, serviço, vídeo de programa): saem antes de gastar IA
 const NAO_E_NOTICIA = /\b(horoscopo|signo|patrocinado|publieditorial|oferta|cupom|desconto|promocao|resultado da (mega|lotofacil|quina)|ao vivo|assista|opiniao|editorial|coluna|podcast|quiz)\b/;
-const naoENoticia = titulo => NAO_E_NOTICIA.test(norm(titulo)) || /^videos?\b/.test(norm(titulo));
+// episódio de podcast ou programa ("O Assunto #1852", "Ep. 45") também sai
+const EPISODIO = /#\s?\d{2,}|\bep\.?\s?\d+\b|\bepisodio\b|\bo assunto\b/;
+const naoENoticia = titulo => NAO_E_NOTICIA.test(norm(titulo)) || /^videos?\b/.test(norm(titulo)) ||
+  EPISODIO.test(String(titulo || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''));
 
 // Rodízio entre listas: 1º de cada fonte, depois o 2º de cada… (cada lista já vem da mais nova para a mais velha)
 function intercalar(listas) {
@@ -115,7 +129,7 @@ const STATUS = ['CONFIRMADO', 'FONTE ÚNICA', 'DIVERGENTE', 'NÃO ENCONTRADO'];
 // Confere a resposta da IA: CONFIRMADO só com 2 veículos independentes OU 1 fonte oficial.
 // Texto de agência republicado em vários sites (mesmo começo ou mesmo título) conta como 1 veículo só.
 // O fato central (o primeiro) precisa estar CONFIRMADO, senão a notícia cai.
-function aplicarRegras(c, fontes) {
+function aplicarRegras(c, fontes, extras = []) {
   const porN = new Map(fontes.map(f => [f.n, f]));
   const ajustes = [];
   const assinatura = f => { const t = norm(f.trecho || '').slice(0, 120); return t.length >= 60 ? 'A:' + t : ''; };
@@ -136,16 +150,21 @@ function aplicarRegras(c, fontes) {
     a.independentes = grupos.size;
     a.oficial = oficial;
     a.veiculos = [...new Set(a.fontes.map(n => nomeVeiculo(porN.get(n).dominio)))];
+    // grupos reconhecidos distintos (g1 e O Globo são o mesmo grupo: contam 1)
+    a.reconhecidos = new Set(a.fontes.filter(n => ehReconhecido(porN.get(n).dominio, extras)).map(n => grupoSite(porN.get(n).dominio))).size;
     if (a.status === 'CONFIRMADO' && grupos.size < 2 && !oficial) {
       a.status = grupos.size === 1 ? 'FONTE ÚNICA' : 'NÃO ENCONTRADO';
       ajustes.push('rebaixei "' + String(a.texto).slice(0, 50) + '…" (só ' + grupos.size + ' veículo independente, sem fonte oficial)');
+    } else if (a.status === 'CONFIRMADO' && !oficial && a.reconhecidos < 2) {
+      a.status = 'FONTE ÚNICA';
+      ajustes.push('rebaixei "' + String(a.texto).slice(0, 50) + '…" (só ' + a.reconhecidos + ' veículo reconhecido entre ' + a.veiculos.join(', ') + ')');
     }
     if (a.status === 'FONTE ÚNICA' && grupos.size === 0) a.status = 'NÃO ENCONTRADO';
   }
   const central = c.afirmacoes[0];
   if (c.veredito === 'PASSA' && (!central || central.status !== 'CONFIRMADO')) {
     c.veredito = 'NÃO PUBLICAR';
-    c.motivo = 'O fato central não foi confirmado (2 veículos independentes ou 1 fonte oficial). ' + (c.motivo || '');
+    c.motivo = 'O fato central não foi confirmado (2 veículos reconhecidos de grupos diferentes, ou 1 fonte oficial). ' + (c.motivo || '');
     ajustes.push('veredito trocado para NÃO PUBLICAR');
   }
   // o veto da IA (NÃO PUBLICAR) é sempre respeitado
@@ -219,8 +238,8 @@ function travas(roteiro, noticias, cfg) {
   if (dur < cfg.duracao_min_seg || dur > cfg.duracao_max_seg)
     alertas.push('duração estimada de ' + dur + ' s, fora da faixa de ' + cfg.duracao_min_seg + ' a ' + cfg.duracao_max_seg + ' s');
   if (palavras(roteiro.gancho_fala) > 12) alertas.push('abertura longa (' + palavras(roteiro.gancho_fala) + ' palavras; o ideal é até 10)');
-  // o nome do canal ("Giro 60") é a única exceção: as vozes leem "Giro sessenta" sem problema
-  const comDigito = falas(roteiro).filter(f => /\d/.test(f.replace(/giro\s*60/gi, '')));
+  // exceções: o nome do canal ("Giro 60") e "Covid-19" (as vozes leem "Giro sessenta" e "Covid dezenove" sem problema)
+  const comDigito = falas(roteiro).filter(f => /\d/.test(f.replace(/giro\s*60/gi, '').replace(/covid-19/gi, '')));
   if (comDigito.length) alertas.push('número em algarismo na fala (a voz precisa de número por extenso): "' + comDigito[0].slice(0, 60) + '"');
   // cada notícia tem a sua cena, e o número da tela tem que aparecer nas matérias DAQUELA notícia
   const cenas = roteiro.cenas || [];
@@ -293,7 +312,7 @@ function legendaRede(pauta, rede) {
 }
 
 module.exports = {
-  norm, palavras, host, limpa, naoConta, ehOficial, grupoSite, nomeVeiculo, emPortugues, chaves, mesmoAssunto, relevantes,
+  norm, palavras, host, limpa, naoConta, ehOficial, ehReconhecido, RECONHECIDOS, grupoSite, nomeVeiculo, emPortugues, chaves, mesmoAssunto, relevantes,
   dec, lerRss, naoENoticia, intercalar, STATUS, aplicarRegras, fontesUsadas, escolherNoticias,
   PALAVRAS_POR_SEG, FECHAMENTO_FALA, FECHAMENTO_TELA, nomeDoCanal, estimarDuracao, numeros, travas,
   legendaRede, hashtagsFinais, fontesDoGiro, AVISO_IA,

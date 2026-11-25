@@ -11,7 +11,8 @@ const USO = { fotos: 0, sem_foto: 0 };
 // tags que reprovam a foto: retrato posado (rosto desconhecido confunde quem lê notícia) e comida fora de contexto
 const VETO = ['portrait', 'selfie', 'model', 'fashion', 'wedding', 'bride', 'pancake', 'pancakes', 'cake', 'dessert', 'cookie', 'cookies', 'sweet', 'halloween', 'christmas'];
 // palavras da busca que não dizem o assunto: a foto precisa casar com ao menos uma das OUTRAS
-const GENERICAS = new Set('of a an the and with dark table desk empty detail stack interior architecture building facade night day close up view'.split(' '));
+const GENERICAS = new Set(('of a an the and with in on at dark table desk empty detail stack interior architecture building facade night day close up view ' +
+  'space orbit scene street lights exterior official modern background aerial top shot photo image').split(' '));
 const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 
 // A foto serve? (puro, testável) — tags/descrição da API contra o veto e contra o assunto da busca
@@ -22,16 +23,20 @@ function fotoServe(tags, termo) {
   const nucleo = norm(termo).split(/[^a-z]+/).filter(w => w && !GENERICAS.has(w));
   if (!nucleo.length) return true;
   const raiz = w => w.replace(/(es|s)$/, '');
-  return nucleo.some(n => [...palavras].some(p => raiz(p) === raiz(n) || p.startsWith(raiz(n)) || (raiz(n).startsWith(raiz(p)) && p.length >= 4)));
+  const casa = n => [...palavras].some(p => raiz(p) === raiz(n) || p.startsWith(raiz(n)) || (raiz(n).startsWith(raiz(p)) && p.length >= 4));
+  // a palavra principal (a 1ª, o assunto) tem de aparecer, ou pelo menos 2 das outras.
+  // Motivo (25/11/2026): "satellite in space orbit" aceitava foto da Lua só por casar "space".
+  return casa(nucleo[0]) || nucleo.filter(casa).length >= 2;
 }
 
 // Escolhe ao acaso entre as 5 primeiras que servem (assim o 🔁 Refazer traz fotos diferentes)
 const sortear = (lista, aleatorio = Math.random) => lista.length ? lista[Math.floor(aleatorio() * Math.min(5, lista.length))] : undefined;
 
-// termos em ordem: o pedido inteiro e depois só as 2 últimas palavras (a busca larga acha mais)
+// termos em ordem: o pedido inteiro e depois só as 2 PRIMEIRAS palavras do assunto (a busca larga acha mais;
+// as últimas eram o cenário: "satellite in space orbit" virava "space orbit" e trazia a Lua)
 function termosDeBusca(termo) {
   const t = String(termo || '').replace(/[^\p{L}\p{N} ]/gu, ' ').replace(/\s+/g, ' ').trim();
-  const curto = t.split(' ').filter(w => !GENERICAS.has(norm(w))).slice(-2).join(' ');
+  const curto = t.split(' ').filter(w => !GENERICAS.has(norm(w))).slice(0, 2).join(' ');
   return [...new Set([t, curto].filter(Boolean))];
 }
 

@@ -178,6 +178,25 @@ t('checagem: 2 veículos independentes confirmam; 1 veículo só rebaixa e derru
   assert.deepStrictEqual(dois.afirmacoes[0].veiculos, ['g1', 'Folha']);
 });
 
+t('checagem: precisa de 2 veículos RECONHECIDOS de grupos diferentes; site desconhecido não confirma; extras pelo config', () => {
+  const fontes = [fonte(1, 'g1.globo.com', 'A', 'um'), fonte(2, 'oglobo.globo.com', 'B', 'dois'), fonte(3, 'agendadopoder.com.br', 'C', 'três'),
+    fonte(4, 'folha.uol.com.br', 'D', 'quatro'), fonte(5, 'vietnam.vn', 'E', 'cinco')];
+  const caso = ns => r.aplicarRegras({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: ns }] }, fontes);
+  assert.strictEqual(caso([1, 2, 3]).veredito, 'NÃO PUBLICAR', 'g1 + O Globo (mesmo grupo) + site desconhecido não confirma');
+  assert.strictEqual(caso([3, 5]).veredito, 'NÃO PUBLICAR', '2 sites desconhecidos não confirmam');
+  assert.strictEqual(caso([1, 4]).veredito, 'PASSA', 'g1 + Folha confirmam');
+  assert.strictEqual(caso([1, 4, 5]).afirmacoes[0].reconhecidos, 2);
+  const comExtra = r.aplicarRegras({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [1, 3] }] }, fontes, ['agendadopoder.com.br']);
+  assert.strictEqual(comExtra.veredito, 'PASSA', 'veículo acrescentado em config.yml → veiculos_extras passa a contar');
+  assert.ok(r.ehReconhecido('www.reuters.com') && !r.ehReconhecido('mancheterio.com.br'));
+});
+
+t('coleta: episódio de podcast não vira notícia', () => {
+  assert.ok(r.naoENoticia('Covid: o crescimento acelerado no número de casos - O Assunto #1852'));
+  assert.ok(r.naoENoticia('Ep. 45: a eleição americana'));
+  assert.ok(!r.naoENoticia('Lula assina 25 decretos'));
+});
+
 t('checagem: texto de agência republicado em 2 sites conta como 1; fonte oficial confirma sozinha; veto da IA vale', () => {
   const igual = 'Brasília - O Senado aprovou nesta terça-feira o projeto que reorganiza o setor elétrico, com 52 votos a favor e 18 contra.';
   const fontes = [fonte(1, 'istoe.com.br', 'Senado aprova', igual), fonte(2, 'terra.com.br', 'Senado aprova', igual), fonte(3, 'senado.leg.br', 'Plenário aprova', 'outro texto')];
@@ -231,6 +250,7 @@ t('travas: giro certo passa sem alerta de número, opinião ou cena faltando', (
 
 t('travas: algarismo na fala, número inventado na tela, opinião e notícia sem cena dão alerta', () => {
   const p = pautaTeste();
+  assert.deepStrictEqual(r.travas(Object.assign({}, p.roteiro, { cenas: p.roteiro.cenas.map((c, i) => i ? c : Object.assign({}, c, { fala: 'Os casos de Covid-19 subiram.' })) }), p.noticias, Object.assign({}, cfg, { duracao_min_seg: 10 })), [], 'Covid-19 não é número na fala');
   p.roteiro.cenas[0].fala = 'A inflação foi de 0,4% em outubro, um absurdo.';
   p.roteiro.cenas[1].tela = 'Senado aprova por 60 votos';
   p.roteiro.cenas.pop();
@@ -426,7 +446,11 @@ t('fotos: retrato posado e comida fora de contexto são recusados; a foto precis
   assert.ok(!ft.fotoServe('pancakes with honey', 'stack of coins'));
   assert.ok(!ft.fotoServe('beach sunset', 'hospital corridor'));
   assert.ok(ft.fotoServe('Soccer stadium lights at night', 'soccer stadium night'));
-  assert.deepStrictEqual(ft.termosDeBusca('brazilian real banknotes'), ['brazilian real banknotes', 'real banknotes']);
+  assert.deepStrictEqual(ft.termosDeBusca('brazilian real banknotes'), ['brazilian real banknotes', 'brazilian real']);
+  // 25/11: a busca curta usa o ASSUNTO (as 1ªs palavras), não o cenário; e a foto tem de casar com o assunto
+  assert.deepStrictEqual(ft.termosDeBusca('satellite in space orbit'), ['satellite in space orbit', 'satellite']);
+  assert.ok(!ft.fotoServe('full moon night sky space', 'satellite in space orbit'), 'a Lua não serve para notícia de satélite');
+  assert.ok(ft.fotoServe('satellite orbiting the earth', 'satellite in space orbit'));
 });
 
 t('trilhas: catálogo só com músicas próprias que existem na pasta; sorteio não repete a última', () => {

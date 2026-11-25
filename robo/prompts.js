@@ -43,7 +43,7 @@ Estrutura:
 - cenas: UMA cena por notícia, na MESMA ORDEM e com o MESMO número da lista do pedido. Cada uma com:
   noticia (o número dela na lista), fala (1 a 3 frases curtas, até 28 palavras, direto ao fato: o quê, quem, quando,
   o que muda), tela (a manchete na tela, até 7 palavras; números em ALGARISMOS aqui), editoria (a da notícia)
-  e imagem_prompt (TERMOS DE BUSCA EM INGLÊS, 2 a 5 palavras, para achar uma FOTO ILUSTRATIVA num banco de imagens:
+  e imagem_prompt (TERMOS DE BUSCA EM INGLÊS, 2 a 5 palavras, o ASSUNTO PRIMEIRO e o cenário depois, para achar uma FOTO ILUSTRATIVA num banco de imagens:
   sempre coisa ou lugar, nunca pessoa específica, nunca logotipo; ex.: "senate chamber empty seats",
   "brazilian real banknotes", "hospital corridor", "soccer stadium night", "smartphone screen apps").
 Regras da FALA: todo número POR EXTENSO (ex.: "dois vírgula cinco por cento", "trinta e dois bilhões de reais").

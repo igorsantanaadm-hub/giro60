@@ -117,6 +117,14 @@ async function pesquisarNoticia(cfg, x) {
     const urls = new Set(lista.map(f => f.url));
     lista = lista.concat(r.relevantes(await s.pesquisar(x.titulo, cfg).catch(() => []), x.titulo).filter(f => !urls.has(f.url)));
   }
+  // menos de 2 veículos reconhecidos? uma busca a mais só na grande imprensa (1 crédito; sem isso a notícia cai na checagem)
+  const reconhecidos = l => new Set(l.filter(f => r.ehReconhecido(f.dominio, cfg.veiculos_extras)).map(f => r.grupoSite(f.dominio))).size;
+  if (reconhecidos(lista) < 2) {
+    c.log('  só ' + reconhecidos(lista) + ' veículo(s) reconhecido(s), buscando na grande imprensa');
+    const urls = new Set(lista.map(f => f.url));
+    const extra = r.relevantes(await s.pesquisar(x.titulo, cfg, r.RECONHECIDOS.concat(cfg.veiculos_extras || [])).catch(() => []), x.titulo).filter(f => !urls.has(f.url));
+    lista = extra.concat(lista);   // os reconhecidos na frente: são os que a IA lê inteiros
+  }
   // as primeiras com texto completo, as outras só com o trecho (economiza IA)
   return lista.slice(0, 7).map((f, i) => Object.assign(f, { n: i + 1, completo: i < (cfg.materias_texto_completo || 3) ? f.completo : '' }));
 }
@@ -132,7 +140,7 @@ async function checar(cfg, x, fontes) {
     veredito: { type: 'STRING', enum: ['PASSA', 'NÃO PUBLICAR'] }, motivo: { type: 'STRING' },
   }, required: ['afirmacoes', 'fato_central', 'ressalvas', 'lados', 'data_do_fato', 'veredito', 'motivo'] };
   const pedido = 'HOJE: ' + c.dataBR() + '\nMANCHETE: ' + x.titulo + ' (' + x.veiculo + ')\nAssunto: ' + x.assunto + '\n\nMATÉRIAS ENCONTRADAS:\n' + texto;
-  return r.aplicarRegras(await s.gemini(cfg, P.CHECAGEM, pedido, schema, 0.1, 'Checagem'), fontes);
+  return r.aplicarRegras(await s.gemini(cfg, P.CHECAGEM, pedido, schema, 0.1, 'Checagem'), fontes, cfg.veiculos_extras || []);
 }
 
 // ------------------------------------------------------------------ 4. roteiro do giro
