@@ -1,0 +1,466 @@
+{
+  "id": "G261125-1",
+  "criada_em": "2026-11-25T09:47:36.319Z",
+  "status": "aguardando",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2026-11-25T10:30:00.000Z"
+  },
+  "vence_em": "2026-11-25T18:47:36.319Z",
+  "tema": "Banco Central anuncia intervenção de até 2 bilhões de dólares no câmbio · Lula decide retirar em definitivo o embaixador do Brasil na Argentina · Reforma tributaria e escala 6x1 podem pressionar inflacao em 2027 · Congresso vota projeto de regulacao das big techs na proxima semana",
+  "noticias": [
+    {
+      "manchete": "Banco Central anuncia nova intervenção no câmbio, de até US$ 2 bi",
+      "veiculo": "O GLOBO",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRGF1VzdZYlhkajMtQXJsOUttRlk0MVZGQTBQUnVlTmItWU8wcjF4ZHR3dVMyRndVRjE1WG5hUHQ2am1ULXgyTTEtZjItZ1EtN015anpzMURFbGhyU3N6LUltMmRRRkxmbUtKSDE4UEhIeTN4QUJFa0tJNjlaelN5UzFCLWpGY2JYQXlvcXdTY0I5RE5Dbzk4YW5qUVhMWkhzOC1MYmlGWW5OQdIBuAFBVV95cUxPdUVVVjRhNmhVcWNFRk1qTmZ4YVZMVVFSNTFvVFZDWExxUmNfUUFUb05TX0xTMnBUOUhzNlNVdTM4cFRBaUtiYlQwOE9NVlhYa2N2Q1dqa0NVUmZ2T2dibXdfci04ZndrdWNfaTNlbk55SnZfdFZNcFFFdFRwcW1BemxSdHUxOVpGdm5rNDRTUXh5Qm1tUU1hUmpGNzBiU0E4R1ZhYnNzQ0lDQlpGVUpzX1RYdWp3SHN6?oc=5",
+      "assunto": "Banco Central anuncia intervenção de até 2 bilhões de dólares no câmbio",
+      "editoria": "economia",
+      "nota": 9,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Banco Central anunciou uma nova intervenção no mercado de câmbio, ofertando até US$ 2 bilhões em dois leilões de linha, com compromisso de recompra.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "O Globo",
+              "agendadopoder.com.br"
+            ]
+          },
+          {
+            "texto": "A intervenção ocorre após o dólar fechar em R$ 5,91, um dia após alcançar os R$ 6 durante as negociações.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "O Globo"
+            ]
+          },
+          {
+            "texto": "O Banco Central programou a recompra dos dólares para 2 de abril e 2 de julho de 2027.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "O Globo"
+            ]
+          }
+        ],
+        "fato_central": "O Banco Central anunciou uma nova intervenção no mercado de câmbio para esta quarta-feira, ofertando até US$ 2 bilhões em dois leilões de linha com compromisso de recompra.",
+        "ressalvas": "A operação consiste em leilões de linha com compromisso de recompra futura, portanto não altera as reservas internacionais.",
+        "lados": "",
+        "data_do_fato": "25/11/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, está diretamente apoiada pelas fontes citadas e descreve com precisão a intervenção anunciada pelo Banco Central.",
+        "ajustes": [
+          "rebaixei \"A intervenção ocorre após o dólar fechar em R$ 5,9…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"O Banco Central programou a recompra dos dólares p…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Banco Central anuncia nova intervenção no câmbio, de até US$ 2 bi",
+          "url": "https://oglobo.globo.com/economia/financas/noticia/2026/11/24/banco-central-intervencao-ate-usd-2-bi.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Tue, 24 Nov 2026 21:00:00 GMT",
+          "trecho": "Após o dólar fechar em queda de 0,43%, aos R$ 5,91 — e um dia depois de ter alcançado os R$ 6 durante as negociações —, o Banco Central anunciou que fará dois leilões de linha amanhã, ofertando até US$ 2 bilhões. O BC recomprará os dólares em 2 de abril e em 2 de julho de 2027. O BC já realizou um leilão de linha de US$ 1 bilhão na quarta-feira passada, 18, com recompra para os mesmos dias do leilão de amanhã. Na quinta-feira, 19, o BC injetou US$ 1 bi em um leilão à vista. [...] Já os leilões à vista são caracterizados pela venda direta de dólar no mercado, com recursos oriundos das reservas internacionais brasileiras. O uso deste mecanismo é mais raro, pois o Banco Central procura evitar a queima das reservas. Mas recorreu a essa operação em 2009, na crise financeira global, na pandemia de Covid-19, e durante a crise de desconfiança no fim de 2024. [...] O leilão de linha é utilizado p",
+          "completo": "Banco Central anuncia nova intervenção no câmbio, de até US$ 2 bi Leilão de linha tem compromisso de recompra pela autoridade. Objetivo é oferecer liquidez no mercado. Moeda cedeu 0,24% hoje, aos R$ 5,91 Sede do Banco Central em Brasília O Banco Central vai voltar a intervir no mercado de câmbio nesta quarta-feira. É a terceira intervenção da autoridade monetária em sete dias. Após o dólar fechar em queda de 0,43%, aos R$ 5,91 — e um dia depois de ter alcançado os R$ 6 durante as negociações —, o Banco Central anunciou que fará dois leilões de linha amanhã, ofertando até US$ 2 bilhões. O BC recomprará os dólares em 2 de abril e em 2 de julho de 2027. O BC já realizou um leilão de linha de US$ 1 bilhão na quarta-feira passada, 18, com recompra para os mesmos dias do leilão de amanhã. Na quinta-feira, 19, o BC injetou US$ 1 bi em um leilão à vista. O leilão de linha é utilizado para fazer uma injeção pontual da moeda no mercado, aumentando a liquidez. Essa operação não altera as reservas internacionais, porque os recursos serão recomprados futuramente. Já os leilões à vista são caracterizados pela venda direta de dólar no mercado, com recursos oriundos das reservas internacionais brasileiras. O uso deste mecanismo é mais raro, pois o Banco Central procura evitar a queima das reservas. Mas recorreu a essa operação em 2009, na crise financeira global, na pandemia de Covid-19, e durante a crise de desconfiança no fim de 2024. A intervenção no mercado de câmbio é comum no fim de ano porque há uma demanda de investidores, fundos, empresas e multinacionais de envio da moeda para o exterior. O dólar também tem recebido influência de sua valorização internacional. O DXY, índice que compara a moeda americana frente seis divisas de economias fortes, superou os 104 pontos, máxima desde o Dia da Libertação, em 2 de abril do ano passado. Há apostas de que o Fed (Federal Reserve, o banco central americano) possa subir os juros de forma seguida a partir de dezembro, o que eleva os retornos dos títulos do Tesouro americano e, consequentemente, drena dólares de investimentos em outras economias. — Ainda há uma pressão de desvalorização no real que deve continuar até o fim do ano, seja pela pressão externa, mas principalmente pela saída maior de recursos em função de dividendos. Mas o pano de fundo, de estrutural local, permanece o principal viés para a moeda — afirmou Marianna Costa, economista-chefe da Mirae Asset. Mais recente Próxima Dólar fecha em baixa, aos R$ 5,91, com discussão sobre limitar gastos obrigatórios Recomendadas para você Foto da Recomendação Quanto tempo leva para perder o condicionamento físico? Foto da Recomendação A lista de 'ministeriáveis' e a revolta de Lula Foto da Recomendação Governo Lula decide manter representação na Argentina sem embaixador e descarta convite a Milei para a posse Foto da Recomendação Derrotado em Minas, Mateus Simões anuncia mudança para China após deixar governo Foto da Recomendação Rihanna mostra os filhos em registro raro ao fazer ensaio de Natal e fãs comparam: 'Três cópias de si mesma' Foto da Recomendação Conta do governo do Pará em banco do estado é alvo de fraude e tem R$ 8,5 milhões transferidos Foto da Recomendação Etesco tenta adiar julgamento sobre dragagem do Porto de Santos Foto da Recomendação"
+        },
+        {
+          "n": 2,
+          "titulo": "Banco Central prepara nova injeção de até US$ 2 bilhões no mercado de câmbio",
+          "url": "https://agendadopoder.com.br/banco-central-prepara-nova-injecao-de-ate-us-2-bilhoes-no-mercado-de-cambio",
+          "dominio": "agendadopoder.com.br",
+          "data": "Wed, 25 Nov 2026 03:00:00 GMT",
+          "trecho": "O Banco Central (BC) anunciou uma nova intervenção no mercado de câmbio, com a oferta de até US$ 2 bilhões em dois leilões de linha programados para esta",
+          "completo": ""
+        },
+        {
+          "n": 3,
+          "titulo": "BC faz 1ª intervenção cambial desde 2024 após fala de Lula; dólar vai a R$ 5,94",
+          "url": "https://www.bloomberglinea.com.br/mercados/bc-faz-1-intervencao-cambial-desde-2024-apos-fala-de-lula-dolar-vai-a-r-594",
+          "dominio": "bloomberglinea.com.br",
+          "data": "Fri, 20 Nov 2026 01:06:49 GMT",
+          "trecho": "Bloomberg — O Banco Central interveio no mercado de câmbio depois que o real despencou, após o presidente Luiz Inácio Lula da Silva afirmar que não tinha pressa para anunciar um novo ministro da Fazenda, o que aprofundou o tombo provocado por sua reeleição no mês passado. A autoridade monetária do país vendeu US$ 1 bilhão em um leilão à vista nesta quinta-feira (19), num movimento para conter a queda de 16% da moeda desde que Lula, de 81 anos, venceu a reeleição em outubro. [...] “O mercado não viu motivo para a intervenção, e o leilão veio logo depois das falas de Lula”, disse Vinicius Marujo, gestor de carteira da Persevera Asset Management. “Isso acaba pesando sobre as taxas de juros, porque o mercado as vê como uma válvula de escape.” Os economistas brasileiros elevaram a projeção para a Selic no fim de 2027 para 12,75%, um ponto percentual acima do que previam antes da reeleição de ",
+          "completo": "Bloomberg — O Banco Central interveio no mercado de câmbio depois que o real despencou, após o presidente Luiz Inácio Lula da Silva afirmar que não tinha pressa para anunciar um novo ministro da Fazenda, o que aprofundou o tombo provocado por sua reeleição no mês passado. A autoridade monetária do país vendeu US$ 1 bilhão em um leilão à vista nesta quinta-feira (19), num movimento para conter a queda de 16% da moeda desde que Lula, de 81 anos, venceu a reeleição em outubro. Foi a primeira intervenção do tipo desde dezembro de 2024, quando preocupações fiscais derrubaram os ativos. ⟶Assine as newsletters da Bloomberg Línea e receba as notícias do dia em primeira mão no e-mail. A intervenção não foi suficiente para frear a onda vendedora. Após reverter brevemente as perdas na esteira da ação do Banco Central, a moeda ampliou a queda e encerrou a sessão em baixa de 1%, a R$ 5,94 por dólar. As taxas de juros futuros dispararam, com os contratos de vencimento em janeiro de 2029 em alta de até 51 pontos-base. Leia também: CEO do Bradesco prega ‘pé no chão e prudência’ em 2027 adverso “O leilão teve como objetivo conter a volatilidade e o ritmo de depreciação”, disse Andre Shiokawa, gestor de carteira da Asset1. “Os mercados locais vêm sob pressão por causa das preocupações fiscais, e o real tem sido o ativo mais atingido.” Os ativos brasileiros caem desde a vitória de Lula, à medida que os investidores questionam se o governo vai entregar um ajuste fiscal suficiente para desacelerar o crescimento da dívida pública e, por fim, abrir caminho para juros mais baixos. Dólar frente ao real Os mercados aguardavam com especial ansiedade o anuncio de um novo ministro da Fazenda e de outros nomes-chave da equipe econômica de Lula. As declarações do presidente na quinta-feira, que sinalizaram não haver pressa para nomeá-los, azedaram o humor. “Todo ministro neste país será indicado por mim, quando eu quiser”, disse Lula em um evento. “Não tenho pressa.” “O mercado não viu motivo para a intervenção, e o leilão veio logo depois das falas de Lula”, disse Vinicius Marujo, gestor de carteira da Persevera Asset Management. “Isso acaba pesando sobre as taxas de juros, porque o mercado as vê como uma válvula de escape.” Os economistas brasileiros elevaram a projeção para a Selic no fim de 2027 para 12,75%, um ponto percentual acima do que previam antes da reeleição de Lula. O presidente do Banco Central, Gabriel Galípolo, também reforçou a necessidade de manter a política monetária restritiva e afirmou que a instituição seguirá usando juros altos para combater a inflação, mesmo ao reconhecer o custo que a política apertada impõe à economia. Um cenário global mais adverso e as saídas sazonais de fim de ano também pressionam o real. A moeda brasileira havia se beneficiado antes de uma forte demanda por carry trades, em que os investidores tomam recursos emprestados em moedas de menor rendimento para aplicar em outras de maior retorno. ‘Crise de confiança’ O Senado aprovou na quarta-feira (18) o plano do governo para conter os gastos públicos, que deve melhorar o resultado fiscal primário em R$ 50 bilhões a R$ 60 bilhões em 2027. Os investidores, no entanto, têm cobrado um ajuste fiscal mais agressivo para colocar a dívida brasileira em uma trajetória sustentável. Os déficits nominais estão acima de 9% do Produto Interno Bruto, enquanto a dívida pública subiu para mais de 80% do PIB. “O mercado está desafiando o governo e, enquanto ele não oferecer uma resposta crível para a trajetória do gasto público, os investidores vão continuar buscando proteção e exigindo prêmios de risco mais altos”, disse Felipe Arslan, CEO da Morada Capital. “É uma crise de confiança.” -- Com a colaboração de Martha Beck e Augusta Saraiva. Veja mais em Bloomberg.com Leia também Senado aprova plano fiscal de Lula em meio a preocupações de investidores Ata do Fed mostra que quase todos os diretores preveem mais altas de juros nos EUA ©2026 Bloomberg L.P."
+        },
+        {
+          "n": 4,
+          "titulo": "BC passa a queimar reservas para conter o dólar, que está perto de R$ 6 | VEJA",
+          "url": "https://veja.abril.com.br/economia/bc-passa-a-queimar-reservas-para-conter-o-dolar-que-esta-perto-de-r-6",
+          "dominio": "veja.abril.com.br",
+          "data": "Thu, 19 Nov 2026 15:40:09 GMT",
+          "trecho": "A decisão ocorre depois de a intervenção anterior não conseguir interromper a valorização da moeda americana. Mesmo com a venda de 1 bilhão de dólares na quarta-feira, o câmbio encerrou o dia em aproximadamente 5,87 reais, no maior patamar em 19 meses. Nesta quinta-feira, a pressão continuou, levando o Banco Central a anunciar uma nova operação. O leilão foi realizado entre 12h03 e 12h08, com lote mínimo de 1 milhão de dólares e liquidação prevista para 24 de novembro. [...] O Banco Central decidiu recorrer às reservas internacionais do país para tentar conter a escalada do dólar, que chegou a se aproximar de 5,93 reais nesta quinta-feira, 19. A autoridade monetária anunciou um leilão de venda à vista da moeda americana, um dia depois de colocar 1 bilhão de dólares no mercado por meio de operações com compromisso de recompra. A mudança de estratégia ocorre em meio à deterioração das expe",
+          "completo": ""
+        },
+        {
+          "n": 5,
+          "titulo": "Dólar sobe mais de 1% e vai a R$ 5,93 apesar de leilão do BC",
+          "url": "https://amadomundo.com/dolar-sobe-mais-1-e-vai-a-r-593-apesar-leilao-bc",
+          "dominio": "amadomundo.com",
+          "data": "Thu, 19 Nov 2026 23:22:14 GMT",
+          "trecho": "A operação representou uma mudança de estratégia em relação à quarta-feira, 18/11, quando o BC promoveu dois leilões de linha (com compromisso de recompra futura), somando US$ 1 bilhão. No leilão à vista, há venda definitiva de dólares provenientes das reservas internacionais. Analistas avaliam que o volume ofertado foi limitado para reverter a tendência de alta e que o mercado seguirá atento a eventuais novas atuações do BC. Cautela fiscal e ruídos em Brasília [...] O dólar encerrou o pregão desta quinta-feira, 19/11, em alta de 1,08%, cotado a R$ 5,93 — o maior valor de fechamento desde 8 de abril de 2025. A escalada ocorreu mesmo após uma intervenção extraordinária do Banco Central (BC) no mercado de câmbio, refletindo a persistente desconfiança dos investidores em relação às contas públicas brasileiras e um cenário externo mais adverso. [...] Alívio passageiro após ação do BC O dólar",
+          "completo": ""
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Lula decide retirar em definitivo embaixador do Brasil na Argentina",
+      "veiculo": "Poder360",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNXlyT0w3LTdHRGZoUnlrVTJQZTdmWWM1R1lXZG9MRWhObG1aOS1lY0hTcGNSWW1LLXh6WEJWNEFIb1k3aEdTNWJRUGFoc095eFBGWGpiTjlwVFFPZ1JfdkswUC1qREkyTEdSQzdNQThvTnZyakdmZXZ6bjFZSXZ4SndvbzVSM0xHRkEyY1N4UkVqb0Z0ZU5vQUFWV1BzZjF2UFUzWTBHVW1FRmI5X01v?oc=5",
+      "assunto": "Lula decide retirar em definitivo o embaixador do Brasil na Argentina",
+      "editoria": "política",
+      "nota": 9,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O governo brasileiro decidiu retirar definitivamente o embaixador do Brasil na Argentina, Júlio Bitelli.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "nodal.am",
+              "Globo"
+            ]
+          },
+          {
+            "texto": "A medida é uma reação às declarações do chanceler argentino, Pablo Quirno, que questionou a legitimidade das eleições no Brasil.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Globo"
+            ]
+          }
+        ],
+        "fato_central": "O governo brasileiro decidiu retirar em definitivo o embaixador do Brasil na Argentina, segundo as matérias.",
+        "ressalvas": "A decisão ainda não havia sido comunicada oficialmente no momento da publicação da matéria da CBN.",
+        "lados": "Governo brasileiro aponta declarações irresponsáveis e inadmissíveis do chanceler argentino; governo argentino tem histórico de ofensas e questionamentos feitos por autoridades.",
+        "data_do_fato": "24/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Brasil | Gobierno de Lula retira definitivamente a su embajador en Buenos Aires y reduce la representación a encargados de negocios",
+          "url": "https://www.nodal.am/2026/11/brasil-el-gobierno-de-lula-da-silva-retiro-definitivamente-a-su-embajador-en-buenos-aires-julio-bitelli-y-redujo-la-representacion-a-encargados-de-negocios",
+          "dominio": "nodal.am",
+          "data": "Tue, 24 Nov 2026 22:00:00 GMT",
+          "trecho": "Como as ofensas continuaram, o governo decidiu, em agosto, rebaixar o nível das relações diplomáticas. Desde então, Brasil e Argentina são representados por",
+          "completo": ""
+        },
+        {
+          "n": 2,
+          "titulo": "Governo brasileiro retira definitivamente o embaixador na Argentina",
+          "url": "https://cbn.globo.com/mundo/noticia/2026/11/24/governo-brasileiro-retira-definitivamente-o-embaixador-na-argentina.ghtml",
+          "dominio": "cbn.globo.com",
+          "data": "Tue, 24 Nov 2026 18:00:00 GMT",
+          "trecho": "Na ocasião, o Brasil convocou o embaixador argentino em Brasília para manifestar repúdio formal. Lula, que inicialmente tentou ignorar o argentino, classificou na época a vinda de Milei ao país como uma \"patacoada\" e disse que manteria a postura de chefe de Estado. Em meio a esse clima de forte tensão, Lula e Milei devem se encontrar na próxima semana, na cúpula do Mercosul, em Montevidéu. Segundo o jornal argentino Clarín desta terça, Milei foi desconvidado para posse de Lula em janeiro. [...] A medida é uma reação às declarações do chanceler argentino, Pablo Quirno, que no fim de semana questionou, sem provas, a legitimidade das eleições no Brasil. Ao dizer que “situações” que ocorreram “colocaram todo o cenário em dúvida”. Segundo membros do governo, o presidente Lula considerou as falas irresponsáveis e inadmissíveis. [...] Bitelli já estava no Brasil desde o final de julho, sem prev",
+          "completo": "Governo brasileiro retira definitivamente o embaixador na Argentina O episódio marca mais um capítulo de tensão entre Brasília e Buenos Aires. Atualizado Embaixador do Brasil na Argentina, Julio Bitelli Capa do áudio - As Notícias Mais Recentes da CBN O governo brasileiro decidiu retirar definitivamente o embaixador do Brasil na Argentina, Júlio Bitelli. A decisão foi confirmada pela CBN, mas ainda não foi comunicada oficialmente. O episódio marca mais um capítulo de tensão entre Brasília e Buenos Aires. A medida é uma reação às declarações do chanceler argentino, Pablo Quirno, que no fim de semana questionou, sem provas, a legitimidade das eleições no Brasil. Ao dizer que “situações” que ocorreram “colocaram todo o cenário em dúvida”. Segundo membros do governo, o presidente Lula considerou as falas irresponsáveis e inadmissíveis. No Itamaraty, a retirada definitiva é tratada como um gesto duro, mas sem rompimento de relações diplomáticas, que já foram rebaixadas desde agosto. O encarregado de negócios ficará responsável pela embaixada brasileira na Argentina. Bitelli já estava no Brasil desde o final de julho, sem previsão de retorno, após ter sido chamado para consultas. Na época, o presidente argentino, Javier Milei, chamou Lula de \"corrupto\" e \"ladrão\" durante a convenção do PL em São Paulo, que lançou Flávio Bolsonaro à Presidência. Na ocasião, o Brasil convocou o embaixador argentino em Brasília para manifestar repúdio formal. Lula, que inicialmente tentou ignorar o argentino, classificou na época a vinda de Milei ao país como uma \"patacoada\" e disse que manteria a postura de chefe de Estado. Em meio a esse clima de forte tensão, Lula e Milei devem se encontrar na próxima semana, na cúpula do Mercosul, em Montevidéu. Segundo o jornal argentino Clarín desta terça, Milei foi desconvidado para posse de Lula em janeiro. A informação chegou ao gabinete do presidente argentino por fontes brasileiras. Mais recente Próxima Governo Trump planeja aumentar tarifas contra China, UE e outros 14 países, afirma jornal"
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Reforma tributária e fim da escala 6x1 podem pressionar inflação em 2027; BC e equipe econômica monitoram impactos",
+      "veiculo": "g1 Política",
+      "link": "https://g1.globo.com/economia/noticia/2026/11/25/reforma-tributaria-e-fim-da-escala-6x1-podem-pressionar-inflacao-em-2027-bc-e-equipe-economica-monitoram-impactos.ghtml",
+      "assunto": "Reforma tributaria e escala 6x1 podem pressionar inflacao em 2027",
+      "editoria": "economia",
+      "nota": 8,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A reforma tributária e o fim da escala 6x1 podem pressionar a inflação no Brasil no início de 2027, segundo economistas e projeções do governo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "correiodesantamaria.com.br",
+              "Exame",
+              "infosaj.com.br"
+            ]
+          },
+          {
+            "texto": "O Banco Central classificou o fim da escala 6x1 como um choque de oferta em ata do Copom.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ]
+          },
+          {
+            "texto": "O ministro da Fazenda, Dario Durigan, admitiu que a reforma tributária pode gerar um pequeno impacto na inflação devido à implementação do sistema não cumulativo.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ]
+          },
+          {
+            "texto": "A Secretaria de Política Econômica do Ministério da Fazenda elevou a previsão de inflação para 2027 de 3,8% para 4,5% no Boletim MacroFiscal.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Exame"
+            ]
+          }
+        ],
+        "fato_central": "A transição para o novo sistema da reforma tributária e o fim da escala 6x1 são apontados por economistas, pelo Banco Central e pela equipe econômica como fatores que podem pressionar a inflação no Brasil em 2027.",
+        "ressalvas": "Trata-se de projeções e avaliações de impacto potencial para 2027.",
+        "lados": "",
+        "data_do_fato": "25/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias recentes e reflete projeções e análises econômicas oficiais e de mercado atuais.",
+        "ajustes": [
+          "rebaixei \"O Banco Central classificou o fim da escala 6x1 co…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"O ministro da Fazenda, Dario Durigan, admitiu que …\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"A Secretaria de Política Econômica do Ministério d…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Reforma tributária e fim da escala 6x1 podem pressionar inflação em 2027; BC e equipe econômica monitoram impactos | G1",
+          "url": "https://g1.globo.com/economia/noticia/2026/11/25/reforma-tributaria-e-fim-da-escala-6x1-podem-pressionar-inflacao-em-2027-bc-e-equipe-economica-monitoram-impactos.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Wed, 25 Nov 2026 03:00:00 GMT",
+          "trecho": "▶️Já o ministro da Fazenda, Dario Durigan, admitiu que a reforma tributária pode gerar um \"pequeno impacto\" na inflação. A declaração foi dada em audiência pública no Senado, na semana passada. Ele explicou que esse possível efeito está relacionado à implementação do sistema não cumulativo, já adotado em grande parte do mundo. Isso significa que o imposto será recolhido em cada etapa da cadeia produtiva, mas as empresas poderão abater os valores pagos nas etapas anteriores. [...] Para o Centro de Liderança Pública (CLP), mesmo que a reforma tenha como objetivo manter a carga tributária global inalterada, a redistribuição da tributação entre setores pode provocar mudanças de preços durante a transição. \"O ponto de partida é medir a variação efetiva em relação ao sistema anterior. Se a mudança for pequena em determinados segmentos, isso limitará a identificação de seus efeitos, sem provar ",
+          "completo": "O início do novo imposto sobre o consumo previsto na reforma tributária e o fim da escala 6x1 são apontados por economistas como fatores que podem pressionar a inflação no Brasil no começo de 2027. Adicione o g1 como Fonte Preferida no Google Adicionar No caso da reforma tributária , a avaliação é que a transição para o novo sistema tende a provocar mudanças nos preços de alguns produtos e, principalmente, de serviços. Já o fim da escala 6x1 pode elevar o custo da mão de obra para parte das empresas, com possível repasse aos preços. ▶️ Veja o detalhamento mais abaixo nessa reportagem dos possíveis efeitos da reforma tributária e do fim da escala 6 por 1 na inflação. ▶️Na ata da última reunião do Copom, o BC classificou o fim da escala 6x1 como um choque de oferta, ou seja, uma mudança que afeta os custos de produção e pode pressionar os preços da economia, mas que não decorre diretamente de um aumento da demanda por bens e serviços. \"O Comitê avalia que a desaceleração mais acentuada da demanda agregada, com projeções de crescimento do PIB abaixo do seu potencial, sugere a possibilidade de redução do risco de transmissão desses choques \\[de oferta] para efeitos secundários, que poderiam se propagar e gerar pressões inflacionárias mais persistentes\", informou o BC. A autoridade monetária não citou ainda, porém, os efeitos da reforma tributária apontados pelos economistas na inflação. O Banco Central olha para as expectativas de inflação dos próximos anos. Se avaliar que o fim da escala 6x1 e as mudanças de preços decorrentes da reforma tributária podem elevar a inflação à frente, com propagação pela economia, poderá optar por uma política de juros mais dura do que a prevista atualmente. Atualmente, a taxa básica da economia, a Selic, está em 13,75% ao ano após a instituição interromper o ciclo de corte dos juros neste mês. Em termos reais, é a maior taxa do mundo. ▶️Já o ministro da Fazenda, Dario Durigan, admitiu que a reforma tributária pode gerar um \"pequeno impacto\" na inflação. A declaração foi dada em audiência pública no Senado, na semana passada. Ele explicou que esse possível efeito está relacionado à implementação do sistema não cumulativo, já adotado em grande parte do mundo. Isso significa que o imposto será recolhido em cada etapa da cadeia produtiva, mas as empresas poderão abater os valores pagos nas etapas anteriores. \"Pode ter um pequeno impacto na inflação. Estamos passando por um processo em que os empresários vão aprender a precificar, considerando o que há de crédito e débito de sua responsabilidade. Ao entender bem essa precificação, vamos ter redução do impacto inflacionário\", declarou o ministro a senadores. O que dizem os economistas Alex Agostini ,economista-chefe da Austin Rating, avaliou que esses fatores devem impactar a inflação nos próximos meses, que já sofre pressão da alta do dólar, mas que ainda há \"incertezas grandes\" sobre sua magnitude em um cenário de juros elevados e desaceleração da economia. \"A gente já está em uma politica monetária muito restritiva \\[juros altos]. O problema é que o governo continua falando que não vai fazer ajustes \\[fiscais], está difícil\", disse Alex Agostini. Para o economista Arnaldo Lima ,que lidera a área de relações institucionais da gestora Polo Capital, o risco de propagação dos reajustes para outros preços e de uma \"desancoragem\" maior das expectativas de inflação poderá exigir a manutenção de uma política monetária restritiva por mais tempo. Ou seja, juros altos por mais tempo. \"A desaceleração da atividade econômica tende a limitar a capacidade de repasse dos custos aos consumidores, reduzindo o risco de efeitos de segunda ordem. Assim, avaliamos que o principal risco não é necessariamente uma nova elevação da Selic, mas o adiamento da retomada do ciclo de redução dos juros\", afirmou Arnaldo Lima. \"Nesse contexto, acreditamos que o Copom deverá aguardar sinais mais consistentes de convergência da inflação à meta, especialmente nos serviços e nas medidas subjacentes, antes de retomar a flexibilização monetária, o que, em nosso cenário, deverá ocorrer apenas em março de 2027\", acrescentou o analista. Reforma tributária TCU propôs alíquota de 11,3% pra imposto sobre o consumo. TCU propôs alíquota de 11,3% pra imposto sobre o consumo. A reforma tributária sobre o consumo contempla o início da CBS, imposto do governo federal, com alíquota proposta de 11,3% em janeiro. Esse valor ainda terá de ser confirmado pelo Senado. Segundo especialistas, a reforma tributária pode provocar mudanças nos preços de alguns produtos e, principalmente, de serviços no começo do próximo ano. Atualmente, empresas submetidas ao regime não cumulativo recolhem, em regra, 9,25% de PIS/Cofins, enquanto aquelas enquadradas no regime cumulativo estão sujeitas à alíquota conjunta de 3,65%. O advogado tributarista Thiago Glucksmann , sócio-fundador da Glucksmann Associados, observou, porém, que a comparação direta com os 11,3% previstos para a CBS em janeiro, não traduz "
+        },
+        {
+          "n": 2,
+          "titulo": "Reforma tributária e fim da escala 6×1 podem pressionar inflação em 2027",
+          "url": "https://correiodesantamaria.com.br/reforma-tributaria-e-fim-da-escala-6x1-podem-pressionar-inflacao-em-2027",
+          "dominio": "correiodesantamaria.com.br",
+          "data": "Wed, 25 Nov 2026 04:00:00 GMT",
+          "trecho": "A transição para o novo sistema tributário e o fim da escala 6x1 são apontados como fatores de pressão inflacionária no Brasil no início de 2027.",
+          "completo": ""
+        },
+        {
+          "n": 3,
+          "titulo": "Governo Lula reduz expectativa do PIB e prevê inflação maior em 2026 e 2027 | Exame",
+          "url": "https://exame.com/economia/governo-lula-reduz-expectativa-do-pib-e-preve-inflacao-maior-em-2026-e-2027",
+          "dominio": "exame.com",
+          "data": "Mon, 23 Nov 2026 20:00:00 GMT",
+          "trecho": "Segundo o Ministério da Fazenda, a mudança reflete uma combinação de expectativas inflacionárias mais elevadas, desvalorização do real e aumento previsto do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) incidente sobre gasolina, diesel e gás de cozinha. A equipe econômica também considera possíveis efeitos da reforma tributária e do fim da escala de trabalho 6x1 sobre os preços. [...] Nesse contexto, a equipe econômica considera o projeto de lei complementar que trata do pacote fiscal uma das medidas para fortalecer a gestão orçamentária e contribuir para o cumprimento das metas estabelecidas pelo governo. Freire também reconheceu a necessidade de discutir medidas adicionais para enfrentar o crescimento das despesas obrigatórias, em um cenário de envelhecimento da população e mudanças nas relações de trabalho. [...] Governo Lula atualiza projeções econômicas para 2026 e 2027,",
+          "completo": "Economia: a perspectiva de juros elevados por mais tempo é um dos motivos citados pela equipe econômica (Priscila Zambotto/Getty Images) Repórter de Brasil e economia Publicado em 23 de novembro de 2026 às18h01. Última atualização em 23 de novembro de 2026 às18h33. Governo Lula atualiza projeções econômicas para 2026 e 2027, reduzando o crescimento esperado do PIB e elevando a previsão de inflação. As mudanças refletem fatores como juros altos, crédito encarecido e possíveis impactos climáticos. A inflação pode atingir o limite superior da meta em ambos os anos. O governo do presidente Luiz Inácio Lula da Silva (PT) reduziu a previsão de crescimento da economia brasileira e elevou a expectativa de inflação para 2027. A projeção para o Produto Interno Bruto (PIB) caiu de 2,3% para 1,8%, enquanto a estimativa para o Índice Nacional de Preços ao Consumidor Amplo (IPCA) subiu de 3,8% para 4,5%, atingindo o teto da meta de inflação. Os novos números constam no Boletim MacroFiscal , divulgado nesta segunda-feira, 23 de novembro, pela Secretaria de Política Econômica (SPE), do Ministério da Fazenda . As estimativas foram atualizadas em relação às projeções de setembro. A revisão para 2027 representa uma redução de 0,5 ponto percentual na expectativa de expansão do PIB e uma elevação de 0,7 ponto percentual na previsão de inflação. Segundo a equipe econômica, o cenário reflete a perspectiva de juros elevados por mais tempo, o encarecimento do crédito e os possíveis efeitos do fenômeno climático El Niño sobre a produção agropecuária. Para 2026, o governo também revisou os indicadores. A previsão de crescimento do PIB passou de 2% para 1,9%, enquanto a inflação esperada subiu de 4,9% para 5,3%. Se confirmada, a inflação de 2026 ficará 0,8 ponto percentual acima do limite de 4,5% estabelecido para a meta perseguida pelo Banco Central. O regime brasileiro de metas de inflação estabelece um objetivo central de 3% ao ano, com intervalo de tolerância de 1,5 ponto percentual para cima ou para baixo. A Secretaria de Política Econômica atribui a redução da expectativa de crescimento em 2027 principalmente à manutenção dos juros e do custo do crédito em níveis elevados por mais tempo do que o previsto anteriormente. Segundo o boletim, a perspectiva de uma redução mais gradual da taxa básica de juros, a Selic, deve continuar pressionando setores mais dependentes de financiamento, especialmente a indústria. A projeção para a Selic acumulada em 2027 passou de 12,67% para 12,93% na nova grade de parâmetros do governo. Outro fator considerado pela equipe econômica é o desempenho esperado da agropecuária. O governo prevê uma contribuição menor do setor para o crescimento econômico, diante dos possíveis impactos do El Niño sobre as condições climáticas e a produção agrícola. O documento também aponta um menor carregamento estatístico para 2027, ou seja, um efeito menos favorável do nível de atividade econômica observado no fim de 2026 sobre o crescimento do ano seguinte. Apesar da revisão, a Fazenda considera que o mercado de trabalho, o reajuste do Bolsa Família e a proibição das apostas eletrônicas devem contribuir para sustentar o consumo das famílias. A elevação da projeção de inflação para 2027 foi a maior revisão do IPCA entre os anos analisados no boletim. A expectativa de inflação passou de 3,8% para 4,5%, patamar que corresponde ao limite máximo de tolerância da meta estabelecida pelo Conselho Monetário Nacional (CMN). Segundo o Ministério da Fazenda, a mudança reflete uma combinação de expectativas inflacionárias mais elevadas, desvalorização do real e aumento previsto do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) incidente sobre gasolina, diesel e gás de cozinha. A equipe econômica também considera possíveis efeitos da reforma tributária e do fim da escala de trabalho 6x1 sobre os preços. Além disso, o governo incorporou às projeções a hipótese de um El Niño mais intenso, com impactos sobre a produção de alimentos, e os efeitos do aumento dos preços dos fertilizantes sobre a safra de 2027. O subsecretário de Política Macroeconômica da SPE, Rafael Leão, alertou para os riscos de uma combinação de fatores que pode pressionar os preços dos alimentos no próximo ano. Segundo ele, o cenário reúne possíveis perdas na produção agrícola decorrentes do clima e efeitos da desvalorização cambial, que encarece insumos importados. A secretária de Política Econômica, Débora Freire, também defendeu que a inflação de alimentos seja enfrentada por medidas estruturais, especialmente diante da maior exposição da produção agrícola aos eventos climáticos. O documento aponta, por outro lado, que a desaceleração da economia e a manutenção dos juros elevados podem contribuir para conter parte das pressões inflacionárias. A revisão das projeções para este ano foi menos intensa do que a realizada para 2027. No caso do PIB, a expectativa passou de crescimento de 2% para 1,9%. Segundo a SPE, a mudança está concentrada principalmente no"
+        },
+        {
+          "n": 4,
+          "titulo": "Reforma tributária e fim da escala 6×1 podem pressionar inflação; BC e ...",
+          "url": "https://infosaj.com.br/reforma-tributaria-e-fim-da-escala-6x1-podem-pressionar-inflacao-em-2027-bc-e-equipe-economica-monitoram-impactos",
+          "dominio": "infosaj.com.br",
+          "data": "Wed, 25 Nov 2026 04:00:00 GMT",
+          "trecho": "Se avaliar que o fim da escala 6×1 e as mudanças de preços decorrentes da reforma tributária podem elevar a inflação à frente, com propagação pela economia,",
+          "completo": ""
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Projeto de regulação das big techs será votado na próxima semana",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/projeto-de-regulacao-das-big-techs-sera-votado-na-proxima-semana",
+      "assunto": "Congresso vota projeto de regulacao das big techs na proxima semana",
+      "editoria": "política",
+      "nota": 8,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Projeto de Lei 4675/2025, que trata da regulação econômica das big techs no Brasil, será votado no plenário da Câmara dos Deputados na próxima semana, em 1º de dezembro de 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "Poder360"
+            ]
+          },
+          {
+            "texto": "A definição do calendário de votação ocorreu após acordo entre o relator do projeto, deputado Aliel Machado (PV-PR), e o presidente da Câmara, deputado Hugo Motta (Republicanos-PB).",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "Poder360"
+            ]
+          },
+          {
+            "texto": "O projeto prevê a criação de uma Superintendência de Mercados Digitais no Cade para fiscalizar a concorrência e evitar abuso de poder econômico por grandes plataformas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "Poder360"
+            ]
+          },
+          {
+            "texto": "O relator incluiu dispositivo em parecer recente proibindo o Cade de aplicar obrigações que violem a liberdade de expressão dos usuários.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Poder360"
+            ]
+          }
+        ],
+        "fato_central": "O relator do Projeto de Lei 4675/2025, deputado Aliel Machado, anunciou que a proposta de regulação econômica das big techs será votada no plenário da Câmara dos Deputados em 1º de dezembro de 2026, em acordo firmado com o presidente da Casa, Hugo Motta.",
+        "ressalvas": "A proposta ainda depende de votação na Câmara dos Deputados e, se aprovada, precisará tramitar no Senado Federal.",
+        "lados": "O relator defende que o projeto previne monopólios e protege consumidores sem regulamentar conteúdo; enquanto a oposição e críticos faziam ressalvas sobre os poderes do Cade e a liberdade de expressão.",
+        "data_do_fato": "24/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente e está confirmado por mais de uma fonte jornalística (Agência Brasil e Poder360).",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Projeto de regulação das big techs será votado na próxima semana | Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/projeto-de-regulacao-das-big-techs-sera-votado-na-proxima-semana",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Tue, 24 Nov 2026 23:00:00 GMT",
+          "trecho": "\"Esse é um projeto que não trata de regulamentação de conteúdo. É um projeto que pode trazer uma economia de até R$ 50 bilhões para os brasileiros, para os pequenos empresários, para os consumidores. É um projeto de lei que vem sendo debatido há mais de dois anos pelo governo federal e depois encaminhado a essa Casa\", disse o parlamentar. [...] A proposta não cria uma regulamentação geral sobre conteúdos publicados na internet nem estabelece regras de moderação das redes sociais. O foco é monitorar e impedir a influência econômica da plataforma sobre outros agentes. Se passar na Câmara, onde precisa de maioria simples, o PL seguirá ainda para o Senado. Divergências [...] A entidade reúne empresas como Google, Meta, Amazon, TikTok e OpenAI. De acordo com a manifestação pública, o texto do projeto permitiria a imposição discricionária de obrigações estruturais sem demonstração de dano conc",
+          "completo": "Política Projeto de regulação das big techs será votado na próxima semana big techs, mídias sociais, plataformas digitais, redes sociais O Projeto de Lei 4675/2025, conhecido como PL dos Mercados Digitais, vai entrar na pauta de votação do plenário da Câmara dos Deputados na próxima semana, informou o relator da matéria, deputado Aliel Machado (PV-PR). Em pronunciamento na tarde desta terça-feira (24), Machado afirmou que o calendário foi definido diretamente com o presidente da Casa, Hugo Motta (Republicanos-PB), e conta com apoio de líderes partidários. \"Esse é um projeto que não trata de regulamentação de conteúdo. É um projeto que pode trazer uma economia de até R$ 50 bilhões para os brasileiros, para os pequenos empresários, para os consumidores. É um projeto de lei que vem sendo debatido há mais de dois anos pelo governo federal e depois encaminhado a essa Casa\", disse o parlamentar. Apresentada pelo governo federal no ano passado, a proposta pretende atualizar a legislação brasileira de defesa da concorrência para enfrentar a concentração de poder econômico de grandes plataformas digitais. Para isso, prevê a criação de uma Superintendência de Mercados Digitais no âmbito do Conselho Administrativo de Defesa Econômica (Cade), que poderá abrir processos de designação de agentes econômicos de relevância sistêmica em mercados digitais e determinar eventuais obrigações especiais a esses agentes. O Cade é uma autarquia federal, com autonomia administrativa e decisória, vinculada ao Ministério da Justiça e Segurança Pública, responsável por prevenir e combater práticas que prejudiquem a livre concorrência e a ordem econômica no Brasil. O projeto estabelece critérios para identificar companhias que poderão obedecer a obrigações adicionais em relação a outras empresas do mesmo setor para preservar a concorrência. Entre os requisitos estão: - Faturamento anual superior a R$ 50 bilhões no mundo ou R$ 5 bilhões no Brasil; - Atuação em mais de um mercado de múltiplos lados ou controle de acesso a ecossistemas digitais; - Avaliação individualizada e fundamentada pelo Cade; O enquadramento financeiro não significa designação automática nem aplicação imediata de obrigações. As medidas dependerão de processos específicos, com participação das empresas e análise dos riscos concorrenciais. A nova regulação poderá incidir, por exemplo, sobre a concentração de mercados digitais em segmentos como o de sistemas operacionais e ecossistemas de aplicativos, estabelecendo eventuais obrigações a gigantes deste mercado, como Microsoft, Apple e Google. Também poderá alcançar setores de comércio eletrônico e marketplaces, dominado por empresas como Amazon e Mercado Livre. Plataformas de intermediação de serviços, como Ifood, Uber e Airbnb, serviços de computação em nuvem, mecanismos de busca, publicidade digital e redes sociais são outras atividades digitais que poderão ser objeto de ação do Cade em processos para monitorar atividades anticoncorrenciais, caso o projeto seja aprovado. Entre as possíveis medidas, o Cade poderia determinar a essas empresas obrigações de transparência, portabilidade de dados e interoperabilidade. Elas também poderiam ficar proibidas de favorecer produtos próprios, vincular serviços ou usar o desenho das plataformas para manipular a escolha dos usuários. \"Nosso projeto, que é técnico, não trata de punição antecipada, ele não vincula a designação com a obrigação, ele coloca em modelos separados. Inclusive, depois de observarmos a experiência na Europa, nós aprimoramos para que aqui fosse melhor. E ele não entrega poder ao governo, como muitos estão dizendo. Ele entrega poder ao Cade, que tem seus conselheiros com mandato. Mandato de pessoas que têm responsabilidade em defender a soberania do nosso país. Nada contra as empresas, queremos mais empresas, menos monopólio\", afirmou Aliel Machado sobre o relatório. A proposta não cria uma regulamentação geral sobre conteúdos publicados na internet nem estabelece regras de moderação das redes sociais. O foco é monitorar e impedir a influência econômica da plataforma sobre outros agentes . Se passar na Câmara, onde precisa de maioria simples, o PL seguirá ainda para o Senado. Divergências Dezenas de organizações da sociedade civil vêm defendendo a aprovação da proposta. Em recente manifestação pública, a Sala de Articulação contra a Desinformação (SAD) e diversas organizações signatárias, como a Coalização Direitos na Rede (CDR), Aláfia Lab, Sleeping Giants Brasil, DiraCom – Direito à Comunicação e Democracia, Data Privacy Brasil, Intervozes, Artigo 19, entre outras, pediram urgência na votação da proposta para alinhar o país nas iniciativas regulatórios mais atuais sobre mercados digitais. \"Nos últimos anos, a sociedade civil organizada tem acompanhado com preocupação o crescimento da concentração de poder econômico nas mãos de um número limitado de grandes plataformas digitais. Esse processo produz efeitos sobre diferentes dimensões dos mercados digitais. De u"
+        },
+        {
+          "n": 2,
+          "titulo": "Câmara deve votar projeto de regulação das big techs em 1º de dezembro",
+          "url": "https://www.poder360.com.br/poder-congresso/camara-deve-votar-projeto-de-regulacao-das-big-techs-em-1o-de-dezembro",
+          "dominio": "poder360.com.br",
+          "data": "Tue, 24 Nov 2026 23:47:36 GMT",
+          "trecho": "Aliel Machado O PL (Projeto de Lei) 4.675 de 2025, que estabelece novas regras para a regulação econômica das big techs no Brasil, deve ser votado pelo plenário da Câmara dos Deputados na 3ª feira (1º.dez.2026). A data foi combinada entre o relator do texto, deputado Aliel Machado (PV-PR), e o presidente da Casa, deputado Hugo Motta (Republicanos-PB). [...] O regime especial de fiscalização será aplicado aos grupos econômicos designados pelo Cade como agentes econômicos de relevância sistêmica em mercados digitais. Para serem enquadrados, deverão ter faturamento bruto anual superior a R$ 50 bilhões no mundo ou a R$ 5 bilhões no Brasil e atender a pelo menos 4 de 6 critérios relacionados ao poder de mercado e à atuação no setor digital. [...] Para destravar a votação e reduzir a resistência da oposição, o relator incluiu um dispositivo que proíbe o Cade de impor obrigações que violem a li",
+          "completo": "Câmara deve votar projeto de regulação das big techs em 1º de dezembro Novo parecer de Aliel Machado restringe enquadramento das plataformas digitais no regime especial de fiscalização e limita poderes do Cade Aliel Machado O PL (Projeto de Lei) 4.675 de 2025, que estabelece novas regras para a regulação econômica das big techs no Brasil, deve ser votado pelo plenário da Câmara dos Deputados na 3ª feira (1º.dez.2026). A data foi combinada entre o relator do texto, deputado Aliel Machado (PV-PR), e o presidente da Casa, deputado Hugo Motta (Republicanos-PB). Machado apresentou na 2ª feira (23.nov) um novo parecer que restringe o número de empresas que poderão ser submetidas ao regime especial de fiscalização e impõe limites adicionais à atuação do Cade (Conselho Administrativo de Defesa Econômica) em comparação com a versão de julho. Leia a íntegra (PDF -172 kB). Para destravar a votação e reduzir a resistência da oposição, o relator incluiu um dispositivo que proíbe o Cade de impor obrigações que violem a liberdade de expressão dos usuários das plataformas digitais, inclusive em relação à moderação de conteúdo. O texto preserva as competências do órgão na defesa da concorrência. Entenda o projeto O texto cria regras específicas para evitar que gigantes da tecnologia usem seu poder de mercado para prejudicar concorrentes ou limitar opções dos consumidores. Eis os principais pontos do projeto: - área dedicada no Cade – cria uma superintendência especializada em mercados digitais; - identificação das empresas – estabelece critérios de faturamento e de atuação nos mercados digitais para identificar os grupos econômicos sujeitos ao regime especial de fiscalização; - atuação preventiva – permite ao órgão antitruste exigir transparência nos critérios de exibição de ofertas, transferência gratuita de dados e interoperabilidade entre serviços digitais, sem a necessidade de esperar a ocorrência de infrações à ordem econômica; - restrições comerciais – permite ao Cade proibir práticas como o favorecimento de produtos e serviços próprios em detrimento dos concorrentes; - proteção à concorrência – busca reduzir barreiras à entrada de novas empresas e ampliar o poder de escolha dos consumidores. O regime especial de fiscalização será aplicado aos grupos econômicos designados pelo Cade como agentes econômicos de relevância sistêmica em mercados digitais. Para serem enquadrados, deverão ter faturamento bruto anual superior a R$ 50 bilhões no mundo ou a R$ 5 bilhões no Brasil e atender a pelo menos 4 de 6 critérios relacionados ao poder de mercado e à atuação no setor digital."
+        },
+        {
+          "n": 3,
+          "titulo": "Efeitos do PL de Mercados Digitais vão além das big techs",
+          "url": "https://www.jota.info/opiniao-e-analise/artigos/efeitos-do-pl-de-mercados-digitais-vao-alem-das-big-techs",
+          "dominio": "jota.info",
+          "data": "Tue, 24 Nov 2026 16:50:03 GMT",
+          "trecho": "Economia digital Efeitos do PL de Mercados Digitais vão além das big techs Alterações no relatório não corrigem desenho que pode atingir quem depende das grandes empresas para fazer negócios ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌",
+          "completo": "Economia digital Efeitos do PL de Mercados Digitais vão além das big techs Alterações no relatório não corrigem desenho que pode atingir quem depende das grandes empresas para fazer negócios ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌"
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "BC oferta dois bilhões de dólares, embaixador deixa Argentina e mais.",
+    "gancho_tela": "Banco Central, Argentina e inflação",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "O Banco Central anunciou uma nova intervenção no mercado de câmbio. Serão ofertados até dois bilhões de dólares em dois leilões de linha.",
+        "tela": "BC oferta dois bilhões de dólares",
+        "editoria": "economia",
+        "imagem_prompt": "brazilian real banknotes"
+      },
+      {
+        "noticia": 2,
+        "fala": "O governo brasileiro decidiu retirar definitivamente o embaixador do Brasil na Argentina, Júlio Bitelli. A decisão ocorre após declarações consideradas inadmissíveis.",
+        "tela": "Brasil retira embaixador da Argentina",
+        "editoria": "politica",
+        "imagem_prompt": "buenos aires street scene"
+      },
+      {
+        "noticia": 3,
+        "fala": "A reforma tributária e o fim da escala seis por um podem pressionar a inflação em dois mil e vinte e sete, segundo economistas.",
+        "tela": "Reforma e inflação em 2027",
+        "editoria": "economia",
+        "imagem_prompt": "supermarket grocery shelves"
+      },
+      {
+        "noticia": 4,
+        "fala": "A votação da regulação econômica das big techs na Câmara foi marcada para primeiro de dezembro. O texto prevê fiscalização de concorrência.",
+        "tela": "Votação das big techs na Câmara",
+        "editoria": "politica",
+        "imagem_prompt": "brasilia congress building"
+      }
+    ],
+    "titulo": "Banco Central, Argentina e inflação | Giro 60",
+    "descricao": "Confira as principais notícias desta manhã, incluindo leilão do Banco Central, retirada de embaixador e economia.",
+    "pergunta": "Qual destas notícias mais chama sua atenção hoje? 👇",
+    "hashtags": [
+      "noticias",
+      "economia",
+      "brasil",
+      "politica"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60. Siga o canal para o próximo giro.",
+    "fechamento_tela": "Siga o *Giro 60*"
+  },
+  "duracao_estimada": 47,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-11-25T09:47:36.319Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 21,
+  "mensagens": [
+    20,
+    21
+  ]
+}
