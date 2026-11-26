@@ -95,4 +95,20 @@ async function lerFeed(fonte) {
   }
 }
 
-module.exports = { USO, gemini, pesquisar, lerFeed };
+// ------------------------------------------------------------------ Google News (grátis, sem chave)
+// Manchetes do mesmo fato em vários veículos, cada uma com o site do veículo. Entram na checagem como
+// "só manchete": confirmam o fato central quando a manchete diz isso, mas não sustentam detalhe.
+// Motivo (26/11/2026): a busca da Tavily no modo notícias voltou quase vazia e todas as notícias eram barradas.
+async function buscarManchetes(consulta) {
+  const q = String(consulta || '').replace(/[“”"']/g, ' ').slice(0, 200);
+  if (!q.trim()) return [];
+  const url = 'https://news.google.com/rss/search?q=' + encodeURIComponent(q + ' when:2d') + '&hl=pt-BR&gl=BR&ceid=BR:pt-419';
+  const itens = await lerFeed({ nome: 'Google News (busca)', url })
+    .catch(e => { c.log('  Google News falhou: ' + e.message); return []; });
+  return itens.filter(i => i.dominioVeiculo && !r.naoConta(i.dominioVeiculo)).map(i => ({
+    titulo: i.titulo, url: i.link, dominio: i.dominioVeiculo, data: new Date(i.data).toISOString().slice(0, 10),
+    trecho: i.titulo, completo: '', manchete: true,
+  }));
+}
+
+module.exports = { USO, gemini, pesquisar, lerFeed, buscarManchetes };

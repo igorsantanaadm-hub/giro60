@@ -142,6 +142,8 @@ t('RSS: lê título, link, data e veículo; tira " - Veículo" do título e pula
   assert.strictEqual(itens.length, 1);
   assert.strictEqual(itens[0].titulo, 'Senado aprova reforma & segue “rápido”');
   assert.strictEqual(itens[0].veiculo, 'g1');
+  assert.strictEqual(itens[0].dominioVeiculo, 'g1.globo.com', 'o site do veículo vem do <source url>: é o que a regra de fontes usa');
+  assert.ok(r.ehReconhecido(itens[0].dominioVeiculo));
   assert.strictEqual(itens[0].data, Date.parse('2026-11-24T08:00:00Z'));
 });
 

@@ -121,24 +121,26 @@ async function pesquisarNoticia(cfg, x) {
     const urls = new Set(lista.map(f => f.url));
     lista = lista.concat(r.relevantes(await s.pesquisar(x.titulo, cfg).catch(() => []), x.titulo).filter(f => !urls.has(f.url)));
   }
-  // menos de 2 veículos reconhecidos? uma busca a mais só na grande imprensa (1 crédito; sem isso a notícia cai na checagem)
+  // menos de 2 veículos reconhecidos? manchetes do mesmo fato no Google News (grátis): 1 por grupo de veículo,
+  // reconhecidos primeiro, sem repetir grupo que já está na lista. Elas vêm DEPOIS das matérias com texto.
   const reconhecidos = l => new Set(l.filter(f => r.ehReconhecido(f.dominio, cfg.veiculos_extras)).map(f => r.grupoSite(f.dominio))).size;
+  lista = lista.slice(0, 5);
   if (reconhecidos(lista) < 2) {
-    c.log('  só ' + reconhecidos(lista) + ' veículo(s) reconhecido(s), buscando na grande imprensa');
-    const urls = new Set(lista.map(f => f.url));
-    const brutos = await s.pesquisar(x.titulo, cfg, r.RECONHECIDOS.concat(cfg.veiculos_extras || []))
-      .catch(e => { c.log('  busca na grande imprensa falhou: ' + e.message.slice(0, 150)); return []; });
-    const extra = r.relevantes(brutos, x.titulo).filter(f => !urls.has(f.url));
-    c.log('  grande imprensa: ' + brutos.length + ' resultado(s), ' + extra.length + ' sobre o assunto (' + [...new Set(extra.map(f => r.nomeVeiculo(f.dominio)))].join(', ') + ')');
-    lista = extra.concat(lista);   // os reconhecidos na frente: são os que a IA lê inteiros
+    const brutos = await s.buscarManchetes(x.titulo);
+    const grupos = new Set(lista.map(f => r.grupoSite(f.dominio)));
+    const extra = r.relevantes(brutos, x.titulo + ' ' + x.assunto)
+      .sort((a, b) => r.ehReconhecido(b.dominio, cfg.veiculos_extras) - r.ehReconhecido(a.dominio, cfg.veiculos_extras))
+      .filter(f => { const g = r.grupoSite(f.dominio); if (grupos.has(g)) return false; grupos.add(g); return true; }).slice(0, 4);
+    c.log('  Google News: ' + brutos.length + ' manchete(s), ' + extra.length + ' de outros veículos (' + extra.map(f => r.nomeVeiculo(f.dominio)).join(', ') + ')');
+    lista = lista.concat(extra);
   }
   // as primeiras com texto completo, as outras só com o trecho (economiza IA)
-  return lista.slice(0, 7).map((f, i) => Object.assign(f, { n: i + 1, completo: i < (cfg.materias_texto_completo || 3) ? f.completo : '' }));
+  return lista.slice(0, 9).map((f, i) => Object.assign(f, { n: i + 1, completo: i < (cfg.materias_texto_completo || 3) ? f.completo : '' }));
 }
 
 async function checar(cfg, x, fontes) {
-  const texto = fontes.map(f => '[' + f.n + '] ' + (r.ehOficial(f.dominio) ? 'OFICIAL ' : '') + f.dominio + (f.data ? ' (' + f.data + ')' : '') +
-    ' — ' + f.titulo + '\n' + (f.completo || f.trecho)).join('\n\n');
+  const texto = fontes.map(f => '[' + f.n + '] ' + (r.ehOficial(f.dominio) ? 'OFICIAL ' : '') + (f.manchete ? 'SÓ MANCHETE ' : '') + f.dominio +
+    (f.data ? ' (' + f.data + ')' : '') + ' — ' + f.titulo + (f.manchete ? '' : '\n' + (f.completo || f.trecho))).join('\n\n');
   const schema = { type: 'OBJECT', properties: {
     afirmacoes: { type: 'ARRAY', items: { type: 'OBJECT', properties: {
       texto: { type: 'STRING' }, status: { type: 'STRING', enum: r.STATUS }, fontes: { type: 'ARRAY', items: { type: 'INTEGER' } },
@@ -317,7 +319,7 @@ async function principal() {
         continue;
       }
       aprovadas.push({ manchete: x.titulo, veiculo: x.veiculo, link: x.link, assunto: x.assunto, editoria: x.editoria, nota: x.nota, violencia: !!x.violencia, checagem,
-        fontes: fontes.map(({ n, titulo, url, dominio, data, trecho, completo }) => ({ n, titulo, url, dominio, data, trecho, completo })) });
+        fontes: fontes.map(({ n, titulo, url, dominio, data, trecho, completo, manchete }) => ({ n, titulo, url, dominio, data, trecho, completo, manchete: !!manchete })) });
     }
     if (aprovadas.length < (cfg.noticias_minimo || 3)) {
       await c.telegram('📰 Giro 60 — edição da ' + edicao.nome + ' (' + c.dataBR() + ')\nSó ' + aprovadas.length + ' notícia(s) passaram na checagem ' +

@@ -26,6 +26,9 @@ Use SOMENTE as matérias numeradas que vierem no pedido. Não use o que você "s
   CONFIRMADO (as matérias dizem isso claramente), FONTE ÚNICA (só uma diz), DIVERGENTE (as matérias discordam),
   NÃO ENCONTRADO (nenhuma diz).
 - Redes sociais, fóruns e agregadores não contam como fonte.
+- Itens marcados "SÓ MANCHETE" são só o título publicado por outro veículo. Eles CONTAM para confirmar o fato central
+  quando o título diz exatamente aquilo (ex.: título "IPCA-15 sobe 0,22% em novembro" confirma a alta de 0,22%), mas
+  NUNCA confirmam detalhe que o título não diz. Liste-os nas fontes das afirmações que eles sustentam.
 - "fato_central": a notícia em 1 ou 2 frases, do jeito exato que as matérias sustentam (sem exagero, sem adjetivo,
   sem número arredondado errado). Quem disse o quê fica atribuído ("segundo o IBGE", "afirmou o ministro").
 - "ressalvas": o que NÃO dá para afirmar (ex.: "ainda depende de sanção", "investigado, não condenado", "número preliminar").

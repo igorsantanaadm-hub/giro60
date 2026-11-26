@@ -101,11 +101,12 @@ function lerRss(xml, nomeFonte) {
     const tag = n => { const m = b.match(new RegExp('<' + n + '(?:\\s[^>]*)?>([\\s\\S]*?)<\\/' + n + '>')); return m ? dec(m[1]) : ''; };
     let titulo = tag('title'); const link = tag('link'); const data = new Date(tag('pubDate')).getTime();
     let veiculo = tag('source');
+    const site = (b.match(/<source[^>]*\surl="([^"]+)"/) || [])[1] || '';
     if (veiculo && titulo.endsWith(' - ' + veiculo)) titulo = titulo.slice(0, -(veiculo.length + 3)).trim();
     if (!veiculo) veiculo = nomeFonte;
     if (!titulo || !link || isNaN(data)) continue;
     if (/^(instagram|facebook|x|twitter|youtube|tiktok|threads|linkedin|kwai)(\.com)?$/i.test(veiculo.trim())) continue;   // rede social não é veículo
-    itens.push({ titulo, link, data, veiculo });
+    itens.push({ titulo, link, data, veiculo, dominioVeiculo: site ? host(site) : '' });
   }
   return itens;
 }
