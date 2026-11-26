@@ -1,7 +1,7 @@
 {
   "id": "G261126-1",
   "criada_em": "2026-11-26T12:46:27.094Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -616,11 +616,17 @@
     {
       "ts": "2026-11-26T12:46:27.094Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-11-26T12:52:18.100Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 53,
   "mensagens": [
     52,
     53
-  ]
+  ],
+  "aprovada_em": "2026-11-26T12:52:18.100Z",
+  "producao_pedida": "2026-11-26T12:52:18.100Z"
 }
