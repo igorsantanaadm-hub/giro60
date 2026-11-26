@@ -126,7 +126,10 @@ async function pesquisarNoticia(cfg, x) {
   if (reconhecidos(lista) < 2) {
     c.log('  só ' + reconhecidos(lista) + ' veículo(s) reconhecido(s), buscando na grande imprensa');
     const urls = new Set(lista.map(f => f.url));
-    const extra = r.relevantes(await s.pesquisar(x.titulo, cfg, r.RECONHECIDOS.concat(cfg.veiculos_extras || [])).catch(() => []), x.titulo).filter(f => !urls.has(f.url));
+    const brutos = await s.pesquisar(x.titulo, cfg, r.RECONHECIDOS.concat(cfg.veiculos_extras || []))
+      .catch(e => { c.log('  busca na grande imprensa falhou: ' + e.message.slice(0, 150)); return []; });
+    const extra = r.relevantes(brutos, x.titulo).filter(f => !urls.has(f.url));
+    c.log('  grande imprensa: ' + brutos.length + ' resultado(s), ' + extra.length + ' sobre o assunto (' + [...new Set(extra.map(f => r.nomeVeiculo(f.dominio)))].join(', ') + ')');
     lista = extra.concat(lista);   // os reconhecidos na frente: são os que a IA lê inteiros
   }
   // as primeiras com texto completo, as outras só com o trecho (economiza IA)
@@ -144,7 +147,8 @@ async function checar(cfg, x, fontes) {
     veredito: { type: 'STRING', enum: ['PASSA', 'NÃO PUBLICAR'] }, motivo: { type: 'STRING' },
   }, required: ['afirmacoes', 'fato_central', 'ressalvas', 'lados', 'data_do_fato', 'veredito', 'motivo'] };
   const pedido = 'HOJE: ' + c.dataBR() + '\nMANCHETE: ' + x.titulo + ' (' + x.veiculo + ')\nAssunto: ' + x.assunto + '\n\nMATÉRIAS ENCONTRADAS:\n' + texto;
-  return r.aplicarRegras(await s.gemini(cfg, P.CHECAGEM, pedido, schema, 0.1, 'Checagem'), fontes, cfg.veiculos_extras || []);
+  return r.aplicarRegras(await s.gemini(cfg, P.CHECAGEM, pedido, schema, 0.1, 'Checagem'), fontes, cfg.veiculos_extras || [],
+    cfg.veiculos_reconhecidos_minimo != null ? cfg.veiculos_reconhecidos_minimo : 1);
 }
 
 // ------------------------------------------------------------------ 4. roteiro do giro
@@ -288,6 +292,7 @@ async function principal() {
 
     // 3. checagem, uma notícia por vez, até completar o giro
     const aprovadas = [];
+    let falhasIA = 0;   // checagens seguidas que falharam por causa da IA (Google sobrecarregado)
     const meta = cfg.noticias_por_giro || 5;
     for (const x of ordemDeChecagem(escolhidas, cfg.candidatas_checadas || 8)) {
       if (aprovadas.length >= meta) break;
@@ -297,7 +302,15 @@ async function principal() {
       const fontes = await pesquisarNoticia(cfg, x);
       if (!fontes.length) { c.acrescentarJsonl(c.ARQ.temas, Object.assign(registro, { status: 'barrada', motivo: 'sem matéria encontrada' })); continue; }
       passo = 'checagem';
-      const checagem = await checar(cfg, x, fontes);
+      let checagem;
+      try { checagem = await checar(cfg, x, fontes); falhasIA = 0; }
+      catch (e) {
+        // 26/11/2026: um 503 do Google numa única checagem derrubava a rodada inteira (e jogava fora os créditos gastos)
+        if (++falhasIA >= 3) throw e;
+        c.log('  checagem falhou (' + e.message.slice(0, 100) + '): pulando esta notícia');
+        c.acrescentarJsonl(c.ARQ.temas, Object.assign(registro, { status: 'barrada', motivo: 'IA indisponível na checagem' }));
+        continue;
+      }
       if (checagem.veredito !== 'PASSA') {
         c.log('  barrada: ' + checagem.motivo);
         c.acrescentarJsonl(c.ARQ.temas, Object.assign(registro, { status: 'barrada', motivo: 'checagem: ' + String(checagem.motivo).slice(0, 200) }));

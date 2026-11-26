@@ -69,6 +69,9 @@ fontes:
 # Veículos reconhecidos a mais (o robô já conhece a grande imprensa; veja RECONHECIDOS em robo/regras.js).
 # Uma notícia só é confirmada com pelo menos 1 veículo reconhecido ou fonte oficial. Escreva o endereço sem www.
 veiculos_extras: []
+# Quantos veículos RECONHECIDOS (de grupos diferentes) a notícia precisa, além de ter 2 veículos independentes.
+# 1 = equilíbrio (a grande imprensa + outro site); 2 = mais rigor, mas em dias comuns pode não sair giro (26/11/2026).
+veiculos_reconhecidos_minimo: 1
 
 # Sites que NÃO contam como veículo (fóruns e agregadores que só repetem notícia dos outros)
 fontes_ignoradas:

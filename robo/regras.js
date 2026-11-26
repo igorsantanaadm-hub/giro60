@@ -129,7 +129,10 @@ const STATUS = ['CONFIRMADO', 'FONTE ÚNICA', 'DIVERGENTE', 'NÃO ENCONTRADO'];
 // Confere a resposta da IA: CONFIRMADO só com 2 veículos independentes OU 1 fonte oficial.
 // Texto de agência republicado em vários sites (mesmo começo ou mesmo título) conta como 1 veículo só.
 // O fato central (o primeiro) precisa estar CONFIRMADO, senão a notícia cai.
-function aplicarRegras(c, fontes, extras = []) {
+// minimoReconhecidos: quantos dos veículos que confirmam têm de ser da lista de reconhecidos (config.yml).
+// 26/11/2026: com 2, as duas rodadas da manhã barraram TODAS as 16 notícias (a busca na grande imprensa não achou o
+// 2º reconhecido) e não saiu giro. Padrão agora: 2 veículos independentes, sendo pelo menos 1 reconhecido.
+function aplicarRegras(c, fontes, extras = [], minimoReconhecidos = 1) {
   const porN = new Map(fontes.map(f => [f.n, f]));
   const ajustes = [];
   const assinatura = f => { const t = norm(f.trecho || '').slice(0, 120); return t.length >= 60 ? 'A:' + t : ''; };
@@ -155,7 +158,7 @@ function aplicarRegras(c, fontes, extras = []) {
     if (a.status === 'CONFIRMADO' && grupos.size < 2 && !oficial) {
       a.status = grupos.size === 1 ? 'FONTE ÚNICA' : 'NÃO ENCONTRADO';
       ajustes.push('rebaixei "' + String(a.texto).slice(0, 50) + '…" (só ' + grupos.size + ' veículo independente, sem fonte oficial)');
-    } else if (a.status === 'CONFIRMADO' && !oficial && a.reconhecidos < 2) {
+    } else if (a.status === 'CONFIRMADO' && !oficial && a.reconhecidos < minimoReconhecidos) {
       a.status = 'FONTE ÚNICA';
       ajustes.push('rebaixei "' + String(a.texto).slice(0, 50) + '…" (só ' + a.reconhecidos + ' veículo reconhecido entre ' + a.veiculos.join(', ') + ')');
     }
@@ -164,7 +167,7 @@ function aplicarRegras(c, fontes, extras = []) {
   const central = c.afirmacoes[0];
   if (c.veredito === 'PASSA' && (!central || central.status !== 'CONFIRMADO')) {
     c.veredito = 'NÃO PUBLICAR';
-    c.motivo = 'O fato central não foi confirmado (2 veículos reconhecidos de grupos diferentes, ou 1 fonte oficial). ' + (c.motivo || '');
+    c.motivo = 'O fato central não foi confirmado (2 veículos independentes, com o mínimo de reconhecidos do config.yml, ou 1 fonte oficial). ' + (c.motivo || '');
     ajustes.push('veredito trocado para NÃO PUBLICAR');
   }
   // o veto da IA (NÃO PUBLICAR) é sempre respeitado

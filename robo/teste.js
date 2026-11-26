@@ -178,14 +178,20 @@ t('checagem: 2 veículos independentes confirmam; 1 veículo só rebaixa e derru
   assert.deepStrictEqual(dois.afirmacoes[0].veiculos, ['g1', 'Folha']);
 });
 
-t('checagem: precisa de 2 veículos RECONHECIDOS de grupos diferentes; site desconhecido não confirma; extras pelo config', () => {
+t('checagem: 2 veículos independentes com o mínimo de RECONHECIDOS do config; site desconhecido nunca confirma sozinho', () => {
   const fontes = [fonte(1, 'g1.globo.com', 'A', 'um'), fonte(2, 'oglobo.globo.com', 'B', 'dois'), fonte(3, 'agendadopoder.com.br', 'C', 'três'),
     fonte(4, 'folha.uol.com.br', 'D', 'quatro'), fonte(5, 'vietnam.vn', 'E', 'cinco')];
-  const caso = ns => r.aplicarRegras({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: ns }] }, fontes);
-  assert.strictEqual(caso([1, 2, 3]).veredito, 'NÃO PUBLICAR', 'g1 + O Globo (mesmo grupo) + site desconhecido não confirma');
+  const caso = (ns, minimo) => r.aplicarRegras({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: ns }] }, fontes, [], minimo);
+  // valem em qualquer configuração
   assert.strictEqual(caso([3, 5]).veredito, 'NÃO PUBLICAR', '2 sites desconhecidos não confirmam');
+  assert.strictEqual(caso([1, 2]).veredito, 'NÃO PUBLICAR', 'g1 + O Globo são o mesmo grupo: 1 veículo só');
   assert.strictEqual(caso([1, 4]).veredito, 'PASSA', 'g1 + Folha confirmam');
   assert.strictEqual(caso([1, 4, 5]).afirmacoes[0].reconhecidos, 2);
+  // padrão (26/11): 1 reconhecido + outro veículo independente confirma
+  assert.strictEqual(caso([1, 2, 3]).veredito, 'PASSA', 'globo + outro site independente: com mínimo 1, passa');
+  // rigor máximo (config veiculos_reconhecidos_minimo: 2)
+  assert.strictEqual(caso([1, 2, 3], 2).veredito, 'NÃO PUBLICAR', 'com mínimo 2, precisa de 2 grupos reconhecidos');
+  assert.strictEqual(cfg.veiculos_reconhecidos_minimo, 1);
   const comExtra = r.aplicarRegras({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [1, 3] }] }, fontes, ['agendadopoder.com.br']);
   assert.strictEqual(comExtra.veredito, 'PASSA', 'veículo acrescentado em config.yml → veiculos_extras passa a contar');
   assert.ok(r.ehReconhecido('www.reuters.com') && !r.ehReconhecido('mancheterio.com.br'));
