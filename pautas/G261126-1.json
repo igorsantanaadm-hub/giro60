@@ -1,0 +1,626 @@
+{
+  "id": "G261126-1",
+  "criada_em": "2026-11-26T12:46:27.094Z",
+  "status": "aguardando",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-11-26T21:30:00.000Z"
+  },
+  "vence_em": "2026-11-26T22:30:00.000Z",
+  "tema": "Prévia da inflação IPCA-15 sobe 0,22% em novembro · Inmet emite alerta laranja de tempestade para Centro-Oeste e Sudeste · Uso de IA dificulta identificação de golpes na Black Friday",
+  "noticias": [
+    {
+      "manchete": "IPCA-15: prévia da inflação sobe 0,22% em novembro",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/economia/noticia/2026/11/26/ipca-15-previa-da-inflacao-novembro.ghtml",
+      "assunto": "Prévia da inflação IPCA-15 sobe 0,22% em novembro",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O IPCA-15, prévia da inflação oficial, subiu 0,22% em novembro de 2026, segundo dados divulgados pelo IBGE.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "InfoMoney",
+              "moneytimes.com.br",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O IPCA-15 acumula alta de 4,64% em 12 meses.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "InfoMoney",
+              "moneytimes.com.br",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O IPCA-15 acumula alta de 4,38% no ano.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "InfoMoney"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Índice Nacional de Preços ao Consumidor Amplo-15 (IPCA-15) subiu 0,22% em novembro de 2026 e acumula alta de 4,64% em 12 meses, segundo dados divulgados pelo IBGE nesta quinta-feira (26).",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "26/11/2026",
+        "veredito": "PASSA",
+        "motivo": "Fato central recente, confirmado por múltiplas matérias oficiais com dados do IBGE.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "IPCA-15: prévia da inflação sobe 0,22% em novembro, abaixo do esperado",
+          "url": "https://www.infomoney.com.br/economia/ipca-15-previa-inflacao-ibge-novembro-2026",
+          "dominio": "infomoney.com.br",
+          "data": "Thu, 26 Nov 2026 12:02:48 GMT",
+          "trecho": "Publicidade O Índice Nacional de Preços ao Consumidor Amplo-15 (IPCA-15), prévia da inflação oficial, subiu 0,22% em novembro de 2026, segundo os dados divulgados nesta quinta-feira (26) pelo Instituto Brasileiro de Geografia e Estatística (IBGE). O IPCA-15 acumula alta de 4,38% no ano e, em 12 meses, de 4,64%, acima dos 4,62% observados nos 12 meses imediatamente anteriores. Em novembro de 2025, o IPCA-15 foi de 0,20%. [...] Pesquisa da Reuters apontava expectativas de altas de 0,34% no mês e de 4,78% na comparação com novembro do ano anterior. [...] Dos nove grupos de produtos e serviços pesquisados, cinco tiveram alta em novembro, com destaque para o grupo Alimentação e Bebidas (1,51%). A alimentação no domicílio (2,02%) acelerou em relação ao mês anterior (1,01%). Contribuíram para esse resultado os aumentos do tomate (38,92%), da cebola (17,43%), das carnes (3,65%) e do arroz (3,38%",
+          "completo": "Publicidade O Índice Nacional de Preços ao Consumidor Amplo-15 (IPCA-15), prévia da inflação oficial, subiu 0,22% em novembro de 2026, segundo os dados divulgados nesta quinta-feira (26) pelo Instituto Brasileiro de Geografia e Estatística (IBGE). O IPCA-15 acumula alta de 4,38% no ano e, em 12 meses, de 4,64%, acima dos 4,62% observados nos 12 meses imediatamente anteriores. Em novembro de 2025, o IPCA-15 foi de 0,20%. Pesquisa da Reuters apontava expectativas de altas de 0,34% no mês e de 4,78% na comparação com novembro do ano anterior. Dos nove grupos de produtos e serviços pesquisados, cinco tiveram alta em novembro, com destaque para o grupo Alimentação e Bebidas (1,51%). A alimentação no domicílio (2,02%) acelerou em relação ao mês anterior (1,01%). Contribuíram para esse resultado os aumentos do tomate (38,92%), da cebola (17,43%), das carnes (3,65%) e do arroz (3,38%). Por outro lado, destacaram-se os recuos da batata-inglesa (-2,33%) e do leite longa vida (-1,84%). A alimentação fora do domicílio desacelerou na passagem de outubro (0,56%) para novembro (0,28%), com o lanche saindo de 0,66% para 0,33% e a refeição de 0,61% para 0,21%, no mesmo período. Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta Índices futuros dos EUA têm leves ganhos Além de Alimentação e bebidas, destacam-se as variações nos grupos de Comunicação (0,88%), com os aumentos nos subitens acesso à internet (2,26%) e plano de telefonia móvel (1,71%); e o grupo de Despesas pessoais (0,49%), com alta nos subitens pacote turístico (3,79%), hospedagem (1,63%) e empregado doméstico (0,62%). Continua depois da publicidade Já no grupo Transportes (-0,71%), o resultado foi influenciado, principalmente, pelas quedas nos preços das passagens aéreas (-9,57%), principal impacto negativo no mês (-0,07 p.p.), e dos combustíveis (-0,95%), com destaque para o recuo da gasolina (-1,23%); embora o gás veicular (1,06%), o etanol (0,76%) e o óleo diesel (0,09%) tenham registrado altas nos preços. Variações negativas foram registradas também no grupo de Saúde e cuidados pessoais (-0,28%), com redução na média dos preços dos produtos de higiene pessoal (-1,22%), com destaque para o perfume (-2,35%); assim como no grupo Habitação (-0,14%), cuja principal contribuição negativa veio da energia elétrica residencial (-0,85%). Em novembro, mantém-se a vigência da bandeira tarifária verde, sem cobrança adicional para os consumidores. Cabe apontar os reajustes tarifários de 7,02% em Goiânia (5,58%) e de 0,92% em Brasília (-1,14%), ambos a partir de 22 de outubro; e de 1,98% em uma das concessionárias em São Paulo (-1,88%), desde 23 de outubro. Ainda em Habitação, destaca-se o aumento no subitem gás encanado (0,32%), com o reajuste médio de 2,20% no Rio de Janeiro (1,07%), a partir de 1° de novembro. O resultado da taxa de água e esgoto (-0,96%) decorre do desconto de 25% na tarifa mínima em Curitiba (-9,38%), a partir de 1° de outubro. Continua depois da publicidade (com Reuters e Agência de notícias do IBGE)",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "IPCA-15 desacelera em novembro, mas sobe 4,64% em 12 meses – Money Times",
+          "url": "https://www.moneytimes.com.br/ipca-15-desacelera-em-novembro-mas-sobe-464-em-12-meses",
+          "dominio": "moneytimes.com.br",
+          "data": "Thu, 26 Nov 2026 12:08:08 GMT",
+          "trecho": "IPCA-15 desacelera em novembro, mas sobe 4,64% em 12 meses inflacao-ipca-brasil A prévia da inflação, o Índice Nacional de Preços ao Consumidor Amplo (IPCA-15), subiu 0,22% em novembro, segundo dado divulgado pelo IBGE nesta quinta-feira (26), e fechou o período de 12 meses com alta acumulada de 4,64%. O número desacelerou na comparação mensal, após alta de 0,32% em outubro, mas subiu no comparativo anual após alta de 4,64% no acumulado em 12 meses no mês anterior. [...] O número indica que a inflação está fora do teto da meta do Banco Central — de 3%, com margem de tolerância de 1,5 ponto para mais ou para menos. A estimativa do mercado indicava uma alta de 0,36% para o IPCA-15 neste mês, de acordo com a mediana da pesquisa Projeções Broadcast. Para 12 meses, a projeção era de 4,78%. Juliana Caveiro Juliana Caveiro Mais Notícias [...] Mais Notícias imóveis FIIs fundos imobiliários (Imag",
+          "completo": "IPCA-15 desacelera em novembro, mas sobe 4,64% em 12 meses inflacao-ipca-brasil A prévia da inflação, o Índice Nacional de Preços ao Consumidor Amplo ( IPCA-15 ), subiu 0,22% em novembro, segundo dado divulgado pelo IBGE nesta quinta-feira (26), e fechou o período de 12 meses com alta acumulada de 4,64%. O número desacelerou na comparação mensal, após alta de 0,32% em outubro, mas subiu no comparativo anual após alta de 4,64% no acumulado em 12 meses no mês anterior. O número indica que a inflação está fora do teto da meta do Banco Central — de 3%, com margem de tolerância de 1,5 ponto para mais ou para menos. A estimativa do mercado indicava uma alta de 0,36% para o IPCA-15 neste mês, de acordo com a mediana da pesquisa Projeções Broadcast . Para 12 meses, a projeção era de 4,78%. Juliana Caveiro Juliana Caveiro Mais Notícias imóveis FIIs fundos imobiliários (Imagem: watchara ritjan/istock) inflacao-ipca-brasil Smartphone em cima de notas de R$ 100 reais smart fit Fictor é um dos principais patrocinadores da Sociedade Esportiva Palmeiras. oncoclinicas Fundos imobiliários FIIs (Imagem: cherdchai chawienghong/ istockphoto) ID da foto: 2193626844 Joaquim Levy, diretor de Estratégia Econômica e Relações com os Mercados do Banco Safra dólar real dxy câmbio",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "IPCA-15 sobe 0,22% em novembro, ante alta de 0,32% em outubro, afirma IBGE",
+          "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/11/26/ipca-15-sobe-022-em-novembro-ante-alta-de-032-em-outubro-afirma-ibge.htm",
+          "dominio": "economia.uol.com.br",
+          "data": "Thu, 26 Nov 2026 12:00:00 GMT",
+          "trecho": "A taxa em 12 meses ficou em 4,64%, de acordo com o IBGE. As projeções iam de avanço de 4,44% a 4,84%, com mediana de 4,78%.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Brasil emite alerta laranja de tempestade para o Centro-Oeste e Sudeste",
+      "veiculo": "CNN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSG5rZU1BaHlxNU9SaFBVaDlaeUI2aWpEUXpBQ3RWV25IdEx3M2xPOGExb01ad1ZTR2pVMU9tSjNXWndwSWtGTUR4T2syNktLOXJxa3I5UDN2dFNWeWJTNHkxNkp6ZGEzYnExbjhYdDFaVmhJUEZTSnlqZllkVHZhOHlQc2RMbGhUNVhsMFJKMXh0SDVpaEVZYmdHcmhxeTZVVVVONG9vWkxWSkZYYkxWNjFmTEVhaV9pYXc?oc=5",
+      "assunto": "Inmet emite alerta laranja de tempestade para Centro-Oeste e Sudeste",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Instituto Nacional de Meteorologia (Inmet) emitiu um alerta laranja de tempestade para estados das regiões Centro-Oeste e Sudeste.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "SBT News",
+              "CNN Brasil",
+              "Veja"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O aviso de perigo para chuvas intensas abrange 1.278 cidades e inclui quatro capitais: Vitória, Belo Horizonte, Rio de Janeiro e São Paulo.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "SBT News"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A previsão do Inmet indica chuvas entre 30 e 60 mm/h e ventos intensos que podem chegar a 100 km/h.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "SBT News",
+              "Veja"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O Instituto Nacional de Meteorologia (Inmet) emitiu um alerta laranja de tempestade para as regiões Centro-Oeste e Sudeste, com previsão de chuvas intensas e ventos de até 100 km/h.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "26/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está devidamente confirmado pelas matérias com base nos alertas recentes do Inmet para o dia 26 de novembro de 2026.",
+        "ajustes": [
+          "rebaixei \"O aviso de perigo para chuvas intensas abrange 1.2…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Inmet emite alerta laranja para 6 estados na quinta (26) | SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/inmet-emite-alerta-laranja-para-6-estados-na-quinta-26",
+          "dominio": "sbtnews.sbt.com.br",
+          "data": "Tue, 24 Nov 2026 21:20:52 GMT",
+          "trecho": "Inmet emite alerta laranja para tempestades, com ventos fortes e potencial de alagamentos para MG, SP, ES, MS, GO e RJ, nesta quinta (26) Inmet Tempestades com ventos que podem chegar a 100 km/h devem atingir estados as regiões Sudeste e Centro-Oeste a partir de quinta-feira (26), segundo previsão do Instituto Nacional de Meteorologia (Inmet). [...] Inmet emite alerta laranja para 6 estados na quinta (26) Aviso de perigo para chuva intensa abrange 1.278 cidades no Sudeste e Centro-Oeste, incluindo 4 capitais, com previsão de ventania e risco de alagamentos Avatar de SBT NewsInmet emite alerta laranja para tempestades, com ventos fortes e potencial de alagamentos para MG, SP, ES, MS, GO e RJ, nesta quinta (26) Inmet [...] O instituto emitiu aviso de chuvas intensas com grau Perigo (alerta laranja) para 6 estados nas regiões afetadas: Minas Gerais, São Paulo, Espírito Santo, Mato Grosso do",
+          "completo": "Inmet emite alerta laranja para 6 estados na quinta (26) Aviso de perigo para chuva intensa abrange 1.278 cidades no Sudeste e Centro-Oeste, incluindo 4 capitais, com previsão de ventania e risco de alagamentos Avatar de SBT NewsInmet emite alerta laranja para tempestades, com ventos fortes e potencial de alagamentos para MG, SP, ES, MS, GO e RJ, nesta quinta (26) Inmet Inmet emite alerta laranja para tempestades, com ventos fortes e potencial de alagamentos para MG, SP, ES, MS, GO e RJ, nesta quinta (26) Inmet Tempestades com ventos que podem chegar a 100 km/h devem atingir estados as regiões Sudeste e Centro-Oeste a partir de quinta-feira (26), segundo previsão do Instituto Nacional de Meteorologia (Inmet). O instituto emitiu aviso de chuvas intensas com grau Perigo (alerta laranja) para 6 estados nas regiões afetadas: Minas Gerais, São Paulo, Espírito Santo, Mato Grosso do Sul, Goiás e Rio de Janeiro. O aviso vale de da zero hora de quinta-feira até as 23:59. Segundo o Inmet, 1.278 municípios estão na área do aviso, nas regiões Sudeste e Centro-Oeste. Quatro capitais entram na área de alerta: • Vitória (ES) • Belo Horizonte (MG) • Rio de Janeiro (RJ) • São Paulo (SP) Quais são os riscos? O Inmet prevê chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, além de ventos intensos (60-100 km/h). Há risco de corte de energia elétrica, queda de galhos de árvores, alagamentos e descargas elétricas. O que fazer para se proteger? As orientações oficiais de segurança do Inmet são: • Em caso de rajadas de vento, não se abrigue debaixo de árvores, pois há risco de queda e descargas elétricas. • Não estacione veículos próximos a torres de transmissão e placas de propaganda. • Se possível, desligue aparelhos elétricos e o quadro geral de energia. Para obter mais informações ou pedir ajuda, ligue para a Defesa Civil (telefone 199) e para o Corpo de Bombeiros (telefone 193).",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Brasil emite alerta laranja de tempestade para o Centro-Oeste e ...",
+          "url": "https://www.cnnbrasil.com.br/nacional/sudeste/brasil-emite-alerta-laranja-de-tempestade-para-o-centro-oeste-e-sudeste",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Thu, 26 Nov 2026 06:00:00 GMT",
+          "trecho": "No Sudeste, todo o estado do Rio de Janeiro está sob aviso. Em São Paulo, a tempestade deve passar por São José do Rio Preto, Campinas, Piracicaba, Ribeirão",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "O novo alerta do Inmet para tempestades em várias regiões do Brasil nesta quarta | VEJA",
+          "url": "https://veja.abril.com.br/agenda-verde/o-novo-alerta-do-inmet-para-tempestades-em-varias-regioes-do-brasil-nesta-quarta",
+          "dominio": "veja.abril.com.br",
+          "data": "Wed, 25 Nov 2026 12:59:27 GMT",
+          "trecho": "- O Inmet emitiu alertas para tempestades com granizo e ventos de até 100 km/h no Sul, Sudeste e Centro-Oeste. A instabilidade é reforçada pela formação de um ciclone extratropical em Santa Catarina, que trará frente fria e queda nas temperaturas. Veja as regiões afetadas. - Este resumo foi útil? Resumo gerado por ferramenta de IA treinada pela redação da Editora Abril. [...] A instabilidade está associada à combinação de calor e umidade, que favorece a formação de tempestades, e à atuação de sistemas de baixa pressão. Segundo a previsão do Inmet, a quarta-feira também será marcada pela formação de um ciclone extratropical próximo à costa de Santa Catarina. O sistema deve se intensificar entre quarta e quinta-feira, 26, organizando uma frente fria que influenciará o tempo em áreas do Sul e do Sudeste. Na retaguarda do sistema, uma massa de ar mais frio deve avançar [...] Já o alerta amar",
+          "completo": "O novo alerta do Inmet para tempestades em várias regiões do Brasil nesta quarta Avisos amarelo e laranja apontam para chuva forte, ventos de até 100 km/h e possibilidade de granizo Mapa meteorológico do Brasil com áreas em alerta em amarelo e laranja. A faixa - O Inmet emitiu alertas para tempestades com granizo e ventos de até 100 km/h no Sul, Sudeste e Centro-Oeste. A instabilidade é reforçada pela formação de um ciclone extratropical em Santa Catarina, que trará frente fria e queda nas temperaturas. Veja as regiões afetadas. - Este resumo foi útil? Resumo gerado por ferramenta de IA treinada pela redação da Editora Abril. O Instituto Nacional de Meteorologia (Inmet) emitiu novos alertas para tempestades em grande parte do Brasil nesta quarta-feira, 25. Os avisos, que variam entre os níveis amarelo (perigo potencial) e laranja (perigo), abrangem áreas de diferentes estados. A previsão inclui chuva intensa, rajadas de vento e possibilidade de granizo. O aviso laranja prevê chuva entre 30 e 60 milímetros por hora ou acumulados de 50 a 100 milímetros ao longo do dia, além de ventos de 60 a 100 km/h. Nessas condições, há risco de interrupção no fornecimento de energia elétrica, estragos em plantações, queda de árvores e alagamentos. Esse alerta se estende para áreas de São Paulo, Paraná, Minas Gerais, Santa Catarina e Mato Grosso do Sul, além de todo o estado do Rio de Janeiro. Regiões como a capital paulista, Curitiba, o sul de Mato Grosso do Sul, Joinville (SC) e Juiz de Fora (MG) estão incluídas. Já o alerta amarelo indica chuva entre 20 e 30 milímetros por hora ou até 50 milímetros no dia, com ventos de 40 a 60 km/h e possibilidade de granizo. O risco de transtornos é considerado menor, mas não está descartado. Esse aviso tem abrangência ainda maior e se expande por Minas Gerais e Santa Catarina, além dos estados do Centro-Oeste, de partes do Tocantins e da Bahia, e do norte do Rio Grande do Sul. Enquanto isso, no Nordeste, há um aviso de baixa umidade em vigor desde segunda-feira, 23, que abrange áreas do interior de nove estados: Bahia, Ceará, Maranhão, Piauí, Rio Grande do Norte, Paraíba, Pernambuco, Alagoas e Sergipe. A previsão de umidade relativa do ar está entre 20% e 30%. O que explica os alertas A instabilidade está associada à combinação de calor e umidade, que favorece a formação de tempestades, e à atuação de sistemas de baixa pressão. Segundo a previsão do Inmet, a quarta-feira também será marcada pela formação de um ciclone extratropical próximo à costa de Santa Catarina. O sistema deve se intensificar entre quarta e quinta-feira, 26, organizando uma frente fria que influenciará o tempo em áreas do Sul e do Sudeste. Na retaguarda do sistema, uma massa de ar mais frio deve avançar pelo extremo sul do país, provocando queda nas temperaturas.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Instituto Nacional de Meteorologia - INMET",
+          "url": "https://portal.inmet.gov.br",
+          "dominio": "portal.inmet.gov.br",
+          "data": "Mon, 23 Nov 2026 10:00:00 GMT",
+          "trecho": "Tempo Notícias Previsão para terça-feira (24), quarta-feira (25) e quinta-feira (26) Instabilidade persiste no Centro-Sul do Brasil, com aviso vermelho de grande perigo para tempestades. A partir de quarta (25), ciclone extratropical e frente fria devem influenciar o tempo em áreas do Sul e Sudeste, com queda das temperaturas [...] INMET emite aviso vermelho para tempestades no Sul e explica condições atmosféricas que favoreceram tempestades em Tupanciretã (RS) e Foz do Iguaçu (PR) A combinação de calor, umidade e ventos fortes em altitude que favoreceu as tempestades da semana passada deve persistir nesta terça-feira (24), com risco de novos episódios severos no Paraná, em Santa Catarina e no Rio Grande do Sul INMET divulga previsão para semana de 23 a 30 de novembro de 2026 [...] Informações constam no Informativo Meteorológico nº 47/2026",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Inmet emite alerta laranja para regiões do RJ | G1",
+          "url": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/11/24/inmet-emite-alerta-laranja-com-previsao-de-tempestade-nas-regioes-serrana-dos-lagos-e-norte-do-rj.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Tue, 24 Nov 2026 23:16:59 GMT",
+          "trecho": "O Inmet alerta para risco de corte de energia elétrica, danos em plantações, queda de árvores e alagamentos. — Foto: Instituto Nacional de Meteorologia (Inmet) Adicione o g1 como Fonte Preferida no Google Adicionar O Instituto Nacional de Meteorologia (Inmet) emitiu um alerta de tempestade com grau de severidade de perigo para municípios das regiões Serrana, Lagos e Norte Fluminense. O aviso é válido para esta quarta-feira (25). [...] Agora no g1 Em caso de rajadas de vento, a orientação é não se abrigar debaixo de árvores devido ao risco de queda e descargas elétricas. Também é recomendado evitar estacionar veículos próximos a torres de transmissão e placas de propaganda. O instituto recomenda ainda desligar aparelhos elétricos e o quadro geral de energia, quando possível. Em situações de emergência, a população pode buscar informações junto à Defesa Civil, pelo telefone 199, e ao Corpo",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "IA dificulta identificar golpes na Black Friday; veja como se proteger",
+      "veiculo": "UOL Economia",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcVQtVXNBRk9iZFZFbi1lMm1nLTdlLTZiSVBwUmRoRjJmZkUzVWNzc1U1RkNsZnZBTV9sb3BHelNrejJuSWNHdnBFZU8zTjM2MzJPOXZObzZHRzB2UDJramVwRmhRZXdJUUVxTVJqNmsxSGZYeG1XeXVYQkE4cWlQdEx6OU1qYmMtUXpib2x2V1V6SFFwTnhEeg?oc=5",
+      "assunto": "Uso de IA dificulta identificação de golpes na Black Friday",
+      "editoria": "tecnologia",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O uso de inteligência artificial por criminosos tem dificultado a identificação de golpes digitais e o aumento de fraudes durante períodos de compras como a Black Friday, segundo alertas de empresas de segurança e pesquisas recentes.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "vietnam.vn",
+              "Exame",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "No Reino Unido, a Norton e a Autoridade Nacional de Normas Comerciais alertam para o aumento de sites falsos com descontos expressivos e tentativas de manipular modelos de IA para sugerirem páginas fraudulentas.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "vietnam.vn"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Dados da Kaspersky indicam que, nos primeiros 10 meses de 2026, foram detectadas mais de 19,06 milhões de visitas a lojas, bancos e sistemas de pagamento falsos, um aumento de 198,1% em relação ao ano anterior.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "vietnam.vn"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Pesquisa da Visa realizada pela Morning Consult no Brasil mostra que 68% da geração Z relata ter se deparado com pelo menos um golpe com uso de IA ou falsa identidade no último ano.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Exame"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O avanço do uso de inteligência artificial por golpistas torna mais difícil identificar fraudes e golpes virtuais durante a temporada de compras da Black Friday, segundo especialistas e levantamentos recentes de segurança.",
+        "ressalvas": "A pesquisa da Visa aponta que a pergunta sobre golpes englobava tanto inteligência artificial quanto falsas identidades, sem que cada caso tenha sido individualmente verificado ou implique necessariamente perda financeira.",
+        "lados": "",
+        "data_do_fato": "25/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas fontes e matérias recentes sobre cibersegurança e pesquisas de consumo para o final de ano.",
+        "ajustes": [
+          "rebaixei \"No Reino Unido, a Norton e a Autoridade Nacional d…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"Dados da Kaspersky indicam que, nos primeiros 10 m…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"Pesquisa da Visa realizada pela Morning Consult no…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Quando a IA alimenta a fraude online: o desafio de proteger a confiança na economia digital.",
+          "url": "https://www.vietnam.vn/pt/khi-ai-tiep-suc-cho-lua-dao-truc-tuyen-bai-toan-bao-ve-niem-tin-trong-kinh-te-so",
+          "dominio": "vietnam.vn",
+          "data": "Tue, 24 Nov 2026 22:06:00 GMT",
+          "trecho": "No Reino Unido, a empresa de segurança Norton alerta para o aumento de sites falsos entre a Black Friday e o Natal, que utilizam imagens de marcas conhecidas e anúncios que frequentemente oferecem descontos expressivos, por vezes de até 80%, para incentivar as compras a serem feitas rapidamente. Enquanto isso, segundo o Sr. Sadhu, devido à impaciência e ao medo de perder descontos atrativos, os consumidores tendem a tomar decisões de compra sem verificar a credibilidade do vendedor. Vale [...] Uma pesquisa realizada em março de 2026 com 1.500 pessoas nos EUA, Reino Unido, Alemanha, Áustria e Suíça , publicada em 17 de novembro pela empresa de cibersegurança Malwarebytes, também mostrou que 77% dos consumidores estão preocupados em serem enganados por varejistas que usam sites falsos criados com IA ou imagens e avaliações de produtos geradas por IA, enquanto mais de um quarto (28%) afirmo",
+          "completo": "No Reino Unido, a empresa de segurança Norton alerta para o aumento de sites falsos entre a Black Friday e o Natal, que utilizam imagens de marcas conhecidas e anúncios que frequentemente oferecem descontos expressivos, por vezes de até 80%, para incentivar as compras a serem feitas rapidamente. Enquanto isso, segundo o Sr. Sadhu, devido à impaciência e ao medo de perder descontos atrativos, os consumidores tendem a tomar decisões de compra sem verificar a credibilidade do vendedor. Vale ressaltar que a Autoridade Nacional de Normas Comerciais do Reino Unido (National Trading Standards Authority) alerta que os cibercriminosos estão tentando manipular modelos de inteligência artificial para que esses sistemas exibam ou sugiram sites fraudulentos aos usuários. O risco, portanto, não vem apenas de anúncios falsos, mas também de ferramentas de mecanismos de busca. Os sistemas de segurança também registraram um aumento acentuado nos ataques de phishing. De acordo com a Kaspersky, em 23 de novembro, nos primeiros 10 meses de 2026, as soluções de segurança da empresa detectaram e bloquearam mais de 19,06 milhões de visitas a lojas online, bancos e sistemas de pagamento falsos, um aumento de 198,1% em comparação com o mesmo período do ano anterior. Destas, 44,5% tinham como alvo compradores online, 28,6% estavam relacionadas a bancos e 26,9% eram sistemas de pagamento falsos. Somente a Amazon foi alvo de mais de 3,1 milhões de ataques, um aumento de 411,6% em comparação com o mesmo período. Uma pesquisa realizada em março de 2026 com 1.500 pessoas nos EUA, Reino Unido, Alemanha, Áustria e Suíça , publicada em 17 de novembro pela empresa de cibersegurança Malwarebytes, também mostrou que 77% dos consumidores estão preocupados em serem enganados por varejistas que usam sites falsos criados com IA ou imagens e avaliações de produtos geradas por IA, enquanto mais de um quarto (28%) afirmou ter sofrido um golpe de compras relacionado à IA no último ano. A porcentagem de pessoas que sofreram um golpe de compras relacionado à IA chega a 42% entre a Geração Z (normalmente aqueles nascidos entre 1997 e 2012), em comparação com 30% entre os Millennials (um grupo demográfico normalmente definido como aqueles nascidos entre 1981 e 1996), 22% entre a Geração X (um grupo demográfico composto por aqueles nascidos entre aproximadamente 1965 e 1980) e 9% entre os Baby Boomers (um grupo demográfico composto por aqueles nascidos entre 1946 e 1964) e faixas etárias mais antigas. Alarmantemente, a IA também está ajudando a personalizar os ataques de phishing. A Malwarebytes relatou que 24% dos entrevistados receberam mensagens de phishing altamente personalizadas, às vezes usando o nome ou informações pessoais do destinatário. Os golpistas também se fazem passar por empresas de transporte como USPS, FedEx e DHL, enviando notificações de falha na entrega ou solicitando pequenas taxas para enganar os usuários e levá-los a clicar em links maliciosos. Quando combinadas com dados vazados e conteúdo gerado por IA, essas mensagens se tornam ainda mais enganosas.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Geração Z é a mais exposta a golpes, mas a menos preocupada, mostra pesquisa da Visa | Exame",
+          "url": "https://exame.com/invest/minhas-financas/geracao-z-e-a-mais-exposta-a-golpes-mas-a-menos-preocupada-mostra-pesquisa-da-visa",
+          "dominio": "exame.com",
+          "data": "Wed, 25 Nov 2026 08:00:00 GMT",
+          "trecho": "A pergunta junta duas categorias: golpes que usam inteligência artificial e casos de falsa identidade, quando alguém se passa por uma pessoa conhecida, um banco ou uma empresa. Por isso, o resultado não indica que todos os episódios envolveram IA, nem que os entrevistados perderam dinheiro. Nem todo golpe com IA tem um defeito visível, o que dificulta a identificação. Os números também descrevem o que os participantes relatam, sem verificação individual de cada caso. [...] Para Rodrigo Cury, presidente da Visa do Brasil, o consumidor aceita a ajuda da IA para pesquisar, mas quer manter o controle na hora de pagar. “Reduzir essa distância passa pela confiança, que se conquista a cada transação”, afirma, em comunicado. No Brasil, Banco do Brasil e Visa já testaram em março uma compra feita por um agente de IA em ambiente de produção controlado. [...] A cautela aparece também na relação com",
+          "completo": "Golpes digitais: geração Z relata mais contato com fraudes, mas se preocupa menos que os mais velhos (winwin.art/-) Repórter de Inteligência Artificial e Tecnologia Publicado em 25 de novembro de 2026 às05h05. Pesquisa da Visa realizada pela Morning Consult com 1.045 adultos no Brasil, entre 26 de setembro e 5 de outubro de 2026, mostra que a geração Z é a que mais relata contato com golpes com IA ou falsa identidade, mas a que menos teme ser vítima. O levantamento também mede a confiança dos brasileiros em agentes de IA para compras e os planos de consumo para o fim de ano. A geração Z é a que mais relata ter cruzado com golpes no Brasil e, ao mesmo tempo, a que menos teme ser vítima. Segundo pesquisa da Visa antecipada com exclusividade à EXAME , 68% dos jovens dessa geração dizem ter se deparado com pelo menos um golpe com uso de IA ou envolvendo alguém se passando por outra pessoa ou organização no último ano. Mesmo assim, 51% deles se dizem extremamente ou muito preocupados com a possibilidade de serem alvo no futuro. Entre as gerações mais velhas, a preocupação chega a 60%. Os dados são da nova edição do Holiday Spending Shift Survey , realizada pela Morning Consult a pedido da Visa. O levantamento ouviu 1.045 adultos no Brasil entre 26 de setembro e 5 de outubro de 2026. No conjunto da amostra, 55% dos brasileiros afirmam ter se deparado com pelo menos um golpe desse tipo nos últimos 12 meses. A exposição relatada pela geração Z fica 13 pontos percentuais acima da média. A pergunta junta duas categorias: golpes que usam inteligência artificial e casos de falsa identidade , quando alguém se passa por uma pessoa conhecida, um banco ou uma empresa. Por isso, o resultado não indica que todos os episódios envolveram IA, nem que os entrevistados perderam dinheiro. Nem todo golpe com IA tem um defeito visível, o que dificulta a identificação. Os números também descrevem o que os participantes relatam, sem verificação individual de cada caso. A percepção de risco já muda comportamentos. Segundo a pesquisa, 80% dos brasileiros dizem ter adotado ao menos uma medida para se proteger de fraudes. Uma forma de reduzir o risco é ensinar familiares e amigos a reconhecer vídeos falsos feitos com IA. A cautela aparece também na relação com a tecnologia. Apenas 7% deixariam um agente de IA concluir uma compra sem aprovação prévia, embora 85% aceitassem delegar a ele a comparação de preços. E 73% querem saber quando estão conversando com um agente, e não com uma pessoa. Para Rodrigo Cury , presidente da Visa do Brasil, o consumidor aceita a ajuda da IA para pesquisar, mas quer manter o controle na hora de pagar. “Reduzir essa distância passa pela confiança, que se conquista a cada transação”, afirma, em comunicado. No Brasil, Banco do Brasil e Visa já testaram em março uma compra feita por um agente de IA em ambiente de produção controlado. O alerta chega às vésperas da temporada de compras de fim de ano, quando o volume de transações online cresce. De acordo com o levantamento, 67% dos brasileiros esperam comprar presentes pela internet, e 39% pretendem adquirir pelo menos um item de um vendedor de fora do país. Entre os que planejam comprar no exterior, o principal motivo é encontrar preços melhores, citado por 44%. A busca por economia é ampla: 92% dos entrevistados mudaram algum hábito no último ano por causa do aumento do custo de vida, e procurar descontos foi a medida mais citada, por 59%. Entre os que pretendem comprar presentes, metade planeja gastar menos de R$ 500. O Holiday Spending Shift Survey é um levantamento global da Morning Consult encomendado pela Visa. Na América Latina e no Caribe, foram ouvidos adultos na Argentina, no Brasil, na Colômbia, na República Dominicana e no México. No Brasil, as entrevistas foram feitas online, e os resultados, ponderados para se aproximar do perfil da população adulta. A margem de erro de três pontos percentuais vale para a amostra total, não necessariamente para os recortes por geração. Segundo a pesquisa da Visa realizada pela Morning Consult, 68% dos entrevistados da geração Z no Brasil relatam ter se deparado com pelo menos um golpe com uso de IA ou envolvendo alguém se passando por outra pessoa ou organização. Não. 51% dos jovens dessa geração se dizem extremamente ou muito preocupados com a possibilidade de serem alvo de golpes no futuro, ante 60% entre as gerações mais velhas. Não necessariamente. A pergunta reúne golpes com uso de IA e casos de alguém se passando por outra pessoa ou organização. O dado também não indica se houve perda de dinheiro. No Brasil, a Morning Consult entrevistou 1.045 adultos online entre 26 de setembro e 5 de outubro de 2026, a pedido da Visa. A margem de erro informada para a amostra total é de três pontos percentuais para mais ou para menos. Glossário Agente de IA Software de inteligência artificial capaz de executar tarefas de forma autônoma em nome do usuário, como pesquisar produtos, comparar preços e até concluir compras dentro ",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "IA dificulta identificar golpes na Black Friday; veja como se proteger",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcVQtVXNBRk9iZFZFbi1lMm1nLTdlLTZiSVBwUmRoRjJmZkUzVWNzc1U1RkNsZnZBTV9sb3BHelNrejJuSWNHdnBFZU8zTjM2MzJPOXZObzZHRzB2UDJramVwRmhRZXdJUUVxTVJqNmsxSGZYeG1XeXVYQkE4cWlQdEx6OU1qYmMtUXpib2x2V1V6SFFwTnhEeg?oc=5",
+          "dominio": "economia.uol.com.br",
+          "data": "2026-11-26",
+          "trecho": "IA dificulta identificar golpes na Black Friday; veja como se proteger",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Ministro de Israel ameaça deslocar 1 milhão de palestinos em Gaza caso Hamas não entregue armas",
+      "veiculo": "g1 Mundo",
+      "link": "https://g1.globo.com/mundo/noticia/2026/11/26/ministro-de-israel-ameaca-deslocar-1-milhao-de-palestinos-em-gaza-caso-hamas-nao-entregue-armas.ghtml",
+      "assunto": "Ministro de Israel ameaça deslocar 1 milhão de palestinos em Gaza",
+      "editoria": "mundo",
+      "nota": 8,
+      "violencia": true,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O ministro da Defesa de Israel, Israel Katz, ameaçou deslocar um milhão de palestinos em Gaza se o Hamas não entregar as armas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "folhape.com.br",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A ameaça ocorreu nesta quinta-feira (26).",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "folhape.com.br",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O ministro da Defesa de Israel, Israel Katz, ameaçou nesta quinta-feira (26) deslocar um milhão de palestinos em Gaza caso o Hamas não entregue as armas.",
+        "ressalvas": "Trata-se de uma ameaça proferida pelo ministro, sem confirmação de execução do ato.",
+        "lados": "",
+        "data_do_fato": "26/11/2026",
+        "veredito": "PASSA",
+        "motivo": "Fato recente, amplamente confirmado por múltiplas fontes sem divergências.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Ministro de Israel ameaça deslocar 1 milhão de palestinos em Gaza caso Hamas não entregue armas | G1",
+          "url": "https://g1.globo.com/mundo/noticia/2026/11/26/ministro-de-israel-ameaca-deslocar-1-milhao-de-palestinos-em-gaza-caso-hamas-nao-entregue-armas.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Thu, 26 Nov 2026 12:00:00 GMT",
+          "trecho": "O ministro da Defesa de Israel, Israel Katz, ameaçou nesta quinta-feira (26) deslocar forçosamente mais um milhão de palestinos na Faixa de Gaza se o Hamas",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Ministro israelense ameaça deslocar um milhão de palestinos se Hamas não entregar as armas",
+          "url": "https://www.folhape.com.br/noticias/ministro-israelense-ameaca-deslocar-um-milhao-de-palestinos-se-hamas/526300",
+          "dominio": "folhape.com.br",
+          "data": "Thu, 26 Nov 2026 12:00:00 GMT",
+          "trecho": "O ministro da Defesa israelense, Israel Katz, ameaçou nesta quinta-feira (26) deslocar mais um milhão de palestinos em Gaza se o Hamas não entregar as armas,",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Ministro israelense ameaça deslocar um milhão de palestinos se Hamas não entregar as armas",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/11/26/ministro-israelense-ameaca-deslocar-um-milhao-de-palestinos-se-hamas-nao-entregar-as-armas.htm",
+          "dominio": "noticias.uol.com.br",
+          "data": "Thu, 26 Nov 2026 12:00:00 GMT",
+          "trecho": "O ministro da Defesa israelense, Israel Katz, ameaçou nesta quinta-feira (26) deslocar mais um milhão de palestinos em Gaza se o Hamas não entregar as armas",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Operação mira empresários e agentes por fraude e 'rodízio' em licitações de asfalto em SC",
+          "url": "https://g1.globo.com/sc/santa-catarina/noticia/2026/11/26/empresarios-agentes-publico-operacao-policia-civil-fraude-rodizio-licitacoes-asfalto-sc.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Thu, 26 Nov 2026 10:00:00 GMT",
+          "trecho": "Ministro de Israel ameaça deslocar 1 milhão de palestinos em Gaza caso Hamas não entregue armas. Veja também. Hora 1. Previsão de fortes chuvas com risco de",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Câmara de Sorocaba: custo de sistema de votação sobe R$ 1,1 milhão - G1 - Globo",
+          "url": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/11/26/aluguel-do-novo-sistema-de-votacao-da-camara-de-sorocaba-aumenta-mais-de-r-1-milhao-em-menos-de-30-dias.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Thu, 26 Nov 2026 10:00:00 GMT",
+          "trecho": "Ministro de Israel ameaça deslocar 1 milhão de palestinos em Gaza caso Hamas não entregue armas",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Lula quer Ministério da Segurança turbinado e foco em secretaria de combate ao crime organizado",
+      "veiculo": "g1 Política",
+      "link": "https://g1.globo.com/politica/blog/gerson-camarotti/post/2026/11/26/lula-quer-ministerio-da-seguranca-turbinado-e-foco-em-secretaria-de-combate-ao-crime-organizado.ghtml",
+      "assunto": "Lula planeja secretaria de combate ao crime organizado e segurança turbinada",
+      "editoria": "política",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O presidente Luiz Inácio Lula da Silva reuniu-se com ex-ministros da Justiça e autoridades no Palácio da Alvorada para discutir a estruturação do novo Ministério da Segurança Pública.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Folha",
+              "Correio Braziliense"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Segundo o ex-ministro Tarso Genro, os participantes defenderam que a nova pasta deve focar no combate ao crime transnacional e questões geopolíticas.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Folha"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Lula sinalizou intenção de criar uma secretaria específica para o combate ao crime organizado e outra para cuidar do financiamento do Susp.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "jor.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O presidente Lula reuniu-se com ex-ministros da Justiça no Palácio da Alvorada para debater a criação e o desenho institucional do futuro Ministério da Segurança Pública, com foco apontado para o crime transnacional.",
+        "ressalvas": "Nenhuma decisão final sobre a estrutura de órgãos ou secretarias foi tomada na reunião, segundo relato dos participantes.",
+        "lados": "",
+        "data_do_fato": "25/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias de fontes jornalísticas confiáveis, é recente e trata de reuniões oficiais do governo.",
+        "ajustes": [
+          "rebaixei \"Segundo o ex-ministro Tarso Genro, os participante…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Lula quer Ministério da Segurança turbinado e foco em secretaria de ...",
+          "url": "https://e-acontece.jor.br/amp/noticia/32722/lula-quer-ministerio-da-seguranca-turbinado-e-foco-em-secretaria-de-combate-ao-crime-organizado",
+          "dominio": "e-acontece.jor.br",
+          "data": "Thu, 26 Nov 2026 12:00:00 GMT",
+          "trecho": "Lula já sinalizou que quer uma secretaria específica de combate ao crime organizado. E outra para cuidar do financiamento do Sistema Único de Segurança Pública.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Lula ouve que nova pasta deve olhar crime transacional - 25/11/2026 - Cotidiano - Folha",
+          "url": "https://www1.folha.uol.com.br/cotidiano/2026/11/lula-ouve-de-ex-ministros-da-justica-que-nova-pasta-da-seguranca-publica-deve-olhar-para-crime-transnacional.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Wed, 25 Nov 2026 14:43:00 GMT",
+          "trecho": "\"Hoje, esses delitos, principalmente nas grandes regiões metropolitanas, constituem o fim de um longo percurso\", afirmou, referindo-se a cadeias criminosas internacionais. Lula prometeu que criaria o Ministério da Segurança Pública durante sua campanha eleitoral em 2022, quando obteve o mandato presidencial que agora está em suas últimas semanas. [...] Brasília O presidente Luiz Inácio Lula da Silva (PT) ouviu nesta quarta-feira (25) de ex-ministros da Justiça que a nova pasta do governo a ser criada para cuidar da segurança pública deverá olhar para o crime transnacional. A informação foi dada a jornalistas pelo ex-ministro Tarso Genro, um dos participantes do encontro. [...] crime organizado Lula ouve de ex-ministros da Justiça que nova pasta da Segurança Pública deve olhar para crime transnacional - Tarso Genro afirmou que houve convergência em reunião no Palácio da Alvorada - Preside",
+          "completo": "crime organizado Lula ouve de ex-ministros da Justiça que nova pasta da Segurança Pública deve olhar para crime transnacional - Tarso Genro afirmou que houve convergência em reunião no Palácio da Alvorada - Presidente se prepara para criar novo ministério após aprovar emenda à Constituição Brasília O presidente Luiz Inácio Lula da Silva (PT) ouviu nesta quarta-feira (25) de ex-ministros da Justiça que a nova pasta do governo a ser criada para cuidar da segurança pública deverá olhar para o crime transnacional. A informação foi dada a jornalistas pelo ex-ministro Tarso Genro, um dos participantes do encontro. \"O novo ministério da Segurança Pública tem que ter uma ocupação, também de suas tarefas, das questões geopolíticas\", afirmou. De acordo com Tarso, tanto ele quanto outros dos participantes da reunião defenderam a ideia de que o crime transnacional deve ser uma das preocupações centrais. Lula recebeu para a reunião dois ex-ministros da Justiça além de Tarso: Ricardo Lewandowski e Flávio Dino, hoje ministro do STF (Supremo Tribunal Federal). Também participaram o atual ministro da Justiça, Wellington Lima e Silva; a ministra da Casa Civil, Miriam Belchior; e o vice-presidente, Geraldo Alckmin. A conversa foi no Palácio da Alvorada. \"O novo ministério da Segurança Pública tem que ter uma nova conformação para se integrar no processo geopolítico que ocorre na América do Sul e ocorre em todo mundo, com blocos geopolíticos que têm a ver de maneira profunda com a segurança pública\", disse ele. Conforme o ex-ministro, os projetos tradicionais de segurança pública lidam principalmente com o que ele chamou de \"crimes de vizinhança\". \"Hoje, esses delitos, principalmente nas grandes regiões metropolitanas, constituem o fim de um longo percurso\", afirmou, referindo-se a cadeias criminosas internacionais. Lula prometeu que criaria o Ministério da Segurança Pública durante sua campanha eleitoral em 2022, quando obteve o mandato presidencial que agora está em suas últimas semanas. Depois, passou a afirmar que a criação da pasta estava condicionada à aprovação de uma PEC (proposta de emenda à Constituição) que aumentaria os poderes da União sobre a segurança pública, que tradicionalmente ficou a cargo dos estados. A PEC foi aprovada. Agora, Lula e seu núcleo de governo preparam a estrutura da nova pasta. Esse foi um dos assuntos da reunião desta quarta. O presidente ouviu sugestões sobre quais órgãos relacionados à segurança pública devem ir para o novo ministério ou ficar em seus lugares atuais. De acordo com Tarso, um dos órgãos mencionados na conversa foi o Coaf (Conselho de Controle de Atividades Financeiras), que coíbe ações de lavagem de dinheiro. Segundo ele, porém, nenhuma decisão foi tomada na reunião. \"Todos foram expressando opiniões sobre quais órgãos deveriam ir para onde. O presidente só escutou. Não houve uma avaliação e nem era o momento para isso\", declarou o ex-ministro. Na ocasião, os ex-ministros também conheceram a proposta que está sendo discutida da divisão do Ministério da Justiça e Segurança Pública, que recebeu o aval dos participantes da reunião. Uma das propostas em análise prevê que o Ministério da Segurança abrigue a Senappen (Secretaria Nacional de Políticas Penais), a Senasp (Secretaria Nacional de Segurança Pública), a PF (Polícia Federal) e a PRF (Polícia Rodoviária Federal). O Ministério da Justiça, por sua vez, deverá continuar com as secretarias restantes —o que inclui a Senacon (Secretaria Nacional do Consumidor) e a Saju (Secretaria Nacional de Acesso à Justiça), por exemplo. A pasta terá papel central na elaboração e na condução da proposta de reforma do Judiciário, também prometida por Lula. Tópicos relacionados Leia tudo sobre o tema e siga: sua assinatura pode valer ainda mais Você já conhece as vantagens de ser assinante da Folha? Além de ter acesso a reportagens e colunas, você conta com newsletters exclusivas (conheça aqui). Também pode baixar nosso aplicativo gratuito na Apple Store ou na Google Play para receber alertas das principais notícias do dia. A sua assinatura nos ajuda a fazer um jornalismo independente e de qualidade. Obrigado! sua assinatura vale muito Mais de 180 reportagens e análises publicadas a cada dia. Um time com mais de 200 colunistas e blogueiros. Um jornalismo profissional que fiscaliza o poder público, veicula notícias proveitosas e inspiradoras, faz contraponto à intolerância das redes sociais e traça uma linha clara entre verdade e mentira. Quanto custa ajudar a produzir esse conteúdo? ASSINE POR R$ 1,90 NO 1º MÊS Endereço da página - https://www1.folha.uol.com.br/cotidiano/2026/11/lula-ouve-de-ex-ministros-da-justica-que-nova-pasta-da-seguranca-publica-deve-olhar-para-crime-transnacional.shtml",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Da rampa à Esplanada, Lula tem 40 dias para dar o rumo ao quarto ...",
+          "url": "https://blogs.correiobraziliense.com.br/azedo/da-rampa-a-esplanada-lula-tem-40-dias-para-dar-o-rumo-ao-quarto-mandato",
+          "dominio": "blogs.correiobraziliense.com.br",
+          "data": "Thu, 26 Nov 2026 10:00:00 GMT",
+          "trecho": "O presidente voltou a discutir o comando da economia e chamou três ex-ministros da Justiça para desenhar uma política de segurança para conter o crime",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Inflação sobe zero vírgula vinte e dois por cento em novembro.",
+    "gancho_tela": "Inflação sobe 0,22% em novembro",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "A prévia da inflação oficial subiu zero vírgula vinte e dois por cento em novembro. O índice acumula alta de quatro vírgula sessenta e quatro por cento em doze meses, segundo os dados divulgados pelo IBGE.",
+        "tela": "Inflação sobe 0,22% em novembro",
+        "editoria": "economia",
+        "destaque": "4,64%",
+        "imagens": [
+          "brazilian real banknotes",
+          "supermarket price tags",
+          "shopping cart inflation"
+        ],
+        "imagem_prompt": "brazilian real banknotes"
+      },
+      {
+        "noticia": 2,
+        "fala": "E tem mais: o Inmet emitiu alerta laranja de tempestade para as regiões Centro-Oeste e Sudeste. A previsão indica chuvas intensas e ventos que podem chegar a cem quilômetros por hora.",
+        "tela": "Alerta laranja de tempestade",
+        "editoria": "Brasil",
+        "destaque": "100 km/h",
+        "imagens": [
+          "heavy rain storm city",
+          "dark storm clouds sky",
+          "severe weather lightning"
+        ],
+        "imagem_prompt": "heavy rain storm city"
+      },
+      {
+        "noticia": 4,
+        "fala": "Na tecnologia, especialistas alertam que golpistas usam inteligência artificial para dificultar a identificação de fraudes virtuais durante a temporada de compras da Black Friday.",
+        "tela": "Golpes com IA na Black Friday",
+        "editoria": "tecnologia",
+        "destaque": "Golpes com IA",
+        "imagens": [
+          "cyber security hacker screen",
+          "smartphone online shopping safety",
+          "credit card fraud warning"
+        ],
+        "imagem_prompt": "cyber security hacker screen"
+      }
+    ],
+    "titulo": "Inflação sobe 0,22% em novembro | Giro 60",
+    "descricao": "Prévia da inflação oficial sobe em novembro e acumula alta de 4,64% em 12 meses, segundo o IBGE. Veja o resumo do dia no Giro 60.",
+    "pergunta": "Você sentiu os preços subirem nas compras deste mês? 👇",
+    "hashtags": [
+      "inflacao",
+      "economia",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 49,
+  "alertas": [
+    "abertura longa (11 palavras; o ideal é até 9)"
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-26T12:46:27.094Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 53,
+  "mensagens": [
+    52,
+    53
+  ]
+}
