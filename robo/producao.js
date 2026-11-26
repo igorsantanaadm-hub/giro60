@@ -5,6 +5,7 @@ const fs = require('fs');
 const os = require('os');
 const path = require('path');
 const c = require('./comum');
+const r = require('./regras');
 const ag = require('./agenda');
 const fotosBanco = require('./fotos');
 const v = require('./visual');
@@ -131,8 +132,9 @@ async function produzir(pauta, pasta, opcoes = {}) {
   // fonte na tela: os 2 veículos principais de cada notícia (o diferencial do canal: checagem aparecendo)
   const fonteDaCena = cena => {
     const n = (pauta.noticias || []).find(x => x.n === cena.noticia);
-    const a = n && n.checagem && n.checagem.afirmacoes && n.checagem.afirmacoes[0];
-    return a && a.veiculos ? a.veiculos.slice(0, 2).join(' · ') : '';
+    if (!n || !n.checagem) return '';
+    const nomes = [...new Set(r.fontesParaMostrar(n.checagem, n.fontes, c.lerConfig().veiculos_extras || []).map(f => r.nomeVeiculo(f.dominio)))];
+    return nomes.slice(0, 2).join(' · ');
   };
 
   // 3. telas (uma por legenda)

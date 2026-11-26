@@ -199,6 +199,14 @@ t('checagem: 2 veículos independentes com o mínimo de RECONHECIDOS do config; 
   assert.ok(r.ehReconhecido('www.reuters.com') && !r.ehReconhecido('mancheterio.com.br'));
 });
 
+t('fontes para o público: só veículos reconhecidos ou oficiais aparecem (site desconhecido conta, mas não aparece)', () => {
+  const fontes = [fonte(1, 'vietnam.vn', 'A', 'um'), fonte(2, 'exame.com', 'B', 'dois'), fonte(3, 'noticias.uol.com.br', 'C', 'três')];
+  const checagem = { afirmacoes: [{ status: 'CONFIRMADO', fontes: [1, 2, 3] }] };
+  assert.deepStrictEqual(r.fontesParaMostrar(checagem, fontes).map(f => f.dominio), ['exame.com', 'noticias.uol.com.br']);
+  // sem nenhum reconhecido (não deveria ter passado na checagem), mostra o que tiver
+  assert.strictEqual(r.fontesParaMostrar({ afirmacoes: [{ status: 'CONFIRMADO', fontes: [1] }] }, fontes).length, 1);
+});
+
 t('coleta: episódio de podcast não vira notícia', () => {
   assert.ok(r.naoENoticia('Covid: o crescimento acelerado no número de casos - O Assunto #1852'));
   assert.ok(r.naoENoticia('Ep. 45: a eleição americana'));

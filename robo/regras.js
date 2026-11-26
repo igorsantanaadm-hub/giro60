@@ -300,9 +300,17 @@ function hashtagsFinais(hashtags) {
 }
 
 // todas as fontes confirmadas do giro, sem repetir o mesmo veículo
+// Fontes de uma notícia para MOSTRAR (tela e legenda): se houver veículo reconhecido ou oficial, só eles, nessa ordem.
+// 26/11/2026: o 1º giro novo ia mostrar "Fonte: vietnam.vn · Exame" — site desconhecido conta na checagem, mas não aparece.
+function fontesParaMostrar(checagem, fontes, extras = []) {
+  const todas = fontesUsadas(checagem, fontes);
+  const boas = todas.filter(f => ehOficial(f.dominio) || ehReconhecido(f.dominio, extras));
+  return boas.length ? boas : todas;
+}
+
 function fontesDoGiro(pauta) {
   const grupos = new Set(), saida = [];
-  for (const n of pauta.noticias || []) for (const f of fontesUsadas(n.checagem, n.fontes)) {
+  for (const n of pauta.noticias || []) for (const f of fontesParaMostrar(n.checagem, n.fontes)) {
     const g = grupoSite(f.dominio);
     if (grupos.has(g)) continue;
     grupos.add(g); saida.push(Object.assign({ noticia: n.n }, f));
@@ -333,5 +341,5 @@ module.exports = {
   norm, palavras, host, limpa, naoConta, ehOficial, ehReconhecido, RECONHECIDOS, grupoSite, nomeVeiculo, emPortugues, chaves, mesmoAssunto, relevantes,
   dec, lerRss, naoENoticia, intercalar, STATUS, aplicarRegras, fontesUsadas, escolherNoticias,
   PALAVRAS_POR_SEG, FECHAMENTO_FALA, FECHAMENTO_TELA, SERIES, serieDaEdicao, nomeDoCanal, estimarDuracao, numeros, travas,
-  legendaRede, hashtagsFinais, fontesDoGiro, AVISO_IA,
+  legendaRede, hashtagsFinais, fontesDoGiro, fontesParaMostrar, AVISO_IA,
 };
