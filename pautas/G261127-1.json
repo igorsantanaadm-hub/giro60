@@ -1,7 +1,7 @@
 {
   "id": "G261127-1",
   "criada_em": "2026-11-27T09:43:09.868Z",
-  "status": "aprovada",
+  "status": "com_video",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -690,13 +690,49 @@
     {
       "ts": "2026-11-27T11:15:50.929Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-11-27T11:19:47.782Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 60,
   "mensagens": [
     59,
-    60
+    60,
+    67
   ],
   "aprovada_em": "2026-11-27T11:15:50.929Z",
-  "producao_pedida": "2026-11-27T11:15:50.929Z"
+  "producao_pedida": "2026-11-27T11:15:50.929Z",
+  "video": {
+    "produzido_em": "2026-11-27T11:19:47.782Z",
+    "duracao": 62,
+    "tamanho_mb": 14.4,
+    "file_id": "BAACAgEAAxkDAANDawlnU69aE3TKW6XNzqf5IkvSmVsAAiQIAAK29EhEqysLFduucRQ9BA",
+    "telegram_msg": 67,
+    "prompts": [
+      "power blackout city night",
+      "transmission lines power grid",
+      "darkened city skyline",
+      "brazilian flag Brasilia government",
+      "financial market stock exchange",
+      "businessman in suit office",
+      "space station earth view",
+      "scientific laboratory microscope",
+      "brain medical research"
+    ],
+    "minutos_producao": 2.6,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1
+  }
 }
