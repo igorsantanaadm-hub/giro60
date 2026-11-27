@@ -1,0 +1,684 @@
+{
+  "id": "G261127-2",
+  "criada_em": "2026-11-27T10:17:51.152Z",
+  "status": "aguardando",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-11-27T21:30:00.000Z"
+  },
+  "vence_em": "2026-11-27T22:30:00.000Z",
+  "tema": "Governo muda regras para rotativo do cartão e empréstimo · Auditoria da União Europeia contraria declaração de Macron sobre carne · Inca lança atlas com características do câncer em brasileiros",
+  "noticias": [
+    {
+      "manchete": "Entra no rotativo do cartão com frequência ou tem empréstimo atrasado? Regras vão mudar. Veja perguntas e respostas",
+      "veiculo": "O GLOBO",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOSEZRNnF3RXVrX29acjBMd0U0eUtOdnpSaEJwdWxZWmVZRHJsNzJCalExTnhXSXd5MHpUemFTWTB6d25fd2NDc19Xb002Q0Y4Ukl0d19aVVpZTXp2X1pNSzc2UHFVdUl0SVpRcTZ0cWE1SUZpUk4wMnBZNExBZENrY0R0Y2hHc1pBckh3alJ6MWhSaWNPY05UNFpKb2xhVlU2eGIxN3RTa3FHVU5FQ1NPOTdpcEh4TDltMmVCREhTU2RrWE41SURESi00YUJUbElyQ01fRjIzaUE4Zmh4bkU5c253M1JlTDhvdWpaNGVCR0hwTkV1VGktU2RERFp3d2lFekpvOUpqaEtGNWloTlHSAZwCQVVfeXFMUF9iZ3FTUjg1aGtNM191OEJ6N3MwekNlOEpwSWl4U0duQzFlRWxxRG1WYllKSjRvV3Z5U3M5T3VIT3lpWnVXZXlVMUU5ZFZxWnZIU3dFM3lFTThiUE9LRFRyY0lDTU9WMVdLT3NETlo3cjdHSERoYThFeVY5THNGUlBEQjNOc2NEMTRuY0p6OG9kZWZlWVI0RnBlTlBkVFRlT2J3bUgxbDlWeHF5M1F5R0xRQ0hDWTFpZ25NeTJXbjBXSkI0UXZMY0UxUzRGTHNKODd2akplZDBPTU9SUlBMbzVNUTBuaGpwQW5LM1dRWTJpTVJjVktNWWtBb0pCVGVTdWFuRTk3OWFtSlJuWUJNWFhPWW15SWtrbVRiS2o?oc=5",
+      "assunto": "Governo muda regras para rotativo do cartão e empréstimo",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Banco Central e o Conselho Monetário Nacional (CMN) aprovaram novas regras para reduzir o limite do cartão de crédito de usuários frequentes do rotativo e limitar crédito para inadimplentes, afetando cerca de 20 milhões de pessoas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "O Globo",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A redução gradual do limite do cartão se aplica a clientes que deixaram de pagar o valor total de três ou mais faturas em seis meses e se financiaram pelo crédito rotativo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "O Globo",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A segunda iniciativa proíbe bancos de aumentarem a exposição a clientes com dívidas em atraso há 90 dias ou mais em operações de crédito sem garantias.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "O Globo",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "As novas regras entram em vigor a partir de 1º de julho de 2027, com exceção da norma sobre negociação de direitos creditórios que passa a valer em 1º de novembro de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "O Globo",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O Banco Central e o Conselho Monetário Nacional (CMN) aprovaram medidas para reduzir o limite do cartão de crédito de clientes que usam o rotativo com frequência e restringir novos empréstimos sem garantia para inadimplentes, com impacto estimado em 20 milhões de pessoas.",
+        "ressalvas": "A aplicação das regras específicas de redução de limite ficará a cargo de cada instituição financeira, respeitando as diretrizes gerais.",
+        "lados": "",
+        "data_do_fato": "25/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central e os detalhes estão confirmados por múltiplas matérias recentes e oficiais.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Entra no rotativo do cartão com frequência ou tem empréstimo atrasado? Regras vão mudar. Veja perguntas e respostas",
+          "url": "https://oglobo.globo.com/economia/financas/noticia/2026/11/27/entra-no-rotativo-do-cartao-com-frequencia-ou-tem-emprestimo-atrasado-regras-vao-mudar-veja-perguntas-e-respostas.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Fri, 27 Nov 2026 07:00:00 GMT",
+          "trecho": "— Se o cliente está usando o rotativo como crédito, ele está no instrumento errado — afirmou o executivo do BC. Quando isso passa a valer? A partir de 1º de julho de 2027. Por que a medida é importante? As contratações no rotativo do cartão somaram R$ 311 bilhões nos oito primeiros meses de 2026, segundo dados do BC. No mesmo período de 2025, o volume havia sido de R$ 266 bilhões. [...] Em entrevista coletiva ontem, o diretor de Regulação do BC, Gilneu Vivan, detalhou que as 20 milhões de pessoas devem ser afetadas por duas das principais medidas do pacote. A primeira determina que bancos e demais emissores de cartão de crédito deverão reduzir gradualmente o limite de clientes que deixaram de pagar o valor total de três ou mais faturas em seis meses e se financiaram pelo crédito rotativo. Como o banco vai identificar o usuário? [...] O Banco Central e o Conselho Monetário Nacional (CMN) ",
+          "completo": "Entra no rotativo do cartão com frequência ou tem empréstimo atrasado? Regras vão mudar. Veja perguntas e respostas BC e CMN determinam que limite do cartão de usuários frequentes no crédito rotativo seja reduzido. Instituições vão levar em conta dívidas do cliente em todo o sistema financeiro BC determina que limite do cartão de usuários frequentes de rotativo seja reduzido O Banco Central e o Conselho Monetário Nacional (CMN) aprovaram na quarta-feira um novo conjunto de medidas para prevenir o risco de endividamento. Dentre elas, está a redução gradual do limite do cartão de crédito para clientes que usam o rotativo com frequência. A estimativa é que as medidas podem atingir até 20 milhões de brasileiros. Em entrevista coletiva ontem, o diretor de Regulação do BC, Gilneu Vivan, detalhou que o número representa cerca de 20% dos clientes pessoas física do sistema financeiro nacional que têm operações de crédito. Em termos de volume, o percentual gira em torno de 10% do total de crédito. Tire suas dúvidas abaixo. O que muda no rotativo? Em entrevista coletiva ontem, o diretor de Regulação do BC, Gilneu Vivan, detalhou que as 20 milhões de pessoas devem ser afetadas por duas das principais medidas do pacote. A primeira determina que bancos e demais emissores de cartão de crédito deverão reduzir gradualmente o limite de clientes que deixaram de pagar o valor total de três ou mais faturas em seis meses e se financiaram pelo crédito rotativo. Como o banco vai identificar o usuário? Para identificar esse uso frequente, as instituições financeiras terão que considerar os cartões e as dívidas do cliente em todo o sistema financeiro. Os critérios de redução de limite deverão constar em contrato, e o cliente deverá ser avisado antes da aplicação da medida. As restrições só terminam com o pagamento integral de seis faturas seguidas ou na quitação da dívida do rotativo. — Se o cliente está usando o rotativo como crédito, ele está no instrumento errado — afirmou o executivo do BC. Quando isso passa a valer? A partir de 1º de julho de 2027. Por que a medida é importante? As contratações no rotativo do cartão somaram R$ 311 bilhões nos oito primeiros meses de 2026, segundo dados do BC. No mesmo período de 2025, o volume havia sido de R$ 266 bilhões. Essa modalidade de crédito tem a mais alta taxa de juros de todas: somou 445% ao ano em agosto último. No crédito consignado, por exemplo, as taxas variam de cerca 24% a 56% ao ano. Por causa do custo elevado, especialistas recomendam que os consumidores evitem o pagamento parcial da fatura do cartão. Coordenadora do Centro de Estudos em Finanças da FGV-EAESP, Claudia Yoshinaga avalia que a medida vai na direção certa para frear o endividamento das famílias com o cartão, mas pondera que, por si só, a iniciativa não resolve o problema. — Faz sentido reduzir o limite aos poucos, um corte de uma vez pode deixar a família sem ter como pagar uma despesa básica. Mas é preciso acompanhar o que acontece depois: a família conseguiu renegociar a dívida em condições melhores? Ou passou a usar o cheque especial ou até tomar dinheiro emprestado fora do banco? — observa. Muda algo nos empréstimos? Sim. A segunda iniciativa de maior impacto do pacote é uma “proteção reforçada” dos clientes que tenham dívidas em atraso há 90 dias ou mais em operações de crédito sem garantias (como empréstimo pessoal, cartão de crédito e cheque especial), ou com sinais claros de que não conseguirão pagá-las nas condições combinadas. Nesses casos, o banco não poderá aumentar sua exposição a esses clientes em modalidades sem garantia, ou seja, a concessão de novos empréstimos ou cartões será vedada. E o consignado? O cliente ainda poderá renegociar o que deve, levar a dívida para outro banco com juros mais baixos ou trocar por uma linha mais vantajosa. O crédito com garantia real suficiente e o consignado também continuam permitidos. Para a professora da FGV, a permissão de contratação de empréstimo com desconto em folha faz sentido, mas depende de como o recurso contratado será utilizado: — O desconto em folha dá mais segurança ao banco e isso costuma se traduzir em juros menores para o cliente. Se a pessoa usa o consignado para quitar o cartão, pode economizar bastante em juros. Se não, vai ter uma fatura mais cara, pelos juros, e um salário menor na conta. Uma opção seria vincular o consignado à quitação da dívida mais cara. Pode fazer empréstimo pelo telefone? O pacote aprovado pelo BC também proíbe a contratação de crédito fora dos canais oficiais do banco ou instituição financeira, como aplicativo, site ou agência. Segundo Vivan, do BC, a regra serve para todas as modalidades de crédito, inclusive o consignado. O objetivo é evitar o abuso ou assédio dos clientes por telefone ou aplicativos de mensagem, por exemplo. Mas as ofertas poderão continuar a ser feitas por esses demais canais: —Temos um conjunto relevante de reclamações de que ou o cliente não entende ou diz que foi induzido a tomar esse crédito (",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Crédito: novas medidas do BC afetam 20 milhões de clientes",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/11/26/medidas-credito-bc.htm",
+          "dominio": "economia.uol.com.br",
+          "data": "Thu, 26 Nov 2026 15:29:11 GMT",
+          "trecho": "Uma das principais mudanças prevê redução gradual do limite do cartão para clientes que recorrem com frequência ao crédito rotativo. A regra atinge quem deixou de pagar o valor total de três ou mais faturas, em meses diferentes, nos últimos seis meses e financiou o restante no rotativo. Medidas entram em vigor em 1º de julho de 2027, com uma exceção. A norma sobre negociação de direitos creditórios passa a valer em 1º de novembro de 2027. [...] A estimativa de 20 milhões de afetados inclui pessoas que recorrem com frequência ao crédito rotativo do cartão e também clientes com dívidas em atraso há 90 dias ou mais. Uma das principais mudanças prevê redução gradual do limite do cartão para clientes que deixaram de pagar o valor total de três ou mais faturas, em meses diferentes, nos últimos seis meses e financiaram o restante no rotativo. Outra regra impede que bancos aumentem a exposição a",
+          "completo": "Novas regras do BC para limitação de crédito afetam 20 milhões de pessoas Uma das mudanças prevê redução gradual do limite do cartão para clientes que deixaram de pagar valor total de três ou mais faturas, em meses diferentes, nos últimos seis meses e financiaram o restante no rotativo As novas regras do Banco Central para apertar os controles sobre a concessão de crédito no país devem afetar cerca de 20 milhões de pessoas, segundo a autarquia. As medidas, publicadas ontem, têm como objetivo reduzir riscos de endividamento das famílias. Entenda A estimativa de 20 milhões de afetados inclui pessoas que recorrem com frequência ao crédito rotativo do cartão e também clientes com dívidas em atraso há 90 dias ou mais. Uma das principais mudanças prevê redução gradual do limite do cartão para clientes que deixaram de pagar o valor total de três ou mais faturas, em meses diferentes, nos últimos seis meses e financiaram o restante no rotativo. Outra regra impede que bancos aumentem a exposição a crédito sem garantia para clientes com dívidas em atraso há 90 dias ou mais. Essas medidas vão alcançar 20% dos clientes do sistema bancário que têm crédito, cerca de 20 milhões de pessoas. Gilneu Vivan, diretor de regulação do Banco Central As políticas para a redução do limite do cartão de crédito nos casos previstos serão definidas por cada instituição bancária. As regras para essa redução deverão estar explícitas em contrato. \"Cada instituição deve definir qual é essa regra, que pode levar em consideração diferentes características do cliente, do tipo de exposição, do tipo de rotativo\", disse Gilneu Vivan, diretor de regulação do Banco Central, em coletiva de imprensa hoje. Também ficará a cargo dos bancos definir os níveis de comprometimento de renda do cliente que eles consideram elevados ou excessivos. Ao estabelecer esses níveis, os bancos também deverão definir qual o nível de exposição que eles consideram razoável manter em seus balanços em relação a clientes com endividamento elevado. Já para os casos de endividamento excessivo, o banco deverá tomar medidas para reduzir essa exposição. As políticas definidas pelos bancos terão a supervisão do Banco Central. \"A supervisão vai olhar e analisar essa política, se ela atender inadequada ela pode propor alterações\", disse Vivan. Os bancos também passarão a considerar o endividamento total do cliente. \"A norma trata a avaliação do cliente no sistema financeiro, não somente naquela instituição. Ou seja, se o cliente está tendo problema de honrar seus compromissos com outra instituição, a instituição onde ele também tem conta deve começar a adotar medidas em relação a isso\", disse o diretor. Outra nova regra prevê que o banco que gerou uma operação de crédito atenda o cliente mesmo quando aquela operação foi cedida a um terceiro, em geral um FIDC (Fundo de Investimento em Direitos Creditórios). O objetivo é atacar a situação em que o cliente tenta quitar a dívida e tem dificuldade em saber o saldo devedor efetivo e realizar a quitação. O banco também deverá informar o saldo devedor ao SCR, sistema de monitoramento de crédito do Banco Central. A partir de novembro do ano que vem, essas informações passarão a estar disponíveis tanto no SCR quanto o cliente vai ter um atendimento melhor quando ele precisar saber onde está a operação dele. GilneuVivan, diretor de regulação do Banco Central O objetivo é que, a partir dessas novas regras, ocorra uma melhora na estrutura do endividamento da população. O conjunto de medidas parte de uma preocupação do Banco Central com a elevação do endividamento da população. \"O que a gente espera é uma melhoria da estrutura das dívidas, seja em termos de instrumentos, seja em termo de prazos, para que efetivamente os clientes tenham condição de suportar aquela dívida\", disse Vivan. Regras buscam estimular a oferta de crédito responsável pelas instituições financeiras. \"Todo o trabalho aqui é no sentido de estimular a instituição financeira a entender e a buscar a geração de um crédito responsável, ao mesmo tempo em que deve-se trabalhar a educação financeira para que a pessoa compreenda o tipo de exposição e tenha a oferta de crédito na capacidade que ela tem de efetivamente honrar aquele pagamento\", detalhou o diretor. Entenda as medidas O BC (Banco Central) e o CMN (Conselho Monetário Nacional) aprovaram um pacote de regras para apertar controles sobre concessão de crédito. O objetivo é reduzir riscos de endividamento das famílias, com foco em pessoas físicas. Uma das principais mudanças prevê redução gradual do limite do cartão para clientes que recorrem com frequência ao crédito rotativo. A regra atinge quem deixou de pagar o valor total de três ou mais faturas, em meses diferentes, nos últimos seis meses e financiou o restante no rotativo. Medidas entram em vigor em 1º de julho de 2027, com uma exceção. A norma sobre negociação de direitos creditórios passa a valer em 1º de novembro de 2027. O BC diz que o objetivo é reforçar o monitoramen",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Carne brasileira 'dopada'? Auditoria da própria União Europeia contraria declaração de Macron",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/27/carne-brasileira-dopada-auditoria-da-propria-uniao-europeia-contraria-declaracao-de-macron.ghtml",
+      "assunto": "Auditoria da União Europeia contraria declaração de Macron sobre carne",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O presidente da França, Emmanuel Macron, chamou a carne do Mercosul, em especial a brasileira, de 'dopada' durante um encontro com agricultores e representantes do setor agropecuário francês.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "prensamercosur.org"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O setor de carnes brasileiro, incluindo ABIEC e ABPA, reagiu e repudiou as declarações de Macron, classificando a fala como grave, inaceitável e de caráter protecionista e político.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A ABPA afirmou que uma auditoria realizada no Brasil concluiu que os controles oficiais do país são capazes de oferecer as garantias exigidas pelo bloco sobre o uso de antimicrobianos na produção de carne de aves.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A suspensão de importações de produtos de origem animal brasileiros pela União Europeia está em vigor desde o último 3 de setembro.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O presidente francês Emmanuel Macron chamou a carne brasileira de 'dopada' e celebrou o bloqueio da União Europeia aos produtos do Mercosul, gerando forte reação e repúdio de entidades do setor de carnes do Brasil.",
+        "ressalvas": "A suspensão das importações decorre de exigências europeias sobre o uso de antimicrobianos, cujo rigor é contestado pelo setor brasileiro com base em auditorias internacionais.",
+        "lados": "O governo francês e Macron defendem restrições e controles sanitários mais rígidos contra produtos que não cumprem as normas europeias; o setor agropecuário e o governo brasileiro apontam viés político, protecionismo e desinformação na fala, destacando a conformidade do sistema sanitário nacional.",
+        "data_do_fato": "25/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias fornecidas e é recente.",
+        "ajustes": [
+          "rebaixei \"O setor de carnes brasileiro, incluindo ABIEC e AB…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"A ABPA afirmou que uma auditoria realizada no Bras…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"A suspensão de importações de produtos de origem a…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Macron chama carne brasileira de “dopada”; setor reage e critica declaração | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/agro/macron-chama-carne-brasileira-de-dopada-setor-reage-e-critica-declaracao",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Thu, 26 Nov 2026 14:27:36 GMT",
+          "trecho": "Na avaliação da ABPA, a declaração de Macron desconsidera as conclusões da auditoria, induz consumidores a erro e dá respaldo político a medidas protecionistas. A associação também afirmou que o Brasil fornece alimentos ao bloco europeu há mais de 40 anos. A ABPA defendeu que as conclusões da auditoria orientem a decisão da União Europeia sobre a retomada das importações de carne de aves do Brasil. O que Macron falou [...] Depois disso, a ABPA pediu que o presidente reveja os termos da fala. A associação também citou um relatório publicado em setembro pela Comissão Europeia. Segundo a Abiec, a medida da União Europeia decorre de novas exigências para o controle do uso de antimicrobianos ao longo do ciclo produtivo dos animais. A associação afirma que a restrição foi adotada sem comprovação de risco à saúde dos consumidores. [...] A associação citou ainda o histórico de aprovações do sist",
+          "completo": "Macron chama carne brasileira de “dopada”; setor reage e critica declaração ABIEC e ABPA repudiam declaração e voltam a criticar restrição da UE para proteína animal brasileira Isadora Camargo, da CNN Brasil, São Paulo O setor de carnes brasileiro reagiu e repudiou às declarações do presidente francês Emmanuel Macron, que usou a expressão “carne dopada” ao se referir à carne bovina brasileira. Em nota, a ABIEC (Associação Brasileira das Indústrias Exportadoras de Carnes) afirmou que a fala é incompatível com as condições sanitárias da produção no país e classificou a restrição europeia como protecionista. A ABPA (Associação Brasileira de Proteína Animal) também criticou e contestou a fala de Macron, pelo uso da expressão \"carne dopada\" durante em um encontro com representantes do setor agrícola francês. Em nota divulgada nesta quinta-feira (26), a entidade classificou a declaração como “grave e inaceitável”. O posicionamento do setor de carnes brasileiro ocorre depois de o chanceler falar, na quarta-feira (25), durante uma reunião com agricultores e representantes do setor agropecuário francês, no Palácio do Eliseu, sede da Presidência da França, em Paris. No encontro, Macron voltou a criticar o acordo comercial entre a União Europeia e o Mercosul, celebrou as restrições europeias à importação de carne brasileira e defendeu controles sanitários mais rígidos. Depois disso, a ABPA pediu que o presidente reveja os termos da fala. A associação também citou um relatório publicado em setembro pela Comissão Europeia. Segundo a Abiec, a medida da União Europeia decorre de novas exigências para o controle do uso de antimicrobianos ao longo do ciclo produtivo dos animais. A associação afirma que a restrição foi adotada sem comprovação de risco à saúde dos consumidores. Para atender às regras europeias, o setor desenvolveu um protocolo de controle, rastreabilidade e certificação aprovado pelo Mapa (Ministério da Agricultura e Pecuária), de acordo com a entidade. A Abiec reforçou que, mesmo com o protocolo, o Brasil ficou fora da lista de países autorizados e que nenhuma justificativa técnica ou científica foi apresentada para a exclusão ou para a interrupção dos embarques durante o período de adequação. A associação citou ainda o histórico de aprovações do sistema sanitário brasileiro em auditorias internacionais, inclusive da própria União Europeia. Segundo a Abiec, o sistema brasileiro permanece aberto a novas inspeções. Na avaliação da entidade, a decisão tem caráter político. A Abiec afirma que Macron celebrou a restrição como uma vitória de sua oposição ao acordo comercial entre Mercosul e União Europeia. O bloco responde por cerca de 5% das exportações brasileiras de carne bovina, segundo a associação, que defende que os embarques complementam a produção europeia. Na mesma linha, a ABPA lembra que uma auditoria realizada no Brasil concluiu que os controles oficiais do país são capazes de oferecer as garantias exigidas pelo bloco sobre as restrições ao uso de antimicrobianos na produção de carne de aves destinada ao mercado europeu. A entidade afirmou ainda que a ministra da Agricultura da França, Annie Genevard, reconheceu o rigor da auditoria e o cumprimento das normas avaliadas em 23 de novembro, em Bruxelas. Na avaliação da ABPA, a declaração de Macron desconsidera as conclusões da auditoria, induz consumidores a erro e dá respaldo político a medidas protecionistas. A associação também afirmou que o Brasil fornece alimentos ao bloco europeu há mais de 40 anos. A ABPA defendeu que as conclusões da auditoria orientem a decisão da União Europeia sobre a retomada das importações de carne de aves do Brasil. O que Macron falou Em encontro com o setor, o presidente da França celebrou a suspensão de importações de produtos de origem animal brasileiros pela União Europeia, que está em vigor desde o último 3 de setembro. A declaração abre margem para reação do setor, enquanto o Brasil tenta retomar o comércio com o bloco. O presidente francês menciona que a denúncia europeia se confirma com a suspensão da carne de origem do Mercosul, com destaque para o Brasil. \"E a carne dopada, por assim dizer, em todo caso a carne do Mercosul, em especial a brasileira, que chegava aos nossos portos e, portanto, aos nossos mercados, e que não respeitava as nossas regras, acabou sendo proibida\", disse Macron, de acordo com a agência de notícias AFP (tradução livre) . A suspensão decorre de uma justificativa europeia a respeito do uso de antimicrobianos na carne brasileira e de que os controles fitossanitários do Brasil eram insuficientes. A ABPA e o governo brasileiro, por sua vez, asseguram regularidade nos produtos exportados e aguardam deliberação da Comissão Europeia. A Abiec declarou confiar nas negociações conduzidas pelas autoridades brasileiras e cobrou reciprocidade no cumprimento dos compromissos assumidos pelos dois blocos no acordo comercial.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Macron chama carne brasileira de “dopada” e comemora bloqueio da União Europeia",
+          "url": "https://prensamercosur.org/2026/11/26/macron-chama-carne-brasileira-de-dopada-e-comemora-bloqueio-da-uniao-europeia",
+          "dominio": "prensamercosur.org",
+          "data": "Fri, 27 Nov 2026 02:00:00 GMT",
+          "trecho": "Presidente francês atribui bloqueio às pressões contra o acordo com o Mercosul, enquanto entidades brasileiras apontam protecionismo e falta de base técnica",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Carne brasileira 'dopada'? Auditoria da própria União Europeia contraria declaração de Macron",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaXF4czZMWnV5amVvMFZKSDVIN0RxemhCUnp0NVpFM1VjaVEyRnRFMi0tNWdhRUQwMDc1aDItUW8yR0xNMEQxdi1fanEzM2pUSmxCSTA3Y0U5VGgwU2JUd2R1QS1hVTl1TVpTTnhxZXJjRlEyQXBKaFN0bUxIWFVlMlpRSy1rTWh3Q2ZNckItcDBJME5CT2hnbElDZGVtVUNSY3RXUzhCZHNvR2dtaEZkUl9hQl9RTk5YelhoNTRZXzM5Y1lHQkRZenZVeVBid3NDVllzTzJlRXFLTU5nQTJHX0xrM0hVTEpCTW1xRWNoUdIB_gFBVV95cUxPX2VBUzFPRlAwZmN5VTVjNW1HYVdsVkFYWU1sd21hQU5IQTVPZE1qMEVnbGtPQXpxLURQeWNlamRmY2VCalJ4U1BEaXJGRGxlZTBxSlBOWXBDVEJOZk5kQ25wam5jdWVZNXI3V21yYzNHVDRKYk0zTnZQTGlrOEdGR05FMGhBVTIxNlpiOG1fN2VKSDlmNU1rV0g2ZWxDNi1GbGE0dmtfclk3VHluZVl3TXVnbnBzTHFoUXhSQlhQUXZ1ZFpjbEZhb015NVhQUGg4aG1NNEJ0d3VWQ0NSajdNLURta1EzVFFkamJpOWVkZUxkN1FhdmItVk5YVm9kUQ?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-11-27",
+          "trecho": "Carne brasileira 'dopada'? Auditoria da própria União Europeia contraria declaração de Macron",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Brasil repudia fala de Macron sobre carne 'dopada'",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUmVHSjgyWVdWRUZWOFJuMjdleHpVUENFN1ZsbXBZYUZQcTFqbXRQSElFSWRhcVhva1Q5LW51TVBVT0FVeXh0M0k4aUUwMFpnRldWdi1zeXJBR0h4TlNGZm80aUxJRVR0bWVzLWxLMXpiOUQzZHNZVDN1dGx6NXFRM2RXdGZoeVE0bHNOZXI1aDdmRjA?oc=5",
+          "dominio": "sbtnews.sbt.com.br",
+          "data": "2026-11-26",
+          "trecho": "Brasil repudia fala de Macron sobre carne 'dopada'",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Agricultura e Itamaraty dizem que fala de Macron sobre carne ‘dopada’ dissemina desinformação",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYWpvcC1KYWZMN2VJMHhGMTVNbVBBaXMweTMxNjZqZWJrTXpJU2NqZTJwM2JUOW92X0ZDSEY5Y3EzZHlQVUM1OVlqUTVxdm5yWEFxZUE3bHM2OU9QNHdEb1ljLWUzdTV5bEJlaVZZQURkaFJ5T2FuTTBWR1gtaDVscDNPXy1NOEVlbUxrLU5qWUNTVkNpNkxJalNicVBmWmtfV056cmpjRlpJeVFvR0tHSXRFUkgyOVJKTWo0MllFRnFtcmkxM1pN0gHMAUFVX3lxTFBVSlotWXEtTnlnNEl2dnB5ZE4xRURxOE9DQU5EZmhtbnBBSmNhVGFnZTJ2TzhXZmFkN1A0Zkd5MHBDSzFJV05RN0kxbE13bWlDVFBEMElIcnlDRTJnWVAxREVBN250U21aTlp3VVFQT21NZm4zRmtscl9EWlpDdElUaUYxTm5SekJoUVdtekJJRDNqSzRzbFNhMHpiVlBsc0RHbERpWEpUVVduUHowXzJ6Q3FxWUw2NGp1RnpDT2lwYmFsSE9wZWdLcUl6Yw?oc=5",
+          "dominio": "estadao.com.br",
+          "data": "2026-11-27",
+          "trecho": "Agricultura e Itamaraty dizem que fala de Macron sobre carne ‘dopada’ dissemina desinformação",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Governo repudia fala de Macron sobre \"carne dopada\" e vê viés político",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY21OQlBIQnNXZnM0TGY4RW1sNmpndmVZalhsZ2RFVmVVdEVteG9SV0h6b0h1c3FOYy1EanhtUFQtMklETUVnS1J1a282NlM1cWx3dmx4eWE5WjZvOXpNX0pZTUp3RzVqcGhlVXpBY2drQTNPRmhtbmZiUEV5MUx0UGRmaTBoQzRVcEJLSWpGSGJPZ0tWTzRSd2t2b2RHdw?oc=5",
+          "dominio": "band.com.br",
+          "data": "2026-11-26",
+          "trecho": "Governo repudia fala de Macron sobre \"carne dopada\" e vê viés político",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Inca lança atlas sobre características do câncer em brasileiros",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/inca-lanca-atlas-sobre-caracteristicas-do-cancer-em-brasileiros",
+      "assunto": "Inca lança atlas com características do câncer em brasileiros",
+      "editoria": "saúde e ciência",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Instituto Nacional de Câncer (Inca) lançou nesta quinta-feira (26) o Atlas Tumoral da População Brasileira, uma plataforma para reunir dados moleculares e clínicos de pacientes do país.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "g1",
+              "O Globo",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O lançamento ocorreu no Rio de Janeiro na véspera do Dia Nacional de Combate ao Câncer.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "g1",
+              "O Globo"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A iniciativa recebeu financiamento do Ministério da Saúde por meio do programa Genomas Brasil.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "O Globo"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O Instituto Nacional de Câncer (Inca) e o Ministério da Saúde lançaram nesta quinta-feira (26) o Atlas Tumoral da População Brasileira, plataforma para unificar dados moleculares e clínicos sobre tumores no país.",
+        "ressalvas": "Há divergência entre as matérias sobre o número exato de pacientes já reunidos na plataforma (com menções a 1.638, 2.692, 2.800 ou mais de 2,5 mil) e sobre quais dados estão integralmente liberados ou sob embargo.",
+        "lados": "",
+        "data_do_fato": "26/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente, amplamente confirmado por múltiplas fontes confiáveis e cumpre todas as regras do checador.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Inca lança atlas sobre características do câncer em brasileiros | Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/inca-lanca-atlas-sobre-caracteristicas-do-cancer-em-brasileiros",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Fri, 27 Nov 2026 01:44:00 GMT",
+          "trecho": "Atualmente, o atlas brasileiro conta com registros de 2,8 mil pacientes, distribuídos em novo grupos de doenças oncológicas, incluindo câncer de mama hereditário, leucemias, câncer de colo de útero, ovário, endométrio, próstata, pênis e câncer anal. Como há pesquisas ainda sendo finalizadas, os dados não estão abertos. Entre os projetos mais avançados estão estudos sobre tumores ginecológicos, como câncer de colo de útero e de ovário – o mais resistente a tratamentos. [...] Trata-se de uma plataforma disponível na internet para reunir dados clínicos sobre a manifestação do câncer em brasileiros. Desenvolvido no próprio Inca, o sistema pretende preencher uma lacuna de dados. Hoje, as pesquisas no país têm como referência bancos de dados estrangeiros para a classificação e tratamento. Essas plataformas, no entanto, têm poucas referências de pacientes latino-americanos, com realidades próxi",
+          "completo": "Saúde Inca lança atlas sobre características do câncer em brasileiros Brasília (DF), 26/11/2026 - Ministério da Saúde e INCA lançam primeiro Atlas de câncer do Brasil. Foto: INCA/Divulgação Tomar chimarrão bem quente é um hábito de muita gente que vive no Sul do Brasil. Pesquisas sobre saúde, no entanto, têm demonstrado que tomar a bebida acima de 65°C com frequência pode causar câncer de esôfago. O desenvolvimento dos vários tipos de cânceres resulta de uma interação complexa entre fatores genéticos, ambientais, comportamentais e sociais que varia de lugar para lugar. Para reunir dados da população brasileira sobre a doença e desenvolver tratamentos, remédios e mesmo métodos de prevenção que funcionem melhor, o Instituto Nacional de Câncer (Inca) lançou nesta quinta-feira (26), no Rio de Janeiro, o Atlas Tumoral da População Brasileira. Trata-se de uma plataforma disponível na internet para reunir dados clínicos sobre a manifestação do câncer em brasileiros. Desenvolvido no próprio Inca, o sistema pretende preencher uma lacuna de dados. Hoje, as pesquisas no país têm como referência bancos de dados estrangeiros para a classificação e tratamento. Essas plataformas, no entanto, têm poucas referências de pacientes latino-americanos, com realidades próximas às do Brasil. “No câncer de mama, os marcadores tumorais \\[material genético] que a gente usa como evidência científica, em algumas populações brasileiras não são os melhores”, revelou a secretária de Ciência, Tecnologia e Inovação em Saúde do Ministério da Saúde, Fernanda de Negri. Segundo ela, conhecer melhor as características da doença em pacientes brasileiros e suas causas significará melhora no atendimento. A diversidade genética da população influencia a frequência de determinadas variantes e o risco de câncer, segundo os especialistas. Além disso, é a chave para compreender diferenças entre tumores, o que deve facilitar o diagnóstico e tratamento. No país, indicadores mostram que as populações vulneráveis estão sendo negligenciadas, influenciadas por fatores como gênero, raça e econômicos. Os Estados Unidos criaram uma plataforma semelhante, o The Cancer Genome Atlas, que mudou vários tratamentos e a forma de classificar da doença. Porém, do banco só constam dados de 0,4% pacientes latino-americanos. Em geral, no Brasil, são os bancos com dados de norte-americanos, europeus e asiáticos que alimentam pesquisas. “Precisamos investir nisso \\[pesquisa e organização de dados] para que tenhamos os nossos próprios tratamentos, que não serão desenvolvidos em outros países”, acrescentou o diretor-geral do Inca, Roberto Gil, que coordena a iniciativa. Atualmente, o atlas brasileiro conta com registros de 2,8 mil pacientes, distribuídos em novo grupos de doenças oncológicas, incluindo câncer de mama hereditário, leucemias, câncer de colo de útero, ovário, endométrio, próstata, pênis e câncer anal. Como há pesquisas ainda sendo finalizadas, os dados não estão abertos. Entre os projetos mais avançados estão estudos sobre tumores ginecológicos, como câncer de colo de útero e de ovário – o mais resistente a tratamentos. Segundo Gil, as mulheres negras têm mais tumores de mama biologicamente mais agressivos que podem levar a maior mortalidade. \"Precisamos conhecer as alterações genéticas que podem explicar. Embora a população negra seja a maioria da população do Brasil ela é subrepresentada nos Atlas tumorais de população do Norte global\", explica. O próximo passo é popularizar a plataforma para que outros hospitais com bancos de dados de pacientes possam abastecê-la, acrescentou Fernanda, do ministério. “No futuro breve, vamos ter diagnóstico e tratamento mais rápido”, afirmou, e com tecnologia voltada às características da doença no Brasil. “Hoje, os testes, os remédios, que usamos por exemplo, foram feitos com dados clínicos colhidos lá fora, voltados para uma população que é majoritariamente branca, diferente daqui”. Outra perspectiva da secretária é estimular a fabricação de medicamentos no país e reduzir a dependência de importação de remédios do exterior. O Atlas foi lançado na véspera do Dia Nacional de Combate ao Câncer, lembrado na sexta-feira (27) e contou com financiamento de R$ 8 milhões do Ministério da Saúde. O câncer é uma doença que tem crescido no mundo todo. A expectativa, no Brasil, segundo dados oficiais, é que acometa cerca de 20% da população. Nível de conhecimento e prevenção ao câncer de próstata cai no Brasil São Paulo (SP), 27/06/2025.- Ministro da Saúde, Alexandre Padilha lança o Super Centro para Diagnóstico do Câncer, no AC Camargo, hospital referência no tratamento oncológico. Foto: Paulo Pinto/Agência Brasil Câncer de próstata matou 50 homens por dia no país em 2025 Brasília (DF), 31/10/2026 - Sociedade Brasileira de Urologia realiza a campanha Novembro Azul . Foto: Sociedade Brasileira de Urologia/Instagram 22/06/2023 - Brasília - Mega-Sena, concurso da Mega-Sena, jogos da Mega-Sena, loteria da Mega-Sena. - Volantes da Mega Sena sen",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Atlas genético do Inca: por que o câncer é diferente no Brasil? | G1",
+          "url": "https://g1.globo.com/saude/noticia/2026/11/26/por-que-o-cancer-pode-ser-diferente-entre-brasileiros-inca-lanca-atlas-genetico-inedito-para-investigar-tumores-e-orientar-tratamentos.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Thu, 26 Nov 2026 17:00:01 GMT",
+          "trecho": "Para investigar essas diferenças, o Instituto Nacional de Câncer (Inca) e o Ministério da Saúde lançam, nesta quinta-feira (26), no Rio de Janeiro, oprimeiro atlas tumoral da América Latina, uma plataforma que reúne dados moleculares de pacientes brasileiros e pretende abrir caminho para diagnósticos e tratamentos mais personalizados no Sistema Único de Saúde (SUS). O lançamento ocorre no Dia Nacional de Combate ao Câncer. [...] Os cientistas identificaram um conjunto de nove microRNAs — pequenas moléculas que regulam a atividade dos genes — que, combinados a informações clínicas, permitem identificar grupos de pacientes com diferentes perspectivas de sobrevida. O modelo foi avaliado em amostras de pacientes brasileiras atendidas no Inca e demonstrou fornecer informações adicionais às características clínicas tradicionalmente utilizadas para estimar a evolução da doença. [...] - 54 insti",
+          "completo": "Inca lança atlas genético inédito para investigar tumores e orientar tratamentos — Foto: Adobe Stock Adicione o g1 como Fonte Preferida no Google Adicionar Por que duas pessoas com o mesmo tipo de câncer podem responder de maneiras completamente diferentes a um tratamento? Parte da resposta pode estar nas características genéticas dos tumores — e nas particularidades da população em que eles surgem. Para investigar essas diferenças, o Instituto Nacional de Câncer (Inca) e o Ministério da Saúde lançam, nesta quinta-feira (26), no Rio de Janeiro, o primeiro atlas tumoral da América Latina , uma plataforma que reúne dados moleculares de pacientes brasileiros e pretende abrir caminho para diagnósticos e tratamentos mais personalizados no Sistema Único de Saúde (SUS). O lançamento ocorre no Dia Nacional de Combate ao Câncer. A plataforma reúne dados genéticos, clínicos e demográficos dos pacientes , além de i nformações sobre a evolução dos tumores . Com o uso da inteligência artificial, os pesquisadores poderão cruzar esses dados em busca de marcadores biológicos que permitam detectar o câncer mais precocemente , prever como a doença pode evoluir e entender por que pacientes com o mesmo tipo de tumor respondem de forma diferente a um mesmo tratamento. O lançamento, que ocorre no Dia Nacional de Combate ao Câncer, busca enfrentar uma lacuna da pesquisa internacional sobre a doença: grande parte das informações genéticas utilizadas para estudar os tumores vem de populações europeias e norte-americanas. Em uma análise de 9.899 pacientes de um dos principais bancos genômicos do mundo, 82,7% tinham ancestralidade predominantemente europeia, enquanto apenas 0,4% foram classificados na categoria nativo-americana ou latino-americana. Agora no g1 Agora no g1 “Não podemos esperar que uma medicina de precisão desenvolvida predominantemente a partir de dados de outras populações seja igualmente precisa para os brasileiros sem conhecer as particularidades genéticas e ambientais da nossa própria população”, afirma Mariana Boroni, chefe do Laboratório de Bioinformática e Biologia Computacional do Inca e cocoordenadora da pesquisa. O novo atlas brasileiro reúne informações moleculares de tumores já estudados por diferentes grupos de pesquisa no país e foi concebido para incorporar continuamente novos dados. Segundo Boroni, os estudos brasileiros geralmente envolvem um número relativamente pequeno de pacientes, e os dados ficam dispersos entre instituições, muitas vezes sem padronização. “Se temos, por exemplo, dez grupos de pesquisa que sequenciaram tumores de 50 pacientes cada, ao integrarmos essas informações, podemos passar a estudar um conjunto de até 500 pacientes”, explica. Batizado de Atlas Tumoral da População Brasileira (ATPBr), o projeto recebeu investimento inicial do Ministério da Saúde de R$ 8,7 milhões, por meio do programa Genomas Brasil. A iniciativa envolve: - 54 instituições parceiras; - Cerca de 5 mil pacientes; - Dez tipos de câncer; - 40 terabytes de informações genéticas e moleculares. O conjunto inicial reúne 2.692 pacientes distribuídos em distribuídos em 10 grupos de doenças oncológicas: - câncer de mama hereditário - do colo do útero - de ovário - de endométrio - de próstata - de pênis - do canal anal - de esôfago - e leucemias linfoblástica aguda (LLA) e mieloide aguda (LMA) Mas nesta quinta-feira (26), apenas os dados sobre câncer de esôfago estão disponíveis. Os demais dados serão incorporados à plataforma gradativamente. Embora a plataforma ainda não tenha produzido descobertas inéditas ou novos tratamentos, pesquisas em andamento no Inca já apontam possíveis particularidades nos tumores de pacientes brasileiras, como uma mutação identificada em um estudo sobre câncer de ovário. O resultado é preliminar e ainda precisa passar por validação científica. Por que estudar os tumores dos brasileiros? O câncer não é uma doença única. Mesmo quando dois pacientes recebem o mesmo diagnóstico, os tumores podem apresentar alterações moleculares distintas, capazes de influenciar sua evolução e a resposta aos medicamentos. Por isso, a medicina de precisão busca identificar características específicas de cada tumor para orientar decisões sobre diagnóstico, prognóstico e tratamento. O Inca destaca que a população brasileira reúne diferentes ancestralidades, especialmente europeias, africanas e indígenas. Além disso, fatores ambientais, hábitos culturais, condições socioeconômicas e exposição a agentes infecciosos variam entre as regiões do país. Essa combinação pode influenciar tanto o risco de desenvolver determinados tipos de câncer quanto suas características biológicas. Uma das aplicações do atlas será avaliar se os testes genéticos, os biomarcadores e as estratégias terapêuticas desenvolvidos internacionalmente são igualmente adequados aos brasileiros. Os resultados poderão subsidiar mudanças nos critérios de indicação de exames genéticos, nos protocolos de acompanhamento de pessoas com predisposição heredit",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Inca lança 1º atlas com dados genéticos de câncer para impulsionar medicina oncológica de precisão no Brasil",
+          "url": "https://oglobo.globo.com/saude/noticia/2026/11/26/inca-lanca-1o-atlas-com-dados-geneticos-de-cancer-para-impulsionar-medicina-oncologica-de-precisao-no-brasil.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Thu, 26 Nov 2026 17:00:00 GMT",
+          "trecho": "O objetivo é compreender melhor quais características podem indicar maior potencial de malignização e identificar biomarcadores associados à recidiva após o tratamento. Os resultados poderão contribuir, futuramente, para estratégias de acompanhamento e tratamento mais individualizadas. [...] — O atlas é um marco estratégico do futuro da oncologia, da ciência e da saúde pública no Brasil. Até hoje, dados moleculares de câncer produzidos no Brasil encontravam-se fragmentados em diferentes projetos e instituições, e muitas vezes armazenados em repositórios de fora do país — disse o diretor-geral do Inca, Roberto Gil, no evento de lançamento. [...] Atualmente, o atlas reúne registros de 1.638 pacientes, distribuídos em nove grupos de doenças oncológicas, incluindo câncer de mama hereditário, leucemias, câncer de colo do útero, ovário, endométrio, próstata, pênis e câncer anal. No entanto, pa",
+          "completo": "Inca lança 1º atlas com dados genéticos de câncer para impulsionar medicina oncológica de precisão no Brasil Entre os objetivos de longo prazo, está desenvolver terapias que considerem melhor os fatores genéticos e ambientais específicos que influenciam a doença entre os brasileiros Tubos de laboratório usados para identificar câncer de pulmão O Instituto Nacional de Câncer (Inca) lançou, nesta quinta-feira, o primeiro Atlas Tumoral da População Brasileira (ATPBr), uma plataforma que reúne, de forma inédita, dados genômicos e informações clínicas dos tumores identificados na população do país. O lançamento ocorre um dia antes do Dia Nacional de Combate ao Câncer, celebrado na sexta-feira, dia 27. — O atlas é um marco estratégico do futuro da oncologia, da ciência e da saúde pública no Brasil. Até hoje, dados moleculares de câncer produzidos no Brasil encontravam-se fragmentados em diferentes projetos e instituições, e muitas vezes armazenados em repositórios de fora do país — disse o diretor-geral do Inca, Roberto Gil, no evento de lançamento. Os responsáveis explicam que o principal objetivo de unificar as informações numa plataforma brasileira é impulsionar a medicina de precisão voltada para o país, integrando diferentes tipos de dados biológicos para fortalecer pesquisas, terapias e o cuidado aos pacientes com câncer. — Medicina de precisão é analisarmos naquela população informações a nível molecular que nos permitem estratificar esses pacientes e identificar aqueles que terão mais vantagem com determinado tratamento, por exemplo — explicou João Viola, coordenador de Pesquisa e Inovação do Inca. Hoje, as informações genéticas que orientam a oncologia de precisão são, em sua grande maioria, provenientes de países da América do Norte, Europa e Ásia, que podem não refletir com precisão as peculiaridades e a diversidade da população brasileira. — O câncer é uma doença genética. E, para entendermos o câncer, precisamos entender a genética dos tumores e a base genética da população em que a doença ocorre. E as estimativas mostram que o crescimento de tumores na população brasileira vai levar o câncer a ultrapassar as doenças cardiovasculares nos próximos 15 a 20 anos como principal causa de mortalidade — disse Viola. Em 2006, os Estados Unidos criaram o The Cancer Genome Atlas (TCGA), que transformou a classificação e o tratamento do câncer, mas só 0,4% dos seus pacientes eram latino-americanos. Para Gil, \"não podemos basear nossas estratégias de prevenção e tratamento baseado apenas no perfil genômico de casos estudados no Norte global\". A geração de dados referentes à América Latina, e mais especificamente do Brasil, pode melhorar as avaliações de risco dos pacientes, aumentar a eficácia dos tratamentos e desenvolver terapias direcionadas que considerem melhor os fatores genéticos e ambientais específicos que influenciam a doença aqui. — O Inca está mostrando o caminho para integrarmos dados sobre os tumores brasileiros e disponibilizar essas informações para que toda a comunidade científica do país possa produzir evidência científica sobre oncologia e, eventualmente, possamos desenvolver tratamentos no país voltados para os pacientes brasileiros — afirmou Fernanda De Negri, secretária de Ciência, Tecnologia e Inovação em Saúde do Ministério da Saúde. O ATPBr foi desenvolvido pelo Laboratório de Bioinformática e Biologia Computacional, da Coordenação de Pesquisa e Inovação do Inca, com um investimento inicial de R$ 8,72 milhões e financiamento e apoio do Ministério da Saúde por meio do Programa Genomas Brasil e da Política Nacional de Saúde de Precisão. Atualmente, o atlas reúne registros de 1.638 pacientes, distribuídos em nove grupos de doenças oncológicas, incluindo câncer de mama hereditário, leucemias, câncer de colo do útero, ovário, endométrio, próstata, pênis e câncer anal. No entanto, parte dos dados está vinculada a pesquisas ainda em andamento e, portanto, permanece em período de embargo científico. Essas informações são obtidas por meio de um processo que engloba o sequenciamento do DNA de tumores, processamento dos dados, identificação de alterações moleculares, avaliação da relevância biológica, investigação de associações com características clínicas e, quando possível, validação dos resultados em outras amostras ou por métodos experimentais. Entre trabalhos que já foram publicados graças à análise desses dados genéticos, está um artigo na revista científica Translational Oncology que investigou mutações e alterações na expressão dos genes do câncer de esôfago e identificou uma grande heterogeneidade molecular entre os tumores no Brasil. Outro estudo, publicado em 2020 no Journal of Leukocyte Biology , caracterizou aspectos do microambiente imunológico do mesmo câncer entre brasileiros, incluindo a presença de células de defesa chamadas de linfócitos B em estruturas específicas denominadas linfoides terciárias, a diversidade de receptores de células T e possíveis neoantígenos tumorais - part",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Inca lança Atlas Tumoral da População Brasileira | Radioagência Nacional",
+          "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/saude/audio/2026-11/inca-lanca-atlas-tumoral-da-populacao-brasileira",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Fri, 27 Nov 2026 01:48:00 GMT",
+          "trecho": "O Inca, Instituto Nacional de Câncer, lançou, nesta quinta-feira (26), o Atlas Tumoral da População Brasileira, primeiro banco de dados do gênero na América Latina. A publicação fornece informações sobre os diversos tipos de tumores no Brasil, como características e incidência, e tem como meta contribuir para a gestão pública e servir de base para o SUS, o Sistema Único de Saúde. O lançamento ocorreu na véspera do Dia Nacional de Combate ao Câncer, criado para conscientizar os brasileiros sobre [...] A plataforma reúne registros de mais de 2,5 mil pacientes, distribuídos em dez grupos de doenças oncológicas, como câncer de mama, do colo do útero, de ovário e de esôfago. A ferramenta reúne informações genéticas, clínicas e demográficas dos pacientes, além de dados sobre a evolução dos tumores. [...] Com o auxílio da inteligência artificial, os pesquisadores vão poder cruzar essas informaç",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Inca lança banco de dados sobre características do câncer em brasileiros",
+          "url": "https://www.otempo.com.br/saude-e-bem-estar/2026/11/27/inca-lanca-banco-de-dados-sobre-caracteristicas-do-cancer-em-brasileiros",
+          "dominio": "otempo.com.br",
+          "data": "Fri, 27 Nov 2026 10:00:00 GMT",
+          "trecho": "Inca lança atlas com dados de 2.800 pacientes para orientar diagnóstico e tratamento do câncer no Brasil. Saiba mais sobre a iniciativa e seus objetivos.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Mulher morre após ser atingida por hélice de avião em aeroporto no Alasca",
+      "veiculo": "O GLOBO",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQd2pPcFRhdVZjSGwwSU00R1YxcFFBZkJ1aDBuOHgtU3Q5Ukp5SE9kblVIVGxBVV9UZjZINWNCdzREeTJLMFUzbEJYQmhKYXYwbktGaDM3TnV6c2otM2FRWHp4aUtERHdXM1Y2a0xpaU00cVVTNGpmNUZ6SmQ3ay1IcFMxNzAyOWZ5NUJBWUh2N0JWTExNaVUxeTh4VVFDQ0RnbWxxY2JCY2tOSGRNcXYzb09Yd094WXlncktKa3ktMFc0cFRTUTBQS2xsUDZqR1Jn0gHfAUFVX3lxTFA1NGdSWFNlNEp0VEFlMnRNMjl0ZkhHS2xaYmVabkF4UlBidUxpNDN2NE1GM2IzMlBzbEJTNE1yT3g2bm5fQ0N5UDQ5aURsdkdzTU1lSHNYRFBvN1RneTVfaU1iMmtXcDNyVUg2dzlJVXlUSVFnemgwQy1ycV9vb0J2ZFl5dzlncjNwSUZRYWpVMVNabUVUME1JVEpOM09HQURPaWRMZlJsR29Xdzh6blZ0QTZIQ19JaGN2TU5ZNFcyMklTNFpNTF9LSUFlVGJwWjJrOGRpdUp0blIwLVNxOVk?oc=5",
+      "assunto": "Mulher morre após ser atingida por hélice de avião",
+      "editoria": "mundo",
+      "nota": 8,
+      "violencia": true,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Uma mulher de 38 anos morreu após ser atingida pela hélice de um avião no Aeroporto Big Lake, no Alasca.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "dopovo.com.br",
+              "O Globo"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A vítima foi identificada como Christina Blake.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "dopovo.com.br",
+              "O Globo"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O incidente aconteceu na terça-feira (24).",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "O Globo"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Uma mulher de 38 anos morreu após ser atingida pela hélice de um avião no Aeroporto Big Lake, no Alasca, segundo as matérias.",
+        "ressalvas": "Detalhes adicionais sobre a dinâmica exata do acidente não foram amplamente detalhados nas fontes principais além da identificação e local.",
+        "lados": "",
+        "data_do_fato": "24/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Mulher morre atingida por hélice em aeroporto no Alasca | Jornal Diário do Povo",
+          "url": "https://diario.dopovo.com.br/2026/11/27/mulher-morre-atingida-por-helice-em-aeroporto-no-alasca",
+          "dominio": "diario.dopovo.com.br",
+          "data": "Fri, 27 Nov 2026 10:00:00 GMT",
+          "trecho": "Christina Blake, de 38 anos, morreu após ser atingida pela hélice de um avião no Aeroporto Big Lake, no centro-sul do Alasca, nos Estados Unidos. Moradora",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Mulher morre após ser atingida por hélice de avião em aeroporto no Alasca",
+          "url": "https://oglobo.globo.com/mundo/epoca/noticia/2026/11/27/mulher-morre-apos-ser-atingida-por-helice-de-aviao-em-aeroporto-no-alasca.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Fri, 27 Nov 2026 09:00:00 GMT",
+          "trecho": "Uma mulher de 38 anos morreu nesta terça-feira (24) após ser atingida pela hélice de um avião no Aeroporto Big Lake, no centro-sul do Alasca,",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Vídeo: Taj Mahal sofre com invasão de bandos de macacos e ataques recentes preocupam turistas",
+          "url": "https://oglobo.globo.com/mundo/epoca/noticia/2026/11/27/video-taj-mahal-sofre-com-invasao-de-bandos-de-macacos-e-ataques-recentes-preocupam-turistas.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Fri, 27 Nov 2026 07:00:00 GMT",
+          "trecho": "Mulher morre após ser atingida por hélice de avião em aeroporto no Alasca Christina Blake, de 38 anos, se aproximou",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Caminhão com carga de correspondências fica atravessado entre duas pistas após derrapar em rodovia nos EUA; vídeo",
+          "url": "https://oglobo.globo.com/mundo/epoca/noticia/2026/11/27/caminhao-com-carga-de-correspondencias-fica-atravessado-entre-duas-pistas-apos-derrapar-em-rodovia-nos-eua-video.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Fri, 27 Nov 2026 10:00:00 GMT",
+          "trecho": "Mulher morre após ser atingida por hélice de avião em aeroporto no Alasca … a carreta não transportava materiais perigosos.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Síndico: o trabalho que só é percebido quando algo dá errado",
+          "url": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/11/23/sindico-o-trabalho-que-so-e-percebido-quando-algo-da-errado-1.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Mon, 23 Nov 2026 10:00:00 GMT",
+          "trecho": "Mulher morre após ser atingida por hélice de avião em aeroporto no Alasca Christina Blake, de 38 anos, se aproximou de uma aeronave",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "São Paulo tem previsão de chuva fraca nesta sexta (27) e de temporal no sábado (28)",
+      "veiculo": "Folha de S.Paulo",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNWVKRGRBc09iYzdBc19IbHlZMFhMVjlsRXNiOVZwSktMRkhaQmVmbmlJbVc1V3QtemxyakxaY3dBR2diZmhyUVYxa25CdlQtX29CUzVpYlZpTlVOUnhDUU1KWXh3c0Y3RGJ4MzE5RWhPT3hDTVRrMUJ6c3NvcGUxaGlrWDlLUzhxU0ZRdE1tdW1jLW9jRWxLQXNHbDV0ODVuaDRSV1JDWGc5WnVhOVNEZzJ4ODNQS1pxSFZlWExqbmg0Q1lCcU5lNjIyX1RDdw?oc=5",
+      "assunto": "São Paulo tem previsão de temporal para o fim de semana",
+      "editoria": "Brasil",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "São Paulo tem previsão de chuva fraca nesta sexta-feira (27) e de temporal no sábado (28).",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": true,
+            "veiculos": [
+              "Folha",
+              "reporterpb.com.br",
+              "InfoMoney",
+              "cgesp.org",
+              "sp.gov.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "As temperaturas máximas previstas devem chegar a 23°C na sexta-feira e 26°C no sábado.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              5
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "Folha",
+              "sp.gov.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "São Paulo tem previsão de chuva fraca nesta sexta-feira (27) e de temporal no sábado (28).",
+        "ressalvas": "Previsões meteorológicas estão sujeitas a alterações.",
+        "lados": "",
+        "data_do_fato": "27/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente, relevante e está amplamente confirmado pelas fontes fornecidas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "São Paulo tem previsão de chuva fraca nesta sexta (27) e de temporal no sábado (28)",
+          "url": "https://www1.folha.uol.com.br/cotidiano/2026/11/sao-paulo-tem-previsao-de-chuva-fraca-nesta-sexta-27-e-de-temporal-no-sabado-28.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Fri, 27 Nov 2026 08:00:00 GMT",
+          "trecho": "São Paulo tem previsão de chuva fraca nesta sexta (27) e de temporal no sábado (28) · Temperaturas máximas devem chegar a 23°C na sexta, 26°C no sábado e 24°C no",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "São Paulo tem previsão de chuva fraca nesta sexta (27) e de temporal no sábado (28)",
+          "url": "https://www.reporterpb.com.br/noticia-extra/2026/11/27/sao-paulo-tem-previsao-de-chuva-fraca-nesta-sexta-27-e-de-temporal-no-sabado-28/145371.html",
+          "dominio": "reporterpb.com.br",
+          "data": "Fri, 27 Nov 2026 08:00:00 GMT",
+          "trecho": "São Paulo tem previsão de chuva fraca nesta sexta (27) e de temporal no sábado (28) potencial de chuva nesta sexta-feira (27), segundo os institutos de",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Frente fria derruba temperaturas em SP após sequência de temporais",
+          "url": "https://www.infomoney.com.br/brasil/frente-fria-derruba-temperaturas-em-sp-apos-sequencia-de-temporais",
+          "dominio": "infomoney.com.br",
+          "data": "Wed, 25 Nov 2026 19:52:57 GMT",
+          "trecho": "Na sexta-feira, 27, o dia deve ser marcado por muitas nuvens, umidade elevada e temperatura amena. À tarde, há potencial para chuva fraca e de curta duração em pontos isolados. Gabinete Especial da Operação El Niño Continua depois da publicidade A Defesa Civil do Estado de São Paulo disse que mobilizará nesta quarta-feira e quinta-feira, o Gabinete Especial da Operação El Niño para monitorar as condições meteorológicas e coordenar ações de prevenção e resposta. [...] Quarta-feira: entre 21ºC e 28ºC Quinta-feira: entre 18ºC e 22ºC Sexta-feira: entre 17ºC e 22ºC Sábado: entre 18ºC e 24ºC Domingo: entre 20ºC e 25ºC Segunda-feira: entre 20ºC e 24ºC Terça-feira: entre 19ºC e 27ºC Segundo a Meteoblue, as pancadas de chuva diminuem na cidade de São Paulo entre quinta-feira e sexta-feira, quando as temperaturas estarão mais baixas, mas retomam mais fortes a partir do fim de semana. [...] “Entre ",
+          "completo": "Publicidade A cidade de São Paulo tem enfrentado dias seguidos de chuva intensa, o que tem provocado alagamentos, congestionamentos, queda de árvores e deslizamentos. Para esta quarta-feira, 25, a expectativa é de temperaturas em elevação com possibilidade de precipitações. “Entre o meio da tarde e à noite, a combinação de calor com a propagação de uma frente fria muda o tempo. A quantidade de nuvens aumenta significativamente e há potencial para chuva moderada a forte, formação de alagamentos e rajadas de vento”, afirma o Centro de Gerenciamento de Emergências Climáticas (CGE) da Prefeitura de São Paulo. De acordo com o órgão municipal, o risco de deslizamentos de terra e transbordamentos de pequenos rios e córregos permanece elevado. InfoMoney Premium Todo dia você tem acesso antecipado a conteúdos do InfoMoney Na quinta-feira, 26, o sistema frontal se afasta e a temperatura apresenta acentuado declínio. Os ventos passam a soprar do sul, trazendo umidade e deixando o céu bem nublado em todo o leste de São Paulo. “Há expectativa de precipitação leve e garoa no decorrer do dia”, acrescenta o CGE. Na sexta-feira, 27, o dia deve ser marcado por muitas nuvens, umidade elevada e temperatura amena. À tarde, há potencial para chuva fraca e de curta duração em pontos isolados. Gabinete Especial da Operação El Niño Continua depois da publicidade A Defesa Civil do Estado de São Paulo disse que mobilizará nesta quarta-feira e quinta-feira, o Gabinete Especial da Operação El Niño para monitorar as condições meteorológicas e coordenar ações de prevenção e resposta. “A previsão é de chuva persistente, de moderada a forte na faixa leste do Estado, podendo ser de forte a muito forte no litoral paulista e na Serra da Mantiqueira, com acumulados expressivos”, reforça o órgão estadual. Na terça-feira, 24, o CGE colocou toda a cidade de São Paulo em estado de atenção para alagamentos por quase duas horas. É o quarto dia consecutivo de fortes chuvas na cidade e região metropolitana. Continua depois da publicidade O alerta foi emitido pelo CGE às 16h20 e encerrado por volta das 17h40. Segundo o órgão, imagens do radar meteorológico mostram chuva moderada nas zonas norte e oeste, principalmente nas subprefeituras de Freguesia do Ò, Casa Verde e Lapa. Pontos de alagamento foram registrados na Avenida Pompeia, na zona oeste da capital paulista. O Corpo de Bombeiros informou que atendeu 8 chamadas para quedas de árvores e uma para desabamento entre 14h e 17h. Continua depois da publicidade Na segunda-feira, 23, a chuva forte que atingiu a cidade de São Paulo provocou o fechamento do túnel do Anhangabaú, deixou carros submersos e causou o transbordamento de três córregos na zona leste da capital, nas regiões da Vila Prudente, Itaim Paulista, Penha e Guaianases. Crianças de uma escola na zona leste foram resgatadas pelos bombeiros após a unidade ficar completamente alagada. O pátio do Detran também foi afetado e virou um piscinão. Em Mogi das Cruzes, na Grande São Paulo, um médico ortopedista usou uma prancha de surfe para chegar até um carro tomado pela água e resgatar um idoso que estava preso no interior do veículo durante um alagamento. Para retirar o motorista, Rogério Augusto Geremias quebrou o vidro traseiro do automóvel com uma marreta. A vítima conseguiu deixar o local sem ferimentos. Continua depois da publicidade Veja a variação de temperatura para os próximos dias na cidade de São Paulo, segundo o CGE: Quarta-feira: entre 21ºC e 28ºC Quinta-feira: entre 18ºC e 22ºC Sexta-feira: entre 17ºC e 22ºC Sábado: entre 18ºC e 24ºC Domingo: entre 20ºC e 25ºC Segunda-feira: entre 20ºC e 24ºC Terça-feira: entre 19ºC e 27ºC Segundo a Meteoblue, as pancadas de chuva diminuem na cidade de São Paulo entre quinta-feira e sexta-feira, quando as temperaturas estarão mais baixas, mas retomam mais fortes a partir do fim de semana.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Notícias - CGE",
+          "url": "https://www.cgesp.org/v3/noticias.jsp",
+          "dominio": "cgesp.org",
+          "data": "Thu, 26 Nov 2026 07:00:00 GMT",
+          "trecho": "No sábado (28) o sol aparece entre nuvens e favorece a elevação das temperaturas, com mínimas de 17°C, máximas que podem chegar aos 25°C e índices de umidade acima de 70%. A propagação de uma área de baixa pressão deve mudar o tempo no decorrer do dia e as primeiras pancadas isoladas podem atingir a Grande São Paulo já no final da manhã. No decorrer da tarde as instabilidades ganham força, provocando chuvas generalizadas de moderada a forte intensidade com raios e rajadas localizadas de vento. [...] No sábado (28) o sol aparece entre nuvens e favorece a elevação das temperaturas, com mínimas de 17°C, máximas que podem chegar aos 25°C e índices de umidade acima de 70%. A propagação de uma área de baixa pressão deve mudar o tempo no decorrer do dia e as primeiras pancadas isoladas podem atingir a Grande São Paulo já no final da manhã. No decorrer da tarde as instabilidades ganham força, pr",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Painel Defesa Civil",
+          "url": "https://admin.defesacivil.sp.gov.br/previsaodotempo/sp/alertas",
+          "dominio": "admin.defesacivil.sp.gov.br",
+          "data": "Wed, 25 Nov 2026 20:00:00 GMT",
+          "trecho": "Alertas Home Previsão Boletins Aeroportos Ondas e marés Alagamentos SEM ALERTAS NO MOMENTO 26/11 (quinta) - São Paulo Nublado com chuva de manhã. À tarde e à noite pode garoar. 23°C 15mm 16°C SSE/SE - 12 km/h 27/11 (sexta) - São Paulo Céu nublado com possibilidade de garoa de dia e à noite. 23°C 5mm 16°C ESE - 10 km/h 28/11 (sábado) - São Paulo Sol com muitas nuvens a nublado com chuva no fim da manhã. Tarde e noite chuvosas. 26°C 40mm 17°C E - 4 km/h 29/11 (domingo) - São Paulo Céu nublado com [...] - 6 km/h 03/12 (quinta) - São Paulo Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde. Noite chuvosa. 23°C 14mm 19°C NNW - 7 km/h 04/12 (sexta) - São Paulo Sol com algumas nuvens. Chove rápido durante o dia e à noite. 20°C 6mm 18°C ESE - 9 km/h 05/12 (sábado) - São Paulo Sol com muitas nuvens a nublado com chuva de manhã. Tarde e noite com temporal. 21°C 23mm 18°C NW - ",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Vinte milhões de pessoas vão ter o limite do cartão reduzido.",
+    "gancho_tela": "Limite do cartão reduzido",
+    "cenas": [
+      {
+        "noticia": 2,
+        "fala": "O Banco Central e o Conselho Monetário Nacional aprovaram novas regras para reduzir o limite do cartão de crédito de quem usa o rotativo com frequência. A medida vai afetar cerca de vinte milhões de pessoas. A redução gradual vale para quem não pagou três faturas totais em seis meses. As normas entram em vigor a partir de primeiro de julho de dois mil e vinte e sete.",
+        "tela": "Regras mudam limite do cartão",
+        "editoria": "economia",
+        "destaque": "20 milhões",
+        "imagens": [
+          "credit card payment machine",
+          "person holding credit card smartphone"
+        ],
+        "imagem_prompt": "credit card payment machine"
+      },
+      {
+        "noticia": 1,
+        "fala": "E tem mais: o presidente da França, Emmanuel Macron, chamou a carne brasileira de dopada e celebrou o bloqueio da União Europeia aos produtos do Mercosul. Entidades do setor de carnes do Brasil reagiram e repudiaram a declaração.",
+        "tela": "Macron chama carne brasileira de dopada",
+        "editoria": "economia",
+        "destaque": "Carne dopada",
+        "imagens": [
+          "raw beef meat supermarket",
+          "french flag and european union flag"
+        ],
+        "imagem_prompt": "raw beef meat supermarket"
+      },
+      {
+        "noticia": 5,
+        "fala": "Na saúde, o Instituto Nacional de Câncer e o Ministério da Saúde lançaram o Atlas Tumoral da População Brasileira. É uma plataforma para unificar dados moleculares e clínicos sobre tumores no país.",
+        "tela": "Lançado Atlas Tumoral no Brasil",
+        "editoria": "saúde e ciência",
+        "destaque": "Atlas Tumoral",
+        "imagens": [
+          "scientific laboratory research medical",
+          "hospital data computer screen"
+        ],
+        "imagem_prompt": "scientific laboratory research medical"
+      }
+    ],
+    "titulo": "Cartão de crédito terá limite reduzido para 20 milhões | Giro 60",
+    "descricao": "Banco Central e Conselho Monetário Nacional aprovam regras para limitar crédito rotativo. Confira também as notícias do dia no Giro 60.",
+    "pergunta": "O que você achou dessa mudança no limite do cartão? 👇",
+    "hashtags": [
+      "cartaodecredito",
+      "economia",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 68,
+  "alertas": [
+    "abertura longa (11 palavras; o ideal é até 9)"
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-27T10:17:51.152Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 63,
+  "mensagens": [
+    62,
+    63
+  ]
+}
