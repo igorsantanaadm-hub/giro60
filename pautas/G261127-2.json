@@ -1,7 +1,7 @@
 {
   "id": "G261127-2",
   "criada_em": "2026-11-27T10:17:51.152Z",
-  "status": "aprovada",
+  "status": "com_video",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -678,13 +678,48 @@
     {
       "ts": "2026-11-27T11:15:55.420Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-11-27T11:23:22.277Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 63,
   "mensagens": [
     62,
-    63
+    63,
+    68
   ],
   "aprovada_em": "2026-11-27T11:15:55.420Z",
-  "producao_pedida": "2026-11-27T11:15:55.420Z"
+  "producao_pedida": "2026-11-27T11:15:55.420Z",
+  "video": {
+    "produzido_em": "2026-11-27T11:23:22.277Z",
+    "duracao": 57.4,
+    "tamanho_mb": 11.7,
+    "file_id": "BAACAgEAAxkDAANEawloKrvmMIPb-DOAxgFLjkQx7FAAAikIAAK29EhEOIZu-SGoHXc9BA",
+    "telegram_msg": 68,
+    "prompts": [
+      "credit card payment machine",
+      "person holding credit card smartphone",
+      "credit card payment machine",
+      "raw beef meat supermarket",
+      "french flag and european union flag",
+      "raw beef meat supermarket",
+      "scientific laboratory research medical",
+      "hospital data computer screen"
+    ],
+    "minutos_producao": 2.8,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1
+  }
 }
