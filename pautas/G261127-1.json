@@ -1,0 +1,696 @@
+{
+  "id": "G261127-1",
+  "criada_em": "2026-11-27T09:43:09.868Z",
+  "status": "aguardando",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2026-11-27T10:30:00.000Z"
+  },
+  "vence_em": "2026-11-27T18:43:09.868Z",
+  "tema": "Amazonas, Pará e Roraima passam por apagão de energia · Governo Lula anuncia Luiz Trabuco como novo ministro da Fazenda · Experimento espacial com participação brasileira pode detectar Alzheimer precocemente",
+  "noticias": [
+    {
+      "manchete": "Amazonas, Pará e Roraima passam por apagão de energia nesta quinta",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/amazonas-para-e-roraima-passam-por-apagao-de-energia-nesta-quinta",
+      "assunto": "Amazonas, Pará e Roraima passam por apagão de energia",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Amazonas, Pará e Roraima passaram por um apagão de energia na tarde de quinta-feira devido ao desligamento de cerca de 2.323 MW em linhas de transmissão na Região Norte.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Segundo o Operador Nacional do Sistema Elétrico (ONS), as causas da ocorrência estão sendo apuradas e o restabelecimento ocorreu de forma gradual.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O desligamento envolveu as linhas de transmissão de 500 kV Jurupari–Oriximiná, da Linhas de Macapá Transmissora de Energia (LMTE), do grupo Energisa.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "UOL"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Amazonas, Pará e Roraima passaram por um apagão de energia na tarde de quinta-feira (26) devido ao desligamento de linhas de transmissão na Região Norte, segundo o ONS e report報道.",
+        "ressalvas": "As causas exatas da ocorrência ainda estão sendo apuradas pelo ONS.",
+        "lados": "",
+        "data_do_fato": "26/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está devidamente confirmado pelas matérias com fontes oficiais e dados consistentes sobre o apagão na Região Norte.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Amazonas, Pará e Roraima passam por apagão de energia nesta quinta | Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/amazonas-para-e-roraima-passam-por-apagao-de-energia-nesta-quinta",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Fri, 27 Nov 2026 00:00:00 GMT",
+          "trecho": "O Operador Nacional do Sistema Elétrico (ONS) disse que o restabelecimento de energia ocorre de forma gradual. \"Às 19h17, estavam restabelecidos 1.567 MW no estado do Amazonas. E, no mesmo horário, 192 MW em Roraima. No Pará, os 58,5 MW de carga interrompidos estavam restabelecidos às 18h01\", informou o ONS em nota. O ONS disse ainda que as causas da ocorrência estão sendo apuradas. [...] \"O retorno dos equipamentos e a recomposição das cargas está ocorrendo de maneira gradual, de forma segura\", continuou. O operador destacou ainda que as equipes envolvidas seguem dedicadas à retomada do fornecimento no menor tempo possível. No Amazonas, a interrupção no fornecimento de energia afetou a capital, Manaus e os municípios de Iranduba, Manacapuru, Presidente Figueiredo, Parintins, Itacoatiara, Silves e Itapiranga. [...] No Pará, a interrupção deixou cerca de 110 mil clientes em sete município",
+          "completo": "Geral Amazonas, Pará e Roraima passam por apagão de energia nesta quinta Lâmpadas incandescentes devem ser retiradas do mercado brasileiro até 2016 (Marcello Casal Jr/Agência Brasil) Amazonas, Pará e Roraima passaram por um apagão de energia elétrica na tarde desta quinta-feira (26), resultado do desligamento de cerca de 2.323 MW em linhas de transmissão na Região Norte. O Operador Nacional do Sistema Elétrico (ONS) disse que o restabelecimento de energia ocorre de forma gradual. \"Às 19h17, estavam restabelecidos 1.567 MW no estado do Amazonas. E, no mesmo horário, 192 MW em Roraima. No Pará, os 58,5 MW de carga interrompidos estavam restabelecidos às 18h01\", informou o ONS em nota. O ONS disse ainda que as causas da ocorrência estão sendo apuradas. \"O retorno dos equipamentos e a recomposição das cargas está ocorrendo de maneira gradual, de forma segura\", continuou. O operador destacou ainda que as equipes envolvidas seguem dedicadas à retomada do fornecimento no menor tempo possível. No Amazonas, a interrupção no fornecimento de energia afetou a capital, Manaus e os municípios de Iranduba, Manacapuru, Presidente Figueiredo, Parintins, Itacoatiara, Silves e Itapiranga. A Âmbar Energia, concessionária que atende o estado, disse que iniciou os trabalhos de recomposição do fornecimento de energia por volta das 16h40. \"A recomposição ocorre de forma gradual, protegendo os equipamentos de rede e dos clientes, visando a segurança do sistema\", disse em nota. A concessionária, que também atende Roraima, informou ainda que atua para normalizar a situação e que vai atualizar a situação ao longo do processo. No Pará, a interrupção deixou cerca de 110 mil clientes em sete municípios do oeste do estado. Foram afetadas as cidades de Oriximiná, Óbidos, Alenquer, Monte Alegre, Curuá, Prainha e Juruti, no oeste do Pará. A Equatorial Energia, concessionária que atende o estado, informou realizou desligamentos preventivos para preservar a estabilidade do sistema em situações anormais. A empresa disse ainda que o suprimento de energia foi normalizado pouco depois das 18h. Estudo aponta falta de dados recentes sobre 85% de estoques pesqueiros Rio Grande (RS), 13/10/2026 – Operação de separação e seleção de peixes na Torquato Pontes Pescados S.A., indústria pesqueira de Rio Grande. Foto: Fernando Frazão/Agência Brasil Trivia Trens retoma operação das linhas 11- Coral e 12-Safira Linha 8 da Companhia Paulista de Trens Metropolitanos - CPTM, operada pela ViaMobilidade, na estação Domingos de Moraes. Polícia Civil de São Paulo faz operação contra Grupo Fictor 13/10/2026 - Polícia Civil de SP prende três suspeitos durante operação contra esquema de apostas ilegais . As investigações apontam que o esquema pode ter prejudicado cerca de 10 milhões de pessoas. Foto: Governo de SP French President Emmanuel Macron gestures as he speaks to members of the media on the day of the 9th Annual One Planet Sovereign Wealth Funds (OPSWF) Summit, in Lusail, Qatar, October 21, 2026. REUTERS/Benoit Tessier/Pool TPX IMAGES OF THE DAY Lâmpadas incandescentes devem ser retiradas do mercado brasileiro até 2016 (Marcello Casal Jr/Agência Brasil) Logo da Agência Brasil Meio Ambiente Angra dos Reis registra maior volume de chuva no estado nesta quinta Brasília (DF), 26/11/2026 - Luiz Carlos Trabuco. Foto: Edílson Rodrigues/Agência Senado Economia Trabuco aceita convite de Lula para comandar a Fazenda, diz Planalto Notas de dólar 9 de abril de 2025. REUTERS/Willy Kurniawan Economia Bolsa sobe 6% e tem maior alta desde o 1º turno; dólar cai a R$ 5,74 Brasília (DF), 26/11/2026 - Ministério da Saúde e INCA lançam primeiro Atlas de câncer do Brasil. Foto: INCA/Divulgação Ver mais Dê sua opinião sobre a qualidade do conteúdo que você acessou. Escolha sua manifestação em apenas um clique. Denúncia Reclamação Elogio Sugestão Solicitação Simplifique Você será direcionado(a) para o sistema Fala.BR, mas é com a EBC que estará dialogando. O Fala.BR é uma plataforma de comunicação da sociedade com a administração pública, por meio das Ouvidorias. Sua opinião ajuda a EBC a melhorar os serviços e conteúdos ofertados ao cidadão. Por isso, não se esqueça de incluir na sua mensagem o link do conteúdo alvo de sua manifestação. Clique aqui para mais informações sobre a Ouvidoria da EBC.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Apagão atinge Manaus, Roraima e o Pará após falha em transmissão - MegaWhat",
+          "url": "https://megawhat.uol.com.br/transmissao/apagao-atinge-manaus-e-roraima-apos-falha-em-transmissao",
+          "dominio": "megawhat.uol.com.br",
+          "data": "Thu, 26 Nov 2026 20:58:16 GMT",
+          "trecho": "Do total, 1.719 MW correspondem à área de Manaus e 308 MW a Roraima. O desligamento das linhas ocorreu às 16h35, e o processo de recomposição das cargas teve início às 17h04, pelo horário de Brasília. Segundo o operador, as causas da ocorrência estão sendo apuradas. Além disso, informou que o Ministério de Minas e Energia (MME) e a Agência Nacional de Energia Elétrica (Aneel) acompanham o processo de recomposição. [...] Crédito: Viktor-Mogilat-on-Unsplash \\AtualizaçãoO desligamento de duas linhas de transmissão de 500 kV Jurupari–Oriximiná, que pertencem à Linhas de Macapá Transmissora de Energia (LMTE), do grupo Energisa, provocou a interrupção total do fornecimento de energia nas áreas de Manaus, no Amazonas, alcançando também os estados de Roraima e do Pará, na tarde desta quinta-feira, 26 de novembro. [...] Até a divulgação do informe, o ONS informou que o processo de recomposição ai",
+          "completo": "Crédito: Viktor-Mogilat-on-Unsplash \\ Atualização O desligamento de duas linhas de transmissão de 500 kV Jurupari–Oriximiná, que pertencem à Linhas de Macapá Transmissora de Energia (LMTE), do grupo Energisa, provocou a interrupção total do fornecimento de energia nas áreas de Manaus, no Amazonas, alcançando também os estados de Roraima e do Pará, na tarde desta quinta-feira, 26 de novembro. Após a publicação da reportagem, às 18h45, o Operador Nacional do Sistema Elétrico (ONS) divulgou informe preliminar apontando que o estado do Pará também foi afetado (58,5 MW), o que fez com que o montante total do desligamento alcançasse 2.323 MW de cargas verificadas pelo sistema de supervisão e não confirmado pelos agentes envolvidos, Do total, 1.719 MW correspondem à área de Manaus e 308 MW a Roraima. O desligamento das linhas ocorreu às 16h35, e o processo de recomposição das cargas teve início às 17h04, pelo horário de Brasília. Segundo o operador, as causas da ocorrência estão sendo apuradas. Além disso, informou que o Ministério de Minas e Energia (MME) e a Agência Nacional de Energia Elétrica (Aneel) acompanham o processo de recomposição. Até a divulgação do informe, o ONS informou que o processo de recomposição ainda estava em andamento. A retomada da carga no estado do Amazonas teve início às 17h04 e, em Roraima, às 17h34. Em nota, a Energisa informou que “imediatamente após o evento, as instalações foram disponibilizadas para serem energizadas, em um minuto. A empresa está apurando as causas do ocorrido e em contato com o ONS, responsável por coordenar a recomposição. Todas as instalações já se encontram energizadas”. Energisa comprou transmissora em 2022 A Energisa comprou as linhas de transmissão da Gemini Energy, concessionária de linhas de transmissão no Pará e Amapá, por R$ 822,5 milhões, em junho de 2022. A Gemini ficou conhecida por deter 85% da Linhas de Macapá Transmissora de Energia (LMTE), dona da subestação que pegou fogo e causou um apagão no Amapá no fim de 2020. Além do ativo, a companhia tem ainda 83,33% da Linhas de Xingu Transmissora de Energia (LXTE). Juntos, fazem parte do linhão Tucuruí-Manaus-Macapá, e operam sistemas de geração como Tucuruí e Xingu a centros de consumo do Pará e Amapá. Distribuidora de energia Em comunicado, a Âmbar Energia que atende concessionárias de distribuição nos dois estados, havia informado que a falha ocorreu no Sistema Interligado Nacional (SIN), e não em sua rede. Além de Manaus, foram afetados os municípios amazonenses de Iranduba, Manacapuru, Presidente Figueiredo, Parintins, Itacoatiara, Silves e Itapiranga. A distribuidora informou que suas equipes estão mobilizadas para restabelecer o fornecimento de energia aos consumidores assim que o ONS autorizar a retomada. Até o momento dos comunicados, não havia previsão para o restabelecimento integral das cargas. \\ A matéria foi atualizada às 18h55 para inclusão de informações do Informe Preliminar de Interrupção (IPIE) publicado pelo ONS.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Energia é restabelecida na Região Norte após apagão afetar serviços",
+          "url": "https://jurua24horas.com/noticia/energia-e-restabelecida-na-regiao-norte-apos-apagao-afetar-servicos",
+          "dominio": "jurua24horas.com",
+          "data": "Fri, 27 Nov 2026 02:00:00 GMT",
+          "trecho": "O ONS indicou que, por volta das 20h33, todas as linhas de transmissão dos estados do Amazonas, de Roraima e do Pará haviam sido totalmente restabelecidas. No",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Governo Lula anuncia Luiz Trabuco para Ministério da Fazenda",
+      "veiculo": "g1 Política",
+      "link": "https://g1.globo.com/politica/noticia/2026/11/26/governo-lula-anuncia-luiz-trabuco-para-ministerio-da-fazenda.ghtml",
+      "assunto": "Governo Lula anuncia Luiz Trabuco como novo ministro da Fazenda",
+      "editoria": "economia",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O presidente Luiz Inácio Lula da Silva anunciou Luiz Carlos Trabuco Cappi como o próximo ministro da Fazenda.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "InfoMoney",
+              "g1"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Trabuco aceitou o convite durante uma reunião realizada no Palácio da Alvorada, em Brasília.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "InfoMoney",
+              "g1"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Trabuco é o atual presidente do Conselho de Administração do Bradesco e assumirá o cargo a partir de janeiro de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "InfoMoney",
+              "g1"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A escolha de Trabuco gerou divergências internas no PT devido à resistência de parte do partido em ter um representante do setor bancário no comando da economia.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "InfoMoney",
+              "g1"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O governo de Luiz Inácio Lula da Silva anunciou nesta quinta-feira (26) que Luiz Carlos Trabuco, presidente do Conselho de Administração do Bradesco, aceitou o convite para assumir o Ministério da Fazenda a partir de 2027.",
+        "ressalvas": "A posse ocorrerá apenas em janeiro de 2027.",
+        "lados": "Parte do PT resiste à escolha de um representante do setor bancário para a economia, enquanto o mercado financeiro reagiu positivamente à indicação para restaurar a confiança fiscal.",
+        "data_do_fato": "26/11/2026",
+        "veredito": "PASSA",
+        "motivo": "Fato recente, amplamente confirmado por fontes oficiais e grandes veículos de imprensa na data de hoje.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Luiz Trabuco, do Bradesco, é sondado por Lula para assumir o Ministério da Fazenda",
+          "url": "https://oglobo.globo.com/google/amp/economia/noticia/2026/11/25/luiz-trabuco-do-bradesco-e-sondado-por-lula-para-assumir-o-ministerio-da-fazenda.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Thu, 26 Nov 2026 09:00:00 GMT",
+          "trecho": "Luiz Trabuco, do Bradesco, é sondado por Lula para assumir o Ministério da Fazenda. Presidente do Conselho de Administração do banco ainda não deu uma",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Governo Lula anuncia Luiz Carlos Trabuco para Ministério da Fazenda",
+          "url": "https://www.infomoney.com.br/politica/governo-lula-anuncia-luiz-carlos-trabuco-para-ministerio-da-fazenda",
+          "dominio": "infomoney.com.br",
+          "data": "Thu, 26 Nov 2026 23:15:34 GMT",
+          "trecho": "Publicidade O presidente Luiz Inácio Lula da Silva (PT) anunciou nesta quinta-feira (26) Luiz Carlos Trabuco Cappi como seu próximo ministro da Fazenda. O banqueiro, de 75 anos, aceitou o convite durante uma reunião no Palácio da Alvorada, em Brasília. Atual presidente do Conselho de Administração do Bradesco, Trabuco será o responsável pela política econômica no quarto mandato de Lula, a partir de janeiro de 2027. Ele é o primeiro nome definido para a nova equipe ministerial. [...] A indicação ocorre em meio às preocupações com a trajetória da dívida pública e à expectativa por novas medidas de contenção de despesas. Nesta semana, Lula sancionou o chamado Plano Moretti, pacote fiscal que prevê economia de até R$ 56 bilhões em 2027. Continua depois da publicidade Trabuco defende a manutenção do tripé macroeconômico, formado por câmbio flutuante, metas de inflação e responsabilidade fisca",
+          "completo": "Publicidade O presidente Luiz Inácio Lula da Silva (PT) anunciou nesta quinta-feira (26) Luiz Carlos Trabuco Cappi como seu próximo ministro da Fazenda. O banqueiro, de 75 anos, aceitou o convite durante uma reunião no Palácio da Alvorada, em Brasília. Atual presidente do Conselho de Administração do Bradesco, Trabuco será o responsável pela política econômica no quarto mandato de Lula, a partir de janeiro de 2027. Ele é o primeiro nome definido para a nova equipe ministerial. O executivo viajou de São Paulo a Brasília na tarde desta quinta-feira, acompanhado da esposa, Lucília Diniz. Após o encontro, Lula chamou os ministros Dario Durigan, da Fazenda, e Bruno Moretti, do Planejamento, para tratar dos primeiros passos da transição, segundo a Folha de S. Paulo. InfoMoney Premium Todo dia você tem acesso antecipado a conteúdos do InfoMoney O que Trabuco pensa sobre a economia e por que suas ideias interessam a Lula? Presidente do conselho do Bradesco já cobrou equilíbrio nas contas públicas, revisão de gastos sociais e redução do custo de capital no Brasil A escolha encerra uma negociação iniciada na segunda-feira (23), quando Lula recebeu Trabuco em uma reunião fora da agenda oficial. Na ocasião, o banqueiro pediu alguns dias para conversar com familiares e representantes do setor financeiro. Mercado reage à escolha Na quarta-feira (25) o Ibovespa avançou 1,58% e o dólar caiu 1,53%, para R$ 5,81 , com as especulações sobre Trabuco na Fazenda ganhando força. Na quinta-feira (26), com o noticiário ainda mais forte sobre o tema, a Bolsa ampliou os ganhos e fechou em alta de mais de 6%, superando os 176 mil pontos, enquanto a moeda americana voltou a recuar mais de 1%%, abaixo de R$ 5,80. A indicação ocorre em meio às preocupações com a trajetória da dívida pública e à expectativa por novas medidas de contenção de despesas. Nesta semana, Lula sancionou o chamado Plano Moretti, pacote fiscal que prevê economia de até R$ 56 bilhões em 2027. Continua depois da publicidade Trabuco defende a manutenção do tripé macroeconômico, formado por câmbio flutuante, metas de inflação e responsabilidade fiscal. Desde 2023, o banqueiro integra o Conselhão, órgão consultivo do governo federal que reúne representantes do setor empresarial e da sociedade civil. A decisão também provoca divergências dentro do PT. Parte do partido resiste à escolha de um representante do setor bancário para comandar a economia. Continua depois da publicidade",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Lula anuncia Trabuco para Ministério da Fazenda no novo governo | G1",
+          "url": "https://g1.globo.com/politica/noticia/2026/11/26/governo-lula-anuncia-luiz-trabuco-para-ministerio-da-fazenda.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Thu, 26 Nov 2026 23:05:51 GMT",
+          "trecho": "\"Luiz Carlos Trabuco aceitou o convite feito pelo presidente Luiz Inácio Lula da Silva para comandar o Ministério da Fazenda a partir de 2027. A confirmação aconteceu em reunião realizada, no final da tarde desta quarta-feira (26), no Palácio da Alvorada\", diz nota divulgada pelo Planalto. Trabuco é o primeiro nome confirmado do novo governo do petista. Presidente do Conselho de Administração do banco,Trabuco é um dos nomes do mercado financeiro com quem Lula tem maior proximidade. [...] Trabuco aceita convite de Lula para assumir Ministério da Fazenda Trabuco aceita convite de Lula para assumir Ministério da Fazenda Adicione o g1 como Fonte Preferida no Google Adicionar O governo do presidente Luiz Inácio Lula da Silva (PT) anunciou nesta quinta-feira (26) que Luiz Carlos Trabuco, presidente do Conselho de Administração do Bradesco, irá assumir o Ministério da Fazenda no próximo ano. [.",
+          "completo": "Trabuco aceita convite de Lula para assumir Ministério da Fazenda Trabuco aceita convite de Lula para assumir Ministério da Fazenda Adicione o g1 como Fonte Preferida no Google Adicionar O governo do presidente Luiz Inácio Lula da Silva (PT) anunciou nesta quinta-feira (26) que Luiz Carlos Trabuco, presidente do Conselho de Administração do Bradesco, irá assumir o Ministério da Fazenda no próximo ano. \"Luiz Carlos Trabuco aceitou o convite feito pelo presidente Luiz Inácio Lula da Silva para comandar o Ministério da Fazenda a partir de 2027. A confirmação aconteceu em reunião realizada, no final da tarde desta quarta-feira (26), no Palácio da Alvorada\", diz nota divulgada pelo Planalto. Trabuco é o primeiro nome confirmado do novo governo do petista. Presidente do Conselho de Administração do banco, Trabuco é um dos nomes do mercado financeiro com quem Lula tem maior proximidade. Desde a quarta-feira (25), empresários amigos de Lula estavam conversando com Trabuco para tentar convencer Trabuco a assumir o ministério. O executivo, de 75 anos, é próximo do presidente e tem bom trânsito entre integrantes do governo, empresários e representantes do mercado financeiro. Na montagem do novo governo, o nome de Trabuco ganhou força nos bastidores após se encontrar, fora da agenda, com o presidente Lula na última segunda-feira (23). O presidente tem reclamado da reação do mercado diante da demora em escolher os nomes da nova equipe econômica e da reação dos investidores ao ajuste proposto no Plano Moretti. Desde 2023, o executivo é membro do Conselho de Desenvolvimento Econômico e Social Sustentável, o Conselhão, um fórum de caráter consultivo do governo que reúne empresários, executivos, acadêmicos e representantes da sociedade civil. Lula costuma recorrer a esse grupo para discutir a conjuntura político-econômica e manter aberto o diálogo com os setores nele representados. Luiz Carlos Trabuco — Foto: Reprodução/ World Economic Forum/Benedikt von Loebell Trabuco construiu a carreira no Bradesco e já foi cotado para a Fazenda em outro governo petista. Em 2014, a então presidente Dilma Rousseff sondou o executivo para assumir o ministério, mas ele recusou o convite. Posteriormente, apoiou a indicação de Joaquim Levy, que havia trabalhado sob seu comando na Bradesco Asset Management. A aproximação com o atual governo também passou pelas discussões sobre juros e política econômica. Na primeira reunião do Conselhão, em 2023, Trabuco criticou o nível da taxa básica de juros, então em 13,65% ao ano, classificando o custo de capital como \"proibitivo\" e pediu \"paciência\" aos críticos da política fiscal do governo. Neste ano, Trabuco esteve entre os empresários e banqueiros que se reuniram com Lula, em Brasília, em um jantar organizado pelo atual ministro da Fazenda, Dario Durigan. À época, o governo buscava sinalizar responsabilidade fiscal e melhorar o diálogo com o setor empresarial. Nome agrada ao mercado Antes de ser confirmada, a possibilidade de Trabuco assumir a Fazenda foi recebida positivamente por integrantes do mercado financeiro. De acordo com o blog da Ana Flor, a sondagem ao empresário demonstra que Lula pensa em montar um governo mais parecido com seu Lula 1, quando surpreendeu o meio político ao convidar o ex-banqueiro Henrique Meirelles. Segundo o blog do jornalista Valdo Cruz, investidores avaliam que o executivo poderia dar credibilidade à condução da política econômica e reforçar o compromisso do governo com a responsabilidade fiscal. A eventual entrada do executivo no governo, porém, ainda envolve discussões sobre o grau de autonomia que ele teria à frente da Fazenda e sobre qual seria a agenda econômica do novo mandato. Segundo o blog da jornalista Andréia Sadi, um dos desafios seria blindar o eventual ministro de disputas internas no PT. Quem é Trabuco Luiz Carlos Trabuco Cappi tem 75 anos e construiu uma trajetória de mais de quatro décadas no Bradesco. De acordo com um perfil oficial do executivo na página da instituição, o executivo ingressou no banco aos 17 anos como escriturário e percorreu todos os degraus da carreira. Ocupou postos estratégicos no banco, como diretor de Marketing, diretor-presidente da Bradesco Vida e Previdência e presidente da Bradesco Seguros. Em 2009, foi nomeado presidente executivo (CEO) do Bradesco. À época, uma reportagem do Jornal do Brasil citou a formação do executivo em filosofia e o perfil inusitado de \"um filósofo na presidência de um banco\". À época, gestores ouvidos pela publicação diziam que Trabuco \"entende de pessoas, produtos e números\". Em 2018, o executivo assumiu a presidência do Conselho de Administração da instituição, cargo em que permanece até hoje. Cabe ao Conselho de Administração definir a estratégia da empresa, revisar planos e políticas de negócios, proteger os interesses dos acionistas e a supervisionar a Diretoria Executiva, assegurando a conduta ética em todas as atividades. A gestão de Trabuco à frente do banco ficou marcada por grandes operaç",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Lula deve anunciar Luiz Carlos Trabuco como ministro da Fazenda, dizem fontes",
+          "url": "https://www.bloomberglinea.com.br/brasil/lula-deve-anunciar-luiz-carlos-trabuco-como-ministro-da-fazenda-dizem-fontes",
+          "dominio": "bloomberglinea.com.br",
+          "data": "Thu, 26 Nov 2026 21:31:06 GMT",
+          "trecho": "Aliado de longa data de Lula, Trabuco tem vínculos estreitos com o empresariado brasileiro, e a escolha indica que o presidente está disposto a dar papel de destaque a um nome bem recebido pelo mercado na montagem da equipe econômica para o quarto mandato. Veja mais em Bloomberg.com Leia também Lula sonda Luiz Carlos Trabuco, do Bradesco, para integrar o governo, segundo fontes Risco fiscal cresce, mas transição para Lula 4 é janela para evitar crise, dizem analistas © 2026 Bloomberg L.P. [...] Bloomberg — O presidente Luiz Inácio Lula da Silva deve anunciar Luiz Carlos Trabuco Cappi, presidente do conselho de administração do Bradesco, como ministro da Fazenda, segundo pessoas a par do assunto que falaram com a Bloomberg News. A escolha de um dos banqueiros mais conhecidos do Brasil busca restaurar a confiança dos investidores nas contas públicas do país.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Trabuco, ministro da Fazenda: o \"evento cisne negro\" que dá uma injeção de ânimo na economia - NeoFeed",
+          "url": "https://neofeed.com.br/economia/trabuco-ministro-da-fazenda-o-evento-cisne-negro-que-da-uma-injecao-de-animo-na-economia",
+          "dominio": "neofeed.com.br",
+          "data": "Fri, 27 Nov 2026 00:48:07 GMT",
+          "trecho": "Desde que o presidente Lula foi reeleito para o seu quarto mandato, uma avalanche de pessimismo tomou conta de boa parte do mercado e do empresariado brasileiro. A preocupação com as contas públicas, o nível elevado dos juros e o futuro da economia brasileira faziam o dólar ir para as alturas e a bolsa de valores ir para o chão. Mas muito disso se dissipou na quinta-feira, 26 de novembro, após a confirmação de Luiz Carlos Trabuco para o Ministério da Fazenda. [...] Antes de aceitar o convite de Lula para o ministério, na noite de segunda, 23, em São Paulo, Trabuco assumiu a presidência do Conselho Superior do Movimento Brasil Competitivo (MBC), sucedendo a Jorge Gerdau. Antes da cerimônia, entre empresários que discutiam a composição do novo governo, ouviu a pergunta sobre se faria parte do ministério de Lula. Sorriu e devolveu, em tom de brincadeira: “Em qual pasta?”, como relatou o Neo",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Experimento realizado no espaço pode ajudar a detectar sinais precoces do Alzheimer; pesquisa tem participação da Nasa e de pesquisadores brasileiros",
+      "veiculo": "CNN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNURieG9seDVfMURON1BGQUVQZDB5blhLTGlzTHBBbEtmb2JsNlc1WENZcjBldnRacm1aT0JnMXhLNUU2UGxQSHZBZ0NqNUxsSU1MQ1ZRVW85RzktUG96MU5fTmpqeWo2bW5GTENaTE1qT2NBRFJfaERGMXp4aEZlY3ByUWdBaFY0RktpY1QwMWNYYm5LMGpuUURYcGtWTEVkS2FnQWNzdTBvcTVxcTVUUkhRSDFpaXBLZGt5blFRbExaOFpVam1RVTk4enc3Vlp4cE9GYXlFOHpQcDVjRzRiZ2szQ3I2a3VtOEZyT0NoaUFRMGlaejVjMUl4bDdTZVoyblBZMkhUS3lFUlpBbkVkamhZNzI?oc=5",
+      "assunto": "Experimento espacial com participação brasileira pode detectar Alzheimer precocemente",
+      "editoria": "saúde e ciência",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Um experimento realizado no espaço utilizando minicérebros pode ajudar a detectar sinais precoces do Alzheimer, com participação de pesquisadores brasileiros e da Nasa.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "veranews.com.br",
+              "fis.org.br",
+              "correio24horas.com.br",
+              "Terra"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O estudo foi publicado na revista Science Advances.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "veranews.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Os organoides cerebrais passaram 40 dias na Estação Espacial Internacional e uma nova missão está prevista para 2027.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "fis.org.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Um experimento realizado no espaço, com participação da Nasa e de pesquisadores brasileiros, pode ajudar a detectar sinais precoces do Alzheimer segundo estudos publicados.",
+        "ressalvas": "Os resultados ainda são preliminares.",
+        "lados": "",
+        "data_do_fato": "26/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas matérias recentes e consistentes.",
+        "ajustes": [
+          "rebaixei \"O estudo foi publicado na revista Science Advances…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Experimento realizado no espaço pode ajudar a detectar sinais precoces do Alzheimer; pesquisa tem participação da Nasa e de pesquisadores brasileiros",
+          "url": "https://www.cnnbrasil.com.br/ciencia/experimento-realizado-no-espaco-pode-ajudar-a-detectar-sinais-precoces-do-alzheimer-pesquisa-tem-participacao-da-nasa-e-de-pesquisadores-brasileiros",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Thu, 26 Nov 2026 22:00:00 GMT",
+          "trecho": "Para investigar mecanismos neurodegenerativos precoces, um estudo publicado na revista Science Advances utilizou o ambiente espacial como uma plataforma",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Experimento realizado no espaço pode ajudar a detectar sinais precoces do Alzheimer; pesquisa tem participação da Nasa e de pesquisadores brasileiros",
+          "url": "https://veranews.com.br/experimento-realizado-no-espaco-pode-ajudar-a-detectar-sinais-precoces-do-alzheimer-pesquisa-tem-participacao-da-nasa-e-de-pesquisadores-brasileiros",
+          "dominio": "veranews.com.br",
+          "data": "Thu, 26 Nov 2026 23:00:00 GMT",
+          "trecho": "Para investigar mecanismos neurodegenerativos precoces, um estudo publicado na revista Science Advances utilizou o ambiente espacial como uma plataforma",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Minicérebros enviados ao espaço revelam novas pistas sobre o Alzheimer em estudo de brasileiro - Iniciativa fis",
+          "url": "https://fis.org.br/news/minicerebros-enviados-ao-espaco-revelam-novas-pistas-sobre-o-alzheimer-em-estudo-de-brasileiro",
+          "dominio": "fis.org.br",
+          "data": "Thu, 26 Nov 2026 12:00:00 GMT",
+          "trecho": "Organoides cerebrais passaram 40 dias na Estação Espacial Internacional. Nova missão, prevista para 2027, deve testar moléculas da Amazônia contra a doença.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Cientista brasileiro leva modelos de cérebro ao espaço e encontra pistas sobre o Alzheimer",
+          "url": "https://www.correio24horas.com.br/saude/cientista-brasileiro-leva-modelos-de-cerebro-ao-espaco-e-encontra-pistas-sobre-o-alzheimer-1126",
+          "dominio": "correio24horas.com.br",
+          "data": "Thu, 26 Nov 2026 16:00:00 GMT",
+          "trecho": "Os resultados ainda são preliminares e não significam que o espaço provoque ou agrave o Alzheimer em pessoas. O experimento foi realizado com organoides, e os",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Brasileiro leva minicérebros ao espaço para investigar Alzheimer; veja o que descobriram",
+          "url": "https://www.terra.com.br/byte/ciencia/brasileiro-leva-minicerebros-ao-espaco-para-investigar-alzheimer-veja-o-que-descobriram,1b38f390ee30846e1f7b1d379c91ad177pl0buia.html",
+          "dominio": "terra.com.br",
+          "data": "Wed, 25 Nov 2026 09:00:00 GMT",
+          "trecho": "Um cientista brasileiro liderou um experimento que levou minicérebros humanos à Estação Especial Internacional (ISS) para investigar alterações celulares",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Chances de queda de Inter e Grêmio: veja o risco de 41 a 45 pontos",
+      "veiculo": "GZH",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbFBGc0VzYlB4dHJlSVhIWHU1ZkU2Z29laWg2Ti02bDhaX2xjdFZGRTlIMnB5cGhNb3g2SUVfWkVUSmFlMEJIbzFSSzZMTXhTZXl2WlFnajJ2VmRrWlJLRmkzMjM4SktjakZ0R1VfVFZ5Vkk1MElybUdydDJOMkNHdjc0dk5tWHdoOHN1UlQyTzdGVi04ei1mQnZFMnlqYzU4RW93NmxtQm10OEhCMV9XMkZ5T2VwSk04MElYTHloR1hvem9kdHdRSGRORHY2M252bHZUdmVZbFdrX2VZS3ZwVGw5aUg0cXFqVHB0VVNXZ2RMYzQ?oc=5",
+      "assunto": "Chances matemáticas de rebaixamento de Inter e Grêmio no Brasileirão",
+      "editoria": "esportes",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Grêmio chegou aos 41 pontos e o Internacional estacionou nos 38 pontos na reta final do Campeonato Brasileiro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "ge"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Segundo projeções da UFMG, o Internacional apresenta alto risco de rebaixamento e o Grêmio reduziu sua probabilidade de queda após vencer o Santos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "ge"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "As chances matemáticas e os riscos de rebaixamento de Internacional e Grêmio no Campeonato Brasileiro foram atualizados após os jogos da reta final da competição.",
+        "ressalvas": "Os riscos e posições variam conforme as rodadas e o cálculo estatístico de cada departamento de matemática.",
+        "lados": "",
+        "data_do_fato": "24/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre a situação matemática e pontuação de Grêmio e Inter na luta contra o rebaixamento está confirmado pelas fontes.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Chances de rebaixamento atualizadas; veja situação de Inter, Corinthians e Grêmio",
+          "url": "https://www.lance.com.br/futebol-nacional/chances-de-rebaixamento-atualizadas-veja-situacao-de-inter-corinthians-e-gremio.html",
+          "dominio": "lance.com.br",
+          "data": "Tue, 24 Nov 2026 08:00:00 GMT",
+          "trecho": "Logo atrás do Colorado surgem o Mirassol, com 40,9%, e o Corinthians, que voltou ao Z4 e agora apresenta 31,6% de chances de terminar o campeonato entre os quatro últimos colocados. O Grêmio, que tinha 70,6% na rodada anterior, viu seu risco despencar para 29,7% após o triunfo na capital paulista. Botafogo (4%) e Vitória (0,026%) completam a lista de equipes com risco matemático. Próximos jogos do Internacional [...] Com 38 pontos e 93,7% de risco de rebaixamento, o Internacional terá apenas dois compromissos para tentar escapar da Série B. A equipe enfrenta o Red Bull Bragantino, no próximo domingo (29), às 18h30 (de Brasília), no Beira-Rio, pela 37ª rodada, antes de encerrar sua participação no Brasileirão contra o Cruzeiro, em 2 de dezembro, às 21h30 (de Brasília), no Mineirão. Próximos jogos do Grêmio no Brasileirão [...] O Vitória, por sua vez, deu um passo decisivo para assegurar a",
+          "completo": "Chances de rebaixamento atualizadas; veja situação de Inter, Corinthians e Grêmio UFMG atualizou as chances matemáticas mesmo com a rodada em andamento Favorite o Lance! no Google Jauan Jesus, goleiro, em uniforme amarelo com luvas, cobre o rosto com as mãos durante a partida. A luta contra o rebaixamento no Campeonato Brasileiro ganhou novos capítulos após os jogos desta segunda-feira (23), pela 36ª rodada. Com os resultados da noite, o Grêmio deixou a zona de queda, o Internacional viu sua situação se agravar na parte de baixo da tabela, enquanto o Corinthians voltou ao Z4 antes mesmo de entrar em campo na rodada. O Departamento de Matemática da Universidade Federal de Minas Gerais (UFMG) atualizou as probabilidades de descenso, e os números mudaram o cenário da reta final. ➡️Siga o Lance! no WhatsApp e acompanhe em tempo real as principais notícias do esporte A vitória do Grêmio por 2 a 0 sobre o Santos, no Morumbis, e a goleada sofrida pelo Internacional por 5 a 2 diante do Vitória, em pleno Beira-Rio, mexeram diretamente na classificação. O Tricolor Gaúcho chegou aos 41 pontos e subiu para a 15ª colocação, empurrando o Corinthians, que soma 40 pontos e ainda enfrenta o Atlético-MG nesta quarta-feira (25), para o 17º lugar. O Vitória, por sua vez, deu um passo decisivo para assegurar a permanência na Série A ao alcançar os 44 pontos e subir para a 13ª posição. Já o Internacional estacionou nos 38 pontos, caiu para o 18º posto e precisa de uma combinação de resultados nas duas rodadas finais para evitar a queda à Série B. Chances de rebaixamento no Brasileirão: Chapecoense e Remo 100%; Internacional 93,7%; Mirassol 40,9%; Corinthians 31,6%. UFMG atualiza chances de rebaixamento no Brasileirão De acordo com o levantamento atualizado da UFMG, Chapecoense e Remo já estão matematicamente rebaixados, com 100% de probabilidade de queda. Na sequência, o Internacional aparece como o clube mais ameaçado entre os que ainda lutam pela permanência, com 93,7% de risco de descenso. Logo atrás do Colorado surgem o Mirassol, com 40,9%, e o Corinthians, que voltou ao Z4 e agora apresenta 31,6% de chances de terminar o campeonato entre os quatro últimos colocados. O Grêmio, que tinha 70,6% na rodada anterior, viu seu risco despencar para 29,7% após o triunfo na capital paulista. Botafogo (4%) e Vitória (0,026%) completam a lista de equipes com risco matemático. Próximos jogos do Internacional Com 38 pontos e 93,7% de risco de rebaixamento, o Internacional terá apenas dois compromissos para tentar escapar da Série B. A equipe enfrenta o Red Bull Bragantino, no próximo domingo (29), às 18h30 (de Brasília), no Beira-Rio, pela 37ª rodada, antes de encerrar sua participação no Brasileirão contra o Cruzeiro, em 2 de dezembro, às 21h30 (de Brasília), no Mineirão. Próximos jogos do Grêmio no Brasileirão Após respirar na tabela e reduzir suas chances de queda para 29,7%, o Grêmio terá dois confrontos diretos nas rodadas finais do Campeonato Brasileiro. O Tricolor Gaúcho encara o Corinthians, fora de casa, no domingo (29), às 18h30 (de Brasília), na Neo Química Arena, pela penúltima rodada da competição. ➡️Atuação de Weverton em Santos x Grêmio repercute: 'Urgentemente' O último compromisso será diante do Mirassol, em 2 de dezembro, às 21h30 (de Brasília), na Arena do Grêmio. O duelo na capital gaúcha pode ser determinante para selar a permanência da equipe na elite do futebol brasileiro. Corinthians volta ao Z4, mas ainda joga na rodada De volta à zona de rebaixamento após a vitória gremista, o Corinthians ainda terá três partidas pela frente na reta final do Brasileirão. Com 40 pontos e 31,6% de risco segundo a UFMG, o Timão depende apenas de um empate no encerramento da 36ª rodada para deixar novamente a degola. O primeiro compromisso será contra o Atlético-MG, nesta quarta-feira (25), às 20h (de Brasília), na Arena MRV. Em seguida, a equipe recebe o Grêmio, no domingo (29), às 18h30 (de Brasília), na Neo Química Arena, pela 37ª rodada. O Corinthians fecha sua campanha no Brasileirão diante do já rebaixado Remo, em 2 de dezembro, às 21h30 (de Brasília), no Mangueirão, pela 38ª rodada. Mais LANCE! Corinthians encerra preparação para enfrentar o Atlético-MG; veja provável escalação Rodrigo Garro está recuperado de lesão, mas é dúvida entre os titulares Seedorf treinando em estádio, camiseta preta com emblema e boné Nike. Richard Wendel, do Fluminense, é destaque do Brasil na Copa do Mundo Sub-17 Lateral já havia sido decisivo na estreia da competição, contra a Irlanda Richard Wendel, do Fluminense, comemorando gol do Brasil na Copa do Mundo Sub-17 Weverton, goleiro do Grêmio, nega negociação com o Santos e desabafa sobre futuro Arqueiro também comentou sobre a relação com Neymar e outros atletas do Peixe, mas declarou que pensa em cumprir contrato com o Tricolor Gaúcho até o fim Weverton durante a partida contra o Santos, nesta segunda-feira (23) Diretor do Serrano aposta em formação de atletas e celebra acesso à Série A2 do Cario",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Veja os cenários para Grêmio e Inter na 36ª rodada do Brasileirão | Ge",
+          "url": "https://ge.globo.com/rs/futebol/brasileirao-serie-a/noticia/2026/11/21/veja-do-melhor-ao-pior-cenario-para-gremio-e-inter-na-36a-rodada-do-brasileirao.ghtml",
+          "dominio": "ge.globo.com",
+          "data": "Sat, 21 Nov 2026 09:00:00 GMT",
+          "trecho": "A 35ª rodada complicou ainda mais a situação dos dois clubes. De acordo com o Gato Mestre, após empatar com o Bahia, o Grêmio tem 24,70% de chances de permanecer na Série A. Já o Inter, derrotado pelo Vasco por 2 a 1 em São Januário, aparece com 44,43%. Chances de permanência para a dupla gaúcha: - Ambos caem: 41,85% - Só Inter fica: 33,46%; - Só Grêmio fica: 13,72% - Ambos ficam: 10,97% [...] Como a pontuação é a mesma, com diferença apenas no saldo de gols (Inter -5 e Grêmio -9), a exigência também é igual para os dois. Ambos somam 38 pontos, dois a menos que o Corinthians, primeiro time fora da zona de rebaixamento. Por isso, um empate não basta para deixar o Z-4. Para ter chances de sair da zona, Grêmio e Inter precisam vencer e ainda torcer por resultados favoráveis nos jogos de Mirassol e Corinthians. No cenário de derrotas de ambos, os dois gaúchos podem deixar a zona. [...] Isso ",
+          "completo": "Os astros precisam se alinhar perfeitamente para que a antepenúltima rodada do Brasileirão não represente mais um capítulo dramático para a dupla Gre-Nal. Embora as probabilidades já não estejam ao lado dos rivais gaúchos, a matemática ainda permite sonhar com a permanência na Série A. O ge explica os cenários da 36ª rodada e o que Grêmio e Internacional precisam fazer para deixar a zona de rebaixamento. A 35ª rodada complicou ainda mais a situação dos dois clubes. De acordo com o Gato Mestre, após empatar com o Bahia, o Grêmio tem 24,70% de chances de permanecer na Série A. Já o Inter, derrotado pelo Vasco por 2 a 1 em São Januário, aparece com 44,43% . Chances de permanência para a dupla gaúcha: - Ambos caem: 41,85% - Só Inter fica: 33,46%; - Só Grêmio fica: 13,72% - Ambos ficam: 10,97% Eduardo Baptista, técnico do Inter, e Renato Portaluppi, técnico do Grêmio — Foto: Montagem sobre fotos de Roberto Vinicius/AGIF e Maxi Franzoi/AGIF Melhor cenário A projeção considera vitórias de Grêmio e Inter na 36ª rodada, cenário em que ambos chegariam aos 41 pontos. As contas envolvem quatro partidas: Fluminense x Mirassol (domingo, 18h30), Inter x Vitória (segunda, 19h30), Santos x Grêmio (segunda, 21h), e Atlético-MG x Corinthians (quarta, 20h). Como a pontuação é a mesma, com diferença apenas no saldo de gols (Inter -5 e Grêmio -9), a exigência também é igual para os dois. Ambos somam 38 pontos, dois a menos que o Corinthians, primeiro time fora da zona de rebaixamento. Por isso, um empate não basta para deixar o Z-4 . Para ter chances de sair da zona, Grêmio e Inter precisam vencer e ainda torcer por resultados favoráveis nos jogos de Mirassol e Corinthians. No cenário de derrotas de ambos, os dois gaúchos podem deixar a zona. O Vitória, rival colorado na rodada, está em 14º lugar com os mesmos 41 pontos do Mirassol, mas tem 11 triunfos, contra nove de Grêmio e Inter . Por isso, não poderia ser ultrapassado por nenhum deles nesta rodada. Classificação no momento: - 14º Vitória - 41 pontos (11 vitórias) - 15º Mirassol - 41 pontos (10 vitórias, saldo -9) - 16º Corinthians - 40 pontos (10 vitórias, saldo -2) - 17º Inter - 38 pontos (9 vitórias, saldo -5) - 18º Grêmio - 38 pontos (9 vitórias, saldo -9) Pior cenário Por outro lado, a rodada pode deixar Grêmio e Internacional virtualmente rebaixados . Em um cenário onde os dois perdem seus jogos e os três adversários diretos principais vencem. Assim, os mais próximos na tabela seriam Coritiba e Botafogo, ambos com 42 e que enfrentam Bahia (sábado, 17h30) e São Paulo (segunda, 20h), respectivamente. Desta forma, os rivais gaúchos ficariam a cinco pontos de diferença do Corinthians, e seis de Vitória e Mirassol, integrantes do atual pelotão na briga contra a degola. Além da chance de ficarem a sete de Coritiba e Botafogo, no caso de todos os resultados darem errado na ótica Gre-Nal. Isso tudo com apenas mais seis pontos por disputar. O Grêmio ainda poderia se segurar nos confrontos diretos que terá com Corinthians e Mirassol, mas ainda assim viveria situação quase irreversível, de disputa pelos critérios de desempate. - A matemática do Grêmio Se Grêmio e Inter vencerem, os gremistas ainda precisam torcer para que Mirassol e Corinthians não pontuem. Nesse cenário, os dois times paulistas entrariam no Z-4, enquanto os gaúchos deixariam juntos a zona de rebaixamento. O cenário fica mais favorável para o Grêmio se o Inter tropeçar, mais ainda dependente de terceiros. Em caso de empate ou derrota colorada, os gremistas torcem por derrota de Mirassol ou Corinthians. Se o Timão empatar, o Tricolor precisaria tirar uma diferença de sete gols no saldo, algo improvável em um único jogo. - A matemática do Inter O caminho do Inter é semelhante, mas com uma pequena vantagem por ter saldo de gols melhor. Se o Grêmio perder, os colorados podem deixar o Z-4 mesmo que Corinthians ou Mirassol vençam. Nesse caso, basta que um desses concorrentes seja derrotado. Se o Corinthians empatar, o Inter precisaria tirar uma diferença hoje de três gols no saldo para superar o Timão. Cenários para a dupla Gre-Nal deixar o Z-4 --- --- --- Cenário Grêmio Inter Ambos vencem Vence + derrotas de Mirassol e Corinthians Vence + derrota de Mirassol ou Corinthians Inter tropeça Vence + Mirassol ou Corinthians perdem – Grêmio perde – Vence + derrota de Mirassol ou Corinthians",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Chances de queda de Inter e Grêmio: veja o risco de 41 a 45 pontos",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbFBGc0VzYlB4dHJlSVhIWHU1ZkU2Z29laWg2Ti02bDhaX2xjdFZGRTlIMnB5cGhNb3g2SUVfWkVUSmFlMEJIbzFSSzZMTXhTZXl2WlFnajJ2VmRrWlJLRmkzMjM4SktjakZ0R1VfVFZ5Vkk1MElybUdydDJOMkNHdjc0dk5tWHdoOHN1UlQyTzdGVi04ei1mQnZFMnlqYzU4RW93NmxtQm10OEhCMV9XMkZ5T2VwSk04MElYTHloR1hvem9kdHdRSGRORHY2M252bHZUdmVZbFdrX2VZS3ZwVGw5aUg0cXFqVHB0VVNXZ2RMYzQ?oc=5",
+          "dominio": "gauchazh.clicrbs.com.br",
+          "data": "2026-11-26",
+          "trecho": "Chances de queda de Inter e Grêmio: veja o risco de 41 a 45 pontos",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Brasileirão: do que Internacional, Grêmio, Corinthians, Botafogo e Mirassol precisam para escapar do rebaixamento?",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWThvZG9fWVRMTUhHMzlTcXlOZTdQQjBUbVhHX3ZVUVVNNlF6UW4wNGpXYV9HU1FhY2NPVzR3TEFMUm5aR0tzMi04bS1yVUhNUWxid0F5bUVtSkh6b3ZOLTBRS1A4MXZMTUoxMEhyay1BTUdWM0Vkd1NwWEdoU1ppaWdPdUs2UjhtalFxeHlfbHVFZWE2dm8wZFB6TmNJV2tHUV9tN1F0TmJMZjdoeXM5RDJ6c0IwOWRuR0toREhocV9paEJBeDhGV1NEanVVa3Q5MGE0Sy0zRWhpVWFL?oc=5",
+          "dominio": "veja.abril.com.br",
+          "data": "2026-11-26",
+          "trecho": "Brasileirão: do que Internacional, Grêmio, Corinthians, Botafogo e Mirassol precisam para escapar do rebaixamento?",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Risco de rebaixamento no Brasileirão: veja os números",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPanNtR1FXRkNocnNUTkVBelc0U3B4NDNIYWl3eWZFdVRNRTRpTTJhVXM3ZTJfOF8tR1hPNXhDVWpKRWVNbFE1R2VxSVA5Y2pEZUZxdFBpUWFiSm5yTWN5S0xXdHNCZnhnRWhyN0FJX3d5OVpNZEZFcGVLZnJtaXZmQjYxXzZidEZKUmtMcWt0LVk4OUtxeGlscEZ2Umh5LXhkMWc?oc=5",
+          "dominio": "365scores.com",
+          "data": "2026-11-26",
+          "trecho": "Risco de rebaixamento no Brasileirão: veja os números",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "De 41×45: confira o risco de rebaixamento de Grêmio e Inter por pontuação no campeonato",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT1ZkcDhXSVJwOVlxOE82NlRnOW9nSWxReDJKU09yaGczQUh0di03NUJsSkxLVHBDWHlLX29fcUcwZlZIdngwSy1MZkVMMEhsSnB3b01jMmxiaEdodnpIZF93NWJfeFdiUWFidmtSRkxOazcyRTVHTXVzU1FrZlM3R2xLUVJXQUU?oc=5",
+          "dominio": "zonamista.com.br",
+          "data": "2026-11-26",
+          "trecho": "De 41×45: confira o risco de rebaixamento de Grêmio e Inter por pontuação no campeonato",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    },
+    {
+      "manchete": "Inca lança atlas sobre características do câncer em brasileiros",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/inca-lanca-atlas-sobre-caracteristicas-do-cancer-em-brasileiros",
+      "assunto": "Inca lança atlas inédito sobre características do câncer em brasileiros",
+      "editoria": "saúde e ciência",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Instituto Nacional de Câncer (Inca) e o Ministério da Saúde lançaram, nesta quinta-feira (26), no Rio de Janeiro, o primeiro atlas tumoral da América Latina com dados moleculares de pacientes brasileiros.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5,
+              6
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "tribunadosertao.com.br",
+              "Agência Brasil",
+              "correiodopovopenedo.com.br",
+              "metronews.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Batizado de Atlas Tumoral da População Brasileira (ATPBr), o projeto recebeu investimento inicial do Ministério da Saúde de R$ 8,7 milhões, por meio do programa Genomas Brasil.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A iniciativa envolve 54 instituições parceiras, cerca de 5 mil pacientes, dez tipos de câncer e 40 terabytes de informações genéticas e moleculares, com um conjunto inicial de 2.692 pacientes.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Nesta quinta-feira (26), apenas os dados sobre câncer de esôfago estão disponíveis na plataforma, enquanto os demais serão incorporados gradativamente.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Instituto Nacional de Câncer (Inca) e o Ministério da Saúde lançaram, nesta quinta-feira (26), o primeiro atlas tumoral da América Latina com dados moleculares de pacientes brasileiros, com o objetivo de orientar diagnósticos e tratamentos no SUS.",
+        "ressalvas": "Neste primeiro momento de lançamento, apenas os dados sobre câncer de esôfago estão disponíveis na plataforma.",
+        "lados": "",
+        "data_do_fato": "26/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente, relevante e está devidamente confirmado pelas matérias fornecidas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Atlas genético do Inca: por que o câncer é diferente no Brasil? | G1",
+          "url": "https://g1.globo.com/saude/noticia/2026/11/26/por-que-o-cancer-pode-ser-diferente-entre-brasileiros-inca-lanca-atlas-genetico-inedito-para-investigar-tumores-e-orientar-tratamentos.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Thu, 26 Nov 2026 17:00:01 GMT",
+          "trecho": "Para investigar essas diferenças, o Instituto Nacional de Câncer (Inca) e o Ministério da Saúde lançam, nesta quinta-feira (26), no Rio de Janeiro, oprimeiro atlas tumoral da América Latina, uma plataforma que reúne dados moleculares de pacientes brasileiros e pretende abrir caminho para diagnósticos e tratamentos mais personalizados no Sistema Único de Saúde (SUS). O lançamento ocorre no Dia Nacional de Combate ao Câncer. [...] Os cientistas identificaram um conjunto de nove microRNAs — pequenas moléculas que regulam a atividade dos genes — que, combinados a informações clínicas, permitem identificar grupos de pacientes com diferentes perspectivas de sobrevida. O modelo foi avaliado em amostras de pacientes brasileiras atendidas no Inca e demonstrou fornecer informações adicionais às características clínicas tradicionalmente utilizadas para estimar a evolução da doença. [...] Mas nesta ",
+          "completo": "Inca lança atlas genético inédito para investigar tumores e orientar tratamentos — Foto: Adobe Stock Adicione o g1 como Fonte Preferida no Google Adicionar Por que duas pessoas com o mesmo tipo de câncer podem responder de maneiras completamente diferentes a um tratamento? Parte da resposta pode estar nas características genéticas dos tumores — e nas particularidades da população em que eles surgem. Para investigar essas diferenças, o Instituto Nacional de Câncer (Inca) e o Ministério da Saúde lançam, nesta quinta-feira (26), no Rio de Janeiro, o primeiro atlas tumoral da América Latina , uma plataforma que reúne dados moleculares de pacientes brasileiros e pretende abrir caminho para diagnósticos e tratamentos mais personalizados no Sistema Único de Saúde (SUS). O lançamento ocorre no Dia Nacional de Combate ao Câncer. A plataforma reúne dados genéticos, clínicos e demográficos dos pacientes , além de i nformações sobre a evolução dos tumores . Com o uso da inteligência artificial, os pesquisadores poderão cruzar esses dados em busca de marcadores biológicos que permitam detectar o câncer mais precocemente , prever como a doença pode evoluir e entender por que pacientes com o mesmo tipo de tumor respondem de forma diferente a um mesmo tratamento. O lançamento, que ocorre no Dia Nacional de Combate ao Câncer, busca enfrentar uma lacuna da pesquisa internacional sobre a doença: grande parte das informações genéticas utilizadas para estudar os tumores vem de populações europeias e norte-americanas. Em uma análise de 9.899 pacientes de um dos principais bancos genômicos do mundo, 82,7% tinham ancestralidade predominantemente europeia, enquanto apenas 0,4% foram classificados na categoria nativo-americana ou latino-americana. Agora no g1 Agora no g1 “Não podemos esperar que uma medicina de precisão desenvolvida predominantemente a partir de dados de outras populações seja igualmente precisa para os brasileiros sem conhecer as particularidades genéticas e ambientais da nossa própria população”, afirma Mariana Boroni, chefe do Laboratório de Bioinformática e Biologia Computacional do Inca e cocoordenadora da pesquisa. O novo atlas brasileiro reúne informações moleculares de tumores já estudados por diferentes grupos de pesquisa no país e foi concebido para incorporar continuamente novos dados. Segundo Boroni, os estudos brasileiros geralmente envolvem um número relativamente pequeno de pacientes, e os dados ficam dispersos entre instituições, muitas vezes sem padronização. “Se temos, por exemplo, dez grupos de pesquisa que sequenciaram tumores de 50 pacientes cada, ao integrarmos essas informações, podemos passar a estudar um conjunto de até 500 pacientes”, explica. Batizado de Atlas Tumoral da População Brasileira (ATPBr), o projeto recebeu investimento inicial do Ministério da Saúde de R$ 8,7 milhões, por meio do programa Genomas Brasil. A iniciativa envolve: - 54 instituições parceiras; - Cerca de 5 mil pacientes; - Dez tipos de câncer; - 40 terabytes de informações genéticas e moleculares. O conjunto inicial reúne 2.692 pacientes distribuídos em distribuídos em 10 grupos de doenças oncológicas: - câncer de mama hereditário - do colo do útero - de ovário - de endométrio - de próstata - de pênis - do canal anal - de esôfago - e leucemias linfoblástica aguda (LLA) e mieloide aguda (LMA) Mas nesta quinta-feira (26), apenas os dados sobre câncer de esôfago estão disponíveis. Os demais dados serão incorporados à plataforma gradativamente. Embora a plataforma ainda não tenha produzido descobertas inéditas ou novos tratamentos, pesquisas em andamento no Inca já apontam possíveis particularidades nos tumores de pacientes brasileiras, como uma mutação identificada em um estudo sobre câncer de ovário. O resultado é preliminar e ainda precisa passar por validação científica. Por que estudar os tumores dos brasileiros? O câncer não é uma doença única. Mesmo quando dois pacientes recebem o mesmo diagnóstico, os tumores podem apresentar alterações moleculares distintas, capazes de influenciar sua evolução e a resposta aos medicamentos. Por isso, a medicina de precisão busca identificar características específicas de cada tumor para orientar decisões sobre diagnóstico, prognóstico e tratamento. O Inca destaca que a população brasileira reúne diferentes ancestralidades, especialmente europeias, africanas e indígenas. Além disso, fatores ambientais, hábitos culturais, condições socioeconômicas e exposição a agentes infecciosos variam entre as regiões do país. Essa combinação pode influenciar tanto o risco de desenvolver determinados tipos de câncer quanto suas características biológicas. Uma das aplicações do atlas será avaliar se os testes genéticos, os biomarcadores e as estratégias terapêuticas desenvolvidos internacionalmente são igualmente adequados aos brasileiros. Os resultados poderão subsidiar mudanças nos critérios de indicação de exames genéticos, nos protocolos de acompanhamento de pessoas com predisposição heredit",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Brasil lança 1º atlas genético de tumores da população para ampliar precisão no tratamento do câncer",
+          "url": "https://www.tribunadosertao.com.br/geral/2026/11/26/1031028-brasil-lanca-1o-atlas-genetico-de-tumores-da-populacao-para-ampliar-precisao-no-tratamento-do-cancer",
+          "dominio": "tribunadosertao.com.br",
+          "data": "Thu, 26 Nov 2026 20:00:00 GMT",
+          "trecho": "Desenvolvido pelo INCA, o atlas reúne informações sobre dez grupos de doenças, incluindo cânceres de mama hereditário, colo do útero, ovário, endométrio,",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Inca lança atlas sobre características do câncer em brasileiros",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUGxKeWF5Zzc2Y2JNR0M3Rmtxbk95eVNpdElPTE9qdVBpc1JsTG4weks1SFkzemMzcXgtd0wtRjc3VGdfSGYxWDlLUUh0MVI0VjB5cTM1d0pETnZkUmc2bXJSb0w3Q2t5RlhpV3RIQXZxTVEtcXE5Yy1NQmptNWh1eFgzYlBWZVRuQnVBTGhLb240ZThMaW1RenJqVlRpbTU3Ml92ak1kbUhnZldlTzBoZTZXbTROVjBUaFE?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2026-11-26",
+          "trecho": "Inca lança atlas sobre características do câncer em brasileiros",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Inca lança atlas com dados do câncer em 2,8 mil pacientes brasileiros",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeWItNVhSeExRWDBmSC1rSl9xdjdzWEczbGhFdm0yVzB5VmhiMHdLakhwNjFVUEx0RDFmT05NUGt5b2JFTWZza1dTQktMMWlFeXRlSThMTmJvWU53Z2JQWjVjZEhTS1lCMkhudlNfUGItNTNQbDg3Sm8xLWlGVTFRZzNkUlBOSFg4WmdzNFZpa25uckpINWlwWTNtQXVsRnhFREtPRFpIb19pNERTS2VMOA?oc=5",
+          "dominio": "souenfermagem.com.br",
+          "data": "2026-11-27",
+          "trecho": "Inca lança atlas com dados do câncer em 2,8 mil pacientes brasileiros",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Inca lança atlas genético do câncer para medicina de precisão",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVnNCY1BSRVdvcGowLVFoWTJwOTczWkFHaVlEWEZ5eFNNUFY1TkpBdzVLNVFFQ2swa1ZDMV9nNGI5MS1kOUt4T2NIY2FJU0pxbkhqZW1rZDNibUk0ampTNWdIQ2lWeHhPdXNSWnQycDJNSVJsOUNZZXZaYS1zQm4tMFh1dTI3WnNaUGlYVDgtNVRQWWttUWEtRm1rOEY2U1E5SEZzOFB6eThoMzgyeklOaUxNQlR4dw?oc=5",
+          "dominio": "correiodopovopenedo.com.br",
+          "data": "2026-11-26",
+          "trecho": "Inca lança atlas genético do câncer para medicina de precisão",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Inca apresenta Atlas Tumoral para entender câncer em brasileiros",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0ZfYnpPb3hjRUloNTdwVTNsR1U1NkVXTGN1U3ExcjAxWGZGdzR0RmVVTmdBdlBnRmFtc2k4UWNfQV9fVnhQcGt6TWhkUTFxUU1NMkM1ajUwVG04eDZ0ZEw0SlF2X3JqYk01UXViS2w1dFRKSlNTZml5N2U4WW52dkt6dUtwRjNWYmhYaWhTdnU5Y1lo?oc=5",
+          "dominio": "metronews.com.br",
+          "data": "2026-11-27",
+          "trecho": "Inca apresenta Atlas Tumoral para entender câncer em brasileiros",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Apagão deixa três estados da Região Norte sem energia.",
+    "gancho_tela": "Apagão no Norte",
+    "cenas": [
+      {
+        "noticia": 2,
+        "fala": "Amazonas, Pará e Roraima passaram por um apagão de energia na tarde de quinta-feira. O problema aconteceu devido ao desligamento de dois mil trezentos e vinte e três megawatts em linhas de transmissão na Região Norte. Segundo o Operador Nacional do Sistema Elétrico, as causas estão sendo apuradas e o restabelecimento ocorreu de forma gradual.",
+        "tela": "Apagão atinge três estados",
+        "editoria": "Brasil",
+        "destaque": "Apagão no Norte",
+        "imagens": [
+          "power blackout city night",
+          "transmission lines power grid",
+          "darkened city skyline"
+        ],
+        "imagem_prompt": "power blackout city night"
+      },
+      {
+        "noticia": 1,
+        "fala": "E tem mais economia: o presidente Luiz Inácio Lula da Silva anunciou Luiz Carlos Trabuco como o próximo ministro da Fazenda a partir de janeiro de dois mil e vinte e sete. A escolha gerou divergências no PT pela resistência de parte do partido com o setor bancário, enquanto o mercado reagiu positivamente.",
+        "tela": "Trabuco na Fazenda em 2027",
+        "editoria": "economia",
+        "destaque": "Ministro da Fazenda",
+        "imagens": [
+          "brazilian flag Brasilia government",
+          "financial market stock exchange",
+          "businessman in suit office"
+        ],
+        "imagem_prompt": "brazilian flag Brasilia government"
+      },
+      {
+        "noticia": 3,
+        "fala": "No mundo da ciência: um experimento feito no espaço com minicérebros pode ajudar a detectar sinais precoces do Alzheimer. A pesquisa tem a participação da Nasa e de cientistas brasileiros, mas os resultados ainda são preliminares.",
+        "tela": "Estudo do Alzheimer no espaço",
+        "editoria": "saúde e ciência",
+        "destaque": "Alzheimer no espaço",
+        "imagens": [
+          "space station earth view",
+          "scientific laboratory microscope",
+          "brain medical research"
+        ],
+        "imagem_prompt": "space station earth view"
+      }
+    ],
+    "titulo": "Apagão atinge três estados do Norte | Giro 60",
+    "descricao": "Apagão afeta Amazonas, Pará e Roraima, e Lula anuncia Luiz Carlos Trabuco para o Ministério da Fazenda a partir de 2027. Confira as principais notícias do dia.",
+    "pergunta": "Você foi afetado pelo apagão de energia no Norte? 👇",
+    "hashtags": [
+      "apagao",
+      "economia",
+      "noticias",
+      "brasil"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 70,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-11-27T09:43:09.868Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 60,
+  "mensagens": [
+    59,
+    60
+  ]
+}
