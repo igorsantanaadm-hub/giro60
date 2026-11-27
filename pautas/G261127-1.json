@@ -1,7 +1,7 @@
 {
   "id": "G261127-1",
   "criada_em": "2026-11-27T09:43:09.868Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -686,11 +686,17 @@
     {
       "ts": "2026-11-27T09:43:09.868Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-11-27T11:15:50.929Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 60,
   "mensagens": [
     59,
     60
-  ]
+  ],
+  "aprovada_em": "2026-11-27T11:15:50.929Z",
+  "producao_pedida": "2026-11-27T11:15:50.929Z"
 }
