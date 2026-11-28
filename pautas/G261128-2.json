@@ -1,0 +1,656 @@
+{
+  "id": "G261128-2",
+  "criada_em": "2026-11-28T19:31:24.549Z",
+  "status": "aguardando",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-11-28T21:30:00.000Z"
+  },
+  "vence_em": "2026-11-29T04:31:24.549Z",
+  "tema": "Mega-Sena sorteia prêmio acumulado de R$ 82 milhões · Alerta sobre golpe de falsas pesquisas de satisfação na internet · São Paulo tem alerta meteorológico para chuva forte e granizo",
+  "noticias": [
+    {
+      "manchete": "Mega-Sena sorteia prêmio de R$ 82 milhões neste domingo",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/mega-sena-sorteia-premio-de-r-82-milhoes-neste-domingo",
+      "assunto": "Mega-Sena sorteia prêmio acumulado de R$ 82 milhões",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Mega-Sena terá sorteio de prêmio acumulado estimado em R$ 82 milhões neste domingo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles",
+              "UOL",
+              "bemparana.com.br",
+              "Agência Brasil"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O concurso anterior não teve ganhadores na faixa principal e os números sorteados foram 04, 19, 22, 23, 28 e 37.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles",
+              "bemparana.com.br",
+              "Agência Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "64 apostas acertaram cinco dezenas e receberão R$ 25.521,49 cada.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A Mega-Sena realiza neste domingo um sorteio com prêmio acumulado estimado em R$ 82 milhões.",
+        "ressalvas": "O valor de R$ 82 milhões é uma estimativa para o próximo concurso.",
+        "lados": "",
+        "data_do_fato": "29/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está recente, confirmado por múltiplas fontes e sem contradições relevantes.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Mega-Sena 3091 acumula, e prêmio vai a R$ 82 milhões. Veja resultado",
+          "url": "https://www.metropoles.com/brasil/mega-sena-3091-acumula-e-premio-vai-a-r-82-milhoes-veja-resultado",
+          "dominio": "metropoles.com",
+          "data": "Fri, 27 Nov 2026 01:03:00 GMT",
+          "trecho": "Brasil Mega-Sena 3091 acumula, e prêmio vai a R$ 82 milhões. Veja resultado Concurso 3.091 da Mega-Sena não teve ganhadores na faixa principal. 64 apostas acertaram cinco dezenas e receberão R$ 25,5 mil cada Imagem colorida de bilhete da mega-sena - Metrópoles Ninguém acertou as seis dezenas do concurso 3091 da Mega-Sena, sorteado nesta quinta-feira (26/11). Com isso, o prêmio principal acumulou, e a estimativa para o próximo sorteio subiu para R$ 82 milhões. [...] Para participar, o apostador deve escolher de 6 a 20 números entre os 60 disponíveis no volante. São premiadas as apostas que acertam 4, 5 ou 6 dezenas. A aposta mínima, com seis números, custa R$ 6. Também é possível optar pela Surpresinha, modalidade em que o sistema escolhe os números automaticamente, ou pela Teimosinha, que permite concorrer com a mesma combinação por até 12 concursos consecutivos. [...] Confira os números",
+          "completo": "Brasil Mega-Sena 3091 acumula, e prêmio vai a R$ 82 milhões. Veja resultado Concurso 3.091 da Mega-Sena não teve ganhadores na faixa principal. 64 apostas acertaram cinco dezenas e receberão R$ 25,5 mil cada Imagem colorida de bilhete da mega-sena - Metrópoles Ninguém acertou as seis dezenas do concurso 3091 da Mega-Sena, sorteado nesta quinta-feira (26/11). Com isso, o prêmio principal acumulou, e a estimativa para o próximo sorteio subiu para R$ 82 milhões. Confira os números sorteados: 04 – 19 – 22 – 23 – 28 – 37. Segundo a Caixa Econômica Federal, 64 apostas acertaram cinco números e receberão R$ 25.521,49, cada . O próximo concurso da Mega-Sena será realizado neste domingo (29/11). Entre no canal de WhatsApp do Metrópoles Receba no seu email as notícias de Boletim Metrópoles Frequência de envio: Diário Ver todas Ver todas as newsletters Como jogar na Mega-Sena Para participar, o apostador deve escolher de 6 a 20 números entre os 60 disponíveis no volante. São premiadas as apostas que acertam 4, 5 ou 6 dezenas. A aposta mínima, com seis números, custa R$ 6. Também é possível optar pela Surpresinha, modalidade em que o sistema escolhe os números automaticamente, ou pela Teimosinha, que permite concorrer com a mesma combinação por até 12 concursos consecutivos.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Mega-Sena sorteia prêmio acumulado em R$ 82 milhões neste domingo (28) - TNOnline",
+          "url": "https://tnonline.uol.com.br/noticias/cotidiano/mega-sena-sorteia-premio-acumulado-em-r-82-milhoes-neste-domingo-28-1177518",
+          "dominio": "tnonline.uol.com.br",
+          "data": "Sat, 28 Nov 2026 18:00:00 GMT",
+          "trecho": "O concurso 3.092 da Mega-Sena será realizado neste domingo, 29 de novembro, com prêmio estimado em R$ 82 milhões após ninguém acertar as dezenas do sorteio",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Mega-Sena sorteia prêmio aculumado de R$ 82 milhões; veja até que horas pode apostar",
+          "url": "https://www.bemparana.com.br/noticias/economia/mega-sena-domingo-premio-acumulado-r-85-milhoes",
+          "dominio": "bemparana.com.br",
+          "data": "Sat, 28 Nov 2026 17:00:00 GMT",
+          "trecho": "O horário do sorteio será as 11 horas, no horário de Brasília. foram: 04, 19, 22, 23, 28 e 37.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Mega-Sena sorteia prêmio de R$ 82 milhões neste domingo - Agência Brasil - EBC",
+          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/mega-sena-sorteia-premio-de-r-82-milhoes-neste-domingo",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Sat, 28 Nov 2026 14:00:00 GMT",
+          "trecho": "Mega-Sena sorteia prêmio de R$ 82 milhões feitas até as 22h … números 04 - 19 - 22 - 23 - 28 - 37 e nenhum",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "É golpe: Falsas pesquisas de satisfação prometem recompensas de até R$ 2 mil por participação",
+      "veiculo": "Extra online",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTEhHMFQ0QW5LRnduVl8wdk9qeUktdnRzT244SnlCYkhEZktEdUo2d0Y5cDhSNTRtdkFMOGhETmgxd2gwdk0xWTdjeDRlNHVEcUNpVVJoX293MmFTalhHeWRFaUV2Zkk0azJVSDM3d1VZM05jMmFpS3R0b18zd3FlcUN4MVZnZ240bUlMZlJqbDMzck95YkNWM05pSU5ITEpYWklPU2YtY0ZzR1pHWm9MTVhhS3k4Q1F6TjI2Q2RCQXFtV0lQZS1PcU01TklQVjR6Mmt4TGVmMDA2dXo3MkdN0gHuAUFVX3lxTE9TRmNEa2VpRjVpUTNPMlAxY0lkTXdhQW1PbmktQlBIS2Y1MUdGQlNRekNlMl80dHR0M3F4X2JzWnBoWXBYM1hHU2FXNTRTQUZIQTRBQXZqN3U2LUEzczNHWHFaYjRDLUJGV1dPbjR2dE80WHk5UjQtc2FBaUsxN2RkWmZFSGxwdS1FOEJJMmRBT29YVUo1N2pfUi1BYzliMUZLUDRnU2NqZDV5VngwcGFDclRyZ1RTZDBKeGpPVFVfOXdYTHR5TlYxQ1J4MkFCUmZqRTF5Tm1yYWRtYmJiUVcxa21JdUdINjJTRk5MNXc?oc=5",
+      "assunto": "Alerta sobre golpe de falsas pesquisas de satisfação na internet",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Falsas pesquisas de satisfação na internet prometem recompensas de até R$ 2 mil por participação em golpe.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              6,
+              7,
+              8,
+              9
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "jornalrj.com",
+              "Globo",
+              "InfoMoney",
+              "itamarajunoticias.com.br",
+              "imprensa24h.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Golpes no WhatsApp usam nomes de empresas como Assaí, Sam's Club e Cacau Show para prometer prêmios em falsas pesquisas.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "jornalrj.com"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Falsas pesquisas de satisfação na internet e no WhatsApp estão sendo usadas em golpes que prometem recompensas de até R$ 2 mil por participação.",
+        "ressalvas": "Os links fraudulentos podem roubar dados pessoais e financeiros das vítimas.",
+        "lados": "",
+        "data_do_fato": "28/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está atual e amplamente confirmado pelas matérias e manchetes fornecidas do dia 28/11/2026.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Golpe no WhatsApp usa nomes de Assaí, Sam's Club e Cacau Show para prometer prêmios de Natal - Jornal RJ",
+          "url": "https://www.jornalrj.com/noticia/3208/rio-de-janeiro/brasil/golpe-no-whatsapp-usa-nomes-de-assai-sam-rsquo-s-club-e-cacau-show-para-prometer-premios-de-natal.html",
+          "dominio": "jornalrj.com",
+          "data": "Sat, 28 Nov 2026 14:00:00 GMT",
+          "trecho": "Falsas pesquisas de satisfação oferecem vouchers e kits de até R$ 2 mil, mas links são fraudulentos e podem roubar dados pessoais e financeiros.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Golpes em nome da Unimed-BH: saiba como se proteger",
+          "url": "https://www.unimedbh.com.br/noticias/golpes-em-nome-da-unimed-bh-saiba-como-se-proteger",
+          "dominio": "unimedbh.com.br",
+          "data": "Tue, 24 Nov 2026 19:00:00 GMT",
+          "trecho": "Pesquisa de Satisfação ... Cobranças falsas frequentemente são enviadas por anúncios na internet, redes sociais, aplicativos de mensagens e contatos não oficiais.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Polícia de Quang Ninh: Mantendo a segurança cibernética de forma proativa, reduz os casos de fraude em 56,7%.",
+          "url": "https://www.vietnam.vn/pt/cong-an-quang-ninh-chu-dong-giu-vung-an-ninh-mang-keo-giam-56-7-vu-lua-dao",
+          "dominio": "vietnam.vn",
+          "data": "Thu, 26 Nov 2026 02:12:00 GMT",
+          "trecho": "No entanto, à medida que as compras, vendas, pagamentos, troca de informações e procedimentos administrativos migram cada vez mais para o ambiente online, esse espaço também está sendo explorado por criminosos que utilizam métodos e táticas cada vez mais sofisticados e difíceis de identificar. Aproveitando-se dos sentimentos subjetivos das pessoas, da confiança ou da falta de conhecimento tecnológico, os criminosos mudam constantemente suas abordagens e elaboram cenários de golpes calculados. [...] Este resultado demonstra claramente a eficácia da abordagem da Polícia da Cidade de Quang Ninh , que se concentra na prevenção precoce e proativa, combinando avisos generalizados com ações decisivas. Divulgue o alerta e especifique técnicas de autodefesa. O rápido desenvolvimento da tecnologia da informação, das redes sociais e das plataformas de comércio online trouxe muitos benefícios para a",
+          "completo": "Este resultado demonstra claramente a eficácia da abordagem da Polícia da Cidade de Quang Ninh , que se concentra na prevenção precoce e proativa, combinando avisos generalizados com ações decisivas. Divulgue o alerta e especifique técnicas de autodefesa. O rápido desenvolvimento da tecnologia da informação, das redes sociais e das plataformas de comércio online trouxe muitos benefícios para a vida, a produção e os negócios. No entanto, à medida que as compras, vendas, pagamentos, troca de informações e procedimentos administrativos migram cada vez mais para o ambiente online, esse espaço também está sendo explorado por criminosos que utilizam métodos e táticas cada vez mais sofisticados e difíceis de identificar. Aproveitando-se dos sentimentos subjetivos das pessoas, da confiança ou da falta de conhecimento tecnológico, os criminosos mudam constantemente suas abordagens e elaboram cenários de golpes calculados.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Notícia - ALERTA DE GOLPE: CARTAS FALSAS DA CDHU ESTÃO SENDO ENTREGUES EM GUAÍRA",
+          "url": "https://www.guaira.sp.gov.br/public/noticia/768/alerta-de-golpe-cartas-falsas-da-cdhu-estao-sendo-entregues-em-guaira",
+          "dominio": "guaira.sp.gov.br",
+          "data": "Mon, 23 Nov 2026 19:00:00 GMT",
+          "trecho": "O Departamento Municipal de Habitação está alertando a todos os mutuários da que desconsiderem cartas com ofertas de descontos FALSOS de até 60%.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Black Friday: Procon-SP monitora preços e orienta consumidores nesta semana – PROCON.SP",
+          "url": "https://www.procon.sp.gov.br/black-friday-procon-sp-monitora-precos-e-orienta-consumidores-nesta-semana",
+          "dominio": "procon.sp.gov.br",
+          "data": "Tue, 24 Nov 2026 10:00:00 GMT",
+          "trecho": "– Desconfiar de ofertas muito vantajosas, preços muito abaixo do mercado, promessa de prêmios etc. – Nunca informar dados pessoais ou bancários, nem envie fotos de documentos sem ter certeza da origem da solicitação; – Evitar compartilhar mensagens com ofertas de produtos e serviço se não tiver certeza da origem e veracidade; Uma cartilha sobre o tema também está disponível em: Balanço sobre reclamações [...] O trabalho de acompanhamento dos preços para esse período já começa desde setembro – dois meses antes da data promocional. Nesse intervalo, equipes do órgão monitoram uma amostra de produtos que costumam ser os mais procurados pelos consumidores nos principais sites de venda. São verificados valores, condições de pagamento e outras informações, com o objetivo de identificar possíveis ofertas enganosas e práticas conhecidas como “maquiagem de preços”. [...] Black Friday: Procon-SP mo",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "É golpe: Falsas pesquisas de satisfação prometem recompensas de até R$ 2 mil por participação",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTEhHMFQ0QW5LRnduVl8wdk9qeUktdnRzT244SnlCYkhEZktEdUo2d0Y5cDhSNTRtdkFMOGhETmgxd2gwdk0xWTdjeDRlNHVEcUNpVVJoX293MmFTalhHeWRFaUV2Zkk0azJVSDM3d1VZM05jMmFpS3R0b18zd3FlcUN4MVZnZ240bUlMZlJqbDMzck95YkNWM05pSU5ITEpYWklPU2YtY0ZzR1pHWm9MTVhhS3k4Q1F6TjI2Q2RCQXFtV0lQZS1PcU01TklQVjR6Mmt4TGVmMDA2dXo3MkdN0gHuAUFVX3lxTE9TRmNEa2VpRjVpUTNPMlAxY0lkTXdhQW1PbmktQlBIS2Y1MUdGQlNRekNlMl80dHR0M3F4X2JzWnBoWXBYM1hHU2FXNTRTQUZIQTRBQXZqN3U2LUEzczNHWHFaYjRDLUJGV1dPbjR2dE80WHk5UjQtc2FBaUsxN2RkWmZFSGxwdS1FOEJJMmRBT29YVUo1N2pfUi1BYzliMUZLUDRnU2NqZDV5VngwcGFDclRyZ1RTZDBKeGpPVFVfOXdYTHR5TlYxQ1J4MkFCUmZqRTF5Tm1yYWRtYmJiUVcxa21JdUdINjJTRk5MNXc?oc=5",
+          "dominio": "extra.globo.com",
+          "data": "2026-11-28",
+          "trecho": "É golpe: Falsas pesquisas de satisfação prometem recompensas de até R$ 2 mil por participação",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "É golpe: Falsas pesquisas de satisfação prometem recompensas de até R$ 2 mil",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVExRbmpiSGM4aE0xZUE3RC1zTmpVRjVBLW9hTThpbXoyNGFYRHZNRk1ZdUFORGxKenA4Rk1zNFpNN3MxQ21wMmJLSDYzSFZKRnFrUm9mU1JpYmFVM3ZKYmJDMnZWWDhaQlBHbzl4Vl9ua0s4YTJWLTV1TkhSUk1FLTlDZ2ZXS1Q5N053aHJUdk15QTFKWGhxREItUy1mdGlmNGZsSjBtN2JHMjUxekRsZnNNcElzQdIBtgFBVV95cUxNVExRbmpiSGM4aE0xZUE3RC1zTmpVRjVBLW9hTThpbXoyNGFYRHZNRk1ZdUFORGxKenA4Rk1zNFpNN3MxQ21wMmJLSDYzSFZKRnFrUm9mU1JpYmFVM3ZKYmJDMnZWWDhaQlBHbzl4Vl9ua0s4YTJWLTV1TkhSUk1FLTlDZ2ZXS1Q5N053aHJUdk15QTFKWGhxREItUy1mdGlmNGZsSjBtN2JHMjUxekRsZnNNcElzQQ?oc=5",
+          "dominio": "infomoney.com.br",
+          "data": "2026-11-28",
+          "trecho": "É golpe: Falsas pesquisas de satisfação prometem recompensas de até R$ 2 mil",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Golpe com pesquisas de satisfação falsas promete até 2 mil reais",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlBJN1lxbEswX2NTUTV2SlhVOVc3OVNLMFpIVEhXeUN0NEw3cW1DUkljVUEyNnI0SFZGejRKMVk2TERuTENHaENsODE1OVRsMVFRVUZ0ZUVhdkkyeldhQ2k5blFoVnp4dVhrTmxWY3FRd0taQnpORUJ0M1ZCOC1heGVMTzdKcEt3Q1kyaVVvVUVHdWozS3JubGU3cFptcW5LVjF4emI1Y3ZfNWtPTnZqUkhKVndKOUNicVE?oc=5",
+          "dominio": "itamarajunoticias.com.br",
+          "data": "2026-11-28",
+          "trecho": "Golpe com pesquisas de satisfação falsas promete até 2 mil reais",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Falsas pesquisas de satisfação prometem prêmios em golpe pelo Whatsapp",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yUjVRZXZJTnVROXFGbmNzR1VnWDN0R0c5SnBPTENMQ1Q4dV8ySmlhbERjeERzTGFrR1ExN2czTjhKUnF1Q3ZIM1U2NlBTU2ZkWkNiYmVKSVRIV1JpNEt1UnU4YjRzS3FDMkJMQU5CdmxuVXJDcjdpWTZB?oc=5",
+          "dominio": "imprensa24h.com.br",
+          "data": "2026-11-28",
+          "trecho": "Falsas pesquisas de satisfação prometem prêmios em golpe pelo Whatsapp",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    },
+    {
+      "manchete": "SP tem alerta para chuva forte, raios e granizo neste sábado",
+      "veiculo": "UOL Notícias",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOUdNWV9vQ0dPR0JUX3J2c0ZuTWtzbld6MGh5UzQ0V2RDTkk4bzBwOU9NRXp3M2RYeEduLXg1SV9id1JEOFZlR2xheDFwRTJ0S2dRcUtPZTBpekxZdlN0ejBkS2RiXzVqeEYzUmhYam93NU5qOE04RXhIQ3Z5a2pEbE1wYm1DdTRnRG9qMG1qZTE5YURORHZLWVd6TWthRlZBX0VmUXE2RS1zRHZoM0hzQw?oc=5",
+      "assunto": "São Paulo tem alerta meteorológico para chuva forte e granizo",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Defesa Civil de São Paulo emitiu um alerta para o risco de tempestades e temporais com chuva forte, raios e granizo neste sábado.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "ndmais.com.br",
+              "revistaoeste.com",
+              "jovempan.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O alerta da Defesa Civil abrangeu 48 municípios e incluiu o envio de avisos por SMS.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ndmais.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Há previsão de chuva forte também em Minas Gerais e no Rio de Janeiro devido à umidade da Amazônia.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              4
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ig.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "A Defesa Civil também alertou para o risco de deslizamentos e inundações em áreas de risco.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              5
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "jovempan.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A Defesa Civil de São Paulo emitiu um alerta para tempestades com chuva forte, raios e granizo neste sábado.",
+        "ressalvas": "O número exato de municípios afetados e o risco de deslizamentos são confirmados apenas por fontes específicas.",
+        "lados": "",
+        "data_do_fato": "28/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas fontes para a data de hoje.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "SP tem alerta para chuva forte, raios e granizo neste sábado",
+          "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/11/28/defesa-civil-alerta-para-temporais-em-sp.ghtm",
+          "dominio": "noticias.uol.com.br",
+          "data": "Sat, 28 Nov 2026 13:00:00 GMT",
+          "trecho": "A Defesa Civil de São Paulo alerta para o risco de temporais em diferentes regiões do estado hoje, com possibilidade de raios, rajadas de vento e granizo.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Chuva forte, raios e granizo coloca regiões de SP com 48 cidades em alerta após 6 avisos Defesa Civil durante a madrugada de sábado (28)",
+          "url": "https://ndmais.com.br/tempo/chuva-forte-48-municipios-sp-alerta-temporais-granizo-raios",
+          "dominio": "ndmais.com.br",
+          "data": "Sat, 28 Nov 2026 14:00:00 GMT",
+          "trecho": "A previsão de chuva forte em São Paulo acendeu o alerta para 48 municípios neste fim de semana. A Defesa Civil emitiu seis avisos por SMS",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "São Paulo tem previsão de temporais com raios e granizo neste sábado",
+          "url": "https://revistaoeste.com/brasil/sao-paulo-tem-previsao-de-temporais-com-raios-e-granizo-neste-sabado",
+          "dominio": "revistaoeste.com",
+          "data": "Sat, 28 Nov 2026 11:00:00 GMT",
+          "trecho": "A previsão indica pancadas fortes de chuva em São Paulo neste sábado, principalmente durante a tarde. Confira as regiões mais vulneráveis.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Sábado terá chuva forte e risco de granizo em áreas do Brasil - Último Segundo",
+          "url": "https://ultimosegundo.ig.com.br/2026-11-28/sabado-tera-chuva-forte-e-risco-de-granizo-em-areas-do-brasil.html",
+          "dominio": "ultimosegundo.ig.com.br",
+          "data": "Sat, 28 Nov 2026 11:00:00 GMT",
+          "trecho": "Sudeste: alerta para chuva forte em São Paulo, Minas e Rio O Sudeste também terá um sábado de atenção. A combinação entre a umidade proveniente da Amazônia,",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Defesa Civil alerta para tempestades e risco de deslizamentos em SP neste sábado",
+          "url": "https://jovempan.com.br/brasil/defesa-civil-alerta-para-tempestades-e-risco-de-deslizamentos-em-sp-neste-sabado",
+          "dominio": "jovempan.com.br",
+          "data": "Sat, 28 Nov 2026 13:52:03 GMT",
+          "trecho": "A Defesa Civil do Estado de São Paulo emitiu um alerta para o risco de tempestades ao longo deste sábado (28). Após uma manhã com registros de chuva fraca e isolada, a combinação de calor, umidade e sistemas meteorológicos deve provocar pancadas de moderada a forte intensidade em diversas regiões, acompanhadas de raios, rajadas de vento e possibilidade de queda isolada de granizo. [...] - Ventos fortes: Recolha objetos soltos em quintais, varandas e sacadas. Durante as rajadas, mantenha distância de árvores, postes e placas que possam cair. - Granizo: Abrigue-se longe de janelas, vidros e coberturas frágeis e, sempre que possível, estacione veículos em locais cobertos. - Áreas de risco: Moradores de regiões sujeitas a inundações e escorregamentos devem acompanhar os avisos oficiais e buscar abrigo seguro ao menor sinal de perigo. [...] Na noite de sexta-feira (27), por volta das 23h, a c",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Falha na ereção pode avisar sobre infarto com anos de antecedência; veja o que fazer",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMGUzaVVKdXMySVk1dWFITno2cDFHYTR3MmQzRmoyWGx4SGRpd3d4WkxxX2Zsb0tNdjMtaDdCYkRCMGs0dDZIcnhvQXdCWllIQTNCWGk1eGU4VzlnUmFOcHBTSmZLWXNxZjA4WE41ZmhINlRyclpmWWNnc2JHbUV3ZHpGQmpEc1BfZE1rSERILTVfOUFRaXlaYW9ldkJfYTMwU3FlNG1xbVV2RjM0NENRTUdfMk1tYnJEaEFCUFNqQTY0V1dha09vLV9JYWVMd2Vk0gHfAUFVX3lxTFBneVNfcEY5bkw5NlJqS3hIOVN4OV9GS1U5S0xYdFU1cERPVlluUEtQR2lzRXhZb2tlMzBGUnNGVmdfZHljYUZ4bXFjZGxzZ0JxRk01QlNqYmhObXdzd0NWQl9RNVh2VG1fME9IR0RUMFZTaUZFZGhpRDhCbHoydW1xYlhQcGdrNXhjbWNFRHl2RzZDM20yWmw1bzVpMEMyZWhZU2tReGxVdjhZTWo3dkxEMmV6SHhZT1puNzZwalZaUkVsYzU3Tm51Rm0xRFVaY2tKSXhzeTBKbHRZSFVQczg?oc=5",
+      "assunto": "Falha na ereção pode ser sinal precoce de risco de infarto",
+      "editoria": "saúde e ciência",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A disfunção erétil pode surgir de 3 a 5 anos antes de um evento cardíaco, servindo como um sinal precoce de risco de infarto.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "diariodopara.com.br",
+              "g1",
+              "oacreagora.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "As artérias do pênis são mais estreitas que as do coração e entopem primeiro, segundo médicos.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "diariodopara.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Um consenso de especialistas publicado em 2010 estima o intervalo entre o início da disfunção e os sintomas nas coronárias.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A falha na ereção pode indicar risco de infarto com anos de antecedência, segundo especialistas.",
+        "ressalvas": "O intervalo exato de anos varia conforme os estudos citados.",
+        "lados": "",
+        "data_do_fato": "28/11/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, sustentada por múltiplas fontes e o fato central está confirmado.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Disfunção erétil pode anunciar infarto anos antes, dizem médicos; veja sinais",
+          "url": "https://diariodopara.com.br/entretenimento/toda/saber-viver/disfuncao-eretil-pode-avisar-sobre-infarto-anos-antes",
+          "dominio": "diariodopara.com.br",
+          "data": "Sat, 28 Nov 2026 11:00:00 GMT",
+          "trecho": "Como as artérias do pênis são mais estreitas que as do coração, elas entopem primeiro: por isso a falha pode surgir de 3 a 5 anos antes de um evento cardíaco.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Falha na ereção pode avisar sobre infarto com anos de antecedência; veja o que fazer - G1",
+          "url": "https://g1.globo.com/saude/noticia/2026/11/28/falha-na-erecao-pode-avisar-sobre-infarto-com-anos-de-antecedencia-veja-o-que-fazer.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Sat, 28 Nov 2026 07:00:00 GMT",
+          "trecho": "Um consenso de especialistas publicado em 2010 estima em 2 a 3 anos o intervalo entre o início da disfunção erétil e os sintomas nas coronárias, e em 3 a 5 anos",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Falha na ereção pode indicar risco de infarto com anos de antecedência",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVJhY0RTYXRhSTRnU2prRndLdlMzY1ZpemZwS0ZXaTlDMGVHUmZiY0ltVGI3dURtbmxEekg0Uld3bGxpeUoxcTVua3dDeExVWTJrejI1dDd4SFZWcjBDN0tXd2ROQWFITHZWTTNHTjliMkZFaWQ2VGRiZTJOaldNQjhpZWZ6LTYtOEtnNk8xOExTMGg3VDUtSG93?oc=5",
+          "dominio": "oacreagora.com",
+          "data": "2026-11-28",
+          "trecho": "Falha na ereção pode indicar risco de infarto com anos de antecedência",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Terremoto de magnitude 5 atinge Los Angeles",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNODJUYmR0QUFSREhxUXRMWjFQd0ZHWVNDS25OMUxaektqUlNvb2hIYWNWYmtCRkNQS0ZZVi1RQ0dGbERabk9CZ3FCTHBObmpvOXpDTHRqb2FhdzZqQnhyeU5BSjFQM1NwX3JUUkItcjh4eGhNT2ZodEFfMkRGcFl0d1NMbE1xMnpHQnRiYUJOTEczRm5zdjlRY0t30gGoAUFVX3lxTFBwUUtKd0NzSGthbWVZQTdPX055Vi1kSUZTNWlrS2t4cFZTY1o2S1luTDhWS2dRVi10cnB1b3NhN3Y2OUNiRzNuWEtZZGRqZUN1bUs1MTVLRjQ3VnFmLUozWlk5UExadWhlWmxQZjZLcWFWOGM2MWw3d2RDX0k3QjdtYnU3VXQ2UHV2ZjZZdVpDR1c4Ymk5c0paMzJqQ1A2LWJzNDdQb1ZaRw?oc=5",
+      "assunto": "Terremoto de magnitude 5 atinge Los Angeles nos Estados Unidos",
+      "editoria": "mundo",
+      "nota": 8,
+      "violencia": true,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Um terremoto de magnitude 5 atingiu a região de Los Angeles.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "Folha",
+              "g1",
+              "CNN Brasil",
+              "InfoMoney"
+            ],
+            "reconhecidos": 4
+          }
+        ],
+        "fato_central": "Um terremoto de magnitude 5 atingiu a região de Los Angeles, segundo matérias publicadas em 28/11/2026.",
+        "ressalvas": "Trata-se de títulos de manchetes, sem detalhes adicionais sobre vítimas, danos ou epicentro exato além do mencionado.",
+        "lados": "",
+        "data_do_fato": "28/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas fontes apresentadas e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Terremoto de magnitude 5 atinge a costa de Los Angeles - 28/11/2026 - Mundo",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSVlfMjlSTFBHY1ZYQTkwTXFicGlFakkwLTVKNGNZNkVoNHE0X1hMdTdJbERhZ2dPYmIya2JHcHRtV0V6bjhzWW9rNzRfRnFFdW1TNjNTeTBZY3B6TFJ1cE55R2YwcVA4UXNBMVBxdzRDSXJ3ODVyRW5uaXZmNGRKT0hPWlVURi1DMG5oZ0cxRXY1UHZYbENwOXljNFU2RkprQUdXMnlobw?oc=5",
+          "dominio": "folha.uol.com.br",
+          "data": "2026-11-28",
+          "trecho": "Terremoto de magnitude 5 atinge a costa de Los Angeles - 28/11/2026 - Mundo",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 2,
+          "titulo": "Terremoto de magnitude 5 atinge Los Angeles",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNODJUYmR0QUFSREhxUXRMWjFQd0ZHWVNDS25OMUxaektqUlNvb2hIYWNWYmtCRkNQS0ZZVi1RQ0dGbERabk9CZ3FCTHBObmpvOXpDTHRqb2FhdzZqQnhyeU5BSjFQM1NwX3JUUkItcjh4eGhNT2ZodEFfMkRGcFl0d1NMbE1xMnpHQnRiYUJOTEczRm5zdjlRY0t30gGoAUFVX3lxTFBwUUtKd0NzSGthbWVZQTdPX055Vi1kSUZTNWlrS2t4cFZTY1o2S1luTDhWS2dRVi10cnB1b3NhN3Y2OUNiRzNuWEtZZGRqZUN1bUs1MTVLRjQ3VnFmLUozWlk5UExadWhlWmxQZjZLcWFWOGM2MWw3d2RDX0k3QjdtYnU3VXQ2UHV2ZjZZdVpDR1c4Ymk5c0paMzJqQ1A2LWJzNDdQb1ZaRw?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-11-28",
+          "trecho": "Terremoto de magnitude 5 atinge Los Angeles",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Terremoto de magnitude 5 atinge a costa dos EUA perto de Los Angeles",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVHg0NnlZc0wtYVZmRzd3VjRnNmlJSzJtVDU1T2V3TWMwaVkxYUoxRERldmpEVlF0bFZLeHhlbmpwU0w2VElTQmhYVktLSl9lYmJoVXJYZGUwdUxkWlNvXzdRSnBscllraFlIcW8zd0F2UzI4QjQzU2x1amlFMXVtX2NlVzNaY2ZQcEppUmZtbmtodDdnTVdxUERGMzhDM3ZWMVJtdVhjM20yWWs2MzJB?oc=5",
+          "dominio": "cnnbrasil.com.br",
+          "data": "2026-11-28",
+          "trecho": "Terremoto de magnitude 5 atinge a costa dos EUA perto de Los Angeles",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Terremoto de magnitude 5 atinge região de Los Angeles",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYU9sN3VOc0dPd2UwTGIyRUZqbzVHN1RTbGpTVGxDdFNhLTlaTElKUFJyOFVUVUtFZFdNMkVCc3Fjb3VqckhwY09SLWN6MzFXWU9QRlk4M0pSNXJwSlRZakk3VkhQQXdmX0k2VDJBUGV2cGR0aTJRWXd5Tk52YUVtSFNGRkZadGM4aU01cERoUE5XQjjSAZgBQVVfeXFMT0NiV2xCRTdfRnp0Y3JQUlBsMDBWRy1LSW5PUEI4RjF3Nldadk95b1RiX2gzTGxpOFZKTzdmS2NMLV9MLW9SeUFIcml4Z3FLWlpHeGhHZEFrTklXZFRBQ1BZanczUzUzMmNjY2RTODZ1MHkwdUdQN3hOX09QOGRpbEo1clN5ZWM5WG9ldDJEaFlEd20wdlJic2w?oc=5",
+          "dominio": "infomoney.com.br",
+          "data": "2026-11-28",
+          "trecho": "Terremoto de magnitude 5 atinge região de Los Angeles",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Mega-Sena acumulada: prêmio chega a oitenta e dois milhões de reais.",
+    "gancho_tela": "Mega-Sena: R$ 82 milhões",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "A Mega-Sena realiza neste domingo um sorteio com prêmio acumulado estimado em oitenta e dois milhões de reais. O concurso anterior não teve ganhadores na faixa principal.",
+        "tela": "Mega-Sena acumula R$ 82 milhões",
+        "editoria": "economia",
+        "destaque": "R$ 82 milhões",
+        "imagens": [
+          "lottery ticket brazil",
+          "cash money bills"
+        ],
+        "imagem_ia": "A lottery terminal screen in Brazil showing numbers with green lottery balls on a wooden table, warm indoor lighting.",
+        "imagem_prompt": "lottery ticket brazil"
+      },
+      {
+        "noticia": 4,
+        "fala": "E tem mais: falsas pesquisas de satisfação na internet e no WhatsApp aplicam golpes que prometem até dois mil reais de recompensa. Cuidado com links suspeitos que roubam seus dados.",
+        "tela": "Golpe de falsa pesquisa na internet",
+        "editoria": "Brasil",
+        "destaque": "R$ 2 mil",
+        "imagens": [
+          "smartphone screen scam",
+          "internet security warning"
+        ],
+        "imagem_ia": "A smartphone held by a person showing a suspicious online survey on screen with a warning icon, dark moody interior.",
+        "imagem_prompt": "smartphone screen scam"
+      },
+      {
+        "noticia": 2,
+        "fala": "No Brasil: a Defesa Civil de São Paulo emitiu um alerta para tempestades com chuva forte, raios e granizo neste sábado.",
+        "tela": "Alerta de tempestade em São Paulo",
+        "editoria": "Brasil",
+        "destaque": "Chuva e raios",
+        "imagens": [
+          "heavy rain sao paulo",
+          "lightning storm sky"
+        ],
+        "imagem_ia": "Dark stormy clouds over a city skyline with a bright lightning bolt striking down, rainy weather.",
+        "imagem_prompt": "heavy rain sao paulo"
+      }
+    ],
+    "titulo": "Mega-Sena acumula em oitenta e dois milhões de reais | Giro 60",
+    "descricao": "Resumo do dia com o prêmio acumulado da Mega-Sena, alerta de tempestade em São Paulo e golpe de falsas pesquisas na internet.",
+    "pergunta": "Você vai fazer uma fezinha na Mega-Sena neste domingo? 👇",
+    "hashtags": [
+      "megasena",
+      "loteria",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 44,
+  "alertas": [
+    "abertura longa (11 palavras; o ideal é até 9)"
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-28T19:31:24.549Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 82,
+  "mensagens": [
+    81,
+    82
+  ]
+}
