@@ -41,7 +41,7 @@ function termosDeBusca(termo) {
 }
 
 async function pexels(termo, evitar) {
-  const r = await c.buscar('https://api.pexels.com/v1/search?query=' + encodeURIComponent(termo) + '&orientation=square&per_page=20',
+  const r = await c.buscar('https://api.pexels.com/v1/search?query=' + encodeURIComponent(termo) + '&orientation=portrait&per_page=20',
     { headers: { Authorization: process.env.PEXELS_API_KEY } }, 30000);
   if (!r.ok) throw new Error('Pexels HTTP ' + r.status);
   const f = sortear(((await r.json()).photos || []).filter(x => !evitar.has('pexels:' + x.id) && fotoServe(x.alt || '', termo)));
@@ -49,7 +49,7 @@ async function pexels(termo, evitar) {
 }
 async function pixabay(termo, evitar) {
   const r = await c.buscar('https://pixabay.com/api/?key=' + process.env.PIXABAY_API_KEY + '&q=' + encodeURIComponent(termo) +
-    '&image_type=photo&safesearch=true&per_page=20', {}, 30000);
+    '&image_type=photo&orientation=vertical&safesearch=true&per_page=20', {}, 30000);
   if (!r.ok) throw new Error('Pixabay HTTP ' + r.status);
   const f = sortear(((await r.json()).hits || []).filter(x => !evitar.has('pixabay:' + x.id) && fotoServe(x.tags || '', termo)));
   return f && { id: 'pixabay:' + f.id, url: f.largeImageURL || f.webformatURL, credito: 'Pixabay' + (f.user ? ' / ' + f.user : '') };

@@ -169,8 +169,8 @@ async function escrever(cfg, noticias, edicao, extra) {
     gancho_fala: { type: 'STRING' }, gancho_tela: { type: 'STRING' },
     cenas: { type: 'ARRAY', items: { type: 'OBJECT', properties: {
       noticia: { type: 'INTEGER' }, fala: { type: 'STRING' }, tela: { type: 'STRING' }, editoria: { type: 'STRING' },
-      destaque: { type: 'STRING' }, imagens: { type: 'ARRAY', items: { type: 'STRING' } },
-    }, required: ['noticia', 'fala', 'tela', 'editoria', 'destaque', 'imagens'] } },
+      destaque: { type: 'STRING' }, imagens: { type: 'ARRAY', items: { type: 'STRING' } }, imagem_ia: { type: 'STRING' },
+    }, required: ['noticia', 'fala', 'tela', 'editoria', 'destaque', 'imagens', 'imagem_ia'] } },
     titulo: { type: 'STRING' }, descricao: { type: 'STRING' }, pergunta: { type: 'STRING' }, hashtags: { type: 'ARRAY', items: { type: 'STRING' } },
   }, required: ['gancho_fala', 'gancho_tela', 'cenas', 'titulo', 'descricao', 'pergunta', 'hashtags'] };
   const serie = r.serieDaEdicao(edicao && edicao.nome);
@@ -195,6 +195,7 @@ function arrumarRoteiro(k, noticias, serie) {
     x.imagens = (Array.isArray(x.imagens) ? x.imagens : [x.imagem_prompt]).map(s2 => String(s2 || '').trim()).filter(Boolean).slice(0, 3);
     x.imagem_prompt = x.imagens[0] || '';   // compatível com o resto do robô ("cena 2: ..." troca esta)
     x.destaque = String(x.destaque || '').trim().slice(0, 30);
+    x.imagem_ia = String(x.imagem_ia || '').trim().slice(0, 600) || x.imagem_prompt;   // descrição para a imagem gerada por IA
   }
   k.fechamento_fala = serie.fala;
   k.fechamento_tela = serie.tela;

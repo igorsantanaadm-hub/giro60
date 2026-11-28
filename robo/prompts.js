@@ -64,6 +64,10 @@ ESTRUTURA (flexível — siga o que as notícias pedem, não uma fórmula):
   tela (a manchete na tela, até 7 palavras; números em ALGARISMOS),
   destaque (o dado mais forte da notícia para aparecer GRANDE na tela: um número com unidade, ex. "R$ 56 bi", "17 mil",
   "+0,4%", ou até 3 palavras-chave, ex. "Fim da escala 6x1"; vazio se não houver nada forte),
+  imagem_ia (DESCRIÇÃO EM INGLÊS, 1 ou 2 frases, de uma cena CONCRETA que ilustre a notícia, para um gerador de imagens:
+  o objeto, o lugar e o clima, com detalhes visuais; ex. "a supermarket aisle in Brazil with price tags on rice and beans,
+  a shopping cart in the foreground, evening light". NUNCA o rosto de uma pessoa real ou famosa (pessoas só de costas, ao
+  longe ou desfocadas), nunca texto, logotipo ou bandeira de partido; não escreva estilo, o sistema acrescenta),
   imagens (de 1 a 3 TERMOS DE BUSCA EM INGLÊS, 2 a 5 palavras cada, o ASSUNTO PRIMEIRO e o cenário depois, para
   fotos ilustrativas de banco de imagens: sempre coisa ou lugar, nunca pessoa específica, nunca logotipo; dê mais
   termos para a notícia com fala mais longa; ex.: ["brazilian real banknotes", "supermarket price tags"]).

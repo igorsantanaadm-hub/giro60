@@ -8,6 +8,7 @@ const c = require('./comum');
 const r = require('./regras');
 const ag = require('./agenda');
 const fotosBanco = require('./fotos');
+const imagensIA = require('./imagens');
 const v = require('./visual');
 const voz = require('./voz');
 const video = require('./video');
@@ -92,6 +93,22 @@ function calcularZoom(segs) {
   return segs;
 }
 
+// Imagem n de uma cena: gerada por IA (config "imagens: ia", com o segredo CF_API_TOKEN) e, se não der, foto de banco.
+// A de IA vem marcada (ia: true) para a tela dizer "Imagem gerada por IA".
+async function imagemDaCena(cena, n, termo, destino, usadas) {
+  const cfg = c.lerConfig();
+  if ((cfg.imagens || 'ia') === 'ia' && process.env.CF_API_TOKEN && process.env.CF_ACCOUNT_ID) {
+    try {
+      await imagensIA.gerarImagem(imagensIA.promptDaImagem(cena, n), destino.replace(/\.jpg$/, '-ia.jpg'));
+      return { arquivo: destino.replace(/\.jpg$/, '-ia.jpg'), credito: '', ia: true };
+    } catch (e) {
+      imagensIA.USO.falhas++;
+      c.log('imagem de IA falhou (' + e.message.slice(0, 120) + '): usando foto de banco');
+    }
+  }
+  return fotosBanco.buscarFoto(termo, destino, usadas);
+}
+
 // ------------------------------------------------------------------ principal
 async function produzir(pauta, pasta, opcoes = {}) {
   const k = pauta.roteiro;
@@ -125,7 +142,7 @@ async function produzir(pauta, pasta, opcoes = {}) {
       if (pronta && fs.existsSync(pronta)) { fs.copyFileSync(pronta, destino); fotos[i].push({ arquivo: destino, credito: '' }); continue; }
       c.log('2/4 foto da notícia ' + (i + 1) + ' (' + (n + 1) + '/' + nFotos.get(i) + '): ' + termo);
       // se a 2ª ou 3ª não vier, a cena continua com a anterior (nunca fica sem nada se a 1ª veio)
-      fotos[i].push((await fotosBanco.buscarFoto(termo, destino, usadas)) || fotos[i][n - 1] || null);
+      fotos[i].push((await imagemDaCena(cena, n, termo, destino, usadas)) || fotos[i][n - 1] || null);
     }
   }
   const fotoDoSegmento = s => s.tipo === 'fechamento' ? null : ((fotos[s.tipo === 'gancho' ? 0 : s.cena] || [])[s.tipo === 'gancho' ? 0 : s.foto] || null);

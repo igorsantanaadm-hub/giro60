@@ -18,8 +18,9 @@ Igor: pouca experiência com programação, constrói com IA. Portanto:
 
 ## Regras que não se quebram
 1. **Custo zero.** Nada que exija cartão de crédito. Cotas em `docs/custos.md` (várias são somadas com os outros robôs).
-2. **Só APIs oficiais** para publicar e ler dados. Notícia vem de RSS público e da Tavily; nada de raspar site com robô que imita gente.
-3. **A operação não usa a API da Anthropic.** IA da operação: Gemini.
+2. **Sem risco para as contas e grátis** (revisto em 28/11/2026). Publicar só pelas APIs oficiais (Meta, Buffer). Ler dado público
+   (RSS, Google News, página de matéria) pode, mesmo sem API. Nunca robô que imita gente para postar, seguir ou curtir.
+3. **IA da operação: qualquer uma, desde que grátis** (revisto em 28/11/2026). Hoje: Gemini (texto e voz) e Cloudflare (imagem).
 4. **Segredos só no GitHub Secrets.** Nunca em arquivo, log ou commit. Nunca imprima variáveis de ambiente.
 5. **Testes rodam sem chaves nem internet** (`npm test`). Todo workflow roda os testes antes; se falhar, o robô não roda.
 6. **Nada é publicado sem aprovação humana** no Telegram.
@@ -36,7 +37,8 @@ Igor: pouca experiência com programação, constrói com IA. Portanto:
   Texto de agência republicado em vários sites conta como 1 veículo (`regras.js → aplicarRegras`).
 - Imagens: fotos de banco (marcadas "Imagem ilustrativa · crédito"). **Imagem gerada por IA é permitida** (decisão do Igor
   em 28/11/2026, revogando a regra anterior), desde que **marcada na tela como "Imagem gerada por IA"** e com a marcação de IA
-  ligada nas redes (YouTube, TikTok e Meta exigem rótulo em conteúdo realista sintético). Nada de rosto de pessoa específica.
+  ligada nas redes (YouTube, TikTok e Meta exigem rótulo em conteúdo realista sintético). Rosto de pessoa real: **foto real** com licença que permite o uso
+  pode (revisto em 28/11/2026); **gerado por IA, nunca** (deepfake: as plataformas punem).
 - Legenda da narração palavra por palavra (a palavra falada acende) e telas animadas (decisão de 28/11/2026).
 - Números por extenso na fala, em algarismos na tela. Fechamento fixo no código (`FECHAMENTO_FALA`).
 - Legenda sempre com os veículos de cada notícia e o aviso de IA (montada por código em `legendaRede`).

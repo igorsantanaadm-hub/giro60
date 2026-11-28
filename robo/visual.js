@@ -126,6 +126,22 @@ function palavrasDaManchete(tela) {
   return saida;
 }
 
+// Tela cheia (28/11/2026, pedido do Igor: "a foto no meio parece fraco"): imagem ocupando a tela toda com zoom lento,
+// escurecida em cima (marca e editoria) e embaixo (manchete e legenda), que ficam por cima dela.
+const CSS_CHEIA = `
+.foto{left:0;right:0;top:0;height:${ALTURA}px;border-radius:0;box-shadow:none;z-index:0}
+.sombra{position:absolute;left:0;right:0;z-index:1;pointer-events:none}
+.sombra.cima{top:0;height:560px;background:linear-gradient(rgba(7,20,40,.88),rgba(7,20,40,0))}
+.sombra.baixo{top:760px;bottom:0;background:linear-gradient(rgba(7,20,40,0),rgba(7,20,40,.78) 30%,rgba(7,20,40,.94))}
+.logo,.data,.pontos,.etiqueta,.manchete,.legenda,.destaque,.fonte,.credito-ia{z-index:2}
+.manchete{top:960px;height:340px;align-items:flex-end}
+.manchete div{text-shadow:0 6px 30px rgba(0,0,0,.55)}
+.destaque{position:absolute;left:60px;top:700px}
+.fonte{position:absolute;left:60px;top:1318px;font-size:30px;font-weight:800;color:${COR.amarelo};opacity:0;letter-spacing:.5px}
+.credito-ia{position:absolute;right:60px;top:130px;font-size:24px;font-weight:600;color:rgba(255,255,255,.8);text-align:right}
+.data{z-index:2}
+`;
+
 const CSS_ANIM = `
 .w{display:inline-block;will-change:transform,opacity;opacity:0}
 .foto .fx{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;will-change:transform,opacity}
@@ -167,7 +183,7 @@ function fotos(t){
     const op=k===0?easeOut((t+.35)/.35):(t<f.inicio?0:easeOut((t-f.inicio)/.3)); im.style.opacity=op;
     const p=clamp((t-f.inicio)/Math.max(.5,f.fim-f.inicio+.3)); const s=k%2?1.13-.1*p:1.03+.1*p;
     im.style.transform='scale('+s.toFixed(4)+')'; if(t>=f.inicio) atual=k; });
-  const cr=$('#cred'); if(cr&&C.fotos[atual]) cr.textContent='Imagem ilustrativa'+(C.fotos[atual].credito?' · '+C.fotos[atual].credito:'');
+  const cr=$('#cred'); if(cr&&C.fotos[atual]) cr.textContent=C.fotos[atual].ia?'Imagem gerada por IA':'Imagem ilustrativa'+(C.fotos[atual].credito?' · '+C.fotos[atual].credito:'');
 }
 window.setT=function(t){
   if(C.tipo==='fechamento'){
@@ -176,7 +192,7 @@ window.setT=function(t){
   }
   entra($('.etiqueta'),0,t,0,.3,-60);
   $$('.w').forEach((w,i)=>entra(w,.08+i*.045,t,36,.32));
-  const ft=$('.foto'); if(ft){const p=easeOut((t-.05)/.35); ft.style.opacity=p; ft.style.transform='scale('+(.96+.04*p)+')';}
+  const ft=$('.foto'); if(ft){ft.style.opacity=easeOut((t+.15)/.3);}
   fotos(t);
   const dt=$('.destaque'); if(dt&&C.destaque){ const t0=C.tipo==='gancho'?.6:.45; const p=easeBack((t-t0)/.35);
     dt.style.opacity=clamp((t-t0)/.12); dt.style.transform='scale('+(.6+.4*p)+') rotate('+((1-clamp((t-t0)/.35))*-4)+'deg)';
@@ -198,7 +214,7 @@ window.addEventListener('load',()=>{
 //         dados: { tela, editoria, destaque, fonte, indice, total, rotulo, serie } }
 function htmlAnimado(cena) {
   const d = cena.dados || {}, tipo = cena.tipo;
-  let h = cabeca().replace('</style>', CSS_ANIM + '</style>');
+  let h = cabeca().replace('</style>', CSS_ANIM + (cena.tipo === 'fechamento' ? '' : CSS_CHEIA) + '</style>');
   const manchete = palavrasDaManchete(d.tela || (tipo === 'fechamento' ? 'Siga o *Giro 60*' : ''))
     .map(w => `<span class="w${w.am ? ' am' : ''}">${esc(w.p)}</span>`).join(' ');
   if (tipo === 'fechamento') {
@@ -217,14 +233,16 @@ function htmlAnimado(cena) {
     const tamDestaque = String(d.destaque || '').length <= 12 ? '' : String(d.destaque).length <= 20 ? ' style="font-size:70px"' : ' style="font-size:54px"';
     const fotos = (cena.fotos || []).map(f => `<img class="fx" src="${arq(f.arquivo)}">`).join('');
     h += `<div class="foto" style="opacity:0">` + (fotos ||
-      `<div class="semfoto" style="color:${corEditoria(d.editoria)}">${tipo === 'cena' ? d.indice : '60'}</div>`) +
-      `<div class="credito"><span id="cred">${fotos ? 'Imagem ilustrativa' : ''}</span>${d.fonte ? `<b id="fonte" style="opacity:0">Fonte: ${esc(d.fonte)}</b>` : ''}</div>` +
-      (d.destaque ? `<div class="destaque"${tamDestaque}>${esc(d.destaque)}</div>` : '') + '</div>';
+      `<div class="semfoto" style="color:${corEditoria(d.editoria)}">${tipo === 'cena' ? d.indice : '60'}</div>`) + '</div>' +
+      '<div class="sombra cima"></div><div class="sombra baixo"></div>' +
+      `<div class="credito-ia" id="cred">${fotos ? 'Imagem ilustrativa' : ''}</div>` +
+      (d.fonte ? `<div class="fonte" id="fonte">Fonte: ${esc(d.fonte)}</div>` : '') +
+      (d.destaque ? `<div class="destaque"${tamDestaque}>${esc(d.destaque)}</div>` : '');
   }
   h += `<div class="legenda" id="leg"${tipo === 'fechamento' ? ' style="top:1420px"' : ''}><div id="legt"></div></div>`;
   const dados = { tipo, duracao: cena.duracao, destaque: d.destaque || '',
     legendas: (cena.legendas || []).map(l => ({ inicio: l.inicio, fim: l.fim, palavras: l.palavras.map(w => [w.p, w.inicio, w.fim]) })),
-    fotos: (cena.fotos || []).map(f => ({ inicio: f.inicio, fim: f.fim, credito: f.credito || '' })) };
+    fotos: (cena.fotos || []).map(f => ({ inicio: f.inicio, fim: f.fim, credito: f.credito || '', ia: !!f.ia })) };
   const { contagem } = require('./animacao');
   return h + '<script>window.C=' + JSON.stringify(dados).replace(/</g, '\\u003c') + ';' + SCRIPT_ANIM(contagem.toString()) + '</script></body></html>';
 }
