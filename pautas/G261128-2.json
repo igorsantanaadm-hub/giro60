@@ -1,7 +1,7 @@
 {
   "id": "G261128-2",
   "criada_em": "2026-11-28T19:31:24.549Z",
-  "status": "aprovada",
+  "status": "com_video",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -650,13 +650,45 @@
     {
       "ts": "2026-11-28T19:59:34.809Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-11-28T20:02:33.110Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 82,
   "mensagens": [
     81,
-    82
+    82,
+    85
   ],
   "aprovada_em": "2026-11-28T19:59:34.809Z",
-  "producao_pedida": "2026-11-28T19:59:34.809Z"
+  "producao_pedida": "2026-11-28T19:59:34.809Z",
+  "video": {
+    "produzido_em": "2026-11-28T20:02:33.110Z",
+    "duracao": 39.2,
+    "tamanho_mb": 7,
+    "file_id": "BAACAgEAAxkDAANVawszWB8Ck7ezz_gDip5z0iJrGqUAAssLAAJFBFhEaiWbKVbsZqc9BA",
+    "telegram_msg": 85,
+    "prompts": [
+      "lottery ticket brazil",
+      "cash money bills",
+      "smartphone screen scam",
+      "internet security warning",
+      "heavy rain sao paulo"
+    ],
+    "minutos_producao": 2.3,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1
+  }
 }
