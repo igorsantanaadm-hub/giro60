@@ -708,7 +708,7 @@
     "versao": 1,
     "aprovado_em": "2026-11-28T20:55:45.251Z"
   },
-  "agendado": "2026-11-28T21:30:00.000Z",
+  "agendado": "2026-11-28T21:50:16.374Z",
   "buffer_auto": {
     "tiktok": {
       "id": "6b0b4037c2c05b6cf49f819b",
@@ -722,5 +722,7 @@
       "conta": "Giro 60",
       "criado_em": "2026-11-28T20:57:28.361Z"
     }
-  }
+  },
+  "redes": {},
+  "falhas_publicacao": 1
 }
