@@ -1,7 +1,7 @@
 {
   "id": "G261128-1",
   "criada_em": "2026-11-28T09:24:50.712Z",
-  "status": "aprovada",
+  "status": "com_video",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -668,13 +668,48 @@
     {
       "ts": "2026-11-28T10:38:17.342Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-11-28T10:41:15.746Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 73,
   "mensagens": [
     72,
-    73
+    73,
+    76
   ],
   "aprovada_em": "2026-11-28T10:38:17.342Z",
-  "producao_pedida": "2026-11-28T10:38:17.342Z"
+  "producao_pedida": "2026-11-28T10:38:17.342Z",
+  "video": {
+    "produzido_em": "2026-11-28T10:41:15.746Z",
+    "duracao": 47.733333,
+    "tamanho_mb": 11.3,
+    "file_id": "BAACAgEAAxkDAANMawqvyzdScZ-Na4qmnpYEniww1-IAAhAIAAJFBFBEtvf6cj6nO2I9BA",
+    "telegram_msg": 76,
+    "prompts": [
+      "brazilian football stadium celebration",
+      "soccer team fans cheering",
+      "electric power transmission tower",
+      "hydroelectric dam water reservoir",
+      "electric power transmission tower",
+      "basketball game arena crowd",
+      "basketball player scoring hoop",
+      "basketball game arena crowd"
+    ],
+    "minutos_producao": 2.3,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1
+  }
 }
