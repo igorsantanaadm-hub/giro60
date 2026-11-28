@@ -80,6 +80,10 @@ fontes_ignoradas:
 # ---------------------------------------------------------------- vídeo
 duracao_min_seg: 30               # a duração varia com o dia: dia fraco, vídeo curto (decisão de 25/11/2026)
 duracao_max_seg: 75
+# Vídeo animado (28/11/2026): legenda palavra por palavra, manchete entrando, número contando, fotos trocando.
+# false = volta às telas paradas com zoom (o robô também volta sozinho se a animação falhar).
+animacao: true
+video_fps: 24                     # quadros por segundo do vídeo animado (24 = cinema; mais = mais minutos do GitHub)
 # Voz: "gemini" (mais natural; 1 pedido por vídeo na cota grátis) ou "kokoro" (roda no servidor).
 # Se o Gemini falhar, o vídeo sai com o Kokoro (avisa no Telegram). Rode "Amostras de voz" para ouvir as opções.
 voz_motor: gemini

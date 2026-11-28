@@ -34,8 +34,10 @@ Igor: pouca experiência com programação, constrói com IA. Portanto:
 - **Nunca imputar crime sem condenação**: "investigado", "suspeito", "acusado de".
 - Cada notícia: fato central confirmado por **2 veículos independentes** ou **1 fonte oficial** (.gov.br, .leg.br, .jus.br…).
   Texto de agência republicado em vários sites conta como 1 veículo (`regras.js → aplicarRegras`).
-- Imagens: **fotos de banco**, sempre marcadas "Imagem ilustrativa · crédito". **Nunca imagem gerada por IA** de um fato
-  real (engana quem assiste). Nada de rosto de pessoa específica.
+- Imagens: fotos de banco (marcadas "Imagem ilustrativa · crédito"). **Imagem gerada por IA é permitida** (decisão do Igor
+  em 28/11/2026, revogando a regra anterior), desde que **marcada na tela como "Imagem gerada por IA"** e com a marcação de IA
+  ligada nas redes (YouTube, TikTok e Meta exigem rótulo em conteúdo realista sintético). Nada de rosto de pessoa específica.
+- Legenda da narração palavra por palavra (a palavra falada acende) e telas animadas (decisão de 28/11/2026).
 - Números por extenso na fala, em algarismos na tela. Fechamento fixo no código (`FECHAMENTO_FALA`).
 - Legenda sempre com os veículos de cada notícia e o aviso de IA (montada por código em `legendaRede`).
 

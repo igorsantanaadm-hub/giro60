@@ -52,7 +52,11 @@ function montar(segmentos, audios, pasta, destino, trilha) {
   const clipes = segmentos.map((s, i) => clipeDoSegmento(s, path.join(pasta, 'clipe' + String(i).padStart(2, '0') + '.mp4')));
   const semSom = path.join(pasta, 'sem-som.mp4');
   ff(['-f', 'concat', '-safe', '0', '-i', listaConcat(clipes, path.join(pasta, 'clipes.txt')), '-c', 'copy', semSom], 'juntar clipes');
+  return misturarAudio(semSom, audios, pasta, destino, trilha);
+}
 
+// Junta o vídeo sem som (das telas paradas OU da filmagem animada, robo/animacao.js) com a narração e a trilha
+function misturarAudio(semSom, audios, pasta, destino, trilha) {
   const narracao = path.join(pasta, 'narracao.wav');
   ff(['-f', 'concat', '-safe', '0', '-i', listaConcat(audios, path.join(pasta, 'audios.txt')),
     '-c', 'copy', narracao], 'juntar narração');
@@ -98,4 +102,4 @@ function conferir(arquivo, cfg) {
   return { problemas, duracao: dur, tamanho_mb: Number(mb.toFixed(1)) };
 }
 
-module.exports = { montar, conferir, acharTrilha, sonda, FPS };
+module.exports = { montar, misturarAudio, conferir, acharTrilha, sonda, FPS };

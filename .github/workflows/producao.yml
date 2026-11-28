@@ -7,6 +7,10 @@ on:
         description: 'ID da pauta (ex.: G261124-1). Vazio = a fila toda, um vídeo por vez'
         required: false
         default: ''
+      teste:
+        description: 'Só testar: manda o vídeo no Telegram sem mexer na pauta (use com o ID de um giro)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -74,6 +78,7 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           PAUTA: ${{ inputs.pauta }}
+          SO_TESTE: ${{ inputs.teste }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node robo/producao.js
 

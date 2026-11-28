@@ -564,6 +564,56 @@ t('métricas: relatório soma as redes por giro, compara edições e mostra rete
   assert.ok(mt.relatorio([]).includes('ainda não há números'));
 });
 
+// ================================================================== vídeo animado (28/11)
+const an = require('./animacao');
+t('animação: cada palavra ganha seu tempo dentro da legenda (soma exata, palavra longa dura mais)', () => {
+  const ws = an.palavrasComTempo('Covid volta a subir.', 1, 2);
+  assert.deepStrictEqual(ws.map(w => w.p), ['Covid', 'volta', 'a', 'subir.']);
+  assert.strictEqual(ws[0].inicio, 1);
+  assert.strictEqual(ws[ws.length - 1].fim, 3);
+  for (let i = 1; i < ws.length; i++) assert.strictEqual(ws[i].inicio, ws[i - 1].fim, 'sem buraco entre palavras');
+  assert.ok(ws[3].fim - ws[3].inicio > ws[2].fim - ws[2].inicio, '"subir." (com ponto) dura mais que "a"');
+  assert.deepStrictEqual(an.palavrasComTempo('', 0, 1), []);
+});
+
+t('animação: segmentos viram cenas com tempo local, legendas e janelas de foto', () => {
+  const segs = [{ tipo: 'gancho', cena: -1, legenda: 'Abre.', duracao: 2 },
+    { tipo: 'cena', cena: 0, legenda: 'um dois', duracao: 3, foto: 0 }, { tipo: 'cena', cena: 0, legenda: 'três quatro', duracao: 3, foto: 1 },
+    { tipo: 'cena', cena: 0, legenda: 'cinco', duracao: 2, foto: 1 }, { tipo: 'fechamento', cena: -2, legenda: 'Fim.', duracao: 2 }];
+  const fotoDe = s => s.tipo === 'fechamento' ? null : { arquivo: s.tipo === 'gancho' ? 'a.jpg' : ['a.jpg', 'b.jpg'][s.foto], credito: 'X' };
+  const cenas = an.linhaDoTempo(segs, fotoDe, s => ({ tela: s.tipo }));
+  assert.deepStrictEqual(cenas.map(cn => cn.tipo + ':' + cn.duracao + '@' + cn.inicioGlobal), ['gancho:2@0', 'cena:8@2', 'fechamento:2@10']);
+  assert.deepStrictEqual(cenas[1].legendas.map(l => [l.inicio, l.fim]), [[0, 3], [3, 6], [6, 8]], 'tempo local da cena');
+  assert.deepStrictEqual(cenas[1].fotos.map(f => [f.arquivo, f.inicio, f.fim]), [['a.jpg', 0, 3], ['b.jpg', 3, 8]], 'fotos iguais seguidas se juntam');
+  assert.deepStrictEqual(cenas[2].fotos, []);
+  // quadros: somados dão o vídeo inteiro, sem escorregar do áudio
+  const q = an.quadrosDasCenas(cenas, 24);
+  assert.strictEqual(q.reduce((s, x) => s + x.quantos, 0), 12 * 24);
+  assert.strictEqual(q[1].primeiro, 48);
+});
+
+t('animação: o número do destaque conta até o valor; nome com número, ano e palavra ficam parados', () => {
+  assert.strictEqual(an.contagem('17 mil', 1), '17 mil');
+  assert.strictEqual(an.contagem('17 mil', 0), '0 mil');
+  assert.strictEqual(an.contagem('4,64%', 1), '4,64%');
+  assert.strictEqual(an.contagem('R$ 56 bi', 0.5), 'R$ 49 bi');
+  assert.strictEqual(an.contagem('1.200 mortos', 1), '1.200 mortos');
+  for (const fixo of ['Fim da 6x1', '3ª alta', '2026', 'Golpes com IA']) assert.strictEqual(an.contagem(fixo, 0.3), fixo, fixo);
+});
+
+t('animação: a página da cena tem a manchete palavra por palavra, os dados da legenda e texto sempre neutralizado', () => {
+  assert.deepStrictEqual(v.palavrasDaManchete('Inflação sobe *0,22%* no Giro 60').map(w => w.p + (w.am ? '*' : '')), ['Inflação', 'sobe', '0,22%*', 'no', 'Giro', '60']);
+  const cena = { tipo: 'cena', duracao: 4, legendas: [{ inicio: 0, fim: 4, palavras: an.palavrasComTempo('O <b>dólar</b> cai', 0, 4) }],
+    fotos: [{ arquivo: '/tmp/a.jpg', credito: 'Pexels', inicio: 0, fim: 4 }],
+    dados: { tela: '<script>x</script>', editoria: 'economia', destaque: '5%', fonte: 'g1 · Folha', indice: 2, total: 3 } };
+  const h = v.htmlAnimado(cena);
+  assert.ok(h.includes('window.setT') && h.includes('class="fx"') && h.includes('<i class="agora"><b></b></i>'));
+  assert.ok(!h.includes('<script>x</script>') && h.includes('&lt;script&gt;'), 'manchete é texto, nunca HTML');
+  assert.ok(!/"O <b>/.test(h) && h.includes('\\u003cb>'), 'legenda vai como dado, sem virar HTML no meio do roteiro');
+  assert.ok(v.htmlAnimado({ tipo: 'fechamento', duracao: 2, legendas: [], fotos: [], dados: { rotulo: 'às 07h30' } }).includes('07h30'));
+  assert.strictEqual(cfg.animacao, true);
+});
+
 t('trilhas: catálogo só com músicas próprias que existem na pasta; sorteio não repete a última', () => {
   const tr = require('./trilhas');
   const cat = tr.lerCatalogo();

@@ -1,6 +1,6 @@
 // 🖼️ Fotos ilustrativas de banco de imagens (Pexels; reserva: Pixabay). Mesmas chaves do Robô Jararaca.
-// Por que não imagem gerada por IA: em notícia, uma cena inventada de um fato real engana quem assiste.
-// Foto de banco é claramente ilustrativa (coisa ou lugar), e o vídeo mostra "Imagem ilustrativa · Pexels".
+// Imagem gerada por IA passou a ser permitida em 28/11/2026 (sempre marcada como "Imagem gerada por IA"); este arquivo
+// cuida só das fotos de banco, que continuam o padrão. O vídeo mostra "Imagem ilustrativa · Pexels".
 // Sem chave ou sem foto que sirva, a cena sai com fundo da cor da editoria: nunca derruba o vídeo.
 const fs = require('fs');
 const path = require('path');

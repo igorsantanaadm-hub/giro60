@@ -105,6 +105,130 @@ function htmlTela(tipo, dados) {
   return h + AJUSTE;
 }
 
+// ------------------------------------------------------------------ telas ANIMADAS (28/11/2026)
+// Mesma cara das telas paradas, mas cada cena é uma página com setT(t) (t em segundos desde o começo da cena):
+// manchete entra palavra por palavra, foto entra e troca com transição e zoom lento, destaque "estoura" e o número conta,
+// barra de progresso anda e a LEGENDA acende a palavra que está sendo falada. robo/animacao.js filma quadro a quadro.
+
+// Palavras da manchete, com o destaque amarelo dos números e do *trecho entre asteriscos* (puro, testável)
+function palavrasDaManchete(tela) {
+  const saida = [];
+  let dentro = false;
+  for (const bruto of String(tela || '').split(/\s+/).filter(Boolean)) {
+    let p = bruto;
+    const abre = p.startsWith('*'), fecha = p.endsWith('*');
+    p = p.replace(/^\*|\*$/g, '');
+    if (abre) dentro = true;
+    const am = dentro || (/\d/.test(p) && !/^60\b/.test(p));
+    saida.push({ p, am });
+    if (fecha) dentro = false;
+  }
+  return saida;
+}
+
+const CSS_ANIM = `
+.w{display:inline-block;will-change:transform,opacity;opacity:0}
+.foto .fx{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;will-change:transform,opacity}
+.foto .credito{z-index:2}
+.destaque{z-index:3;transform-origin:left top;opacity:0}
+.pontos i{position:relative;overflow:hidden}
+.pontos i.agora{background:rgba(255,255,255,.18)}
+.pontos i b{position:absolute;left:0;top:0;bottom:0;width:0;background:${COR.vermelho}}
+#legt{font-size:64px;font-weight:800;line-height:1.14;text-align:center;background:rgba(7,20,40,.86);
+  border-left:10px solid ${COR.vermelho};padding:18px 30px;border-radius:12px}
+#legt .lw{display:inline-block}
+#legt .lw.f{opacity:.5}
+#legt .lw.a{color:${COR.noite};background:${COR.amarelo};border-radius:10px;padding:0 .1em;margin:0 -.04em}
+`;
+
+// O roteiro da animação que roda dentro da página (as funções de robo/animacao.js são coladas aqui)
+const SCRIPT_ANIM = (contagemFn) => `
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const easeOut=x=>1-Math.pow(1-clamp(x),3);
+const easeBack=x=>{x=clamp(x);const c1=1.7,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2);};
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const escH=s=>String(s).replace(/[&<>"]/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[x]));
+const contagem=${contagemFn};
+function entra(el,t0,t,dy=40,dur=.35,dx=0){ if(!el)return; const p=easeOut((t-t0)/dur); el.style.opacity=p;
+  el.style.transform='translate('+((1-p)*dx)+'px,'+((1-p)*dy)+'px)'; }
+let legAtual=-1;
+function legenda(t){
+  const ls=C.legendas, box=$('#legt'); if(!box||!ls.length) return;
+  let i=ls.findIndex(l=>t>=l.inicio&&t<l.fim); if(i<0) i=t<ls[0].inicio?0:ls.length-1;
+  if(i!==legAtual){ legAtual=i;
+    box.innerHTML=ls[i].palavras.map(w=>'<span class="lw">'+escH(w[0])+'</span>').join(' ');
+    box.style.fontSize=''; let tam=parseFloat(getComputedStyle(box).fontSize); const cx=$('#leg');
+    while((box.scrollWidth>cx.clientWidth||box.offsetHeight>cx.clientHeight)&&tam>30){tam-=3;box.style.fontSize=tam+'px';} }
+  const ws=ls[i].palavras; $$('#legt .lw').forEach((el,k)=>{const w=ws[k]; el.className='lw'+(t>=w[1]&&t<w[2]?' a':(t<w[1]?' f':''));});
+}
+function fotos(t){
+  const imgs=$$('.fx'); let atual=0;
+  imgs.forEach((im,k)=>{ const f=C.fotos[k]; if(!f) return;
+    const op=k===0?easeOut((t+.35)/.35):(t<f.inicio?0:easeOut((t-f.inicio)/.3)); im.style.opacity=op;
+    const p=clamp((t-f.inicio)/Math.max(.5,f.fim-f.inicio+.3)); const s=k%2?1.13-.1*p:1.03+.1*p;
+    im.style.transform='scale('+s.toFixed(4)+')'; if(t>=f.inicio) atual=k; });
+  const cr=$('#cred'); if(cr&&C.fotos[atual]) cr.textContent='Imagem ilustrativa'+(C.fotos[atual].credito?' · '+C.fotos[atual].credito:'');
+}
+window.setT=function(t){
+  if(C.tipo==='fechamento'){
+    const lg=$('.logo'); if(lg){const p=easeBack(t/.5); lg.style.transform='scale('+(.7+.3*p)+')'; lg.style.opacity=clamp(t/.25);}
+    $$('.w').forEach((w,i)=>entra(w,.25+i*.06,t,36)); entra($('#sub'),.6,t,30); legenda(t); return;
+  }
+  entra($('.etiqueta'),0,t,0,.3,-60);
+  $$('.w').forEach((w,i)=>entra(w,.08+i*.045,t,36,.32));
+  const ft=$('.foto'); if(ft){const p=easeOut((t-.05)/.35); ft.style.opacity=p; ft.style.transform='scale('+(.96+.04*p)+')';}
+  fotos(t);
+  const dt=$('.destaque'); if(dt&&C.destaque){ const t0=C.tipo==='gancho'?.6:.45; const p=easeBack((t-t0)/.35);
+    dt.style.opacity=clamp((t-t0)/.12); dt.style.transform='scale('+(.6+.4*p)+') rotate('+((1-clamp((t-t0)/.35))*-4)+'deg)';
+    dt.textContent=contagem(C.destaque,(t-t0)/.9); }
+  const fo=$('#fonte'); if(fo) fo.style.opacity=clamp((t-.6)/.3);
+  const bar=$('.pontos i.agora b'); if(bar) bar.style.width=(clamp(t/C.duracao)*100)+'%';
+  legenda(t);
+};
+window.addEventListener('load',()=>{
+  const pronto=()=>{ document.querySelectorAll('[data-caber]').forEach(caixa=>{ const t=caixa.firstElementChild;
+      let tam=parseFloat(getComputedStyle(t).fontSize);
+      while((t.scrollWidth>caixa.clientWidth||t.scrollHeight>caixa.clientHeight)&&tam>28){tam-=3;t.style.fontSize=tam+'px';} });
+    window.setT(0); document.body.dataset.pronto='1'; };
+  const espera=Promise.all(['900 80px Archivo','800 60px Archivo','600 30px Archivo'].map(f=>document.fonts.load(f).catch(()=>null)));
+  Promise.race([espera.then(()=>document.fonts.ready),new Promise(r=>setTimeout(r,8000))]).then(pronto,pronto);
+});`;
+
+// cena: { tipo, duracao, legendas: [{ inicio, fim, palavras: [{ p, inicio, fim }] }], fotos: [{ arquivo, credito, inicio, fim }],
+//         dados: { tela, editoria, destaque, fonte, indice, total, rotulo, serie } }
+function htmlAnimado(cena) {
+  const d = cena.dados || {}, tipo = cena.tipo;
+  let h = cabeca().replace('</style>', CSS_ANIM + '</style>');
+  const manchete = palavrasDaManchete(d.tela || (tipo === 'fechamento' ? 'Siga o *Giro 60*' : ''))
+    .map(w => `<span class="w${w.am ? ' am' : ''}">${esc(w.p)}</span>`).join(' ');
+  if (tipo === 'fechamento') {
+    h += logo(190, 560, 150);
+    h += `<div class="manchete" data-caber style="top:860px;height:260px;justify-content:center;text-align:center"><div style="font-size:96px">${manchete}</div></div>`;
+    h += `<div id="sub" style="position:absolute;left:80px;right:80px;top:1170px;text-align:center;font-size:44px;font-weight:600;color:${COR.cinza};line-height:1.3;opacity:0">` +
+      `As notícias que importam, rápido.<br>Checadas em 2 veículos, ${esc(d.rotulo || 'duas vezes por dia')}.</div>`;
+  } else {
+    h += logo(60, 60, 64);
+    h += `<div class="data">${esc(d.rotulo || '')}</div>`;
+    if (tipo === 'cena' && d.total) h += '<div class="pontos">' + Array.from({ length: d.total }, (_, i) =>
+      i + 1 < d.indice ? '<i class="feito"></i>' : i + 1 === d.indice ? '<i class="agora"><b></b></i>' : '<i></i>').join('') + '</div>';
+    const etiqueta = tipo === 'gancho' ? (d.serie || 'Giro de notícias') : d.editoria;
+    if (etiqueta) h += `<div class="etiqueta" style="opacity:0;background:${tipo === 'gancho' ? COR.vermelho : corEditoria(d.editoria)}">${esc(etiqueta)}</div>`;
+    h += `<div class="manchete" data-caber><div>${manchete}</div></div>`;
+    const tamDestaque = String(d.destaque || '').length <= 12 ? '' : String(d.destaque).length <= 20 ? ' style="font-size:70px"' : ' style="font-size:54px"';
+    const fotos = (cena.fotos || []).map(f => `<img class="fx" src="${arq(f.arquivo)}">`).join('');
+    h += `<div class="foto" style="opacity:0">` + (fotos ||
+      `<div class="semfoto" style="color:${corEditoria(d.editoria)}">${tipo === 'cena' ? d.indice : '60'}</div>`) +
+      `<div class="credito"><span id="cred">${fotos ? 'Imagem ilustrativa' : ''}</span>${d.fonte ? `<b id="fonte" style="opacity:0">Fonte: ${esc(d.fonte)}</b>` : ''}</div>` +
+      (d.destaque ? `<div class="destaque"${tamDestaque}>${esc(d.destaque)}</div>` : '') + '</div>';
+  }
+  h += `<div class="legenda" id="leg"${tipo === 'fechamento' ? ' style="top:1420px"' : ''}><div id="legt"></div></div>`;
+  const dados = { tipo, duracao: cena.duracao, destaque: d.destaque || '',
+    legendas: (cena.legendas || []).map(l => ({ inicio: l.inicio, fim: l.fim, palavras: l.palavras.map(w => [w.p, w.inicio, w.fim]) })),
+    fotos: (cena.fotos || []).map(f => ({ inicio: f.inicio, fim: f.fim, credito: f.credito || '' })) };
+  const { contagem } = require('./animacao');
+  return h + '<script>window.C=' + JSON.stringify(dados).replace(/</g, '\\u003c') + ';' + SCRIPT_ANIM(contagem.toString()) + '</script></body></html>';
+}
+
 // ------------------------------------------------------------------ renderização
 // O servidor do GitHub (ubuntu-latest) já vem com o Google Chrome; aqui só apontamos para ele.
 const CHROME = process.env.CHROME_PATH || ['/usr/bin/google-chrome', '/usr/bin/chromium', '/usr/bin/chromium-browser',
@@ -132,4 +256,4 @@ async function renderizar(telas) {
   return telas.map(t => t.destino);
 }
 
-module.exports = { LARGURA, ALTURA, COR, htmlTela, renderizar, destacar, corEditoria };
+module.exports = { LARGURA, ALTURA, COR, htmlTela, htmlAnimado, palavrasDaManchete, renderizar, abrirNavegador, destacar, corEditoria };
