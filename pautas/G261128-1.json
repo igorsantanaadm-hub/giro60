@@ -676,6 +676,14 @@
     {
       "ts": "2026-11-28T10:41:45.570Z",
       "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-11-28T10:42:31.229Z",
+      "acao": "tiktok agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-11-28T10:42:35.272Z",
+      "acao": "youtube agendado pelo Buffer"
     }
   ],
   "telegram_msg": 73,
@@ -716,5 +724,21 @@
     "problemas": [],
     "versao": 1,
     "aprovado_em": "2026-11-28T10:41:45.570Z"
+  },
+  "redes": {},
+  "falhas_publicacao": 0,
+  "buffer_auto": {
+    "tiktok": {
+      "id": "6b0ab00d669c22f85de5efe7",
+      "quando": null,
+      "conta": "canalgiro60",
+      "criado_em": "2026-11-28T10:42:31.229Z"
+    },
+    "youtube": {
+      "id": "6b0ab0180a3bd455b4266269",
+      "quando": null,
+      "conta": "Giro 60",
+      "criado_em": "2026-11-28T10:42:35.272Z"
+    }
   }
 }
