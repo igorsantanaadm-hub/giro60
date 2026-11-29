@@ -1,7 +1,7 @@
 {
   "id": "G261129-1",
   "criada_em": "2026-11-29T09:27:21.967Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -616,6 +616,10 @@
     {
       "ts": "2026-11-29T10:03:38.404Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-11-29T10:23:47.084Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 95,
@@ -658,6 +662,7 @@
       "adicionada_em": "2026-11-24T00:00:00.000Z"
     },
     "problemas": [],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-11-29T10:23:47.084Z"
   }
 }
