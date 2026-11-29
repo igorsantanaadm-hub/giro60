@@ -1,7 +1,7 @@
 {
   "id": "G261129-1",
   "criada_em": "2026-11-29T09:27:21.967Z",
-  "status": "aprovada",
+  "status": "com_video",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -612,14 +612,52 @@
     {
       "ts": "2026-11-29T09:58:52.420Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-11-29T10:03:38.404Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 95,
   "mensagens": [
     93,
     94,
-    95
+    95,
+    98
   ],
   "aprovada_em": "2026-11-29T09:58:52.420Z",
-  "producao_pedida": "2026-11-29T09:58:52.420Z"
+  "producao_pedida": "2026-11-29T09:58:52.420Z",
+  "video": {
+    "produzido_em": "2026-11-29T10:03:38.404Z",
+    "duracao": 65.2,
+    "tamanho_mb": 13.1,
+    "file_id": "BAACAgEAAxkDAANiawv4ekYpHCTJRnsG0zotsxX9U0oAAqIGAAJDomBEWqGijV9agDE9BA",
+    "telegram_msg": 98,
+    "prompts": [
+      "football stadium in montevideo",
+      "soccer team celebration",
+      "football stadium in montevideo",
+      "mosquito prevention campaign Brazil",
+      "health worker vaccination",
+      "mosquito prevention campaign Brazil",
+      "Supreme Court Brazil building",
+      "courtroom gavels and law books",
+      "Supreme Court Brazil building",
+      "smoke over amazon city",
+      "hospital exterior Brazil"
+    ],
+    "minutos_producao": 4.1,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1
+  }
 }
