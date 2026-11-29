@@ -1,0 +1,619 @@
+{
+  "id": "G261129-1",
+  "criada_em": "2026-11-29T09:27:21.967Z",
+  "status": "aguardando",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2026-11-29T10:30:00.000Z"
+  },
+  "vence_em": "2026-11-29T18:27:21.967Z",
+  "tema": "Palmeiras conquista a Copa Libertadores da América · Dia D contra a dengue mobiliza 11 estados devido ao El Niño · Decisão do STF sobre dosimetria pode beneficiar condenados · Fumaça de queimadas causa intoxicações e internações no Pará",
+  "noticias": [
+    {
+      "manchete": "Palmeiras conquista pela quarta vez a Libertadores da América",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/palmeiras-conquista-pela-quarta-vez-libertadores-da-america",
+      "assunto": "Palmeiras conquista a Copa Libertadores da América",
+      "editoria": "esportes",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Palmeiras conquistou pela quarta vez a Copa Libertadores da América ao vencer o Estudiantes de La Plata por 1 a 0.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O gol da partida foi marcado pelo paraguaio Ramón Sosa aos 6 minutos do segundo tempo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A partida ocorreu neste sábado, no Estádio Centenário, em Montevidéu, no Uruguai.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Com a conquista, o técnico Abel Ferreira chegou ao terceiro título do torneio continental.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O Palmeiras conquistou pela quarta vez a Copa Libertadores da América ao vencer o Estudiantes de La Plata por 1 a 0, com gol de Ramón Sosa, em partida realizada no sábado (28/11/2026) no Estádio Centenário, em Montevidéu.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "28/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Palmeiras conquista pela quarta vez a Libertadores da América | Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/palmeiras-conquista-pela-quarta-vez-libertadores-da-america",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Sat, 28 Nov 2026 23:00:00 GMT",
+          "trecho": "Esportes Palmeiras conquista pela quarta vez a Libertadores da América Ramon Sosa comemora após fazer o gol que deu o título da Libertadores 2026 ao Palmeiras Com um gol do paraguaio Ramón Sosa, aos 6 minutos do segundo tempo, o Palmeiras superou o Estudiantes de La Plata (Argentina) por 1 a 0 e sagrou-se tetracampeão da Libertadores (1999, 2020, 2021 e 2026). [...] A conquista foi comemorada neste sábado (28), no Estádio Centenário, em Montevidéu, no Uruguai. Quem também brilhou na partida foi o goleiro Carlos Miguel, ao fazer defesas decisivas e evitar o empate que levaria a decisão para a prorrogação e, possivelmente, para os pênaltis. Com mais esta taça, o técnico português Abel Ferreira chega ao terceiro título do torneio mais importante da América do Sul. [...] Faltou futebol e sobrou provocação: o árbitro venezuelano Jesús Valenzuela precisou aplicar seis cartões amarelos apenas n",
+          "completo": "Esportes Palmeiras conquista pela quarta vez a Libertadores da América Ramon Sosa comemora após fazer o gol que deu o título da Libertadores 2026 ao Palmeiras Com um gol do paraguaio Ramón Sosa, aos 6 minutos do segundo tempo, o Palmeiras superou o Estudiantes de La Plata (Argentina) por 1 a 0 e sagrou-se tetracampeão da Libertadores (1999, 2020, 2021 e 2026). A conquista foi comemorada neste sábado (28), no Estádio Centenário, em Montevidéu, no Uruguai. Quem também brilhou na partida foi o goleiro Carlos Miguel, ao fazer defesas decisivas e evitar o empate que levaria a decisão para a prorrogação e, possivelmente, para os pênaltis. Com mais esta taça, o técnico português Abel Ferreira chega ao terceiro título do torneio mais importante da América do Sul. Na próxima semana, no domingo (6 de dezembro), o Verdão poderá dar nova volta olímpica, já que disputa a final da Copa do Brasil contra o Grêmio, na Arena Mané Garrincha, em Brasília. Primeira etapa Um primeiro tempo de emoções raras. Com mais posse de bola, o Palmeiras teve dificuldade para impor sua superioridade técnica. A melhor chance saiu dos pés de Lucas Evangelista, que fez boa jogada individual e acertou a trave após desvio de Marcos Rojo. Faltou futebol e sobrou provocação: o árbitro venezuelano Jesús Valenzuela precisou aplicar seis cartões amarelos apenas na etapa inicial, sendo três para palmeirenses (Flaco López, Giay e Carlos Miguel) e três para os argentinos (González Pírez, Tiago Palacios e Marcos Rojo). Segunda etapa Na volta do intervalo, Abel Ferreira substituiu Piquerez por Arthur, a pedido do próprio lateral. A jogada do gol da vitória nasceu justamente pela esquerda: Marlon Freitas passou para Arthur, que cruzou para a grande área. O colombiano Jhon Arias escorou de cabeça e deu uma bela assistência para o arremate de primeira de Ramón Sosa, sem chances para o goleiro uruguaio Fernando Muslera. Em desvantagem, os argentinos foram para cima, mas pararam em Carlos Miguel, que defendeu uma bicicleta de Guido Carrillo e uma cabeçada à queima-roupa de Edwuin Cetré. Mesmo com os acréscimos no fim do segundo tempo, nada foi capaz de conter a festa palmeirense. Ramon Sosa comemora após fazer o gol que deu o título da Libertadores 2026 ao Palmeiras Palestinians inspect the site of an Israeli airstrike, according to the Gaza Health Ministry, in Gaza City, November 28, 2026. REUTERS/Dawoud Abu Alkas Internacional Médicos Sem Fronteiras condena ataque que matou 2 funcionários em Gaza Brasília (DF), 28/11/2026 -Grécia encontra dois migrantes mortos e resgata 41 perto de Creta. Frame Reuters/Proibida reprodução Internacional Grécia encontra dois migrantes mortos e resgata 41 perto de Creta Brasília (DF), 28/11/2026 - Live Lula com a Juventude. Print @LulaOficial/Youtube São Paulo (SP)-05/08/2026 . Movimento no Metrô Linha Vermelha,no segundo dia da greve dos trens. Foto: Paulo Pinto/Agencia Brasil Brasília (DF), 28/11/2026 -Exército israelense mata dois trabalhadores dos Médicos Sem Fronteiras. Frame Reuters/Proibida reprodução Internacional Exército israelense mata dois trabalhadores dos Médicos Sem Fronteiras Ver mais",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Palmeiras vence Estudiantes e conquista o tetracampeonato da Libertadores | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/libertadores-da-america/palmeiras-vence-estudiantes-e-conquista-o-tetracampeonato-da-libertadores",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Sat, 28 Nov 2026 22:04:49 GMT",
+          "trecho": "Palmeiras vence Estudiantes e conquista o tetracampeonato da Libertadores Clube paulista volta ao topo do continente após cinco anos. Com o resultado, Abel Ferreira conquista seu 12º título no comando do Verdão Annie Figueiredo, da CNN Brasil O Palmeiras conquistou o tetracampeonato da Copa Libertadores. O título da competição veio após vencer o Estudiantes por 1 a 0 neste sábado (28), no Estádio Centenario, em Montevidéu. [...] Com o título do Palmeiras, o Brasil ficou com 26 títulos na Copa da Libertadores da América. O equilíbrio entre os países mudou nos últimos anos. A Argentina manteve a liderança durante décadas, mas os clubes brasileiros reduziram a diferença com uma sequência de conquistas recentes. Desde 2019, Flamengo, Palmeiras, Botafogo e Fluminense levantaram a taça e ampliaram a presença do Brasil entre os campeões. [...] O Palmeiras chegou à sua oitava final de Libertador",
+          "completo": "Palmeiras vence Estudiantes e conquista o tetracampeonato da Libertadores Clube paulista volta ao topo do continente após cinco anos. Com o resultado, Abel Ferreira conquista seu 12º título no comando do Verdão Annie Figueiredo, da CNN Brasil O Palmeiras conquistou o tetracampeonato da Copa Libertadores. O título da competição veio após vencer o Estudiantes por 1 a 0 neste sábado (28), no Estádio Centenario, em Montevidéu. Ramón Sosa foi o autor do gol do título. O meio-campista balançou as redes no início da segunda etapa. Marlon Freitas encontrou Arthur na esquerda, o lateral dominou e fez o cruzamento. Depois do toque de cabeça de Arias, Sosa apareceu na área e desviou para marcar o gol do título do Verdão. Palmeiras conquista o tetracampeonato O Palmeiras chegou à sua oitava final de Libertadores e conquistou o quarto título de sua história. Campeão em 1999, 2020, 2021 e, agora, em 2026, o clube paulista voltou ao topo do continente após cinco anos. Com o resultado, Abel Ferreira conquistou seu 12º título no comando da equipe, o terceiro do torneio continental. Como foi o jogo O primeiro tempo foi marcado pela disputa física e com poucas oportunidades de gol. A grande chance da primeira etapa foi do Palmeiras. Aos 44 minutos, Lucas Evangelista invadiu a área e deixou o zagueiro do Estudiantes no chão antes de finalizar. A bola acertou a trave. Na sequência, Sosa tentou o chute, a bola voltou para Evangelista e Muslera ficou com a bola. Na segunda etapa, o Palmeiras abriu o placar. Aos 6 minutos, Marlon Freitas encontrou Arthur na esquerda. O lateral dominou e fez o cruzamento. Depois do toque de cabeça de Arias, Ramón Sosa apareceu na área e balançou as redes para o Verdão. O Estudiantes tentou reagir aos 10 minutos. Cetré entrou e no primeiro lance descolou um cruzamento para Carrillo, que tentou uma bicicleta. Carlos Miguel fez grande defesa e salvou o Palmeiras. O Estudiantes criou várias oportunidades para empatar. Após um cruzamento, Cetré cabeceou na segunda trave, mas Carlos Miguel fez grande defesa. O clube argentino manteve a pressão ofensiva, mas não conseguiu empatar a partida. Brasil e Argentina disputaram 26º título e hegemonia na Libertadores Com o título do Palmeiras, o Brasil ficou com 26 títulos na Copa da Libertadores da América. O equilíbrio entre os países mudou nos últimos anos. A Argentina manteve a liderança durante décadas, mas os clubes brasileiros reduziram a diferença com uma sequência de conquistas recentes. Desde 2019, Flamengo, Palmeiras, Botafogo e Fluminense levantaram a taça e ampliaram a presença do Brasil entre os campeões. Os argentinos, por outro lado, não conquistam a Libertadores desde 2018, quando o River Plate venceu o Boca Juniors na final. A sequência de títulos brasileiros igualou o ranking por países em 2025, e a decisão deste ano colocou o Brasil na liderança isolada. Final reeditou decisão histórica de 1968 Na final da Libertadores de 1968, os argentinos levaram a melhor em uma decisão que precisou de três partidas. Na ida, em La Plata, venceram por 2 a 1. Na volta, no Pacaembu, o Palmeiras ganhou por 3 a 1, resultado que levou a disputa para um terceiro confronto. O desempate aconteceu no Estádio Centenario, em Montevidéu, o mesmo palco escolhido para a final de 2026. Na ocasião, o Estudiantes venceu por 2 a 0 e conquistou sua primeira Libertadores. Quase seis décadas depois, os dois clubes voltaram a se enfrentar no estádio uruguaio, desta vez em jogo único. Em 2026, para alegria alviverde, o Palmeiras levou a melhor.",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    },
+    {
+      "manchete": "Dia D contra a dengue mobiliza 11 estados; governo alerta para risco de aumento de casos com super El Niño",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTHJtY1RXdEtSeDFYNmRqRTRWc080TlIzZ0dVM3BWcTJfVWZNT2xLTkhrdW96UjRaUElHZGc2M3cyX09EcFA0eWlkUC00bjQ3cVctejBpd0p2SmtLSTY1ZVRXaklYRHo4Tk9YWWlBNUttczluRF95NGhUQi04QkxMTzR1SUNvYVZsVW9yY0tFVkFzM0FGSWZmUVpjTVdULVNFY2dvNjVLZ3RGeUVMQ3NuN2VtMDdndWhGQ0t0QWxTNlVlc1l4Tmh1MU1XTmY4NmdqUHBTVUhXTlNQMmV1UjU4SFVfdVV0amE1cXJRMGdRZm81Q2dabnp6Q0tUVdIBigJBVV95cUxPVk5paTVYajVnQXpFb0NhZnU4REY4UnZJS0hVODE4emU3QmkzSWxmOWRiZ2ZjWUNHMnM5ajJRMU4wYmtmUFNWUWZjekE2Zl9tQW9aTS14dy1EaGRuZHdDNTMxMnJ6MVVKNFpaeEtmcE9mQ29lWEp0WWRBX253V2xoRUZ2NGpZdkd1bmtrWGY1N0tXd2w4SDY4MUMyWHZsdHdDTHQ3bC1VUDh5QjA5RHVVbmlqZk9XUjdiUG9ON3FqOGxqVVdCVWMxTnFpS1FFVFhmVG0wakRfVDhjaUpmNFpZMUF5VEdDYUhET3gwWW50SDdXOXdNOVY3N3Z4OGNqczJLQlZQZDZnOWVfQQ?oc=5",
+      "assunto": "Dia D contra a dengue mobiliza 11 estados devido ao El Niño",
+      "editoria": "saúde e ciência",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O governo federal promoveu um Dia D de mobilização nacional contra a dengue, zika e chikungunya, com ações em 11 unidades da federação.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "g1",
+              "Agência Brasil",
+              "gov.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Segundo o Ministério da Saúde, o Brasil registrou 489,1 mil casos prováveis de dengue de janeiro a outubro de 2026, representando uma queda de 67% em relação ao mesmo período de 2025.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "Agência Brasil",
+              "gov.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "As autoridades alertaram para o risco de aumento de casos em razão do fenômeno El Niño, que favorece a proliferação do Aedes aegypti.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": true,
+            "veiculos": [
+              "g1",
+              "Agência Brasil",
+              "gov.br",
+              "rs.gov.br"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O Ministério da Saúde e estados brasileiros realizaram o Dia D de combate à dengue, zika e chikungunya para intensificar a prevenção antes do período de maior transmissão.",
+        "ressalvas": "A matéria do G1 menciona um número diferente de casos prováveis (quase 586 mil para o conjunto das três doenças), enquanto Agência Brasil e Governo Federal especificam 489,1 mil casos prováveis de dengue de janeiro a outubro.",
+        "lados": "",
+        "data_do_fato": "28/11/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente (data do fato em 28/11/2026) e amplamente confirmada por fontes oficiais do governo e grande imprensa.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Dengue no Brasil: Dia D mobiliza 11 estados contra o El Niño | G1",
+          "url": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/dia-d-contra-a-dengue-mobiliza-11-estados-governo-alerta-para-risco-de-aumento-de-casos-com-super-el-nino.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Sun, 29 Nov 2026 00:04:36 GMT",
+          "trecho": "Outra iniciativa adotada durante o Dia D foi a liberação de mosquitos com a bactéria Wolbachia, utilizada para reduzir a transmissão dos vírus da dengue, zika e chikungunya. A bactéria dificulta a multiplicação desses vírus no organismo do mosquito, diminuindo sua capacidade de transmiti-los às pessoas. Técnicos realizaram a soltura dos insetos na aldeia Amambai, em Mato Grosso do Sul, e no município de Garanhuns, em Pernambuco. [...] Como parte da estratégia de prevenção, o Ministério da Saúde informou que vai enviar orientações diretamente para os celulares de mais de 30 milhões de brasileiros. As mensagens serão direcionadas a moradores de municípios considerados de maior risco para a transmissão das doenças provocadas pelo Aedes aegypti. [...] Apesar da diminuição, as autoridades alertam que a população não deve abandonar os cuidados para evitar a reprodução do mosquito.O ministro da",
+          "completo": "Ações de combate ao mosquito da dengue marcam o sábado pelo Brasil Ações de combate ao mosquito da dengue marcam o sábado pelo Brasil Adicione o g1 como Fonte Preferida no Google Adicionar Este sábado (28) foi de mobilização nacional contra a dengue em 11 estados brasileiros. Agentes de saúde percorreram casas, vistoriaram terrenos e orientaram moradores sobre como eliminar possíveis criadouros do Aedes aegypti, mosquito transmissor da dengue, zika e chikungunya. A preocupação das autoridades é com a possível intensificação do fenômeno climático El Niño, que pode favorecer condições para a proliferação do mosquito e aumentar o risco de transmissão das doenças nos próximos meses. Em Belo Horizonte, equipes de combate às endemias mapearam áreas de risco e identificaram locais com materiais descartados que podem acumular água. A ação contou até com a participação de uma pessoa fantasiada de mosquito, que ajudou a chamar a atenção da população para os cuidados necessários. Dia D contra a dengue contou com a participação de uma pessoa fantasiada de mosquito. — Foto: Reprodução A aposentada Marisa Gorino Alves recebeu uma equipe de combate às endemias, que vistoriou diferentes pontos da casa. Ela contou que costuma verificar os objetos que podem acumular água, principalmente depois das chuvas, mas reconhece que é preciso manter a atenção. Na Bahia, agentes de saúde percorreram residências em busca de possíveis criadouros do mosquito. O trabalho inclui a identificação de recipientes e objetos que possam acumular água parada. Quase 586 mil casos prováveis Segundo o Ministério da Saúde, o Brasil registrou quase 586 mil casos prováveis das três doenças em 2026. A maior parte corresponde à dengue, com 509,8 mil notificações. Os números representam uma queda em relação ao período de janeiro a outubro do ano passado. No caso da dengue, a redução foi de 67%, segundo os dados apresentados pelo ministério. Apesar da diminuição, as autoridades alertam que a população não deve abandonar os cuidados para evitar a reprodução do mosquito.O ministro da Saúde, Alexandre Padilha, afirmou que o objetivo é antecipar as ações de prevenção antes do período de maior transmissão da dengue no país. \"Estamos começando o trabalho em todo o Brasil antes dos casos de dengue começarem a ter um grande crescimento. Tudo isso aumenta o risco de aumento da transmissão da dengue, que é no início do ano. Esse é o período crítico de casos de dengue no Brasil. Estamos mobilizando as equipes, a população de forma antecipada\", afirmou. Orientações pelo celular Como parte da estratégia de prevenção, o Ministério da Saúde informou que vai enviar orientações diretamente para os celulares de mais de 30 milhões de brasileiros. As mensagens serão direcionadas a moradores de municípios considerados de maior risco para a transmissão das doenças provocadas pelo Aedes aegypti. Outra iniciativa adotada durante o Dia D foi a liberação de mosquitos com a bactéria Wolbachia, utilizada para reduzir a transmissão dos vírus da dengue, zika e chikungunya. A bactéria dificulta a multiplicação desses vírus no organismo do mosquito, diminuindo sua capacidade de transmiti-los às pessoas. Técnicos realizaram a soltura dos insetos na aldeia Amambai, em Mato Grosso do Sul, e no município de Garanhuns, em Pernambuco.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Estados fazem Dia D contra dengue, zika e chikungunya | Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/estados-fazem-dia-d-contra-dengue-zika-e-chikungunya",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Sat, 28 Nov 2026 19:07:00 GMT",
+          "trecho": "Padilha lembrou que a pasta trabalho com uma previsão de risco de aumento de casos no país em 2027 em razão do super El Niño que, entre outras coisas, provoca o aumento da temperatura média e chuvas acima da média. “Estamos mobilizando as equipes, a população, de forma antecipada. É agora, antes de começar a transmissão, que a população aprende a cuidar da sua casa, do seu comércio, dos espaços que têm maior risco de transmissão”, completou Padilha. Programação [...] Super El Niño Diante dos possíveis impactos do El Niño, a pasta atualizou o Plano de Contingência Nacional e orientou gestores estaduais e municipais a intensificarem a vigilância, medidas de eliminação de criadouros e ações de bloqueio da transmissão. Uma das novidades é o painel de estratificação de risco intramunicipal, que contempla municípios brasileiros com mais de 50 mil habitantes, totalizando 675 cidades. [...] Dez ",
+          "completo": "Saúde Estados fazem Dia D contra dengue, zika e chikungunya Brasília (DF) 28/11/2026 O Ministro da Saúde, Alexandre Padilha, participa em Taguatinga, região administrativa do DF, do Dia D de combate à dengue, Zika e chikungunya, com ações de prevenção e controle do mosquito Aedes aegypti em todo o país. Foto: Fabio Rodrigues-Pozzebom/ Agência Brasil Dez estados e o Distrito Federal têm ações programadas neste sábado (28) para o Dia D de combate à dengue, zika e chikungunya, incluindo estratégias de prevenção e controle do mosquito Aedes aegypti. Para reforçar a mobilização, o Ministério da Saúde vai enviar mensagens personalizadas pelo whatsApp e pelo canal Gov.br para mais de 30 milhões de pessoas, com orientações sobre como evitar a proliferação do mosquito e prevenir as doenças. Durante ação no Distrito Federal, o ministro da Saúde, Alexandre Padilha, avaliou que a proposta é ampliar o envolvimento da população no combate ao Aedes, sobretudo diante da aproximação do período de maior transmissão das arboviroses. “Estamos começando o trabalho em todo o Brasil antes dos casos de dengue começarem a ter um grande crescimento”, disse, ao se referir ao período de fevereiro a maio como “crítico” de casos de dengue. Padilha lembrou que a pasta trabalho com uma previsão de risco de aumento de casos no país em 2027 em razão do super El Niño que, entre outras coisas, provoca o aumento da temperatura média e chuvas acima da média. “Estamos mobilizando as equipes, a população, de forma antecipada. É agora, antes de começar a transmissão, que a população aprende a cuidar da sua casa, do seu comércio, dos espaços que têm maior risco de transmissão”, completou Padilha. Programação Além de ações educativas, mobilizações comunitárias, passeios ciclísticos, orientações sobre o ciclo de vida do mosquito e solturas de mosquitos com a bactéria Wolbachia, há a previsão de liberação de insetos estéreis no território indígena em Amambai (MS). Em nota, o ministério informou que a atividade marca o início da implementação da estratégia no território. Em Garanhuns (PE), a primeira liberação de mosquitos com Wolbachia também está prevista para este sábado. A programação conta com a participação de representantes da própria pasta, gestores locais e estaduais, profissionais de saúde e agentes de combate às endemias. Números Dados do ministério indicam que, de janeiro a outubro deste ano, o Brasil registrou 489,1 mil casos prováveis de dengue, uma redução de 67% em comparação ao mesmo período de 2025, quando foram contabilizados 1,5 milhão de casos. Segundo a pasta, a eliminação de criadouros do Aedes aegypti continua sendo a principal medida de prevenção, com atuação conjunta de gestores, serviços de saúde, equipes de agentes de combate às endemias e população. “O Ministério da Saúde orienta que as pessoas eliminem recipientes que possam acumular água e mantenham os cuidados de prevenção ao longo de todo o ano.” Super El Niño Diante dos possíveis impactos do El Niño, a pasta atualizou o Plano de Contingência Nacional e orientou gestores estaduais e municipais a intensificarem a vigilância, medidas de eliminação de criadouros e ações de bloqueio da transmissão. Uma das novidades é o painel de estratificação de risco intramunicipal, que contempla municípios brasileiros com mais de 50 mil habitantes, totalizando 675 cidades. “Estudos científicos realizados no Brasil e em outros países demonstram que mais da metade dos casos de arboviroses podem se concentrar em áreas específicas do território, evidenciando a importância da metodologia para a definição de áreas prioritárias”, detalhou o ministério. Método Wolbachia Uma das estratégias de controle da transmissão de arboviroses é o método Wolbachia que, atualmente, beneficia 5,94 milhões de brasileiros em 16 municípios que concluíram as liberações de mosquitos. Outros 44 municípios, de acordo com a pasta, encontram-se em diferentes etapas de implementação do método. A bactéria Wolbachia contamina o Aedes e faz com que haja redução da transmissão das doenças. “Vamos chegar a 10 milhões \\[de pessoas beneficiadas pelo método] até o começo de 2027. E a mais 10 milhões até o final de 2027. A Wolbachia, onde está sendo utilizada, chegou a reduzir em quase 70% a transmissão de casos de dengue”, disse o ministro. Vacina Padilha voltou a chamar a atenção da população para a vacinação contra a dengue, atualmente disponível em duas doses para crianças e adolescentes com idade entre 10 e 14 anos. “Às vezes, a pessoa toma uma dose apenas e não toma a segunda dose. Tem que ir atrás das pessoas, ir às escolas, para garantir a segunda dose”, reforçou. “A vacina que nós temos disponível é internacional. O Ministério da Saúde compra quase toda a produção dessa vacina. Chegamos a ter um contrato, agora, com 18 milhões de doses. Nossa expectativa é que a gente continue chamando a atenção desse público para se vacinar contra a dengue”, concluiu. Prevenção da dengue deve começar agora, diz especialista Mosquitos ",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Governo Federal promove Dia D de Mobilização Nacional contra dengue, Zika e chikungunya — Secretaria de Comunicação Social",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/governo-federal-promove-dia-d-de-mobilizacao-nacional-contra-dengue-zikae-e-chikungunya",
+          "dominio": "gov.br",
+          "data": "Fri, 27 Nov 2026 21:04:00 GMT",
+          "trecho": "A eliminação de recipientes que possam acumular água é a principal medida de prevenção e exige a mobilização conjunta de gestores, serviços de saúde, agentes de combate às endemias e moradores. Ao todo, 11 unidades da Federação têm ações programadas para o Dia D, outras 12 tiveram programação ao longo da semana. [...] PREVENÇÃO E CONTROLE - Diante dos possíveis impactos do El Niño, que favorece a proliferação do Aedes aegypti, o Ministério da Saúde atualizou o Plano de Contingência Nacional para dengue, chikungunya e Zika e orientou gestores estaduais e municipais a intensificarem a vigilância, as medidas de eliminação de criadouros e as ações de bloqueio da transmissão a partir da identificação dos primeiros casos. [...] Neste sábado (28/11), o Governo Federal, por meio do Sistema Único de Saúde (SUS), mobiliza os estados e municípios para o Dia D de combate à dengue, Zika e chikungunya",
+          "completo": "Notícias SAÚDE Governo Federal promove Dia D de Mobilização Nacional contra dengue, Zika e chikungunya Combate a Dengue - Dia D A eliminação de recipientes que possam acumular água é a principal medida de prevenção. Foto: Sandro Araújo/Agência Saúde-DF Neste sábado (28/11), o Governo Federal, por meio do Sistema Único de Saúde (SUS), mobiliza os estados e municípios para o Dia D de combate à dengue, Zika e chikungunya, com ações de prevenção e controle do mosquito Aedes aegypti em todo o país. A iniciativa busca ampliar o envolvimento da população, especialmente diante da aproximação do período de maior transmissão das doenças, A eliminação de recipientes que possam acumular água é a principal medida de prevenção e exige a mobilização conjunta de gestores, serviços de saúde, agentes de combate às endemias e moradores. Ao todo, 11 unidades da Federação têm ações programadas para o Dia D, outras 12 tiveram programação ao longo da semana. Entre as atividades previstas pelo país, estão ações educativas, mobilizações comunitárias, passeios ciclísticos, orientações sobre o ciclo de vida do mosquito, solturas de mosquitos com Wolbachia e liberação de insetos estéreis no território indígena em Amambai (MS). A atividade marcará o início da implementação da estratégia no território. Em Garanhuns (PE), a primeira liberação de mosquitos com Wolbachia também está prevista para este sábado. QUEDA NOS CASOS - De janeiro a outubro deste ano, o Brasil registrou 489,1 mil casos prováveis de dengue, o que representa uma redução de 67% em comparação com o mesmo período de 2025, quando foram contabilizados 1,5 milhão de casos. O país registra, assim, dois anos consecutivos de tendência de redução. Apesar disso, os cuidados e as ações de prevenção precisam ser mantidos. PREVENÇÃO E CONTROLE - Diante dos possíveis impactos do El Niño, que favorece a proliferação do Aedes aegypti, o Ministério da Saúde atualizou o Plano de Contingência Nacional para dengue, chikungunya e Zika e orientou gestores estaduais e municipais a intensificarem a vigilância, as medidas de eliminação de criadouros e as ações de bloqueio da transmissão a partir da identificação dos primeiros casos. Entre as ações permanentes da pasta está o apoio à estratificação de risco, adotada no Brasil desde 2023. A metodologia permite identificar áreas com maior risco de transmissão das arboviroses (doenças transmitidas por mosquitos e carrapatos) dentro dos municípios e, assim, direcionar melhor as estratégias de controle do mosquito, otimizando os recursos disponíveis. O painel de estratificação de risco intramunicipal do Ministério da Saúde contempla 100% dos municípios brasileiros com mais de 50 mil habitantes, totalizando 675 cidades. Estudos científicos realizados no Brasil e em outros países demonstram que mais da metade dos casos pode se concentrar em áreas específicas do território, evidenciando a importância da metodologia para a definição de áreas prioritárias. Para viabilizar as ações de controle vetorial, o Ministério da Saúde distribuiu, em 2026, 224.599 quilos de larvicidas, 15.303 quilos de adulticidas para aplicação residual e 191,5 mil litros de inseticida utilizado na aplicação espacial a Ultra Baixo Volume (UBV), técnica conhecida como fumacê. MÉTODO WOLBACHIA - Uma das estratégias de controle da transmissão é o Método Wolbachia, que já beneficia 5,94 milhões de brasileiros em 16 municípios que concluíram as liberações de mosquitos. Outros 44 municípios encontram-se em diferentes etapas de implementação. A iniciativa consiste na liberação de mosquitos que possuem a bactéria Wolbachia, um microrganismo naturalmente presente em diversas espécies de insetos e que não representa risco à saúde humana ou ao meio ambiente. Quando presente no mosquito, a bactéria interfere no desenvolvimento dos vírus da dengue, Zika e chikungunya, dificultando sua multiplicação e transmissão. Após as liberações, os mosquitos com Wolbachia se reproduzem com os que já estão presentes na natureza, transmitindo a bactéria às gerações seguintes. Com o tempo, ela se estabelece na população local de mosquitos, reduzindo sua capacidade de transmitir esses vírus e contribuindo para diminuir a ocorrência das doenças e seus impactos na saúde da população. Para 2027, está prevista a continuidade do método que deve beneficiar 10 milhões de pessoas. A estratégia é complementar às demais ações de prevenção e controle do Aedes aegypti, como a eliminação de criadouros e o manejo ambiental, e não substitui essas medidas. Nos municípios com implementação mais recente, o monitoramento epidemiológico terá continuidade para avaliar os efeitos da intervenção. VACINAÇÃO - A vacinação também integra as estratégias de enfrentamento à dengue. O SUS oferece o imunizante para crianças e adolescentes de 10 a 14 anos, faixa etária definida para a vacinação na rede pública. Até o momento, já foram administradas mais de 5,1 milhões de doses. DIA D MOBILIZAÇÃO NACIONAL - Mensagens personalizadas serão envia",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Secretaria da Saúde mobiliza municípios de todas as regiões do RS para o Dia D contra a Dengue - Secretaria da Saúde",
+          "url": "https://saude.rs.gov.br/secretaria-da-saude-mobiliza-municipios-de-todas-as-regioes-do-rs-para-o-dia-d-contra-a-dengue",
+          "dominio": "saude.rs.gov.br",
+          "data": "Mon, 23 Nov 2026 11:00:00 GMT",
+          "trecho": "De acordo com as projeções de sazonalidade que foram divulgadas pelo Ministério da Saúde e pela plataforma InfoDengue/Fiocruz, existe a possibilidade de que haja aumento do risco de transmissão das doenças nos próximos meses, principalmente por influência das condições climáticas associadas ao fenômenoEl Niño. Conforme o Painel da Dengue, até novembro de 2026, há registro no RS de 480 municípios infestados pelo mosquito. São três óbitos e 2.466 casos confirmados, dos quais 1990 são autóctones [...] Para preparar a chegada do verão, período de maior transmissão da dengue e de outras arboviroses como Zika e Chikungunya, a Secretaria da Saúde (SES), por meio da Divisão de Vigilância Ambiental do Centro Estadual de Vigilância em Saúde (Cevs), está mobilizando os municípios das 18 Coordenadorias Regionais de Saúde para desenvolverem ações de vigilância, prevenção e controle do mosquito transm",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Trama golpista: Decisão do STF sobre Lei da Dosimetria pode beneficiar 455 condenados por crimes graves",
+      "veiculo": "g1 Política",
+      "link": "https://g1.globo.com/politica/noticia/2026/11/29/trama-golpista-decisao-do-stf-sobre-lei-da-dosimetria-pode-beneficiar-455-condenados-por-crimes-graves.ghtml",
+      "assunto": "Decisão do STF sobre dosimetria pode beneficiar condenados",
+      "editoria": "política",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Supremo Tribunal Federal (STF) deve começar a julgar na sexta-feira (4) a validade da Lei da Dosimetria, o que pode beneficiar 455 condenados por crimes graves como a tentativa de abolição do Estado Democrático de Direito e golpe de Estado.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "infosaj.com.br",
+              "guaiba.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Segundo o STF, dos 455 condenados pelos crimes de golpe e tentativa de abolição, 432 estão em regime fechado, 11 em regime semiaberto e 12 em regime aberto.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Ministros avaliam de forma reservada que a tendência é que a norma seja confirmada pela maioria da Corte, podendo sofrer ajustes pontuais.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A aplicação da lei não é automática e cada caso terá que ser avaliado individualmente, cabendo ao ministro Alexandre de Moraes verificar os benefícios a partir do que for definido pelo plenário.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O STF deve iniciar em 4 de dezembro o julgamento sobre a validade da Lei da Dosimetria, decisão que pode beneficiar 455 condenados por crimes graves relacionados à trama golpista e aos atos de 8 de janeiro de 2023.",
+        "ressalvas": "O julgamento ainda vai acontecer (marcado para iniciar em 4 de dezembro), portanto a decisão e o benefício aos réus ainda são uma expectativa e dependem do voto dos ministros.",
+        "lados": "",
+        "data_do_fato": "29/11/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, o fato central está amplamente confirmado pelas matérias e há clareza sobre o escopo e o cronograma do julgamento.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Trama golpista: Decisão do STF sobre Lei da Dosimetria pode beneficiar 455 condenados por crimes graves | G1",
+          "url": "https://g1.globo.com/politica/noticia/2026/11/29/trama-golpista-decisao-do-stf-sobre-lei-da-dosimetria-pode-beneficiar-455-condenados-por-crimes-graves.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Sun, 29 Nov 2026 03:00:00 GMT",
+          "trecho": "- 598 firmaram acordo — os réus confessaram os crimes e devem cumprir condições como a prestação de serviços à comunidade; - 482 responderam por crimes menos graves como associação criminosa e incitação ao crime; - 200 pessoas permanecem presas; - 183 já cumprem as penas por condenações definitivas, 103 são em regime fechado, 3 em semiaberto e 77 domiciliares. [...] Pela trama golpista, a Primeira Turma do Supremo condenou 29 réus. O ex-presidente Jair Bolsonaro foi considerado o líder e recebeu a pena mais alta: 27 anos e três meses de prisão. A defesa do ex-presidente avalia que a dosimetria poderia levar a pena de Bolsonaro para pouco mais de 19 anos e, assim, ele poderia progredir de regime após três anos de prisão — sendo que já cumpriu o primeiro ano a maior parte em prisão domiciliar pelas condições de saúde. [...] Outra medida é que não se somam as penas dos crimes de golpe de es",
+          "completo": "O Supremo Tribunal Federal (STF) deve começar a julgar na sexta-feira (4) a validade da Lei da Dosimetria, que pode abrir caminho para a redução das penas do ex-presidente Jair Bolsonaro e de condenados pelos ataques de 8 de janeiro de 2023. Adicione o g1 como Fonte Preferida no Google Adicionar Ministros avaliam de forma reservada que a tendência é que a norma seja confirmada pela maioria da Corte, podendo sofrer ajustes pontuais . Com isso, cerca de 455 condenados pelos atos antidemocráticos de 8 de janeiro de 2023 e pela tentativa de golpe de estado podem ser beneficiados. Eles foram condenados por crimes graves: tentativa de abolição do Estado Democrático de Direito e golpe de Estado. Agora no g1 Agora no g1 No entanto, a eventual aplicação não é automática. Se confirmada a lei, cada caso terá que ser avaliado individualmente para um novo cálculo das penas e dos prazos para obtenção de benefícios, como a progressão de regime. A lei estabelece que a pena de crimes contra as instituições democráticas cometidos em “contexto de multidão” pode ser reduzida de um terço a dois terços. Isso, no entanto, não valeria para quem foi condenado por ter exercido papel de liderança ou pelo financiamento dos atos . Outra medida é que não se somam as penas dos crimes de golpe de estado (com penas maiores) e tentativa de abolição quando executados nas mesmas circunstâncias. O juiz passa a aplicar a pena do crime mais grave e, com isso, reduz a punição total menor. A lei também facilita a progressão de regime, que passa a ocorrer após o cumprimento de um sexto da pena. Se a lei for considerada constitucional, caberá ao ministro Alexandre de Moraes, relator das ações penais do golpe e dos atos de 8 de janeiro, verificar quais benefícios serão concedidos aos condenados a partir do que for definido pelo plenário do Supremo. As defesas e o Ministério Público podem pedir a revisão das penas a partir do julgamento. Segundo dados do STF, dos 455 condenados pelos crimes de golpe e tentativa de abolição: 432 estão em regime fechado, 11 em regime semiaberto e 12 em regime aberto. O levantamento aponta ainda que os ataques de 8 de janeiro e a trama golpista levaram a responsabilização, até o momento, de 1.535 réus: - 598 firmaram acordo — os réus confessaram os crimes e devem cumprir condições como a prestação de serviços à comunidade; - 482 responderam por crimes menos graves como associação criminosa e incitação ao crime; - 200 pessoas permanecem presas ; - 183 já cumprem as penas por condenações definitivas , 103 são em regime fechado, 3 em semiaberto e 77 domiciliares. Pela trama golpista, a Primeira Turma do Supremo condenou 29 réus. O ex-presidente Jair Bolsonaro foi considerado o líder e recebeu a pena mais alta: 27 anos e três meses de prisão. A defesa do ex-presidente avalia que a dosimetria poderia levar a pena de Bolsonaro para pouco mais de 19 anos e, assim, ele poderia progredir de regime após três anos de prisão — sendo que já cumpriu o primeiro ano a maior parte em prisão domiciliar pelas condições de saúde. Grupo em atos golpistas em Brasília (DF) em 8 de janeiro de 2023. — Foto: Jornal Nacional/ Reprodução O julgamento Os ministros vão começar a julgar no plenário virtual do Supremo, entre os dias 4 e 15 de dezembro, quatro ações que questionam a Lei da Dosimetria, promulgada pelo Congresso Nacional após a derrubada de veto do presidente Lula. As ações foram apresentadas ao Supremo por: - Associação Brasileira de Imprensa (ABI); - Federação PSOL e Rede Sustentabilidade; - Partido Democrático Trabalhista (PDT); - Federação Brasil da Esperança (formada por PT, PCdoB e PV). As ações questionam as mudanças no Código Penal e na Lei de Execução Penal para crimes contra a democracia. Alegam que há violação do princípio da proporcionalidade e da proteção constitucional da democracia e vício formal na lei. Em maio, o ministro Alexandre de Moraes suspendeu a aplicação da lei nas execuções penais relacionadas ao 8 de janeiro até a análise da Corte. Nos bastidores, ministros afirmam que a tendência é que o plenário confirme a lei. Segundo esses integrantes da Corte, a tendência seria finalizar o julgamento no plenário virtual, quando os votos são inseridos no sistema eletrônico da Corte. Não há impedimento para que algum ministro peça vista, ou seja, mais prazo para analisar a questão, ou que o caso seja discutido no plenário presencial. No Supremo, a análise da lei da dosimetria é apontada como uma alternativa melhor a uma discussão por anistia no Congresso pelo perdão dos crimes. O julgamento foi marcado por Moraes após um pedido dos presidentes do Senado, Davi Alcolumbre (União-AP), e da Câmara, Hugo Motta (Republicanos-PB) e é visto como um sinal do Supremo para tentar diminuir os embates com o Senado em meio à crise institucional instalada no próprio STF. Fachada do Supremo Tribunal Federal (STF), em Brasília, com estátua da Justiça em destaque. — Foto: Divulgação/STF",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Trama golpista: Decisão do STF sobre Lei da Dosimetria pode beneficiar 455 condenados por crimes graves",
+          "url": "https://infosaj.com.br/trama-golpista-decisao-do-stf-sobre-lei-da-dosimetria-pode-beneficiar-455-condenados-por-crimes-graves",
+          "dominio": "infosaj.com.br",
+          "data": "Sun, 29 Nov 2026 05:00:00 GMT",
+          "trecho": "Com isso, cerca de 455 condenados pelos atos antidemocráticos de 8 de janeiro de 2023 e pela tentativa de golpe de estado podem ser beneficiados. Eles foram",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Lei da Dosimetria pode beneficiar Bolsonaro e ao menos 454 condenados pelo 8 de Janeiro de 2023",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRHRRTUVIWkJsclVnUWh1d3Y2XzdEUHlvQld6VXQ2ZVhNbmcyODdzZ1FkOGE1WmNBQVktTllXVHh3Zll0eHNjcnMybjRkWm9CWlpWX2VMQWVYcXdxc0VsMEN5U3g2RkhiRzdhYnJyNnZ1bS1YV2ZVNGlGLXlVWUpJZ2FIampxbnVhTVlpTmNCeUdGdWZUdkR3WVFXNXFoMzlmaDVHZWRILXVNUmlsRktmSWEzXzBfUjNIeEE?oc=5",
+          "dominio": "guaiba.com.br",
+          "data": "2026-11-29",
+          "trecho": "Lei da Dosimetria pode beneficiar Bolsonaro e ao menos 454 condenados pelo 8 de Janeiro de 2023",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Fumaça de queimadas provoca 169 casos de intoxicação em Santarém, no Pará; criança foi internada em estado grave na UTI",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOMVc3ZWx4WWFTN1VPR0FpYlN6Q1A1WURKTmxaUkdrUDAwYXo4azI3bVFFV190VTNGQzhXeFRLRGZBTzU0UG0yd2R2ZjcxRVVSRHFkUTBRZ21zWnNwZ3VKdFJvR2hpNHdfTVAtY21XMzFLaUtZRVpsSnlsaU45ckhxWm1mOTc5cWVCN050UjVtTUhTajhjSmlYa05pclBpY1pTY0VuaXFvV1NmYXV1Y0tQQzkzTnpkTVZwckFmdVBoTDRHTWYzSHQ2TS1QR0d2dUV4cDhqV3QtZkJEV0tzeDhoUmNTcmh6TjhBY1d6MlJKOGtPUmpwZ2RVem5aMTJmTVZBRmxNOVZFUHNYdkHSAZoCQVVfeXFMTTdjNFV4aU9jS21oNEFNSUk0QXA0MmQ4NUxZeldsSjgyMjVPOGxvU0hzOElPRU5kUHk4VERMWk5UbUZtNWEwellnUENPVjFlbktrenowcVFwdFMwdTlMdlVCX1pydm9vdDBuUnR1c0dFZnhTWjBlVjZGZnIxdnVaSXhxdjNjZWszT2t5MUUxRl91Y1JNbEpWY0twVDZmRUVsYXRnNEkzSWxqVi04WVZTTVB6dnZpQ2lBNEhwWi1jdW4tamctSERGM0VaZVA0SFBtNHhzNGNld292UFlUMEVVNTdleFpkdmJrZGlmb05EVGpZenlyVjJWTWw0OU5pMDNSQm0zU19sRjNYSVlzWXBKZzNad3QxMG5ZNk1n?oc=5",
+      "assunto": "Fumaça de queimadas causa intoxicações e internações no Pará",
+      "editoria": "saúde e ciência",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A fumaça de queimadas provocou 169 casos de intoxicação em Santarém, no Pará, segundo a Prefeitura e reportagens.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "aliadosbrasiloficial.com.br",
+              "parawebnews.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Uma criança foi internada em estado grave na UTI pediátrica do Hospital Municipal devido aos efeitos da fumaça.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "aliadosbrasiloficial.com.br",
+              "folhadecuritiba.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A Prefeitura de Santarém decretou situação de emergência em saúde pública devido à fumaça das queimadas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              5,
+              6
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "parawebnews.com",
+              "oliberal.com"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A fumaça de queimadas provocou 169 casos de intoxicação em Santarém, no Pará, e levou à internação de uma criança em estado grave na UTI, resultando em decreto de emergência em saúde pública.",
+        "ressalvas": "A situação do El Niño e o avanço do fogo afetam outras comunidades, mas o foco do decreto e dos números é o município de Santarém.",
+        "lados": "",
+        "data_do_fato": "28/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas fontes e matérias recentes, sem extrapolações.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Fumaça em Santarém: 169 intoxicados e criança em estado grave | G1",
+          "url": "https://g1.globo.com/jornal-nacional/noticia/2026/11/28/fumaca-de-queimadas-provoca-169-casos-de-intoxicacao-em-santarem-no-para-crianca-foi-internada-em-estado-grave-na-uti.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Sat, 28 Nov 2026 23:48:53 GMT",
+          "trecho": "A Prefeitura de Santarém, no oeste do Pará, decretou situação de emergência em saúde pública por causa da fumaça das queimadas que atingem a região. Somente em novembro, foram registrados 169 casos de intoxicação por fumaça no município. Uma criança está internada em estado grave na Unidade de Terapia Intensiva (UTI) pediátrica do Hospital Municipal. Adicione o g1 como Fonte Preferida no Google Adicionar [...] Adicionar As queimadas avançam sobre territórios indígenas e ameaçam a saúde da população. Em Santarém, o índice de qualidade do ar chegou a 163 pontos, nível considerado insalubre. Outros oito municípios da região também apresentam poluição do ar, de acordo com monitoramento da Universidade Federal do Oeste do Pará (Ufopa). [...] Na aldeia indígena Portelinha, em Santarém, os próprios moradores tentam impedir que o fogo avance sobre a floresta e destrua o território há pelo menos ",
+          "completo": "A Prefeitura de Santarém, no oeste do Pará, decretou situação de emergência em saúde pública por causa da fumaça das queimadas que atingem a região. Somente em novembro, foram registrados 169 casos de intoxicação por fumaça no município. Uma criança está internada em estado grave na Unidade de Terapia Intensiva (UTI) pediátrica do Hospital Municipal. Adicione o g1 como Fonte Preferida no Google Adicionar As queimadas avançam sobre territórios indígenas e ameaçam a saúde da população. Em Santarém, o índice de qualidade do ar chegou a 163 pontos, nível considerado insalubre. Outros oito municípios da região também apresentam poluição do ar, de acordo com monitoramento da Universidade Federal do Oeste do Pará (Ufopa). Na aldeia indígena Portelinha, em Santarém, os próprios moradores tentam impedir que o fogo avance sobre a floresta e destrua o território há pelo menos duas semanas. A fumaça também tem provocado problemas respiratórios na comunidade, afetando principalmente crianças e idosos. \"Não está sendo fácil enfrentar tudo isso. Ficar observando as nossas crianças passarem mal, nossos idosos. O que nos resta é pedir socorro\", afirma Alex Matos Sousa, cacique da aldeia Portelinha. A fumaça densa também tem aumentado a procura por atendimento nas unidades de saúde de Santarém. Diante da situação, a Secretaria Municipal de Saúde orienta a população a evitar atividades ao ar livre e a exposição prolongada à fumaça. Fumaça densa tem aumentado a procura por atendimento nas unidades de saúde de Santarém. — Foto: Reprodução O risco de intoxicação levou a Arquidiocese de Santarém a recomendar que idosos, crianças e grávidas não participem das procissões do Círio da Conceição, que devem reunir cerca de 200 mil pessoas nas ruas da cidade neste domingo. A situação também preocupa moradores de outras comunidades indígenas da região. \"A gente se sente muito sufocado, a minha irmã está vindo da aldeia passando mal, com a visão e a garganta ruim\", relata o indígena Jadenilson Borari. Incêndios atingem sítio arqueológico em Alter do Chão Neste sábado (28), o fogo atingiu um sítio arqueológico no distrito turístico de Alter do Chão, em Santarém. Brigadistas trabalharam para controlar as chamas e impedir que o incêndio se espalhe. O Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama) mobilizou mais de 400 agentes e aeronaves para atuar no combate aos incêndios em 17 municípios da região. Segundo o órgão, a preocupação é que a situação se agrave em dezembro, quando os efeitos do fenômeno climático El Niño devem intensificar as condições favoráveis à propagação do fogo. \"Infelizmente os prognósticos são de que o período crítico do El Niñovai ser no mês de dezembro. Então, a ideia é a gente conseguir controlar o maior número de incêndios possíveis e trabalhar na fiscalização também para que não haja recorrência ação criminosa, como tem ocorrido em algumas algumas áreas\", explica Márcio Yule, coordenador de operação do Ibama.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Fumaça das queimadas leva 110 pessoas aos postos de saúde em Santarém",
+          "url": "https://www.paraterraboa.com/meio-ambiente/fumaca-das-queimadas-leva-110-pessoas-aos-postos-de-saude-em-santarem",
+          "dominio": "paraterraboa.com",
+          "data": "Thu, 26 Nov 2026 09:00:00 GMT",
+          "trecho": "A alta nas consultas e internações acompanhou a piora do ar na região, causada pelas queimadas e incêndios florestais que cobriram a cidade de fumaça. Em",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Fumaça de queimadas provoca 169 casos de intoxicação em Santarém, no Pará; criança foi internada em estado grave na UTI",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSFZXYk9BN19aYmpnMzJ5bnRkX1FuX3BXVU5TXzQxMTc1bV9xX0JuVXI3bmVmMUxha09NS0FyLXpjYmNVYnNYSVE2U1EwMUFTMi12bUhpaFB1X095ejEydXQtUndZYy1mNzJpRmNZSU93NW9yQ001ZEY0N2J1Z1dxXzB2ZENOU3FFbTFHTGJhdmtaRDlDbmFfalpBUUlaQlZWYmdvbm9LNmRwTDk2bjBON2J3RFZSQ0lZVWRieUp4Mno1UFpYNkExYTJiUWJrcy1sUnNUM3NWOElTZDBlamhFaENYa0tiQlhTYjMzSlA5MW5sakJYbndJUw?oc=5",
+          "dominio": "aliadosbrasiloficial.com.br",
+          "data": "2026-11-29",
+          "trecho": "Fumaça de queimadas provoca 169 casos de intoxicação em Santarém, no Pará; criança foi internada em estado grave na UTI",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Criança em estado grave na UTI por fumaça de queimadas em Santarém, no Pará",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNWN2d1MxRU1kdUUtVlBUd3Y1XzdhcjlhUW9UYU4zUW5SOGp3aTQxVlp1Ykl3QW15Uld2T0k2Z0hiVU96WjFKOHEyY084eWpuZ2RvY0RRWVBQeUJhRUtmaXZZc05QS1RVZlpweGFHWlZyRUNaYmg2U3g5ak9VSGVBUU13SE5ZNlNkb2dxaGFXS29mOHlUaGtRcVN1Z2RtTDRsMlAxWGtFMTByZw?oc=5",
+          "dominio": "folhadecuritiba.com.br",
+          "data": "2026-11-29",
+          "trecho": "Criança em estado grave na UTI por fumaça de queimadas em Santarém, no Pará",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Santarém decreta emergência em saúde pública após 169 casos de intoxicação por fumaça de queimadas",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX2V2WkdWUVVva2pWejV2MXBPQ2ZCRFRjc2RfTG9ZSkp5bFdGTkw4dXlZR1JQUVYzQmpidGJrdGtTOEV6U29ydERVaEJZeTZGbk1YSnNFQ1BPb3E0Q08zd2RZYlNjRWxYVVJaQW5BRVJHazdic3RBb2FxcWFKQ05HMWtIbUVlQVZkWHV4cDRSQUthSDJHZ2VYcFZyb1FCb2p6LWkyRGJxSEZsc2ctZWNfajhqc2FUUVV6WmVleU1FUU0?oc=5",
+          "dominio": "parawebnews.com",
+          "data": "2026-11-28",
+          "trecho": "Santarém decreta emergência em saúde pública após 169 casos de intoxicação por fumaça de queimadas",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Santarém decreta emergência em saúde pública por causa da fumaça das queimadas",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeHdnRTlRQnVVQjludWthUW9QLWdKVEJVMU4wbWNOVGdhY0ZsNWxpaWw3SjdTdzBmT2Q4TGVQMExFS3V4OTlOQUhoZWszVXlFOVdSZ0R0Q2tvTHNJTFBRS1ljQlA5aGJOMm43cmhEYzBxNmZOLUcwRi1aSFJqY2dzaTFfWlRTUzliWmphSkRYYy00czRUelE0SG1Vb0R1MGM0UlZ5YURvdFhTUUtmYkJaX2FEcHpwSmYzeEE?oc=5",
+          "dominio": "oliberal.com",
+          "data": "2026-11-27",
+          "trecho": "Santarém decreta emergência em saúde pública por causa da fumaça das queimadas",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "IA no carro vale a pena? O g1 testou o Gemini no Renault Boreal e conta os pontos fortes e fracos",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/carros/noticia/2026/11/29/ia-no-carro-vale-a-pena-o-g1-testou-o-gemini-no-renault-boreal-e-conta-os-pontos-fortes-e-fracos.ghtml",
+      "assunto": "Teste avalia funcionamento de inteligência artificial em automóveis",
+      "editoria": "tecnologia",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O g1 testou a inteligência artificial Gemini no automóvel Renault Boreal para avaliar pontos fortes e fracos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "midiacuiaba.com.br",
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O g1 testou a inteligência artificial Gemini em um carro Renault Boreal para avaliar pontos fortes e fracos.",
+        "ressalvas": "O conteúdo completo do teste não está detalhado nas matérias fornecidas, apenas a chamada.",
+        "lados": "",
+        "data_do_fato": "29/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado pelas matérias e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Valdemar vai se reunir com Lula para discutir indulto aos condenados do ...",
+          "url": "https://midiacuiaba.com.br/politica/valdemar-vai-se-reunir-com-lula-para-discutir-indulto-aos-condenados-do-8-de-janeiro",
+          "dominio": "midiacuiaba.com.br",
+          "data": "Sun, 29 Nov 2026 00:00:00 GMT",
+          "trecho": "3IA no carro vale a pena? O g1 testou o Gemini no Renault Boreal e conta os pontos fortes e fracos 29 de novembro · 413º salário começa a ser pago até segunda",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "IA no carro vale a pena? O g1 testou o Gemini no Renault Boreal e conta os pontos fortes e fracos",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNG1WcEEybURIbnlXdlpNMkxTWEJVZjhiMkhQRjc4blhaZ090bWt4T3JWTTZuOFhXUi1UQlZnSzRJR2pVbTZlNHlBTVE4UlAtSG1FWVZXSEsyaEYyVlZDUnl2N1MtMmtaNGZ3amFybU5yZHZ2aUFTc3BoWGF1SjVnOWUxVG85NXdBZHlhUmt5eDh6aF80R3RvaDAzeGFIdlVkMXJhMEczcnNURGlIUm5tOEpqLWFXVm9JcndmcTN4Z0QzcFFQLVNJTnVJVGVDYTVwOEsyRjdLMTJpYzgwREdsUERINNIB8gFBVV95cUxQbm9wb2RPTnRqa1A2ZF9HcmRlczZhdHZYZmVycmdPcEJ4bDhoNFhGb3ZXcERkRGdpRUQ0NENNNHZ1SDVjQnd3d2U4dHIzM2xaN0x2aDBWdDl3VzJfNlptVGY3ZVl5WGFtOVZEZXlwSDJUV015bjFSUk1oamhnWFVRcTdDOGlKMlJoWk1td0wxdUFNanJfczhpZDV1VDFQbmpfTDRWbmo0WlNJXzN6YmlGbHlVamlBTTJZUHZ5dXBCNXNuTTRmSXVxMklZVGpxV1ItRDNMTV8za3p0ampwWVVBbTBmUUlqZDdpSFdCaXF6Ul9Hdw?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-11-29",
+          "trecho": "IA no carro vale a pena? O g1 testou o Gemini no Renault Boreal e conta os pontos fortes e fracos",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Palmeiras ganha a Libertadores pela quarta vez.",
+    "gancho_tela": "Palmeiras tetracampeão da Libertadores",
+    "cenas": [
+      {
+        "noticia": 4,
+        "fala": "O Palmeiras conquistou pela quarta vez a Copa Libertadores da América ao vencer o Estudiantes de La Plata por um a zero. O gol da vitória foi marcado por Ramón Sosa, no Estádio Centenário, em Montevidéu.",
+        "tela": "Palmeiras campeão da Libertadores",
+        "editoria": "esportes",
+        "destaque": "Tetra da Libertadores",
+        "imagens": [
+          "football stadium in montevideo",
+          "soccer team celebration"
+        ],
+        "imagem_ia": "A football stadium in Montevideo filled with cheering fans, golden confetti falling on the field, green and white colors, bright stadium lights at night",
+        "imagem_prompt": "football stadium in montevideo"
+      },
+      {
+        "noticia": 1,
+        "fala": "E tem mais: o governo realizou o Dia D de mobilização contra a dengue, zika e chikungunya. O Ministério da Saúde registrou quatrocentos e oitenta e nove mil casos prováveis de dengue de janeiro a outubro.",
+        "tela": "Dia D contra a dengue",
+        "editoria": "saúde e ciência",
+        "destaque": "489 mil casos",
+        "imagens": [
+          "mosquito prevention campaign Brazil",
+          "health worker vaccination"
+        ],
+        "imagem_ia": "A health worker in a Brazil public health clinic holding awareness pamphlets, medical supplies on a clean white table, soft natural daylight",
+        "imagem_prompt": "mosquito prevention campaign Brazil"
+      },
+      {
+        "noticia": 3,
+        "fala": "No STF: o tribunal deve começar a julgar no dia quatro de dezembro a Lei da Dosimetria. A decisão pode beneficiar quatrocentos e cinquenta e cinco condenados pelos atos de oito de janeiro.",
+        "tela": "STF julga Lei da Dosimetria",
+        "editoria": "política",
+        "destaque": "455 réus",
+        "imagens": [
+          "Supreme Court Brazil building",
+          "courtroom gavels and law books"
+        ],
+        "imagem_ia": "The Supreme Court building in Brasilia with modern architecture, dramatic clouds in the sky, wide angle shot during daytime",
+        "imagem_prompt": "Supreme Court Brazil building"
+      },
+      {
+        "noticia": 2,
+        "fala": "Agora, no Pará: a fumaça de queimadas provocou cento e sessenta e nove casos de intoxicação em Santarém. Uma criança foi internada na UTI, e a prefeitura decretou emergência.",
+        "tela": "Emergência em Santarém por fumaça",
+        "editoria": "saúde e ciência",
+        "destaque": "169 intoxicados",
+        "imagens": [
+          "smoke over amazon city",
+          "hospital exterior Brazil"
+        ],
+        "imagem_ia": "A city skyline in the Amazon region covered in thick haze and smoke from wildfires, hazy sunlight, a sense of urgency",
+        "imagem_prompt": "smoke over amazon city"
+      }
+    ],
+    "titulo": "Palmeiras conquista a Copa Libertadores pela quarta vez | Giro 60",
+    "descricao": "Palmeiras vence a Libertadores, Dia D contra a dengue mobiliza o país e STF marca julgamento sobre a Lei da Dosimetria.",
+    "pergunta": "Você comemorou o título do Palmeiras? 👇",
+    "hashtags": [
+      "palmeiras",
+      "libertadores",
+      "futebol",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 65,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-11-29T09:27:21.967Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 95,
+  "mensagens": [
+    93,
+    94,
+    95
+  ]
+}
