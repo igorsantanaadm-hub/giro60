@@ -1,7 +1,7 @@
 {
   "id": "G261129-2",
   "criada_em": "2026-11-29T19:33:43.974Z",
-  "status": "aprovada",
+  "status": "com_video",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -693,13 +693,48 @@
     {
       "ts": "2026-11-29T19:47:46.368Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-11-29T19:51:46.432Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 103,
   "mensagens": [
     102,
-    103
+    103,
+    106
   ],
   "aprovada_em": "2026-11-29T19:47:46.368Z",
-  "producao_pedida": "2026-11-29T19:47:46.368Z"
+  "producao_pedida": "2026-11-29T19:47:46.368Z",
+  "video": {
+    "produzido_em": "2026-11-29T19:51:46.432Z",
+    "duracao": 54.333333,
+    "tamanho_mb": 9.2,
+    "file_id": "BAACAgEAAxkDAANqawyCUVtggORyXdxnrbDlT45WZKMAAjUHAAJDomBEJqCL1oBMLRA9BA",
+    "telegram_msg": 106,
+    "prompts": [
+      "credit card payment",
+      "banking app smartphone",
+      "person holding credit card",
+      "heavy rain city street",
+      "storm clouds over buildings",
+      "umbrella in the rain",
+      "university student studying",
+      "college campus library"
+    ],
+    "minutos_producao": 3.3,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1
+  }
 }
