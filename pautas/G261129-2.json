@@ -1,0 +1,699 @@
+{
+  "id": "G261129-2",
+  "criada_em": "2026-11-29T19:33:43.974Z",
+  "status": "aguardando",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-11-29T21:30:00.000Z"
+  },
+  "vence_em": "2026-11-30T04:33:43.974Z",
+  "tema": "Entenda as novas regras e mudanças no crédito rotativo do cartão · Inmet emite alerta de chuvas intensas e alagamentos em 11 estados · Governo detalha calendário e regras de pagamento do Pé-de-Meia Universitário",
+  "noticias": [
+    {
+      "manchete": "Entenda as mudanças no rotativo do cartão de crédito",
+      "veiculo": "Agência Brasil",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMU96Y25Oa3dJclZvM1RLLXVadVZSeXVmZWZHc0gtZlhqWWdwZVFjcXZMQ3VUMEp0SDZjTWtZWTFHb1ZsRk1kQmV5c3NsZlB1MkVuV0hlWDlsRF9zY0JTcUdoMUdDYy1obGtkQzlQaTVMSlA2MUxjVnR0cFlpMHVXVVp3ME5kOVpzUVpPNEViR0FLMWFDdDZ3eVZaQTNkU2lUYmcxa0k5c2s0M2c?oc=5",
+      "assunto": "Entenda as novas regras e mudanças no crédito rotativo do cartão",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Conselho Monetário Nacional e o Banco Central anunciaram um pacote de medidas para conter o superendividamento das famílias, incluindo novas regras para o crédito rotativo do cartão.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "O Globo",
+              "R7"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "A partir de julho de 2027, os bancos deverão reduzir gradualmente os limites dos cartões de crédito de clientes que, nos últimos seis meses, deixarem de pagar integralmente três ou mais faturas e recorrerem ao rotativo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "O Globo",
+              "R7",
+              "politicadistrital.com.br"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "A redução do limite poderá ser interrompida se o consumidor pagar integralmente seis faturas consecutivas ou quitar toda a dívida contraída no rotativo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "O Globo",
+              "R7"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O Banco Central estima que as restrições de crédito podem atingir até 20 milhões de brasileiros, o que representa cerca de 20% dos clientes pessoa física do sistema financeiro nacional.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "O Globo"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Banco Central e o Conselho Monetário Nacional anunciaram novas regras que determinam a redução gradual do limite do cartão de crédito para clientes que usam o rotativo repetidamente a partir de julho de 2027.",
+        "ressalvas": "A medida de redução de limites entra em vigor apenas em julho de 2027.",
+        "lados": "",
+        "data_do_fato": "25/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente, amplamente confirmado pelas fontes oficiais e matérias jornalísticas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Entenda as mudanças no rotativo do cartão de crédito | Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/entenda-mudancas-no-rotativo-do-cartao-de-credito",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Sun, 29 Nov 2026 12:00:00 GMT",
+          "trecho": "• crédito com garantias reais suficientes; • crédito consignado; • modalidade especial com juros reduzidos prevista em lei; • pperações relacionadas à recuperação judicial ou extrajudicial. Também serão autorizadas renegociações, portabilidade e substituição da dívida por condições mais vantajosas. Contratação mais segura As novas regras determinam que a formalização de empréstimos e financiamentos ocorra pelos canais das instituições financeiras. [...] • pagar integralmente seis faturas consecutivas; • quitar toda a dívida contraída no rotativo. A regra busca incentivar a regularização das faturas e evitar que o uso frequente do crédito comprometa ainda mais a renda do consumidor. Proteção a inadimplentes As instituições financeiras terão restrições para conceder novos empréstimos sem garantia a consumidores em situação de maior vulnerabilidade financeira. [...] Mudança gradual As insti",
+          "completo": "Economia Entenda as mudanças no rotativo do cartão de crédito Cartões de crédito Uma das modalidades de crédito que endivida os brasileiros passará por mudanças no próximo ano. A partir de julho de 2027, os clientes que recorrem repetidamente ao rotativo terão redução gradual dos limites dos cartões de crédito. A medida integra um pacote anunciado na última quarta-feira (25) pelo Conselho Monetário Nacional (CMN) e pelo Banco Central (BC) para segurar o superendividamento das famílias. O pacote também restringe a concessão de novos empréstimos a consumidores com dificuldades financeiras e amplia a proteção na contratação e na transferência de dívidas. Mudança gradual As instituições financeiras deverão reduzir gradualmente os limites dos cartões de clientes que, nos últimos seis meses, deixarem de pagar integralmente três ou mais faturas, em meses diferentes, e recorrerem ao crédito rotativo. A medida busca evitar o acúmulo de dívidas em uma das modalidades de crédito mais caras do mercado. Redução de limite A diminuição deverá seguir critérios definidos pelas instituições financeiras e previstos nos contratos. Os bancos também terão de avisar os clientes previamente. A análise deverá considerar os cartões e as dívidas do consumidor em todo o sistema financeiro, e não apenas as operações mantidas em uma única instituição. Quando a restrição termina? A redução poderá ser interrompida quando o consumidor: • pagar integralmente seis faturas consecutivas; • quitar toda a dívida contraída no rotativo. A regra busca incentivar a regularização das faturas e evitar que o uso frequente do crédito comprometa ainda mais a renda do consumidor. Proteção a inadimplentes As instituições financeiras terão restrições para conceder novos empréstimos sem garantia a consumidores em situação de maior vulnerabilidade financeira. A medida será aplicada a clientes com dívidas em atraso há 90 dias ou mais em operações sem garantia, ou que apresentem sinais claros de incapacidade de pagamento. Nesses casos, os bancos não poderão ampliar a exposição ao risco por meio de novos empréstimos sem garantia. Continuarão permitidas operações como: • crédito com garantias reais suficientes; • crédito consignado; • modalidade especial com juros reduzidos prevista em lei; • pperações relacionadas à recuperação judicial ou extrajudicial. Também serão autorizadas renegociações, portabilidade e substituição da dívida por condições mais vantajosas. Contratação mais segura As novas regras determinam que a formalização de empréstimos e financiamentos ocorra pelos canais das instituições financeiras. As ofertas poderão continuar sendo feitas por telefone ou aplicativos de mensagens. No entanto, a contratação deverá ser concluída em canais autorizados, como aplicativos oficiais, internet banking ou atendimento presencial autorizado. Os bancos também deverão confirmar a identidade do cliente e registrar sua concordância com a operação. Venda de dívidas O pacote estabelece medidas de proteção para consumidores cujos empréstimos e financiamentos sejam vendidos a fundos de investimento, securitizadoras ou outros compradores fora do Sistema Financeiro Nacional. A transferência da dívida não poderá reduzir os direitos do cliente. A instituição que concedeu originalmente o crédito continuará responsável pelo atendimento e, em última instância, pela prestação de informações sobre: • saldo devedor e pagamentos realizados; • juros e demais encargos; • antecipação da quitação; • portabilidade e quitação da dívida. Também serão estabelecidos prazos mínimos para a transferência dos créditos e exigências para que a instituição vendedora mantenha parte da exposição ao risco. Controle e transparência Os bancos deverão aprimorar os mecanismos de avaliação de risco , considerando o nível de endividamento e a capacidade de pagamento de pessoas físicas e jurídicas durante todo o ciclo do crédito. Outra proposta prevê a padronização do Comprometimento Financeiro Individual (CFI), indicador que mede quanto da capacidade mensal de pagamento de uma pessoa está comprometida com dívidas e outras obrigações financeiras. A iniciativa busca uniformizar os cálculos entre instituições e facilitar a identificação de consumidores em situação de vulnerabilidade. Também serão discutidas medidas para ampliar a transparência sobre os critérios de gerenciamento de riscos e a distribuição das operações de crédito, conforme o comprometimento financeiro dos clientes. Regras para investimentos As medidas ampliam as exigências para instituições que investem em operações de securitização, incluindo Fundos de Investimento em Direitos Creditórios (FIDCs). Essas instituições deverão conhecer os ativos que dão origem aos créditos como se estivessem registrados em seus próprios balanços. Quem não cumprir os requisitos ficará sujeito a exigências de capital mais rigorosas, que poderão incluir a dedução do valor do ativo do capital regulatório. Quando entram em vigor? A maior parte das medidas está pre",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "O que muda no rotativo do cartão de crédito com as novas medidas do Banco Central? Entenda",
+          "url": "https://oglobo.globo.com/economia/financas/noticia/2026/11/27/o-que-muda-no-rotativo-do-cartao-de-credito-com-as-novas-medidas-do-banco-central-entenda.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Fri, 27 Nov 2026 07:00:00 GMT",
+          "trecho": "Os bancos e emissores de cartões deverão reduzir gradualmente os limites para clientes que, nos últimos seis meses, deixaram de pagar o valor total de três ou mais faturas, acionando o crédito rotativo. As restrições terminam quando o cliente pagar integralmente seis faturas seguidas ou quitar toda a dívida do rotativo. Quando isso passa a valer? A partir de 1º de julho de 2027. - Qual é a melhor hora para comprar na Black Friday? Veja os horários que mais concentram ofertas on-line [...] Segundo o diretor de Regulação do BC, Gilneu Vivan, os 20 milhões de pessoas devem ser afetadas por duas das principais medidas. A primeira determina que bancos e demais emissores de cartão de crédito deverão reduzir gradualmente o limite de clientes que deixaram de pagar o valor total de três ou mais faturas em seis meses e se financiaram pelo crédito rotativo. [...] Sim. O banco não poderá oferecer no",
+          "completo": "O que muda no rotativo do cartão de crédito com as novas medidas do Banco Central? Entenda Medidas para deter o elevado endividamento das famílias podem atingir até 20 milhões de brasileiros Pelas regras, as instituições financeiras deverão reduzir o limite do cartão de crédito de clientes muito endividados O Banco Central estima que as medidas de restrição de crédito anunciadas na quarta-feira, para deter o elevado endividamento das famílias, podem atingir até 20 milhões de brasileiros. Segundo o diretor de Regulação do BC, Gilneu Vivan, esse número representa cerca de 20% dos clientes pessoa física do sistema financeiro nacional que têm operações de crédito. Em termos de volume, o percentual gira em torno de 10% do total de crédito. Veja o que muda com as novas medidas anunciadas pelo BC: - Está endividado? Ferramenta do GLOBO ajuda a organizar suas contas; confira - Veja para qual faixa de renda: Itaú passa a financiar imóveis usados no Minha Casa, Minha Vida O que muda no rotativo? Os bancos e emissores de cartões deverão reduzir gradualmente os limites para clientes que, nos últimos seis meses, deixaram de pagar o valor total de três ou mais faturas, acionando o crédito rotativo. As restrições terminam quando o cliente pagar integralmente seis faturas seguidas ou quitar toda a dívida do rotativo. Quando isso passa a valer? A partir de 1º de julho de 2027. - Qual é a melhor hora para comprar na Black Friday? Veja os horários que mais concentram ofertas on-line Como o banco vai identificar o usuário? As instituições financeiras terão de considerar os cartões e as dívidas do cliente em todo o sistema financeiro. Os critérios de redução de limite deverão constar em contrato, e o cliente deverá ser avisado antes da aplicação da medida. Muda algo nos empréstimos? Sim. O banco não poderá oferecer novos empréstimos ou cartões a clientes com dívidas em atraso há 90 dias ou mais em operações de crédito sem garantias (como empréstimo pessoal, cartão de crédito e cheque especial). Isso também vale para situações em que haja sinais claros de que o consumidor não conseguirá pagar os débitos. Será possível fazer empréstimo pelo telefone? As ofertas poderão ser feitas por telefone, mas a contratação terá de ser concluída no aplicativo da instituição, internet banking ou atendimento presencial autorizado. - Ainda com dúvidas? Veja prguntas e respostas sobre a mudança no rotativo Duas medidas principais Segundo o diretor de Regulação do BC, Gilneu Vivan, os 20 milhões de pessoas devem ser afetadas por duas das principais medidas. A primeira determina que bancos e demais emissores de cartão de crédito deverão reduzir gradualmente o limite de clientes que deixaram de pagar o valor total de três ou mais faturas em seis meses e se financiaram pelo crédito rotativo. Para identificar esse uso frequente, as instituições financeiras terão de considerar os cartões e as dívidas do cliente em todo o sistema financeiro. As restrições só terminam com o pagamento integral de seis faturas consecutivas ou com a quitação da dívida do rotativo. — Se o cliente está usando o rotativo como crédito, ele está no instrumento errado — afirmou o diretor do BC. - Black Friday 2026: veja 5 sites para comparar preços e encontrar as melhores ofertas As contratações no rotativo do cartão somaram R$ 311 bilhões nos oito primeiros meses de 2026, segundo dados do BC. No mesmo período de 2025, o volume havia sido de R$ 266 bilhões. Essa modalidade de crédito tem a mais alta taxa de juros de todas: somou 445% ao ano em agosto último. No crédito consignado, por exemplo, as taxas variam de cerca de 24% a 56% ao ano. Por causa do custo elevado, especialistas recomendam que os consumidores evitem o pagamento parcial da fatura do cartão. ‘É preciso acompanhar’ Coordenadora do Centro de Estudos em Finanças da FGV-Eaesp, Claudia Yoshinaga avalia que a medida vai na direção certa para frear o endividamento das famílias no cartão, mas pondera que, por si só, não resolve o problema: — Faz sentido reduzir o limite aos poucos, um corte de uma vez pode deixar a família sem ter como pagar uma despesa básica. Mas é preciso acompanhar o que acontece depois: a família conseguiu renegociar a dívida em condições melhores? Ou passou a usar o cheque especial ou até mesmo a tomar dinheiro emprestado fora do banco? A segunda iniciativa de maior impacto prevê uma “proteção reforçada” dos clientes que tenham dívidas em atraso há 90 dias ou mais em operações de crédito sem garantia (como empréstimo pessoal, cartão de crédito e cheque especial), ou com sinais claros de que não conseguirão pagá-las nas condições combinadas. Nesses casos, o banco não poderá aumentar sua exposição a esses clientes em modalidades sem garantia, ou seja, a concessão de novos empréstimos ou cartões será vedada. O cliente ainda poderá renegociar o que deve, levar a dívida para outro banco com juros menores ou trocar por uma linha mais vantajosa. O crédito com garantia real suficiente e o consignado continu",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Entenda as mudanças no rotativo do cartão de crédito – R7 Notícias",
+          "url": "https://noticias.r7.com/brasilia/entenda-as-mudancas-no-rotativo-do-cartao-de-credito-29112026",
+          "dominio": "noticias.r7.com",
+          "data": "Sun, 29 Nov 2026 14:19:52 GMT",
+          "trecho": "• crédito com garantias reais suficientes;• crédito consignado;• modalidade especial com juros reduzidos prevista em lei;• pperações relacionadas à recuperação judicial ou extrajudicial. Também serão autorizadas renegociações, portabilidade e substituição da dívida por condições mais vantajosas. Contratação mais segura As novas regras determinam que a formalização de empréstimos e financiamentos ocorra pelos canais das instituições financeiras. [...] • pagar integralmente seis faturas consecutivas;• quitar toda a dívida contraída no rotativo. A regra busca incentivar a regularização das faturas e evitar que o uso frequente do crédito comprometa ainda mais a renda do consumidor. Proteção a inadimplentes As instituições financeiras terão restrições para conceder novos empréstimos sem garantia a consumidores em situação de maior vulnerabilidade financeira. [...] • saldo devedor e pagamentos",
+          "completo": "Entenda as mudanças no rotativo do cartão de crédito As instituições financeiras deverão reduzir gradualmente os limites dos cartões de clientes Brasília Da Agência Brasil Uma das modalidades de crédito que endivida os brasileiros passará por mudanças no próximo ano. A partir de julho de 2027, os clientes que recorrem repetidamente ao rotativo terão redução gradual dos limites dos cartões de crédito. A medida integra um pacote anunciado na última quarta-feira (25) pelo CMN (Conselho Monetário Nacional) e pelo Banco Central (BC) para segurar o superendividamento das famílias. O pacote também restringe a concessão de novos empréstimos a consumidores com dificuldades financeiras e amplia a proteção na contratação e na transferência de dívidas. Mudança gradual As instituições financeiras deverão reduzir gradualmente os limites dos cartões de clientes que, nos últimos seis meses, deixarem de pagar integralmente três ou mais faturas, em meses diferentes, e recorrerem ao crédito rotativo. A medida busca evitar o acúmulo de dívidas em uma das modalidades de crédito mais caras do mercado. Leia Mais Redução de limite A diminuição deverá seguir critérios definidos pelas instituições financeiras e previstos nos contratos. Os bancos também terão de avisar os clientes previamente. A análise deverá considerar os cartões e as dívidas do consumidor em todo o sistema financeiro, e não apenas as operações mantidas em uma única instituição. Quando a restrição termina? A redução poderá ser interrompida quando o consumidor: • pagar integralmente seis faturas consecutivas;• quitar toda a dívida contraída no rotativo. A regra busca incentivar a regularização das faturas e evitar que o uso frequente do crédito comprometa ainda mais a renda do consumidor. Proteção a inadimplentes As instituições financeiras terão restrições para conceder novos empréstimos sem garantia a consumidores em situação de maior vulnerabilidade financeira. A medida será aplicada a clientes com dívidas em atraso há 90 dias ou mais em operações sem garantia, ou que apresentem sinais claros de incapacidade de pagamento. Nesses casos, os bancos não poderão ampliar a exposição ao risco por meio de novos empréstimos sem garantia. Continuarão permitidas operações como: • crédito com garantias reais suficientes;• crédito consignado;• modalidade especial com juros reduzidos prevista em lei;• pperações relacionadas à recuperação judicial ou extrajudicial. Também serão autorizadas renegociações, portabilidade e substituição da dívida por condições mais vantajosas. Contratação mais segura As novas regras determinam que a formalização de empréstimos e financiamentos ocorra pelos canais das instituições financeiras. As ofertas poderão continuar sendo feitas por telefone ou aplicativos de mensagens. No entanto, a contratação deverá ser concluída em canais autorizados, como aplicativos oficiais, internet banking ou atendimento presencial autorizado. Os bancos também deverão confirmar a identidade do cliente e registrar sua concordância com a operação. Venda de dívidas O pacote estabelece medidas de proteção para consumidores cujos empréstimos e financiamentos sejam vendidos a fundos de investimento, securitizadoras ou outros compradores fora do Sistema Financeiro Nacional. A transferência da dívida não poderá reduzir os direitos do cliente. A instituição que concedeu originalmente o crédito continuará responsável pelo atendimento e, em última instância, pela prestação de informações sobre: • saldo devedor e pagamentos realizados;• juros e demais encargos;• antecipação da quitação;• portabilidade e quitação da dívida. Também serão estabelecidos prazos mínimos para a transferência dos créditos e exigências para que a instituição vendedora mantenha parte da exposição ao risco. Controle e transparência Os bancos deverão aprimorar os mecanismos de avaliação de risco, considerando o nível de endividamento e a capacidade de pagamento de pessoas físicas e jurídicas durante todo o ciclo do crédito. Outra proposta prevê a padronização do Comprometimento Financeiro Individual (CFI), indicador que mede quanto da capacidade mensal de pagamento de uma pessoa está comprometida com dívidas e outras obrigações financeiras. A iniciativa busca uniformizar os cálculos entre instituições e facilitar a identificação de consumidores em situação de vulnerabilidade. Também serão discutidas medidas para ampliar a transparência sobre os critérios de gerenciamento de riscos e a distribuição das operações de crédito, conforme o comprometimento financeiro dos clientes. Regras para investimentos As medidas ampliam as exigências para instituições que investem em operações de securitização, incluindo Fundos de Investimento em Direitos Creditórios (FIDCs). Essas instituições deverão conhecer os ativos que dão origem aos créditos como se estivessem registrados em seus próprios balanços. Quem não cumprir os requisitos ficará sujeito a exigências de capital mais rigorosas, que poderão incluir a dedução do valo",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Veja o que muda com as novas regas para crédito rotativo do cartão entram em vigor em 2027",
+          "url": "https://www.politicadistrital.com.br/veja-o-que-muda-com-as-novas-regas-para-credito-rotativo-do-cartao-entram-em-vigor-em-2027",
+          "dominio": "politicadistrital.com.br",
+          "data": "Sun, 29 Nov 2026 14:00:00 GMT",
+          "trecho": "A principal mudança afeta usuários frequentes do crédito rotativo do cartão, que terão seus limites reduzidos a partir de julho de 2027.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Inmet emite alerta de chuvas e risco de alagamentos em 11 estados",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/inmet-emite-alerta-de-chuvas-e-risco-de-alagamentos-em-11-estados",
+      "assunto": "Inmet emite alerta de chuvas intensas e alagamentos em 11 estados",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Instituto Nacional de Meteorologia (Inmet) emitiu alertas meteorológicos indicando risco de chuvas intensas, alagamentos e deslizamentos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "jovempan.com.br",
+              "Metrópoles"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "Os avisos atingem áreas em 11 estados, incluindo Minas Gerais, Rio de Janeiro, São Paulo, Goiás, Mato Grosso, Mato Grosso do Sul, Acre, Amazonas, Rondônia, Pará e Espírito Santo, segundo a Agência Brasil.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Alertas de perigo laranja para acumulado de chuva foram emitidos para os estados de São Paulo, Minas Gerais e Rio de Janeiro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "jovempan.com.br",
+              "Metrópoles"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O Instituto Nacional de Meteorologia (Inmet) emitiu alertas de chuvas intensas e risco de alagamentos e deslizamentos em diversos estados brasileiros, incluindo avisos de perigo para São Paulo, Minas Gerais e Rio de Janeiro.",
+        "ressalvas": "Os níveis de severidade e a validade variam conforme a região e o tipo específico de aviso emitido pelo Inmet.",
+        "lados": "",
+        "data_do_fato": "29/11/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, baseada em comunicados oficiais do Inmet repercutidos por múltiplos veículos de imprensa confiáveis.",
+        "ajustes": [
+          "rebaixei \"Os avisos atingem áreas em 11 estados, incluindo M…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Inmet emite alerta de chuvas e risco de alagamentos em 11 estados | Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/inmet-emite-alerta-de-chuvas-e-risco-de-alagamentos-em-11-estados",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Sun, 29 Nov 2026 15:00:00 GMT",
+          "trecho": "O aviso de chuvas intensas, classificado como perigo potencial, permanece válido até as 23h59 deste domingo. Segundo o Inmet, a previsão é de chuva entre 20 e 30 milímetros por hora, podendo atingir até 50 milímetros ao longo do dia, acompanhada de ventos entre 40 e 60 quilômetros por hora (km/h). O instituto alerta para possibilidade de queda de galhos de árvores, interrupções pontuais no fornecimento de energia elétrica, alagamentos e incidência de descargas elétricas. [...] O Instituto Nacional de Meteorologia (Inmet) emitiu neste domingo (29) alertas meteorológicos para diversas regiões do Brasil, indicando risco de chuvas intensas, alagamentos, transbordamentos de rios e deslizamentos de encostas. Os avisos atingem áreas de Minas Gerais, do Rio de Janeiro, de São Paulo, Goiás, Mato Grosso, Mato Grosso do Sul, do Acre, do Amazonas, de Rondônia, do Pará e Espírito Santo. [...] O aviso",
+          "completo": "Meio Ambiente Inmet emite alerta de chuvas e risco de alagamentos em 11 estados São Paulo (SP), 10/09/2026. - Pesoas durante chuva em São Paulo. Foto: Paulo Pinto/Agencia Brasil O Instituto Nacional de Meteorologia (Inmet) emitiu neste domingo (29) alertas meteorológicos para diversas regiões do Brasil, indicando risco de chuvas intensas, alagamentos, transbordamentos de rios e deslizamentos de encostas. Os avisos atingem áreas de Minas Gerais, do Rio de Janeiro, de São Paulo, Goiás, Mato Grosso, Mato Grosso do Sul, do Acre, do Amazonas, de Rondônia, do Pará e Espírito Santo. Os comunicados têm diferentes níveis de severidade e abrangem centenas de municípios. Em alguns locais, o volume de chuva pode chegar a 100 milímetros em 24 horas, aumentando o risco de transtornos à população. Alerta de chuvas O aviso de chuvas intensas, classificado como perigo potencial, permanece válido até as 23h59 deste domingo. Segundo o Inmet, a previsão é de chuva entre 20 e 30 milímetros por hora, podendo atingir até 50 milímetros ao longo do dia, acompanhada de ventos entre 40 e 60 quilômetros por hora (km/h). O instituto alerta para possibilidade de queda de galhos de árvores, interrupções pontuais no fornecimento de energia elétrica, alagamentos e incidência de descargas elétricas. Entre as áreas afetadas estão a região metropolitana de Belo Horizonte, Zona da Mata mineira, Triângulo Mineiro, sul de Goiás, região metropolitana de São Paulo, Vale do Paraíba Paulista, região metropolitana do Rio de Janeiro, Vale do Rio Doce, além de regiões do Centro-Oeste e da Amazônia. Risco elevado O alerta de acumulado de chuva, classificado com grau de severidade perigo, é o mais preocupante e segue válido até a manhã de segunda-feira (30). A previsão aponta para volumes entre 30 e 60 milímetros por hora ou acumulados de 50 a 100 milímetros por dia. Nessas condições, aumenta o risco de alagamentos urbanos, transbordamento de córregos e rios, além de deslizamentos em áreas de encosta. O aviso concentra-se principalmente em municípios de Minas Gerais e do Rio de Janeiro, abrangendo regiões como Zona da Mata, Campo das Vertentes, Sul e Oeste de Minas, Baixadas Fluminenses, Norte Fluminense, Sul Fluminense e a Região Metropolitana do Rio. Orientações Diante da previsão de chuva forte, o Inmet recomenda que a população evite enfrentar áreas alagadas e redobre a atenção em locais sujeitos a deslizamentos. Durante rajadas de vento, a orientação é não buscar abrigo sob árvores e evitar estacionar veículos próximos a torres de transmissão ou placas publicitárias. Em caso de risco de inundação, documentos e objetos de valor devem ser protegidos em embalagens impermeáveis. Também é recomendado desligar aparelhos elétricos e, se possível, o quadro geral de energia. Como pedir ajuda Em situações de emergência, a população deve acionar a Defesa Civil pelo telefone 199 ou o Corpo de Bombeiros pelo telefone 193. Os alertas meteorológicos são atualizados periodicamente pelo Inmet e podem ser consultados no portal oficial do instituto. Para acompanhar a previsão do tempo e os avisos vigentes, os moradores das áreas afetadas devem monitorar os canais oficiais de meteorologia e defesa civil. Desafio das mudanças climáticas mobiliza setor do turismo de natureza Jardim (MS), 27/11/2026 Recanto Ecológico Rio da Prata. Foto: Fabíola Sinimbu/Agência Brasil Super El Niño é o primeiro de uma série, alerta climatologista Brasília (DF), 27/11/2026 - Paulo Nobre- Super El Niño é o primeiro de uma série, alerta climatologista. Foto: kiko sierich/Divulgação Temporais deixam mortos e desabrigados no Paraná Brasília (DF), 25/11/2026 - Chuvas no Paraná. Foto: Corpo de Bombeiros Militar do Paraná/Divulgação Brasília (DF), 15/10/2024 - Testagem para covid-19. Foto: Tony Winston/Agência Brasília São Paulo (SP), 10/09/2026. - Pesoas durante chuva em São Paulo. Foto: Paulo Pinto/Agencia Brasil Meio Ambiente Inmet emite alerta de chuvas e risco de alagamentos em 11 estados Brasília (DF) 29/11/2026 Presidente Luiz Inácio Lula da Silva, acompanhado da primeira-dama, Janja Lula Da Silva e de vários ministros, participa da Corrida e caminhada MEC, na Esplanada dos Ministérios Foto: Fabio Rodrigues-Pozzebom/ Agência Brasil Recordar TV festeja os 79 anos da sambista Alcione neste domingo (29/11) na TV Brasil. Sambista Alcione no programa . Foto: Acervo / TVE-RJ Brasília (DF) 29/11/2026 Presidente Luiz Inácio Lula da Silva, acompanhado da primeira-dama, Janja Lula Da Silva e de vários ministros, participa da Corrida e caminhada MEC, na Esplanada dos Ministérios Foto: Fabio Rodrigues-Pozzebom/ Agência Brasil Brasília (DF), 27/11/2026 - Bruno Barros apresenta a série documental Meu Pedaço do Brasil. Foto: João Borsani/TV Brasil Ver mais",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Inmet emite aviso de perigo para chuvas intensas em SP, MG e RJ",
+          "url": "https://jovempan.com.br/brasil/inmet-emite-aviso-de-perigo-para-chuvas-intensas-em-sp-mg-e-rj",
+          "dominio": "jovempan.com.br",
+          "data": "Sun, 29 Nov 2026 01:46:48 GMT",
+          "trecho": "A previsão, segundo o Inmet, é de chuva entre 30 a 60 milímetros por hora ou 50 a 100 milímetros por dia. O alerta aponta para risco de alagamentos, deslizamentos de encostas, transbordamentos de rios, em cidades com tais áreas de risco. [...] Brasil Inmet emite aviso de perigo para chuvas intensas em SP, MG e RJ São Paulo tem previsão de fortes chuvas nesta terça-feira O Instituto Nacional de Meteorologia (Inmet) emitiu neste sábado (28) um alerta de perigo de chuvas intensas para áreas de São Paulo, Minas Gerais e Rio de Janeiro. O alerta laranja de acumulado de chuva vale para o domingo (29). [...] O alerta abrange as regiões de São José do Rio Preto, Triângulo Mineiro, Alto Paranaíba, Campinas, oeste de Minas Gerais, sul/sudoeste de Minas Gerais, Ribeirão Preto, Araraquara, Sul Fluminense, Vale do Paraíba Paulista, Piracicaba, Região Metropolitana do Rio de Janeiro, Campo das Vertent",
+          "completo": "Brasil Inmet emite aviso de perigo para chuvas intensas em SP, MG e RJ São Paulo tem previsão de fortes chuvas nesta terça-feira O Instituto Nacional de Meteorologia (Inmet) emitiu neste sábado (28) um alerta de perigo de chuvas intensas para áreas de São Paulo, Minas Gerais e Rio de Janeiro . O alerta laranja de acumulado de chuva vale para o domingo (29). A previsão, segundo o Inmet, é de chuva entre 30 a 60 milímetros por hora ou 50 a 100 milímetros por dia . O alerta aponta para risco de alagamentos, deslizamentos de encostas, transbordamentos de rios, em cidades com tais áreas de risco . O alerta abrange as regiões de São José do Rio Preto, Triângulo Mineiro, Alto Paranaíba, Campinas, oeste de Minas Gerais, sul/sudoeste de Minas Gerais, Ribeirão Preto, Araraquara, Sul Fluminense, Vale do Paraíba Paulista, Piracicaba, Região Metropolitana do Rio de Janeiro, Campo das Vertentes, Região Macro Metropolitana Paulista, Zona da Mata e Araçatuba. Assuntos continue lendo Brasil Sudeste pode ter chuva de até 110 mm e risco de inundações nesta quinta Temporais devem atingir os quatro estados da região e parte do Centro-Oeste; entrada de ar frio deve amenizar temperaturas no Sul Melissa Aidar/Fotos Públicas 1. 1 Com presença de ministra, fórum internacional debate violência e assédio nas relações entre mulheres Jovem Pan · há 10 horas 2. 2 Linha 17-Ouro do Metrô de SP é totalmente paralisada após falha elétrica Estadão Conteúdo · há 11 horas 3. 3 Escala 5x2: lojistas avaliam reduzir expediente, mas shoppings 'não querem papo' Estadão Conteúdo · há 12 horas 4. 4 O que se sabe sobre o caso do jovem Higor Miranda, encontrado morto em Guarulhos Jovem Pan · há 1 dia",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Inmet emite alerta de perigo para chuva em SP, MG e RJ neste domingo",
+          "url": "https://www.metropoles.com/brasil/inmet-emite-alerta-de-perigo-para-chuva-em-sp-mg-e-rj-neste-domingo",
+          "dominio": "metropoles.com",
+          "data": "Sun, 29 Nov 2026 01:34:00 GMT",
+          "trecho": "Brasil Inmet emite alerta de perigo para chuva em SP, MG e RJ neste domingo Há risco de alagamentos, deslizamentos de encostas e transbordamentos de rios. Confira ainda a previsão para dezembro Inmet põe SP, MG e Rio sob alerta de perigo para chuva intensa no domingo [...] Municípios de São Paulo, Minas Gerais e Rio de Janeiro estão sob alerta laranja de perigo para acumulado de chuva neste domingo (29/11). O aviso foi emitido pelo Instituto Nacional de Meteorologia (Inmet) e é válido da meia-noite às 23h59. Áreas afetadas listadas por estado São Paulo: - São José do Rio Preto - Campinas - Ribeirão Preto - Araraquara - Vale do Paraíba Paulista - Piracicaba - Macro Metropolitana Paulista - Araçatuba Minas Gerais: [...] O alerta laranja do Inmet significa situação meteorológica perigosa. “Mantenha-se muito vigilante e informe-se regularmente sobre as condições meteorológicas previstas. Int",
+          "completo": "Brasil Inmet emite alerta de perigo para chuva em SP, MG e RJ neste domingo Há risco de alagamentos, deslizamentos de encostas e transbordamentos de rios. Confira ainda a previsão para dezembro Inmet põe SP, MG e Rio sob alerta de perigo para chuva intensa no domingo Municípios de São Paulo, Minas Gerais e Rio de Janeiro estão sob alerta laranja de perigo para acumulado de chuva neste domingo (29/11). O aviso foi emitido pelo Instituto Nacional de Meteorologia (Inmet) e é válido da meia-noite às 23h59. Áreas afetadas listadas por estado São Paulo: - São José do Rio Preto - Campinas - Ribeirão Preto - Araraquara - Vale do Paraíba Paulista - Piracicaba - Macro Metropolitana Paulista - Araçatuba Minas Gerais: - Triângulo Mineiro/Alto Paranaíba - Oeste de Minas - Sul/Sudoeste de Minas - Campo das Vertentes - Zona da Mata Rio de Janeiro: Entre no canal de WhatsApp do Metrópoles - Sul Fluminense - Metropolitana do Rio de Janeiro O alerta laranja do Inmet significa situação meteorológica perigosa. “Mantenha-se muito vigilante e informe-se regularmente sobre as condições meteorológicas previstas. Inteire-se sobre os riscos que possam ser inevitáveis. Siga os conselhos das autoridades” alerta o órgão. Chuvas continuam mês que vem Para dezembro, a previsão continua sendo de chuva acima da média na porção centro-sul do Brasil. No Sudeste, especificamente, haverá distribuição irregular das chuvas. “São esperados acumulados acima da média climatológica em São Paulo, em grande parte de Minas Gerais e em algumas localidades do Rio de Janeiro. Nas demais áreas, os volumes de chuva devem variar entre próximos e abaixo da média climatológica”, informou o Inmet. A previsão indica temperaturas entre 0,6 °C e 1,5 ºC acima da média climatológica em grande parte da região, com destaque para a porção central de Minas Gerais, o estado de São Paulo e as porções norte do Rio de Janeiro e do Espírito Santo. Os maiores desvios positivos são esperados no litoral paulista e no sul de Minas Gerais, onde as temperaturas médias podem superar 1,5 ºC. Receba no seu email as notícias de Boletim Metrópoles Frequência de envio: Diário Ver todas Ver todas as newsletters Instruções do Inmet: - Evitar enfrentar o mau tempo; - Observar alteração nas encostas; - Se possível, desligar aparelhos elétricos e quadro geral de energia; - Em caso de situação de inundação ou similar, proteger seus pertences da água envoltos em sacos plásticos; - Obter mais informações junto à Defesa Civil (telefone 199) e ao Corpo de Bombeiros (telefone 193).",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Inmet emite alerta para chuva intensa e ventos fortes em regiões do RJ - G1 - Globo",
+          "url": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/11/28/inmet-alerta-para-chuva-intensa-e-ventos-de-ate-60-kmh-neste-domingo-29-nas-regioes-serrana-dos-lagos-e-norte-fluminense.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Sat, 28 Nov 2026 19:00:00 GMT",
+          "trecho": "Segundo o instituto, a previsão é de chuva entre 20 e 30 milímetros por hora ou até 50 milímetros por dia, acompanhada de ventos intensos entre 40 e 60 km/h.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Pé-de-Meia Universitário: quando começa a ser pago? Qual o valor? Quem terá direito a ele? Tire dúvidas",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTHE3UjhnZUZIQlk3T0l2czJkNXZkUzI3RWpJSHNMRGJkZEttYTZnOVZVX2xpRjN1NnJ3ckd4ajk3aUxPaFgwblR3QmxhTklPUkUzWFR0YUlfZzBucjcwZlJZbEtGMVdvc05ONEN1NV9mVjNhUUl2VzNGVmVPM0thLUVGMy1EZTlYVzFRdF9kSHpaREZ6dzI5aWhEMXh1MHlkMGIwOTJZTzlZX1pacWFTY2ZDeXR6Nk1hd1REXzd3c3BTVGxfTHZPT3Fna1NZN2d5eE1RcDZCa3I4Xy03X0s1bTdYczd4QmcyUUHSAfgBQVVfeXFMUFM3S3pVZTFNenV0TFlxT2QtVFZTcnR3Q1lrUDhhRWkyd2pyNjdKZ0JoeGNlSE14V2tuVHRuN0xjMVJwSmRFTmY5aHJ5eElXMVdkai02eUw2bjRmeTgwUVUwVzhhN2ZBYVA2amt2aDhveXlpQ2dmb0xGeE9mZHU2ajlGMkxQOWVOQ1AtVGdFODBMWllWOUdYSlJnYVZnV0MzblNhT19yN2JzOG1VLWFVR05VS0dKYkw4ZVRhaUFRaEJzakVUaXVRS28tbDd1V1N1ckNBOHFIVk5DZDc5a1hGcWRTeG1xSkNjV3NGd2twMWhEa3hFMXBfYUc?oc=5",
+      "assunto": "Governo detalha calendário e regras de pagamento do Pé-de-Meia Universitário",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Pé-de-Meia Universitário começará a ser pago em março de 2027 com bolsa mensal de R$ 700, segundo o ministro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Exame",
+              "gazetasp.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O programa prevê também uma poupança para estudantes de baixa renda.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "gazetasp.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O governo detalhou que o Pé-de-Meia Universitário começará em março de 2027 com bolsa mensal de R$ 700.",
+        "ressalvas": "A matéria 3 fala sobre o Pé-de-Meia tradicional do ensino médio e a matéria 2 menciona poupança de R$ 10 mil, mas os detalhes exatos de todas as regras da modalidade universitária ainda precisam ser integralmente consolidados.",
+        "lados": "",
+        "data_do_fato": "28/11/2026",
+        "veredito": "PASSA",
+        "motivo": "As fontes 1 e 2 confirmam que o Pé-de-Meia Universitário começa em março de 2027 com bolsa mensal de R$ 700, conforme anunciado pelo governo.",
+        "ajustes": [
+          "rebaixei \"O programa prevê também uma poupança para estudant…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Pé-de-Meia Universitário começa em março de 2027 com bolsa mensal de R$ 700, diz ministro",
+          "url": "https://exame.com/brasil/pe-de-meia-universitario-comeca-em-marco-de-2027-com-bolsa-mensal-de-r-700-diz-ministro",
+          "dominio": "exame.com",
+          "data": "Sat, 28 Nov 2026 19:00:00 GMT",
+          "trecho": "Os pagamentos serão realizados durante os dez meses do ano letivo, divididos em duas modalidades: Bolsa mensal: 700 reais, disponíveis para o estudante utilizar",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Pé-de-Meia Universitário começa a ser pago em março e prevê bolsa de R$ 700 por mês e poupança de R$ 250 para estudantes",
+          "url": "https://www.gazetasp.com.br/brasil/pe-de-meia-universitario-comeca-a-ser-pago-em-marco-e-preve-bolsa-de-r-700-por-mes-e-poupanca-de-r-250-para-estudantes",
+          "dominio": "gazetasp.com.br",
+          "data": "Sun, 29 Nov 2026 14:00:00 GMT",
+          "trecho": "Pé-de-Meia Universitário deve começar em março de 2027, com bolsa mensal de R$ 700 e poupança de R$ 10 mil para estudantes de baixa renda.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Pé-de-Meia começa a pagar oitava parcela de 2026 a estudantes | Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/pe-de-meia-comeca-pagar-oitava-parcela-de-2026-estudantes",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Tue, 24 Nov 2026 22:30:00 GMT",
+          "trecho": "O Pé-de-Meia é o programa de incentivo financeiro-educacional na modalidade de poupança, criado e coordenado pelo Ministério da Educação (MEC). A iniciativa é voltada à permanência escolar e conclusão dos estudos por alunos matriculados no ensino médio público. Calendário Confira o calendário de pagamentos da parcela do incentivo frequência aos estudantes que cumprem os requisitos do Pé-de-Meia: [...] Dúvidas Estudantes, responsáveis e gestores escolares podem tirar dúvidas sobre o programa por meio da página eletrônica de Perguntas Frequentes do Pé-de-Meia, que reúne orientações detalhadas sobre o funcionamento do programa, incluindo critérios para participar, formas de consultar o benefício, calendário de pagamentos, perguntas frequentes e passo a passo sobre a liberação de movimentação da conta para menores de idade. O estudante ainda conta o Fale Conosco, no telefone 0800-616161. [..",
+          "completo": "Educação Pé-de-Meia começa a pagar oitava parcela de 2026 a estudantes Brasília (DF), 25/06/2026 – Alunos do ensino médio do CED 16, na Ceilândia, aproveitam o segundo semestre letivo para intensificar a preparação em sala de aula visando o Exame Nacional do Ensino Médio (Enem), vestibulares, Programa de Avaliação Seriada (PAS/UnB) e outros processos seletivos de ingresso no ensino superior Foto: Rafa Neddermeyer/Agência Brasil Os beneficiários do programa Pé-de-Meia de 2026 do ensino médio regular e da educação de jovens e adultos (EJA) que atingiram pelo menos 80% de frequência nas aulas em setembro começaram a receber, nesta segunda-feira (23), a oitava parcela do incentivo à frequência. O repasse aos estudantes do ensino médio beneficiários do Pé-de-Meia será feito até 30 de novembro, de forma escalonada, de acordo com o mês de nascimento dos estudantes. Valores A parcela é no valor de R$ 200 para o estudante do ensino regular. Já o incentivo mensal pela frequência da educação de jovens e adultos (EJA) é de R$ 225. Ambos ficam disponíveis para saque. Também poderão ser pagas parcelas de meses anteriores para estudantes que tenham informações enviadas ou corrigidas pelas redes de ensino. O Pé-de-Meia é o programa de incentivo financeiro-educacional na modalidade de poupança, criado e coordenado pelo Ministério da Educação (MEC). A iniciativa é voltada à permanência escolar e conclusão dos estudos por alunos matriculados no ensino médio público. Calendário Confira o calendário de pagamentos da parcela do incentivo frequência aos estudantes que cumprem os requisitos do Pé-de-Meia: - nascidos em janeiro e fevereiro: receberam nesta segunda-feira, 23 de novembro; - nascidos em março e abril: recebem nesta terça-feira, 24 de novembro; - nascidos em maio e junho: receberão nesta quarta-feira, 25 de novembro; - nascidos em julho e agosto: receberão nesta quinta-feira, 26 de novembro; - nascidos em setembro e outubro: receberão nesta sexta-feira, 27 de novembro; - nascidos em novembro e dezembro: receberão nesta segunda-feira, 30 de novembro. Quem tem direito A participação no Pé-de-Meia ocorre de forma automática para os estudantes que cumprem os requisitos estabelecidos. Entre eles, estar matriculado na rede pública de educação e com inscrições ativas no Cadastro Único de Programas Sociais do governo federal (CadÚnico). O Ministério da Educação (MEC) é o responsável por verificar se o jovem pode participar do programa federal a partir dos dados do CadÚnico. Em 2026, é preciso que as famílias dos estudantes tenham cadastro ativo no CadÚnico até a data-base de 7 de agosto de 2026. A atualização do CadÚnico tem validade de 24 meses. Também é preciso que a renda familiar seja de até meio salário mínimo por pessoa, ou seja, até R$ 810,50, em 2026. Além disso, os alunos precisam ter entre 14 e 24 anos no ensino médio regular ou entre 19 e 24 anos na educação de jovens e adultos (EJA). Frequência do estudante O estudante deve ter o número do Cadastro de Pessoa Física (CPF) regular e manter frequência em pelo menos 80% nas aulas. Caso a frequência do estudante fique abaixo de 80% em algum momento do ano letivo, os valores das parcelas referentes a esses meses ficarão retidos. Quando o beneficiário voltar a apresentar uma frequência igual ou superior ao mínimo exigido, poderá receber os recursos bloqueados. No ensino médio regular, os estudantes recebem até nove parcelas de frequência por ano, no valor de R$ 200. Já no ensino médio da educação de jovens e adultos (EJA), são até quatro parcelas por semestre, totalizando até oito parcelas de frequência por ano, cada uma delas de R$ 225. Pé-de-Meia O Ministério da Educação estima que, desde 2024, o programa alcançou 6 milhões de estudantes em todo o Brasil. O beneficiário do Pé-de-Meia ainda recebe R$ 1 mil no fim de cada ano letivo do ensino médio regular concluído, que só podem ser retirados da poupança após a formatura no ensino médio. Considerando todas as parcelas de incentivo matrícula e frequência, somados aos depósitos anuais de aprovação no ano letivo e o adicional único de R$ 200 pela participação no Exame Nacional do Ensino Médio (Enem) para os concluintes do ensino médio, os valores do Pé-de-Meia podem chegar a R$ 9,2 mil por aluno. O estudante pode consultar os status de pagamentos (rejeitados ou aprovados), informações escolares e regras do programa na página eletrônica do Pé-de-Meia , com login e senha da plataforma digital Gov.br. Dúvidas Estudantes, responsáveis e gestores escolares podem tirar dúvidas sobre o programa por meio da página eletrônica de Perguntas Frequentes do Pé-de-Meia, que reúne orientações detalhadas sobre o funcionamento do programa, incluindo critérios para participar, formas de consultar o benefício, calendário de pagamentos, perguntas frequentes e passo a passo sobre a liberação de movimentação da conta para menores de idade. O estudante ainda conta o Fale Conosco, no telefone 0800-616161. Pé-de-Meia Universitário deve começar em 20",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Choques de preços em série devem levar inflação a pico em quatro anos",
+      "veiculo": "InfoMoney",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMzFMOU1tOEFwOGF0OHI3Ul8yVmt5ZGhtczZSWGxGUVZBaEhOMGVTR28tZEQ0RTZNRTJVaGFRS3htYzBsM3JwMHp4bUR2SVNBNVFTRGpZZklLZDR4cmJ5YWVVVHVUYmphdTZQTFpDZEVnTFpBVGlUVkFRWTZYeHJSYlFwc09uSHZzV19TUEJkekEwZW1zMDM4cXFCM3hfVDRvaEFfajQ1eGFBQmtT0gGyAUFVX3lxTFBnY3F4OXVnZGs4UVRvQVAtcGo4ckdZdk13U1lpQ1loSW5sUDFoZWpGYWI3YTE2Z0xqY09UZEZBdUtVTVk2QTRheDIzUVlZMXNibXBfREdQR29VbE5UbWpMWjMzdVYyU2lyLWthZjJtRUFtMUpVY0R1RlNDTjZjTU8yWTNwR3dUendMZmJsNjRKUGNoSmZ5X3k4LVN3Yi1xOW0yODBRa1Jpbms4RGQ5VXVLYkE?oc=5",
+      "assunto": "Choques de preços encarecem produtos e elevam inflação para quatro anos",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Uma série de choques de preços simultâneos deve pressionar a inflação nos próximos meses e levá-la ao maior nível em quatro anos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "InfoMoney",
+              "canalrural.com.br",
+              "ocafezinho.com",
+              "prensamercosur.org",
+              "fatosonline.com.br",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O impacto conjunto dos choques sobre a inflação ao consumidor é estimado por economistas entre 0,9 e 1,3 ponto porcentual.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "InfoMoney",
+              "canalrural.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A indicação de Luiz Carlos Trabuco para o cargo de ministro da Fazenda foi anunciada na quinta-feira, 26, segundo matérias.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "InfoMoney"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Uma série de choques de preços em série e simultâneos deve levar a inflação ao maior nível em quatro anos nos próximos meses, conforme apontam análises econômicas e expectativas de mercado.",
+        "ressalvas": "As projeções de inflação e picos variam entre as instituições financeiras citadas.",
+        "lados": "",
+        "data_do_fato": "29/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias recentes fornecidas e as fontes são consistentes.",
+        "ajustes": [
+          "rebaixei \"A indicação de Luiz Carlos Trabuco para o cargo de…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Choques de preços em série devem levar inflação a pico em quatro anos",
+          "url": "https://www.infomoney.com.br/economia/choques-de-precos-em-serie-devem-levar-inflacao-a-pico-em-quatro-anos",
+          "dominio": "infomoney.com.br",
+          "data": "Sun, 29 Nov 2026 11:51:23 GMT",
+          "trecho": "Esses choques são simultâneos, intensos e, em parte, persistentes. Por isso, mesmo com a forte desaceleração da atividade e da demanda, a tendência é que ao menos parte deles seja repassada aos preços. Para os economistas que calcularam o efeito conjunto, o impacto sobre a inflação ao consumidor fica entre 0,9 e 1,3 ponto porcentual. [...] Segundo o economista-chefe do Santander, Marco Antonio Caruso, os choques de preços se destacam não apenas por ocorrerem simultaneamente, algo já visto no passado recente, inclusive durante a pandemia. O que chama a atenção, em relação a outros períodos, é que eles acontecem em um contexto de desaceleração da atividade e de expectativas de inflação ainda acima da meta. “Isso reduz o espaço para a política monetária simplesmente olhar através dos efeitos de primeira ordem”, afirma Caruso. [...] Levando em conta o horizonte de 18 meses considerado pelo B",
+          "completo": "Publicidade Após o alívio nas leituras mais recentes, que ficaram abaixo das expectativas do mercado, a inflação será pressionada nos próximos meses por uma série de choques e deve atingir o nível mais alto em quatro anos. Ao mesmo tempo em que a oferta de alimentos e energia poderá sofrer os efeitos mais intensos do El Niño, o governo deve retirar gradualmente os subsídios que amorteceram o choque do petróleo sobre os combustíveis. As empresas, por sua vez, terão de lidar com novos custos associados ao fim da escala 6×1 e à reforma tributária. Esses choques são simultâneos, intensos e, em parte, persistentes. Por isso, mesmo com a forte desaceleração da atividade e da demanda, a tendência é que ao menos parte deles seja repassada aos preços. Para os economistas que calcularam o efeito conjunto, o impacto sobre a inflação ao consumidor fica entre 0,9 e 1,3 ponto porcentual. A indicação, anunciada na quinta-feira, 26, do presidente do Conselho de Administração do Bradesco, Luiz Carlos Trabuco, para o cargo de ministro da Fazenda representa uma tentativa de reduzir outra fonte de pressão sobre os preços: o câmbio. Depois que o dólar passou de R$ 5,00 para o pico de R$ 6,00, após a reeleição do presidente Luiz Inácio Lula da Silva, o mercado estimou que o repasse do choque cambial poderia acrescentar de 0,4 a 0,6 ponto porcentual ao IPCA, índice oficial de inflação ao consumidor. Com Trabuco à frente da Fazenda, perdem força os cenários mais adversos, que estimavam em cerca de 2 pontos porcentuais o impacto somado dos choques de oferta, das mudanças regulatórias e do câmbio. O consenso do mercado, segundo as expectativas coletadas pelo Banco Central (BC), é que o IPCA em 12 meses suba dos 4,6% registrados em outubro para 5,5% em fevereiro e 5,6% em agosto. Já seria o nível mais alto desde fevereiro de 2023, quando o índice chegou a 5,6%. Não é difícil, no entanto, encontrar instituições que preveem o pico do IPCA passando de 6%, como o Itaú Unibanco, que prevê 6,6%. O País caminha, assim, para um ambiente que, se não pode ser classificado como uma estagflação clássica, pois a taxa de desemprego não descolou do piso histórico, tem características estagflacionárias. Embora ajudem a frear a atividade, os juros elevados não neutralizam os choques inflacionários, e as expectativas de inflação se afastam cada vez mais do centro da meta de 3% perseguida pelo BC. Continua depois da publicidade Segundo o economista-chefe do Santander, Marco Antonio Caruso, os choques de preços se destacam não apenas por ocorrerem simultaneamente, algo já visto no passado recente, inclusive durante a pandemia. O que chama a atenção, em relação a outros períodos, é que eles acontecem em um contexto de desaceleração da atividade e de expectativas de inflação ainda acima da meta. “Isso reduz o espaço para a política monetária simplesmente olhar através dos efeitos de primeira ordem”, afirma Caruso. No último mês, enquanto a previsão dos economistas de crescimento do PIB em 2027 caiu de 1,3% para 1%, as projeções para o IPCA “desancoraram” não só no ano que vem, de 4,3% para 5,1%, mas em todo o horizonte projetado pelo mercado, que vai até 2030, ano em que as previsões chegaram a 4%. Levando em conta o horizonte de 18 meses considerado pelo BC nas decisões sobre juros, os economistas avaliam que os novos choques inflacionários dificultam a convergência dos preços à meta por não terem efeitos totalmente transitórios. No caso dos alimentos e do petróleo, os aumentos podem ser revertidos se a melhora das condições climáticas e do cenário geopolítico permitir a normalização da oferta. Continua depois da publicidade Mas os custos associados a mudanças estruturais no mercado de trabalho, como o fim da escala 6×1, e no sistema tributário, com a reforma, tendem a elevar o nível de preços de forma mais permanente. Em paralelo, a descompressão cambial depende, em grande medida, da recuperação da confiança do mercado na condução das contas públicas. “É perfeitamente possível termos uma economia em recessão convivendo com índices de preços ainda pressionados. A desaceleração econômica ajuda a conter a inflação de demanda, mas não resolve necessariamente a inflação provocada pela deterioração dos custos e pela perda de valor da moeda”, resume Leonardo Mendes, economista e consultor financeiro da Manchester Investimentos. Para ele, o Brasil está entrando em um ciclo no qual possivelmente terá que conviver com juros muito elevados e uma inflação que não necessariamente responderá na mesma intensidade à desaceleração da atividade. O BC, que persegue uma meta de inflação, e não de crescimento do PIB, terá, assim, dificuldade para retomar os cortes de juros. “A gordura que o BC tinha para cortar juros foi queimada. Por mais que esteja acontecendo uma desaceleração da atividade, os bancos centrais dos países desenvolvidos estão subindo juros e do lado doméstico, falta previsibilidade fiscal. Na falta de uma âncora fiscal, a âncora monetária precisa trabalhar ",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Choques de preços devem levar inflação ao maior nível em quatro anos",
+          "url": "https://www.canalrural.com.br/economia/choques-de-precos-devem-levar-inflacao-ao-maior-nivel-em-quatro-anos",
+          "dominio": "canalrural.com.br",
+          "data": "Sun, 29 Nov 2026 11:42:47 GMT",
+          "trecho": "Após leituras recentes abaixo das expectativas, a inflação deve ganhar força nos próximos meses e atingir o maior nível em quatro anos. A avaliação é de que choques simultâneos sobre alimentos, energia, combustíveis, câmbio e custos regulatórios pressionem o Índice Nacional de Preços ao Consumidor Amplo (IPCA), mesmo em um ambiente de desaceleração da atividade. [...] Segundo economistas citados no cenário, o efeito conjunto desses choques sobre a inflação ao consumidor fica entre 0,9 e 1,3 ponto porcentual. Antes da mudança nas expectativas em relação ao câmbio, cenários mais adversos estimavam impacto próximo de 2 pontos porcentuais com a soma de choques de oferta, mudanças regulatórias e desvalorização cambial. [...] Entre os fatores citados estão os efeitos mais intensos do El Niño sobre a oferta de alimentos e energia, a retirada gradual de subsídios que amorteceram o choque do petr",
+          "completo": "Após leituras recentes abaixo das expectativas, a inflação deve ganhar força nos próximos meses e atingir o maior nível em quatro anos. A avaliação é de que choques simultâneos sobre alimentos, energia, combustíveis, câmbio e custos regulatórios pressionem o Índice Nacional de Preços ao Consumidor Amplo (IPCA), mesmo em um ambiente de desaceleração da atividade. Entre os fatores citados estão os efeitos mais intensos do El Niño sobre a oferta de alimentos e energia, a retirada gradual de subsídios que amorteceram o choque do petróleo sobre os combustíveis e novos custos associados ao fim da escala 6×1 e à reforma tributária. Segundo economistas citados no cenário, o efeito conjunto desses choques sobre a inflação ao consumidor fica entre 0,9 e 1,3 ponto porcentual. Antes da mudança nas expectativas em relação ao câmbio, cenários mais adversos estimavam impacto próximo de 2 pontos porcentuais com a soma de choques de oferta, mudanças regulatórias e desvalorização cambial. Receba no seu e-mail as notícias mais importantes do dia, análises de mercado e os principais fatos que movimentam o agronegócio: assine a newsletter do Canal Rural As expectativas coletadas pelo Banco Central (BC) indicam que o IPCA em 12 meses pode subir de 4,6% em outubro para 5,5% em fevereiro e 5,6% em agosto. Há ainda projeções acima desse nível. O Itaú Unibanco, por exemplo, prevê pico de 6,6%. A indicação de Luiz Carlos Trabuco, presidente do Conselho de Administração do Bradesco, para o Ministério da Fazenda foi interpretada como uma tentativa de reduzir pressões sobre o câmbio. Depois de o dólar passar de R$ 5,00 para R$ 6,00, o mercado estimou que o repasse cambial poderia acrescentar de 0,4 a 0,6 ponto porcentual ao IPCA. No ambiente descrito por economistas, a desaceleração da atividade ajuda a conter a inflação de demanda, mas não neutraliza os choques de custos. Para o setor de alimentos, o cenário reforça a influência do clima e dos preços de energia sobre a formação de preços ao consumidor. Com a inflação projetada acima da meta de 3% perseguida pelo BC e choques considerados parcialmente persistentes, o cenário descrito pelo mercado indica maior dificuldade para a convergência dos preços e para uma eventual retomada dos cortes de juros. Fonte: Estadão Conteúdo",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Choques simultâneos devem levar inflação oficial a 5,6% e a pico de quatro anos",
+          "url": "https://www.ocafezinho.com/2026-11-29/choques-simultaneos-devem-levar-inflacao-oficial-a-56-e-a-pico-de-quatro-anos",
+          "dominio": "ocafezinho.com",
+          "data": "Sun, 29 Nov 2026 17:00:00 GMT",
+          "trecho": "Uma série de choques de preços deve empurrar a inflação brasileira ao maior nível em quatro anos, com repasses chegando ao consumidor mesmo com a economia fraca",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Choques de preços devem levar inflação ao maior nível em quatro anos",
+          "url": "https://prensamercosur.org/2026/11/29/choques-de-precos-devem-levar-inflacao-ao-maior-nivel-em-quatro-anos",
+          "dominio": "prensamercosur.org",
+          "data": "Sun, 29 Nov 2026 12:00:00 GMT",
+          "trecho": "Após leituras recentes abaixo das expectativas, a inflação deve ganhar força nos próximos meses e atingir o maior nível em quatro anos.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Inflação deve atingir pico em quatro anos sob choques simultâneos",
+          "url": "https://fatosonline.com.br/inflacao-deve-atingir-pico-em-quatro-anos-sob-choques-simultaneos",
+          "dominio": "fatosonline.com.br",
+          "data": "Sun, 29 Nov 2026 14:00:00 GMT",
+          "trecho": "A inflação deve bater o nível mais alto em quatro anos nos próximos meses, pressionada por uma série de choques de preços simultâneos e intensos.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Choques de preços em série devem levar inflação a pico em quatro anos",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS0g3NHFWUXVhc3plLVJxdFFoUEFnaGpmMTFwVDhBZE1xZG5qVzFsaXhRM0RLWkRlSGVHR2NWVV9feHFZNV8xbzBFRHFCSTlzTk5qcDJrZWNVT3hIUWcybGc1S3ppeFlwVzBCSEQ3ZVQyNWZvbWEzb1Azd2N4MmtVMTdlRkVCNUtyMGFTeWlyWVZBUlB3c2N2cC1udFlFMHNIRGp6NWhrVzh2ZFAz?oc=5",
+          "dominio": "cnnbrasil.com.br",
+          "data": "2026-11-29",
+          "trecho": "Choques de preços em série devem levar inflação a pico em quatro anos",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Rio de Janeiro registra mais de 20 mil casos de covid-19 em 2026",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/rio-de-janeiro-registra-mais-de-20-mil-casos-de-covid-19-em-2026",
+      "assunto": "Rio de Janeiro registra mais de 20 mil casos de covid-19",
+      "editoria": "saúde e ciência",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O estado do Rio de Janeiro registrou 20.196 casos confirmados de covid-19 de janeiro até 27 de novembro de 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "jornalggn.com.br",
+              "meon.com.br",
+              "tribunapr.com.br",
+              "metronews.com.br",
+              "portaltanosite.com",
+              "ururau.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "No mesmo período foram registradas 656 internações e 81 óbitos pela doença.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "jornalggn.com.br",
+              "meon.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A Secretaria de Saúde do Rio de Janeiro divulgou os dados e retomou o boletim semanal da doença.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "jornalggn.com.br",
+              "meon.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O estado do Rio de Janeiro registrou 20.196 casos confirmados de covid-19, 656 internações e 81 óbitos de janeiro até 27 de novembro de 2026, segundo dados divulgados pela Secretaria de Saúde.",
+        "ressalvas": "Os dados compreendem o período até 27 de novembro de 2026.",
+        "lados": "",
+        "data_do_fato": "27/11/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, amplamente confirmada por múltiplas fontes e com dados precisos e verificados.",
+        "ajustes": [
+          "rebaixei \"A Secretaria de Saúde do Rio de Janeiro divulgou o…\" (só 0 veículo reconhecido entre jornalggn.com.br, meon.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Rio de Janeiro registra mais de 20 mil casos de covid-19 em 2026 - Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/rio-de-janeiro-registra-mais-de-20-mil-casos-de-covid-19-em-2026",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Sun, 29 Nov 2026 15:00:00 GMT",
+          "trecho": "Do início de 2026 até 27 de novembro, foram registrados 20.196 casos confirmados, 656 internações e 81 óbitos por covid-19 no estado do Rio de Janeiro.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Rio registra mais de 20 mil casos de covid-19 em 2026, mas pedidos de leitos seguem estáveis",
+          "url": "https://jornalggn.com.br/saude/rio-registra-mais-de-20-mil-casos-de-covid-19-em-2026-mas-pedidos-de-leitos-seguem-estaveis",
+          "dominio": "jornalggn.com.br",
+          "data": "Sun, 29 Nov 2026 16:00:00 GMT",
+          "trecho": "Rio de Janeiro registrou 20.196 casos de covid-19, 656 internações e 81 óbitos até 27 de novembro de 2026. Secretaria de Saúde do RJ divulgou Panorama Covid e",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Rio de Janeiro passa de 20 mil casos de covid em 2026 e retoma boletim semanal da doença",
+          "url": "https://www.meon.com.br/noticias/brasil/rio-de-janeiro-20-mil-casos-covid-2026-boletim",
+          "dominio": "meon.com.br",
+          "data": "Sun, 29 Nov 2026 16:00:00 GMT",
+          "trecho": "O estado do Rio de Janeiro registrou 20.196 casos confirmados de covid-19 de janeiro até 27 de novembro de 2026, com 656 internações e 81 mortes.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Rio registra 20 mil casos de covid-19 e retoma boletim epidemiológico",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcEpfSk9QSmM1TGdtUjFWdWdPdUcxV0JMaUIxUWZlV2hwel9takJFTk1oMkkyQThxUW9Sa2tHd2xoWjA1SXhTN3dmbTRfU21IUHY5dHI3TkxXSU5jdi1rWjFrNkJfSTdtcWtQeHJVMXFDRFRMSzBvMk1KTjA0ZGt2dl9IWHZwOW50WTFsVTJnX1JGT2dFR1FmdVI5RFZFWFFHXzEyTG9OZ29VbmRoN011S3JB0gG3AUFVX3lxTFBLbmE3cmZsaTg3S1BVM1VsRGhIc0Y5Yjd3dU9NZ25kMmpBaTUtRkhBVWI1NmZQOWl6ZnN6WHpPaVNuVzRjU2VXQkk3dDVPRXExbk5GT3ozSldFZ0tZMmktZG5WTVl0RFNSTm9pVXZWMWxqQURoeWFGeVZZdHpiSV9GRlNNQXNxZVdZR05JZ2lpYjJ6eEtoYzEwVVhNNkFNY0VtTmlUZF9aU09IR01Gc0NfVzlUM3JTVQ?oc=5",
+          "dominio": "tribunapr.com.br",
+          "data": "2026-11-29",
+          "trecho": "Rio registra 20 mil casos de covid-19 e retoma boletim epidemiológico",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Rio de Janeiro registra mais de 20 mil casos de covid-19 até novembro de 2026",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRnAtX3JzVEh0Sk4yTnMtWFpxOVlvbWZ6cTI2aWtOTEZiNEtjbW1rNVQyYXlkR3FGNVBhLXVyelhwVTFPRFY1WVA4bkUyeHgyWThtMHRSRXZxSTBxWl9NbVlvQnEzalpka3plMS1RRWd6dmVMak9GeTJ6N3hlbG1mUlk3dUZzWTVxbm5NOTRpTkFyTXpyUnR1b1RxUFlrMldDNmUtRUJ3?oc=5",
+          "dominio": "metronews.com.br",
+          "data": "2026-11-29",
+          "trecho": "Rio de Janeiro registra mais de 20 mil casos de covid-19 até novembro de 2026",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Rio de Janeiro registra mais de 20 mil casos de covid-19 em 2026",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT1FCbU43YVNKcHNZeXBlQkxpQWx6MDJ0WW9Fck55TThYbUVIcFJXdjJaSHYxRGFXc1llUllROUxybjI2dFZHcXhZd0VFX0ZkQXRzV1RYcWl6cVc0cFhzNWhzV3hLMmw4TWtaTW5CWkdRU3lNRlhESWtFRkdITDQ2U1VhaHVMVENCYllTQktENzNsbmVhbm1tUzk3QlBmcEo5Y2lYS2pNX2ZyaklxdFRn?oc=5",
+          "dominio": "portaltanosite.com",
+          "data": "2026-11-29",
+          "trecho": "Rio de Janeiro registra mais de 20 mil casos de covid-19 em 2026",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Estado do Rio supera 20 mil casos de covid-19 e registra 81 mortes em 2026",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQX1U4SzFZQjJhVGNQZnpDUDRsU1E3NU5XWGdSU1VBcU8tbGFtenhyYjlHckRyNVhPWmZ0d2prb3RoQVRiWDAwV1FZakhiV3M2UVloYkFKajJ1TU83VjFyM2I1MVBCWU5LQXN3c2N2TWZfMDNSNVcwb3BQVk9hZTVobmthb0tDWHQzRG5qSkFqY1RBQTFpTl9ZT2NCb2l5OXVORDdWdEE2clM0ZGg0NW1lWWxjOWhicjNxb2x5RDczZw?oc=5",
+          "dominio": "ururau.com.br",
+          "data": "2026-11-29",
+          "trecho": "Estado do Rio supera 20 mil casos de covid-19 e registra 81 mortes em 2026",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Cartão de crédito vai ter limite reduzido pelo Banco Central.",
+    "gancho_tela": "Limite do cartão reduzido",
+    "cenas": [
+      {
+        "noticia": 2,
+        "fala": "A partir de julho de dois mil e vinte e sete, os bancos vão reduzir o limite do cartão de quem usar o rotativo repetidamente. A medida do Conselho Monetário Nacional e do Banco Central tenta conter o superendividamento das famílias brasileiras. O limite só para de cair se você pagar seis faturas seguidas ou quitar a dívida.",
+        "tela": "Limite do cartão vai baixar em 2027",
+        "editoria": "economia",
+        "destaque": "Julho de 2027",
+        "imagens": [
+          "credit card payment",
+          "banking app smartphone",
+          "person holding credit card"
+        ],
+        "imagem_ia": "close-up of a person using a credit card on a smartphone inside a modern living room, soft ambient light",
+        "imagem_prompt": "credit card payment"
+      },
+      {
+        "noticia": 1,
+        "fala": "E tem mais: o Instituto Nacional de Meteorologia emitiu alertas de perigo para chuvas intensas. Há risco de alagamentos e deslizamentos. O aviso laranja vale para os estados de São Paulo, Minas Gerais e Rio de Janeiro.",
+        "tela": "Alerta de chuvas intensas",
+        "editoria": "Brasil",
+        "destaque": "Alerta de perigo",
+        "imagens": [
+          "heavy rain city street",
+          "storm clouds over buildings",
+          "umbrella in the rain"
+        ],
+        "imagem_ia": "heavy rain falling on a busy street in São Paulo with blurred cars and glowing traffic lights, cinematic evening mood",
+        "imagem_prompt": "heavy rain city street"
+      },
+      {
+        "noticia": 4,
+        "fala": "Agora, educação: o governo detalhou que o Pé-de-Meia Universitário vai começar em março de dois mil e vinte e sete. A bolsa mensal será de setecentos reais para estudantes.",
+        "tela": "Pé-de-Meia Universitário em 2027",
+        "editoria": "Brasil",
+        "destaque": "R$ 700 por mês",
+        "imagens": [
+          "university student studying",
+          "college campus library",
+          "young student with backpack"
+        ],
+        "imagem_ia": "a young university student walking through a sunny campus holding books, warm natural lighting",
+        "imagem_prompt": "university student studying"
+      }
+    ],
+    "titulo": "Limite do cartão de crédito vai mudar em 2027 | Giro 60",
+    "descricao": "Banco Central anuncia novas regras para o cartão de crédito rotativo a partir de 2027. Veja também alertas de chuva e o Pé-de-Meia universitário.",
+    "pergunta": "Você acha que a regra do rotativo vai te ajudar a controlar os gastos? 👇",
+    "hashtags": [
+      "cartaodecredito",
+      "economia",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 62,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-11-29T19:33:43.974Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 103,
+  "mensagens": [
+    102,
+    103
+  ]
+}
