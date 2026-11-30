@@ -648,4 +648,50 @@ t('resumo diário: mostra os giros do dia e avisa aprovado sem vídeo', () => {
   assert.ok(txt.includes('sem vídeo: G261124-2'), txt);
 });
 
+t('agente revisor: aprova pauta limpa, corrige com alerta, chama o Igor quando não conserta', () => {
+  const rv = require('./revisor');
+  const sozinho = Object.assign({}, cfg, { revisor: 'sozinho', revisor_tentativas: 2 });
+  const antes = new Date('2026-11-24T09:00:00Z');
+  assert.strictEqual(rv.modo({}), 'desligado', 'sem a linha no config, fica desligado');
+  assert.strictEqual(rv.modo({ revisor: 'qualquer' }), 'desligado');
+  assert.strictEqual(rv.modo(cfg), cfg.revisor);
+  const limpa = Object.assign(pautaTeste(), { alertas: [], revisor: { problemas: [] } });
+  assert.strictEqual(rv.decidirPauta(limpa, 0, sozinho, antes).acao, 'aprovar');
+  const comAlerta = Object.assign(pautaTeste(), { alertas: ['palavra proibida: "absurdo"'], revisor: { problemas: ['revisor: título enganoso'] } });
+  const d = rv.decidirPauta(comAlerta, 0, sozinho, antes);
+  assert.strictEqual(d.acao, 'ajustar');
+  assert.ok(d.instrucao.includes('absurdo') && d.instrucao.includes('título enganoso'), 'a correção leva todos os problemas');
+  assert.strictEqual(rv.decidirPauta(comAlerta, 2, sozinho, antes).acao, 'chamar', 'esgotou as tentativas');
+  assert.strictEqual(rv.decidirPauta(comAlerta, 0, Object.assign({}, sozinho, { revisor: 'sombra' }), antes).acao, 'chamar', 'em sombra não mexe na pauta');
+  const semRevisao = Object.assign(pautaTeste(), { alertas: ['revisão automática não rodou (503): confira'] });
+  assert.strictEqual(rv.decidirPauta(semRevisao, 0, sozinho, antes).acao, 'chamar', 'sem revisão da IA, não aprova às cegas');
+  assert.strictEqual(rv.decidirPauta(limpa, 0, sozinho, new Date('2026-11-25T00:00:00Z')).acao, 'chamar', 'giro vencido não é aprovado');
+  assert.ok(/aprovou/.test(rv.textoDecisao({ acao: 'aprovar', motivos: [] }, 'sozinho')));
+  assert.ok(/sombra/.test(rv.textoDecisao({ acao: 'aprovar', motivos: [] }, 'sombra')));
+});
+
+t('agente revisor: vídeo limpo aprova, com problema refaz 1 vez e depois chama', () => {
+  const rv = require('./revisor');
+  const sozinho = Object.assign({}, cfg, { revisor: 'sozinho' });
+  const antes = new Date('2026-11-24T09:00:00Z');
+  const ok = { checagem: { problemas: [], duracao: 50 } };
+  const ruim = { checagem: { problemas: ['vídeo sem áudio'], duracao: 50 } };
+  assert.strictEqual(rv.decidirVideo(pautaTeste(), ok, sozinho, antes).acao, 'aprovar');
+  assert.strictEqual(rv.decidirVideo(pautaTeste(), ruim, sozinho, antes).acao, 'refazer');
+  assert.strictEqual(rv.decidirVideo(Object.assign(pautaTeste(), { revisor_video: { refeitos: 1 } }), ruim, sozinho, antes).acao, 'chamar');
+  assert.strictEqual(rv.decidirVideo(pautaTeste(), { checagem: { problemas: [] }, falhaAnimacao: 'x' }, sozinho, antes).acao, 'refazer');
+  assert.strictEqual(rv.decidirVideo(pautaTeste(), ok, sozinho, new Date('2026-11-25T00:00:00Z')).acao, 'chamar', 'vencido não aprova');
+});
+
+t('agente revisor: agenda no horário da edição; edição passada e ainda válido → publica agora', () => {
+  const pronta = () => Object.assign(pautaTeste(), { status: 'video_aprovado', video: { duracao: 50 }, revisor_agendar: '2026-11-24T09:00:00Z' });
+  // edição 10h30 UTC (7h30), agora 9h UTC: agenda para a edição
+  assert.deepStrictEqual(k.planoDoRevisor(pronta(), cfg, [], new Date('2026-11-24T09:00:00Z')), { agendar: '2026-11-24T10:30:00.000Z' });
+  // edição já passou, giro vale até 17h37 UTC: o próximo horário livre (18h30 = 21h30 UTC) passa da validade → publica agora
+  assert.deepStrictEqual(k.planoDoRevisor(pronta(), cfg, [], new Date('2026-11-24T12:00:00Z')), { publicarAgora: true });
+  assert.deepStrictEqual(k.planoDoRevisor(pronta(), cfg, [], new Date('2026-11-24T18:00:00Z')), { vencida: true });
+  assert.strictEqual(k.planoDoRevisor(Object.assign(pronta(), { agendado: '2026-11-24T10:30:00Z' }), cfg, [], new Date('2026-11-24T09:00:00Z')), null, 'já agendado');
+  assert.strictEqual(k.planoDoRevisor(Object.assign(pronta(), { revisor_agendar: undefined }), cfg, [], new Date('2026-11-24T09:00:00Z')), null, 'aprovado pelo Igor: ele agenda');
+});
+
 console.log('\n' + n + ' testes passaram.');

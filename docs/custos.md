@@ -6,7 +6,7 @@ com o Jararaca e o Sabia Não? tudo o que usa a mesma conta ou a mesma chave. Es
 | Serviço | Plano | Limite grátis | Uso estimado do Giro 60 | Anotado em |
 |---|---|---|---|---|
 | Telegram (bot próprio) | grátis | sem limite prático | — | 24/11/2026 |
-| Gemini (texto) | grátis, chave compartilhada | cota por minuto e por dia do modelo | ~12 chamadas por edição (triagem, até 8 checagens, roteiro, revisão) ≈ 25/dia | 24/11/2026 |
+| Gemini (texto) | grátis, chave compartilhada | cota por minuto e por dia do modelo | ~12 chamadas por edição (triagem, até 8 checagens, roteiro, revisão) + agente revisor 1 a 7 (leitura final; cada correção = roteiro + revisão + leitura) ≈ 27 a 40/dia | 30/11/2026 |
 | Gemini TTS (voz principal) | grátis, mesma chave | cota não publicada (relatos de ~10 pedidos/dia) | 2 por dia (1 por vídeo); se acabar, o Kokoro grava | 24/11/2026 |
 | Kokoro (voz reserva) | grátis | roda no servidor do Actions (modelo em cache) | — | 24/11/2026 |
 | **Tavily** (busca das matérias) | grátis | **1.000 créditos/mês por conta** | 1 a 2 créditos por notícia checada, até 8 por edição ≈ **300 a 500/mês** | 24/11/2026 |

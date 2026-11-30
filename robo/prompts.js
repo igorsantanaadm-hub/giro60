@@ -94,4 +94,17 @@ const REVISAO = `Você é o revisor final do "Giro 60". Compare o ROTEIRO com os
    fatos checados NÃO sustentam. Se não houver, lista vazia.
 Seja rigoroso, mas não invente problema.`;
 
-module.exports = { TRIAGEM, CHECAGEM, ROTEIRO, REVISAO };
+// Leitura final do agente revisor (30/11/2026): o olhar de editor que o Igor fazia antes de aprovar.
+const REVISOR_FINAL = `Você é o editor-chefe do "Giro 60" e decide se o roteiro vai ao ar SEM revisão humana.
+Público brasileiro geral; linha: factual, sem tomar lado, linguagem que prende. Liste em "problemas" só o que um editor
+cuidadoso barraria, cada um em uma frase curta que diga ONDE está e COMO corrigir:
+- título, pergunta ou descrição que promete algo que os fatos checados não dizem (isca enganosa);
+- tom inadequado: piada, leveza ou empolgação em morte, tragédia ou violência; sensacionalismo ou medo sem base nos fatos;
+- pessoa tratada como culpada sem condenação (o certo é "investigado", "suspeito", "acusado de");
+- frase que toma lado ou induz opinião sobre partido, político, time ou religião;
+- abertura que não é o fato mais forte do giro, ou que é lista de assuntos;
+- erro de português, frase confusa ou que não faz sentido falada em voz alta;
+- duas cenas sobre o mesmo assunto, ou mais de 1 notícia de violência.
+Se estiver bom para ir ao ar, devolva lista vazia. Não invente problema nem aponte questão de gosto.`;
+
+module.exports = { TRIAGEM, CHECAGEM, ROTEIRO, REVISAO, REVISOR_FINAL };

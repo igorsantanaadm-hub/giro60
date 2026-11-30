@@ -348,13 +348,43 @@ async function principal() {
     for (const n of noticias) c.acrescentarJsonl(c.ARQ.temas, { data: hoje, id, manchete: n.manchete, veiculo: n.veiculo, link: n.link,
       assunto: n.assunto, editoria: n.editoria, nota: n.nota, status: 'no_giro' });
 
-    // 6. Telegram
+    // 6. agente revisor (config.yml → revisor): revisa, corrige e decide no lugar do Igor
+    const rv = require('./revisor');
+    const modoRev = rv.modo(cfg);
+    let decisao = null;
+    if (modoRev !== 'desligado') {
+      passo = 'revisor';
+      // se o revisor quebrar (IA fora do ar), o giro não some: vai para o Igor com o motivo
+      try { decisao = await rv.revisarPauta(cfg, pauta); }
+      catch (e) { decisao = { acao: 'chamar', motivos: ['o revisor não terminou (' + e.message.slice(0, 120) + '): confira você'] }; }
+      c.salvarJson(path.join(c.ARQ.pautas, id + '.json'), pauta);
+    }
+    const aprovaSozinho = modoRev === 'sozinho' && decisao && decisao.acao === 'aprovar';
+
+    // 7. Telegram
     passo = 'Telegram';
-    const { BOTOES } = require('./cliques');
-    const ids = await c.telegram(formatarPauta(pauta), BOTOES(id));
+    const k = require('./cliques');
+    const ids = await c.telegram(formatarPauta(pauta) + (decisao ? '\n\n' + rv.textoDecisao(decisao, modoRev) : ''),
+      aprovaSozinho ? undefined : k.BOTOES(id));   // aprovada pelo revisor: sem botões (não há o que decidir)
     pauta.telegram_msg = ids[ids.length - 1];
     pauta.mensagens = ids;
     c.salvarJson(path.join(c.ARQ.pautas, id + '.json'), pauta);
+
+    // 8. aprovada pelo revisor: o mesmo caminho do ✅ Aprovar, e já chama a produção do vídeo
+    if (aprovaSozinho) {
+      passo = 'aprovação pelo revisor';
+      const res = k.aplicarAcao(pauta, 'ap', c.horaBR(), new Date().toISOString());
+      if (!res.salvar) throw new Error('o revisor aprovou, mas a pauta não aceitou: ' + res.aviso);
+      pauta.historico.push({ ts: new Date().toISOString(), acao: 'aprovada pelo agente revisor' });
+      c.salvarJson(path.join(c.ARQ.pautas, id + '.json'), pauta);
+      for (const reg of res.registros || []) c.acrescentarJsonl(c.ARQ[reg.arquivo], reg.dados);
+      // a produção espera esta rodada salvar no repositório (mesmo grupo "giro-dados") e então começa
+      if (!(await c.dispararWorkflow('producao.yml', {})))
+        await c.avisarErro('revisor — chamar a produção', 'a pauta ' + id + ' foi aprovada, mas não consegui começar a produção. ' +
+          'Abra a aba Actions, escolha "Produzir vídeo" e clique em "Run workflow".');
+      else await c.telegram('🎬 ' + id + ': produção do vídeo pedida pelo revisor. Ele mesmo confere o vídeo e agenda para ' +
+        ag.diaHoraBR(edicao.publicar_em) + '.');
+    }
     await c.telegram('📊 Uso desta rodada: ' + s.USO.gemini + ' chamadas à IA' + (s.USO.reserva ? ' (' + s.USO.reserva + ' no modelo reserva)' : '') +
       ' · ' + s.USO.tavily + ' créditos da Tavily (1.000 por mês, somando os robôs que usam a mesma chave)' +
       (falhas.length ? '\n⚠️ Feeds que falharam: ' + falhas.join(', ') : ''));

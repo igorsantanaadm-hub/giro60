@@ -3,7 +3,7 @@
 ## O que é este repositório
 Robô que produz **2 giros de notícias por dia** (manhã e noite) para o canal **Giro 60**: um vídeo vertical de ~60 s
 com 3 a 5 notícias, na ordem de impacto, narrado por IA, com fotos ilustrativas de banco de imagens.
-Publica no Instagram e no Facebook (API da Meta) e no YouTube e no TikTok (Buffer). O Igor só aprova pelo Telegram.
+Publica no Instagram e no Facebook (API da Meta) e no YouTube e no TikTok (Buffer). O agente revisor aprova e agenda; o Igor só entra quando ele chama (Telegram).
 
 Nasceu de dois robôs irmãos: o **motor** (Telegram, cliques, Cloudflare, produção, voz, Meta, Buffer) é do
 **Sabia Não?**; a **coleta e a checagem de notícias** são do **Jararaca**. O que vale para os três leva **[motor]** no diário.
@@ -23,7 +23,9 @@ Igor: pouca experiência com programação, constrói com IA. Portanto:
 3. **IA da operação: qualquer uma, desde que grátis** (revisto em 28/11/2026). Hoje: Gemini (texto e voz) e Cloudflare (imagem).
 4. **Segredos só no GitHub Secrets.** Nunca em arquivo, log ou commit. Nunca imprima variáveis de ambiente.
 5. **Testes rodam sem chaves nem internet** (`npm test`). Todo workflow roda os testes antes; se falhar, o robô não roda.
-6. **Nada é publicado sem aprovação humana** no Telegram.
+6. **Aprovação pelo agente revisor** (revisto em 30/11/2026; antes: "nada sem aprovação humana"). O `robo/revisor.js` aprova pauta
+   e vídeo e agenda no horário da edição; quem decide é o código (`decidirPauta`/`decidirVideo`), a IA só aponta problemas.
+   Sem conserto → chama o Igor no Telegram. Interruptor em `config.yml → revisor` (sozinho · sombra · desligado).
 7. **Notícia estraga.** Cada giro tem `vence_em` (config `validade_horas`); depois disso o robô não produz nem publica.
 
 ## Linha editorial (checada por código, não só por prompt)
@@ -55,7 +57,7 @@ Igor: pouca experiência com programação, constrói com IA. Portanto:
 ## Fluxo de um giro
 `pautas.js`: RSS (rodízio entre feeds) → filtro de não-notícia e assunto repetido → triagem pela IA (nota, assunto,
 editoria) → checagem uma a uma (Tavily + Gemini + `aplicarRegras`) até juntar 5 → `escolherNoticias` (máx. 2 por
-editoria) → roteiro (1 cena por notícia) → travas + revisão → Telegram.
+editoria) → roteiro (1 cena por notícia) → travas + revisão → agente revisor (corrige até 2×, aprova ou chama o Igor) → Telegram.
 `cliques.js`: ✅ Aprovar → `producao.js` (voz, fotos, telas, FFmpeg) → vídeo no Telegram → ✅ Aprovar vídeo →
 📤 Publicar agora ou 🕗 Agendar (📅 = horário da edição).
 

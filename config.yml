@@ -18,6 +18,16 @@ edicoes:
     publica: "18:30"
 validade_horas: 9                 # giro não publicado X horas depois de criado vira notícia velha: o robô não publica
 
+# ---------------------------------------------------------------- agente revisor (30/11/2026)
+# Faz a revisão no seu lugar: aprova a pauta, confere e aprova o vídeo e agenda no horário da edição (as 4 redes).
+# Achou problema: corrige o roteiro sozinho; se não conseguir, manda para você com os botões de sempre.
+#   sozinho   = faz tudo sem esperar você (você só recebe os avisos)
+#   sombra    = só diz no Telegram o que faria; quem aprova é você
+#   desligado = como era antes (você aprova tudo)
+# 🛑 Para frear o robô na hora: troque para "desligado" aqui pelo site do GitHub (lápis ✏️ → Commit changes).
+revisor: sozinho
+revisor_tentativas: 2             # quantas vezes ele tenta corrigir o roteiro antes de chamar você
+
 # ---------------------------------------------------------------- pautas
 noticias_por_giro: 5              # MÁXIMO de notícias num giro: a IA escolhe de noticias_minimo a este número, na ordem de impacto
 noticias_minimo: 3                # com menos notícias checadas do que isso, o giro não sai (avisa no Telegram)
