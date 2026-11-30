@@ -24,7 +24,7 @@ Igor: pouca experiência com programação, constrói com IA. Portanto:
 4. **Segredos só no GitHub Secrets.** Nunca em arquivo, log ou commit. Nunca imprima variáveis de ambiente.
 5. **Testes rodam sem chaves nem internet** (`npm test`). Todo workflow roda os testes antes; se falhar, o robô não roda.
 6. **Aprovação pelo agente revisor** (revisto em 30/11/2026; antes: "nada sem aprovação humana"). O `robo/revisor.js` aprova pauta
-   e vídeo e agenda no horário da edição; quem decide é o código (`decidirPauta`/`decidirVideo`), a IA só aponta problemas.
+   e vídeo (ele ASSISTE o vídeo pelo Gemini) e agenda no horário da edição; quem decide é o código (`decidirPauta`/`decidirVideo`), a IA só aponta problemas.
    Sem conserto → chama o Igor no Telegram. Interruptor em `config.yml → revisor` (sozinho · sombra · desligado).
 7. **Notícia estraga.** Cada giro tem `vence_em` (config `validade_horas`); depois disso o robô não produz nem publica.
 

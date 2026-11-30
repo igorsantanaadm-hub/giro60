@@ -273,14 +273,23 @@ async function principal() {
     const cfg = c.lerConfig();
     const rv = require('./revisor');
     const modoRev = rv.modo(cfg);
-    const decisao = modoRev === 'desligado' ? null : rv.decidirVideo(pauta, res, cfg);
+    let decisao = modoRev === 'desligado' ? null : rv.decidirVideo(pauta, res, cfg);   // 1º a checagem técnica (código)
+    if (decisao && decisao.acao === 'aprovar') {
+      // tecnicamente limpo: o revisor ASSISTE o vídeo (imagem e som) antes de decidir
+      c.log('revisor: assistindo o vídeo');
+      const visao = await rv.assistirVideo(cfg, pauta, res.mp4, res.segs);
+      decisao = rv.decidirVideo(pauta, res, cfg, new Date(), visao);
+      c.log('revisor do vídeo: ' + decisao.acao + (decisao.motivos.length ? ' — ' + decisao.motivos.join(' | ').slice(0, 300) : ''));
+    }
     if (decisao && decisao.acao === 'refazer') {
-      // problema técnico: refaz 1 vez antes de chamar o Igor (o vídeo com defeito nem é mandado)
-      pauta.revisor_video = { refeitos: ((pauta.revisor_video && pauta.revisor_video.refeitos) || 0) + 1, motivos: decisao.motivos };
+      // problema: troca as fotos que ele achou ruins e refaz 1 vez antes de chamar o Igor (o vídeo com defeito nem é mandado)
+      const trocadas = (decisao.trocas || []).map(x => require('./cliques').trocarImagem(pauta, 'cena ' + x.cena + ': ' + x.termos));
+      pauta.revisor_video = { refeitos: ((pauta.revisor_video && pauta.revisor_video.refeitos) || 0) + 1, motivos: decisao.motivos, trocas: decisao.trocas || [] };
       pauta.producao_pedida = new Date().toISOString();
       (pauta.historico = pauta.historico || []).push({ ts: pauta.producao_pedida, acao: 'revisor: refazer vídeo (' + decisao.motivos.join(' · ').slice(0, 150) + ')' });
       c.salvarJson(path.join(c.ARQ.pautas, pauta.id + '.json'), pauta);
-      await c.telegram('🤖 Revisor: o vídeo de ' + pauta.id + ' saiu com problema (' + decisao.motivos.join(' · ') + '). Refazendo uma vez.');
+      await c.telegram('🤖 Revisor: o vídeo de ' + pauta.id + ' saiu com problema. Refazendo uma vez.\n' + decisao.motivos.map(m => '• ' + m).join('\n') +
+        (trocadas.length ? '\n🖼️ ' + trocadas.join(' ') : ''));
       await c.dispararWorkflow('producao.yml', {});
       return;
     }

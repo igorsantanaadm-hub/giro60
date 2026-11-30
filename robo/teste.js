@@ -683,6 +683,29 @@ t('agente revisor: vídeo limpo aprova, com problema refaz 1 vez e depois chama'
   assert.strictEqual(rv.decidirVideo(pautaTeste(), ok, sozinho, new Date('2026-11-25T00:00:00Z')).acao, 'chamar', 'vencido não aprova');
 });
 
+t('agente revisor assiste o vídeo: imagem ruim → troca a foto e refaz; sem conseguir assistir → chama o Igor', () => {
+  const rv = require('./revisor');
+  const sozinho = Object.assign({}, cfg, { revisor: 'sozinho' });
+  const antes = new Date('2026-11-24T09:00:00Z');
+  const ok = { checagem: { problemas: [], duracao: 50 } };
+  assert.strictEqual(rv.decidirVideo(pautaTeste(), ok, sozinho, antes, { problemas: [], trocas: [] }).acao, 'aprovar');
+  const viu = { problemas: ['no vídeo: 14s, foto da Lua numa notícia de satélite'], trocas: [{ cena: 2, termos: 'satellite in orbit' }] };
+  const d = rv.decidirVideo(pautaTeste(), ok, sozinho, antes, viu);
+  assert.strictEqual(d.acao, 'refazer');
+  assert.deepStrictEqual(d.trocas, [{ cena: 2, termos: 'satellite in orbit' }]);
+  assert.strictEqual(rv.decidirVideo(Object.assign(pautaTeste(), { revisor_video: { refeitos: 1 } }), ok, sozinho, antes, viu).acao, 'chamar', 'já refez: chama');
+  const cego = { problemas: ['o revisor não conseguiu assistir o vídeo (429)'], trocas: [] };
+  assert.strictEqual(rv.decidirVideo(pautaTeste(), ok, sozinho, antes, cego).acao, 'chamar', 'não aprova sem ver');
+  // a troca usa o mesmo caminho do "cena 2: termos" do Igor
+  const p = pautaTeste();
+  assert.ok(/trocada/.test(k.trocarImagem(p, 'cena 2: satellite in orbit')));
+  assert.deepStrictEqual(p.roteiro.cenas[1].imagens, ['satellite in orbit']);
+  // linha do tempo: em que segundo começa cada parte
+  const lt = rv.linhaDoTempo([{ tipo: 'gancho', cena: -1, duracao: 3 }, { tipo: 'cena', cena: 0, duracao: 5 }, { tipo: 'cena', cena: 0, duracao: 4 },
+    { tipo: 'cena', cena: 1, duracao: 10 }, { tipo: 'fechamento', cena: -2, duracao: 3 }], { cenas: [{ noticia: 1 }] });
+  assert.deepStrictEqual(lt, ['ABERTURA (imagem da notícia 1): 0s a 3s', 'NOTÍCIA 1: 3s a 12s', 'NOTÍCIA 2: 12s a 22s', 'FECHAMENTO: 22s a 25s']);
+});
+
 t('agente revisor: agenda no horário da edição; edição passada e ainda válido → publica agora', () => {
   const pronta = () => Object.assign(pautaTeste(), { status: 'video_aprovado', video: { duracao: 50 }, revisor_agendar: '2026-11-24T09:00:00Z' });
   // edição 10h30 UTC (7h30), agora 9h UTC: agenda para a edição

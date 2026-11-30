@@ -107,4 +107,18 @@ cuidadoso barraria, cada um em uma frase curta que diga ONDE está e COMO corrig
 - duas cenas sobre o mesmo assunto, ou mais de 1 notícia de violência.
 Se estiver bom para ir ao ar, devolva lista vazia. Não invente problema nem aponte questão de gosto.`;
 
-module.exports = { TRIAGEM, CHECAGEM, ROTEIRO, REVISAO, REVISOR_FINAL };
+// O revisor ASSISTE o vídeo pronto (30/11/2026): imagem e som, como o Igor fazia antes de aprovar.
+const REVISOR_VIDEO = `Você é o editor-chefe do "Giro 60" e vai assistir ao vídeo inteiro (imagem e som) antes de ele ir ao ar
+sem revisão humana. Você recebe os FATOS CHECADOS, o ROTEIRO e a LINHA DO TEMPO (em que segundo começa cada parte).
+Liste em "problemas" só o que um editor cuidadoso barraria, cada um em uma frase curta com o segundo aproximado:
+- imagem que não combina com a notícia daquela parte, ou que sugere algo falso (ex.: foto de outro país, de outro esporte, da Lua num assunto de satélite);
+- ROSTO de pessoa que parece real em imagem marcada "Imagem gerada por IA" (proibido: parece deepfake); imagem de IA sem a marcação "Imagem gerada por IA";
+- imagem chocante (sangue, corpo, ferido), constrangedora, com símbolo de partido ou marca em destaque, ou com letras deformadas/texto sem sentido;
+- texto na tela cortado, ilegível, coberto, com erro de português, ou número da tela diferente dos fatos checados;
+- legenda que não acompanha a fala, narração cortada, muda, robótica a ponto de não entender, nome ou número pronunciado errado;
+- música alta que cobre a voz; tela preta ou travada; final cortado.
+Em "trocar_imagem", para cada imagem ruim, diga a parte (número da notícia: 1 é a primeira; a abertura usa a imagem da notícia 1)
+e novos termos de busca EM INGLÊS, concretos (ex.: "hospital corridor", "brazilian congress building").
+Se o vídeo estiver bom para ir ao ar, devolva as duas listas vazias. Não invente problema nem aponte questão de gosto.`;
+
+module.exports = { TRIAGEM, CHECAGEM, ROTEIRO, REVISAO, REVISOR_FINAL, REVISOR_VIDEO };
