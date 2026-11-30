@@ -1,0 +1,729 @@
+{
+  "id": "G261130-1",
+  "criada_em": "2026-11-30T09:55:48.715Z",
+  "status": "aguardando",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2026-11-30T10:30:00.000Z"
+  },
+  "vence_em": "2026-11-30T18:55:48.715Z",
+  "tema": "Prazo limite para recebimento da primeira parcela do décimo terceiro salário · Prazo para inscrições no concurso público do IBGE termina hoje · Empresa Pluxee cancela cartões virtuais após incidente de segurança digital",
+  "noticias": [
+    {
+      "manchete": "Após prorrogação, inscrições para concurso do IBGE com 27 mil vagas terminam nesta segunda",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/11/30/inscricoes-para-concurso-do-ibge.ghtml",
+      "assunto": "Prazo para inscrições no concurso público do IBGE termina hoje",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Terminam nesta segunda-feira (30), às 23h59, após prorrogação, as inscrições para o processo seletivo temporário do IBGE com 27.279 vagas para recenseador.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "falavoce.com.br",
+              "valencaonline.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A seleção é organizada pela Fundação Cesgranrio e a taxa de inscrição é de R$ 70.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Veja",
+              "g1",
+              "falavoce.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O cargo de recenseador exige ensino fundamental completo e oferece remuneração que pode chegar a R$ 4.370 mensais, somando parcela fixa e produtividade.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Veja",
+              "g1"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "As provas objetivas estão previstas para o dia 31 de janeiro de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Veja",
+              "g1"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "Após prorrogação, as inscrições para o concurso do IBGE com mais de 27 mil vagas para recenseador terminam nesta segunda-feira (30).",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "30/11/2026",
+        "veredito": "PASSA",
+        "motivo": "Fato central confirmado por múltiplas fontes e recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Inscrições para concurso do IBGE com 27 mil vagas terminam hoje; veja como participar | VEJA",
+          "url": "https://veja.abril.com.br/brasil/inscricoes-para-concurso-do-ibge-com-27-mil-vagas-terminam-hoje-veja-como-participar",
+          "dominio": "veja.abril.com.br",
+          "data": "Wed, 25 Nov 2026 12:38:11 GMT",
+          "trecho": "Os interessados têm até as 23h59 (horário de Brasília) para realizar a inscrição pelo site da Fundação Cesgranrio, banca organizadora do certame. A taxa de participação é de R$ 70 e poderá ser paga até sexta-feira, 27. As provas estão previstas para 31 de janeiro de 2027. [...] A previsão inicial é de que os profissionais atuem por até seis meses, com possibilidade de prorrogação dos contratos conforme a demanda do instituto, respeitado o limite legal de quatro anos. Como se inscrever no concurso do IBGE? As inscrições devem ser realizadas exclusivamente pela internet, por meio do site da Fundação Cesgranrio, até as 23h59 desta quarta-feira, 25. [...] Termina nesta quarta-feira, 25, o prazo de inscrições para o processo seletivo do Instituto Brasileiro de Geografia e Estatística (IBGE) que oferece 27.279 vagas temporárias em todo o país. As oportunidades são destinadas à função de recens",
+          "completo": "Inscrições para concurso do IBGE com 27 mil vagas terminam hoje; veja como participar Seleção exige ensino fundamental completo e oferece remuneração de até R$ 4.370, além de benefícios Funcionário do IBGE - O IBGE encerra nesta quarta-feira as inscrições do processo seletivo com 27.279 vagas temporárias para recenseador em todo o país. O cargo exige ensino fundamental e oferece ganhos que podem chegar a R$ 4.370 mensais, além de benefícios. Veja prazos, salários e como garantir sua participação. - Este resumo foi útil? Resumo gerado por ferramenta de IA treinada pela redação da Editora Abril. Termina nesta quarta-feira, 25, o prazo de inscrições para o processo seletivo do Instituto Brasileiro de Geografia e Estatística (IBGE) que oferece 27.279 vagas temporárias em todo o país. As oportunidades são destinadas à função de recenseador, com exigência de ensino fundamental completo e remuneração que pode chegar a R$ 4.370 mensais. Os interessados têm até as 23h59 (horário de Brasília) para realizar a inscrição pelo site da Fundação Cesgranrio , banca organizadora do certame. A taxa de participação é de R$ 70 e poderá ser paga até sexta-feira, 27. As provas estão previstas para 31 de janeiro de 2027. Os profissionais contratados atuarão no 12º Censo Agropecuário, Florestal e Aquícola, levantamento que reúne informações sobre a produção rural brasileira e fornece subsídios para a elaboração de políticas públicas voltadas ao setor. Quais são as vagas disponíveis no concurso do IBGE? As 27.279 oportunidades são destinadas à função de recenseador, com jornada de trabalho de 40 horas semanais. Para concorrer, é necessário ter ensino fundamental completo e idade mínima de 18 anos no momento da contratação. As vagas estão distribuídas da seguinte maneira: - Ampla concorrência: 17.731 vagas; - Pessoas pretas ou pardas: 6.820 vagas; - Pessoas com deficiência (PcD): 1.364 vagas; - Indígenas: 818 vagas; - Quilombolas: 546 vagas. Entre as atribuições dos recenseadores estão a realização de entrevistas com produtores rurais, as visitas a estabelecimentos agropecuários e o registro de informações sobre produção agrícola, pecuária, utilização da terra e mão de obra. Qual é o salário do concurso do IBGE? A remuneração mensal será formada por uma parcela fixa de R$ 1.741 e outra variável, calculada de acordo com a produtividade do profissional. Os ganhos poderão alcançar R$ 4.370 mensais, a depender do desempenho nas atividades de coleta. Além da remuneração, os contratados terão direito a auxílio-alimentação de R$ 1.192, auxílio-deslocamento, auxílio pré-escolar, férias proporcionais acrescidas de um terço e 13º salário proporcional. A previsão inicial é de que os profissionais atuem por até seis meses, com possibilidade de prorrogação dos contratos conforme a demanda do instituto, respeitado o limite legal de quatro anos. Como se inscrever no concurso do IBGE? As inscrições devem ser realizadas exclusivamente pela internet, por meio do site da Fundação Cesgranrio, até as 23h59 desta quarta-feira, 25. O candidato deverá preencher o formulário de inscrição, indicar a área em que pretende trabalhar e selecionar a localidade onde deseja realizar a prova. O pagamento da taxa de R$ 70 poderá ser efetuado até sexta-feira, 27, por meio da Guia de Recolhimento da União (GRU) ou do PagTesouro. Também termina nesta quarta-feira o prazo para solicitar a isenção da taxa de inscrição, benefício destinado a candidatos de baixa renda que cumpram os requisitos previstos no edital e a doadores de medula óssea. Quando serão aplicadas as provas do concurso do IBGE? A seleção será realizada por meio de uma prova objetiva, de caráter eliminatório e classificatório, marcada para 31 de janeiro de 2027, das 13h às 17h, pelo horário de Brasília. O exame contará com 60 questões de múltipla escolha, distribuídas entre as seguintes disciplinas: - Língua Portuguesa: 15 questões; - Matemática: 15 questões; - Conhecimentos Técnicos: 30 questões. Para ser aprovado, o participante deverá alcançar pelo menos 18 pontos no exame e acertar, no mínimo, uma questão de cada disciplina. Os convocados ainda deverão participar de um treinamento obrigatório, no qual será exigido aproveitamento mínimo de 60%. O resultado final da seleção está previsto para 30 de abril de 2027. Confira o cronograma do concurso do IBGE - 25/11: encerramento das inscrições e dos pedidos de isenção da taxa; - 27/11: prazo final para pagamento da taxa pelos candidatos que não solicitaram isenção; - 26/1/2027: divulgação dos locais de prova; - 31/1/2027: aplicação da prova objetiva; - 1º/2/2027: divulgação do gabarito preliminar; - 5/3/2027: divulgação do resultado preliminar da prova objetiva; - 22/3 a 7/4/2027: procedimentos de validação das vagas reservadas; - 30/4/2027: divulgação do resultado final do processo seletivo.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Inscrições para concurso do IBGE com 27 mil vagas terminam segunda | G1",
+          "url": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/11/30/inscricoes-para-concurso-do-ibge.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Mon, 30 Nov 2026 03:00:02 GMT",
+          "trecho": "Antes, o prazo terminaria nesta quarta-feira (25). Os interessados podem se inscrever pelo site da Fundação Cesgranrio, banca organizadora da seleção. A taxa de inscrição é de R$ 70. Ao todo, são 27.279 vagas para o cargo de recenseador em todo o país. Para participar, é necessário ter ensino fundamental completo e idade mínima de 18 anos na data da contratação. [...] Cronograma - Inscrições: até 30 de novembro de 2026 - Solicitação da isenção da taxa de inscrição: até 30 de novembro de 2026 - Prazo limite para o pagamento da taxa de inscrição: 9 de dezembro de 2026 - Prova objetiva: 31 de janeiro de 2027, das 13h às 17h - Divulgação do gabarito preliminar: 1º de fevereiro de 2027 - Resultado preliminar da prova: 5 de março de 2027 - Procedimentos de validação das cotas: entre março e abril de 2027 - Resultado: 30 de abril de 2027 Agora no g1 [...] IBGE Tocantins — Foto: Helena Pontes/Ag",
+          "completo": "IBGE Tocantins — Foto: Helena Pontes/Agência IBGE Notícias Adicione o g1 como Fonte Preferida no Google Adicionar Após terem sido prorrogadas, as inscrições para o processo seletivo temporário do Instituto Brasileiro de Geografia e Estatística (IBGE), que vai contratar profissionais para atuar no 12º Censo Agropecuário, Florestal e Aquícola de 2027, terminam nesta segunda-feira (30), às 23h59. Antes, o prazo terminaria nesta quarta-feira (25). Os interessados podem se inscrever pelo site da Fundação Cesgranrio, banca organizadora da seleção. A taxa de inscrição é de R$ 70. Ao todo, são 27.279 vagas para o cargo de recenseador em todo o país . Para participar, é necessário ter ensino fundamental completo e idade mínima de 18 anos na data da contratação. A remuneração fixa mensal é de R$ 1.741. No entanto, o edital prevê pagamento por produtividade, que pode elevar os ganhos a até R$ 4.370. - Segundo o instituto, a produtividade estimada para a maioria dos candidatos deve resultar em remuneração mensal de até R$ 2.629. Concurso do IBGE; Número de vagas — Foto: Arte/g1 Além do salário, os contratados terão direito a auxílio-alimentação de R$ 1.192, auxílio-deslocamento, auxílio pré-escolar, férias proporcionais acrescidas de um terço e 13º salário proporcional. As provas serão aplicadas em 31 de janeiro de 2027, das 13h às 17h. O exame terá 60 questões, distribuídas entre Língua Portuguesa, Matemática e Conhecimentos Técnicos sobre o Censo Agropecuário. Para ser aprovado, o candidato precisará obter pelo menos 18 pontos no total e acertar ao menos uma questão em cada disciplina. Os contratos terão duração inicial estimada de seis meses , mas poderão ser prorrogados conforme a necessidade do IBGE, respeitado o limite legal de quatro anos. Os candidatos convocados também precisarão participar de treinamento obrigatório, com aproveitamento mínimo de 60%. Segundo o edital, os recenseadores serão responsáveis por visitar estabelecimentos agropecuários, realizar entrevistas com produtores rurais e registrar informações em dispositivos eletrônicos de coleta. Entre os dados levantados estarão informações sobre produção agrícola, pecuária, aquicultura, uso da terra, mão de obra e características dos estabelecimentos rurais. As informações coletadas servirão de base para pesquisas estatísticas, formulação de políticas públicas e planejamento de ações governamentais voltadas ao setor agropecuário brasileiro. Cronograma - Inscrições : até 30 de novembro de 2026 - Solicitação da isenção da taxa de inscrição: até 30 de novembro de 2026 - Prazo limite para o pagamento da taxa de inscrição: 9 de dezembro de 2026 - Prova objetiva: 31 de janeiro de 2027, das 13h às 17h - Divulgação do gabarito preliminar: 1º de fevereiro de 2027 - Resultado preliminar da prova: 5 de março de 2027 - Procedimentos de validação das cotas : entre março e abril de 2027 - Resultado: 30 de abril de 2027 Agora no g1 Agora no g1",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Concurso do IBGE com 27 mil vagas encerra inscrições nesta quarta | G1",
+          "url": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/11/25/inscricoes-concurso-do-ibge-com-27-mil-vagas.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Wed, 25 Nov 2026 03:00:00 GMT",
+          "trecho": "Cronograma - Inscrições: de 6 a 25 de novembro de 2026 - Pedido de isenção da taxa: de 6 a 25 de novembro de 2026 - Prazo final para pagamento da taxa: 27 de novembro de 2026 - Prova objetiva: 31 de janeiro de 2027, das 13h às 17h - Divulgação do gabarito preliminar: 1º de fevereiro de 2027 - Resultado preliminar da prova: 5 de março de 2027 - Procedimentos de validação das cotas: entre março e abril de 2027 - Resultado: 30 de abril de 2027 Agora no g1 Agora no g1 [...] IBGE Tocantins — Foto: Helena Pontes/Agência IBGE Notícias Adicione o g1 como Fonte Preferida no Google Adicionar As inscrições para o processo seletivo temporário do Instituto Brasileiro de Geografia e Estatística (IBGE), que vai contratar profissionais para atuar no 12º Censo Agropecuário, Florestal e Aquícola de 2027, terminam nesta quarta-feira (25), às 23h59. [...] Os interessados podem se inscrever pelo site da Fund",
+          "completo": "IBGE Tocantins — Foto: Helena Pontes/Agência IBGE Notícias Adicione o g1 como Fonte Preferida no Google Adicionar As inscrições para o processo seletivo temporário do Instituto Brasileiro de Geografia e Estatística (IBGE), que vai contratar profissionais para atuar no 12º Censo Agropecuário, Florestal e Aquícola de 2027, terminam nesta quarta-feira (25), às 23h59. Os interessados podem se inscrever pelo site da Fundação Cesgranrio, banca organizadora da seleção. A taxa de inscrição é de R$ 70. Ao todo, são 27.279 vagas para o cargo de recenseador em todo o país . Para participar, é necessário ter ensino fundamental completo e idade mínima de 18 anos na data da contratação. A remuneração fixa mensal é de R$ 1.741. No entanto, o edital prevê pagamento por produtividade, que pode elevar os ganhos a até R$ 4.370. - Segundo o instituto, a produtividade estimada para a maioria dos candidatos deve resultar em remuneração mensal de até R$ 2.629. Concurso do IBGE; Número de vagas — Foto: Arte/g1 Além do salário, os contratados terão direito a auxílio-alimentação de R$ 1.192, auxílio-deslocamento, auxílio pré-escolar, férias proporcionais acrescidas de um terço e 13º salário proporcional. As provas serão aplicadas em 31 de janeiro de 2027, das 13h às 17h. O exame terá 60 questões, distribuídas entre Língua Portuguesa, Matemática e Conhecimentos Técnicos sobre o Censo Agropecuário. Para ser aprovado, o candidato precisará obter pelo menos 18 pontos no total e acertar ao menos uma questão em cada disciplina. Os contratos terão duração inicial estimada de seis meses , mas poderão ser prorrogados conforme a necessidade do IBGE, respeitado o limite legal de quatro anos. Os candidatos convocados também precisarão participar de treinamento obrigatório, com aproveitamento mínimo de 60%. Segundo o edital, os recenseadores serão responsáveis por visitar estabelecimentos agropecuários, realizar entrevistas com produtores rurais e registrar informações em dispositivos eletrônicos de coleta. Entre os dados levantados estarão informações sobre produção agrícola, pecuária, aquicultura, uso da terra, mão de obra e características dos estabelecimentos rurais. As informações coletadas servirão de base para pesquisas estatísticas, formulação de políticas públicas e planejamento de ações governamentais voltadas ao setor agropecuário brasileiro. Cronograma - Inscrições : de 6 a 25 de novembro de 2026 - Pedido de isenção da taxa: de 6 a 25 de novembro de 2026 - Prazo final para pagamento da taxa: 27 de novembro de 2026 - Prova objetiva: 31 de janeiro de 2027, das 13h às 17h - Divulgação do gabarito preliminar: 1º de fevereiro de 2027 - Resultado preliminar da prova: 5 de março de 2027 - Procedimentos de validação das cotas : entre março e abril de 2027 - Resultado: 30 de abril de 2027 Agora no g1 Agora no g1",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "IBGE prorroga inscrições de concurso com 27 mil vagas e salários de até R$ ...",
+          "url": "https://www.falavoce.com.br/noticias/11237-2026/11/26/ibge-prorroga-inscricoes-de-concurso-com-27-mil-vagas-e-salarios-de-ate-r-4-3-mil",
+          "dominio": "falavoce.com.br",
+          "data": "Thu, 26 Nov 2026 09:00:00 GMT",
+          "trecho": "Os interessados agora podem se inscrever até as 23h59 de 30 de novembro de 2026, exclusivamente pelo site da Fundação Cesgranrio, banca organizadora. A taxa de",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "IBGE prorroga inscrições para seletivo de Recenseador com mais ...",
+          "url": "https://valencaonline.com/noticia/1345/ibge-prorroga-inscricoes-para-seletivo-de-recenseador-com-mais-de-1-2-mil-vagas-no-piaui",
+          "dominio": "valencaonline.com",
+          "data": "Sun, 29 Nov 2026 12:00:00 GMT",
+          "trecho": "Com a mudança no cronograma, os interessados agora têm até o dia 30 de novembro para efetuar o cadastro exclusivamente pelo site da Fundação Cesgranrio, banca",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "13º salário: prazo para receber 1ª parcela ou parcela única termina nesta segunda-feira",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/11/30/13o-salario-prazo-para-receber.ghtml",
+      "assunto": "Prazo limite para recebimento da primeira parcela do décimo terceiro salário",
+      "editoria": "economia",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O prazo limite para o pagamento da primeira parcela ou parcela única do décimo terceiro salário de 2026 termina nesta segunda-feira, 30 de novembro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "fenacon.org.br",
+              "portaltemponovo.com.br",
+              "Veja",
+              "Globo",
+              "serasaexperian.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A primeira parcela corresponde em regra a 50% do valor total do benefício e é paga sem descontos de INSS ou Imposto de Renda.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "fenacon.org.br",
+              "Veja"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O empregador que não pagar o décimo terceiro dentro do prazo legal pode sofrer autuação e multa administrativa.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "fenacon.org.br",
+              "Veja"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Termina nesta segunda-feira (30) o prazo limite para o pagamento da primeira parcela ou parcela única do décimo terceiro salário de 2026.",
+        "ressalvas": "A segunda parcela deve ser paga até 20 de dezembro (antecipada para o dia 18 por cair em um domingo, segundo o material).",
+        "lados": "",
+        "data_do_fato": "30/11/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, amplamente confirmada por múltiplas fontes e cumpre todas as regras editoriais.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Empresas têm até 30 de novembro para pagar primeira parcela do 13º – Sistema FENACON",
+          "url": "https://fenacon.org.br/noticias/empresas-tem-ate-30-de-novembro-para-pagar-primeira-parcela-do-13o",
+          "dominio": "fenacon.org.br",
+          "data": "Wed, 25 Nov 2026 03:31:23 GMT",
+          "trecho": "Como funciona O décimo terceiro salário é um direito garantido pela legislação trabalhista e corresponde a uma remuneração adicional no fim do ano. A primeira parcela pode ser paga entre fevereiro e novembro. A empresa também pode realizar o pagamento integral do benefício até 30 de novembro. Quem solicitar o adiantamento junto com as férias pode receber a primeira parcela nesse período, desde que tenha feito o pedido ao empregador em janeiro do mesmo ano. Quem tem direito [...] Empresas têm até 30 de novembro para pagar primeira parcela do 13º Benefício corresponde à metade do valor devido e não tem descontos Empresas e órgãos públicos têm até a próxima segunda-feira (30) para pagar a primeira parcela do décimo terceiro salário de 2026 aos trabalhadores que têm direito ao benefício. A gratificação natalina pode ser antecipada, mas não deve ultrapassar o prazo previsto na legislação. [..",
+          "completo": "Empresas têm até 30 de novembro para pagar primeira parcela do 13º Benefício corresponde à metade do valor devido e não tem descontos Empresas e órgãos públicos têm até a próxima segunda-feira (30) para pagar a primeira parcela do décimo terceiro salário de 2026 aos trabalhadores que têm direito ao benefício. A gratificação natalina pode ser antecipada, mas não deve ultrapassar o prazo previsto na legislação. O pagamento pode ser feito em duas parcelas. A primeira corresponde, em regra, a 50% do valor total estimado do benefício, sem descontos de contribuição previdenciária ou Imposto de Renda. Já a segunda parcela deve ser depositada até 20 de dezembro, com todos os descontos devidos. Neste ano, porém, o prazo final da segunda parcela cai em um domingo. Por isso, o pagamento deve ser antecipado para sexta-feira, 18 de dezembro, último dia útil anterior. Como funciona O décimo terceiro salário é um direito garantido pela legislação trabalhista e corresponde a uma remuneração adicional no fim do ano. A primeira parcela pode ser paga entre fevereiro e novembro. A empresa também pode realizar o pagamento integral do benefício até 30 de novembro. Quem solicitar o adiantamento junto com as férias pode receber a primeira parcela nesse período, desde que tenha feito o pedido ao empregador em janeiro do mesmo ano. Quem tem direito O benefício é assegurado a trabalhadores e segurados que atendam às regras legais. Entre eles estão: • Trabalhadores urbanos e rurais contratados pela Consolidação Leis Trabalhistas (CLT); • Empregados domésticos com registro formal; • Servidores públicos; • Trabalhadores avulsos; • Trabalhadores com contrato intermitente, de forma proporcional; • Aposentados e pensionistas do INSS e de regimes próprios de Previdência; • Segurados que recebem benefícios previdenciários com direito ao abono anual. Não têm direito ao décimo terceiro, por obrigação legal, os trabalhadores autônomos, informais sem vínculo empregatício e estagiários. Também não recebem a gratificação os beneficiários do Bolsa Família e do Benefício de Prestação Continuada (BPC), por se tratarem de benefícios assistenciais. Como calcular O valor integral do décimo terceiro corresponde a uma remuneração mensal, considerando a base de cálculo aplicável ao trabalhador. Quem trabalhou durante todo o ano recebe o benefício integral. Já quem começou a trabalhar ao longo de 2026 tem direito ao valor proporcional ao período de serviço. Cada mês em que o trabalhador tenha atuado por pelo menos 15 dias conta como um mês completo para o cálculo. A conta considera um doze avos da remuneração por mês trabalhado. Para calcular o valor proporcional: 1\\. Divida a remuneração mensal por 12; 2\\. Multiplique o resultado pelo número de meses computados; 3\\. Divida o valor total por dois para estimar a primeira parcela. Por exemplo, um trabalhador com salário de R$ 3 mil que tenha direito ao benefício integral receberá R$ 1,5 mil na primeira parcela. Valores variáveis O cálculo do décimo terceiro salário não considera apenas o salário fixo. Verbas de natureza salarial recebidas habitualmente também podem integrar a remuneração utilizada na apuração. Entre elas estão: • Horas extras; • Comissões; • Adicional noturno; • Adicional de insalubridade; • Adicional de periculosidade. Nesses casos, a empresa deve calcular as médias conforme as regras aplicáveis e, quando houver, observar os critérios previstos em convenções e acordos coletivos da categoria. A recomendação é que empresas e departamentos pessoais verifiquem as normas coletivas para evitar erros no cálculo. Descontos na segunda A primeira parcela do décimo terceiro é paga sem desconto de INSS ou Imposto de Renda. As retenções legais são calculadas sobre o valor total do benefício e aplicadas na segunda parcela, quando houver incidência. Por isso, o valor líquido da segunda cota costuma ser menor. Atraso gera multa O não pagamento do décimo terceiro dentro dos prazos legais pode resultar em autuação e multa administrativa ao empregador. Caso a primeira parcela não seja depositada até 30 de novembro, o trabalhador pode: • Procurar o setor de recursos humanos ou a administração da empresa; • Solicitar a regularização do pagamento e guardar registros da cobrança; • Buscar orientação do sindicato da categoria; • Registrar denúncia nos canais de fiscalização do Ministério do Trabalho e Emprego. O trabalhador também pode recorrer à Justiça do Trabalho para cobrar valores devidos, caso o problema não seja resolvido. Planejamento financeiro Para evitar dificuldades no fim do ano, as empresas devem incluir décimo terceiro no planejamento financeiro desde o início do exercício. A recomendação é fazer provisões mensais, reservando gradualmente os recursos necessários para o pagamento da gratificação. Dessa forma, o benefício deixa de representar uma despesa concentrada em novembro e dezembro e passa a ser considerado um custo previsto ao longo do ano. Pagamento do INSS Em 2026, o governo antecipou o pagam",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Último prazo para pagamento da primeira parcela do 13º é segunda-feira",
+          "url": "https://www.portaltemponovo.com.br/ultimo-prazo-para-pagamento-da-primeira-parcela-do-13o-e-segunda-feira",
+          "dominio": "portaltemponovo.com.br",
+          "data": "Sat, 28 Nov 2026 09:00:00 GMT",
+          "trecho": "... primeira parte do décimo terceiro deve ficar atento ao prazo de 30 de novembro. A empresa pode fazer o pagamento antes, mas não pode ultrapassar a data limite.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "13º salário: prazo da 1ª parcela termina em novembro. Tire todas as suas dúvidas | Você RH",
+          "url": "https://vocerh.abril.com.br/politicasepraticas/13o-salario-prazo-da-1a-parcela-termina-em-novembro-tire-todas-as-suas-duvidas",
+          "dominio": "vocerh.abril.com.br",
+          "data": "Wed, 25 Nov 2026 20:20:13 GMT",
+          "trecho": "O prazo para o pagamento da primeira parcela do 13º salário termina em 30 de novembro e, apesar de ser um direito garantido por lei, ainda existem dúvidas sobre quem pode receber o benefício, como é feito o cálculo e quais critérios são considerados para definir a quantia paga. [...] O pagamento da primeira parcela deve ocorrer até 30 de novembro. O descumprimento desse prazo representa uma irregularidade trabalhista e pode sujeitar a empresa à fiscalização e às penalidades administrativas previstas na legislação. Nessas situações, o trabalhador deve, inicialmente, procurar o setor de Recursos Humanos ou o empregador para solicitar esclarecimentos e regularização do pagamento. Caso o problema persista, ele pode registrar denúncia junto ao Ministério do Trabalho e Emprego ou [...] A primeira parcela corresponde, em regra, à metade do valor do 13º salário devido, sem os descontos de Impost",
+          "completo": "13º salário: prazo da 1ª parcela termina em novembro. Tire todas as suas dúvidas Além de explicar quem pode receber o benefício e quais são os critérios de definição dos valores, advogada esclarece regras e diz como agir em caso de atrasos. Pessoa de camisa xadrez usando uma calculadora azul sobre mesa de madeira clara, ao lado de um teclado de computador e uma caneca amarela O prazo para o pagamento da primeira parcela do 13º salário termina em 30 de novembro e, apesar de ser um direito garantido por lei, ainda existem dúvidas sobre quem pode receber o benefício, como é feito o cálculo e quais critérios são considerados para definir a quantia paga. Na entrevista a seguir, Silvia Correia, advogada trabalhista e professora universitária, esclarece essas informações e ainda explica o que acontece quando a empresa não respeita as datas, quais medidas o trabalhador pode tomar nesses casos e em quais situações o valor da primeira parcela pode ser diferente do esperado. Quem tem direito ao 13º salário? Todo trabalhador com carteira assinada tem direito ao 13º salário, inclusive trabalhadores domésticos, rurais e urbanos. O benefício também é devido aos trabalhadores que tiveram o contrato encerrado durante o ano, observadas as regras de rescisão. Como é feito o cálculo do valor, inclusive para quem trabalhou apenas parte do ano? O cálculo considera a remuneração integral do mês de dezembro. Para cada mês trabalhado por pelo menos 15 dias, o empregado tem direito a 1/12 do salário. Assim, quem trabalhou durante os 12 meses recebe o valor integral, enquanto quem entrou na empresa ao longo do ano recebe proporcionalmente ao período trabalhado. Qual é a diferença entre a primeira e a segunda parcela e por que os valores nem sempre são iguais? A primeira parcela corresponde, em regra, à metade do valor do 13º salário devido, sem os descontos de Imposto de Renda e contribuição previdenciária. Já a segunda parcela corresponde à complementação do benefício, considerando a remuneração de dezembro e descontando o adiantamento realizado anteriormente. Por isso, é comum que o trabalhador perceba uma diferença entre os dois pagamentos. Na segunda parcela são aplicados os descontos legais, como INSS e, quando cabível, IR. Além disso, alterações salariais e verbas variáveis, como comissões e horas extras habituais, podem influenciar o cálculo final. Faltas, afastamentos, licença-maternidade e benefícios previdenciários podem alterar o valor recebido? Sim. Algumas situações podem interferir no cálculo do 13º salário, especialmente os afastamentos previdenciários. Quando o empregado fica afastado por motivo de doença ou acidente e passa a receber benefício do INSS, a responsabilidade pelo pagamento do 13º referente ao período de afastamento passa a ser da Previdência Social, conforme as regras aplicáveis. No caso da licença-maternidade, a trabalhadora não perde o direito ao 13º salário. O benefício é assegurado durante o afastamento, observadas as regras de pagamento e compensação previdenciária. Já as faltas injustificadas podem ter consequências no cálculo quando o trabalhador não completa o mínimo de 15 dias de serviço no mês. Por isso, é importante analisar cada situação individualmente. O que acontece se a empresa não pagar a primeira parcela até 30 de novembro? Quais medidas o trabalhador pode tomar? O pagamento da primeira parcela deve ocorrer até 30 de novembro. O descumprimento desse prazo representa uma irregularidade trabalhista e pode sujeitar a empresa à fiscalização e às penalidades administrativas previstas na legislação. Nessas situações, o trabalhador deve, inicialmente, procurar o setor de Recursos Humanos ou o empregador para solicitar esclarecimentos e regularização do pagamento. Caso o problema persista, ele pode registrar denúncia junto ao Ministério do Trabalho e Emprego ou buscar orientação do sindicato de sua categoria. Também é possível recorrer à Justiça do Trabalho para cobrar o valor devido. O empregador pode negociar outra data ou parcelar o benefício? A empresa não pode simplesmente estabelecer uma nova data que ultrapasse os limites legais ou dividir o benefício em parcelas adicionais por decisão própria, prejudicando o trabalhador. De acordo com a legislação, a primeira parcela pode ser antecipada e paga entre fevereiro e novembro, mas deve estar quitada até 30 de novembro. Já a segunda parcela deve ser paga até 20 de dezembro. Existe também a possibilidade de antecipação da primeira parcela junto às férias, desde que o empregado faça a solicitação em janeiro do respectivo ano. Quem pede demissão ou é demitido antes do fim do ano tem direito ao 13º proporcional? Sim. O trabalhador que pede demissão ou é dispensado sem justa causa antes do encerramento do ano tem direito ao recebimento do 13º salário proporcional ao período trabalhado. O cálculo considera 1/12 da remuneração para cada mês em que tenha trabalhado pelo menos 15 dias. Esse valor deve ser incluído nas verbas rescisórias. É importante d",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Não recebeu a primeira parcela do décimo terceiro? Saiba o que fazer",
+          "url": "https://valorinveste.globo.com/produtos/servicos-financeiros/noticia/2026/11/30/nao-recebeu-a-primeira-parcela-do-decimo-terceiro-saiba-o-que-fazer.ghtml",
+          "dominio": "valorinveste.globo.com",
+          "data": "Mon, 30 Nov 2026 02:00:00 GMT",
+          "trecho": "Termina nesta segunda-feira (30) o prazo limite para o pagamento da primeira parcela do décimo terceiro salário de 2026. A segunda parcela, por sua vez",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Quando será paga a primeira parcela do 13º?",
+          "url": "https://www.serasaexperian.com.br/carreiras/blog-carreiras/primeira-parcela-13-salario-prazo",
+          "dominio": "serasaexperian.com.br",
+          "data": "Fri, 27 Nov 2026 09:00:00 GMT",
+          "trecho": "A primeira parcela do 13º salário deve ser paga entre fevereiro e 30 de novembro. prazo da parcela final: até 20 de dezembro. décimo terceiro.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Pluxee cancela cartões virtuais após incidente de segurança",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pluxee-cancela-cartoes-virtuais-apos-incidente-de-seguranca",
+      "assunto": "Empresa Pluxee cancela cartões virtuais após incidente de segurança digital",
+      "editoria": "tecnologia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Pluxee cancelou cartões virtuais de parte de seus usuários após identificar um acesso não autorizado a seus sistemas no Brasil.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "g1",
+              "verdesmares.com.br",
+              "UOL",
+              "SBT News"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "O incidente de segurança foi detectado pela empresa na última quarta-feira (25).",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "g1",
+              "verdesmares.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Os dados acessados incluem Cadastro de Pessoas Físicas (CPF), nome do titular e número do cartão.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "g1",
+              "verdesmares.com.br",
+              "SBT News"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "A empresa afirmou que não houve acesso a senhas, dados biométricos ou credenciais de autenticação.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "g1",
+              "verdesmares.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Os saldos dos benefícios e o funcionamento dos cartões físicos não foram afetados pelo incidente.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "g1",
+              "verdesmares.com.br",
+              "SBT News"
+            ],
+            "reconhecidos": 3
+          }
+        ],
+        "fato_central": "A empresa de benefícios Pluxee cancelou preventivamente cartões virtuais de usuários no Brasil após detectar um acesso não autorizado a parte de seus sistemas tecnológicos, ocorrido em 25 de novembro.",
+        "ressalvas": "A empresa informou que não identificou transações indevidas ou tentativas de fraude até o momento.",
+        "lados": "",
+        "data_do_fato": "25/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias recentes e reflete com precisão os dados divulgados pela empresa e reportados pela imprensa.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Pluxee cancela cartões virtuais após incidente de segurança | Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/pluxee-cancela-cartoes-virtuais-apos-incidente-de-seguranca",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Sun, 29 Nov 2026 23:24:00 GMT",
+          "trecho": "O que aconteceu Em comunicado aos clientes, a Pluxee informou que identificou um acesso indevido a parte de sua infraestrutura tecnológica e acionou imediatamente os protocolos de segurança. Como medida preventiva, a empresa cancelou cartões virtuais potencialmente afetados, reforçou o monitoramento dos sistemas e suspendeu temporariamente algumas operações em plataformas digitais parceiras. [...] A Pluxee, empresa responsável pela administração de benefícios como vale-refeição e vale-alimentação, anunciou neste domingo (29) ter cancelado preventivamente parte dos cartões virtuais de seus usuários após identificar um acesso não autorizado a uma parcela de seu ambiente tecnológico no Brasil. O incidente foi detectado na última quarta-feira (25) e levou à adoção de medidas de contenção e proteção dos sistemas da companhia. [...] O cancelamento afetou apenas os cartões virtuais. Os saldos d",
+          "completo": "Economia Pluxee cancela cartões virtuais após incidente de segurança Rio de Janeiro (RJ), 12/01/2025 – Rodrigo Alves de Araújo atende cliente na Doceria Gulosinho, na Lapa. Novo decreto moderniza o Programa de Alimentação do Trabalhador (PAT) e traz novas regras ao sistema de vale-alimentação e vale-refeição. Foto: Fernando Frazão/Agência Brasil A Pluxee, empresa responsável pela administração de benefícios como vale-refeição e vale-alimentação, anunciou neste domingo (29) ter cancelado preventivamente parte dos cartões virtuais de seus usuários após identificar um acesso não autorizado a uma parcela de seu ambiente tecnológico no Brasil. O incidente foi detectado na última quarta-feira (25) e levou à adoção de medidas de contenção e proteção dos sistemas da companhia. Segundo a empresa, as informações acessadas incluem Cadastro de Pessoas Físicas (CPF), nome do titular e número do cartão. A companhia afirma, no entanto, que não houve acesso a senhas, dados biométricos ou credenciais de autenticação dos usuários. O que aconteceu Em comunicado aos clientes, a Pluxee informou que identificou um acesso indevido a parte de sua infraestrutura tecnológica e acionou imediatamente os protocolos de segurança. Como medida preventiva, a empresa cancelou cartões virtuais potencialmente afetados, reforçou o monitoramento dos sistemas e suspendeu temporariamente algumas operações em plataformas digitais parceiras. A companhia afirma que os serviços já foram restabelecidos. “Não identificamos transações indevidas ou tentativas de fraude relacionadas ao ocorrido”, informou a empresa em comunicado emitido em seu site . O cancelamento afetou apenas os cartões virtuais. Os saldos dos benefícios permanecem preservados, os créditos continuam sendo disponibilizados normalmente e os cartões físicos seguiram funcionando sem alterações. Para voltar a fazer compras em ambientes digitais, os usuários precisam emitir um novo cartão virtual pelo aplicativo da empresa e atualizar as informações de pagamento nos serviços em que o cartão anterior estava cadastrado. Dados expostos - CPF do usuário; - Nome do titular; - Número do cartão. Dados preservados - Senhas dos usuários; - Dados biométricos; - Códigos e credenciais de autenticação. Orientações A empresa informou que a decisão serviu como uma medida de precaução e não significa necessariamente que todos os titulares atingidos tiveram seus dados comprometidos. “O cancelamento do cartão virtual foi adotado como medida preventiva e de precaução e não significa, necessariamente, que os dados de seu titular tenham sido comprometidos”, afirmou a companhia no comunicado. A Pluxee também informou ter comunicado o incidente à Autoridade Nacional de Proteção de Dados (ANPD) e orientou os usuários a redobrarem a atenção contra possíveis tentativas de golpe. A recomendação é desconfiar de mensagens, e-mails e ligações suspeitas e evitar acessar links desconhecidos. “A Pluxee nunca solicita senhas ou códigos de segurança por mensagens ou ligações”, ressaltou a empresa. Em caso de dúvidas, a companhia pede que os clientes entrem em contato pela central de atendimento (3003-5083), disponível 24 horas por dia, sete dias por semana. O número vale para todas as localidades do Brasil. Justiça derruba liminar que suspendia novas regras para VA e VR Rio de Janeiro (RJ), 12/01/2025 – Transação comercial em maquininha. Novo decreto moderniza o Programa de Alimentação do Trabalhador (PAT) e traz novas regras ao sistema de vale-alimentação e vale-refeição. Foto: Fernando Frazão/Agência Brasil Supporters of Spain's opposition People's Party leader Alberto Nunez Feijoo react to exit polls outside the party's headquarters, on the day of the general election in Madrid, Spain, November 29, 2026. REUTERS/Juan Medina Internacional Direita espanhola vence eleições e pode governar com extrema-direita Brasília (DF), 29/11/2026 - Matias Barbosa (MG) decreta situação de emergência e suspende aulas. Foto: Prefeitura Matias Barbosa Meio Ambiente Matias Barbosa (MG) decreta situação de emergência e suspende aulas Brasília (DF), 29/11/2026 - Centro de Lançamento de Alcântara (CLA) executa com êxito o voo do foguete suborbital sul-coreano SEBIT 2 e janela de lançamento segue disponível para Innospace; campanha consolida o Maranhão como hub global de testes e certificação aeroespacial. Foto: Força Aérea Brasileira/Divulgação Mike Love 21 de maio de 2024 REUTERS/Mario Anzuoni Soccer Football - Brasileiro Championship - Coritiba v Flamengo - Estadio Major Antonio Couto Pereira, Curitiba, Brazil - November 29, 2026 Coritiba's Tiago Coser in action with Flamengo's Pedro REUTERS/Rodolfo Buhrer Esportes Flamengo empata com Coritiba e Pedro vira artilheiro do Brasileirão Brasília (DF), 29/11/2026 - Emissário Submarino de Ipanema passa por revitalização inédita após 51 anos de operação. Foto: Águas do Rio/Divulgação Meio Ambiente Emissário Submarino de Ipanema é revitalizado após mais de 50 anos Ver mais",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Pluxee cancela cartões virtuais após acesso indevido a dados de usuários; entenda | G1",
+          "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/11/29/pluxee-cartoes-virtuais.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Sun, 29 Nov 2026 18:22:27 GMT",
+          "trecho": "Segundo a companhia, os dados comprometidos incluem CPFs, nomes dos titulares e números dos cartões. A empresa afirmou, no entanto, que senhas e informações biométricas não foram acessadas. Como medida preventiva, a Pluxee suspendeu temporariamente as operações com plataformas online parceiras e cancelou os cartões virtuais dos usuários potencialmente afetados. [...] Em alguns casos, também será necessário adicionar o novo cartão às carteiras digitais, como Google Pay e Apple Pay, para voltar a realizar pagamentos por aproximação. A empresa esclareceu que: - Não é necessário substituir o cartão físico nem alterar senhas. - O cancelamento preventivo do cartão virtual não significa, necessariamente, que os dados do titular tenham sido comprometidos. - Os usuários afetados estão sendo comunicados por e-mail, com orientações para retomar as compras online. [...] A empresa informou que os ser",
+          "completo": "Pluxee — Foto: Divulgação Adicione o g1 como Fonte Preferida no Google Adicionar A Pluxee , empresa de benefícios como vale-refeição e vale-alimentação, cancelou cartões virtuais de parte de seus usuários após identificar um acesso não autorizado a seus sistemas no Brasil. O incidente foi detectado na última quarta-feira (25). Segundo a companhia, os dados comprometidos incluem CPFs, nomes dos titulares e números dos cartões. A empresa afirmou, no entanto, que senhas e informações biométricas não foram acessadas. Como medida preventiva, a Pluxee suspendeu temporariamente as operações com plataformas online parceiras e cancelou os cartões virtuais dos usuários potencialmente afetados. A empresa informou que os serviços já foram restabelecidos e que, até o momento, não identificou transações indevidas ou tentativas de fraude relacionadas ao incidente. Agora no g1 Agora no g1 Os saldos e o recebimento dos benefícios não foram afetados, e os cartões físicos continuaram funcionando normalmente, segundo a companhia. Em publicações nas redes sociais, usuários relataram dificuldades para realizar pagamentos em plataformas como o iFood. \"O iFood simplesmente desistiu e tirou o Pluxee das opções de pagamento\", afirmou um deles. \"Como vou pedir iFood se o Pluxee não tá funcionando?\", questionou outro. O que os usuários devem fazer? De acordo com a Pluxee, quem teve o cartão virtual cancelado precisa gerar um novo pelo aplicativo Pluxee Brasil e atualizar os dados de pagamento nas plataformas em que o cartão anterior estava cadastrado. Em alguns casos, também será necessário adicionar o novo cartão às carteiras digitais, como Google Pay e Apple Pay, para voltar a realizar pagamentos por aproximação. A empresa esclareceu que: - Não é necessário substituir o cartão físico nem alterar senhas. - O cancelamento preventivo do cartão virtual não significa, necessariamente, que os dados do titular tenham sido comprometidos. - Os usuários afetados estão sendo comunicados por e-mail, com orientações para retomar as compras online. A Pluxee afirmou ainda que comunicou os titulares afetados conforme as exigências da Autoridade Nacional de Proteção de Dados (ANPD). A companhia orienta os clientes a desconfiarem de mensagens, e-mails e ligações suspeitas. Também reforça que nunca solicita senhas ou códigos de segurança por esses canais.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Pluxee cancela cartões virtuais após acesso indevido a dados de clientes - Negócios - Diário do Nordeste",
+          "url": "https://diariodonordeste.verdesmares.com.br/negocios/pluxee-cancela-cartoes-virtuais-apos-acesso-indevido-a-dados-de-clientes-1.3808917",
+          "dominio": "diariodonordeste.verdesmares.com.br",
+          "data": "Sun, 29 Nov 2026 18:55:00 GMT",
+          "trecho": "A suspensão afetou operações realizadas por meio de plataformas parceiras, como iFood, 99Food e Keeta, conforme relatos de usuários nas redes sociais. A Pluxee opera serviços como vale-refeição e vale-alimentação. Apesar da interrupção dos serviços digitais, a Pluxee informou que o saldo dos usuários e o recebimento dos benefícios não foram afetados. Os cartões físicos continuam funcionando normalmente e, segundo a empresa, não há necessidade de substituição ou alteração de senhas. [...] A empresa informou que a medida foi adotada como precaução e que, até o momento, não identificou transações indevidas ou tentativas de fraude relacionadas ao episódio. Um comunicado foi enviado aos usuários dos cartões sobre o assunto. O incidente envolveu dados pessoais de clientes, incluindo nomes, CPFs e informações dos cartões, como os números. Por outro lado, senhas e dados biométricos não foram ace",
+          "completo": "A Pluxee, antiga Sodexo Benefícios, cancelou cartões virtuais e suspendeu temporariamente operações com plataformas on-line no Brasil após identificar, na última quarta-feira (25), um acesso não autorizado a parte de seus sistemas . Como consequência das medidas adotadas, além dos serviços digitais indisponíveis, outros apresentaram instabilidade. A empresa informou que a medida foi adotada como precaução e que, até o momento, não identificou transações indevidas ou tentativas de fraude relacionadas ao episódio. Um comunicado foi enviado aos usuários dos cartões sobre o assunto. O incidente envolveu dados pessoais de clientes, incluindo nomes, CPFs e informações dos cartões , como os números. Por outro lado, senhas e dados biométricos não foram acessados . A suspensão afetou operações realizadas por meio de plataformas parceiras, como iFood, 99Food e Keeta, conforme relatos de usuários nas redes sociais. A Pluxee opera serviços como vale-refeição e vale-alimentação. Apesar da interrupção dos serviços digitais, a Pluxee informou que o saldo dos usuários e o recebimento dos benefícios não foram afetados . Os cartões físicos continuam funcionando normalmente e, segundo a empresa, não há necessidade de substituição ou alteração de senhas. “Os usuários impactados pelas medidas preventivas também serão orientados por e-mail sobre os procedimentos necessários para retomar suas compras em ambiente digital”, complementou a empresa, por meio de nota. A companhia também afirmou que está reforçando o monitoramento dos sistemas e das transações. O caso será comunicado à Autoridade Nacional de Proteção de Dados (ANPD), conforme as diretrizes aplicáveis. Orientações aos usuários A companhia orientou os clientes a ficarem atentos a mensagens ou contatos suspeitos. A recomendação é não fornecer senhas ou códigos de segurança e desconfiar de comunicações que solicitem dados pessoais ou bancários. Para atendimento aos consumidores, a empresa mantém uma central disponível 24 horas, pelo telefone 3003-5083.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Empresa de benefícios, Pluxee cancela cartões virtuais após acesso a dados",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/11/29/empresa-beneficios-pluxee-cancela-cartoes-virtuais-acesso-dados.ghtm",
+          "dominio": "economia.uol.com.br",
+          "data": "Sun, 29 Nov 2026 19:00:00 GMT",
+          "trecho": "A Pluxee anunciou neste domingo (29) que cancelou cartões virtuais de parte dos usuários no Brasil após identificar acesso não autorizado a sistemas da empresa.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Pluxee cancela cartões virtuais após invasão em sistemas",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/pluxee-cancela-cartoes-virtuais-apos-invasao-em-sistemas",
+          "dominio": "sbtnews.sbt.com.br",
+          "data": "Sun, 29 Nov 2026 20:00:00 GMT",
+          "trecho": "Empresa identificou acesso indevido com exposição de CPF e número do cartão; senhas e cartões físicos não foram afetados pelo incidente.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Surto de ebola deixa mais de 6 mil mortos na República Democrática do Congo",
+      "veiculo": "g1 Mundo",
+      "link": "https://g1.globo.com/mundo/noticia/2026/11/30/surto-de-ebola-deixa-mais-de-6-mil-mortos-na-republica-democratica-do-congo.ghtml",
+      "assunto": "Surto de ebola causa milhares de mortes na República Democrática do Congo",
+      "editoria": "saúde e ciência",
+      "nota": 9,
+      "violencia": true,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O surto de ebola na República Democrática do Congo ultrapassou a marca de 12 mil casos confirmados e deixou quase 6 mil mortos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "vietnam.vn",
+              "Estadão",
+              "g1",
+              "expresso.pt"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A epidemia foi declarada em meados de maio e é provocada pela espécie rara Bundibugyo, para a qual não há vacina ou tratamento aprovado.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Estadão",
+              "g1"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "As equipes de resposta e saúde enfrentam dificuldades para conter a propagação devido a conflitos armados e ataques rebeldes na região.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Estadão",
+              "g1"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O surto de ebola na República Democrática do Congo ultrapassou 12 mil casos e deixou cerca de 6 mil mortos, segundo dados do governo divulgados em novembro de 2026.",
+        "ressalvas": "Análise da Reuters aponta que o número oficial de mortos pode estar subestimado em algumas áreas.",
+        "lados": "",
+        "data_do_fato": "26/11/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, amplamente confirmada por múltiplas fontes confiáveis (Estadão, G1, Expresso) e possui dados consistentes sobre o surto de ebola.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Quatorze migrantes morreram ao largo da costa de El Hierro, uma ilha espanhola.",
+          "url": "https://www.vietnam.vn/pt/14-nguoi-di-cu-thiet-mang-ngoai-khoi-dao-el-hierro-cua-tay-ban-nha",
+          "dominio": "vietnam.vn",
+          "data": "Sat, 28 Nov 2026 09:00:00 GMT",
+          "trecho": "... Com mais de 5.900 mortes decorrentes do surto de Ebola na República Democrática do Congo",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Surto de ebola no Congo supera 12 mil casos e deixa quase 6 mil mortos - Estadão",
+          "url": "https://www.estadao.com.br/internacional/surto-de-ebola-no-congo-supera-12-mil-casos-e-deixa-quase-6-mil-mortos-npr",
+          "dominio": "estadao.com.br",
+          "data": "Thu, 26 Nov 2026 10:37:34 GMT",
+          "trecho": "Trata-se do surto de Ebola com a propagação mais rápida da história, onde quase metade das 12.021 pessoas com infecção confirmada pelo vírus morreu, de acordo com dados do Ministério da Saúde do Congo. É também o mais letal dos 17 surtos já registrados no país e caminha para superar o número de mortes do surto ocorrido na África Ocidental, que vitimou 1 mil pessoas entre 2014 e 2016. [...] O surto, declarado em maio, é causado pelo raro vírus Bundibugyo, para o qual não existe vacina ou tratamento aprovado. As equipes de resposta enfrentam conflitos armados, condições precárias nas estradas e episódios de violência por parte de moradores, alimentados pela desconfiança e pela desinformação. Membros de uma equipe da Cruz Vermelha do Congo, vestindo equipamentos de proteção individual, carregam o corpo de uma mulher com suspeita de ter morrido por Ebola. [...] Gerando resumo CONGO — O surto",
+          "completo": "'Se não tiver um trabalho agora, a epidemia de ebola vai crescer' Para o médico Rui Gutierrez, a ação internacional é fundamental para evitar que o surto na República Democrática do Congo se espalhe para outros países. Gerando resumo CONGO — O surto de ebola que avança rapidamente no leste da República Democrática do Congo ultrapassou a marca de 12 mil casos confirmados , segundo dados do governo divulgados nesta quinta-feira, 26, em um cenário onde combates entre rebeldes e o exército prejudicam os esforços para conter a propagação da doença. Trata-se do surto de Ebola com a propagação mais rápida da história, onde quase metade das 12.021 pessoas com infecção confirmada pelo vírus morreu , de acordo com dados do Ministério da Saúde do Congo. É também o mais letal dos 17 surtos já registrados no país e caminha para superar o número de mortes do surto ocorrido na África Ocidental, que vitimou 1 mil pessoas entre 2014 e 2016. O surto, declarado em maio, é causado pelo raro vírus Bundibugyo , para o qual não existe vacina ou tratamento aprovado. As equipes de resposta enfrentam conflitos armados, condições precárias nas estradas e episódios de violência por parte de moradores, alimentados pela desconfiança e pela desinformação. Membros de uma equipe da Cruz Vermelha do Congo, vestindo equipamentos de proteção individual, carregam o corpo de uma mulher com suspeita de ter morrido por Ebola. O ebola é transmitido por meio do contato direto com o sangue ou outros fluidos corporais de pessoas doentes ou que faleceram em decorrência da doença. Conter a enfermidade exige a identificação e o tratamento rápidos de pacientes em isolamento, o monitoramento de indivíduos que possam ter sido expostos ao vírus e a realização de enterros seguros das vítimas. Os combates entre o exército e os rebeldes do grupo “Convention pour la révolution populaire” (CRP) foram retomados na manhã desta quinta-feira em Iga-Barrière, uma cidade mineradora situada a cerca de 25 quilômetros ao norte de Bunia, no leste do Congo, provocando novas ondas de deslocamento populacional em direção à cidade. Bunia é a capital da província de Ituri, no nordeste do país, e um centro fundamental para as operações de resposta ao Ebola. O CRP é um dos mais de 100 grupos armados presentes no leste do Congo, região onde o conflito gerou uma das crises humanitárias mais graves do mundo. O grupo foi fundado no ano passado pelo ex-líder rebelde Thomas Lubanga , que, em 2012, foi condenado pelo Tribunal Penal Internacional por recrutar crianças menores de 15 anos e utilizá-las em combates. Confrontos entre o exército e rebeldes, ocorridos no início desta semana, já tinham impedido que equipes chegassem a algumas comunidades , prejudicado o monitoramento de pessoas expostas ao vírus e deixado alguns centros de tratamento com menos funcionários, informou na quarta-feira, 25, Catherine Smallwood, gerente de incidentes relacionados ao Ebola na Organização Mundial da Saúde (OMS). O que é o Ebola Ebola é uma doença infecciosa grave causada por vírus da família Filoviridae. Existem diferentes espécies capazes de provocar a doença, entre elas a Zaire , a Sudan e a Bundibugyo . Esta última é a responsável pelo surto atual na República Democrática do Congo. A infecção é uma zoonose, ou seja, pode ser transmitida de animais para seres humanos. Acredita-se que morcegos frugívoros sejam hospedeiros naturais dos vírus ebola, embora essa relação ainda seja estudada. A transmissão entre pessoas acontece pelo contato direto com sangue ou outros fluidos corporais de alguém infectado, vivo ou morto, ou com objetos contaminados por esses fluidos. Não é uma doença transmitida pelo ar, como a gripe ou a covid-19. Os principais sintomas são: - Febre alta e repentina; - Dor de cabeça e dores musculares; - Fraqueza intensa; - Diarreia e vômitos; - Em casos graves, hemorragias e falência de órgãos A espécie Bundibugyo recebeu esse nome por ter sido identificada pela primeira vez em 2007, no distrito de mesmo nome, em Uganda. Ela é diferente da espécie Zaire, responsável por alguns dos maiores surtos de ebola já registrados, incluindo a epidemia que atingiu a África Ocidental entre 2014 e 2016./ Com informações da AP Foto do autor Filipe Figueiredo Filipe FigueiredoFoto do autor Rodrigo da SilvaRodrigo da SilvaFoto do autor Andrés OppenheimerAndrés Oppenheimer",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Ebola na República Democrática do Congo: 12 mil casos e 6 mil mortos | G1",
+          "url": "https://g1.globo.com/mundo/noticia/2026/11/26/surto-de-ebola-na-republica-democratica-do-congo-supera-12-mil-casos-e-deixa-quase-6-mil-mortos.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Thu, 26 Nov 2026 05:50:04 GMT",
+          "trecho": "Ao todo, 12.021 pessoas foram infectadas e 5.904 morreram. As equipes de saúde ainda enfrentam dificuldades para controlar o surto, que já é o segundo maior e mais letal da doença já registrado. A epidemia foi declarada em meados de maio na província de Ituri, no nordeste do país, e desde então se espalhou por oito das 26 províncias do Congo. O surto é provocado pela espécie Bundibugyo do vírus ebola, considerada rara. Não há tratamentos ou vacinas aprovados para essa espécie. [...] A atual crise é a segunda maior e mais mortal epidemia de ebola já registrada, atrás apenas do surto que atingiu a África Ocidental entre 2014 e 2016. Na ocasião, mais de 28,6 mil pessoas foram infectadas e mais de 11 mil morreram. Uma análise da Reuters com imagens de satélite apontou ainda que o número oficial de mortos pode estar significativamente subestimado em duas das áreas mais atingidas do Congo. [..",
+          "completo": "Congo Ebola — Foto: Sebastien Kitsa Musayi / AP Photo/Sebastien Kitsa Musayi Adicione o g1 como Fonte Preferida no Google Adicionar O número de casos confirmados de ebola na República Democrática do Congo ultrapassou 12 mil, segundo dados do governo divulgados nesta quinta-feira (26), informou a Reuters. Ao todo, 12.021 pessoas foram infectadas e 5.904 morreram. As equipes de saúde ainda enfrentam dificuldades para controlar o surto, que já é o segundo maior e mais letal da doença já registrado. A epidemia foi declarada em meados de maio na província de Ituri, no nordeste do país, e desde então se espalhou por oito das 26 províncias do Congo. O surto é provocado pela espécie Bundibugyo do vírus ebola, considerada rara. Não há tratamentos ou vacinas aprovados para essa espécie. Segundo as autoridades, a demora na identificação dos casos, os conflitos e a sobrecarga dos serviços de saúde contribuíram para que a doença se espalhasse mais rapidamente do que em surtos anteriores. Como o Ebola agrava ainda mais a crise humanitária na República Democrática do Congo Como o Ebola agrava ainda mais a crise humanitária na República Democrática do Congo Epidemia ainda não está sob controle Dados apresentados no início deste mês pelo Centro Africano de Controle e Prevenção de Doenças (Africa CDC) indicam que apenas 15% dos novos casos são de pessoas que já estavam entre os contatos conhecidos pelas autoridades de saúde. O baixo percentual indica que diversas cadeias de transmissão não estão sendo identificadas, o que dificulta o controle da epidemia. A atual crise é a segunda maior e mais mortal epidemia de ebola já registrada, atrás apenas do surto que atingiu a África Ocidental entre 2014 e 2016. Na ocasião, mais de 28,6 mil pessoas foram infectadas e mais de 11 mil morreram. Uma análise da Reuters com imagens de satélite apontou ainda que o número oficial de mortos pode estar significativamente subestimado em duas das áreas mais atingidas do Congo.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Novo balanço conta mais de seis mil mortes pelo surto de ébola na RDCongo",
+          "url": "https://expresso.pt/internacional/2026-11-29-novo-balanco-conta-mais-de-seis-mil-mortes-pelo-surto-de-ebola-na-rdcongo-c09ab40e",
+          "dominio": "expresso.pt",
+          "data": "Sun, 29 Nov 2026 15:00:00 GMT",
+          "trecho": "O total de óbitos devido ao surto de ébola declarado em 15 de maio na região oriental da República Democrática do Congo (RDC) e que se alastrou a outras",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Ebola no Congo: surto mata 6 mil pessoas em meio a ataques rebeldes | G1 - Globo",
+          "url": "https://g1.globo.com/google/amp/mundo/noticia/2026/11/30/surto-de-ebola-deixa-mais-de-6-mil-mortos-na-republica-democratica-do-congo.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Mon, 30 Nov 2026 07:00:00 GMT",
+          "trecho": "Com 12 mil infectados, o surto de ebola no Congo é o mais letal da história do país e enfrenta dificuldades devido a ataques rebeldes e falta de vacinas",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Endometriose: dor que impede a rotina não é normal e deve ser tratada cedo",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQi1zSFQxalJoXzVmcmNpdnBBNExTSVJJMUxKUm9jTXZOajhrSm9FZ3p3V3N0Q1drZnFsMmxhckNUamRPaHlwUUV3OTUwVE45QUVoVnROUU9aVk5jUDk3X3VWeHpMd0hWMWJyUENIRHdDSVBMMjFUTDl2b0VlRHg5Ti1rS1YyRVZ4dFpETU4tbGJFWjFiUVRNakFrWdIBqgFBVV95cUxNcWxyX0dnYXZ1V3Jvel9pTkN6TFRQejVuZWlheGwtQTIySDJuUUljbFZCc0k2Wnp6eXM0b1UxYTdJb2doRjZlclhqWTJsaENaOVZRNzVjWnhXUlY5OHpsNG1CY2RnNWl6V1IwUlczVDV6SnUyWGdLSnp6Ni0tT2FoR1dhamdscEd1S1BDTTBGeU82LUYyaklzZ3dUb1FxRDhwaG9LNUdscXNZQQ?oc=5",
+      "assunto": "Especialistas alertam que dor incapacitante de endometriose exige tratamento precoce",
+      "editoria": "saúde e ciência",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Especialistas alertam que cólicas fortes ou dor pélvica recorrente que impedem a rotina não são normais e podem indicar endometriose, exigindo tratamento precoce.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "brazilhealth.com"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Cólicas fortes e dores pélvicas recorrentes que impedem a rotina não devem ser tratadas como normais, podendo indicar endometriose e exigindo tratamento precoce.",
+        "ressalvas": "A matéria não especifica quais são os tratamentos recomendados nem traz dados estatísticos.",
+        "lados": "",
+        "data_do_fato": "30/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias recentes sem extrapolações.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Endometriose: dor que impede a rotina não é normal - G1",
+          "url": "https://g1.globo.com/fantastico/noticia/2026/11/29/endometriose-colicas-jovens-tratamento.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Mon, 30 Nov 2026 00:00:00 GMT",
+          "trecho": "Cólicas fortes que impedem a rotina e não passam com a medicação habitual não são normais e podem ser sinal de endometriose. Começar o tratamento o mais",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Dor pélvica recorrente: quando não é “normal” sentir dor na menstruação | Ginecologia e Obstetrícia | Brazil Health",
+          "url": "https://www.brazilhealth.com/temas/ginecologia-e-obstetricia/dor-pelvica-recorrente-quando-nao-e-normal-sentir-dor-na-menstruacao",
+          "dominio": "brazilhealth.com",
+          "data": "Fri, 27 Nov 2026 09:00:00 GMT",
+          "trecho": "O que não deve ser tratado como “normal” é a dor pélvica recorrente que limita a rotina, piora com o passar dos meses ou vem acompanhada de outros sintomas",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Vinte e sete mil vagas no IBGE.",
+    "gancho_tela": "Vagas no IBGE",
+    "cenas": [
+      {
+        "noticia": 3,
+        "fala": "Terminam nesta segunda-feira as inscrições para o concurso do IBGE com vinte e sete mil duzentas e setenta e nove vagas para recenseador. A taxa é de setenta reais e o salário pode chegar a quatro mil trezentos e setenta reais por mês. A prova está marcada para trinta e um de janeiro de dois mil e vinte e sete.",
+        "tela": "Inscrições do IBGE terminam hoje",
+        "editoria": "economia",
+        "destaque": "27 mil vagas",
+        "imagens": [
+          "person studying with calculator and papers",
+          "pencil and application form"
+        ],
+        "imagem_ia": "A person filling out an application form with a pen on a desk, blurred background of a modern office, bright daylight.",
+        "imagem_prompt": "person studying with calculator and papers"
+      },
+      {
+        "noticia": 1,
+        "fala": "E tem mais: termina nesta segunda-feira o prazo para o pagamento da primeira parcela ou parcela única do décimo terceiro salário de dois mil e vinte e seis. A primeira parcela corresponde a cinquenta por cento do valor e é paga sem descontos. O empregador que não pagar no prazo pode ser multado.",
+        "tela": "Décimo terceiro: prazo acaba hoje",
+        "editoria": "economia",
+        "destaque": "Décimo terceiro",
+        "imagens": [
+          "brazilian real banknotes",
+          "calculator and money"
+        ],
+        "imagem_ia": "A close-up of Brazilian real banknotes and a calculator on a wooden office desk, warm lighting, soft background focus.",
+        "imagem_prompt": "brazilian real banknotes"
+      },
+      {
+        "noticia": 4,
+        "fala": "Na tecnologia, a Pluxee cancelou cartões virtuais após um acesso não autorizado aos sistemas no Brasil. A empresa afirmou que CPFs e nomes foram acessados, mas que senhas, dados biométricos e saldos não foram afetados.",
+        "tela": "Pluxee cancela cartões virtuais",
+        "editoria": "tecnologia",
+        "destaque": "Pluxee",
+        "imagens": [
+          "credit card on smartphone",
+          "cyber security lock concept"
+        ],
+        "imagem_ia": "A smartphone resting on a dark desk with digital security lines glowing softly in the background, sleek technology atmosphere.",
+        "imagem_prompt": "credit card on smartphone"
+      }
+    ],
+    "titulo": "Inscrições do IBGE terminam hoje | Giro 60",
+    "descricao": "Terminam nesta segunda-feira as inscrições para o concurso do IBGE com mais de 27 mil vagas. Veja também o prazo do décimo terceiro e Pluxee.",
+    "pergunta": "Você vai fazer a prova do concurso do IBGE? 👇",
+    "hashtags": [
+      "ibge",
+      "concurso",
+      "economia"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 70,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-11-30T09:55:48.715Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-11-30T09:59:04.899Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-11-30T09:59:55.683Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-11-30T10:00:00.458Z",
+      "acao": "revisor: chamar depois de 2 correção(ões)"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: Na ABERTURA, corrija dizendo o fato mais forte em vez de citar apenas o assunto."
+    ],
+    "decisao": "chamar",
+    "motivos": [
+      "revisor: Na ABERTURA, corrija dizendo o fato mais forte em vez de citar apenas o assunto."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (1 problema)",
+      "ajustar (1 problema)",
+      "chamar (1 problema)"
+    ],
+    "em": "2026-11-30T10:00:00.458Z"
+  },
+  "versao": 3,
+  "telegram_msg": 115,
+  "mensagens": [
+    114,
+    115
+  ]
+}
