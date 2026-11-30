@@ -1,7 +1,7 @@
 {
   "id": "G261130-1",
   "criada_em": "2026-11-30T09:55:48.715Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -701,6 +701,10 @@
     {
       "ts": "2026-11-30T10:00:00.458Z",
       "acao": "revisor: chamar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-11-30T10:02:30.059Z",
+      "acao": "aprovada"
     }
   ],
   "revisor": {
@@ -725,5 +729,7 @@
   "mensagens": [
     114,
     115
-  ]
+  ],
+  "aprovada_em": "2026-11-30T10:02:30.059Z",
+  "producao_pedida": "2026-11-30T10:02:30.059Z"
 }
