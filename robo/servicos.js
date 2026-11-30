@@ -9,10 +9,11 @@ const USO = { gemini: 0, tavily: 0 };
 // Pede uma resposta em JSON seguindo o "schema" (formato) informado.
 // Se o Google estiver sobrecarregado (503) ou no limite (429), tenta 3 vezes e depois passa para o modelo reserva do config.yml.
 // Obs.: a partir do Gemini 3.5 Flash-Lite o Google descontinuou o ajuste de "temperatura"; por isso ele não é mais enviado.
-async function gemini(cfg, sistema, pedido, schema, _temperatura, rotulo) {
+// anexos (opcional): arquivos já enviados com enviarArquivo (ex.: o vídeo para o revisor assistir)
+async function gemini(cfg, sistema, pedido, schema, _temperatura, rotulo, anexos = []) {
   const body = {
     systemInstruction: { parts: [{ text: sistema }] },
-    contents: [{ role: 'user', parts: [{ text: pedido }] }],
+    contents: [{ role: 'user', parts: anexos.map(a => ({ file_data: { mime_type: a.mime, file_uri: a.uri } })).concat([{ text: pedido }]) }],
     generationConfig: { responseMimeType: 'application/json', responseSchema: schema },
   };
   const modelos = [cfg.modelo, cfg.modelo_reserva].filter(Boolean);
@@ -52,6 +53,37 @@ async function gemini(cfg, sistema, pedido, schema, _temperatura, rotulo) {
   }
   if (/\b(503|429)\b/.test(ultimo)) ultimo += ' → o Google está sobrecarregado agora; o robô tenta de novo sozinho mais tarde';
   throw new Error(rotulo + ': ' + ultimo);
+}
+
+// ------------------------------------------------------------------ Gemini: enviar arquivo (vídeo)
+// API de arquivos do Google (grátis, mesma chave): o arquivo fica lá no máximo 48 h; o robô apaga logo depois de usar.
+const BASE_GEMINI = 'https://generativelanguage.googleapis.com';
+async function enviarArquivo(arquivo, mime, nome) {
+  const fs = require('fs');
+  const dados = fs.readFileSync(arquivo);
+  const chave = c.segredo('GEMINI_API_KEY');
+  // 1. avisa o tamanho e recebe o endereço de envio
+  const ini = await c.buscar(BASE_GEMINI + '/upload/v1beta/files', { method: 'POST', headers: { 'x-goog-api-key': chave,
+    'X-Goog-Upload-Protocol': 'resumable', 'X-Goog-Upload-Command': 'start', 'X-Goog-Upload-Header-Content-Length': String(dados.length),
+    'X-Goog-Upload-Header-Content-Type': mime, 'content-type': 'application/json' }, body: JSON.stringify({ file: { display_name: nome } }) }, 60000);
+  const destino = ini.headers.get('x-goog-upload-url');
+  if (!ini.ok || !destino) throw new Error('envio do arquivo ao Gemini: HTTP ' + ini.status + ' ' + (await ini.text()).slice(0, 200));
+  // 2. manda o arquivo inteiro
+  const env = await c.buscar(destino, { method: 'POST', headers: { 'X-Goog-Upload-Offset': '0', 'X-Goog-Upload-Command': 'upload, finalize' }, body: dados }, 240000);
+  if (!env.ok) throw new Error('envio do arquivo ao Gemini: HTTP ' + env.status + ' ' + (await env.text()).slice(0, 200));
+  let f = (await env.json()).file;
+  // 3. o Google precisa "processar" o vídeo antes de a IA poder assistir (uns segundos a 1 minuto)
+  for (let t = 0; f && f.state === 'PROCESSING' && t < 40; t++) {
+    await c.dormir(5000);
+    const r = await c.buscar(BASE_GEMINI + '/v1beta/' + f.name, { headers: { 'x-goog-api-key': chave } }, 30000);
+    if (r.ok) f = await r.json();
+  }
+  if (!f || f.state !== 'ACTIVE') throw new Error('o Gemini não terminou de processar o vídeo (' + (f ? f.state : 'sem resposta') + ')');
+  return { uri: f.uri, mime: f.mimeType || mime, name: f.name };
+}
+async function apagarArquivo(a) {
+  try { await c.buscar(BASE_GEMINI + '/v1beta/' + a.name, { method: 'DELETE', headers: { 'x-goog-api-key': c.segredo('GEMINI_API_KEY') } }, 30000); }
+  catch (e) { c.log('não apaguei o arquivo do Gemini (some sozinho em 48 h): ' + e.message); }
 }
 
 // ------------------------------------------------------------------ Tavily
@@ -111,4 +143,4 @@ async function buscarManchetes(consulta) {
   }));
 }
 
-module.exports = { USO, gemini, pesquisar, lerFeed, buscarManchetes };
+module.exports = { USO, gemini, enviarArquivo, apagarArquivo, pesquisar, lerFeed, buscarManchetes };

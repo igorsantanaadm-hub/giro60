@@ -445,6 +445,45 @@ async function agendadasVencidas() {
   }
 }
 
+// ------------------------------------------------------------------ agente revisor: agendar sozinho
+// Vídeo aprovado pelo revisor (producao.js marca "revisor_agendar"): agenda no 📅 horário da edição, como o Igor fazia.
+// Se esse horário passa da validade do giro (ex.: a produção atrasou e a edição já foi), publica na hora.
+// Puro, testável: { agendar: iso } | { publicarAgora: true } | { vencida: true } | null (nada a fazer)
+function planoDoRevisor(pauta, cfg, ocupadosLista, agora = new Date()) {
+  if (!pauta.revisor_agendar || pauta.status !== 'video_aprovado' || pauta.agendado || publicadaTudo(pauta)) return null;
+  if (vencida(pauta, agora)) return { vencida: true };
+  const iso = horarioDaEdicao(pauta, cfg, ocupadosLista, agora);
+  if (iso && !vencida(pauta, iso)) return { agendar: iso };
+  return { publicarAgora: true };
+}
+async function agendarPeloRevisor(cfg) {
+  const todas = todasPautas();
+  for (const p of todas) {
+    const plano = planoDoRevisor(p, cfg, ocupados(todas, p.id));
+    if (!plano) continue;
+    delete p.revisor_agendar;   // tira a marca antes: nunca agenda duas vezes
+    try {
+      if (plano.vencida) {
+        salvarPauta(p);
+        await c.telegram('⌛ ' + p.id + ': o revisor aprovou o vídeo, mas o giro já venceu (' + ag.diaHoraBR(p.vence_em) + '). Não sai.');
+        continue;
+      }
+      if (plano.agendar) {
+        const res = agendar(p, plano.agendar, new Date().toISOString());
+        salvarPauta(p);
+        await avisarAgenda(p.id, p.agendado);
+        await c.telegram('🤖 ' + res.mensagem, PRONTA(p.id));
+        await pacoteBuffer(p, p.agendado);
+      } else {
+        salvarPauta(p);
+        await c.telegram('🤖 ' + p.id + ': o horário da edição já passou e o giro ainda vale até ' + ag.diaHoraBR(p.vence_em) + '. Publicando agora.');
+        await publicarPauta(p, false);
+        await pacoteBuffer(p, null);
+      }
+    } catch (e) { await c.avisarErro('revisor — agendar ' + p.id, e); process.exitCode = 1; }
+  }
+}
+
 // a produção está rodando ou na fila do GitHub? (para não pedir de novo à toa)
 async function producaoRodando() {
   const repo = process.env.GITHUB_REPOSITORY, token = process.env.GITHUB_TOKEN;
@@ -573,6 +612,9 @@ async function principal() {
     }
   }
 
+  // vídeos aprovados pelo agente revisor: agendar no horário da edição
+  await agendarPeloRevisor(cfg);
+
   // publicações agendadas cujo horário chegou
   await agendadasVencidas();
 
@@ -616,4 +658,4 @@ if (require.main === module) {
     .catch(async e => { await c.avisarErro('cliques', e); process.exit(1); });
 }
 module.exports = { lerCallback, lerComando, aplicarAcao, trocarImagem, registrosNoticias, resumoFila, pautaDaMensagem, lerHorarioEscrito,
-  motivoNaoPublica, vencida, horarioDaEdicao, textoBuffer, principal, confirmar, BOTOES, SUBMENU, PRONTA, AGENDA, BUFFER };
+  motivoNaoPublica, vencida, horarioDaEdicao, textoBuffer, planoDoRevisor, principal, confirmar, BOTOES, SUBMENU, PRONTA, AGENDA, BUFFER };

@@ -1,6 +1,6 @@
 // 🎬 Robô Giro 60 — PRODUÇÃO DO VÍDEO
 // Giro aprovado → narração (Gemini; reserva Kokoro) + fotos ilustrativas (Pexels/Pixabay) + telas (HTML) + montagem (FFmpeg) → Telegram.
-// Nada é publicado: o vídeo chega para você aprovar.
+// Nada é publicado daqui. Com o agente revisor (config revisor: sozinho), ele confere o vídeo e, limpo, aprova e chama o agendamento.
 const fs = require('fs');
 const os = require('os');
 const path = require('path');
@@ -269,8 +269,36 @@ async function principal() {
       c.log('teste enviado: ' + res.checagem.duracao.toFixed(1) + ' s, ' + res.checagem.tamanho_mb + ' MB');
       return;
     }
-    const msg = await c.telegramArquivo('sendVideo', { caption: legenda.slice(0, 1000), supports_streaming: true, width: v.LARGURA, height: v.ALTURA,
-      duration: Math.round(res.checagem.duracao), reply_markup: BOTOES_VIDEO(pauta.id) }, { video: res.mp4 });
+    // agente revisor (config.yml → revisor): confere o vídeo no lugar do Igor
+    const cfg = c.lerConfig();
+    const rv = require('./revisor');
+    const modoRev = rv.modo(cfg);
+    let decisao = modoRev === 'desligado' ? null : rv.decidirVideo(pauta, res, cfg);   // 1º a checagem técnica (código)
+    if (decisao && decisao.acao === 'aprovar') {
+      // tecnicamente limpo: o revisor ASSISTE o vídeo (imagem e som) antes de decidir
+      c.log('revisor: assistindo o vídeo');
+      const visao = await rv.assistirVideo(cfg, pauta, res.mp4, res.segs);
+      decisao = rv.decidirVideo(pauta, res, cfg, new Date(), visao);
+      c.log('revisor do vídeo: ' + decisao.acao + (decisao.motivos.length ? ' — ' + decisao.motivos.join(' | ').slice(0, 300) : ''));
+    }
+    if (decisao && decisao.acao === 'refazer') {
+      // problema: troca as fotos que ele achou ruins e refaz 1 vez antes de chamar o Igor (o vídeo com defeito nem é mandado)
+      const trocadas = (decisao.trocas || []).map(x => require('./cliques').trocarImagem(pauta, 'cena ' + x.cena + ': ' + x.termos));
+      pauta.revisor_video = { refeitos: ((pauta.revisor_video && pauta.revisor_video.refeitos) || 0) + 1, motivos: decisao.motivos, trocas: decisao.trocas || [] };
+      pauta.producao_pedida = new Date().toISOString();
+      (pauta.historico = pauta.historico || []).push({ ts: pauta.producao_pedida, acao: 'revisor: refazer vídeo (' + decisao.motivos.join(' · ').slice(0, 150) + ')' });
+      c.salvarJson(path.join(c.ARQ.pautas, pauta.id + '.json'), pauta);
+      await c.telegram('🤖 Revisor: o vídeo de ' + pauta.id + ' saiu com problema. Refazendo uma vez.\n' + decisao.motivos.map(m => '• ' + m).join('\n') +
+        (trocadas.length ? '\n🖼️ ' + trocadas.join(' ') : ''));
+      await c.dispararWorkflow('producao.yml', {});
+      return;
+    }
+    const aprovaSozinho = modoRev === 'sozinho' && decisao.acao === 'aprovar';
+    const notaRevisor = decisao ? '\n' + (decisao.acao === 'aprovar' && modoRev === 'sozinho'
+      ? '🤖 Revisor aprovou o vídeo: agenda no horário da edição.' : rv.textoDecisao(decisao, modoRev)) : '';
+    const msg = await c.telegramArquivo('sendVideo', { caption: (notaRevisor.trim() + '\n' + legenda).trim().slice(0, 1000), supports_streaming: true,
+      width: v.LARGURA, height: v.ALTURA, duration: Math.round(res.checagem.duracao),
+      reply_markup: aprovaSozinho ? undefined : BOTOES_VIDEO(pauta.id) }, { video: res.mp4 });
 
     pauta.status = 'com_video';
     pauta.video = {
@@ -289,6 +317,21 @@ async function principal() {
     });
     // conta ao workflow onde está o arquivo, para ele guardar como artefato
     if (process.env.GITHUB_ENV) fs.appendFileSync(process.env.GITHUB_ENV, 'VIDEO_ID=' + pauta.id + '\nVIDEO_MP4=' + res.mp4 + '\n');
+    // aprovado pelo revisor: o mesmo caminho do ✅ Aprovar vídeo; o agendamento fica com os cliques (lá estão as chaves da Meta e do Buffer)
+    if (aprovaSozinho) {
+      const k = require('./cliques');
+      const ap = k.aplicarAcao(pauta, 'va', c.horaBR(), new Date().toISOString());
+      if (ap.salvar) {
+        pauta.revisor_agendar = new Date().toISOString();
+        pauta.historico.push({ ts: pauta.revisor_agendar, acao: 'vídeo aprovado pelo agente revisor' });
+        c.salvarJson(path.join(c.ARQ.pautas, pauta.id + '.json'), pauta);
+        for (const reg of ap.registros || []) c.acrescentarJsonl(c.ARQ[reg.arquivo], reg.dados);
+        // os cliques começam quando esta produção terminar de salvar (mesmo grupo "giro-dados")
+        if (!(await c.dispararWorkflow('cliques.yml', {})))
+          await c.telegram('⚠️ ' + pauta.id + ': vídeo aprovado pelo revisor, mas não consegui chamar o agendamento. ' +
+            'Ele sai na próxima rodada de segurança dos cliques (até 3 h) — ou rode "Cliques do Telegram" na aba Actions.');
+      } else await c.telegram('⚠️ ' + pauta.id + ': o revisor aprovou o vídeo, mas a pauta não aceitou (' + ap.aviso + '). Aprove você.', BOTOES_VIDEO(pauta.id));
+    }
     c.log('pronto: ' + res.checagem.duracao.toFixed(1) + ' s, ' + res.checagem.tamanho_mb + ' MB, ' + fotosBanco.USO.fotos + ' fotos');
     // Ainda tem pauta esperando vídeo? Pede a próxima produção (ela começa quando esta terminar de salvar).
     // Um vídeo por execução: assim cada vídeo fica guardado como artefato com o próprio nome.
