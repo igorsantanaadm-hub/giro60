@@ -1,0 +1,685 @@
+{
+  "id": "G261130-2",
+  "criada_em": "2026-11-30T10:35:09.305Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-11-30T21:30:00.000Z"
+  },
+  "vence_em": "2026-11-30T22:30:00.000Z",
+  "tema": "Morre aos 74 anos o deputado e ex-senador Eunício Oliveira · GTA 6 vende milhões de cópias em uma semana e bate recordes · Chances de rebaixamento no Campeonato Brasileiro antes da última rodada",
+  "noticias": [
+    {
+      "manchete": "Eunício Oliveira, deputado federal e ex-presidente do Senado, morre aos 74 anos",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeUtaVGVwdmtYOUgwZk5rakFSNC0wUnpPWE9HUGppckR3UVpRczV6NTRocV9LS2szS1FQaWxaZHBxRnp4QldZVGJRNGp2SU5IbHpwRW9kWDhMN19rV0FvSjZ2ampUdGdLeFNoUUQxUFF5b1dBZ04xVEM3UjRWTU5qZEdrdWU0Q0l0UnJwNzhSLUVRclpwa0NZd1ZHd1A1Z2txRDZZTkY4N2FoNUcyRTBQNkMwTDhMTzB4ZVE4MtIBywFBVV95cUxOeGRRejZ6NHJacnRJZkUxVVpBVEhSaHA3UjJtTU1jc3hSZ2NreUtxdXdVQ2pXVDkyRHpjNTQ5a3pWOTl1TGZheTM4aW5SYTBBeFRaUm5JQ3dwRGs1cjc2N2JzR3ZzWVVxb29UblhTaGl6RVdKUmNDQ3JjOVFac3lmLVlaTWFNMTJJUWgxOEVBLVpiLWh1WGg0SVNXQ3ZOZmVoYWlGMzRRNV9VY3lrREt1TTJ4b2JlOWlQdldsanAzNFVWaERVTnE0QWM0aw?oc=5",
+      "assunto": "Morre aos 74 anos o deputado e ex-senador Eunício Oliveira",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": true,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O deputado federal e ex-presidente do Senado Eunício Oliveira morreu aos 74 anos na noite deste domingo (29) em Brasília.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "Senado",
+              "g1",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Segundo a assessoria e o gabinete, ele vinha fazendo tratamento contra leucemia e mielodisplasia nos últimos meses.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "Senado",
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O corpo será velado no Salão Negro do Congresso Nacional.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "Senado",
+              "g1",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O presidente do Senado, Davi Alcolumbre, anunciou três dias de luto oficial na Casa.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "Senado",
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Morreu aos 74 anos, neste domingo (29), o deputado federal e ex-presidente do Senado Eunício Oliveira, em Brasília.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "29/11/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, oficial e amplamente confirmada por múltiplas fontes com detalhes consistentes sobre a morte, velamento e luto oficial.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Morre Eunício Oliveira, ex-presidente do Senado, aos 74 anos — Rádio Senado",
+          "url": "https://www12.senado.leg.br/radio/1/noticia/2026/11/29/ex-presidente-do-senado-eunicio-oliveira-morre-neste-domingo-aos-74-anos",
+          "dominio": "senado.leg.br",
+          "data": "Mon, 30 Nov 2026 01:00:00 GMT",
+          "trecho": "Morreu na noite deste domingo (29) o deputado federal e ex-presidente do Senado e do Congresso Nacional Eunício Oliveira, aos 74 anos. Nos últimos meses ele vinha fazendo tratamento contra leucemia e mielodisplasia, segundo o seu gabinete na Câmara dos Deputados. O presidente do Senado, Davi Alcolumbre, divulgou uma nota de pesar em que anuncia três dias de luto no Senado e informa que Eunício será velado no Salão Negro do Congresso Nacional. [...] Morreu na noite deste domingo o deputado federal e ex-presidente do Senado e do Congresso Nacional Eunício Oliveira, aos 74 anos. Nos últimos meses ele vinha fazendo tratamento contra leucemia e mielodisplasia, segundo o seu gabinete na Câmara dos Deputados. O presidente do Senado, Davi Alcolumbre, divulgou uma nota de pesar em que anuncia três dias de luto no Senado e informa que Eunício será velado no Salão Negro do Congresso Nacional. Davi ",
+          "completo": "Morre Eunício Oliveira, ex-presidente do Senado, aos 74 anos Morreu na noite deste domingo (29) o deputado federal e ex-presidente do Senado e do Congresso Nacional Eunício Oliveira, aos 74 anos. Nos últimos meses ele vinha fazendo tratamento contra leucemia e mielodisplasia, segundo o seu gabinete na Câmara dos Deputados. O presidente do Senado, Davi Alcolumbre, divulgou uma nota de pesar em que anuncia três dias de luto no Senado e informa que Eunício será velado no Salão Negro do Congresso Nacional. Transcrição Morreu na noite deste domingo o deputado federal e ex-presidente do Senado e do Congresso Nacional Eunício Oliveira, aos 74 anos. Nos últimos meses ele vinha fazendo tratamento contra leucemia e mielodisplasia, segundo o seu gabinete na Câmara dos Deputados. O presidente do Senado, Davi Alcolumbre, divulgou uma nota de pesar em que anuncia três dias de luto no Senado e informa que Eunício será velado no Salão Negro do Congresso Nacional. Davi afirma na nota - ABRE ASPAS - Tive a oportunidade de conviver com ele no Senado e de sucedê-lo na Presidência da Casa. Era um homem firme, trabalhador e muito respeitado. Ao longo de sua trajetória, Eunício honrou a confiança do povo cearense e escreveu, com dedicação à vida pública, sua página na história do Brasil - FECHA ASPAS. Em junho deste ano, Eunício publicou um vídeo em suas redes sociais da internet anunciando que se afastaria das atividades políticas para tratar da saúde. \"No início desse ano, fiz um check-up completo. Tudo estava dentro da normalidade. Por isso, o que me veio depois me pegou de surpresa. Me senti mal e isso me fez passar por uma bateria de exames. Nesse momento, vou me dedicar a esse tratamento. Mas quero que saibam: logo estarei de volta, com a mesma disposição de sempre, lutando e cuidando do Ceará e da minha gente.\" Filiado ao MDB, o parlamentar cearense teve uma trajetória de quase três décadas de vida política, ocupando importantes cargos na República e participando de momentos decisivos da história brasileira. Teve também uma carreira empresarial e como agropecuarista. Eunício se elegeu deputado federal pela primeira vez em 1998, reelegendo-se em 2002 e em 2006. Entre 2004 e 2005, exerceu o cargo de ministro das Comunicações durante o primeiro governo do presidente Lula. Eleito senador em 2010, com 2,68 milhões de votos, presidiu a Comissão de Constituição e Justiça e comandou o Senado Federal e o Congresso Nacional entre 2017 e 2019. Assumiu a presidência da República interinamente durante três dias em 2017, quando sancionou um projeto de lei. Em 2022, retornou à Câmara dos Deputados, consolidando uma trajetória política marcada pela atuação em importantes espaços de decisão do país. Em dezembro de 2018, quando se aproximava de encerrar sua atuação como presidente do Senado, Eunício fez um balanço de sua gestão destacando o respeito à democracia, à independência entre os Poderes e às prerrogativas do Poder Legislativo. Ele relacionou algumas prioridades nas aprovações desse período. \"Como, por exemplo, a lei que amplia agravantes relativa à hipótese de crime de feminicídio, e a que reconhece a violação da intimidade da mulher consiste em uma das formas de violência doméstica e familiar relacionadas na chamada Lei Maria da Penha. Aprovamos a reforma trabalhista, amplamente discutida, aprovamos projetos e medidas destinadas a gerar emprego e renda e a melhorar a produtividade e a competitividade da nossa economia.\" Também publicaram notas de pesar a Executivaa Nacional do MDB e a Liderança do MDB no Senado. Eunício deixa quatro filhos. Da Rádio Senado, Marcio Maturana.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Eunício Oliveira, ex-presidente do Senado, morre aos 74 anos | G1",
+          "url": "https://g1.globo.com/ce/ceara/noticia/2026/11/29/eunicio-oliveira-deputado-federal-e-ex-presidente-do-senado-morre.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Mon, 30 Nov 2026 00:54:02 GMT",
+          "trecho": "Foi reeleito em 2002 e 2006 e, em 2004, assumiu o Ministério das Comunicações, no primeiro governo do presidente Luiz Inácio Lula da Silva, permanecendo no cargo até 2005. Em 2010, foi eleito senador pelo Ceará para o mandato de 2011 a 2019. Em 2017, assumiu a Presidência do Senado Federal e do Congresso Nacional, cargo que ocupou até 2019. Em 2022, voltou a ser eleito deputado federal, retomando o mandato na Câmara dos Deputados em 2023. [...] O velório está previsto para ocorrer na terça-feira (1º) em Brasília, no Salão Negro do Congresso, de acordo com a assessoria do Senado. Eunício teve uma trajetória de destaque na política nacional, tendo exercido os cargos de deputado federal, senador e ministro das Comunicações, durante o primeiro governo do presidente Luiz Inácio Lula da Silva. Ele presidiu o Senado e o Congresso no biênio 2017–2018. [...] A Câmara dos Deputados, o Senado Feder",
+          "completo": "Eunício Oliveira, deputado federal e ex-presidente do Senado, morre aos 74 anos Eunício Oliveira, deputado federal e ex-presidente do Senado, morre aos 74 anos Adicione o g1 como Fonte Preferida no Google Adicionar O deputado federal Eunício Oliveira (MDB-CE), ex-presidente do Senado Federal e do Congresso Nacional, morreu neste domingo (29), aos 74 anos, em Brasília. Segundo a assessoria, Eunício estava em tratamento contra leucemia e mielodisplasia nos últimos meses. O velório está previsto para ocorrer na terça-feira (1º) em Brasília, no Salão Negro do Congresso, de acordo com a assessoria do Senado. Eunício teve uma trajetória de destaque na política nacional, tendo exercido os cargos de deputado federal, senador e ministro das Comunicações, durante o primeiro governo do presidente Luiz Inácio Lula da Silva. Ele presidiu o Senado e o Congresso no biênio 2017–2018. A Câmara dos Deputados, o Senado Federal e o Governo do Ceará decretaram luto oficial de três dias em homenagem à memória de Eunício Oliveira. Eunicio Oliveira, deputado feral pelo Ceará, morre aos 74 anos — Foto: Reprodução/Redes Sociais Carreira Natural de Lavras da Mangabeira, no Ceará, Eunício Oliveira era empresário e agropecuarista. Ele iniciou sua carreira política em 1999, quando foi eleito deputado federal pelo então PMDB. Foi reeleito em 2002 e 2006 e, em 2004, assumiu o Ministério das Comunicações, no primeiro governo do presidente Luiz Inácio Lula da Silva, permanecendo no cargo até 2005. Em 2010, foi eleito senador pelo Ceará para o mandato de 2011 a 2019. Em 2017, assumiu a Presidência do Senado Federal e do Congresso Nacional, cargo que ocupou até 2019. Em 2022, voltou a ser eleito deputado federal, retomando o mandato na Câmara dos Deputados em 2023. Em 2026, Eunício anunciou a desistência da pré-candidatura ao Senado por questões de saúde, após ser diagnosticado com anemia profunda. Durante convenção estadual do MDB, em agosto, confirmou o apoio do partido à reeleição do governador Elmano de Freitas (PT) no Ceará. Repercussão A Executiva Nacional do MDB divulgou nota lamentando o falecimento do parlamentar, ressaltando sua atuação no partido e prestando condolências à esposa, Mônica Paes de Andrade Oliveira, aos quatro filhos do casal, aos funcionários do parlamentar e ao povo do Ceará. O presidente do Senado Federal, Davi Alcolumbre, lamentou a morte do colega em nota. \"Tive a oportunidade de conviver com ele no Senado e de sucedê-lo na Presidência da Casa. Era um homem firme, trabalhador e muito respeitado. Ao longo de sua trajetória, Eunício honrou a confiança do povo cearense e escreveu, com dedicação à vida pública, sua página na história do Brasil\", escreveu. O presidente da Câmara dos Deputados, Hugo Motta, decretou luto oficial de três dias destacando a trajetória de Eunício na política brasileira, os quatro mandatos representando o Ceará e sua contribuição à vida pública nacional. Repercussão na política cearense Diversos políticos cearenses também manifestaram pesar pela morte de Eunício. O governador do Ceará, Elmano de Freitas (PT), destacou a tajetória do ex-presidente do Senado Federal e informou que decretou luto oficial de três dias. \"Em respeito à sua memória e à sua trajetória, decretei luto oficial de três dias em nosso estado. Manifesto ainda minha solidariedade aos familiares e amigos\". Ex-presidente do Senado, Eunicio Oliveira (MDB-CE), em entrevista no Congresso — Foto: Jonas Pereira/Agência Senado A vice-governadora do Ceará, Jade Romero (PT), disse que recebeu a notícia sobre a morte de Eunício com o mais profundo pesar. \"Homem justo e íntegro, que dedicou sua vida ao povo cearense e deixa um legado de seriedade e contribuição ímpar ao nosso estado\". Romeu Aldigueri (PSB), presidente da Assembleia Legislatva do Ceará, destacou a atuação de Eunício em prol do estado. \"Grande político cearense, Eunicio dedicou grande parte da sua trajetória à vida pública, ajudando muito o nosso Ceará e contribuindo significativamente com o Brasil\". O prefeito de Fortaleza, Evandro Leitão (PT), lamentou a partida e afirmou que a \"Politica brasileira perde um de seus maiores expoentes, sempre defensor da democracia e do diálogo\". O presidente da Câmara Municipal de Fortaleza, vereador Leo Couto (PSB), também destacou a vida pública de Eunício. “Sua trajetória deixa um legado que permanecerá na memória dos cearenses”. O senador Camilo Santana (PT) destacou a contribuição de Eunício à política e a relação deles. \"Cearense de Lavras da Mangabeira, no nosso Cariri, Eunício dedicou décadas à política e à representação do nosso estado em Brasília. Ao longo da nossa vida pública, construímos uma relação de respeito mútuo, diálogo e trabalho a favor do Ceará e dos cearenses\". O também senador cearense Eduardo Girão (Novo) desejou sentimentos a família de Eunício. \"Tenho fé e esperança que a vida continua na eternidade e o reencontro é certo para aqueles se amam\". O deputado federal Osmar Baquit (PSB) lembrou a trajetória de Euníc",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Morre Eunício Oliveira, ex-presidente do Senado, aos 74 anos — Senado Notícias",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/11/29/morre-eunicio-oliveira-ex-presidente-do-senado-aos-74-anos",
+          "dominio": "senado.leg.br",
+          "data": "Mon, 30 Nov 2026 01:08:37 GMT",
+          "trecho": "Morre Eunício Oliveira, ex-presidente do Senado, aos 74 anos Da Agência Senado 29/11/2026, 22h08 O deputado federal Eunício Oliveira (MDB-CE), que foi presidente do Senado e do Congresso Nacional de 2017 a 2019, morreu neste domingo (29), em Brasília, aos 74 anos. Segundo a assessoria do parlamentar, nos últimos meses ele fazia um longo tratamento contra leucemia e mielodisplasia. Eunício será velado no Salão Negro do Congresso Nacional. [...] Trajetória Nascido em 30 de setembro de 1952, em Lavras da Mangabeira (CE), Eunício Lopes de Oliveira construiu carreira como empresário antes de entrar na política. Exerceu quatro mandatos de deputado federal e foi ministro das Comunicações no primeiro governo Lula. Eleito senador em 2010, liderou a bancada do MDB, presidiu a Comissão de Constituição e Justiça (CCJ) e comandou o Senado e o Congresso no biênio 2017–2018. Voltou à Câmara dos Deputad",
+          "completo": "Morre Eunício Oliveira, ex-presidente do Senado, aos 74 anos Da Agência Senado 29/11/2026, 22h08 O deputado federal Eunício Oliveira (MDB-CE), que foi presidente do Senado e do Congresso Nacional de 2017 a 2019, morreu neste domingo (29), em Brasília, aos 74 anos. Segundo a assessoria do parlamentar, nos últimos meses ele fazia um longo tratamento contra leucemia e mielodisplasia. Eunício será velado no Salão Negro do Congresso Nacional. O presidente do Senado, Davi Alcolumbre, anunciou que vai decretar três dias de luto oficial na Casa. Em nota, Davi lembrou que conviveu com Eunício no Senado e o sucedeu na Presidência. “Era um homem firme, trabalhador e muito respeitado. Ao longo de sua trajetória, Eunício honrou a confiança do povo cearense”, afirmou. O presidente do Senado também se solidarizou com a esposa de Eunício, Mônica, e com os filhos, os netos e os demais familiares, além dos amigos e do povo cearense. Articulador O líder do MDB no Senado, Eduardo Braga (AM), classificou Eunício como “um dos principais quadros públicos de sua geração”. Para ele, o ex-senador teve papel decisivo em momentos de crise. “Foi um articulador de palavra honrada, que atuou nos bastidores para preservar as instituições e construir soluções nos momentos mais difíceis da vida nacional”, declarou Braga em nota. O gabinete do deputado destacou a capacidade de diálogo e o compromisso com a população mais vulnerável. A nota lembra ainda que Eunício presidiu o diretório estadual do MDB no Ceará e integrou a Executiva Nacional do partido. Segundo a assessoria, mais informações serão divulgadas oportunamente. Trajetória Nascido em 30 de setembro de 1952, em Lavras da Mangabeira (CE), Eunício Lopes de Oliveira construiu carreira como empresário antes de entrar na política. Exerceu quatro mandatos de deputado federal e foi ministro das Comunicações no primeiro governo Lula. Eleito senador em 2010, liderou a bancada do MDB, presidiu a Comissão de Constituição e Justiça (CCJ) e comandou o Senado e o Congresso no biênio 2017–2018. Voltou à Câmara dos Deputados em 2023. Agência Senado (Reprodução autorizada mediante citação da Agência Senado) MAIS NOTÍCIAS SOBRE: Veja mais destaques › Davi lamenta morte de Eunício e anuncia três dias de luto no Senado Morre Eunício Oliveira, ex-presidente do Senado, aos 74 anos Sessão especial do Senado homenageia mulheres cientistas brasileiras Senado Aprova: Plano Nacional de Cultura para próxima década",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Morre o deputado federal Eunício Oliveira, ex-presidente do Senado | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/morre-o-deputado-federal-eunicio-oliveira-ex-presidente-do-senado",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Mon, 30 Nov 2026 00:55:05 GMT",
+          "trecho": "Morre o deputado federal Eunício Oliveira, ex-presidente do Senado Eunício faleceu aos 74 anos e será velado no Salão Negro do Congresso Nacional Da CNN Brasil, da CNN Brasil Senador Eunicio Oliveira Morreu neste domingo (29), aos 74 anos, o deputado federal Eunício Oliveira (MDB-CE). Ex-presidente do Senado, Eunício será velado no Salão Negro do Congresso Nacional. [...] Durante o primeiro governo do presidente Luiz Inácio Lula da Silva (PT), assumiu o Ministério das Comunicações, em 2004, permanecendo no cargo até 2006. Em 2010, foi eleito senador pelo Ceará. Quatro anos depois, disputou o governo do estado, mas foi derrotado por Camilo Santana (PT). Em 2017, chegou à presidência do Senado, cargo que ocupou até 2019. Durante o período, também esteve à frente do Congresso Nacional e chegou a assumir interinamente a Presidência da República. [...] Natural de Lavras da Mangabeira, no Cear",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "GTA 6 vende 53 milhões de cópias em uma semana e supera sucessos como Pokémon e Cyberpunk 2077",
+      "veiculo": "O GLOBO",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPd19mdEtKdEZabTNHNHdCVG1zVi1OMFlJbGtkdWFEREx6NXdZTURHVFFkM3B6WDNnbXRQODVHUEIyb2d2aWpoS3lweF9Id0t4SHpKUGJyU2JZMU5YUDhublRiSVYtQW9Xbm9SeThILUJiMG1LY2NDaUJYTXUzRU9TQVVwVE5mMTlnQ1dPSmp2RTFieXQzTU5KYUljUXJVYjRXZmVOc3BBOUM2QkN4TWdOYUwyMHlHSmxoZUhGOXhiQTJrYUNHcXZLV29VMnR2QkhPTVJhcFFibk8tZFRpMXg5M3ZTMmJ5Y0XSAfYBQVVfeXFMTVVoNG1hVExPMWM5UEZyQ3dJNzBsRFN2RlRHUFB0YktDSUhjZVc2dVo5ZGdaMWtZQjAxRmpmX3puNm1BcFJMbngwUVI1Vng2V0tZZEsyTktHMGZJNXNXT2pRWC1Cc1dUNDhjWS1uRE5kamxrMnZlNGIzbGdRNHFDZFJoYXp2Nmwza3BHVEp1Q0pBb2pqUUxqZnF2M19LOXFjd1owcE9JT1V3LTkxVHhCRVhuMFBHWXVDaks0WExXQmUzQXNKc2d1WkdpRlJuVTZZcTdZZ1NjZFEtdjJwSl9fSEdxX1dYMTg0ZllDdTZON2lqd21pRmJR?oc=5",
+      "assunto": "GTA 6 vende milhões de cópias em uma semana e bate recordes",
+      "editoria": "cultura",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "GTA 6 vendeu cerca de 53 milhões de cópias em sua primeira semana, segundo dados da consultoria Alinea Analytics.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "O Globo",
+              "ovicio.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O jogo arrecadou aproximadamente entre US$ 3,8 bilhões e US$ 4,7 bilhões.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "O Globo"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "GTA 6 vendeu cerca de 53 milhões de cópias em sua primeira semana, segundo dados da consultoria Alinea Analytics.",
+        "ressalvas": "Os valores de arrecadação financeira são estimativas da consultoria.",
+        "lados": "",
+        "data_do_fato": "29/11/2026 e 30/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre a venda de 53 milhões de cópias em uma semana está confirmado pelas matérias recentes com base em dados de consultoria.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "GTA 6 vende 53 milhões de cópias em uma semana e supera sucessos como Pokémon e Cyberpunk 2077",
+          "url": "https://oglobo.globo.com/cultura/noticia/2026/11/30/gta-6-vende-53-milhoes-de-copias-em-uma-semana-e-supera-sucessos-como-pokemon-e-cyberpunk-2077.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Mon, 30 Nov 2026 06:00:00 GMT",
+          "trecho": "GTA 6 vendeu cerca de 53 milhões de cópias em sua primeira semana, aproximadamente US$ 3,8 bilhões. a US$ 4,7 bilhões, segundo a consultoria. 50,63 milhões de",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "GTA VI já superou 53 milhões de cópias e aparece como 13º mais vendido da história, diz site",
+          "url": "https://ovicio.com.br/gta-vi-ja-superou-53-milhoes-de-copias-e-aparece-como-13o-mais-vendido-da-historia-diz-site",
+          "dominio": "ovicio.com.br",
+          "data": "Sun, 29 Nov 2026 14:00:00 GMT",
+          "trecho": "Dados compartilhados pela Alinea Analytics apontam que GTA VI mantém um desempenho comercial fortíssimo, e teria superado 53 milhões de unidades vendidas ao fim",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Quem cai? Veja chances de rebaixamento antes da última rodada do Brasileiro",
+      "veiculo": "UOL",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYWI0bFUxYVdzWkRCSkRWeHZKN3lkaDdLRHA1aTBfcENBSVdkT09tUHd5SHZKVlpjTU9jNmtHcnhndGVoZDZ4TmZTWnllMWRkZVdkbWcxdTFfZWZXRDFPNGVOdUpvQnczMG5BcUJyLVh2MlZ2Mnl5Y0NnbTJkdVM3bmRsT1R0RklzVlpVaVpsbWVjbnJRTkE?oc=5",
+      "assunto": "Chances de rebaixamento no Campeonato Brasileiro antes da última rodada",
+      "editoria": "esportes",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Cinco equipes chegam à última rodada do Campeonato Brasileiro de 2026 com chances de rebaixamento: Corinthians, Mirassol, Botafogo, Grêmio e Internacional.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "Terra",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Chapecoense e Remo já tiveram a queda para a Série B confirmada matematicamente.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Terra",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A 37ª rodada, disputada em 29 de novembro de 2026, definiu resultados como a vitória do Corinthians sobre o Grêmio por 3 a 1 e a vitória do Internacional sobre o Red Bull Bragantino por 1 a 0.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "lance.com.br",
+              "Terra"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Cinco equipes, incluindo quatro clubes grandes, brigam contra as últimas duas vagas de rebaixamento na última rodada do Campeonato Brasileiro de 2026, após os jogos da 37ª rodada realizados em 29 de novembro de 2026.",
+        "ressalvas": "A tabela final e a confirmação dos rebaixados dependem dos resultados da 38ª rodada.",
+        "lados": "",
+        "data_do_fato": "29/11/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, baseada nos jogos ocorridos na penúltima rodada do Campeonato Brasileiro e confirmada por múltiplas fontes confiáveis.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Chances de rebaixamento no Brasileirão: veja dados da UFMG",
+          "url": "https://www.lance.com.br/futebol-nacional/ufmg-atualiza-chances-de-rebaixamento-veja-situacoes-de-botafogo-gremio-e-inter.html",
+          "dominio": "lance.com.br",
+          "data": "Mon, 30 Nov 2026 00:22:19 GMT",
+          "trecho": "Corinthians O Timão superou o Grêmio por 3 a 1 em casa, atingiu 44 pontos e assumiu o 14º lugar, abrindo margem na luta contra o rebaixamento. A probabilidade de queda caiu para 0,027%, deixando a equipe em situação confortável para a última rodada. Mirassol O time paulista derrotou o Athletico-PR por 3 a 0, alcançou 44 pontos e subiu para a 15ª posição, deixando a zona de rebaixamento. O resultado derrubou a chance de queda de 41,9%, antes da rodada, para 9,5%. [...] A UFMG atualizou as chances de rebaixamento do Brasileirão após a 37ª rodada, em um recorte que alterou o cenário na parte de baixo da tabela antes da rodada final. Com os resultados deste domingo (29), o Botafogo viu seu risco de queda disparar, o Grêmio entrou na zona de degola, o Internacional reduziu levemente a probabilidade de rebaixamento e o Corinthians ficou praticamente livre da Série B. ➡️ Simulador: veja cenário",
+          "completo": "Chances de rebaixamento: Corinthians quase salvo; Botafogo, Inter e Grêmio em perigo Ameaça sobe para cariocas e gaúchos, Colorado alivia e Timão ganha folga. Favorite o Lance! no Google Grêmio goleiro sentado no gramado molhado, cabisbaixo, com as mãos no rosto, chorando. A UFMG atualizou as chances de rebaixamento do Brasileirão após a 37ª rodada, em um recorte que alterou o cenário na parte de baixo da tabela antes da rodada final. Com os resultados deste domingo (29), o Botafogo viu seu risco de queda disparar, o Grêmio entrou na zona de degola, o Internacional reduziu levemente a probabilidade de rebaixamento e o Corinthians ficou praticamente livre da Série B. ➡️ Simulador: veja cenários da luta por vaga na Libertadores no Brasileirão Situação de cada clube após a 37ª rodada Internacional O Colorado venceu o Red Bull Bragantino por 1 a 0 no Beira-Rio, chegou a 41 pontos e figura em 17º lugar, ainda dentro do Z-4. Apesar do respiro com o triunfo em casa, a probabilidade de rebaixamento aparece em 88,8% , uma redução em relação aos 94,2% registrados antes da rodada. Grêmio O Imortal perdeu por 3 a 1 para o Corinthians na Neo Química Arena, estagnou nos 41 pontos e caiu para a 18ª colocação, dentro da zona de rebaixamento. A derrota no confronto direto elevou a chance de queda para 66,4% , um cenário muito mais pesado do que o anterior à rodada, quando o clube ainda figurava fora do Z-4. Botafogo O Alvinegro perdeu por 2 a 1 para o Bahia, permaneceu com 43 pontos e ocupa o 16º lugar, apenas dois pontos acima da zona de degola. O tropeço ampliou a probabilidade de rebaixamento para 35,2% , um salto expressivo frente aos 8,4% apontados após a derrota para o Bahia no início do recorte da rodada. Corinthians O Timão superou o Grêmio por 3 a 1 em casa, atingiu 44 pontos e assumiu o 14º lugar, abrindo margem na luta contra o rebaixamento. A probabilidade de queda caiu para 0,027% , deixando a equipe em situação confortável para a última rodada. Mirassol O time paulista derrotou o Athletico-PR por 3 a 0, alcançou 44 pontos e subiu para a 15ª posição, deixando a zona de rebaixamento. O resultado derrubou a chance de queda de 41,9%, antes da rodada, para 9,5% . Tabela de rebaixamento do Brasileirão com Corinthians, Mirassol, Botafogo, Internacional, Grêmio, Remo e Chapecoense. Última rodada Na 38ª e última rodada do Brasileirão, marcada para quarta-feira (2 de dezembro), o Grêmio encara o Mirassol na Arena do Grêmio, o Botafogo visita o Santos na Vila Belmiro, o Internacional enfrenta o Cruzeiro no Mineirão e o Corinthians joga fora de casa contra o Remo, no Mangueirão. Mais LANCE! Seedorf afasta clima de festa no Corinthians e cobra foco até o fim da temporada Treinador valorizou a reação do elenco na vitória sobre o Grêmio, mas lembrou que o Timão ainda tem um compromisso antes de encerrar o Brasileirão Seedorf, técnico do Corinthians Brasileirão: o que cada clube precisa para escapar do rebaixamento na última rodada Quatro equipes disputam para não ficarem em uma das duas vagas restantes Grêmio e Internacional empataram em 1 a 1 pela 30ª rodada do Brasileirão (Foto: Roberto Vinicius/AGIF/Folhapress) Kaio César celebra boa fase no Corinthians e revela aprendizado com Yuri Alberto Atacante marcou o segundo gol da vitória sobre o Grêmio e destacou a importância do trabalho diário para viver o atual momento Kaio César Mirassol vence o Athletico-PR e complica o Botafogo na luta contra o rebaixamento Glorioso entrou em apuros após a derrota para o Bahia, e fechará o ano contra o Santos, na Vila Belmiro Eduardo fez um dos gols do Mirassol contra o Athletico-PR Internacional vence Bragantino e segue vivo na luta contra o rebaixamento Matheus Bahia, ainda no primeiro tempo, marcou o gol da vitória no Beira-Rio Matheus Bahia comemora gol pelo Internacional Veja os gols da vitória do Vasco sobre o Atlético-MG na Arena MRV Equipes se enfrentaram em Belo Horizonte Jogador com camisa branca e faixa preta diagonal levanta a mão durante a partida, torcida desfocada ao fundo. Memphis sente problema físico e deixa Corinthians x Grêmio no primeiro tempo Atacante holandês foi substituído por Rodrigo Garro aos 44 minutos e seguiu diretamente para o vestiário; jogador passará por exames para avaliar o problema Memphis Veja os gols da vitória do Mirassol sobre o Athletico-PR no Brasileirão Equipes se enfrentaram pela 37ª rodada do Brasileirão Dois jogadores disputam a bola em campo, um com uniforme amarelo e o outro com preto e vermelho, torcida ao fundo. Veja os gols do Corinthians sobre o Grêmio na luta contra o rebaixamento Equipes se enfrentam pela 37ª rodada do Campeonato Brasileiro Yuri Alberto, jogador de futebol, correndo durante partida, com camisa listrada preta e branca. Neymar ultrapassa a marca de 500 gols na carreira em vitória do Santos Craque do Santos fez dois no triunfo fora de casa sobre o Vitória Neymar Jr. celebra com braços abertos, camisa 10, em partida de futebol. Veja o gol da vitória do Internacional contra",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Veja como fica a briga contra o rebaixamento na última rodada do Brasileiro",
+          "url": "https://www.noticiasaominuto.com.br/esporte/2433077/veja-como-fica-a-briga-contra-o-rebaixamento-na-ultima-rodada-do-brasileiro",
+          "dominio": "noticiasaominuto.com.br",
+          "data": "Mon, 30 Nov 2026 08:00:00 GMT",
+          "trecho": "Há uma chance de os cinco terminarem o campeonato com 44 pontos. Caso isso ocorra, todos teriam 11 vitórias e o desempate seria no saldo de gols. O SALDO DE",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Saiba quais times ainda podem ser rebaixados no Brasileirão",
+          "url": "https://www.terra.com.br/esportes/futebol/brasileiro-serie-a/saiba-quais-times-ainda-podem-ser-rebaixados-no-brasileirao,bd076812b387f68f981da561ce75ff22zyzgdnpb.html",
+          "dominio": "terra.com.br",
+          "data": "Mon, 30 Nov 2026 01:46:52 GMT",
+          "trecho": "Com apenas uma rodada para o fim do Campeonato Brasileiro, cinco equipes ainda fazem contas para evitar o rebaixamento à Série B de 2027. Chapecoense e Remo já tiveram a queda confirmada matematicamente, mas as duas últimas vagas na zona de rebaixamento seguem em aberto. Cinco clubes estão ameaçados: Corinthians, Mirassol, Botafogo, Grêmio e Internacional. [...] Saiba quais times ainda podem ser rebaixados no Brasileirão Corinthians, Botafogo, Grêmio, Internacional e Mirassol chegam à última rodada com chances de queda [...] Apesar da situação no Brasileirão, o Tricolor também tem outro compromisso importante pela frente: a final da Copa do Brasil, diante do Palmeiras. A equipe já assegurou vaga na Libertadores, mas precisa permanecer na primeira divisão para disputar a competição continental em 2027. Na última rodada do Campeonato Brasileiro, o Grêmio recebe o Mirassol em Porto Alegre. ",
+          "completo": "Saiba quais times ainda podem ser rebaixados no Brasileirão Corinthians, Botafogo, Grêmio, Internacional e Mirassol chegam à última rodada com chances de queda Com apenas uma rodada para o fim do Campeonato Brasileiro, cinco equipes ainda fazem contas para evitar o rebaixamento à Série B de 2027. Chapecoense e Remo já tiveram a queda confirmada matematicamente, mas as duas últimas vagas na zona de rebaixamento seguem em aberto. Cinco clubes estão ameaçados: Corinthians, Mirassol, Botafogo, Grêmio e Internacional. - Você já nos segue nas redes sociais? O Terra Esportes está presente no Tiktok, no Youtube e no Instagram. Tudo para te manter informado de um jeito diferente e divertido. Siga nosso perfil, curta e compartilhe! Neste domingo, 29, três confrontos importantes movimentaram a parte de baixo da tabela. Os resultados deixaram a disputa pela permanência na elite ainda indefinida e aumentaram a pressão sobre os clubes que seguem ameaçados. Com isso, ao menos um dos quatro times considerados grandes terá de disputar a segunda divisão em 2027. O Corinthians venceu o Grêmio por 3 a 1, na Neo Química Arena, e chegou aos 44 pontos, alcançando para a 14ª colocação. O Internacional também conquistou um resultado importante ao derrotar o Red Bull Bragantino por 1 a 0, enquanto o Mirassol bateu o Athletico-PR por 3 a 0. Já o Botafogo perdeu para o Bahia por 2 a 1 e permaneceu com 43 pontos. Confira a situação de cada equipe que ainda luta para escapar do rebaixamento: Corinthians O Corinthians fez, neste domingo, o chamado jogo de seis pontos. Diante de um concorrente direto na luta contra a degola, o time alvinegro venceu o Grêmio por 3 a 1, na Neo Química Arena. O resultado levou a equipe comandada por Seedorf aos 44 pontos e à 14ª colocação. Na última rodada, o Timão enfrenta o já rebaixado Remo, no Mangueirão, em Belém. - Como o Corinthians evita o rebaixamento? O cenário é simples: uma vitória ou um empate garante a permanência na Série A, independentemente dos demais resultados. Em caso de derrota, o Corinthians precisará torcer para que Botafogo e Mirassol não vençam seus compromissos. Também terá de acompanhar os resultados de Grêmio e Internacional, que podem alcançar os mesmos 44 pontos. Nesse caso, o saldo de gols será determinante: atualmente, o Timão tem zero, contra -7 do Colorado e -9 do Tricolor Gaúcho. Grêmio Derrotado pelo Corinthians em Itaquera, o Grêmio deixou a Neo Química Arena em situação delicada. O time gaúcho sofreu três gols ainda nos primeiros 20 minutos de partida e permaneceu na zona de rebaixamento, com 41 pontos. Apesar da situação no Brasileirão, o Tricolor também tem outro compromisso importante pela frente: a final da Copa do Brasil, diante do Palmeiras. A equipe já assegurou vaga na Libertadores, mas precisa permanecer na primeira divisão para disputar a competição continental em 2027. Na última rodada do Campeonato Brasileiro, o Grêmio recebe o Mirassol em Porto Alegre. O confronto coloca frente a frente dois concorrentes diretos na luta contra o rebaixamento. - Como o Grêmio evita o rebaixamento? O Tricolor precisa vencer o Mirassol para chegar aos 44 pontos e torcer para que Botafogo e Internacional não vençam seus respectivos jogos. Mesmo com o triunfo, a equipe poderá depender dos critérios de desempate, especialmente do saldo de gols. Internacional O Internacional também conquistou uma vitória fundamental neste domingo. No Beira-Rio, o Colorado derrotou o Red Bull Bragantino por 1 a 0, chegou aos 41 pontos e deixou momentaneamente a zona de rebaixamento, empurrando o rival Grêmio para o Z-4. A equipe gaúcha, no entanto, ainda não está livre do risco de queda. Na última rodada, o Inter enfrenta o Cruzeiro, no Mineirão, e precisa de um novo resultado positivo para chegar aos 44 pontos. - Como o Internacional evita o rebaixamento? O Colorado precisa vencer o Cruzeiro e torcer por pelo menos uma combinação favorável: que o Botafogo não vença o Santos ou que o Grêmio derrote o Mirassol. Mesmo assim, a permanência dependerá dos demais resultados e dos critérios de desempate. Atualmente, o Inter tem saldo de gols de -7, sete gols abaixo do Corinthians, que soma 44 pontos. Mirassol O Mirassol é o único dos cinco clubes ameaçados que não integra o grupo dos chamados grandes do futebol brasileiro. Depois de uma campanha de destaque na temporada passada, a equipe do interior paulista enfrenta uma reta final de campeonato com o objetivo de assegurar mais uma participação na elite nacional. Neste domingo, o time comandado por Rafael Guanaes conquistou uma vitória importante ao bater o Athletico-PR por 3 a 0, em casa. O resultado deixou o clube em situação mais confortável na classificação. Na última rodada, o Mirassol visita justamente o Grêmio, na Arena, em Porto Alegre, em um confronto direto que pode definir o futuro das duas equipes. - Como o Mirassol evita o rebaixamento? Uma vitória ou um empate diante do Grêmio garantem a permanência na Série A. Em caso de derrota, o time paul",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Como fica a briga contra o rebaixamento na última rodada do Brasileirão 2026?",
+          "url": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/11/29/como-fica-a-briga-contra-o-rebaixamento-na-ultima-rodada-do-brasileirao-2026.htm",
+          "dominio": "uol.com.br",
+          "data": "Mon, 30 Nov 2026 00:08:00 GMT",
+          "trecho": "Como fica a briga contra o rebaixamento na última rodada do Brasileirão 2026? Com apenas uma rodada para fim do Brasileirão, diversos times começam a fazer as contas a fim de evitar a melancólica queda para a Série B. Chapecoense e Remo já estão matematicamente rebaixados, mas as duas últimas vagas ainda estão abertas com quatro times grandes querendo evitar o descenso. [...] BOTAFOGO Dos times ameaçados, o Botafogo foi quem menos tinha chances do descenso. Porém, a derrota em casa por 2 a 1 para o Bahia na penúltima rodada do Brasileirão acendeu o sinal de alerta no clube da Estrela Solitária. [...] Corinthians - se vencer ou empatar com o Remo, garante a permanência independentemente dos demais resultados. Se perder, precisará acompanhar principalmente Botafogo, Grêmio e Internacional. Grêmio - precisa vencer o Mirassol para chegar a 44 pontos e 11 vitórias. Mesmo assim, poderá depende",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "EUA dizem ter destruído drone do Irã que tentava instalar minas no Estreito de Ormuz",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVkN3WWk0cmZGRHNiS29KQlk5dERWTVI2S2tHNVJvOGR5UEliek5qcGF5ajhkdlE0VHZ5SkNWaENzM1paUEhnd3JGXzFNdFJrZkFQMVVaY0diWE9OMTV3amZhUW5xTGd3dGJiWlVlelF0WDlxUFFOUjExcUNOMDBDY0hLRDk5RHp0aDN1dGVLR2VIN0VZazFvNm80cGtKRFRHQnVGQzJDYW9MVlBpRFU0by1PTVlsekFHd08yeGJ3WjIyTHfSAdIBQVVfeXFMUGVJb2laM3RjLVdNRmZaLWpBWHNVUC1ibmI1Tk5Bek1lc190RTdWbF9fNkNrNHJJSEdyemd0MzNrSmJ0UG41c3JQaTgzNGRDRzFNWXpJYUNveG9TckdzaWYwRGk0eDM3VEN1QWFZLV9JRThRZjBrcnNVeUxlXy16N095eUwxME14Sm41bk1BQThZSERqd3B0ZURqRjZDWUhBYVNsVzRnT3E2WUN1ZDFLaUNTOWpMdHFCQXhOMGNGZzVQeXEzMzJITnpZcEZ5ZTJ0Z1hn?oc=5",
+      "assunto": "EUA destroem drone do Irã no Estreito de Ormuz",
+      "editoria": "mundo",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Forças dos Estados Unidos destruíram um drone marítimo iraniano que tentava instalar minas no Estreito de Ormuz no domingo (29), segundo o Comando Central dos Estados Unidos (Centcom).",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9
+            ],
+            "independentes": 7,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "iol.pt",
+              "agregador.com.br",
+              "portalcurucambaonline.com.br",
+              "Poder360",
+              "Estadão",
+              "UOL",
+              "tvsimbrasil.com.br"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "Militares americanos observaram a Guarda Revolucionária Islâmica do Irã lançar a embarcação não tripulada e uma aeronave militar dos EUA disparou uma munição de precisão antes que qualquer mina fosse instalada.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "agregador.com.br",
+              "portalcurucambaonline.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Forças dos Estados Unidos destruíram um drone marítimo iraniano que tentava instalar minas no Estreito de Ormuz no domingo (29), segundo o Comando Central dos EUA (Centcom).",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "29/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "EUA dizem ter destruído drone do Irã que tentava instalar minas no Estreito de Ormuz | G1",
+          "url": "https://g1.globo.com/mundo/noticia/2026/11/30/eua-destroem-drone-do-ira-que-tentava-instalar-minas-no-estreito-de-ormuz.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Mon, 30 Nov 2026 06:01:08 GMT",
+          "trecho": "De acordo com o comunicado, militares americanos observaram a Guarda Revolucionária Islâmica do Irã lançar a embarcação não tripulada. Uma aeronave militar dos EUA, então, disparou uma munição de precisão e destruiu o drone antes que qualquer mina fosse instalada, segundo o Centcom. [...] Segundo o comando militar, mais de 4 mil embarcações comerciais atravessaram o estreito sob proteção dos EUA nos últimos meses, incluindo navios-tanque que transportaram dois bilhões de barris de petróleo bruto de países parceiros no Golfo para mercados internacionais. GIF EUA destroem drone do Irã que tentava instalar minas no Estreito de Ormuz — Foto: Reprodução [...] EUA destroem drone do Irã que tentava instalar minas no Estreito de Ormuz EUA destroem drone do Irã que tentava instalar minas no Estreito de Ormuz Adicione o g1 como Fonte Preferida no Google Adicionar Forças dos Estados Unidos destruír",
+          "completo": "EUA destroem drone do Irã que tentava instalar minas no Estreito de Ormuz EUA destroem drone do Irã que tentava instalar minas no Estreito de Ormuz Adicione o g1 como Fonte Preferida no Google Adicionar Forças dos Estados Unidos destruíram um drone marítimo iraniano que tentava instalar minas no Estreito de Ormuz no domingo (29), segundo o Comando Central dos Estados Unidos (Centcom). De acordo com o comunicado, militares americanos observaram a Guarda Revolucionária Islâmica do Irã lançar a embarcação não tripulada. Uma aeronave militar dos EUA, então, disparou uma munição de precisão e destruiu o drone antes que qualquer mina fosse instalada, segundo o Centcom. Em agosto, os EUA também haviam atacado dois lançadores iranianos na Ilha de Larak que, segundo o comando americano, estavam carregados com foguetes que transportavam minas marítimas. Uma semana antes, o Centcom havia concluído a retirada de minas atribuídas à Guarda Revolucionária das rotas internacionais de navegação no Estreito de Ormuz. Segundo o comando militar, mais de 4 mil embarcações comerciais atravessaram o estreito sob proteção dos EUA nos últimos meses, incluindo navios-tanque que transportaram dois bilhões de barris de petróleo bruto de países parceiros no Golfo para mercados internacionais. GIF EUA destroem drone do Irã que tentava instalar minas no Estreito de Ormuz — Foto: Reprodução",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "GUERRA NO MÉDIO ORIENTE • AO MINUTO | Exército norte-americano anuncia abate de drone naval no estreito de Ormuz - CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/aominuto/652125bed34e65afa2f62245",
+          "dominio": "cnnportugal.iol.pt",
+          "data": "Mon, 30 Nov 2026 02:00:00 GMT",
+          "trecho": "O exército norte-americano anunciou no domingo ter destruído um drone naval do Corpo da Guarda da Revolução Islâmica (IRGC, na sigla em inglês) iraniano, que tentava instalar minas no estreito de Ormuz. O drone foi abatido \"antes de terem sido colocadas minas marítimas\", informou o Comando dos Estados Unidos para o Médio Oriente (Centcom) através de um comunicado. [...] O incidente demonstra que as tensões continuam elevadas no estreito de Ormuz, por onde passava cerca de um quinto do petróleo mundial antes da guerra. Na quarta-feira, a Guarda Revolucionária iraniana anunciou que dois petroleiros incendiaram-se após colidirem com minas navais ao tentarem atravessar uma rota não autorizada. Na terça-feira, as forças armadas iranianas ordenaram à Marinha o reforço do bloqueio do estreito até que Washington satisfaça as exigências de Teerão. [...] Horas antes, o comando norte-americano reve",
+          "completo": "GUERRA NO MÉDIO ORIENTE • AO MINUTO Exército norte-americano anuncia abate de drone naval no estreito de Ormuz O QUE ESTÁ A ACONTECER: - Depois de terem estado reunidos em Telavive, Eisenkot rejeita proposta de partilha do poder com Netanyahu - Exército israelita afirma ter morto dois trabalhadores dos Médicos Sem Fronteiras. Gaza pede investigação - Ataques dos Huthis fazem pelo menos três mortos, incluindo uma criança - Paquistão e Turquia condenam ataques à Arábia Saudita e prometem reforçar cooperação na defesa - Forças Armadas dos EUA dizem ter imobilizado navio comercial que tentava furar bloqueio ao Irão - Pelo menos 11 civis mortos num ataque dos houthis ao sudoeste do Iémen SpaceX nega uso do Starlink pelo Irão em ataques contra forças dos EUA, mas Trump não descarta hipótese A empresa norte-americana SpaceX classificou como falsas as notícias de que as forças militares iranianas utilizaram o sistema de comunicações por satélite Starlink para lançar ataques contra tropas dos Estados Unidos no Médio Oriente. A reação surge após uma investigação publicada pelo The Washington Post, que citava um relatório confidencial do Comando Central dos EUA (CENTCOM) sobre o alegado recurso à rede nas fases iniciais da guerra, entre fevereiro e março de 2026. Na rede social X, a SpaceX garantiu não ter qualquer prova de que o Irão tenha acedido ao sistema, exigindo a retratação do artigo e um pedido de desculpas público ao jornal. O porta-voz do Pentágono, Sean Parnell, também afirmou que o Departamento de Defesa desconhece a existência do referido relatório do CENTCOM. No entanto, o presidente dos Estados Unidos, Donald Trump, contrariou o tom da empresa tecnológica. Em declarações aos jornalistas, o chefe de Estado admitiu que não pode descartar a possibilidade de Teerão ter conseguido aceder ao Starlink no início do conflito. Exército norte-americano anuncia abate de drone naval no estreito de Ormuz O exército norte-americano anunciou no domingo ter destruído um drone naval do Corpo da Guarda da Revolução Islâmica (IRGC, na sigla em inglês) iraniano, que tentava instalar minas no estreito de Ormuz. O drone foi abatido \"antes de terem sido colocadas minas marítimas\", informou o Comando dos Estados Unidos para o Médio Oriente (Centcom) através de um comunicado. O Irão reivindica o controlo do estreito, por onde transitava um quinto dos hidrocarbonetos consumidos em todo o mundo antes da guerra desencadeada no final de fevereiro por ataques israelo-americanos contra o Irão. Teerão ataca regularmente os navios que tentam atravessar a passagem estratégica sem a sua autorização. Em resposta, os Estados Unidos impuseram um bloqueio aos portos iranianos e têm escoltado petroleiros que navegam no estreito junto à margem oposta ao Irão, ao longo da costa de Omã. Justiça pede pena de morte para alegado assassino palestiniano de colono As autoridades israelitas anunciaram hoje que vão solicitar a pena de morte para um palestiniano acusado de matar um colono franco-israelita. Será a primeira vez que tal acontece desde a entrada em vigor de uma lei controversa que permite tal medida. Em comunicado, o exército informou a família de Netanel Choukroun, morto a tiro em meados de setembro, no centro da Cisjordânia ocupada, que a Promotoria Militar apresentará, na segunda-feira, uma denúncia com base nessa nova lei, \"que prevê a pena de morte obrigatória, a menos que o tribunal militar imponha uma pena de prisão perpétua por motivos específicos\". Segundo o comunicado, \"trata-se da primeira denúncia apresentada\" em Israel desde a entrada em vigor desta nova legislação, em maio passado, por iniciativa do ministro da Segurança Interna em fim de mandato, Itamar Ben Gvir, uma figura da extrema-direita. Israel: \"Uma solução de governo rotativo seria muito difícil\" Alberto Cunha, comentador de internacional, analisa as possibilidade de formação de governo em Israel. \"O prazo está a acabar\": Eisenkot tem até 6 de dezembro para formar governo Isabel Tavares, especialista em direito internacional, comenta a situação política de Israel. Eisenkot rejeita proposta de partilha do poder com Netanyahu Leia mais aqui Eisenkot “não está a recuar e pode mesmo anunciar um governo de oposição” em Israel Na sequência da reunião deste domingo entre Benjamin Netanyahu e Gadi Eisenkot para que sejam encontradas soluções para formar um governo, o correspondente da CNN Portugal em Israel explica que Eisenkot \"não está a recuar\" ao encontrar-se com o atual primeiro-ministro israelita, vincando que \"pode mesmo anunciar um governo de oposição\". Eisenkot e Netanyahu tentam ultrapassar “profundas divergências” para formar governo em Israel O primeiro-ministro cessante, Benjamin Netanyahu, e o rival centrista, Gadi Eisenkot, encarregado de formar o próximo governo israelita, tentaram hoje ultrapassar “profundas divergências” durante as negociações sobre um possível governo de unidade nacional, segundo os seus partidos. Netanyahu e Eisenkot estiveram reunidos: \"É ",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "EUA dizem ter destruído drone do Irã que tentava instalar minas no Estreito de Ormuz",
+          "url": "https://agregador.com.br/noticias/ver.php?slug=eua-dizem-ter-destruido-drone-do-ira-que-tentava-instalar-minas-no-estreito-de-ormuz",
+          "dominio": "agregador.com.br",
+          "data": "Mon, 30 Nov 2026 09:00:00 GMT",
+          "trecho": "Segundo o Comando Central dos EUA, embarcação não tripulada tentava instalar minas marítimas quando foi atingida por uma aeronave americana.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "EUA destroem drone iraniano que tentava instalar minas no Estreito de Ormuz - Portal Curuçambá Online",
+          "url": "https://www.portalcurucambaonline.com.br/noticia/eua-destroem-drone-iraniano-que-tentava-instalar-minas-no-estreito-de-ormuz",
+          "dominio": "portalcurucambaonline.com.br",
+          "data": "Mon, 30 Nov 2026 05:00:00 GMT",
+          "trecho": "Segundo forças americanas, uma aeronave militar atingiu a embarcação antes que qualquer explosivo fosse colocado na região.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Previsão do tempo hoje para Ribeirão das Neves (MG): céu nublado com possibilidade de garoa o dia todo; à noite ocorrem pancadas de chuva - Rádio Viçosa FM",
+          "url": "https://radiovicosafm.com.br/site/noticias/previso-do-tempo-hoje-para-ribeiro-das-neves-mg-cu-nublado-com-possibilidade-de-garoa-o-dia-todo-noite-ocorrem-pancadas-de-chuva",
+          "dominio": "radiovicosafm.com.br",
+          "data": "Mon, 30 Nov 2026 03:00:00 GMT",
+          "trecho": "EUA dizem ter destruído drone do Irã que tentava instalar minas no Estreito de Ormuz 30/11/2026 03:01 Suprema Corte dos EUA vai decidir se proibição de fuzis",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "EUA destroem drone do Irã que tentava instalar minas em Ormuz",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOXdkMGplWmxzQnVnMWQ0Yks1SUpjQzA3RVAxbEk5Z21wQ1pZNWhIYkNuOFlob0NCY3hqOEhqeHFrQXRoWHB1Rm5DY0oxZHFSYkdRbVd2SXBxZFRfS2ZHTjdTWklGZ2dCU0R0NjZIdWQxZUpVTkhtVHlLQWRvLTFfVFdqVFlpckY1QS1YQlg3MGhCY3ZObDJaSmZTVVJ5eTV5d0FFNHI0bkk3OVhDMHZv?oc=5",
+          "dominio": "poder360.com.br",
+          "data": "2026-11-30",
+          "trecho": "EUA destroem drone do Irã que tentava instalar minas em Ormuz",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "EUA bombardeiam embarcação iraniana que instalava minas no Estreito de Ormuz",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTFV6RENxbEFlLUhMaEtyaW1kMk9CQk11dmVEd2ZKNWdBQjdLSllNbjdnSTRYUE1Jd1UzQjBVVjlVR1RuUnVRcDRDUllGNXBLZ1gzQU5mMnk0cTAtTklFOTlFXzZWbURYZmhHdndReVN0MzhZaXk0Y1NOUDd5N3p2Smk5RWlnbm1qYTZicFVGTlFhSTUwYlJLcVE3UDlybjdkZ1VWbmxUTUtxSTRQc0gwSUMzWDVfSDhlOWJPc05wNNIBxAFBVV95cUxQSW9QaERTd3gyT1ZaQU1jZ1BFcFZ2M0NNNVBYQzROa2NNaVlMX1RWSDJ2TzVHZ2tkcmF3RFY0RTVRY29RRG5rTGtQbV9zUWJ6SThxUWxjejlHZWhCZTljbldCNGVBOTM2NEJRdGllTk9xWXd3UnBubm9HTlMtYm15aTNXZHBrOVRrZEJUcHdtcVBlWW5DZ2dZYWxVWkpKdUZ6eEJrbXp5aEFBRmRVRDE4TktKcWtfeU1vQlAxa1BGQjEwbUtr?oc=5",
+          "dominio": "estadao.com.br",
+          "data": "2026-11-30",
+          "trecho": "EUA bombardeiam embarcação iraniana que instalava minas no Estreito de Ormuz",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Exército americano anuncia ataque contra navio iraniano que instalava minas no Estreito de Ormuz",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTDNqV0prcFZnWHN1OHZ5SThYY1JHc04zLVRIdHRCUkYwbkNaZGQtZDdTR3pEUmNNcDF4Q0dkZVQzeUN3TUt2NXFSUjUtSmpXWUM3Y194QzE0Yk5fLWs5V1BLY0VlUGV5TWMyTUYzYWVzbnVpRDFvUVJCYjdOWC1TQmJNSHVocXV6dm8yWi10RXNIbVkxSXAyYU5udGZOanFJQ09JdUlUVXprMVhqb0JhZG55c0o2eWEzbnlTdTJsMnJFN1VVUWl0dTRwMXZzQmlvVXloWUc2dFRNTFFXTGZJVtIB5gFBVV95cUxNNXc4LUVaVEZPVU5PcVB0a21EZTVmM1hkYXRzTnBELVR0SE5ONDNQUHBzRndwblhXcmRsVFppbkFPNGFHM3Mwcm53c05uOHUwUHhnZlRRenpNUUNjdjJjX0NZTWphU0RQU0RlVGpkN2UzSHhaUVc4c3l2QXk4V2szdlMtMUZQWXBIaS1FZVdWbm8teGpHYk14eFI0ZlhxVlhzTVNCZG5raFliRERNM1hIcEpGakk3YjRTTUJJSkRJMXlqNW9KTjFWcTlEZEdITnhGUGdMMmNNY3QzOHhOajV4eTFISlJzZw?oc=5",
+          "dominio": "bol.uol.com.br",
+          "data": "2026-11-30",
+          "trecho": "Exército americano anuncia ataque contra navio iraniano que instalava minas no Estreito de Ormuz",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "EUA destroem drone iraniano que tentava minar o Estreito de Ormuz",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVGtvV25yV21saldtSkpHTWwzMGNvY2E1a1dXWnVoUzZ4U2Y1Tk4wLTZub1ljS0lialgxNVd5WTZxOVhReGhPTmRWTFJpYlZNM0lON3pmRG9KeHlYUXVIajZhUEVEb3VUTjQ0RmhLMlM2NWtiSEx6UzMwT001cm9JLXZUMjFSVEdtdHpHZGpYS1cwMzRvY0lDNzNSMA?oc=5",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "2026-11-30",
+          "trecho": "EUA destroem drone iraniano que tentava minar o Estreito de Ormuz",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    },
+    {
+      "manchete": "Endometriose: dor que impede a rotina não é normal e deve ser tratada cedo",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQi1zSFQxalJoXzVmcmNpdnBBNExTSVJJMUxKUm9jTXZOajhrSm9FZ3p3V3N0Q1drZnFsMmxhckNUamRPaHlwUUV3OTUwVE45QUVoVnROUU9aVk5jUDk3X3VWeHpMd0hWMWJyUENIRHdDSVBMMjFUTDl2b0VlRHg5Ti1rS1YyRVZ4dFpETU4tbGJFWjFiUVRNakFrWdIBqgFBVV95cUxNcWxyX0dnYXZ1V3Jvel9pTkN6TFRQejVuZWlheGwtQTIySDJuUUljbFZCc0k2Wnp6eXM0b1UxYTdJb2doRjZlclhqWTJsaENaOVZRNzVjWnhXUlY5OHpsNG1CY2RnNWl6V1IwUlczVDV6SnUyWGdLSnp6Ni0tT2FoR1dhamdscEd1S1BDTTBGeU82LUYyaklzZ3dUb1FxRDhwaG9LNUdscXNZQQ?oc=5",
+      "assunto": "Especialistas alertam que dor incapacitante de endometriose não é normal",
+      "editoria": "saúde e ciência",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Especialistas e ginecologistas alertam que a dor menstrual incapacitante, que obriga a faltar ao trabalho ou à escola, não é normal e pode ser sinal de endometriose.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "olhardigital.com.br",
+              "metropolitanosp.com.br",
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A endometriose atinge cerca de 10% das mulheres em idade reprodutiva no mundo, segundo a Febrasgo e a OMS.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "olhardigital.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O diagnóstico da endometriose leva em média de 4 a 12 anos, conforme dados da OMS.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "olhardigital.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Especialistas alertam que cólica menstrual incapacitante que impede a rotina não é normal, merece investigação precoce e pode ser sinal de endometriose.",
+        "ressalvas": "Nenhuma ressalva relevante.",
+        "lados": "",
+        "data_do_fato": "",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias fornecidas e trata de um alerta médico atual e respaldado por entidades como Febrasgo e OMS.",
+        "ajustes": [
+          "rebaixei \"A endometriose atinge cerca de 10% das mulheres em…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"O diagnóstico da endometriose leva em média de 4 a…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Ginecologistas alertam: cólica que obriga a faltar ao trabalho ou à escola não é normal e pode ser sinal de endometriose - Olhar Digital",
+          "url": "https://olhardigital.com.br/curiosidades/2026/11/23/ginecologistas-alertam-colica-que-obriga-a-faltar-ao-trabalho-ou-a-escola-nao-e-normal-e-pode-ser-sinal-de-endometriose",
+          "dominio": "olhardigital.com.br",
+          "data": "Mon, 23 Nov 2026 19:57:00 GMT",
+          "trecho": "Quando ela impede a rotina. Cerca de 50% das mulheres em idade reprodutiva sentem cólica, e cerca de 10% delas têm dores intensas, muitas vezes incapacitantes, segundo a Federação Brasileira das Associações de Ginecologia e Obstetrícia (Febrasgo). A entidade reforça que sentir dor não é “normal” e que a queixa que compromete o dia a dia precisa ser investigada. [...] Faltar ao trabalho ou à escola todo mês por causa da cólica não faz parte do ciclo normal. A ginecologia brasileira é clara: dor menstrual incapacitante merece investigação e pode ser o primeiro sinal de endometriose. A doença atinge cerca de 10% das mulheres em idade reprodutiva no mundo, e ainda assim muitas passam anos ouvindo que sofrer faz parte da vida de quem menstrua. Quando a cólica menstrual deixa de ser considerada normal? [...] - Cólica extremamente intensa, que não melhora como antes. - Dor abdominal ou pélvica ",
+          "completo": "Sua cólica faz você faltar ao trabalho ou à escola? Dor que trava a rotina todo mês não deve ser tratada como parte do ciclo. Entenda quando ela pode ser sinal de endometriose ⬇️ Faltar ao trabalho ou à escola todo mês por causa da cólica não faz parte do ciclo normal. A ginecologia brasileira é clara: dor menstrual incapacitante merece investigação e pode ser o primeiro sinal de endometriose . A doença atinge cerca de 10% das mulheres em idade reprodutiva no mundo, e ainda assim muitas passam anos ouvindo que sofrer faz parte da vida de quem menstrua. Quando a cólica menstrual deixa de ser considerada normal? Quando ela impede a rotina. Cerca de 50% das mulheres em idade reprodutiva sentem cólica, e cerca de 10% delas têm dores intensas, muitas vezes incapacitantes, segundo a Federação Brasileira das Associações de Ginecologia e Obstetrícia (Febrasgo) . A entidade reforça que sentir dor não é “normal” e que a queixa que compromete o dia a dia precisa ser investigada. A cólica leve, que passa com repouso ou um analgésico comum, costuma ser esperada. Já aquela que obriga a cancelar compromissos, volta forte a cada ciclo e piora com o tempo foge desse padrão. Nesse caso, a endometriose entra na lista de suspeitas. O problema é que o alerta chega tarde. Segundo o ginecologista Ricardo de Almeida Quintairos , presidente da Comissão Nacional Especializada em Endometriose da Febrasgo, muitas mulheres escutam desde cedo que sentir cólica é normal e que a dor vai passar com o tempo ou depois de uma gravidez. Com essa ideia na cabeça, deixam de valorizar os sintomas e demoram a procurar ajuda. Mulher com expressão de dor, segurando o abdômen por causa de uma cólica menstrual intensa Quais sintomas, além da cólica, acendem o alerta? Dor fora da menstruação, dor na relação sexual e mudanças no intestino ou na bexiga estão entre os principais. A doença surge quando células parecidas com as do endométrio, o tecido que reveste o interior do útero, passam a crescer fora dele. Os sinais variam de uma mulher para outra e quase nunca aparecem sozinhos. Segundo a Febrasgo, vale observar esta combinação, sobretudo quando ela se repete todo mês: - Cólica extremamente intensa, que não melhora como antes. - Dor abdominal ou pélvica também fora da menstruação. - Dor durante a relação sexual. - Alterações intestinais e urinárias no período menstrual. - Sangramento intenso e irregular. - Dificuldade para engravidar. Os especialistas resumem esse conjunto em seis queixas, conhecidas como os 6 Ds. Elas funcionam como um roteiro do que contar na consulta: Os 6 Ds da endometriose Dismenorreia (cólica menstrual intensa) e dispareunia (dor durante a relação sexual). Disquesia (dor para evacuar) e disúria (dor ou dificuldade para urinar), muitas vezes mais fortes no período menstrual. Dor pélvica que persiste fora da menstruação e queixa de infertilidade completam o conjunto. Por que o diagnóstico da endometriose demora tanto? Porque os sintomas são variados e costumam ser confundidos com uma cólica comum. De acordo com a OMS , o diagnóstico leva em média de 4 a 12 anos. A mesma fonte estima que cerca de 190 milhões de mulheres no mundo, algo em torno de 10% das que estão em idade reprodutiva, convivem com a doença. Normalizar a dor é parte do atraso. Enquanto a cólica for vista como destino, a investigação não começa e o tratamento fica para depois. A OMS lembra ainda que a endometriose não tem cura, mas que o cuidado adequado controla os sintomas e limita o impacto ao longo da vida. A demora também pesa na fertilidade, já que o quadro pode dificultar a gravidez. Segundo a Febrasgo, quanto mais cedo a doença é reconhecida e tratada, maiores as chances de preservar a qualidade de vida e a capacidade de engravidar. Médica conversando com paciente em consulta sobre sintomas de endometriose Como a endometriose é investigada e tratada? A investigação começa no consultório, com a avaliação clínica feita por um ginecologista. A ginecologia combina o relato da dor, o histórico da paciente, o exame físico e os exames de imagem para chegar ao diagnóstico. O caminho costuma seguir uma sequência definida. Cada etapa ajuda a fechar o quadro com mais segurança: 1. Consulta com o ginecologista, com relato detalhado da dor e exame físico. 2. Exames de imagem, como ultrassom transvaginal com preparo intestinal e ressonância magnética da pelve. 3. Tratamento clínico, em geral com hormônios que reduzem ou interrompem a menstruação. 4. Cirurgia por videolaparoscopia, reservada a casos graves ou sem resposta ao tratamento clínico. A OMS destaca que a cirurgia não é obrigatória para começar o tratamento, pois o diagnóstico clínico, com sintomas e imagem, já pode orientar a terapia. Na prática, isso permite cuidar da dor sem esperar por um procedimento invasivo. O que fazer se a cólica atrapalha a sua rotina? Procure um ginecologista e conte com detalhes como a dor afeta os seus dias. Cólica que tira você do trabalho ou da escola merece investigação, e não resi",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Dor que incapacita não é normal: entenda a endometriose e por que o diagnóstico precoce muda vidas",
+          "url": "https://www.metropolitanosp.com.br/noticia/dor-que-incapacita-nao-e-normal-entenda-a-endometriose-e-por-que-o-diagnostico-precoce-muda-vidas",
+          "dominio": "metropolitanosp.com.br",
+          "data": "Sun, 29 Nov 2026 23:00:00 GMT",
+          "trecho": "Fique atenta aos principais sinais de alerta: Cólica menstrual incapacitante (dismenorreia): Dores que pioram progressivamente ao longo dos anos, não",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Endometriose: dor que impede a rotina não é normal e deve ser tratada cedo",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQi1zSFQxalJoXzVmcmNpdnBBNExTSVJJMUxKUm9jTXZOajhrSm9FZ3p3V3N0Q1drZnFsMmxhckNUamRPaHlwUUV3OTUwVE45QUVoVnROUU9aVk5jUDk3X3VWeHpMd0hWMWJyUENIRHdDSVBMMjFUTDl2b0VlRHg5Ti1rS1YyRVZ4dFpETU4tbGJFWjFiUVRNakFrWdIBqgFBVV95cUxNcWxyX0dnYXZ1V3Jvel9pTkN6TFRQejVuZWlheGwtQTIySDJuUUljbFZCc0k2Wnp6eXM0b1UxYTdJb2doRjZlclhqWTJsaENaOVZRNzVjWnhXUlY5OHpsNG1CY2RnNWl6V1IwUlczVDV6SnUyWGdLSnp6Ni0tT2FoR1dhamdscEd1S1BDTTBGeU82LUYyaklzZ3dUb1FxRDhwaG9LNUdscXNZQQ?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-11-30",
+          "trecho": "Endometriose: dor que impede a rotina não é normal e deve ser tratada cedo",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Eunício Oliveira morre aos setenta e quatro anos.",
+    "gancho_tela": "Morre Eunício Oliveira",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Morreu neste domingo em Brasília o deputado federal e ex-presidente do Senado Eunício Oliveira aos setenta e quatro anos. Segundo a assessoria, ele fazia tratamento contra leucemia e mielodisplasia. O corpo será velado no Salão Negro do Congresso e o Senado decretou três dias de luto oficial.",
+        "tela": "Morre Eunício Oliveira aos 74 anos",
+        "editoria": "Brasil",
+        "destaque": "74 anos",
+        "imagens": [
+          "brazilian national congress building brasilia",
+          "empty senate hall brasilia"
+        ],
+        "imagem_ia": "The Brazilian National Congress building in Brasília under a grey evening sky, architectural details visible, neutral atmosphere",
+        "imagem_prompt": "brazilian national congress building brasilia"
+      },
+      {
+        "noticia": 3,
+        "fala": "E no mundo dos games, Grand Theft Auto seis vendeu cerca de cinquenta e três milhões de cópias em sua primeira semana. O dado é da consultoria Alinea Analytics.",
+        "tela": "GTA 6 vende 53 milhões de cópias",
+        "editoria": "cultura",
+        "destaque": "53 milhões",
+        "imagens": [
+          "video game controller on table",
+          "modern gaming setup glowing screens"
+        ],
+        "imagem_ia": "A modern gaming controller resting on a dark desk with soft ambient lighting, cinematic style",
+        "imagem_prompt": "video game controller on table"
+      },
+      {
+        "noticia": 2,
+        "fala": "No esporte, cinco equipes chegam à última rodada do Campeonato Brasileiro brigando contra o rebaixamento. Corinthians, Mirassol, Botafogo, Grêmio e Internacional tentam evitar as últimas duas vagas. Chapecoense e Remo já estão rebaixados.",
+        "tela": "Cinco times brigam contra o rebaixamento",
+        "editoria": "esportes",
+        "destaque": "5 times",
+        "imagens": [
+          "empty soccer stadium green grass",
+          "soccer stadium floodlights at night"
+        ],
+        "imagem_ia": "A wide view of a professional soccer stadium pitch with green grass under bright stadium floodlights at night",
+        "imagem_prompt": "empty soccer stadium green grass"
+      }
+    ],
+    "titulo": "Morre o deputado Eunício Oliveira aos 74 anos | Giro 60",
+    "descricao": "O deputado federal e ex-presidente do Senado Eunício Oliveira morreu aos 74 anos em Brasília. Veja também as notícias do dia.",
+    "pergunta": "Você acompanha a reta final do Brasileirão? 👇",
+    "hashtags": [
+      "noticias",
+      "politica",
+      "brasil"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 55,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-11-30T10:35:09.305Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-11-30T10:38:54.183Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-11-30T10:39:05.565Z",
+      "acao": "revisor: aprovar depois de 1 correção(ões)"
+    },
+    {
+      "ts": "2026-11-30T10:39:07.445Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-11-30T10:39:07.445Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "tentativas": 1,
+    "passos": [
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-11-30T10:39:05.565Z"
+  },
+  "versao": 2,
+  "telegram_msg": 120,
+  "mensagens": [
+    119,
+    120
+  ],
+  "aprovada_em": "2026-11-30T10:39:07.445Z",
+  "producao_pedida": "2026-11-30T10:39:07.445Z"
+}
