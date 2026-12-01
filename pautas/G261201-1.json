@@ -1,7 +1,7 @@
 {
   "id": "G261201-1",
   "criada_em": "2026-12-01T11:02:42.074Z",
-  "status": "aprovada",
+  "status": "com_video",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -608,6 +608,10 @@
     {
       "ts": "2026-12-01T11:10:11.406Z",
       "acao": "revisor: refazer vídeo (no vídeo: Aos 11 segundos, a imagem de um voleibol não combina com a notícia sobre a loteria Mega-Sena.)"
+    },
+    {
+      "ts": "2026-12-01T11:14:19.320Z",
+      "acao": "vídeo produzido"
     }
   ],
   "revisor": {
@@ -626,7 +630,8 @@
   "telegram_msg": 125,
   "mensagens": [
     124,
-    125
+    125,
+    129
   ],
   "aprovada_em": "2026-12-01T11:05:43.278Z",
   "producao_pedida": "2026-12-01T11:10:11.406Z",
@@ -641,5 +646,35 @@
         "termos": "lottery ticket lottery machine"
       }
     ]
+  },
+  "video": {
+    "produzido_em": "2026-12-01T11:14:19.320Z",
+    "duracao": 50.083333,
+    "tamanho_mb": 8.1,
+    "file_id": "BAACAgEAAxkDAAOBaw6sCvkh3BG8pDDOebwTQrlfE50AAjsMAALvo3FEypzK1D5_87U9BA",
+    "telegram_msg": 129,
+    "prompts": [
+      "lottery ticket lottery machine",
+      "lottery ticket lottery machine",
+      "lottery ticket lottery machine",
+      "petropolis mountains rain",
+      "brazilian city in the rain",
+      "brazilian social security building",
+      "calculator and retirement papers",
+      "brazilian social security building"
+    ],
+    "minutos_producao": 2.8,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1
   }
 }
