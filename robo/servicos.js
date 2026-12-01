@@ -3,14 +3,26 @@ const c = require('./comum');
 const r = require('./regras');
 
 // Contador de uso (aparece no resumo do Telegram, para acompanhar a cota grátis)
-const USO = { gemini: 0, tavily: 0 };
+const USO = { gemini: 0, tavily: 0, groq: 0 };
 
 // ------------------------------------------------------------------ Gemini
 // Pede uma resposta em JSON seguindo o "schema" (formato) informado.
 // Se o Google estiver sobrecarregado (503) ou no limite (429), tenta 3 vezes e depois passa para o modelo reserva do config.yml.
 // Obs.: a partir do Gemini 3.5 Flash-Lite o Google descontinuou o ajuste de "temperatura"; por isso ele não é mais enviado.
 // anexos (opcional): arquivos já enviados com enviarArquivo (ex.: o vídeo para o revisor assistir)
+// Se o Gemini falhar de vez (os 2 modelos), a mesma pergunta vai para o Groq (reserva grátis, 01/12/2026).
+// Vídeo o Groq não assiste: com anexos não há reserva aqui (o revisor tem a reserva própria, por quadros).
 async function gemini(cfg, sistema, pedido, schema, _temperatura, rotulo, anexos = []) {
+  try { return await geminiSo(cfg, sistema, pedido, schema, rotulo, anexos); }
+  catch (e) {
+    if (anexos.length || !groqPronto(cfg)) throw e;
+    c.log(rotulo + ': Gemini falhou (' + e.message.slice(0, 160) + '); tentando a reserva Groq');
+    try { return await groq(cfg, sistema, pedido, schema, rotulo); }
+    catch (e2) { throw new Error(e.message + ' | reserva Groq também falhou: ' + e2.message); }
+  }
+}
+
+async function geminiSo(cfg, sistema, pedido, schema, rotulo, anexos) {
   const body = {
     systemInstruction: { parts: [{ text: sistema }] },
     contents: [{ role: 'user', parts: anexos.map(a => ({ file_data: { mime_type: a.mime, file_uri: a.uri } })).concat([{ text: pedido }]) }],
@@ -53,6 +65,81 @@ async function gemini(cfg, sistema, pedido, schema, _temperatura, rotulo, anexos
   }
   if (/\b(503|429)\b/.test(ultimo)) ultimo += ' → o Google está sobrecarregado agora; o robô tenta de novo sozinho mais tarde';
   throw new Error(rotulo + ': ' + ultimo);
+}
+
+// ------------------------------------------------------------------ Groq (reserva grátis, 01/12/2026)
+// Conta grátis sem cartão em console.groq.com; segredo GROQ_API_KEY. Modelos no config.yml (groq_modelo, groq_modelo_visao).
+// Cota grátis (dez/2026): ~30 pedidos por minuto, 1.000 por dia e 8.000 tokens por minuto em cada modelo.
+const groqPronto = cfg => !!(process.env.GROQ_API_KEY && cfg && cfg.groq_modelo);
+
+// O formato (schema) do Gemini usa tipos em maiúsculas ("OBJECT"); o Groq usa o JSON Schema comum ("object"). Puro, testável.
+function paraJsonSchema(s) {
+  if (!s || typeof s !== 'object') return s;
+  const o = {};
+  if (s.type) o.type = String(s.type).toLowerCase();
+  if (s.enum) o.enum = s.enum;
+  if (s.properties) {
+    o.properties = {};
+    for (const [k, v] of Object.entries(s.properties)) o.properties[k] = paraJsonSchema(v);
+    o.required = s.required || Object.keys(s.properties);
+  }
+  if (s.items) o.items = paraJsonSchema(s.items);
+  return o;
+}
+
+// imagens (opcional): caminhos de arquivos JPG; aí usa o modelo que enxerga (groq_modelo_visao, no máximo 3 imagens)
+async function groq(cfg, sistema, pedido, schema, rotulo, imagens = []) {
+  const fs = require('fs');
+  const visao = imagens.length > 0;
+  const modelo = visao ? cfg.groq_modelo_visao : cfg.groq_modelo;
+  if (!modelo) throw new Error(rotulo + ': falta ' + (visao ? 'groq_modelo_visao' : 'groq_modelo') + ' no config.yml');
+  const conteudo = visao
+    ? [{ type: 'text', text: pedido }].concat(imagens.slice(0, 3).map(a => ({ type: 'image_url',
+      image_url: { url: 'data:image/jpeg;base64,' + fs.readFileSync(a).toString('base64') } })))
+    : pedido;
+  const body = {
+    model: modelo,
+    messages: [
+      { role: 'system', content: sistema + '\n\nResponda SOMENTE com um objeto JSON neste formato (JSON Schema):\n' + JSON.stringify(paraJsonSchema(schema)) },
+      { role: 'user', content: conteudo },
+    ],
+    // com imagem, o modelo de visão só garante "JSON válido"; sem imagem, o gpt-oss segue o formato
+    response_format: visao ? { type: 'json_object' } : { type: 'json_schema', json_schema: { name: 'resposta', schema: paraJsonSchema(schema) } },
+  };
+  if (/gpt-oss/.test(modelo)) body.reasoning_effort = cfg.groq_raciocinio || 'medium';
+  let ultimo = '';
+  for (let t = 1; t <= 3; t++) {
+    USO.groq = (USO.groq || 0) + 1;
+    let resp;
+    try {
+      resp = await c.buscar('https://api.groq.com/openai/v1/chat/completions', {
+        method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + c.segredo('GROQ_API_KEY') },
+        body: JSON.stringify(body),
+      }, 180000);
+    } catch (e) { ultimo = 'sem conexão ou tempo esgotado (' + e.message + ')'; await c.dormir(15000 * t); continue; }
+    if (resp.ok) {
+      const j = await resp.json();
+      const texto = (((j.choices || [])[0] || {}).message || {}).content || '';
+      if (!texto) throw new Error(rotulo + ' (Groq): resposta vazia');
+      try { return JSON.parse(texto); } catch (e) {
+        const m = texto.match(/\{[\s\S]*\}/); if (m) return JSON.parse(m[0]);
+        throw new Error(rotulo + ' (Groq): a resposta não veio em JSON');
+      }
+    }
+    ultimo = 'HTTP ' + resp.status + ' ' + (await resp.text()).slice(0, 300);
+    if (resp.status === 401) throw new Error(rotulo + ' (Groq): ' + ultimo + ' → confira o segredo GROQ_API_KEY');
+    if (resp.status === 404) throw new Error(rotulo + ' (Groq): ' + ultimo + ' → o modelo "' + modelo + '" do config.yml não existe mais; troque por um atual');
+    if (resp.status === 413) throw new Error(rotulo + ' (Groq): pedido grande demais para a cota grátis (' + ultimo + ')');
+    // 429 = limite por minuto: espera o tempo que o Groq pede (no máximo 65 s) e tenta de novo
+    if ([429, 500, 502, 503].includes(resp.status) && t < 3) {
+      const espera = Math.min(65, Number(resp.headers.get('retry-after')) || 20 * t);
+      c.log(rotulo + ' (Groq) tentativa ' + t + ' falhou (' + resp.status + '), esperando ' + espera + ' s');
+      await c.dormir(espera * 1000);
+      continue;
+    }
+    break;
+  }
+  throw new Error(rotulo + ' (Groq): ' + ultimo);
 }
 
 // ------------------------------------------------------------------ Gemini: enviar arquivo (vídeo)
@@ -143,4 +230,4 @@ async function buscarManchetes(consulta) {
   }));
 }
 
-module.exports = { USO, gemini, enviarArquivo, apagarArquivo, pesquisar, lerFeed, buscarManchetes };
+module.exports = { USO, gemini, groq, groqPronto, paraJsonSchema, enviarArquivo, apagarArquivo, pesquisar, lerFeed, buscarManchetes };

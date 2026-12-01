@@ -134,6 +134,8 @@ async function produzir(pauta, pasta, opcoes = {}) {
   for (const [i, cena] of (k.cenas || []).entries()) {
     const termos = (cena.imagens && cena.imagens.length ? cena.imagens : [cena.imagem_prompt]).filter(Boolean);
     fotos[i] = [];
+    // o editor tirou a imagem desta cena (na dúvida, fica de fora): fundo da cor da editoria
+    if (cena.sem_imagem) { c.log('2/4 notícia ' + (i + 1) + ': sem imagem (decisão do editor)'); fotos[i].push(null); continue; }
     for (let n = 0; n < (nFotos.get(i) || 1); n++) {
       const termo = termos[n % termos.length];
       prompts.push(termo);
@@ -282,20 +284,24 @@ async function principal() {
       c.log('revisor do vídeo: ' + decisao.acao + (decisao.motivos.length ? ' — ' + decisao.motivos.join(' | ').slice(0, 300) : ''));
     }
     if (decisao && decisao.acao === 'refazer') {
-      // problema: troca as fotos que ele achou ruins e refaz 1 vez antes de chamar o Igor (o vídeo com defeito nem é mandado)
+      // problema: 1ª vez troca as imagens ruins; 2ª vez, imagem ainda ruim fica de fora (o vídeo com defeito nem é mandado)
       const trocadas = (decisao.trocas || []).map(x => require('./cliques').trocarImagem(pauta, 'cena ' + x.cena + ': ' + x.termos));
-      pauta.revisor_video = { refeitos: ((pauta.revisor_video && pauta.revisor_video.refeitos) || 0) + 1, motivos: decisao.motivos, trocas: decisao.trocas || [] };
+      for (const i of decisao.semImagem || []) if (pauta.roteiro.cenas[i - 1]) pauta.roteiro.cenas[i - 1].sem_imagem = true;
+      if ((decisao.semImagem || []).length) trocadas.push('Na dúvida, fica de fora: notícia(s) ' + decisao.semImagem.join(', ') + ' sem imagem (fundo da editoria).');
+      pauta.revisor_video = { refeitos: ((pauta.revisor_video && pauta.revisor_video.refeitos) || 0) + 1, motivos: decisao.motivos,
+        trocas: decisao.trocas || [], sem_imagem: decisao.semImagem || [] };
       pauta.producao_pedida = new Date().toISOString();
       (pauta.historico = pauta.historico || []).push({ ts: pauta.producao_pedida, acao: 'revisor: refazer vídeo (' + decisao.motivos.join(' · ').slice(0, 150) + ')' });
       c.salvarJson(path.join(c.ARQ.pautas, pauta.id + '.json'), pauta);
-      await c.telegram('🤖 Revisor: o vídeo de ' + pauta.id + ' saiu com problema. Refazendo uma vez.\n' + decisao.motivos.map(m => '• ' + m).join('\n') +
-        (trocadas.length ? '\n🖼️ ' + trocadas.join(' ') : ''));
+      await c.telegram('🤖 Editor: o vídeo de ' + pauta.id + ' saiu com problema. Refazendo (' + pauta.revisor_video.refeitos + 'ª vez).\n' +
+        decisao.motivos.map(m => '• ' + m).join('\n') + (trocadas.length ? '\n🖼️ ' + trocadas.join(' ') : ''));
       await c.dispararWorkflow('producao.yml', {});
       return;
     }
     const aprovaSozinho = modoRev === 'sozinho' && decisao.acao === 'aprovar';
     const notaRevisor = decisao ? '\n' + (decisao.acao === 'aprovar' && modoRev === 'sozinho'
-      ? '🤖 Revisor aprovou o vídeo: agenda no horário da edição.' : rv.textoDecisao(decisao, modoRev)) : '';
+      ? '🤖 Editor aprovou o vídeo: agenda no horário da edição.' + ((decisao.avisos || []).length
+        ? '\nℹ️ ' + decisao.avisos.join(' · ').slice(0, 300) : '') : rv.textoDecisao(decisao, modoRev)) : '';
     const msg = await c.telegramArquivo('sendVideo', { caption: (notaRevisor.trim() + '\n' + legenda).trim().slice(0, 1000), supports_streaming: true,
       width: v.LARGURA, height: v.ALTURA, duration: Math.round(res.checagem.duracao),
       reply_markup: aprovaSozinho ? undefined : BOTOES_VIDEO(pauta.id) }, { video: res.mp4 });

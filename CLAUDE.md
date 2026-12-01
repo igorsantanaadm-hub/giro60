@@ -3,7 +3,8 @@
 ## O que é este repositório
 Robô que produz **2 giros de notícias por dia** (manhã e noite) para o canal **Giro 60**: um vídeo vertical de ~60 s
 com 3 a 5 notícias, na ordem de impacto, narrado por IA, com fotos ilustrativas de banco de imagens.
-Publica no Instagram e no Facebook (API da Meta) e no YouTube e no TikTok (Buffer). O agente revisor aprova e agenda; o Igor só entra quando ele chama (Telegram).
+Publica no Instagram e no Facebook (API da Meta) e no YouTube e no TikTok (Buffer). Quem aprova é o **editor**
+(agente revisor, `robo/revisor.js`); o Igor só recebe os avisos no Telegram.
 
 Nasceu de dois robôs irmãos: o **motor** (Telegram, cliques, Cloudflare, produção, voz, Meta, Buffer) é do
 **Sabia Não?**; a **coleta e a checagem de notícias** são do **Jararaca**. O que vale para os três leva **[motor]** no diário.
@@ -20,12 +21,16 @@ Igor: pouca experiência com programação, constrói com IA. Portanto:
 1. **Custo zero.** Nada que exija cartão de crédito. Cotas em `docs/custos.md` (várias são somadas com os outros robôs).
 2. **Sem risco para as contas e grátis** (revisto em 28/11/2026). Publicar só pelas APIs oficiais (Meta, Buffer). Ler dado público
    (RSS, Google News, página de matéria) pode, mesmo sem API. Nunca robô que imita gente para postar, seguir ou curtir.
-3. **IA da operação: qualquer uma, desde que grátis** (revisto em 28/11/2026). Hoje: Gemini (texto e voz) e Cloudflare (imagem).
+3. **IA da operação: qualquer uma, desde que grátis** (revisto em 28/11/2026). Hoje: Gemini (texto e voz), Cloudflare (imagem)
+   e **Groq de reserva** (01/12/2026): se o Gemini falhar de vez, a mesma pergunta vai para o Groq (`servicos.js → groq`).
 4. **Segredos só no GitHub Secrets.** Nunca em arquivo, log ou commit. Nunca imprima variáveis de ambiente.
 5. **Testes rodam sem chaves nem internet** (`npm test`). Todo workflow roda os testes antes; se falhar, o robô não roda.
 6. **Aprovação pelo agente revisor** (revisto em 30/11/2026; antes: "nada sem aprovação humana"). O `robo/revisor.js` aprova pauta
-   e vídeo (ele ASSISTE o vídeo pelo Gemini) e agenda no horário da edição; quem decide é o código (`decidirPauta`/`decidirVideo`), a IA só aponta problemas.
-   Sem conserto → chama o Igor no Telegram. Interruptor em `config.yml → revisor` (sozinho · sombra · desligado).
+   e vídeo (ele ASSISTE o vídeo pelo Gemini; reserva: Groq olha quadros) e agenda no horário da edição; quem decide é o código
+   (`decidirPauta`/`decidirVideo`), a IA só aponta problemas. Revisto em 01/12/2026: em `revisor: sozinho` **nunca espera o Igor**.
+   **Na dúvida, fica de fora**: notícia com problema de conteúdo que a correção não resolve é cortada; imagem que não
+   combina sai (fundo da editoria). **O giro tem que sair**: faltando notícia, o robô volta a procurar (rodadas extras,
+   repescagens, novo giro se o editor descartar); a checagem nunca afrouxa. Freio de emergência: `revisor: desligado`.
 7. **Notícia estraga.** Cada giro tem `vence_em` (config `validade_horas`); depois disso o robô não produz nem publica.
 
 ## Linha editorial (checada por código, não só por prompt)

@@ -297,8 +297,13 @@ async function principal() {
     const aprovadas = [];
     let falhasIA = 0;   // checagens seguidas que falharam por causa da IA (Google sobrecarregado)
     const meta = cfg.noticias_por_giro || 5;
-    for (const x of ordemDeChecagem(escolhidas, cfg.candidatas_checadas || 8)) {
+    const minimo = cfg.noticias_minimo || 3;
+    const checadas = new Set();   // manchetes já checadas nesta rodada (as rodadas extras não repetem)
+    const checarLista = async lista => { for (const x of lista) {
       if (aprovadas.length >= meta) break;
+      const chave = r.norm(x.titulo).slice(0, 70);
+      if (checadas.has(chave)) continue;
+      checadas.add(chave);
       const registro = { data: hoje, manchete: x.titulo, veiculo: x.veiculo, link: x.link, assunto: x.assunto, editoria: x.editoria, nota: x.nota };
       c.log('→ [' + x.nota + '] ' + x.titulo);
       passo = 'pesquisa';
@@ -321,10 +326,30 @@ async function principal() {
       }
       aprovadas.push({ manchete: x.titulo, veiculo: x.veiculo, link: x.link, assunto: x.assunto, editoria: x.editoria, nota: x.nota, violencia: !!x.violencia, checagem,
         fontes: fontes.map(({ n, titulo, url, dominio, data, trecho, completo, manchete }) => ({ n, titulo, url, dominio, data, trecho, completo, manchete: !!manchete })) });
+    } };
+    const ordem = ordemDeChecagem(escolhidas, escolhidas.length);
+    const limite = cfg.candidatas_checadas || 8, extras = cfg.candidatas_extras || 8;
+    await checarLista(ordem.slice(0, limite));
+    // O giro tem que sair (decisão do Igor, 01/12/2026): faltando notícia, volta a procurar. A checagem NUNCA afrouxa.
+    // Rodada extra 1: mais candidatas da mesma triagem.
+    if (aprovadas.length < minimo && ordem.length > limite) {
+      passo = 'rodada extra 1';
+      c.log('só ' + aprovadas.length + ' aprovada(s): rodada extra 1, checando mais ' + extras + ' candidatas');
+      await checarLista(ordem.slice(limite, limite + extras));
     }
-    if (aprovadas.length < (cfg.noticias_minimo || 3)) {
+    // Rodada extra 2: janela de tempo maior (manchetes mais antigas, ainda do dia) e nova triagem.
+    if (aprovadas.length < minimo) {
+      passo = 'rodada extra 2';
+      const horas = cfg.janela_horas_extra || 24;
+      c.log('só ' + aprovadas.length + ' aprovada(s): rodada extra 2, manchetes das últimas ' + horas + ' h');
+      const ja = new Set(candidatos.map(x => r.norm(x.titulo).slice(0, 70)));
+      const mais = (await coletar(Object.assign({}, cfg, { janela_horas: horas }), usados)).candidatos
+        .filter(x => !ja.has(r.norm(x.titulo).slice(0, 70)));
+      if (mais.length) await checarLista(ordemDeChecagem(await triagem(cfg, mais, usados), extras));
+    }
+    if (aprovadas.length < minimo) {
       await c.telegram('📰 Giro 60 — edição da ' + edicao.nome + ' (' + c.dataBR() + ')\nSó ' + aprovadas.length + ' notícia(s) passaram na checagem ' +
-        '(o mínimo é ' + (cfg.noticias_minimo || 3) + '). O giro desta edição não sai. Os motivos ficaram em dados/temas.jsonl.');
+        'mesmo com as rodadas extras (o mínimo é ' + minimo + '). 🔁 O robô procura de novo na próxima repescagem. Os motivos ficaram em dados/temas.jsonl.');
       return;
     }
 
@@ -354,12 +379,28 @@ async function principal() {
     let decisao = null;
     if (modoRev !== 'desligado') {
       passo = 'revisor';
-      // se o revisor quebrar (IA fora do ar), o giro não some: vai para o Igor com o motivo
+      // quantos giros desta edição o editor já descartou (no 3º, o giro sai com o que tem)
+      pauta.descartes_edicao = lerPautas().filter(p => p.edicao && p.edicao.publicar_em === edicao.publicar_em && p.status === 'descartada').length;
+      // se o revisor quebrar (IA fora do ar), decide pelas travas do código: o giro não fica esperando ninguém
       try { decisao = await rv.revisarPauta(cfg, pauta); }
-      catch (e) { decisao = { acao: 'chamar', motivos: ['o revisor não terminou (' + e.message.slice(0, 120) + '): confira você'] }; }
+      catch (e) { c.log('revisor quebrou: ' + e.message); decisao = rv.decidirSemRevisor(pauta, cfg); }
+      for (const n of pauta.cortadas || []) c.acrescentarJsonl(c.ARQ.temas, { data: new Date().toISOString(), id, manchete: n.manchete, veiculo: n.veiculo,
+        link: n.link, assunto: n.assunto, editoria: n.editoria, status: 'barrada', motivo: 'cortada pelo editor: ' + (n.motivos || []).join(' · ').slice(0, 200) });
       c.salvarJson(path.join(c.ARQ.pautas, id + '.json'), pauta);
     }
     const aprovaSozinho = modoRev === 'sozinho' && decisao && decisao.acao === 'aprovar';
+
+    // 6b. descartado pelo editor (na dúvida, fica de fora): o giro não sai assim, e o robô já busca outro
+    if (modoRev === 'sozinho' && decisao && decisao.acao === 'descartar') {
+      passo = 'descarte pelo editor';
+      pauta.status = 'descartada';
+      pauta.historico.push({ ts: new Date().toISOString(), acao: 'descartada pelo editor' });
+      c.salvarJson(path.join(c.ARQ.pautas, id + '.json'), pauta);
+      const buscou = await c.dispararWorkflow('pautas.yml', {});
+      await c.telegram('🗑 ' + id + ' — ' + rv.textoDecisao(decisao, modoRev) + '\n' +
+        (buscou ? '🔁 Buscando outro giro para a edição da ' + edicao.nome + ' agora.' : '🔁 O robô busca outro giro na próxima repescagem.'));
+      return;
+    }
 
     // 7. Telegram
     passo = 'Telegram';

@@ -12,6 +12,7 @@ Secrets and variables → Actions → New repository secret** (nome exatamente c
 | `PEXELS_API_KEY` e `PIXABAY_API_KEY` | mesmas do Jararaca (fotos) |
 | `CF_ACCOUNT_ID` e `CF_WORKERS_TOKEN` | mesmos do Sabia (Cloudflare) |
 | `BUFFER_API_KEY` | mesma chave do Buffer (enxerga todas as organizações da conta) |
+| `GROQ_API_KEY` | reserva da IA (01/12/2026): console.groq.com → API Keys → Create API Key (grátis, sem cartão). Sem ele, o robô segue só com o Gemini |
 
 ## 2. Segredos novos, só do Giro 60
 

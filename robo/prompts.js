@@ -92,6 +92,7 @@ const REVISAO = `Você é o revisor final do "Giro 60". Compare o ROTEIRO com os
 3. troca_de_noticia: cada cena cuja fala mistura fatos de outra notícia da lista. Se não houver, lista vazia.
 4. impacto_sem_fonte: cada frase de impacto ou consequência ("mexe no seu bolso", "vale para todos", "o que muda") que os
    fatos checados NÃO sustentam. Se não houver, lista vazia.
+Comece cada item dizendo ONDE está: "notícia N:" (N = número da notícia da cena), "abertura:", "título:" ou "pergunta:".
 Seja rigoroso, mas não invente problema.`;
 
 // Leitura final do agente revisor (30/11/2026): o olhar de editor que o Igor fazia antes de aprovar.
@@ -105,6 +106,7 @@ cuidadoso barraria, cada um em uma frase curta que diga ONDE está e COMO corrig
 - abertura que não é o fato mais forte do giro, ou que é lista de assuntos;
 - erro de português, frase confusa ou que não faz sentido falada em voz alta;
 - duas cenas sobre o mesmo assunto, ou mais de 1 notícia de violência.
+Comece cada problema dizendo ONDE está: "notícia N:" (N = número da notícia), "abertura:", "título:", "pergunta:" ou "descrição:".
 Se estiver bom para ir ao ar, devolva lista vazia. Não invente problema nem aponte questão de gosto.`;
 
 // O revisor ASSISTE o vídeo pronto (30/11/2026): imagem e som, como o Igor fazia antes de aprovar.
@@ -121,4 +123,15 @@ Em "trocar_imagem", para cada imagem ruim, diga a parte (número da notícia: 1 
 e novos termos de busca EM INGLÊS, concretos (ex.: "hospital corridor", "brazilian congress building").
 Se o vídeo estiver bom para ir ao ar, devolva as duas listas vazias. Não invente problema nem aponte questão de gosto.`;
 
-module.exports = { TRIAGEM, CHECAGEM, ROTEIRO, REVISAO, REVISOR_FINAL, REVISOR_VIDEO };
+// Reserva do "assistir" (01/12/2026): quando o Gemini não consegue ver o vídeo, o Groq olha 3 quadros de cada notícia.
+const REVISOR_QUADROS = `Você é o editor-chefe do "Giro 60" e confere 3 quadros (imagens paradas) de UMA notícia do vídeo antes de ir ao ar
+sem revisão humana. Você recebe os FATOS CHECADOS da notícia, a narração e o texto da tela.
+- "imagem_combina": false se a imagem de fundo não tem relação com a notícia ou sugere algo falso (outro país, outro esporte,
+  outro assunto); true se combina ou se é genérica mas coerente (ex.: prédio do Congresso numa notícia de votação).
+- "termos": se não combina, termos de busca EM INGLÊS, concretos, para uma imagem melhor (ex.: "hospital corridor"); senão, "".
+- "problemas": só o que um editor barraria, em frases curtas: rosto que parece real em imagem marcada "Imagem gerada por IA";
+  imagem chocante (sangue, corpo, ferido); símbolo de partido em destaque; letras deformadas; texto na tela cortado, ilegível,
+  com erro de português ou número diferente dos fatos. Se estiver bom, lista vazia. Não invente problema nem aponte gosto.
+Responda em JSON.`;
+
+module.exports = { TRIAGEM, CHECAGEM, ROTEIRO, REVISAO, REVISOR_FINAL, REVISOR_VIDEO, REVISOR_QUADROS };

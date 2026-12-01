@@ -6,6 +6,11 @@
 modelo: gemini-3.5-flash-lite     # modelo principal do Google AI Studio
 modelo_reserva: gemini-3.6-flash  # usado quando o principal está sobrecarregado (deixe vazio para não usar)
 pausa_ia_seg: 4                   # pausa entre chamadas à IA (evita o limite por minuto da cota grátis)
+# Reserva Groq (01/12/2026): se o Gemini falhar de vez, a mesma pergunta vai para o Groq (grátis, sem cartão; segredo GROQ_API_KEY).
+# Sem o segredo, o robô segue só com o Gemini. Para desligar a reserva, deixe groq_modelo vazio.
+groq_modelo: openai/gpt-oss-120b          # texto (triagem, checagem, roteiro, revisão)
+groq_modelo_visao: qwen/qwen3.8-27b       # olha quadros do vídeo quando o Gemini não consegue assistir
+groq_raciocinio: medium                   # low = gasta menos cota; high = pensa mais
 
 # ---------------------------------------------------------------- edições (2 giros por dia)
 # "publica": horário da edição no Instagram, Facebook, YouTube e TikTok (botão 📅 do agendamento).
@@ -20,7 +25,8 @@ validade_horas: 9                 # giro não publicado X horas depois de criado
 
 # ---------------------------------------------------------------- agente revisor (30/11/2026)
 # Faz a revisão no seu lugar: aprova a pauta, confere e aprova o vídeo e agenda no horário da edição (as 4 redes).
-# Achou problema: corrige o roteiro sozinho; se não conseguir, manda para você com os botões de sempre.
+# Achou problema: corrige o roteiro sozinho. Não consertou? NA DÚVIDA, FICA DE FORA (01/12/2026): corta a notícia
+# (ou a imagem) e segue; sem notícias suficientes, descarta o giro e busca outro. Em "sozinho" ele nunca espera você.
 #   sozinho   = faz tudo sem esperar você (você só recebe os avisos)
 #   sombra    = só diz no Telegram o que faria; quem aprova é você
 #   desligado = como era antes (você aprova tudo)
@@ -30,8 +36,11 @@ revisor_tentativas: 2             # quantas vezes ele tenta corrigir o roteiro a
 
 # ---------------------------------------------------------------- pautas
 noticias_por_giro: 5              # MÁXIMO de notícias num giro: a IA escolhe de noticias_minimo a este número, na ordem de impacto
-noticias_minimo: 3                # com menos notícias checadas do que isso, o giro não sai (avisa no Telegram)
+noticias_minimo: 3                # com menos notícias checadas do que isso, o robô volta a procurar (rodadas extras abaixo)
 candidatas_checadas: 10           # quantas notícias o robô checa, no máximo, para chegar no giro (1 crédito da Tavily cada)
+# O giro tem que sair (01/12/2026): faltando notícia, o robô checa mais candidatas e depois amplia a janela de tempo.
+candidatas_extras: 8              # quantas notícias a mais ele checa em cada rodada extra (1 a 2 créditos da Tavily cada)
+janela_horas_extra: 24            # na última rodada extra, aceita notícias das últimas X horas
 janela_horas: 14                  # só notícias publicadas nas últimas X horas
 max_candidatos: 120               # quantas manchetes a IA analisa na triagem
 dias_busca: 2                     # a Tavily procura matérias dos últimos X dias

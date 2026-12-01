@@ -6,8 +6,10 @@ on:
   schedule:
     - cron: '37 8 * * *'    # 5h37 de Brasília: giro da MANHÃ (publica 7h30)
     - cron: '17 9 * * *'    # 6h17: repescagem da manhã (só trabalha se a das 5h37 falhou)
+    - cron: '47 9 * * *'    # 6h47: 2ª repescagem da manhã (o giro tem que sair, 01/12/2026)
     - cron: '37 18 * * *'   # 15h37: giro da NOITE (publica 18h30)
     - cron: '17 19 * * *'   # 16h17: repescagem da noite
+    - cron: '47 19 * * *'   # 16h47: 2ª repescagem da noite
   workflow_dispatch:        # botão "Run workflow" para gerar um giro agora (vale para a próxima edição)
 
 permissions:
@@ -43,6 +45,7 @@ jobs:
       - name: Montar o giro
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}              # reserva da IA (grátis): entra se o Gemini falhar
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

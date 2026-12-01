@@ -648,7 +648,7 @@ t('resumo diário: mostra os giros do dia e avisa aprovado sem vídeo', () => {
   assert.ok(txt.includes('sem vídeo: G261124-2'), txt);
 });
 
-t('agente revisor: aprova pauta limpa, corrige com alerta, chama o Igor quando não conserta', () => {
+t('agente revisor: aprova pauta limpa, corrige com alerta e, sem conserto, decide sozinho (na dúvida, fica de fora)', () => {
   const rv = require('./revisor');
   const sozinho = Object.assign({}, cfg, { revisor: 'sozinho', revisor_tentativas: 2 });
   const antes = new Date('2026-11-24T09:00:00Z');
@@ -661,16 +661,40 @@ t('agente revisor: aprova pauta limpa, corrige com alerta, chama o Igor quando n
   const d = rv.decidirPauta(comAlerta, 0, sozinho, antes);
   assert.strictEqual(d.acao, 'ajustar');
   assert.ok(d.instrucao.includes('absurdo') && d.instrucao.includes('título enganoso'), 'a correção leva todos os problemas');
-  assert.strictEqual(rv.decidirPauta(comAlerta, 2, sozinho, antes).acao, 'chamar', 'esgotou as tentativas');
-  assert.strictEqual(rv.decidirPauta(comAlerta, 0, Object.assign({}, sozinho, { revisor: 'sombra' }), antes).acao, 'chamar', 'em sombra não mexe na pauta');
+  assert.strictEqual(rv.decidirPauta(comAlerta, 0, Object.assign({}, sozinho, { revisor: 'sombra' }), antes).acao, 'chamar', 'em sombra quem decide é o Igor');
+  // esgotou as correções: título com problema de conteúdo → o código troca por texto seguro
+  const ts = rv.decidirPauta(comAlerta, 2, sozinho, antes);
+  assert.strictEqual(ts.acao, 'texto_seguro');
+  assert.deepStrictEqual(ts.campos, ['titulo']);
+  const p1 = pautaTeste(); p1.roteiro.titulo = 'Título que promete demais'; rv.aplicarTextoSeguro(p1, ['titulo', 'pergunta', 'descricao']);
+  assert.ok(!/promete/.test(p1.roteiro.titulo) && p1.roteiro.pergunta.endsWith('?') && p1.roteiro.descricao.includes('Inflação'));
+  assert.deepStrictEqual(p1.texto_seguro, ['titulo', 'pergunta', 'descricao']);
+  // palavra proibida achada na fala da cena 2 → corta a notícia daquela cena
+  const pp = pautaTeste(); pp.roteiro.cenas[1].fala = 'Um projeto absurdo passou no Senado.';
+  Object.assign(pp, { alertas: ['palavra proibida: "absurdo"'], revisor: { problemas: [] } });
+  const corte = rv.decidirPauta(pp, 2, sozinho, antes);
+  assert.strictEqual(corte.acao, 'cortar');
+  assert.deepStrictEqual(corte.noticias, [pp.roteiro.cenas[1].noticia]);
+  // já cortou 2 vezes e não sabe onde está o problema → descarta e busca outro; na 3ª tentativa da edição, sai com o que tem
+  const sem = Object.assign(pautaTeste(), { alertas: ['opinião/adjetivo: trecho que toma lado'], revisor: { problemas: [] }, cortes: 2 });
+  assert.strictEqual(rv.decidirPauta(sem, 2, sozinho, antes).acao, 'descartar');
+  assert.strictEqual(rv.decidirPauta(Object.assign(sem, { descartes_edicao: 2 }), 2, sozinho, antes).acao, 'aprovar');
+  // problema só de forma não segura o giro
+  const forma = Object.assign(pautaTeste(), { alertas: ['abertura longa (12 palavras; o ideal é até 9)'], revisor: { problemas: [] } });
+  const df = rv.decidirPauta(forma, 2, sozinho, antes);
+  assert.strictEqual(df.acao, 'aprovar');
+  assert.ok(/forma/.test(df.avisos[0]));
+  // a IA da revisão não respondeu: valem as travas do código
   const semRevisao = Object.assign(pautaTeste(), { alertas: ['revisão automática não rodou (503): confira'] });
-  assert.strictEqual(rv.decidirPauta(semRevisao, 0, sozinho, antes).acao, 'chamar', 'sem revisão da IA, não aprova às cegas');
-  assert.strictEqual(rv.decidirPauta(limpa, 0, sozinho, new Date('2026-11-25T00:00:00Z')).acao, 'chamar', 'giro vencido não é aprovado');
+  assert.strictEqual(rv.decidirPauta(semRevisao, 0, sozinho, antes).acao, 'aprovar', 'sem IA, decidem as travas do código');
+  assert.strictEqual(rv.decidirSemRevisor(Object.assign(pautaTeste(), { alertas: [] }), sozinho).acao, 'aprovar');
+  assert.strictEqual(rv.decidirSemRevisor(Object.assign(pautaTeste(), { alertas: ['palavra proibida: "absurdo"'] }), sozinho).acao, 'descartar');
+  assert.strictEqual(rv.decidirPauta(limpa, 0, sozinho, new Date('2026-11-25T00:00:00Z')).acao, 'descartar', 'giro vencido não sai');
   assert.ok(/aprovou/.test(rv.textoDecisao({ acao: 'aprovar', motivos: [] }, 'sozinho')));
   assert.ok(/sombra/.test(rv.textoDecisao({ acao: 'aprovar', motivos: [] }, 'sombra')));
 });
 
-t('agente revisor: vídeo limpo aprova, com problema refaz 1 vez e depois chama', () => {
+t('agente revisor: vídeo limpo aprova; com problema refaz; quebrado não vai ao ar', () => {
   const rv = require('./revisor');
   const sozinho = Object.assign({}, cfg, { revisor: 'sozinho' });
   const antes = new Date('2026-11-24T09:00:00Z');
@@ -678,12 +702,14 @@ t('agente revisor: vídeo limpo aprova, com problema refaz 1 vez e depois chama'
   const ruim = { checagem: { problemas: ['vídeo sem áudio'], duracao: 50 } };
   assert.strictEqual(rv.decidirVideo(pautaTeste(), ok, sozinho, antes).acao, 'aprovar');
   assert.strictEqual(rv.decidirVideo(pautaTeste(), ruim, sozinho, antes).acao, 'refazer');
-  assert.strictEqual(rv.decidirVideo(Object.assign(pautaTeste(), { revisor_video: { refeitos: 1 } }), ruim, sozinho, antes).acao, 'chamar');
+  assert.strictEqual(rv.decidirVideo(Object.assign(pautaTeste(), { revisor_video: { refeitos: 1 } }), ruim, sozinho, antes).acao, 'falhou', 'sem som não vai ao ar');
+  const longo = { checagem: { problemas: ['longo demais: 82.0 s'], duracao: 82 } };
+  assert.strictEqual(rv.decidirVideo(Object.assign(pautaTeste(), { revisor_video: { refeitos: 1 } }), longo, sozinho, antes).acao, 'aprovar', 'defeito que refazer não conserta: sai');
   assert.strictEqual(rv.decidirVideo(pautaTeste(), { checagem: { problemas: [] }, falhaAnimacao: 'x' }, sozinho, antes).acao, 'refazer');
-  assert.strictEqual(rv.decidirVideo(pautaTeste(), ok, sozinho, new Date('2026-11-25T00:00:00Z')).acao, 'chamar', 'vencido não aprova');
+  assert.strictEqual(rv.decidirVideo(pautaTeste(), ok, sozinho, new Date('2026-11-25T00:00:00Z')).acao, 'descartar', 'vencido não sai');
 });
 
-t('agente revisor assiste o vídeo: imagem ruim → troca a foto e refaz; sem conseguir assistir → chama o Igor', () => {
+t('agente revisor assiste o vídeo: imagem ruim → troca; ainda ruim → fica de fora; sem conseguir assistir → aprova com aviso', () => {
   const rv = require('./revisor');
   const sozinho = Object.assign({}, cfg, { revisor: 'sozinho' });
   const antes = new Date('2026-11-24T09:00:00Z');
@@ -693,9 +719,19 @@ t('agente revisor assiste o vídeo: imagem ruim → troca a foto e refaz; sem co
   const d = rv.decidirVideo(pautaTeste(), ok, sozinho, antes, viu);
   assert.strictEqual(d.acao, 'refazer');
   assert.deepStrictEqual(d.trocas, [{ cena: 2, termos: 'satellite in orbit' }]);
-  assert.strictEqual(rv.decidirVideo(Object.assign(pautaTeste(), { revisor_video: { refeitos: 1 } }), ok, sozinho, antes, viu).acao, 'chamar', 'já refez: chama');
-  const cego = { problemas: ['o revisor não conseguiu assistir o vídeo (429)'], trocas: [] };
-  assert.strictEqual(rv.decidirVideo(pautaTeste(), ok, sozinho, antes, cego).acao, 'chamar', 'não aprova sem ver');
+  const d2 = rv.decidirVideo(Object.assign(pautaTeste(), { revisor_video: { refeitos: 1 } }), ok, sozinho, antes, viu);
+  assert.strictEqual(d2.acao, 'refazer', 'imagem ainda ruim: refaz sem ela');
+  assert.deepStrictEqual(d2.semImagem, [2]);
+  const semImg = pautaTeste(); semImg.roteiro.cenas[1].sem_imagem = true; semImg.revisor_video = { refeitos: 2 };
+  assert.strictEqual(rv.decidirVideo(semImg, ok, sozinho, antes, viu).acao, 'aprovar', 'depois de tirar a imagem, sai');
+  const cego = { problemas: [], trocas: [], avisos: ['o revisor não conseguiu assistir o vídeo (429)'] };
+  const dc = rv.decidirVideo(pautaTeste(), ok, sozinho, antes, cego);
+  assert.strictEqual(dc.acao, 'aprovar', 'sem conseguir ver, vale a checagem técnica');
+  assert.ok(/assistir/.test(dc.avisos[0]));
+  // faixas de tempo de cada notícia (para o Groq olhar os quadros certos)
+  const fx = rv.faixasDasCenas([{ tipo: 'gancho', cena: -1, duracao: 3 }, { tipo: 'cena', cena: 0, duracao: 5 }, { tipo: 'cena', cena: 0, duracao: 4 }, { tipo: 'cena', cena: 1, duracao: 6 }]);
+  assert.deepStrictEqual(fx.get(0), { ini: 3, fim: 12 });
+  assert.deepStrictEqual(fx.get(1), { ini: 12, fim: 18 });
   // a troca usa o mesmo caminho do "cena 2: termos" do Igor
   const p = pautaTeste();
   assert.ok(/trocada/.test(k.trocarImagem(p, 'cena 2: satellite in orbit')));
@@ -715,6 +751,34 @@ t('agente revisor: agenda no horário da edição; edição passada e ainda vál
   assert.deepStrictEqual(k.planoDoRevisor(pronta(), cfg, [], new Date('2026-11-24T18:00:00Z')), { vencida: true });
   assert.strictEqual(k.planoDoRevisor(Object.assign(pronta(), { agendado: '2026-11-24T10:30:00Z' }), cfg, [], new Date('2026-11-24T09:00:00Z')), null, 'já agendado');
   assert.strictEqual(k.planoDoRevisor(Object.assign(pronta(), { revisor_agendar: undefined }), cfg, [], new Date('2026-11-24T09:00:00Z')), null, 'aprovado pelo Igor: ele agenda');
+});
+
+t('reserva Groq: formato do Gemini vira JSON Schema; sem a chave, não entra', () => {
+  const sv = require('./servicos');
+  const js = sv.paraJsonSchema({ type: 'OBJECT', properties: { itens: { type: 'ARRAY', items: { type: 'OBJECT', properties: {
+    id: { type: 'INTEGER' }, editoria: { type: 'STRING', enum: ['a', 'b'] } }, required: ['id'] } } }, required: ['itens'] });
+  assert.deepStrictEqual(js, { type: 'object', properties: { itens: { type: 'array', items: { type: 'object',
+    properties: { id: { type: 'integer' }, editoria: { type: 'string', enum: ['a', 'b'] } }, required: ['id'] } } }, required: ['itens'] });
+  const guardada = process.env.GROQ_API_KEY;
+  delete process.env.GROQ_API_KEY;
+  assert.strictEqual(sv.groqPronto(cfg), false, 'sem o segredo, segue só com o Gemini');
+  process.env.GROQ_API_KEY = 'x';
+  assert.strictEqual(sv.groqPronto(cfg), !!cfg.groq_modelo);
+  assert.strictEqual(sv.groqPronto(Object.assign({}, cfg, { groq_modelo: '' })), false, 'groq_modelo vazio desliga a reserva');
+  if (guardada === undefined) delete process.env.GROQ_API_KEY; else process.env.GROQ_API_KEY = guardada;
+});
+
+t('editor: acha onde está o problema e corta a notícia', () => {
+  const rv = require('./revisor');
+  const p = pautaTeste();
+  const k = p.roteiro;
+  assert.deepStrictEqual(rv.localizar('revisor: notícia 3: frase que toma lado', k).noticias, [3]);
+  assert.deepStrictEqual(rv.localizar('cena 1: o número 9 da tela não aparece nas matérias', k).noticias, [k.cenas[0].noticia]);
+  assert.deepStrictEqual(rv.localizar('revisor: título: isca enganosa', k).campos, ['titulo']);
+  assert.deepStrictEqual(rv.localizar('notícia 99: não existe', k).noticias, []);
+  const sobram = rv.cortarNoticias(p, [2], ['opinião']);
+  assert.strictEqual(sobram, 2);
+  assert.ok(!p.noticias.some(n => n.n === 2) && p.cortadas[0].n === 2 && p.cortes === 1);
 });
 
 console.log('\n' + n + ' testes passaram.');
