@@ -537,11 +537,10 @@
         "editoria": "economia",
         "destaque": "R$ 88 milhões",
         "imagens": [
-          "lottery ticket brazil",
-          "lottery machine with balls"
+          "lottery ticket lottery machine"
         ],
-        "imagem_ia": "A lottery ticket and a glowing yellow lottery ball on a wooden table, warm indoor light.",
-        "imagem_prompt": "lottery ticket brazil"
+        "imagem_ia": "lottery ticket lottery machine",
+        "imagem_prompt": "lottery ticket lottery machine"
       },
       {
         "noticia": 4,
@@ -605,6 +604,10 @@
     {
       "ts": "2026-12-01T11:05:43.279Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-01T11:10:11.406Z",
+      "acao": "revisor: refazer vídeo (no vídeo: Aos 11 segundos, a imagem de um voleibol não combina com a notícia sobre a loteria Mega-Sena.)"
     }
   ],
   "revisor": {
@@ -626,5 +629,17 @@
     125
   ],
   "aprovada_em": "2026-12-01T11:05:43.278Z",
-  "producao_pedida": "2026-12-01T11:05:43.278Z"
+  "producao_pedida": "2026-12-01T11:10:11.406Z",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: Aos 11 segundos, a imagem de um voleibol não combina com a notícia sobre a loteria Mega-Sena."
+    ],
+    "trocas": [
+      {
+        "cena": 1,
+        "termos": "lottery ticket lottery machine"
+      }
+    ]
+  }
 }
