@@ -1,0 +1,630 @@
+{
+  "id": "G261201-1",
+  "criada_em": "2026-12-01T11:02:42.074Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-12-01T21:30:00.000Z"
+  },
+  "vence_em": "2026-12-01T22:30:00.000Z",
+  "tema": "Regras de aposentadoria passam por mudanças e exigem planejamento dos trabalhadores · Mega-Sena sorteia prêmio acumulado de R$ 88 milhões nesta terça-feira · Petrópolis registra volume de chuvas muito acima da média esperada para o mês",
+  "noticias": [
+    {
+      "manchete": "Mega-Sena sorteia prêmio de R$ 88 milhões nesta terça-feira",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/mega-sena-sorteia-premio-de-r-88-milhoes-nesta-terca-feira",
+      "assunto": "Mega-Sena sorteia prêmio acumulado de R$ 88 milhões nesta terça-feira",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Mega-Sena realiza sorteio de prêmio estimado em R$ 88 milhões nesta terça-feira.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "Agência Brasil",
+              "SBT News"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O concurso é o número 3.093 e o sorteio ocorre às 21h.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A Mega-Sena sorteia um prêmio de R$ 88 milhões nesta terça-feira, 1 de dezembro de 2026.",
+        "ressalvas": "O valor é uma estimativa e depende de eventual divisão entre acertadores.",
+        "lados": "",
+        "data_do_fato": "01/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas fontes e é recente (ocorre no dia de hoje).",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Mega-Sena pode pagar R$ 88 milhões nesta terça-feira; g1 transmite ao vivo - Globo",
+          "url": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/01/mega-sena-pode-pagar-r-88-milhoes-nesta-terca-feira-g1-transmite-ao-vivo.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Tue, 01 Dec 2026 03:00:00 GMT",
+          "trecho": "O concurso 3.093 da Mega-Sena pode pagar um prêmio de R$ 88 milhões para os apostadores que acertarem as seis dezenas. O sorteio ocorre às 21h desta terça-feira",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Mega-Sena sorteia prêmio de R$ 88 milhões nesta terça-feira",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZkg0RUtOaHp6SktuSTNwc09kQ2J0cXpYQWZ2QlJ1Y2xHMFAyQ1BwWHZMYmFWaWktaUFqQ19wVEpPZEN6QmFsdENORW4zQ2NuX2oyc0dvRWhjQnhobWVJLXVQcGpYUlJ3UXBZbVR3bUVpRmFzcXNqMElQbEpUdm9zS2gtMHRvRDRqVDhZVmxqbE5CVHBBanFNQVZpRGM2YmJrNk1PckRFZE1xeG81V2dGTWZ4UQ?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2026-12-01",
+          "trecho": "Mega-Sena sorteia prêmio de R$ 88 milhões nesta terça-feira",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Mega-Sena sorteia prêmio de R$ 88 milhões nesta terça (1º)",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZlNYQlowaWZNeHlIeFFjQ1RMUFdjQ0twMDV2YmpmUVJZNVZPV2czdl9vQy0yRm9ydHVJZW9Ba2lQTXhVRW9yMWhZVVh0emtBNzk3bTY1cm5VckVnM0lVX0NidlJkUDdiTWI2VndHQ3VwYlZITkJTcTRmcTVrY0RLVVRLOU0zR1prS2FnRngxaWtTNHpZSVczVndFdHA?oc=5",
+          "dominio": "sbtnews.sbt.com.br",
+          "data": "2026-12-01",
+          "trecho": "Mega-Sena sorteia prêmio de R$ 88 milhões nesta terça (1º)",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Mega-Sena 3092: concurso acumula e prêmio chega a R$ 88 milhões",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUVpkYlp5anpPQWJ1QnI0LUxVS0kyeWx2NWtDUDlybk54TzFmWUk3WVk4UWMwVXEtX1RGWGlScXdLb3pFc0RqUWpkSzFkekVYNkFQbHNJcjlnTDhZakM2dGM5bDlLWXdad3RLbVFJNDJNVVVYZWV3TWZPTlk5aDRYd19BQkd2cnhIYkVZRGdBbTZvSU1XMXIydGRJUThUMkxwTEloaVNNcld6QlNmRjQ5TFJfWlhLb3N2b3Q5T0VVVXJyeThwMi1wUklPS3dHLUxRZTJrNk5faFQ?oc=5",
+          "dominio": "terra.com.br",
+          "data": "2026-12-01",
+          "trecho": "Mega-Sena 3092: concurso acumula e prêmio chega a R$ 88 milhões",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Mega-Sena acumula e prêmio do próximo sorteio vai a R$ 88 milhões",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQlNFNFl5aHB2eVFHNUZWV1FaRGV1ZERjMEhFY0dfa19EQS1kc0dFUTJBVkkyRWtzZ0ZBVXBkSU9rV2YyUmZldHFUemFOdHdvOWowWG4wSF80eG1tdVJzb1VOMGthYUthR2NGclZha1dtd2tMTXlNMVFnLXJZZnNYa2pNNzZRSHFiWGxjaDJQekFLajVQbldXMVlteUdJaEw2MnZlYdIBqgFBVV95cUxQQjVSVDFONWNyV1lpME1rdFZjOS1HUU85YWgzLWI1VjF2dmIxQzV6a2dkMFJZdXA3bmpKeHJlT3FYdnVCaWd5UzdvRW01ejdzOWNnNldtZXdhOThjU1lEMFpUWHU2ZTRDc1dYS1VPUkNRSjEwZ2RjTjZoMmZVcUtXX01sM3RiMTZZU0RJREdnUFdOQXpGZmI5empQZmVFNWxDbWJrbVdLczFLdw?oc=5",
+          "dominio": "infomoney.com.br",
+          "data": "2026-11-29",
+          "trecho": "Mega-Sena acumula e prêmio do próximo sorteio vai a R$ 88 milhões",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Petrópolis teve em novembro volume de chuva 90% superior ao esperado",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/petropolis-teve-em-novembro-volume-de-chuva-90-superior-ao-esperado",
+      "assunto": "Petrópolis registra volume de chuvas muito acima da média esperada para o mês",
+      "editoria": "Brasil",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Petrópolis teve em novembro volume de chuva 90% superior ao esperado.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "opovo.com.br",
+              "netdiario.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Foram registrados 380 mm no mês em que eram previstos 200 mm.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A prefeitura monitora a atuação do El Niño na região.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O município de Petrópolis teve em novembro um volume de chuva 90% superior ao esperado, segundo dados divulgados em 01/12/2026.",
+        "ressalvas": "Detalhes sobre o acumulado exato de milímetros e o monitoramento da prefeitura constam apenas na Agência Brasil.",
+        "lados": "",
+        "data_do_fato": "01/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Petrópolis teve em novembro volume de chuva 90% superior ao esperado - Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/petropolis-teve-em-novembro-volume-de-chuva-90-superior-ao-esperado",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Tue, 01 Dec 2026 10:00:00 GMT",
+          "trecho": "Foram registrados 380 mm no mês em que eram previstos 200 mm. Prefeitura monitora atuação do El Niño na região.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Petrópolis teve em novembro volume de chuva 90% superior ao esperado",
+          "url": "https://www.opovo.com.br/noticias/brasil/2026/12/01/petropolis-teve-em-novembro-volume-de-chuva-90-superior-ao-esperado.html",
+          "dominio": "opovo.com.br",
+          "data": "Tue, 01 Dec 2026 10:00:00 GMT",
+          "trecho": "O município de Petrópolis, na região serrana do Rio, registrou nos meses de setembro, outubro e novembro chuvas acima da média.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Maria Eduarda Maia, Autor em O Diário de Teresópolis",
+          "url": "https://netdiario.com.br/author/maria-eduarda-maia",
+          "dominio": "netdiario.com.br",
+          "data": "Tue, 01 Dec 2026 10:00:00 GMT",
+          "trecho": "Petrópolis teve em novembro volume de chuva 90% superior ao esperado. 01/12/2026. Regiões do Caleme, Salaco e Rosário lideram acumulado de chuvas em Teresópolis.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Hoje é Dia: datas, fatos e feriados de dezembro de 2026 - Agência Brasil - EBC",
+          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/hoje-e-dia-datas-fatos-e-feriados-de-dezembro-de-2026",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Tue, 01 Dec 2026 10:00:00 GMT",
+          "trecho": "Ambiente Petrópolis teve em novembro volume de chuva 90% superior ao esperado ter, 01/12/2026 - 06:45 Brasília",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Instituto Nacional de Meteorologia - INMET",
+          "url": "https://portal.inmet.gov.br/noticias/results?q=Chuva",
+          "dominio": "portal.inmet.gov.br",
+          "data": "Fri, 27 Nov 2026 19:00:00 GMT",
+          "trecho": "para sexta-feira (04) e sábado (05): Trigo no Centro-Oeste: Regime Hídrico define o desempenho das lavouras Previsão para quinta-feira (03) e sexta-feira (04): EL NIÑO tem 90% de probabilidade de se configurar como muito forte no trimestre de Setembro-Outubro-Novembro Previsão para quarta-feira (02) e quinta-feira (03): Previsão para terça-feira (01) e quarta-feira (02): INMET divulga previsão para semana de 31 de agosto e 07 de setembro de 2026 Setembro: Como será o clima no Brasil? Previsão [...] Previsão para terça-feira (24), quarta-feira (25) e quinta-feira (26) INMET divulga previsão para semana de 23 a 30 de novembro de 2026 Previsão para sexta-feira (20), sábado (21), domingo (22) e segunda-feira (23) Previsão para quinta-feira (19) e sexta-feira (20) El Niño impõe desafios ao plantio da soja e chuvas de novembro melhoram o cenário no Tocantins e sul do Pará Previsão para quarta-",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    },
+    {
+      "manchete": "Vai ficar mais difícil se aposentar em 2027? Veja o que muda e como calcular o benefício",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/01/aposentar-em-2027-veja-o-que-muda.ghtml",
+      "assunto": "Regras de aposentadoria passam por mudanças e exigem planejamento dos trabalhadores",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "As regras de transição da aposentadoria do INSS mudam a partir de 1º de janeiro de 2027 com o aumento da idade mínima progressiva e da pontuação exigida.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Exame",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Na regra da idade mínima progressiva, a exigência em 2027 passa a ser de 60 anos de idade e 30 anos de contribuição para as mulheres, e 65 anos de idade e 35 anos de contribuição para os homens.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Exame"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Na regra dos pontos, a soma da idade com o tempo de contribuição exigida em 2027 será de 94 pontos para as mulheres e 104 pontos para os homens.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Exame",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "As modalidades de transição do pedágio de 50%, do pedágio de 100% e da aposentadoria por idade permanecem sem alterações nos requisitos em 2027.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Exame"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A partir de 1º de janeiro de 2027, as regras de transição da aposentadoria do INSS passam a exigir novas idades mínimas progressivas e pontuações mais altas para os trabalhadores que já contribuíam antes da Reforma da Previdência.",
+        "ressalvas": "As matérias detalham o calendário previsto pela Emenda Constitucional nº 103/2019.",
+        "lados": "",
+        "data_do_fato": "01/01/2027",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado pelas fontes recentes de novembro e dezembro de 2026, detalhando as mudanças previstas para o ano de 2027.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Aposentadoria do INSS: veja o que muda nas regras a partir de 2027 | Exame",
+          "url": "https://exame.com/brasil/aposentadoria-do-inss-veja-o-que-muda-nas-regras-a-partir-de-2027",
+          "dominio": "exame.com",
+          "data": "Sun, 29 Nov 2026 17:00:00 GMT",
+          "trecho": "A matéria explica as mudanças nas regras de aposentadoria do INSS a partir de 2027 para trabalhadores que já contribuíam antes da Reforma da Previdência. As alterações afetam principalmente duas regras de transição: idade mínima progressiva e pontuação exigida. O texto detalha os novos requisitos e também menciona quais regras permanecem sem alterações. [...] A partir de 1º de janeiro de 2027, trabalhadores que já contribuíam para o Instituto Nacional do Seguro Social (INSS) antes da Reforma da Previdência, promulgada em novembro de 2019, estarão sujeitos a novas exigências para se aposentar por duas das regras de transição. As alterações envolvem o aumento da idade mínima progressiva e da pontuação exigida para solicitar o benefício. [...] As mudanças fazem parte do calendário previsto pela Emenda Constitucional nº 103/2019, que estabeleceu critérios graduais para a aposentadoria de que",
+          "completo": "Nem todas as modalidades de transição terão alterações no próximo ano (Rafa Neddermeyer/Agência Brasil) Colaboradora Publicado em 29 de novembro de 2026 às 12h40. Última atualização em 29 de novembro de 2026 às 13h02. A matéria explica as mudanças nas regras de aposentadoria do INSS a partir de 2027 para trabalhadores que já contribuíam antes da Reforma da Previdência. As alterações afetam principalmente duas regras de transição: idade mínima progressiva e pontuação exigida. O texto detalha os novos requisitos e também menciona quais regras permanecem sem alterações. A partir de 1º de janeiro de 2027, trabalhadores que já contribuíam para o Instituto Nacional do Seguro Social (INSS) antes da Reforma da Previdência, promulgada em novembro de 2019, estarão sujeitos a novas exigências para se aposentar por duas das regras de transição. As alterações envolvem o aumento da idade mínima progressiva e da pontuação exigida para solicitar o benefício. As mudanças fazem parte do calendário previsto pela Emenda Constitucional nº 103/2019, que estabeleceu critérios graduais para a aposentadoria de quem já estava no mercado de trabalho antes da reforma. As demais modalidades de transição, como os pedágios de 50% e 100% , permanecem sem alterações em 2027. As duas regras que terão novos requisitos são a idade mínima progressiva e a regra dos pontos. Em ambos os casos, as exigências aumentam em relação a 2026. Na regra da idade mínima progressiva, será necessário que as mulheres tenham, no mínimo, 60 anos de idade e 30 anos de contribuição . Para os homens, a exigência será de 65 anos de idade e 35 anos de contribuição. Já na regra dos pontos, a soma da idade com o tempo de contribuição deverá alcançar 94 pontos para as mulheres e 104 pontos para os homens. Também é necessário respeitar o tempo mínimo de contribuição: 30 anos para elas e 35 anos para eles. Essa modalidade combina dois critérios: idade e tempo de contribuição. Enquanto o período mínimo de contribuição permanece fixo em 30 anos para mulheres e 35 anos para homens, a idade exigida aumenta seis meses a cada ano. Em 2027, os homens atingem o limite de 65 anos previsto nessa regra. Para as mulheres, a progressão continuará até 2031, quando a idade mínima chegará a 62 anos. Em 2026, a exigência era de 59 anos e seis meses para mulheres e 64 anos e seis meses para homens. Em 2027, passa a ser de 60 e 65 anos, respectivamente. No ano seguinte, as mulheres precisarão ter 60 anos e seis meses, enquanto a idade masculina permanecerá em 65 anos. Em 2029, o requisito feminino sobe para 61 anos e, em 2030, para 61 anos e seis meses. A progressão termina em 2031, quando as mulheres também precisarão ter 62 anos para solicitar o benefício por essa modalidade. Na regra dos pontos, o trabalhador precisa somar sua idade ao tempo de contribuição para alcançar a pontuação mínima estabelecida para o ano em que pretende se aposentar. A exigência aumenta um ponto por ano para as mulheres e para os homens até atingir os respectivos limites: 100 pontos para elas e 105 para eles. O tempo mínimo de contribuição também precisa ser cumprido, independentemente da pontuação total. Em 2027, por exemplo, uma mulher com 60 anos de idade e 34 anos de contribuição terá 94 pontos. Outra, com 59 anos de idade e 35 anos de contribuição, também alcançará os 94 pontos exigidos. No caso dos homens, um trabalhador com 65 anos de idade e 39 anos de contribuição somará 104 pontos. Em 2026, a exigência era de 93 pontos para mulheres e 103 para homens. Em 2028, passará para 95 e 105 pontos, respectivamente. A pontuação feminina continuará aumentando gradualmente até chegar a 100 pontos em 2033. Para os homens, o limite de 105 pontos será alcançado em 2028 e permanecerá nos anos seguintes. Um detalhe importante é que o INSS considera as frações de idade e de tempo de contribuição em dias, e não apenas os anos completos. Portanto, meses e dias também podem influenciar o cálculo da pontuação. Nem todas as modalidades de transição terão alterações no próximo ano. As regras do pedágio de 50%, do pedágio de 100% e da aposentadoria por idade permanecem com os mesmos requisitos. O pedágio de 50% é destinado aos trabalhadores que, em 13 de novembro de 2019, estavam próximos de completar o tempo mínimo de contribuição: mais de 28 anos para mulheres e mais de 33 anos para homens. Para se aposentar, é necessário completar os 30 anos de contribuição, no caso das mulheres, ou 35 anos, no caso dos homens, além de contribuir com um período adicional equivalente a 50% do tempo que faltava para atingir esse requisito na data da reforma. Essa modalidade não exige idade mínima. Entretanto, o cálculo do benefício considera o fator previdenciário, que leva em conta aspectos como idade, tempo de contribuição e expectativa de vida. Já o pedágio de 100% exige idade mínima de 57 anos para mulheres e 60 anos para homens, além do tempo de contribuição de 30 e 35 anos, respectivamente. A exigência adicional corresponde ao dobro do ",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Regras para aposentadoria mudam em 2027; veja novas exigências do INSS",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/12/01/regras-para-aposentadoria-mudam-em-2027-veja-novas-exigencias-do-inss.ghtm",
+          "dominio": "economia.uol.com.br",
+          "data": "Tue, 01 Dec 2026 08:00:00 GMT",
+          "trecho": "A regra dos pontos continuará aumentando até atingir 100 pontos para mulheres e 105 para homens. Isso significa que poderão solicitar o benefício",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "PF deflagra operação contra ataques cibernéticos a instituições financeiras",
+      "veiculo": "g1 Política",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/01/pf-deflagra-operacao-contra-ataques-ciberneticos-a-instituicoes-financeiras.ghtml",
+      "assunto": "Polícia Federal deflagra operação contra ataques cibernéticos a bancos",
+      "editoria": "Brasil",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Polícia Federal deflagrou uma operação contra ataques cibernéticos a instituições financeiras.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "gov.br",
+              "Metrópoles"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A investigação identificou atuação criminosa coordenada com prejuízo estimado em R$ 3 milhões.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A investigação apontou o emprego de ferramentas de automação e infraestrutura tecnológica internacional.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": true,
+            "veiculos": [
+              "gov.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "A Polícia Federal deflagrou uma operação nesta terça-feira (01/12/2026) contra ataques cibernéticos a instituições financeiras.",
+        "ressalvas": "Detalhes sobre os alvos específicos da operação e prisões não foram integralmente detalhados em todas as fontes.",
+        "lados": "",
+        "data_do_fato": "01/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por fontes oficiais e jornalísticas recentes do dia 01/12/2026.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "PF deflagra operação contra ataques cibernéticos a instituições financeiras - Portal Gov.br",
+          "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-deflagra-operacao-contra-ataques-ciberneticos-a-instituicoes-financeiras",
+          "dominio": "gov.br",
+          "data": "Tue, 01 Dec 2026 10:00:00 GMT",
+          "trecho": "Investigação identificou indícios de atuação criminosa coordenada, com emprego de ferramentas de automação e infraestrutura tecnológica internacional.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "PF investiga ataques cibernéticos contra bancos; prejuízo é de R$ 3 milhões",
+          "url": "https://www.metropoles.com/colunas/mirelle-pinheiro/pf-investiga-ataques-ciberneticos-contra-bancos-prejuizo-e-de-r-3-milhoes",
+          "dominio": "metropoles.com",
+          "data": "Tue, 01 Dec 2026 10:00:00 GMT",
+          "trecho": "Investigação aponta conexões entre os ataques, indicando atuação criminosa coordenada. Uma operação foi deflagrada nesta terça (1º/12)",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "PF firma acordo com Reino Unido para ampliar combate ao crime organizado e tráfico de drogas",
+          "url": "https://timesbrasil.com.br/brasil/operacoes-da-pf/pf-firma-acordo-com-reino-unido-para-ampliar-combate-ao-crime-organizado-e-trafico-de-drogas",
+          "dominio": "timesbrasil.com.br",
+          "data": "Fri, 27 Nov 2026 11:00:00 GMT",
+          "trecho": "PF deflagra operações contra esquemas de lavagem de dinheiro que movimentaram mais de R$ 4,3 bilhões com uso de criptoativos As autoridades",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Alckmin assumirá novo Ministério da Segurança Pública: como ex-rival de Lula virou aposta em área crítica do governo",
+      "veiculo": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0RGJ3OVJsOWxJUzU3ZkNaWHhKVE5EaERPQnNiWkNDSXRLYU02VDRFMDZsVHo3ZV82ald4Y1IwcFhlbmhLa0xYcGhjTkFoR1NXX3JlOHNnNERoVU9VNjRtM3ZPVdIBaEFVX3lxTE8tQzdwdWo5Z0JyQ1FTUkJTaF9hT3J6NEFIWGtNYVFKMmluMVpEc0VSV3JVb3dKcmtvRHFsMldaYk5CVjRidC1BckRZZTNZaGxEcHFXZUNXOGh3b2JQVjZhcWh0eGp4UzJ3?oc=5",
+      "assunto": "Geraldo Alckmin assume novo Ministério da Segurança Pública em área crítica",
+      "editoria": "política",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O vice-presidente Geraldo Alckmin assumirá o novo Ministério da Segurança Pública, criado a partir do desmembramento do Ministério da Justiça e Segurança Pública.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Correio Braziliense",
+              "movimentoeconomico.com.br",
+              "BBC"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A nomeação foi confirmada pelo Palácio do Planalto após convite oficializado pelo presidente Luiz Inácio Lula da Silva em audiência.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Correio Braziliense"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A criação da pasta decorre da aprovação da PEC da Segurança Pública pelo Congresso Nacional em 6 de novembro.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Correio Braziliense"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O vice-presidente Geraldo Alckmin foi confirmado pelo Palácio do Planalto para comandar o novo Ministério da Segurança Pública, que será criado no próximo governo.",
+        "ressalvas": "A efetivação da pasta e do cargo ocorre para o próximo mandato e depende da implementação do desmembramento do atual ministério.",
+        "lados": "",
+        "data_do_fato": "30/11/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, o fato central está amplamente confirmado pelas matérias e a fonte principal traz detalhes oficiais do Palácio do Planalto.",
+        "ajustes": [
+          "rebaixei \"A nomeação foi confirmada pelo Palácio do Planalto…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"A criação da pasta decorre da aprovação da PEC da …\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Alckmin é confirmado para comandar Ministério da Segurança Pública",
+          "url": "https://www.correiobraziliense.com.br/politica/2026/12/7546943-alckmin-e-confirmado-para-comandar-ministerio-da-seguranca-publica.html",
+          "dominio": "correiobraziliense.com.br",
+          "data": "Tue, 01 Dec 2026 03:55:00 GMT",
+          "trecho": "Segundo o Executivo, a PEC, aprovada em 6 de novembro, fortalece a integração do governo federal com os estados e aumenta os recursos destinados à segurança pública. O Planalto afirmou, ainda, que o novo ministério \"complementará esses avanços, reforçando a atuação coordenada no enfrentamento ao crime organizado, às facções e à milícia\". [...] WhatsApp Icon Pesou para a escolha a experiência de Alckmin como governador de São Paulo por quatro mandatos, e o bom trânsito do vice com os governadores, mesmo os de oposição. A pasta será dedicada, principalmente, a combater o crime organizado. Fique por dentro das notícias que importam para você! [...] A escolha do vice-presidente para comandar a Segurança mostra o peso que o tema terá no próximo mandato, como já anunciou Lula. No atual governo, Alckmin foi ministro do Desenvolvimento, Indústria, Comércio e Serviços, e ele teve atuação central ",
+          "completo": "Lula com Alckmin em cerimônia no Palácio do Planalto ontem: recriação do Ministério da Segurança Pública é uma promessa do presidente - (crédito: Cadu Gomes/VPR)\") O vice-presidente Geraldo Alckmin assumirá o Ministério da Segurança Pública, que será criado no ano que vem. A nomeação foi confirmada nessa segunda-feira pelo Palácio do Planalto, em nota, mas já era comentada nos bastidores. Siga o canal do Correio Braziliense no WhatsApp e receba as principais notícias do dia no seu celular. WhatsApp Icon Pesou para a escolha a experiência de Alckmin como governador de São Paulo por quatro mandatos, e o bom trânsito do vice com os governadores, mesmo os de oposição. A pasta será dedicada, principalmente, a combater o crime organizado. Fique por dentro das notícias que importam para você! \"O convite foi oficializado pelo presidente Luiz Inácio Lula da Silva durante audiência na tarde desta segunda-feira, no Palácio do Planalto\", disse a nota. \"A criação do Ministério da Segurança Pública foi um compromisso do presidente Lula a partir da aprovação da PEC (proposta de emenda à Constituição) da Segurança Pública pelo Congresso Nacional\", acrescentou. Segundo o Executivo, a PEC, aprovada em 6 de novembro, fortalece a integração do governo federal com os estados e aumenta os recursos destinados à segurança pública. O Planalto afirmou, ainda, que o novo ministério \"complementará esses avanços, reforçando a atuação coordenada no enfrentamento ao crime organizado, às facções e à milícia\". - Conheça os nomes que devem integrar a nova equipe ministerial de Lula - O nome que ganha força para assumir o Ministério da Justiça no Lula 4 - Lula diz que Trabuco na Fazenda ajudará a desenvolver o país A nova pasta será desmembrada do atual Ministério da Justiça e Segurança Pública (MJSP), comandado por Wellington César Lima e Silva. Além de Alckmin, o promotor Lincoln Gakiya, um dos nomes mais conhecidos no enfrentamento ao PCC, é cotado para assumir a secretaria-executiva, ou seja, ser o \"número dois\" do ministério. A escolha do vice-presidente para comandar a Segurança mostra o peso que o tema terá no próximo mandato, como já anunciou Lula. No atual governo, Alckmin foi ministro do Desenvolvimento, Indústria, Comércio e Serviços, e ele teve atuação central para projetos como o Nova Indústria Brasil (NIB) e a negociação das tarifas comerciais impostas pelos Estados Unidos. Alckmin participou de articulações pela própria PEC da Segurança e para outros projetos do setor, como o Brasil Contra o Crime Organizado, lançado em maio. Ele é o segundo integrante da Esplanada confirmado para o próximo governo, após o anúncio do presidente do Conselho de Administração do Bradesco, Luiz Carlos Trabuco, para o comando do Ministério da Fazenda. O senador e ex-ministro da Educação Camilo Santana (PT-CE), atualmente, lidera as especulações para ser o próximo anunciado, e deve assumir a Casa Civil. A escolha recebeu elogios. O presidente do Senado, Davi Alcolumbre (União-AP), cumprimentou o vice-presidente. \"Desejo êxito nessa missão e reafirmo a disposição do Parlamento para o diálogo e a cooperação em favor da segurança das famílias brasileiras\", declarou. O presidente nacional do PT, Edinho Silva, também se manifestou. \"O presidente Lula cumpre mais um compromisso de campanha e acerta ao escolher Geraldo Alckmin para comandar o novo Ministério da Segurança Pública\", publicou nas redes sociais. Alckmin tem experiência no combate ao crime organizado, embora seu histórico como governador de São Paulo possa ser usado para criticar a nomeação. O crescimento do Primeiro Comando da Capital (PCC), que surgiu nos presídios paulistas, coincide com os seus primeiros mandatos. O então governador adotou medidas que ampliaram o sistema prisional e isolaram lideranças do crime organizado, mas isso não foi suficiente para conter o avanço da facção. Em maio de 2006, logo que Alckmin deixou o Palácio dos Bandeirantes, o PCC iniciou uma onda de ataques e rebeliões em São Paulo, que deixou 564 mortos e 110 feridos, e houve violenta repressão das forças policiais. Entre as mortes, foram registradas execuções. A gestão de Alckmin como governador de São Paulo foi marcada pela redução de homicídios no estado, mas também por índices recordes de violência policial. Em setembro de 2012, ao comentar sobre uma operação da Rondas Ostensivas Tobias Aguiar (Rota) que matou 12 pessoas, o então tucano disse: \"Quem não reagiu está vivo\". O governo de Alckmin também foi criticado pela repressão violenta a protestos e greves em 2013, 2015 e 2016. Saiba Mais Victor Correia Repórter Jornalista formado pela UnB, com especialização em Jornalismo Digital pela FAAP. Repórter de Política no Correio desde 2022, atualmente como setorista no Planalto. Também estagiou em Ciência, Saúde e Tecnologia no Correio entre 2016 e 2018. Victor Correia",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Alckmin comandará novo Ministério da Segurança Pública no quarto governo Lula",
+          "url": "https://movimentoeconomico.com.br/politica/2026/12/01/alckmin-comandara-novo-ministerio-da-seguranca-publica-no-quarto-governo-lula",
+          "dominio": "movimentoeconomico.com.br",
+          "data": "Tue, 01 Dec 2026 10:00:00 GMT",
+          "trecho": "Alckmin assume novo Ministério da Segurança Pública no governo Lula a partir de janeiro de 2025. PEC da Segurança Pública aprovada pelo Congresso autoriza",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Alckmin assumirá novo Ministério da Segurança Pública: como ex-rival de Lula virou aposta em área crítica do governo",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0RGJ3OVJsOWxJUzU3ZkNaWHhKVE5EaERPQnNiWkNDSXRLYU02VDRFMDZsVHo3ZV82ald4Y1IwcFhlbmhLa0xYcGhjTkFoR1NXX3JlOHNnNERoVU9VNjRtM3ZPVdIBaEFVX3lxTE8tQzdwdWo5Z0JyQ1FTUkJTaF9hT3J6NEFIWGtNYVFKMmluMVpEc0VSV3JVb3dKcmtvRHFsMldaYk5CVjRidC1BckRZZTNZaGxEcHFXZUNXOGh3b2JQVjZhcWh0eGp4UzJ3?oc=5",
+          "dominio": "bbc.com",
+          "data": "2026-12-01",
+          "trecho": "Alckmin assumirá novo Ministério da Segurança Pública: como ex-rival de Lula virou aposta em área crítica do governo",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Mega-Sena sorteia oitenta e oito milhões de reais hoje.",
+    "gancho_tela": "Mega-Sena: 88 milhões",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Olha só: a Mega-Sena realiza nesta terça-feira um sorteio com prêmio estimado em oitenta e oito milhões de reais. O valor é uma estimativa e pode mudar dependendo de eventual divisão entre os acertadores.",
+        "tela": "Mega-Sena sorteia oitenta e oito milhões",
+        "editoria": "economia",
+        "destaque": "R$ 88 milhões",
+        "imagens": [
+          "lottery ticket brazil",
+          "lottery machine with balls"
+        ],
+        "imagem_ia": "A lottery ticket and a glowing yellow lottery ball on a wooden table, warm indoor light.",
+        "imagem_prompt": "lottery ticket brazil"
+      },
+      {
+        "noticia": 4,
+        "fala": "E tem mais: o município de Petrópolis teve em novembro um volume de chuva noventa por cento superior ao esperado, segundo dados divulgados nesta terça-feira.",
+        "tela": "Chuva em Petrópolis acima da média",
+        "editoria": "Brasil",
+        "destaque": "+90% de chuva",
+        "imagens": [
+          "petropolis mountains rain",
+          "brazilian city in the rain"
+        ],
+        "imagem_ia": "A foggy mountain city in Brazil under heavy gray rain clouds, cinematic lighting.",
+        "imagem_prompt": "petropolis mountains rain"
+      },
+      {
+        "noticia": 2,
+        "fala": "Agora, economia: as regras de transição da aposentadoria do INSS mudam a partir de primeiro de janeiro de dois mil e vinte e sete. Na regra dos pontos, a soma exigida será de noventa e quatro pontos para as mulheres e cento e quatro pontos para os homens.",
+        "tela": "Novas regras de transição do INSS",
+        "editoria": "economia",
+        "destaque": "94 e 104 pontos",
+        "imagens": [
+          "brazilian social security building",
+          "calculator and retirement papers"
+        ],
+        "imagem_ia": "An office desk in Brazil with a calculator, retirement planning documents, and reading glasses, soft lighting.",
+        "imagem_prompt": "brazilian social security building"
+      }
+    ],
+    "titulo": "Mega-Sena sorteia 88 milhões de reais | Giro 60",
+    "descricao": "Confira as principais notícias do dia, incluindo o prêmio de oitenta e oito milhões da Mega-Sena e as novas regras do INSS.",
+    "pergunta": "O que você faria se ganhasse o prêmio hoje? 👇",
+    "hashtags": [
+      "megasena",
+      "loteria",
+      "inss",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 54,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-01T11:02:42.074Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-01T11:05:36.327Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-01T11:05:41.150Z",
+      "acao": "revisor: aprovar depois de 1 correção(ões)"
+    },
+    {
+      "ts": "2026-12-01T11:05:43.278Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-01T11:05:43.279Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "tentativas": 1,
+    "passos": [
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-01T11:05:41.150Z"
+  },
+  "versao": 2,
+  "telegram_msg": 125,
+  "mensagens": [
+    124,
+    125
+  ],
+  "aprovada_em": "2026-12-01T11:05:43.278Z",
+  "producao_pedida": "2026-12-01T11:05:43.278Z"
+}
