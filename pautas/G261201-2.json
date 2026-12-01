@@ -1,0 +1,696 @@
+{
+  "id": "G261201-2",
+  "criada_em": "2026-12-01T21:11:29.386Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2026-12-02T10:30:00.000Z"
+  },
+  "vence_em": "2026-12-02T11:30:00.000Z",
+  "tema": "Amazônia registra o novembro com mais incêndios desde 2004 · Trabuco faz primeiro discurso público como futuro ministro da Fazenda",
+  "noticias": [
+    {
+      "manchete": "Amazônia tem o novembro com maior número de incêndios desde 2004",
+      "veiculo": "Folha de S.Paulo",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTNRTlpoT2t3MHo3WkRtQ3p2NzNtc0djbUgtdE9yYUJMTXdVMGpYTmlnQkoyUTdwc0NVU2phSmluTFVtWWYteDNDR2cxX01HX2x1OWV5TnhodTh0Wi0zRlZha1hBMUZQblZfUWtmeFUzaEtxQURrQXNaX19TWHA2X0pNQnl5R1VGQlhyX0hoZVNlS2xhVnBlSFdZQUxWV1VuRk43TlV5RDI5X1pHcThjQWdpcVRvWnlq?oc=5",
+      "assunto": "Amazônia registra o novembro com mais incêndios desde 2004",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": true,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Amazônia registrou em novembro de 2026 o maior número de incêndios para o mês desde 2004, com 21.638 focos de calor contabilizados pelo Inpe.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Veja",
+              "Folha",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O STF determinou na segunda-feira que o governo federal tome medidas de urgência contra os incêndios nos estados do Pará e do Maranhão.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Veja",
+              "Folha"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O governo federal anunciou o envio de uma comitiva liderada pelo ministro do Meio Ambiente, João Paulo Capobianco, para a região nesta terça-feira.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Veja",
+              "Folha",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A fumaça dos incêndios cobriu cidades como Manaus, provocando suspensão de aulas e alteração na rotina local.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Veja",
+              "Folha",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "A Amazônia registrou o novembro com o maior número de incêndios desde 2004, acumulando 21.638 focos de calor segundo dados do Inpe divulgados nesta terça-feira.",
+        "ressalvas": "Apesar do recorde para o mês de novembro na série histórica recente citada, os dados acumulados de janeiro até o final de novembro estão abaixo dos observados em 2024.",
+        "lados": "",
+        "data_do_fato": "01/12/2026",
+        "veredito": "PASSA",
+        "motivo": "Fato central devidamente confirmado por múltiplas fontes confiáveis com dados oficiais do Inpe.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Em novembro, Amazônia registra maior número de incêndios desde 2004 | VEJA",
+          "url": "https://veja.abril.com.br/agenda-verde/em-novembro-amazonia-registra-maior-numero-de-incendios-desde-2004",
+          "dominio": "veja.abril.com.br",
+          "data": "Tue, 01 Dec 2026 13:53:07 GMT",
+          "trecho": "Durante o mês, foram contabilizados 21.638 focos de incêndio na parte brasileira da maior floresta tropical do mundo, um recorde desde 2004. A região sofre com uma forte seca associada ao fenômeno El Niño, que resseca a vegetação e favorece a propagação do fogo. As autoridades afirmam que a maioria dos incêndios é provocada pela ação humana. Alguns começam no interior da floresta preservada para mudar o uso da terra para fins de exploração econômica. [...] Em novembro, Amazônia registra maior número de incêndios desde 2004 A região sofre com uma forte seca associada ao fenômeno El Niño, que resseca a vegetação e favorece a propagação do fogo Incêndio na Amazônia: consequência direta das mudanças climáticas A Amazônia brasileira registrou o mês de novembro com o maior número de incêndios para esse período em mais de duas décadas, segundo dados divulgados nesta terça-feira, 1º, pelo Instit",
+          "completo": "Em novembro, Amazônia registra maior número de incêndios desde 2004 A região sofre com uma forte seca associada ao fenômeno El Niño, que resseca a vegetação e favorece a propagação do fogo Incêndio na Amazônia: consequência direta das mudanças climáticas A Amazônia brasileira registrou o mês de novembro com o maior número de incêndios para esse período em mais de duas décadas, segundo dados divulgados nesta terça-feira, 1º, pelo Instituto Nacional de Pesquisas Espaciais (Inpe). Durante o mês, foram contabilizados 21.638 focos de incêndio na parte brasileira da maior floresta tropical do mundo, um recorde desde 2004. A região sofre com uma forte seca associada ao fenômeno El Niño, que resseca a vegetação e favorece a propagação do fogo. As autoridades afirmam que a maioria dos incêndios é provocada pela ação humana. Alguns começam no interior da floresta preservada para mudar o uso da terra para fins de exploração econômica. Além do impacto do fogo sobre a biodiversidade, a fumaça dos incêndios cobre cidades inteiras da região, incluindo Manaus, com mais de 2,3 milhões de habitantes, provoca o fechamento de escolas e afeta a rotina dessas localidades. Na segunda-feira, o Supremo Tribunal Federal determinou que o Governo Federal tome medidas de urgência para combater os incêndios florestais que afetam os estados amazônicos do Pará e do Maranhão. Após essa determinação, o governo do presidente Luiz Inácio Lula da Silva anunciou que, nesta terça-feira, uma comitiva liderada pelo ministro do Meio Ambiente, João Paulo Capobianco, viajará para a região. Apesar do aumento no número de focos de incêndio nos últimos meses, os dados registrados de janeiro até o final de novembro estão bem abaixo dos observados em 2024, ano em que a Amazônia enfrentou a maior seca em décadas. (Com AFP)",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Amazônia: novembro tem recorde de incêndios desde 2004 - 01/12/2026 - Ambiente - Folha",
+          "url": "https://www1.folha.uol.com.br/ambiente/2026/12/amazonia-tem-o-novembro-com-maior-numero-de-incendios-desde-2004.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Tue, 01 Dec 2026 10:59:00 GMT",
+          "trecho": "A Amazônia brasileira teve o novembro com o maior número de incêndios para o mês em mais de duas décadas, segundo dados divulgados nesta terça-feira (1º) pelo Instituto Nacional de Pesquisas Espaciais (Inpe). Durante o mês, foram contabilizados 21.638 focos de incêndio na floresta tropical, um recorde desde 2004. A região sofre com uma forte seca associada ao El Niño, que resseca a vegetação e favorece a propagação do fogo. [...] Autoridades afirmam que a maioria dos incêndios é provocada pela ação humana. Alguns começam no interior da floresta preservada para mudar o uso da terra para fins de exploração econômica. Além do impacto do fogo sobre a biodiversidade, a fumaça dos incêndios cobre cidades da região, entre as quais Manaus, provoca o fechamento de escolas e afeta a rotina dessas localidades. [...] Apesar do aumento no número de focos de incêndio nos últimos meses, os dados regist",
+          "completo": "A Amazônia brasileira teve o novembro com o maior número de incêndios para o mês em mais de duas décadas, segundo dados divulgados nesta terça-feira (1º) pelo Instituto Nacional de Pesquisas Espaciais (Inpe). Durante o mês, foram contabilizados 21.638 focos de incêndio na floresta tropical, um recorde desde 2004. A região sofre com uma forte seca associada ao El Niño, que resseca a vegetação e favorece a propagação do fogo. Autoridades afirmam que a maioria dos incêndios é provocada pela ação humana. Alguns começam no interior da floresta preservada para mudar o uso da terra para fins de exploração econômica. Além do impacto do fogo sobre a biodiversidade, a fumaça dos incêndios cobre cidades da região, entre as quais Manaus, provoca o fechamento de escolas e afeta a rotina dessas localidades. Nesta segunda-feira (30), o ministro Flávio Dino, do Supremo Tribunal Federal (STF), determinou que o Governo Lula (PT) tome medidas de urgência para combater os incêndios florestais que afetam os estados do Pará e do Maranhão. Na decisão, Dino diz que o quadro de queimadas em áreas da Amazônia Legal permanece \"intenso e preocupante\" e que parte delas decorre de ação humana \"prática comumente destinada à degradação progressiva da cobertura vegetal e à facilitação de posterior supressão\". Após essa determinação, o governo Lula anunciou que, nesta terça-feira, uma comitiva liderada pelo ministro do Meio Ambiente, João Paulo Capobianco, viajará para a região. Nesta segunda, o Ministério Público Federal (MPF) anunciou que ingressou com uma ação na Justiça para cobrar da União, do governo paraense, de 28 cidades e de órgãos federais uma resposta à crise gerada pelas queimadas. Segundo o MPF, o presidente do Ibama (Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis), Jair Schmitt, apontou que uma das causas das queimadas é o uso do fogo para limpar pastos e a outra, a utilização para simular a ocupação de terrenos e regularizá-los ilegalmente. Apesar do aumento no número de focos de incêndio nos últimos meses, os dados registrados de janeiro até o final de novembro estão bem abaixo dos observados em 2024, ano em que a Amazônia enfrentou a maior seca em décadas.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Amazônia tem pior novembro de queimadas desde 2004: 'Cenário de guerra'",
+          "url": "https://noticias.uol.com.br/colunas/carlos-madeiro/2026/12/01/amazonia-tem-pior-novembro-de-queimadas-desde-2004-cenario-de-guerra.htm",
+          "dominio": "noticias.uol.com.br",
+          "data": "Tue, 01 Dec 2026 08:30:00 GMT",
+          "trecho": "O MMA (Ministério do Meio Ambiente e Mudança do Clima) informou operações federais resultaram na extinção de 634 incêndios nos estados de Amazonas e Pará e na aplicação de mais de R$ 172 milhões em multas ambientais, conforme dados do Ibama(Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis) consolidados até o dia 24. [...] Assine UOL Amazônia tem pior novembro de queimadas desde 2004: 'Cenário de guerra' Bombeiros tentam conter incêndio florestal em Iranduba (AM)\") Novembro terminou na Amazônia com o maior número de queimadas registradas no mês desde 2004, deixando um rastro de destruição à floresta, morte de animais e poluição em cidades. O governo federal vai enviar uma enviar comitiva interministerial hoje a Santarém (PA) para reforçar as operações de combate ao fogo. [...] Dados do INPE (Instituto Nacional de Pesquisa Espaciais) apontam que foram 21.638 focos n",
+          "completo": "Assine UOL Amazônia tem pior novembro de queimadas desde 2004: 'Cenário de guerra' Bombeiros tentam conter incêndio florestal em Iranduba (AM)\") Novembro terminou na Amazônia com o maior número de queimadas registradas no mês desde 2004, deixando um rastro de destruição à floresta, morte de animais e poluição em cidades. O governo federal vai enviar uma enviar comitiva interministerial hoje a Santarém (PA) para reforçar as operações de combate ao fogo. Dados do INPE (Instituto Nacional de Pesquisa Espaciais) apontam que foram 21.638 focos no mês, mais que o dobro do registrado no ano passado. Veja os dados de novembro por ano: - 2004 - 26.424 (recorde) - 2018 - 8.881 - 2019 - 11.297 - 2020 - 6.321 - 2021 - 5.779 - 2022 - 11.062 - 2023 - 13.940 - 2024 - 14.158 - 2025 - 9.568 - 2026 - 21.638 A situação extrema da Amazônia é um dos reflexos do super El Niño, que deixa a região mais quente e mais seca e faz o fogo se espalhe rapidamente no território. \"É importante dizer que a Amazônia não pega fogo sozinha. O El Niño potencializa a situação, mas não é o causador: tem sempre alguém que risca o fósforo, e esse fogo às vezes atinge áreas muito grandes e difíceis de controlar\", diz Cristiane Mazzetti, coordenadora da frente de Desmatamento Zero do Greenpeace Brasil. Segundo ela, há indicativos de que grande parte desse fogo tem origem criminosa. \"É possível que isso esteja fazendo parte de um processo de grilagem ou conversão dessas áreas que hoje são florestas para uma área de agropecuária. Isso precisa ser apurado com urgência, e os responsáveis devidamente responsabilizados e punidos\", afirma. Avião em ação federal para apagar incêndio florestal na Amazônia Amapá tem pior mês da história A situação atual é particularmente grave no Amapá, que registrou 1.695 queimadas até este dia 29 —o maior número de focos de calor já visto em um mês desde o início das medições do INPE, em 1998. Até então, o pior cenário havia ocorrido em novembro de 2002, com 1.473 registros. \"O que se vê é um cenário devastador, que parece um cenário de guerra\", diz postagem deste domingo da Prefeitura de Laranjal do Jari, citando a situação na comunidade do Iratapuru. \"A natureza destruída, animais atingidos e uma realidade que vai muito além dos limites da comunidade.\" Os impactos dos incêndios atingem todo o município de Laranjal do Jari e preocupam toda a região do Vale do Jari. É muito triste ver de perto a dimensão dessa destruição. Por isso, este também é um momento de conscientização. Precisamos refletir sobre os danos causados pelas queimadas e entender que preservar o meio ambiente é proteger vidas, cuidar da nossa cidade e garantir o futuro das próximas gerações. Segundo o governo do estado, uma força-tarefa com órgãos locais e federais de combate aos incêndios florestais está em ação em Laranjal do Jari, \"de forma ininterrupta para conter chamas, garantir segurança e minimizar impactos ambientais no município\". Prejuízo em Pará e Amazonas O fogo também causa problemas em vários locais da Amazônia. Em Manaus, as aulas da rede pública foram canceladas ontem em razão da fumaça que tornou a qualidade do ar ruim. As atividades presenciais da rede estadual também foram suspensas em 25 municípios do Amazonas. Já o MP-AM (Ministério Público do Amazonas) recomendou aos municípios afetados pela fumaça que suspendam eventos públicos externos e restrinjam atividades físicas ao ar livre. Segundo o governo do estado, a poluição está sendo gerada agora pelos incêndios no Amazonas e também no Pará. Fumaça encobre a cidade de Manaus No Pará, 61 cidades tiveram situação de emergência por incêndios florestais reconhecida pelo governo federal no último dia 15. O estado está em situação de emergência ambiental e climática, decretada por 120 dias em razão da estiagem severa. Ontem, o MPF (Ministério Público Federal) do Pará acionou a Justiça para cobrar uma resposta articulada da União, do governo do Pará e de municípios contra as queimadas no estado. Também ontem, o governo do Pará anunciou vai deslocar mais de 20 brigadistas para a região de Santarém, onde se concentram os focos de incêndio. Uma articulação com o governo federal também prevê o envio de 150 bombeiros militares de outros estados para reforçar as ações no estado. \"Estamos atuando para prevenir os incêndios e também verificar se os focos foram provocados de forma criminosa. A Polícia Militar está integrada aos demais órgãos para apoiar as ações na região\", explicou o comandante-geral da PM, coronel Sérgio Neves. Santarém encoberta por fumaça de queimadas Resposta federal O MMA (Ministério do Meio Ambiente e Mudança do Clima) informou operações federais resultaram na extinção de 634 incêndios nos estados de Amazonas e Pará e na aplicação de mais de R$ 172 milhões em multas ambientais, conforme dados do Ibama(Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis) consolidados até o dia 24. Este ano, diz, foram mobilizados 4.410 brigadistas do Ibama e do ICMBio e mais de",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Queimadas mais que dobram no Pará e no Amazonas e puxam alta no Brasil | G1",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/01/queimadas-incendios-brasil-veja-graficos.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Tue, 01 Dec 2026 03:00:00 GMT",
+          "trecho": "Quase sete em cada dez focos registrados no estado neste ano se concentraram em apenas dois meses: outubro e novembro. Em outubro, foram 12.457 registros, o maior número para o mês desde o início da série histórica. Já novembro acumula 13.408 focos até o dia 29, atrás apenas de 2004, quando o estado contabilizou 15.958 ocorrências durante todo o mês. Queimadas no Pará nos últimos 10 anos. — Foto: Arte/g1 No Amazonas, o número de focos passou de 4.427 para 9.247, uma alta de 109%. [...] Segundo Ane Alencar, diretora de Ciência do Instituto de Pesquisa Ambiental da Amazônia (Ipam), os efeitos do fenômeno começaram a ser sentidos com maior intensidade na região no fim de setembro e se agravaram em outubro e novembro. No Pará, esse período coincide justamente com os meses em que o uso do fogo é tradicionalmente mais intenso nas regiões central e norte do estado. [...] Em 2024, foram 266.224 ",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    },
+    {
+      "manchete": "Os recados de Trabuco em seu 1º discurso público como futuro ministro da Fazenda",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/01/os-recados-de-trabuco-em-seu-1o-discurso-publico-como-futuro-ministro-da-fazenda.ghtml",
+      "assunto": "Trabuco faz primeiro discurso público como futuro ministro da Fazenda",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Luiz Carlos Trabuco fez seu primeiro discurso público como futuro ministro da Fazenda.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Veja",
+              "seudinheiro.com",
+              "Folha"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Trabuco enviou recados ao Congresso, ao Judiciário, ao mercado e ao eleitorado de Lula.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Veja",
+              "seudinheiro.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O futuro ministro afirmou que não vão começar do zero e elogiou antecessores como Haddad e Durigan.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Veja",
+              "seudinheiro.com",
+              "Folha"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "Luiz Carlos Trabuco fez seu primeiro discurso público como futuro ministro da Fazenda nesta terça-feira (01/12/2026), enviando recados ao mercado, Congresso e Judiciário.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "01/12/2026",
+        "veredito": "PASSA",
+        "motivo": "Fato recente, confirmado por múltiplas fontes confiáveis.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Os recados de Trabuco ao Congresso, ao Judiciário, ao mercado e ao eleitorado de Lula",
+          "url": "https://veja.abril.com.br/economia/os-recados-de-trabuco-ao-congresso-ao-judiciario-ao-mercado-e-ao-eleitorado-de-lula",
+          "dominio": "veja.abril.com.br",
+          "data": "Tue, 01 Dec 2026 17:00:00 GMT",
+          "trecho": "Em primeira fala, futuro chefe da Fazenda acena ao Congresso e ao Judiciário, elogia Galípolo e exalta bases deixadas por Haddad e Durigan no governo.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Trabuco estreia como futuro ministro da Fazenda com recado ao mercado: \"não vamos começar do zero\"",
+          "url": "https://www.seudinheiro.com/2026/bolsa-dolar/trabuco-estreia-como-futuro-ministro-da-fazenda-com-recado-ao-mercado-nao-vamos-comecar-do-zero",
+          "dominio": "seudinheiro.com",
+          "data": "Tue, 01 Dec 2026 17:00:00 GMT",
+          "trecho": "Trabuco estreia como futuro ministro da Fazenda com recado ao mercado: “não vamos começar do zero” Escolhido por Lula para assumir a Fazenda, executivo",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Leia íntegra do primeiro discurso de Luiz Carlos Trabuco após escolha como ministro da Fazenda - Folha",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/12/leia-integra-do-primeiro-discurso-de-luiz-carlos-trabuico-apos-nomeacao-como-ministro-da-fazenda.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Tue, 01 Dec 2026 18:00:00 GMT",
+          "trecho": "Futuro ministro destaca sintonia entre política monetária e gestão das contas, e traz elogio a antecessores.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "PT vai apresentar proposta de ajuste fiscal com corte de emendas e economia de R$ 1 trilhão",
+      "veiculo": "Valor Econômico",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPam1NTGdWTVlZQ2N6SF9laDlsZlF0U0ZQb2xFU3FGZGNCY0w0bGNKWEtKczNwMkpNOWcwZjRmSThwSTFtWEl3cEwzazB3NjlfRTl0MzVaNGZ2dWlmbUZUQTZ0MkxkaloxNlFZMVpvcHVES2tsdG10M0lqOGJUQ3FuU1A1MElFdDNweVZMOXZ3N0Joai1LX0JOZWJRdG5oUVJLeG82X0tMSk9CUWU2ZmhXbHgtM1J1eGZlZWVYX2ltRERUcXk0YjQyMjRkYWFXTUNnUXdhUTNR0gHkAUFVX3lxTE1tdWlOR3pRTGpvLTJUZHZldW04aFJobjJvcDgwQnpMb0llVG55ZEdEQVFmNktpXzFzNFVtN2VaRFJwM0F6Zm9Hb2phZV9pNWVoWHNyanI0RWJXVkFpaVBPeU54dGJMbllrUDVkdnNLa0F0X3J0bHRjSm1pMk9VbllUN1E0S0tfMnhPck9zU09SWk9iendwclB2bHNjYzA4NmFRalB6aVVIc3U3Q0ZDeTgyLVR4cjR2VzhZWUpOUzJVSlFDUVd6b2pBSlA4cS1sUXJsNV9GeTk3dVNTYUVaNnE3ajNidg?oc=5",
+      "assunto": "PT prepara proposta de ajuste fiscal com corte de emendas",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O PT prepara uma proposta de ajuste fiscal com o objetivo de alcançar uma economia de até R$ 1 trilhão, incluindo cortes em emendas, gastos e privilégios.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "istoedinheiro.com.br",
+              "InfoMoney",
+              "Valor",
+              "brasil247.com",
+              "revistaforum.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A informação sobre o alvo de economia de até R$ 1 trilhão foi divulgada pelo líder da bancada do PT na Câmara, Pedro Uczai (PT-SC).",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "istoedinheiro.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "As propostas serão discutidas com ministros do governo Lula nesta quarta-feira (2).",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "InfoMoney"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O PT prepara uma proposta de ajuste fiscal para buscar uma economia de até R$ 1 trilhão, prevendo cortes em emendas, privilégios e gastos como supersalários e aposentadorias militares, segundo informações divulgadas pelo partido e por lideranças nesta terça-feira (01/12/2026).",
+        "ressalvas": "A proposta está em elaboração e será discutida com ministros do governo, ainda não tendo sido formalmente implementada.",
+        "lados": "",
+        "data_do_fato": "01/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas matérias recentes e fontes confiáveis, sem extrapolações.",
+        "ajustes": [
+          "rebaixei \"A informação sobre o alvo de economia de até R$ 1 …\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"As propostas serão discutidas com ministros do gov…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "PT prepara ajuste de até R$ 1 trilhão com cortes em gastos e emendas",
+          "url": "https://istoedinheiro.com.br/pacote-ajuste-pt-1-trilhao-militares-supersalarios-emendas",
+          "dominio": "istoedinheiro.com.br",
+          "data": "Tue, 01 Dec 2026 17:00:00 GMT",
+          "trecho": "O pacote de ajuste do PT em elaboração na Câmara dos Deputados mira uma economia de até R$ 1 trilhão, de acordo com o líder da bancada, Pedro Uczai (PT-SC).",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "PT prepara pacote de de ajuste de R$ 1 trilhão com cortes em privilégios e emendas",
+          "url": "https://www.infomoney.com.br/politica/pt-prepara-pacote-de-de-ajuste-de-r-1-trilhao-com-cortes-em-privilegios-e-emendas",
+          "dominio": "infomoney.com.br",
+          "data": "Tue, 01 Dec 2026 17:00:00 GMT",
+          "trecho": "Bancada quer rever gastos com aposentadorias militares e supersalários; propostas serão discutidas com ministros de Lula nesta quarta-feira (2)",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "PT vai apresentar proposta de ajuste fiscal com corte de emendas e economia de R$ 1 trilhão",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPam1NTGdWTVlZQ2N6SF9laDlsZlF0U0ZQb2xFU3FGZGNCY0w0bGNKWEtKczNwMkpNOWcwZjRmSThwSTFtWEl3cEwzazB3NjlfRTl0MzVaNGZ2dWlmbUZUQTZ0MkxkaloxNlFZMVpvcHVES2tsdG10M0lqOGJUQ3FuU1A1MElFdDNweVZMOXZ3N0Joai1LX0JOZWJRdG5oUVJLeG82X0tMSk9CUWU2ZmhXbHgtM1J1eGZlZWVYX2ltRERUcXk0YjQyMjRkYWFXTUNnUXdhUTNR0gHkAUFVX3lxTE1tdWlOR3pRTGpvLTJUZHZldW04aFJobjJvcDgwQnpMb0llVG55ZEdEQVFmNktpXzFzNFVtN2VaRFJwM0F6Zm9Hb2phZV9pNWVoWHNyanI0RWJXVkFpaVBPeU54dGJMbllrUDVkdnNLa0F0X3J0bHRjSm1pMk9VbllUN1E0S0tfMnhPck9zU09SWk9iendwclB2bHNjYzA4NmFRalB6aVVIc3U3Q0ZDeTgyLVR4cjR2VzhZWUpOUzJVSlFDUVd6b2pBSlA4cS1sUXJsNV9GeTk3dVNTYUVaNnE3ajNidg?oc=5",
+          "dominio": "valor.globo.com",
+          "data": "2026-12-01",
+          "trecho": "PT vai apresentar proposta de ajuste fiscal com corte de emendas e economia de R$ 1 trilhão",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "PT prepara pacote fiscal para economizar R$ 1 trilhão e reduzir privilégios",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTlVfaXBsRVhlbFJnbWFMOWg0MFhneEQtWXpwMnVtS3g5OGRCalk1c0pLM0ZsNEZOUzd1Rm1nT2pqZWJfY3FfMVJ4Z29zc09nMm15d01sWWdhem5SZ0UzNXFjUEtlUnIwckNlUWJMV2kwTkczVFBhMXRGWllJMkhYYm1xQWszNERrZDlrRUNKVk1LMWR5c0stekdFQmh1SmExQnVIbXB3dzVTYnV3andF?oc=5",
+          "dominio": "brasil247.com",
+          "data": "2026-12-01",
+          "trecho": "PT prepara pacote fiscal para economizar R$ 1 trilhão e reduzir privilégios",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Contra cortes sociais, PT propõe plano de R$ 1 trilhão focado em militares e supersalários",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9SSkxtNlYxb19KZ0FIQVZ1WW5SS016MUd5djN1TzdvLTQ0QXpnVGFvOElxb3FLeXcyMjVEc29WUGpTN21YNTdmTU1HeDR2WF9XUjUtZUw1TllLdFhsTmJkM29ma2FLTE9SWFRZdTZaVQ?oc=5",
+          "dominio": "revistaforum.com.br",
+          "data": "2026-12-01",
+          "trecho": "Contra cortes sociais, PT propõe plano de R$ 1 trilhão focado em militares e supersalários",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Comissão do SUS rejeita PrEP injetável contra HIV após ministro anunciar compra",
+      "veiculo": "Folha de S.Paulo",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRXRYVnE5MXNXY2dkVzdZblVJYi1oS1h3SFR5clZsZnRYcEhlaGdjbV8tOWJJUG8xVHJrQXlwSHJHalYxQ0FSa0hzLWx6SHluT2R5SExvQmp0dHI4a09FRjJjTGduMG9lWGxtenE2QjVhdXRJSTBOaGRqT2ZBT3dDWi1BNHp5aDVkdl9fZm5wYVEzclhwS3lrOUFEZ3BzVXBUNEkyMGFQZkhPbEowVU1HMzhkTUYyMmlMTllvXy1rWWRvem4zemtTQWFHeWdLeW9uczFVNGRDVQ?oc=5",
+      "assunto": "Comissão do SUS rejeita PrEP injetável contra HIV após anúncio",
+      "editoria": "saúde e ciência",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A comissão do SUS rejeitou a PrEP injetável contra o HIV após o ministro anunciar a compra.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Folha",
+              "redeutv.com.br",
+              "diariodecuiaba.com.br",
+              "noticiasaominuto.com.br",
+              "onortedegoias.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A Conitec apontou o impacto orçamentário como principal razão para a decisão.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Folha"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O injetável reduziu entre 66% e 89% o risco de infecção pelo HIV em comparação à PrEP oral, e cerca de 83% preferiram o injetável.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "jusconsulta.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "A comissão do SUS rejeitou a PrEP injetável contra o HIV após o ministro anunciar a compra.",
+        "ressalvas": "A matéria da Folha está incompleta no trecho sobre a razão ('para não').",
+        "lados": "",
+        "data_do_fato": "01/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente e está amplamente confirmado pelas fontes e manchetes.",
+        "ajustes": [
+          "rebaixei \"A Conitec apontou o impacto orçamentário como prin…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "HIV: comissão do SUS rejeita PrEP injetável - 01/12/2026 - Folha - UOL",
+          "url": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/comissao-do-sus-rejeita-prep-injetavel-contra-hiv-apos-ministro-anunciar-compra.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Tue, 01 Dec 2026 14:00:00 GMT",
+          "trecho": "Comissão do SUS rejeita PrEP injetável contra HIV após ministro anunciar compra. Conitec apontou impacto orçamentário como principal razão para não",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Conitec rejeita injetável contra HIV no SUS após reviravolta na votação",
+          "url": "https://www.jusconsulta.com.br/noticias/conitec-rejeita-injetavel-contra-hiv-no-sus-apos-reviravolta-na-votacao",
+          "dominio": "jusconsulta.com.br",
+          "data": "Tue, 01 Dec 2026 10:00:00 GMT",
+          "trecho": "o injetável reduziu entre 66% e 89% o risco de infecção pelo HIV em comparação à PrEP oral. cerca de 83% preferiram o injetável.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Comissão do SUS rejeita PrEP injetável contra HIV após ministro anunciar compra",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPczdVYW1GTnJpdkR5UUlTRTMzWkZ0NDZqN3VJbW5iYmdXQ1E1RjhxUzJvcDJzYXJyZDJjbzdPWmJlMVVUVXRqSW9nM0loYXdCRzZHaW9KWl9iTFdmckxBRXV1N0swblJDeEhPQjR3QmRyektDUjRkVk45NGcycFRyTTA4OXN2U3B1MTNWTG5fLWtRY0JoQlhpVEFlZjJGczFuVkRZMw?oc=5",
+          "dominio": "redeutv.com.br",
+          "data": "2026-12-01",
+          "trecho": "Comissão do SUS rejeita PrEP injetável contra HIV após ministro anunciar compra",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Comissão do SUS rejeita PrEP injetável contra HIV após ministro anunciar compra",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZExHQ2ZQU2V4aEI0NFY5M2NpVW0tQjdTaTJONDZCNHV4Z3JIeVd6Yi13OE1lOUE2blVhVnZKR1A4Nk8yVkQ4XzBNbWVjT1kxTlRqRDN2cUhWc1pGeDJnblYyVGNxZ3lWMzRySjBvV05qVHRWQTNOTDYwbXRLYVZ6S2VxMy1sWElpLUctTDZpT2pzbjUwLWtBTHR0NTV3MVd4Yk9wQ2QyTDRTdVZ4X0V4elFXb09seXktOVRzVkI4cHNuV3QtblE?oc=5",
+          "dominio": "diariodecuiaba.com.br",
+          "data": "2026-12-01",
+          "trecho": "Comissão do SUS rejeita PrEP injetável contra HIV após ministro anunciar compra",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Comissão do SUS rejeita PrEP injetável contra HIV após ministro anunciar compra",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQm4tdlJLVndmWHlBOUVEaXl4bGc3eThCUmhMemdtd2RQelpqTXptNFl0TGdsazMwWHRBQUNmQU5Ceng5Ul9CRDJTNjhMRjFhYzFUWXRNOVdDbkhyQXBHVFZOUGgya2ZWcC1lTVFKVjQyeWFmS256S3VsQVppRXc0ZHhZYXdGemt1azZwclZnU1lJRzFQWXp4ell5UHFmWjVVT0V3NUtxQUx5QkdMTmh2by1XQmhPc0o1dDJ4MHNUOHJXak91TURDMXRB?oc=5",
+          "dominio": "noticiasaominuto.com.br",
+          "data": "2026-12-01",
+          "trecho": "Comissão do SUS rejeita PrEP injetável contra HIV após ministro anunciar compra",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Comissão do SUS rejeita PrEP injetável contra HIV após ministro anunciar compra",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONnAxTTQtVHpTWnZRbmRLZnU2QUpJc1lDa3dsUnFNWVk4S2piS2Vuc2FwTW41bWRSSWloM1FGM3NfdzAxaENFeTNxT2VZNC16ZTBKVVhVUmgwYlAwaGlCdHFjcW1mZjBHY2M1N2p3TkVYVm5IWUdFRFpBZWZZMFFENHViUGZKdXFYUmF1SjdvY2lPck9mS3VrZFIxSDlFaFhPV0FrUy1lS2VXRkdveVE?oc=5",
+          "dominio": "onortedegoias.com.br",
+          "data": "2026-12-01",
+          "trecho": "Comissão do SUS rejeita PrEP injetável contra HIV após ministro anunciar compra",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Exame simples de fezes pode reduzir em até 43% as mortes por câncer de intestino; veja como funciona",
+      "veiculo": "Jornal Correio",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb01GUXFjZ283c3M3cHQxZlpqYXZ5Y2JDV0hWNlN5UXZzbk1NUThlajZ4NG92OG91bWRCSlVzLWxXeFFKOGExQ3Q2U2lOZHlBS09JWURaQlhyMlRsTE5qTXg5a1dEX2lXdDdjZmJmQ3NxUVU4MUdIdzJfcjlvTXIxWmhDc0JSUEkwRWlIV2dlQ2FaTXhETi1GcE4zQTRFeGUtbmRlN3NWZ3J3b2V2bEJwNE43UHRYQUxBQWhlSzFfSmpFLTRpaXJiN1BzY1FFaDM4OFFFNC1MSTUycDA?oc=5",
+      "assunto": "Exame simples de fezes reduz mortes por câncer de intestino",
+      "editoria": "saúde e ciência",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Um exame simples de fezes pode reduzir em até 43% as mortes por câncer de intestino.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "em.com.br",
+              "correio24horas.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O exame é feito em pessoas sem sintomas para encontrar a doença no início.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "em.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O procedimento utiliza uma amostra de fezes.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "correio24horas.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Exames de fezes podem reduzir em até 43% o risco de morte por câncer de intestino.",
+        "ressalvas": "Detalhes sobre a metodologia exata e abrangência dos estudos não foram detalhados nas chamadas.",
+        "lados": "",
+        "data_do_fato": "01/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por mais de uma matéria recente e é relevante.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Exame de fezes pode reduzir em até 43% as mortes por câncer de intestino",
+          "url": "https://www.em.com.br/bem-viver/2026/11/7546726-exame-de-fezes-pode-reduzir-em-ate-43-as-mortes-por-cancer-de-intestino.html",
+          "dominio": "em.com.br",
+          "data": "Mon, 30 Nov 2026 21:00:00 GMT",
+          "trecho": "exames feitos em pessoas sem sintomas para encontrar a doença no início, pode reduzir em até 43% o risco de morte por câncer colorretal, também chamado de câ",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Exame simples de fezes pode reduzir em até 43% as mortes por câncer de intestino; veja como funciona",
+          "url": "https://www.correio24horas.com.br/saude/exame-simples-de-fezes-pode-reduzir-em-ate-43-as-mortes-por-cancer-de-intestino-veja-como-funciona-1226",
+          "dominio": "correio24horas.com.br",
+          "data": "Tue, 01 Dec 2026 08:00:00 GMT",
+          "trecho": "simples de fezes pode reduzir em até 43% as mortes por câncer de intestino; simples, feito a partir de uma amostra de fezes, pode ajudar a reduzir o risco de",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Amazônia bate recorde de incêndios em novembro.",
+    "gancho_tela": "Recorde de incêndios na Amazônia",
+    "cenas": [
+      {
+        "noticia": 4,
+        "fala": "A Amazônia registrou o novembro com o maior número de incêndios desde dois mil e quatro. Foram vinte e um mil seiscentos e trinta e oito focos de calor contabilizados pelo Inpe. O STF determinou medidas urgentes do governo no Pará e no Maranhão. A fumaça cobriu Manaus e suspendeu aulas na região.",
+        "tela": "Recorde de incêndios na Amazônia em novembro",
+        "editoria": "Brasil",
+        "destaque": "21.638 focos",
+        "imagens": [
+          "amazon rainforest wildfire smoke",
+          "brazilian Amazon forest fire aerial",
+          "smoke over Manaus city"
+        ],
+        "imagem_ia": "dense smoke rising over the green canopy of the Amazon rainforest, hazy sky over a Brazilian river, realistic documentary style",
+        "imagem_prompt": "amazon rainforest wildfire smoke"
+      },
+      {
+        "noticia": 1,
+        "fala": "Luiz Carlos Trabuco fez seu primeiro discurso público como futuro ministro da Fazenda. Ele enviou recados ao mercado e ao Congresso, e elogiou antecessores.",
+        "tela": "Trabuco faz primeiro discurso como ministro",
+        "editoria": "Economia",
+        "destaque": "Novo ministro da Fazenda",
+        "imagens": [
+          "brazilian flag and financial buildings",
+          "brasilia government buildings architecture"
+        ],
+        "imagem_ia": "modern corporate meeting room in Brazil with a blurry background of financial documents, professional lighting",
+        "imagem_prompt": "brazilian flag and financial buildings"
+      },
+      {
+        "noticia": 2,
+        "fala": "O PT prepara uma proposta de ajuste fiscal para buscar uma economia de até um trilhão de reais, incluindo cortes em emendas e gastos.",
+        "tela": "PT prepara ajuste de até R$ 1 trilhão",
+        "editoria": "Economia",
+        "destaque": "Até R$ 1 tri",
+        "imagens": [
+          "brazilian currency banknotes",
+          "congress building brasilia architecture"
+        ],
+        "imagem_ia": "brazilian real banknotes stacked neatly on a wooden table with blurred financial charts in the background, professional studio lighting",
+        "imagem_prompt": "brazilian currency banknotes"
+      }
+    ],
+    "titulo": "Amazônia registra recorde de incêndios em novembro | Giro 60",
+    "descricao": "A Amazônia bateu recorde de incêndios para o mês de novembro com mais de vinte e um mil focos segundo o Inpe. Veja os destaques do dia.",
+    "pergunta": "Você sentiu o impacto da fumaça na sua cidade? 👇",
+    "hashtags": [
+      "amazonia",
+      "incendios",
+      "noticias",
+      "brasil"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 52,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-01T21:11:29.386Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-01T21:13:43.255Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-01T21:13:59.149Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- detalhe "
+    },
+    {
+      "ts": "2026-12-01T21:14:03.731Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-01T21:14:05.976Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-01T21:14:05.976Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (3 problemas)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-01T21:14:03.731Z"
+  },
+  "versao": 3,
+  "telegram_msg": 134,
+  "mensagens": [
+    133,
+    134
+  ],
+  "aprovada_em": "2026-12-01T21:14:05.976Z",
+  "producao_pedida": "2026-12-01T21:14:05.976Z"
+}
