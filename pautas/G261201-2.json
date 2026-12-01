@@ -600,7 +600,8 @@
           "smoke over Manaus city"
         ],
         "imagem_ia": "dense smoke rising over the green canopy of the Amazon rainforest, hazy sky over a Brazilian river, realistic documentary style",
-        "imagem_prompt": "amazon rainforest wildfire smoke"
+        "imagem_prompt": "amazon rainforest wildfire smoke",
+        "sem_imagem": true
       },
       {
         "noticia": 1,
@@ -670,6 +671,10 @@
     {
       "ts": "2026-12-01T21:18:01.476Z",
       "acao": "revisor: refazer vídeo (no vídeo: A imagem do Capitólio dos EUA na notícia 2 (segundos 29-33) não combina com um assunto sobre o Ministério da Fazenda no Brasil. · no vídeo: )"
+    },
+    {
+      "ts": "2026-12-01T21:21:53.482Z",
+      "acao": "revisor: refazer vídeo (no vídeo: No segundo 11, a imagem de um prédio em Copacabana não combina com a notícia de incêndios na Amazônia.)"
     }
   ],
   "descartes_edicao": 0,
@@ -694,23 +699,15 @@
     134
   ],
   "aprovada_em": "2026-12-01T21:14:05.976Z",
-  "producao_pedida": "2026-12-01T21:18:01.476Z",
+  "producao_pedida": "2026-12-01T21:21:53.482Z",
   "revisor_video": {
-    "refeitos": 1,
+    "refeitos": 2,
     "motivos": [
-      "no vídeo: A imagem do Capitólio dos EUA na notícia 2 (segundos 29-33) não combina com um assunto sobre o Ministério da Fazenda no Brasil.",
-      "no vídeo: A imagem do Capitólio dos EUA se repete na notícia 3 (segundos 40-42)."
+      "no vídeo: No segundo 11, a imagem de um prédio em Copacabana não combina com a notícia de incêndios na Amazônia."
     ],
-    "trocas": [
-      {
-        "cena": 2,
-        "termos": "brazilian ministry of finance building brasilia"
-      },
-      {
-        "cena": 3,
-        "termos": "brazilian currency real banknotes economy"
-      }
-    ],
-    "sem_imagem": []
+    "trocas": [],
+    "sem_imagem": [
+      1
+    ]
   }
 }
