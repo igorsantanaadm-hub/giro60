@@ -609,11 +609,10 @@
         "editoria": "Economia",
         "destaque": "Novo ministro da Fazenda",
         "imagens": [
-          "brazilian flag and financial buildings",
-          "brasilia government buildings architecture"
+          "brazilian ministry of finance building brasilia"
         ],
-        "imagem_ia": "modern corporate meeting room in Brazil with a blurry background of financial documents, professional lighting",
-        "imagem_prompt": "brazilian flag and financial buildings"
+        "imagem_ia": "brazilian ministry of finance building brasilia",
+        "imagem_prompt": "brazilian ministry of finance building brasilia"
       },
       {
         "noticia": 2,
@@ -622,11 +621,10 @@
         "editoria": "Economia",
         "destaque": "Até R$ 1 tri",
         "imagens": [
-          "brazilian currency banknotes",
-          "congress building brasilia architecture"
+          "brazilian currency real banknotes economy"
         ],
-        "imagem_ia": "brazilian real banknotes stacked neatly on a wooden table with blurred financial charts in the background, professional studio lighting",
-        "imagem_prompt": "brazilian currency banknotes"
+        "imagem_ia": "brazilian currency real banknotes economy",
+        "imagem_prompt": "brazilian currency real banknotes economy"
       }
     ],
     "titulo": "Amazônia registra recorde de incêndios em novembro | Giro 60",
@@ -668,6 +666,10 @@
     {
       "ts": "2026-12-01T21:14:05.976Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-01T21:18:01.476Z",
+      "acao": "revisor: refazer vídeo (no vídeo: A imagem do Capitólio dos EUA na notícia 2 (segundos 29-33) não combina com um assunto sobre o Ministério da Fazenda no Brasil. · no vídeo: )"
     }
   ],
   "descartes_edicao": 0,
@@ -692,5 +694,23 @@
     134
   ],
   "aprovada_em": "2026-12-01T21:14:05.976Z",
-  "producao_pedida": "2026-12-01T21:14:05.976Z"
+  "producao_pedida": "2026-12-01T21:18:01.476Z",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: A imagem do Capitólio dos EUA na notícia 2 (segundos 29-33) não combina com um assunto sobre o Ministério da Fazenda no Brasil.",
+      "no vídeo: A imagem do Capitólio dos EUA se repete na notícia 3 (segundos 40-42)."
+    ],
+    "trocas": [
+      {
+        "cena": 2,
+        "termos": "brazilian ministry of finance building brasilia"
+      },
+      {
+        "cena": 3,
+        "termos": "brazilian currency real banknotes economy"
+      }
+    ],
+    "sem_imagem": []
+  }
 }
