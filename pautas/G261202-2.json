@@ -1,0 +1,806 @@
+{
+  "id": "G261202-2",
+  "criada_em": "2026-12-02T21:18:55.752Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2026-12-03T10:30:00.000Z"
+  },
+  "vence_em": "2026-12-03T11:30:00.000Z",
+  "tema": "Dinheiro esquecido na Caixa: veja como verificar valores no novo app · São Paulo em alerta para chuvas fortes até domingo · Nova caneta emagrecedora brasileira recebe aval da Anvisa · Relator apresenta parecer por redução da maioridade penal para 16 anos",
+  "noticias": [
+    {
+      "manchete": "Dinheiro esquecido na Caixa? Veja como verificar se você tem algum valor no novo app",
+      "veiculo": "InfoMoney",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcDZ4VnNEdnBoTHo5S0o1VUFkRWxSa2VVMlhpcnRZaS1ka2tMa0Ezd3l6S1EyUHotTUluLXo4SzdLdWVCWE9OeWtRdnFHWU9BTjhUa3prWG9ZRmo3ZGRvYXIySW9qd2R2QVFnUVBRUm1DTG9XeW1Ya2xqUFlTd0xoQjV6SHZFWWvSAYwBQVVfeXFMT2hwenhLN1AwUl9pT2JHMnpSX0J5aEtSMFItU2tuQUhSSnJKR0JVdHNCUFNQcWxTWDlQQ1VhLWRHUlBsZUhQV1lzRW9ISUVWREVQNU5CWjdWZGdZc0pxNGgtQnY2TXRTUVVYUXRjUGE0dXhqdkllbHpsUkQ5aHVybjR5TFZoc1hCdGtlRWI?oc=5",
+      "assunto": "Dinheiro esquecido na Caixa: veja como verificar valores no novo app",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Clientes da Caixa Econômica Federal relataram nas redes sociais ter encontrado valores esquecidos em contas antigas após acessarem o novo aplicativo da instituição.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles",
+              "Exame"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A Caixa esclareceu que os valores são do próprio cliente e não se tratam de golpe ou resgate especial.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles",
+              "Exame"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Para verificar o saldo, é necessário baixar o novo aplicativo da Caixa, informar o CPF e telefone, realizar confirmação biométrica e cadastrar uma senha.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Clientes da Caixa relataram nas redes sociais ter encontrado valores esquecidos em contas antigas após acessarem o novo aplicativo da instituição, segundo reportagens publicadas em 01 e 02 de dezembro de 2026.",
+        "ressalvas": "Os valores encontrados correspondem a recursos de transferências, depósitos ou benefícios anteriores que permaneceram nas contas, e não a novos pagamentos realizados pelo banco.",
+        "lados": "",
+        "data_do_fato": "01/12/2026 e 02/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, amplamente confirmada por mais de uma matéria confiável e descreve o fato de forma precisa sem extrapolar os dados fornecidos.",
+        "ajustes": [
+          "rebaixei \"Para verificar o saldo, é necessário baixar o novo…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Clientes relatam saldo esquecido em novo app da Caixa. Saiba como consultar",
+          "url": "https://www.metropoles.com/brasil/clientes-relatam-saldo-esquecido-em-novo-app-da-caixa-saiba-como-consultar",
+          "dominio": "metropoles.com",
+          "data": "Tue, 01 Dec 2026 23:34:00 GMT",
+          "trecho": "Para verificar se há algum saldo disponível em contas da Caixa, o cliente deve: 1. Baixar o aplicativo Novo App Caixa na Play Store, para celulares Android, ou na App Store, para dispositivos iOS. 2. Clicar em “Entrar” e informar o CPF e o número de telefone. 3. Realizar a confirmação biométrica pelo próprio celular. 4. Cadastrar uma senha de acesso. [...] Clientes da Caixa Econômica Federal relataram nas redes sociais ter encontrado valores esquecidos em contas antigas do banco após acessarem o novo aplicativo da instituição. As quantias variam de alguns centavos a mais de R$ 7 mil. Os valores encontrados pelos usuários correspondem a recursos de transferências, depósitos ou benefícios anteriores que permaneceram nas contas. Portanto, não se trata de novos pagamentos realizados pelo banco. [...] Após concluir o procedimento, o usuário será direcionado à tela inicial do aplicativo. Caso ",
+          "completo": "Brasil Clientes relatam saldo esquecido em novo app da Caixa. Saiba como consultar Novo aplicativo reúne contas da Caixa e permite consultar saldos antigos que podem ter sido esquecidos pelos clientes Mulher preta com as unhas pintadas de azul segurando celular com o aplicativo da Caixa aberto na tela - Metrópoles Clientes da Caixa Econômica Federal relataram nas redes sociais ter encontrado valores esquecidos em contas antigas do banco após acessarem o novo aplicativo da instituição. As quantias variam de alguns centavos a mais de R$ 7 mil. Os valores encontrados pelos usuários correspondem a recursos de transferências, depósitos ou benefícios anteriores que permaneceram nas contas. Portanto, não se trata de novos pagamentos realizados pelo banco. Para verificar se há algum saldo disponível em contas da Caixa, o cliente deve: 1. Baixar o aplicativo Novo App Caixa na Play Store, para celulares Android, ou na App Store, para dispositivos iOS. 2. Clicar em “Entrar” e informar o CPF e o número de telefone. 3. Realizar a confirmação biométrica pelo próprio celular. 4. Cadastrar uma senha de acesso. Após concluir o procedimento, o usuário será direcionado à tela inicial do aplicativo. Caso existam valores disponíveis nas contas vinculadas, os saldos poderão ser consultados na plataforma. Entre no canal de WhatsApp do Metrópoles Receba no seu email as notícias de Boletim Metrópoles Frequência de envio: Diário Ver todas Ver todas as newsletters Na rede social X, uma pessoa afirmou ter encontrado R$ 7.130,98 em uma conta poupança da instituição. Segundo o usuário, o dinheiro havia sobrado de uma operação de venda de um imóvel, mas acabou esquecido. Nos comentários da publicação, outra pessoa afirmou ter encontrado R$ 1.621. Em outra postagem, um usuário compartilhou um saldo de R$ 4.234,79. Lançado em novembro, o aplicativo foi desenvolvido para reunir gradualmente produtos e serviços que antes estavam distribuídos em diferentes plataformas da instituição. Segundo a Caixa, a proposta é oferecer uma experiência mais simples, integrada, segura e personalizada. Com isso, os clientes podem consultar saldos e extratos, fazer transferências via Pix, pagar contas, acessar cartões, verificar empréstimos e consultar benefícios sociais em um só lugar. O app reúne, por exemplo, contas pessoais que já estavam disponíveis no aplicativo anterior da Caixa e no Caixa Tem.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Novo app da Caixa vira caça a 'dinheiro esquecido'; veja como consultar seu saldo",
+          "url": "https://exame.com/invest/minhas-financas/novo-app-da-caixa-vira-caca-a-dinheiro-esquecido-veja-como-consultar-seu-saldo",
+          "dominio": "exame.com",
+          "data": "Wed, 02 Dec 2026 18:00:00 GMT",
+          "trecho": "Caixa diz que os valores são do próprio cliente e não um golpe nem um resgate especial; veja como conferir se há saldo em seu nome.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Veja como saber se tem dinheiro esquecido do FGTS no novo aplicativo da Caixa - Folha",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/12/veja-como-saber-se-tem-dinheiro-esquecido-do-fgts-no-novo-aplicativo-da-caixa.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Wed, 02 Dec 2026 16:00:00 GMT",
+          "trecho": "Caso os valores não apareçam logo na tela inicial, você pode fazer uma busca específica por contas do FGTS (Fundo de Garantia do Tempo de Serviço). Para isso,",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "SP está em alerta para chuvas até domingo, com risco de deslizamentos",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sp-esta-em-alerta-para-chuvas-ate-domingo-com-risco-de-deslizamentos",
+      "assunto": "São Paulo em alerta para chuvas fortes até domingo",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O estado de São Paulo entrou em alerta para tempestades e chuvas frequentes de moderada a forte intensidade até o próximo domingo, segundo a Defesa Civil estadual.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7,
+              8
+            ],
+            "independentes": 7,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "jornalcruzeiro.com.br",
+              "atribuna.com.br",
+              "istoe.com.br",
+              "band.com.br",
+              "thmais.com.br",
+              "novaimprensa.com"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O órgão aponta risco de deslizamentos de terra, alagamentos, enxurradas e inundações, principalmente no leste paulista.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              7,
+              8
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "thmais.com.br",
+              "novaimprensa.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Desde outubro, 15 pessoas perderam a vida em São Paulo por causa das chuvas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "istoe.com.br"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O estado de São Paulo entrou em alerta para chuvas frequentes e tempestades até domingo, com risco de deslizamentos e alagamentos, segundo a Defesa Civil.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "02/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, amplamente confirmada por múltiplas fontes confiáveis e preenche todos os requisitos de segurança do Giro 60.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "SP está em alerta para chuvas até domingo, com risco de deslizamentos | Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sp-esta-em-alerta-para-chuvas-ate-domingo-com-risco-de-deslizamentos",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Wed, 02 Dec 2026 18:00:00 GMT",
+          "trecho": "Segundo a Defesa Civil estadual, há previsão de precipitações frequentes, com intensidade de moderada a forte, acompanhadas de raios, rajadas de vento e possibilidade de granizo isolado. O órgão alerta para o risco de deslizamentos de terra, alagamentos, enxurradas e inundações, principalmente no leste paulista, onde chove desde o último sábado. Regiões mais atingidas A atenção deve ser redobrada nas regiões de: [...] Meio Ambiente SP está em alerta para chuvas até domingo, com risco de deslizamentos São Paulo (SP), 06/11/2024 - Chuva forte atinge o centro de São Paulo no final da tarde. Foto: Paulo Pinto/Agência Brasil O estado de São Paulo entrou em alerta para tempestades nesta quarta-feira (2), com duração até o domingo (6). [...] - Barretos, - Franca, - Ribeirão Preto, - Araraquara, - Campinas, - Região Metropolitana de São Paulo, - Vale do Paraíba, - Litoral Norte, - Baixada Santis",
+          "completo": "Meio Ambiente SP está em alerta para chuvas até domingo, com risco de deslizamentos São Paulo (SP), 06/11/2024 - Chuva forte atinge o centro de São Paulo no final da tarde. Foto: Paulo Pinto/Agência Brasil O estado de São Paulo entrou em alerta para tempestades nesta quarta-feira (2), com duração até o domingo (6). Segundo a Defesa Civil estadual, há previsão de precipitações frequentes, com intensidade de moderada a forte, acompanhadas de raios, rajadas de vento e possibilidade de granizo isolado. O órgão alerta para o risco de deslizamentos de terra, alagamentos, enxurradas e inundações, principalmente no leste paulista, onde chove desde o último sábado. Regiões mais atingidas A atenção deve ser redobrada nas regiões de: - Barretos, - Franca, - Ribeirão Preto, - Araraquara, - Campinas, - Região Metropolitana de São Paulo, - Vale do Paraíba, - Litoral Norte, - Baixada Santista e - Serra da Mantiqueira. Nesta quarta-feira (2), as pancadas devem ocorrer de forma irregular. Na quinta-feira (3), a previsão indica chuva em áreas mais abrangentes e com maiores volumes, principalmente na faixa leste do estado. Na sexta-feira (4), voltam as pancadas isoladas, com maior intensidade de novo no sábado, nas regiões central e leste, especialmente na porção norte. Ocorrências Desde outubro, 15 pessoas perderam a vida em São Paulo por causa das chuvas. Em Jaú uma pessoa foi arrastada por uma enxurrada na terça-feira (1) e morreu. Em Lins, dois ocupantes de um carro foram arrastados com o veículo para um córrego e não resistiram. Mais de dez cidades da região enfrentaram alagamentos e deslizamentos até o momento. Inmet mantém aviso de grande perigo para tempestades na Região Sul 20/07/2026 - Tempestade , chuva , chuvas , Nuvens de chuva , tempo fechado . Foto: Rafa Neddermeyer/ Agência Brasil Petrópolis teve em novembro volume de chuva 90% superior ao esperado Perópolis (RJ), 06/04/2025 - Limpeza de ruas após fortes chuvas. Foto: Prefeitura de Petrópolis/Divulgação Bonecos com computadores e smartphones são vistos em frente às palavras “Inteligência Artificial IA” nesta ilustração tirada em 19 de fevereiro de 2024. REUTERS/Dado Ruvic/Ilustração/Foto de arquivo Educação IA: riscos ligados à privacidade lideram preocupações de brasileiros Brasília (DF), 02/12/2026 - Padre Julio Lancellotti é atingido por spray de pimenta em SP. Frame padrejulio.lancellotti/Instagram São Paulo (SP), 06/11/2024 - Chuva forte atinge o centro de São Paulo no final da tarde. Foto: Paulo Pinto/Agência Brasil Meio Ambiente SP está em alerta para chuvas até domingo, com risco de deslizamentos Rio de Janeiro (RJ) 12/05/2024 - Polícia Federal fecha garimpos clandestinos na Terra Indígena Kayapó, no Pará Foto: Policía Federal/Divulgação Brasília (DF) 11/04/2023 Fachada do palácio do Supremo Tribunal Federal (STF) Foto: Fabio Rodrigues-Pozzebom/ Agência Brasil Brasília (DF) 02/12/2026 O ministro da Previdência Social, Wolney Queiroz, participa do programa Bom Dia, Ministro Foto: Fabio Rodrigues-Pozzebom/ Agência Brasil Ver mais",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Defesa Civil alerta para chuvas fortes na região até domingo - Jornal Cruzeiro do Sul",
+          "url": "https://www.jornalcruzeiro.com.br/sorocaba/noticias/2026/12/768952-defesa-civil-alerta-para-chuvas-ventos-e-granizo-na-regiao-ate-domingo.html",
+          "dominio": "jornalcruzeiro.com.br",
+          "data": "Wed, 02 Dec 2026 12:00:00 GMT",
+          "trecho": "A Defesa Civil do Estado de São Paulo alerta para a continuidade das chuvas em todo o território paulista entre hoje (2) e domingo (6).",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Chuva intensa já tem data para atingir o litoral de São Paulo e o restante do Estado em dezembro; veja quando",
+          "url": "https://www.atribuna.com.br/cidades/chuva-intensa-ja-tem-data-para-atingir-o-litoral-de-s-o-paulo-e-o-restante-do-estado-em-dezembro-veja-quando-1.538788",
+          "dominio": "atribuna.com.br",
+          "data": "Wed, 02 Dec 2026 13:00:00 GMT",
+          "trecho": "O alerta foi emitido pela Defesa Civil Estadual, que prevê chuva frequente até domingo (6). Clique aqui para seguir agora o canal de A Tribuna no WhatsApp",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Notícias - CGE",
+          "url": "https://www.cgesp.org/v3/noticias.jsp",
+          "dominio": "cgesp.org",
+          "data": "Wed, 02 Dec 2026 07:00:00 GMT",
+          "trecho": "No decorrer da manhã, áreas de instabilidade associadas a uma frente fria, que estão se deslocando rapidamente pelo Vale do Ribeira e região de Itapetininga atingem a Capital paulista e região metropolitana. Há previsão de chuva em forma de pancadas generalizadas com intensidade moderada a forte, e potencial para formação de alagamentos e rajadas de vento. O tempo permanece instável no restante a tarde e a noite com mais chuva, mas com curtos períodos de melhoria. A máxima hoje alcança os 29°C, [...] Áreas de instabilidade que estão se deslocando da região de Sorocaba já provocam chuva moderada a forte entre São Roque, Mairinque, Itapevi e Barueri. Esse sistema está se deslocando rapidamente para a Capital paulista e vai provocar chuva forte com potencial para rajadas de vento acima dos 50 Km/h e chuva com forte intensidade. Há potencial para formação de alagamentos e transbordamentos de",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "São Paulo entra em alerta para tempestades até domingo; chuvas já mataram 15",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR2hPTnBXRXlObGM3cHZ1SDY0SGd5WDluaVFJMmxWN3NRaVVHaWotM043ekxfLWEyQ0RSWEJzMnNZSG1TUGdaNmxLT0w1cGJGaFRWV2R1Uzh4SjNsZDJOTUIwQmxaMUpVRXpkLXk4RElVLVkwV1NYbFgyLWNOSjBPZA?oc=5",
+          "dominio": "istoe.com.br",
+          "data": "2026-12-02",
+          "trecho": "São Paulo entra em alerta para tempestades até domingo; chuvas já mataram 15",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Defesa Civil mantém alerta de chuvas, ventos e granizo em SP até domingo",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb3lVYnVjc2pjaFBKTTVWWm1JaDVRWDVCLV95d3JTVkh1UE4yLU5sY25pamZyVVBlNl9DZ0QwMjhENjcycTJ6QVhoY04zMGJ0ZXNHVnJvdzdENUtvSHp3Z1JZNm83VVRsYTRhcmM4Nm5VUEZSdl9OU3VoRlcwNDNjSUJHMUdCQnBPOFdxREFUZy1hdmROdW9kRFNEOHFaVzBKLTNlNFVFSGlpZDg?oc=5",
+          "dominio": "band.com.br",
+          "data": "2026-12-02",
+          "trecho": "Defesa Civil mantém alerta de chuvas, ventos e granizo em SP até domingo",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "São Paulo tem alerta de chuva forte até domingo e risco de deslizamentos",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdGVVMFhmdTYxUGR1U3FzeGR2cm5oMTl0RmMzRkVyWWNBU2hBdkZBTk1kTFpJOVF3eEMxN3pidkkzU2hydHNCU3BIX2VkV01lancxQ3oyUG9PU0N2X0ltQ1NUQTg3bm51dnMzMWRXOUJmajVYNFhzOFFaazJwNEJOdF9PRTdXQnhHOUNhZUxMUVUzaHllVnFabjlSY2VLdV9RZ1gxemMxYw?oc=5",
+          "dominio": "thmais.com.br",
+          "data": "2026-12-02",
+          "trecho": "São Paulo tem alerta de chuva forte até domingo e risco de deslizamentos",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Defesa Civil alerta para continuidade de chuvas fortes, raios e risco de deslizamentos no Litoral Norte até domingo (6)",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPX0ZhZVdPQkQ2cmJqR3EyenZFLTlMckpzYm9sYXZ4NnRSTEYyNFhfY0tzRUVzQnZXYnR5dVpOa1JZTl8zbUwtYmJ6eVRZc3dNTmJLRWZObFNWUXpHQllNaWpVU242NGdhd3NhQVJYby1SVlJSOG1xVi01OUdqM2ZzWE14WjdpenFNUlozT240UXFVR0JCVnFvczJkUjFVNjVzaXJfM0FkalpPbE5FeEpxeHpJRTBKZlJPTmlRMjdnY25ndnhCdE9jbzVGTEl0d1J3UC1SWGpXdlk1aDVIaHpmTC0wS0tGUXdZUEE?oc=5",
+          "dominio": "novaimprensa.com",
+          "data": "2026-12-02",
+          "trecho": "Defesa Civil alerta para continuidade de chuvas fortes, raios e risco de deslizamentos no Litoral Norte até domingo (6)",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Nova caneta emagrecedora brasileira recebe aval da Anvisa; conheça",
+      "veiculo": "Terra",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVDhkX1N4S1dxYWpxc0tIY2xuOW9XTk9BcDVBRWhiWUlLUHRXNDB4YnhNX0hIWXJMV2cwb2ZjTnRWXzh4Y2UxZTFESzUxSl9GaDNmQWJuUkxENU5ZNGhGcTVDV0gwV3RROGppdm9ZMFB3MmhvRnhmNmthS3M5MzNPdDliQVFiMHlWZzJyck1CUGJaT005dkpjREttb1lkbWhrMGpWTndHU1JyNUdZWk5SOV92Q0dhaEZ6QmdsX0tPdGZLSk1nWl9iRjlLVHNTX0hoM1VJQ3VRaG1tZzlBUEJkWlUtZ1hZU2sxTVkxdw?oc=5",
+      "assunto": "Nova caneta emagrecedora brasileira recebe aval da Anvisa",
+      "editoria": "saúde e ciência",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Anvisa aprovou o registro da caneta emagrecedora Moduclick, desenvolvida pela farmacêutica Althaia.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              7
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "Estadão",
+              "istoae.com.br",
+              "portalterradaluz.com.br",
+              "Gazeta do Povo",
+              "ig.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O Moduclick é apontado como a primeira caneta emagrecedora de uma indústria farmacêutica brasileira.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              4,
+              7
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "istoae.com.br",
+              "Gazeta do Povo",
+              "ig.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A Anvisa aprovou o registro do Moduclick, nova caneta emagrecedora da indústria farmacêutica brasileira Althaia.",
+        "ressalvas": "A matéria [3] aponta divergências sobre preços e disponibilidade imediata, informando que os valores e datas de lançamento ainda não foram divulgados oficialmente.",
+        "lados": "",
+        "data_do_fato": "30/11/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas matérias recentes e oficiais sobre a aprovação do medicamento pela Anvisa.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Nova caneta emagrecedora brasileira recebe aval da Anvisa; conheça",
+          "url": "https://www.estadao.com.br/economia/negocios/nova-caneta-emagrecedora-brasileira-recebe-aval-da-anvisa-conheca",
+          "dominio": "estadao.com.br",
+          "data": "Wed, 02 Dec 2026 18:00:00 GMT",
+          "trecho": "Nova caneta emagrecedora brasileira recebe aval da Anvisa; lança a caneta emagrecedora Moduclick, aprovada pela Anvisa, Com preços a partir de R$ 400,",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Anvisa aprova primeira caneta emagrecedora brasileira com foco em obesidade; conheça",
+          "url": "https://istoae.com.br/noticia/6272/anvisa-aprova-primeira-caneta-emagrecedora-brasileira-com-foco-em-obesidade-conheca",
+          "dominio": "istoae.com.br",
+          "data": "Mon, 30 Nov 2026 21:00:00 GMT",
+          "trecho": "Com previsão de chegada às farmácias ainda em 2026, o Moduclick será a primeira caneta emagrecedora de uma indústria farmacêutica brasileira e será apresentada",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Anvisa aprova duas novas canetas de GLP-1 em 2026",
+          "url": "https://portalterradaluz.com.br/principal/saude-anvisa-aprova-duas-novas-canetas-de-semaglutida-e-liraglutida",
+          "dominio": "portalterradaluz.com.br",
+          "data": "Mon, 30 Nov 2026 12:04:30 GMT",
+          "trecho": "Tags: Anvisa, novas canetas emagrecedoras, semaglutida, liraglutida, Moduclick, Conlira, canetas de GLP-1, medicamentos para obesidade, tratamento da obesidade, medicamentos para diabetes, diabetes tipo 2, agonistas do receptor GLP-1, Ozempic, Wegovy, Saxenda, Victoza, Althaia, Farma Vision, indústria farmacêutica, mercado farmacêutico, registro de medicamentos, Diário Oficial da União, DOU, saúde no Brasil, medicamentos injetáveis, emagrecimento, controle do peso, receita médica, vigilância [...] A medida foi adotada pela Anvisa diante do crescimento do uso desses medicamentos sem acompanhamento profissional e da preocupação com a utilização inadequada. Embora sejam popularmente conhecidos como canetas emagrecedoras, esses produtos podem provocar efeitos adversos, como náuseas, vômitos e diarreia. Também existem riscos menos frequentes, mas potencialmente graves, como a pancreatite agud",
+          "completo": "Com as novas autorizações, Brasil chega a 27 canetas dessa classe aprovadas em 2026. Foto: Farma Conde 30 de novembro de 2026 – A Agência Nacional de Vigilância Sanitária (Anvisa) aprovou o registro de dois novos medicamentos injetáveis à base de semaglutida e liraglutida, substâncias utilizadas em tratamentos de diabetes tipo 2 e obesidade. As autorizações foram publicadas no Diário Oficial da União (DOU) desta segunda-feira (30). Os novos produtos são o Moduclick, da farmacêutica Althaia, e o Conlira, da Farma Vision. Com as duas aprovações, o número de canetas dessa classe de medicamentos registradas pela agência em 2026 chega a 27. As substâncias fazem parte dos agonistas do receptor de GLP-1, grupo de medicamentos que imita a ação de um hormônio produzido naturalmente pelo intestino. Esses produtos atuam no controle da glicose no sangue e dos mecanismos relacionados à fome e à saciedade. A ampliação dos registros aumenta a quantidade de alternativas disponíveis para o mercado farmacêutico brasileiro e pode estimular a concorrência entre fabricantes. Entretanto, a aprovação sanitária não significa que os medicamentos estarão imediatamente disponíveis nas farmácias ou que haverá redução automática dos preços. As datas de lançamento e os valores de comercialização dos dois produtos ainda não foram divulgados. &gt;&gt;&gt;SIGA O YOUTUBE DO PORTAL TERRA DA LUZ &lt;&lt;&lt; As autorizações publicadas no Diário Oficial da União contemplam dois medicamentos com princípios ativos diferentes: Embora os dois produtos pertençam à classe dos agonistas do receptor de GLP-1, possuem características específicas que precisam ser consideradas na indicação médica. As indicações terapêuticas e os esquemas de tratamento não são necessariamente iguais. Um medicamento autorizado para diabetes tipo 2, por exemplo, não está automaticamente aprovado para o tratamento da obesidade. A entrada de novos medicamentos amplia a concorrência em um segmento que ganhou destaque no mercado farmacêutico brasileiro nos últimos anos. A liraglutida é o princípio ativo de medicamentos conhecidos, como o Saxenda, indicado para o controle do peso, e o Victoza, utilizado no tratamento da diabetes tipo 2. Já a semaglutida está presente em produtos como Ozempic, indicado para diabetes tipo 2, e Wegovy, aprovado para o controle do peso. Mesmo quando utilizam princípios ativos já conhecidos, os novos medicamentos precisam passar pela avaliação da Anvisa para demonstrar o cumprimento dos requisitos de qualidade, segurança e eficácia exigidos para o registro sanitário. A autorização permite que os produtos avancem nas etapas necessárias para a comercialização, mas não estabelece uma data para a chegada às farmácias. Também não há garantia de que os novos registros provocarão uma queda imediata nos preços. O impacto dependerá da efetiva entrada dos medicamentos no mercado, das estratégias comerciais dos fabricantes e do nível de concorrência. No Brasil, os preços máximos dos medicamentos são regulados pela Câmara de Regulação do Mercado de Medicamentos (CMED). A aprovação dos novos medicamentos ocorre no contexto de uma estratégia da Anvisa iniciada em agosto de 2025 para acelerar a avaliação de pedidos de registro de produtos à base de semaglutida e liraglutida. A iniciativa foi motivada por uma solicitação do Ministério da Saúde e busca ampliar as possibilidades de acesso aos tratamentos, além de fortalecer a capacidade de abastecimento do mercado nacional. A estratégia também está relacionada às ações do Complexo Econômico-Industrial da Saúde (Ceis), que procura estimular o desenvolvimento e a produção de tecnologias consideradas estratégicas para o país. Para colocar a iniciativa em prática, a agência publicou o Edital de Chamamento nº 12/2025, que estabeleceu critérios para priorizar a análise dos pedidos de registro desses medicamentos. Ao longo de 2026, a Anvisa autorizou diferentes versões das substâncias, envolvendo fabricantes nacionais e estrangeiros. Em setembro, por exemplo, a agência aprovou dois medicamentos genéricos à base de liraglutida da farmacêutica EMS, vinculados aos produtos Olire, indicado para obesidade, e Lirux, utilizado no tratamento da diabetes tipo 2. A liraglutida e a semaglutida pertencem à classe dos agonistas do receptor de GLP-1. Apesar de apresentarem mecanismos de ação semelhantes, existem diferenças na duração do efeito e na frequência de aplicação. O GLP-1 é um hormônio produzido pelo intestino e liberado após a alimentação. Ele participa do controle da glicose no sangue e dos mecanismos que regulam a fome e a saciedade. Os medicamentos que imitam a ação desse hormônio estimulam a liberação de insulina quando os níveis de glicose estão elevados, retardam o esvaziamento do estômago e atuam em regiões do cérebro relacionadas ao apetite. Esses efeitos podem contribuir para o controle da diabetes tipo 2 e para a redução do peso corporal, quando há indicação clínica. Uma das principais diferenças entre as duas substânc",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Primeira caneta emagrecedora brasileira à base de semaglutida sintética é aprovada pela Anvisa",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWGVxQjgxMHFiWEo0QUYtV3RDWERxbGV2M2d6VjljMXREWTRDNlh3ZExiTEVKNm10a0tqZ3UxLU4tQy10b0JxeThPZlVGbFFISnR2OTVBZEkxdVhoRl9TNUl3UXVHd2NJRzhGSkdhdW9JNVk0VkszdW9KSVQydzJKNE1fbHpYQTFQWnAxOEg2Ui1ndHA3Y0FOdkRVTGVUZjBYTHhR?oc=5",
+          "dominio": "gazetadopovo.com.br",
+          "data": "2026-12-02",
+          "trecho": "Primeira caneta emagrecedora brasileira à base de semaglutida sintética é aprovada pela Anvisa",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "PF investiga diretor da Anvisa por esquema com canetas emagrecedoras",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLWQ0Ym93SXVKeTh1MFhTN2hUN054aXRGejNFRGd3ZEtxRUpDRmE3c1paNURkNmpIbE1MSmVrSVlHb2JVNmt0M1E2MDBJNHNUM3hYWnBmREV5dXk3bXhVNzA3NUo0c2l0NTEzZExXVGtiNWQtN2ZrVTRzbGxHRUdSQV9HWmt5eTNaVXJUT3U4eW5xdUZyUFpBdExpVW1mYllQRWEySi1rMDhFdWk5cEthRmQ1TWlCUjY2UlhjeGMzWmNfX3h6NW1wSndBY0dUSDBF?oc=5",
+          "dominio": "diariodepernambuco.com.br",
+          "data": "2026-12-02",
+          "trecho": "PF investiga diretor da Anvisa por esquema com canetas emagrecedoras",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Anvisa aprova primeira caneta sintética indicada para perda de peso",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTHp6a0RJWGNWaFpZSjJkVm1XQU5GdjFaX2p6NTdOMXg5UzVjOTF4QkJqc0lQRG5yZ1E5aTBDbWJ5V2hYTU9MM0drMTVSTmRiS1dYLXA2OGhFamNJTWdYOUhNQ2U4dVU5X1NjX0NMX0pSR3RMU3EzcTc5bkxKTnJKaS1KMFg0YW5HUzJYVkstbkxfN1lGSi03cklvVm5SWHMteEtJV0JQR0d0VEd0LVdHR19oOW5uVDFGdzcwRUxkLXZxZw?oc=5",
+          "dominio": "opovo.com.br",
+          "data": "2026-12-01",
+          "trecho": "Anvisa aprova primeira caneta sintética indicada para perda de peso",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Anvisa aprova primeira caneta emagrecedora brasileira para tratar obesidade; veja o que se sabe sobre o me...",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTE9DVzl2R0l5YmdhTW5TQk5XSkxJby16RGZ5YlFvQXhpZmg0Rkxldml1STlHY0tPcVFpWGlMWDdUSi14azF4N0hIdU8xTEpCbFN1VjQ3anlrcHBIaDlDVFNLX21KRXp2dllSamRXdDlCWTE1SGpZaXhOQ2gyTGwtSmM1TGJYMURwXzVZTHktWmQtdVN4enlUak1ZYkxEemQtZE1MTWhobWVNLXlfMkJkTXcxNFZRN2hCUUJSNklHTlZ4OWlVZWg2VUoyamxnSlpKSHVBUW1Vc2RRQThBVFNXaDhJY2RhdVXSAecBQVVfeXFMUExPQ1c5dkdJeWJnYU1uU0JOV0pMSW8tekRmeWJRb0F4aWZoNEZMZXZpdUk5R2NLT3FRaVhpTFg3VEoteGsxeDdISHVPMUxKQmxTdVY0N2p5a3BwSGg5Q1RTS19tSkV6dnZZUmpkV3Q5QlkxNUhqWWl4TkNoMkxsLUpjNUxiWDFEcF81WUx5LVpkLXVTeHp5VGpNWWJMRHpkLWRNTE1oaG1lTS15XzJCZE13MTRWUTdoQlFCUjZJR05WeDlpVWVoNlVKMmpsZ0paSkh1QVFtVXNkUUE4QVRTV2g4SWNkYXVV?oc=5",
+          "dominio": "selecoes.ig.com.br",
+          "data": "2026-12-02",
+          "trecho": "Anvisa aprova primeira caneta emagrecedora brasileira para tratar obesidade; veja o que se sabe sobre o me...",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Relator apresenta parecer por redução da maioridade penal para 16 anos",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/relator-apresenta-parecer-por-reducao-da-maioridade-penal-para-16-anos",
+      "assunto": "Relator apresenta parecer por redução da maioridade penal para 16 anos",
+      "editoria": "Brasil",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O relator apresentou parecer pela redução da maioridade penal para 16 anos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "Estadão"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O relator da PEC é Mendonça Filho.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles",
+              "O Globo",
+              "UOL"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "Um pedido de vista adiou a votação do texto.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              4
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Estadão"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O texto prevê que adolescentes de 16 a 18 anos cumpram pena em locais separados dos adultos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "Estadão"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O relator Mendonça Filho apresentou parecer favorável à redução da maioridade penal de 18 para 16 anos.",
+        "ressalvas": "A votação foi adiada após um pedido de vista.",
+        "lados": "",
+        "data_do_fato": "02/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas matérias recentes do dia 02/12/2026.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Maioridade penal: relator deve apresentar parecer com redução para 16 anos",
+          "url": "https://www.metropoles.com/brasil/maioridade-penal-relator-deve-apresentar-parecer-com-reducao-para-16-anos",
+          "dominio": "metropoles.com",
+          "data": "Wed, 02 Dec 2026 07:00:00 GMT",
+          "trecho": "Propostas em análise: o relator Mendonça Filho defende a redução de 18 para 16 anos, enquanto outras PECs preveem responsabilização em casos de crimes hediondos",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Relator da PEC da maioridade penal deve apresentar parecer com redução para 16 anos para todos os crimes",
+          "url": "https://oglobo.globo.com/politica/noticia/2026/12/02/relator-da-pec-da-maioridade-penal-deve-apresentar-parecer-com-reducao-para-16-anos-para-todos-os-crimes.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Wed, 02 Dec 2026 03:00:00 GMT",
+          "trecho": "Relator da PEC da maioridade penal deve apresentar parecer com redução para 16 anos para todos os crimes. Mendonça Filho não deve contemplar proposta",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Relator apresenta parecer pela redução da maioridade penal para 16 anos",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/02/camara-pec-maioridade-penal-comissao-especial.ghtm",
+          "dominio": "noticias.uol.com.br",
+          "data": "Wed, 02 Dec 2026 18:00:00 GMT",
+          "trecho": "Mendonça Filho sugeriu que adolescentes de 16 a 18 anos incompletos fiquem presos em locais separados aos de adultos.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Relator apresenta parecer da PEC da Maioridade Penal e pedido de vista adia votação; veja o texto",
+          "url": "https://www.estadao.com.br/brasil/relator-apresenta-parecer-da-pec-da-maioridade-penal-veja-o-que-esta-no-texto",
+          "dominio": "estadao.com.br",
+          "data": "Wed, 02 Dec 2026 20:00:00 GMT",
+          "trecho": "O texto apresentado reduz a maioridade para 16 anos, com a possibilidade de que pessoas entre 16 e 18 anos cumpram a pena em estabelecimentos penais separados",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Erros de boa-fé na reforma tributária não terão multa, diz Receita",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/erros-de-boa-fe-na-reforma-tributaria-nao-terao-multa-diz-receita",
+      "assunto": "Erros de boa-fé na reforma tributária não terão multa, diz Receita",
+      "editoria": "economia",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Empresas que cometerem erros de boa-fé na transição da reforma tributária não sofrerão punições com cobrança de multa em 2027, segundo a Receita Federal.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "independentes": 8,
+            "oficial": false,
+            "veiculos": [
+              "gazeta24h.com",
+              "correiodopovo.com.br",
+              "Folha",
+              "investnews.com.br",
+              "fatosonline.com.br",
+              "Agência Brasil",
+              "cartacapital.com.br",
+              "acritica.net",
+              "tvguararapes.com.br"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O secretário da Receita Federal, Robinson Barreirinhas, descartou o adiamento do início da reforma tributária, marcado para 1º de janeiro de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Folha",
+              "fatosonline.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Empresas que cometerem erros de boa-fé na transição da reforma tributária não sofrerão punições com cobrança de multa em 2027, segundo a Receita Federal.",
+        "ressalvas": "A tolerância aplica-se a dúvidas relevantes e erros sem ocultação de dados, conforme especificado pelo secretário.",
+        "lados": "",
+        "data_do_fato": "02/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas fontes e trata-se de um anúncio recente da Receita Federal.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Erros de boa-fé na reforma tributária não terão multa, diz Receita",
+          "url": "https://gazeta24h.com/erros-de-boa-fe-na-reforma-tributaria-nao-terao-multa-diz-receita",
+          "dominio": "gazeta24h.com",
+          "data": "Wed, 02 Dec 2026 19:00:00 GMT",
+          "trecho": "Erros de boa-fé na reforma tributária não terão multa, empresas que cometerem erros de boa-fé na transição da reforma tributária não sofrerão punições em 2027.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Erros de boa-fé na reforma tributária não têm multa, diz Receita",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/economia/erros-de-boa-fe-na-reforma-tributaria-nao-tem-multa-diz-receita-1.1769841",
+          "dominio": "correiodopovo.com.br",
+          "data": "Wed, 02 Dec 2026 20:00:00 GMT",
+          "trecho": "As empresas que cometerem erros de boa-fé na transição da reforma tributária não sofrerão punições em 2027. A Receita Federal e o Comitê Gestor do Imposto sobre",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Receita não vai punir quem agir de boa-fé, diz secretário - 28/11/2026 - Economia - Folha",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/11/secretario-da-receita-descarta-adiar-inicio-da-reforma-tributaria-e-diz-que-nao-punira-erros-de-boa-fe.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Sat, 28 Nov 2026 23:00:00 GMT",
+          "trecho": "Reforma tributária Secretário da Receita descarta adiar início da reforma tributária e diz que não punirá erros de boa-fé - Barreirinhas afirma que órgão está pronto para novo modelo e já mapeou setores que enfrentam dificuldades - Fisco vai garantir aos contribuintes que, no primeiro ano, eventuais erros não serão punidos com a cobrança de multa Brasília [...] Segundo ele, o órgão já mapeou setores que enfrentam dificuldades ou atraso em seus sistemas e, por isso, vêm pleiteando o adiamento. A ideia é ajudá-los no processo de migração, sem prejudicar as empresas que já conseguiram se preparar e estão prontas para a virada de chave. A Receita também vai garantir ao contribuinte que, no primeiro ano, não serão punidos com cobrança de multa eventuais erros no recolhimento da CBS (Contribuição sobre Bens e Serviços). [...] Valerá no primeiro ano? Isso. Será uma portaria, um decreto? Estou d",
+          "completo": "Reforma tributária Secretário da Receita descarta adiar início da reforma tributária e diz que não punirá erros de boa-fé - Barreirinhas afirma que órgão está pronto para novo modelo e já mapeou setores que enfrentam dificuldades - Fisco vai garantir aos contribuintes que, no primeiro ano, eventuais erros não serão punidos com a cobrança de multa Brasília O secretário da Receita Federal, Robinson Barreirinhas, afirma à Folha que o órgão está preparado para a largada da reforma tributária do consumo, em 1º de janeiro de 2027, e descarta o adiamento da migração para o novo sistema. Segundo ele, o órgão já mapeou setores que enfrentam dificuldades ou atraso em seus sistemas e, por isso, vêm pleiteando o adiamento. A ideia é ajudá-los no processo de migração, sem prejudicar as empresas que já conseguiram se preparar e estão prontas para a virada de chave. A Receita também vai garantir ao contribuinte que, no primeiro ano, não serão punidos com cobrança de multa eventuais erros no recolhimento da CBS (Contribuição sobre Bens e Serviços). \"Tire a dúvida com o Fisco, mas, se for uma dúvida relevante, aja de boa-fé. Se ele seguir essa orientação num caso de uma dúvida razoável e lá na frente a Receita, o Comitê Gestor, falar 'não é assim não, é de tal jeito', ele não será punido \", diz. O sr. está com frio na barriga para a virada de chave para o novo sistema? Eu sou um cara muito zen. A minha preocupação é que as expectativas estejam calibradas. Em janeiro vai ter um monte de gente reclamando? Vai, sim. A boa notícia é que a gente já monitorou quem pode vir a ter problema, estamos nos antecipando. Há pressão de setores pelo adiamento da reforma. Existe essa possibilidade? Está descartado. O que nós estamos fazendo é ouvindo, com muito cuidado, todas as preocupações. Os setores que estão tendo mais dificuldade de preparar os seus sistemas, que talvez seja o maior gargalo, nós estamos endereçando. Por exemplo, adiamos exigências de determinados documentos fiscais desses setores. Como o sr. imagina que será o começo de 2027? Há grande preocupação com o risco de quebra e também a questão de eventual choque de preços. Em questão de instabilidade de sistemas da Receita, a gente está absolutamente tranquilo. A gente teve que sair de um sistema do zero para um que vai processar 70 bilhões de documentos. Já está chegando a 40 bilhões de documentos, então já está correndo em força total. São milhões de lançamentos por segundo. O sistema é absolutamente robusto. Os sistemas das empresas também estão bem tranquilos na maior parte dos casos. Os documentos já estão sendo emitidos. A gente não subestima as dificuldades de alguns setores. A maior parte das empresas está preparada ou muito próxima. Nós temos 22 milhões de CNPJs ativos. Se 1% tiver muito problema, é muita gente. Cada ponto percentual são 220 mil empresas. Só que é muito mais fácil ajudar esse percentual pequeno de empresas do que adiar para todo mundo. O dano seria muito maior. De que forma? O Tribunal de Contas da União calculou R$ 10 bilhões de cashback \\[devolução do tributo] que nós vamos ter nesse \\[primeiro] ano. A gente vai abrir mão? Não é ganho da população mais humilde com a isenção da cesta básica, é cashback mesmo, é devolução ou aquele valor que já não é cobrado na conta de água, luz, celular. \\[Para a] indústria, a gente vai adiar o fim do IPI por mais um ano? Não vai cobrar? O dano é muito maior. Quantas pessoas devem se beneficiar desse cashback? São 70 milhões de pessoas. É muita gente. Eu estou sendo bastante realista, até porque em janeiro vai ter gente chateada, reclamando, mas a gente tem que lidar com isso. Estamos mandando dezenas de milhares de correspondências eletrônicas para empresas que já têm os documentos processados no sistema, mas ainda não estão destacando adequadamente a CBS. Estamos com essa parceria muito boa com o Conselho Federal de Contabilidade, para orientar os profissionais. E a questão da precificação? O próprio ministro falou que tem essa preocupação, sim, mas que é algo transitório. No momento em que a reforma estiver implementada, naturalmente as empresas vão verificar que não há um aumento de carga tributária, pelo contrário. A indústria talvez seja o setor mais óbvio. Quando há um desconhecimento ou receio, é possível que a empresa, para se proteger, aumente o preço. O remédio para isso é educação, é orientação. Imagina que ela aumenta o preço e o concorrente dela não aumenta, o concorrente dela diminui o preço fazendo a conta corretamente. Ela vai perder negócio. As empresas vão poder errar e isso não será considerado \\[para cobrança de multa]? Sim, isso vai ser adotado. Para mim, isso é o coração do que a gente está fazendo nos próximos dias. A empresa não precisa se preocupar, porque o pessoal fala \"precisa ter um ato conjunto esclarecendo tal coisa\". O que vai solucionar é dizer: tire a dúvida com o Fisco, mas, se for uma dúvida relevante, aja de boa-fé. Não esconda os dados. Emita documento fiscal sem omitir nenh",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Reforma tributária: como será avaliada a 'boa-fé' das empresas em 2027",
+          "url": "https://investnews.com.br/economia/reforma-tributaria-boa-fe-conformidade",
+          "dominio": "investnews.com.br",
+          "data": "Wed, 02 Dec 2026 18:00:00 GMT",
+          "trecho": "As empresas que fazem parte do programa e agem de boa-fé ficam protegidas de multa em alguns erros cometidos na adaptação às novas regras. Desde novembro, o",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Receita garante tolerância a erros no início da reforma tributária",
+          "url": "https://fatosonline.com.br/receita-garante-tolerancia-a-erros-no-inicio-da-reforma-tributaria",
+          "dominio": "fatosonline.com.br",
+          "data": "Sun, 29 Nov 2026 21:00:00 GMT",
+          "trecho": "Receita Federal não adiará o início da reforma tributária sobre o consumo, marcado para 1º de janeiro de 2027, e promete tolerar erros de boa-fé das empresas",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Erros de boa-fé na reforma tributária não terão multa, diz Receita",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUEJONlVucG81X01US3ZHVEJQdlFSclBVOFpyRUl4YnU4a0RDSElrbkJ6TGlhRUpvR2VsVElTamV5THQxU3lnS1d0MVNCdVpFdERRTnpiUS1RcDRld2pXUVBXbW1kU1RKcXduUzRzTXc5OVhKMTM0TUF6THQxS2YtRzA4N2hVRzRVN0lzcnJURFluUkNIZ2MyMXFMdEZvSXBSdHVyQlRpT1RjVk1uVnpEdHhDem9xaXYyaVZ0NGhpbkE?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2026-12-02",
+          "trecho": "Erros de boa-fé na reforma tributária não terão multa, diz Receita",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Receita Federal vai isentar multas por erros de boa-fé na reforma tributária",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVzlmRnRWQlVhTmZDcXhaQ2YtVE4wdXJzWXYyb3FTN0hzUlhMSktTQS1fVXhoRC1xdzcwWTRxNmJDWDR1aUpyU0dzSlVncVdVd25xMVJTZ0hzTHBYcVh3VEF3NHlIX19UbU90UnI5eDJwWXpVOGVNVFdORm1jZWtkMjg1Mml3TG9GMk8wMjRFeERpR2p4VUVNRV8tSWhjVGZCamk2Z1BwVUFQNzAwblRXbTBfNjVYdXdDamc?oc=5",
+          "dominio": "cartacapital.com.br",
+          "data": "2026-12-02",
+          "trecho": "Receita Federal vai isentar multas por erros de boa-fé na reforma tributária",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Empresas que errarem de boa-fé na reforma tributária poderão ficar livres de multas em 2027",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdmJ2dmlTM2JSc0pTQWYzVm5aTHQwbVJ1ZnAxcWRLZjVUQUw5cXNLZUxIcGVmbXg1aUcyNlJZV3dVZ1VoaHE5NlBIM3VmSFpMNnFXR3o1ZjZkOEpCRmI1OEZ0UjNwSnhXanBCdWJIN1ZycWVUeGFCWW1jbHAxNHFoVmw2QTZNNGpDeVU1Snp3UnFvVnpkT2dscDJ0NFZKRHJjWDdPSWthUE5ZQmFfRHpv?oc=5",
+          "dominio": "acritica.net",
+          "data": "2026-12-02",
+          "trecho": "Empresas que errarem de boa-fé na reforma tributária poderão ficar livres de multas em 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Empresas terão proteção contra multas por erros de boa-fé em 2027",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMDF5cThRam1jeFhPTHhRdlVwc3pNV3hHdm1VWHFYZVpSVnBWMGNEeGdwejFDWm1IZXY5U3EzaDdzTGpuT3RBMFYzaDFteVdIM3llclNUcTlqMzZSNl9PUHJWdXZlRHlic0wxOW1uODlwTkd1YXBBREh5M0pGTU9rMWNHOXotWU5wWDZVYzZpQjc0QkZINEQ2R3BKclBtek9YcEpBQXk5YlFRV3FWYzFxRk00Sl93bzUwMUo0aDlzRQ?oc=5",
+          "dominio": "tvguararapes.com.br",
+          "data": "2026-12-02",
+          "trecho": "Empresas terão proteção contra multas por erros de boa-fé em 2027",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Clientes da Caixa encontram dinheiro esquecido no novo aplicativo.",
+    "gancho_tela": "Dinheiro esquecido na Caixa",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Clientes da Caixa Econômica Federal relataram nas redes sociais ter encontrado valores esquecidos em contas antigas após acessarem o novo aplicativo da instituição. Segundo o banco, os valores são de recursos anteriores do próprio cliente e não se tratam de golpe.",
+        "tela": "Valores esquecidos em contas da Caixa",
+        "editoria": "economia",
+        "destaque": "Dinheiro esquecido",
+        "imagens": [
+          "mobile banking app screen",
+          "caixa economica federal building",
+          "person holding smartphone indoors"
+        ],
+        "imagem_ia": "A close-up of a smartphone showing a banking application screen with a balance display, sitting on a wooden table with soft indoor lighting.",
+        "imagem_prompt": "mobile banking app screen"
+      },
+      {
+        "noticia": 2,
+        "fala": "O estado de São Paulo está em alerta para chuvas frequentes e tempestades até domingo. A Defesa Civil aponta risco de deslizamentos e alagamentos, principalmente no leste paulista. Desde outubro, quinze pessoas perderam a vida no estado por causa das chuvas.",
+        "tela": "Alerta de tempestades em São Paulo",
+        "editoria": "Brasil",
+        "destaque": "15 mortes",
+        "imagens": [
+          "heavy rain in sao paulo",
+          "flooded street in brazil",
+          "dark storm clouds over city"
+        ],
+        "imagem_ia": "Heavy rain falling on a busy street in Sao Paulo with blurred city lights and dark storm clouds reflecting on wet pavement.",
+        "imagem_prompt": "heavy rain in sao paulo"
+      },
+      {
+        "noticia": 3,
+        "fala": "A Anvisa aprovou o registro da Moduclick, nova caneta emagrecedora da indústria farmacêutica brasileira Althaia. É a primeira caneta do tipo feita por um laboratório nacional, mas os valores e a data de lançamento ainda não foram divulgados.",
+        "tela": "Anvisa aprova caneta emagrecedora nacional",
+        "editoria": "saúde e ciência",
+        "destaque": "Moduclick",
+        "imagens": [
+          "pharmaceutical laboratory interior",
+          "modern medical pen device",
+          "health and medicine concept"
+        ],
+        "imagem_ia": "A sterile pharmaceutical laboratory setting with scientific equipment and a sleek modern medical pen device on a clean glass surface.",
+        "imagem_prompt": "pharmaceutical laboratory interior"
+      },
+      {
+        "noticia": 4,
+        "fala": "O relator Mendonça Filho apresentou parecer favorável à redução da maioridade penal para dezesseis anos. O texto prevê que adolescentes cumpram pena em locais separados dos adultos, mas a votação foi adiada após um pedido de vista.",
+        "tela": "Parecer para reduzir maioridade penal",
+        "editoria": "Brasil",
+        "destaque": "16 anos",
+        "imagens": [
+          "brazilian national congress building",
+          "law books and gavel",
+          "politicians in a meeting"
+        ],
+        "imagem_ia": "The exterior of the Brazilian National Congress building in Brasilia under a clear sky with modern architecture details.",
+        "imagem_prompt": "brazilian national congress building"
+      }
+    ],
+    "titulo": "Clientes da Caixa encontram dinheiro esquecido | Giro 60",
+    "descricao": "Clientes da Caixa relatam valores esquecidos em contas antigas pelo novo aplicativo. Veja as principais notícias do dia.",
+    "pergunta": "Você já acessou o novo aplicativo da Caixa? 👇",
+    "hashtags": [
+      "caixa",
+      "economia",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 75,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-02T21:18:55.752Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-02T21:21:11.476Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-02T21:21:15.961Z",
+      "acao": "revisor: aprovar depois de 1 correção(ões)"
+    },
+    {
+      "ts": "2026-12-02T21:21:19.406Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-02T21:21:19.406Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 1,
+    "passos": [
+      "ajustar (2 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-02T21:21:15.961Z"
+  },
+  "versao": 2,
+  "telegram_msg": 166,
+  "mensagens": [
+    164,
+    165,
+    166
+  ],
+  "aprovada_em": "2026-12-02T21:21:19.406Z",
+  "producao_pedida": "2026-12-02T21:21:19.406Z"
+}
