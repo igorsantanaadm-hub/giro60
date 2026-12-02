@@ -1,7 +1,7 @@
 {
   "id": "G261202-2",
   "criada_em": "2026-12-02T21:18:55.752Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -778,6 +778,18 @@
     {
       "ts": "2026-12-02T21:21:19.406Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-02T21:32:33.170Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-02T21:32:33.174Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-02T21:32:33.175Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -799,8 +811,45 @@
   "mensagens": [
     164,
     165,
-    166
+    166,
+    169
   ],
   "aprovada_em": "2026-12-02T21:21:19.406Z",
-  "producao_pedida": "2026-12-02T21:21:19.406Z"
+  "producao_pedida": "2026-12-02T21:21:19.406Z",
+  "video": {
+    "produzido_em": "2026-12-02T21:32:33.170Z",
+    "duracao": 68.166667,
+    "tamanho_mb": 14.9,
+    "file_id": "BAACAgEAAxkDAAOpaxCOcDyHkmArsxQJSf2efwAB__8cAAJTCAACrWCAROBPe-ahnGrHPQQ",
+    "telegram_msg": 169,
+    "prompts": [
+      "mobile banking app screen",
+      "caixa economica federal building",
+      "person holding smartphone indoors",
+      "heavy rain in sao paulo",
+      "flooded street in brazil",
+      "dark storm clouds over city",
+      "pharmaceutical laboratory interior",
+      "modern medical pen device",
+      "health and medicine concept",
+      "brazilian national congress building",
+      "law books and gavel",
+      "politicians in a meeting"
+    ],
+    "minutos_producao": 10,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-02T21:32:33.174Z"
+  },
+  "revisor_agendar": "2026-12-02T21:32:33.175Z"
 }
