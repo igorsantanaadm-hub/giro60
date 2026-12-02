@@ -135,6 +135,14 @@ async function telegram(texto, botoes) {
   return ids;
 }
 
+// Campos do formulário enviado ao Telegram (puro, testável). Campo vazio (undefined/null) NÃO vai:
+// 02/12/2026, o vídeo aprovado sozinho pelo editor ia com reply_markup = "undefined" e o Telegram recusava
+// ("can't parse reply keyboard markup"), derrubando a produção depois do vídeo pronto.
+function camposDoFormulario(campos) {
+  return Object.entries(campos || {}).filter(([, v]) => v !== undefined && v !== null)
+    .map(([k, v]) => [k, typeof v === 'string' ? v : JSON.stringify(v)]);
+}
+
 // Manda fotos (álbum de até 10) ou um vídeo, enviando o arquivo do disco. Devolve o resultado do Telegram.
 // 3 tentativas: o vídeo levou minutos para ficar pronto, não pode se perder por uma falha de rede.
 async function telegramArquivo(metodo, campos, arquivos) {
@@ -142,7 +150,7 @@ async function telegramArquivo(metodo, campos, arquivos) {
   for (let t = 1; t <= 3; t++) {
     const form = new FormData();
     form.append('chat_id', segredo('TELEGRAM_CHAT_ID'));
-    for (const [k, v] of Object.entries(campos || {})) form.append(k, typeof v === 'string' ? v : JSON.stringify(v));
+    for (const [k, v] of camposDoFormulario(campos)) form.append(k, v);
     for (const [nome, caminho] of Object.entries(arquivos)) form.append(nome, new Blob([fs.readFileSync(caminho)]), path.basename(caminho));
     let r, j;
     try {
@@ -192,5 +200,5 @@ module.exports = {
   log, dormir, segredo, buscar, lerConfig,
   partesBR, dataBR, horaBR, novoId,
   acrescentarJsonl, lerJsonl, lerJson, salvarJson,
-  dividirMensagem, chamarTelegram, telegram, telegramArquivo, telegramFotos, dispararWorkflow, avisarErro,
+  dividirMensagem, chamarTelegram, telegram, telegramArquivo, camposDoFormulario, telegramFotos, dispararWorkflow, avisarErro,
 };
