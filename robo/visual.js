@@ -183,7 +183,13 @@ function fotos(t){
     const op=k===0?easeOut((t+.35)/.35):(t<f.inicio?0:easeOut((t-f.inicio)/.3)); im.style.opacity=op;
     const p=clamp((t-f.inicio)/Math.max(.5,f.fim-f.inicio+.3)); const s=k%2?1.13-.1*p:1.03+.1*p;
     im.style.transform='scale('+s.toFixed(4)+')'; if(t>=f.inicio) atual=k; });
-  const cr=$('#cred'); if(cr&&C.fotos[atual]) cr.textContent=C.fotos[atual].ia?'Imagem gerada por IA':'Imagem ilustrativa'+(C.fotos[atual].credito?' · '+C.fotos[atual].credito:'');
+  const cr=$('#cred'); if(cr&&C.fotos[atual]) cr.textContent=C.fotos[atual].ia?'Imagem gerada por IA':(C.fotos[atual].video?'Vídeo ilustrativo':'Imagem ilustrativa')+(C.fotos[atual].credito?' · '+C.fotos[atual].credito:'');
+}
+// vídeo de fundo: a cada quadro vai para o instante certo (em loop) e espera a imagem chegar
+function videos(t){
+  return Promise.all($('video.fx').map(vd=>{ const k=$('.fx').indexOf(vd), f=C.fotos[k]; if(!f||!vd.duration) return null;
+    const alvo=Math.max(0,t-f.inicio)%Math.max(.5,vd.duration-.1); if(Math.abs(vd.currentTime-alvo)<.001) return null;
+    return new Promise(ok=>{ const fim=()=>{vd.removeEventListener('seeked',fim);ok();}; vd.addEventListener('seeked',fim); setTimeout(fim,1500); vd.currentTime=alvo; }); }));
 }
 window.setT=function(t){
   if(C.tipo==='fechamento'){
@@ -200,12 +206,14 @@ window.setT=function(t){
   const fo=$('#fonte'); if(fo) fo.style.opacity=clamp((t-.6)/.3);
   const bar=$('.pontos i.agora b'); if(bar) bar.style.width=(clamp(t/C.duracao)*100)+'%';
   legenda(t);
+  return videos(t);
 };
 window.addEventListener('load',()=>{
   const pronto=()=>{ document.querySelectorAll('[data-caber]').forEach(caixa=>{ const t=caixa.firstElementChild;
       let tam=parseFloat(getComputedStyle(t).fontSize);
       while((t.scrollWidth>caixa.clientWidth||t.scrollHeight>caixa.clientHeight)&&tam>28){tam-=3;t.style.fontSize=tam+'px';} });
-    window.setT(0); document.body.dataset.pronto='1'; };
+    const vids=$('video.fx').map(vd=>vd.readyState>=2?null:new Promise(ok=>{vd.addEventListener('loadeddata',ok,{once:true});vd.addEventListener('error',ok,{once:true});setTimeout(ok,10000);}));
+    Promise.all(vids).then(()=>window.setT(0)).then(()=>{ document.body.dataset.pronto='1'; }); };
   const espera=Promise.all(['900 80px Archivo','800 60px Archivo','600 30px Archivo'].map(f=>document.fonts.load(f).catch(()=>null)));
   Promise.race([espera.then(()=>document.fonts.ready),new Promise(r=>setTimeout(r,8000))]).then(pronto,pronto);
 });`;
@@ -231,7 +239,9 @@ function htmlAnimado(cena) {
     if (etiqueta) h += `<div class="etiqueta" style="opacity:0;background:${tipo === 'gancho' ? COR.vermelho : corEditoria(d.editoria)}">${esc(etiqueta)}</div>`;
     h += `<div class="manchete" data-caber><div>${manchete}</div></div>`;
     const tamDestaque = String(d.destaque || '').length <= 12 ? '' : String(d.destaque).length <= 20 ? ' style="font-size:70px"' : ' style="font-size:54px"';
-    const fotos = (cena.fotos || []).map(f => `<img class="fx" src="${arq(f.arquivo)}">`).join('');
+    const fotos = (cena.fotos || []).map(f => f.video
+      ? `<video class="fx" src="${arq(f.arquivo)}" muted playsinline preload="auto"></video>`
+      : `<img class="fx" src="${arq(f.arquivo)}">`).join('');
     h += `<div class="foto" style="opacity:0">` + (fotos ||
       `<div class="semfoto" style="color:${corEditoria(d.editoria)}">${tipo === 'cena' ? d.indice : '60'}</div>`) + '</div>' +
       '<div class="sombra cima"></div><div class="sombra baixo"></div>' +
@@ -242,7 +252,7 @@ function htmlAnimado(cena) {
   h += `<div class="legenda" id="leg"${tipo === 'fechamento' ? ' style="top:1420px"' : ''}><div id="legt"></div></div>`;
   const dados = { tipo, duracao: cena.duracao, destaque: d.destaque || '',
     legendas: (cena.legendas || []).map(l => ({ inicio: l.inicio, fim: l.fim, palavras: l.palavras.map(w => [w.p, w.inicio, w.fim]) })),
-    fotos: (cena.fotos || []).map(f => ({ inicio: f.inicio, fim: f.fim, credito: f.credito || '', ia: !!f.ia })) };
+    fotos: (cena.fotos || []).map(f => ({ inicio: f.inicio, fim: f.fim, credito: f.credito || '', ia: !!f.ia, video: !!f.video })) };
   const { contagem } = require('./animacao');
   return h + '<script>window.C=' + JSON.stringify(dados).replace(/</g, '\\u003c') + ';' + SCRIPT_ANIM(contagem.toString()) + '</script></body></html>';
 }

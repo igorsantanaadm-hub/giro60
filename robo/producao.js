@@ -106,7 +106,7 @@ async function imagemDaCena(cena, n, termo, destino, usadas) {
       c.log('imagem de IA falhou (' + e.message.slice(0, 120) + '): usando foto de banco');
     }
   }
-  return fotosBanco.buscarFoto(termo, destino, usadas);
+  return fotosBanco.buscarFoto(termo, destino, usadas, cena.editoria);
 }
 
 // ------------------------------------------------------------------ principal
@@ -134,14 +134,24 @@ async function produzir(pauta, pasta, opcoes = {}) {
   for (const [i, cena] of (k.cenas || []).entries()) {
     const termos = (cena.imagens && cena.imagens.length ? cena.imagens : [cena.imagem_prompt]).filter(Boolean);
     fotos[i] = [];
-    // o editor tirou a imagem desta cena (na dúvida, fica de fora): fundo da cor da editoria
-    if (cena.sem_imagem) { c.log('2/4 notícia ' + (i + 1) + ': sem imagem (decisão do editor)'); fotos[i].push(null); continue; }
+    // o editor tirou a imagem desta cena (não combinava): foto genérica da editoria, que nunca destoa (02/12/2026: antes
+    // ficava só a cor de fundo, e o Igor achou fraco)
+    if (cena.sem_imagem) {
+      c.log('2/4 notícia ' + (i + 1) + ': editor tirou a imagem; usando foto genérica da editoria');
+      fotos[i].push(await fotosBanco.buscarFoto(fotosBanco.reservaDaEditoria(cena.editoria), path.join(pasta, 'foto' + i + '-0.jpg'), usadas));
+      continue;
+    }
     for (let n = 0; n < (nFotos.get(i) || 1); n++) {
       const termo = termos[n % termos.length];
       prompts.push(termo);
       const destino = path.join(pasta, 'foto' + i + '-' + n + '.jpg');
       const pronta = n === 0 && (opcoes.imagensProntas || {})[i];
       if (pronta && fs.existsSync(pronta)) { fs.copyFileSync(pronta, destino); fotos[i].push({ arquivo: destino, credito: '' }); continue; }
+      // 1ª parte de cada notícia: VÍDEO de banco no fundo, se houver um que combine (02/12/2026: "algo mais dinâmico")
+      if (n === 0 && c.lerConfig().fundo_video !== false) {
+        const vid = await fotosBanco.buscarVideo(termo, destino.replace(/\.jpg$/, '.mp4'), usadas);
+        if (vid) { c.log('2/4 vídeo da notícia ' + (i + 1) + ': ' + termo); fotos[i].push(vid); continue; }
+      }
       c.log('2/4 foto da notícia ' + (i + 1) + ' (' + (n + 1) + '/' + nFotos.get(i) + '): ' + termo);
       // se a 2ª ou 3ª não vier, a cena continua com a anterior (nunca fica sem nada se a 1ª veio)
       fotos[i].push((await imagemDaCena(cena, n, termo, destino, usadas)) || fotos[i][n - 1] || null);
@@ -196,7 +206,8 @@ async function produzir(pauta, pasta, opcoes = {}) {
     c.log('3/4 telas paradas: ' + segs.length);
     await v.renderizar(segs.map((s, i) => {
       const foto = fotoDoSegmento(s);
-      return { html: v.htmlTela(s.tipo, Object.assign(dadosDe(s), { legenda: s.legenda, imagem: foto && foto.arquivo, credito: foto && foto.credito })),
+      const img = foto && !foto.video ? foto : null;
+      return { html: v.htmlTela(s.tipo, Object.assign(dadosDe(s), { legenda: s.legenda, imagem: img && img.arquivo, credito: img && img.credito })),
         destino: (s.tela_png = path.join(pasta, 'tela' + String(i).padStart(2, '0') + '.png')) };
     }));
     segs.forEach(s => { s.tela = s.tela_png; });

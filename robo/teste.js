@@ -531,7 +531,22 @@ t('fotos: retrato posado e comida fora de contexto são recusados; a foto precis
   assert.ok(!ft.fotoServe('pancakes with honey', 'stack of coins'));
   assert.ok(!ft.fotoServe('beach sunset', 'hospital corridor'));
   assert.ok(ft.fotoServe('Soccer stadium lights at night', 'soccer stadium night'));
-  assert.deepStrictEqual(ft.termosDeBusca('brazilian real banknotes'), ['brazilian real banknotes', 'brazilian real']);
+  // 02/12: adjetivo/nacionalidade sai das buscas mais largas (quase nenhuma foto tem a etiqueta "brazilian")
+  assert.deepStrictEqual(ft.termosDeBusca('brazilian real banknotes'), ['brazilian real banknotes', 'real banknotes', 'real']);
+  assert.deepStrictEqual(ft.termosDeBusca('brazilian ministry of finance building brasilia'),
+    ['brazilian ministry of finance building brasilia', 'ministry finance', 'ministry']);
+  assert.ok(ft.fotoServe('government ministry building', 'brazilian ministry of finance building brasilia'), 'o substantivo principal basta');
+  assert.ok(!ft.fotoServe('brazilian flag beach', 'brazilian ministry of finance building'), 'só o adjetivo não basta');
+  assert.strictEqual(ft.reservaDaEditoria('Economia'), 'money coins');
+  assert.strictEqual(ft.reservaDaEditoria('saúde e ciência'), 'hospital');
+  assert.strictEqual(ft.reservaDaEditoria('qualquer'), 'newspaper');
+  // vídeo de fundo: o arquivo mais perto de 1080 de altura, sem passar de 25 MB
+  assert.strictEqual(ft.escolherArquivoDeVideo([{ url: 'a', altura: 360 }, { url: 'b', altura: 2160, bytes: 90e6 }, { url: 'c', altura: 1080, bytes: 12e6 },
+    { url: 'd', altura: 720 }]).url, 'c');
+  assert.strictEqual(ft.escolherArquivoDeVideo([{ url: 'a', altura: 360 }]), null);
+  const comVideo = v.htmlAnimado({ tipo: 'cena', duracao: 3, legendas: [], fotos: [{ arquivo: '/tmp/a.mp4', credito: 'Pixabay', video: true, inicio: 0, fim: 3 }],
+    dados: { tela: 'x', indice: 1, total: 1 } });
+  assert.ok(comVideo.includes('<video class="fx"') && comVideo.includes('muted') && comVideo.includes('Vídeo ilustrativo'));
   // 25/11: a busca curta usa o ASSUNTO (as 1ªs palavras), não o cenário; e a foto tem de casar com o assunto
   assert.deepStrictEqual(ft.termosDeBusca('satellite in space orbit'), ['satellite in space orbit', 'satellite']);
   assert.ok(!ft.fotoServe('full moon night sky space', 'satellite in space orbit'), 'a Lua não serve para notícia de satélite');
