@@ -613,11 +613,10 @@
         "editoria": "economia",
         "destaque": "Dia dez",
         "imagens": [
-          "brazilian real banknotes",
-          "smartphone calendar app"
+          "family receiving welfare support in brazil"
         ],
-        "imagem_ia": "A smartphone screen showing a December calendar with highlighted payment dates, resting on a wooden table next to Brazilian real banknotes, soft natural light.",
-        "imagem_prompt": "brazilian real banknotes"
+        "imagem_ia": "family receiving welfare support in brazil",
+        "imagem_prompt": "family receiving welfare support in brazil"
       },
       {
         "noticia": 1,
@@ -681,6 +680,10 @@
     {
       "ts": "2026-12-02T11:05:31.866Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-02T11:11:22.981Z",
+      "acao": "revisor: refazer vídeo (no vídeo: Abertura usa imagem da notícia 2 incorretamente no segundo zero.)"
     }
   ],
   "descartes_edicao": 0,
@@ -704,5 +707,18 @@
     156
   ],
   "aprovada_em": "2026-12-02T11:05:31.866Z",
-  "producao_pedida": "2026-12-02T11:05:31.866Z"
+  "producao_pedida": "2026-12-02T11:11:22.981Z",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: Abertura usa imagem da notícia 2 incorretamente no segundo zero."
+    ],
+    "trocas": [
+      {
+        "cena": 1,
+        "termos": "family receiving welfare support in brazil"
+      }
+    ],
+    "sem_imagem": []
+  }
 }
