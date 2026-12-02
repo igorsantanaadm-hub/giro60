@@ -91,6 +91,10 @@ async function filmar(cenas, destino, fps = 24) {
   let erroFF = '';
   ff.stderr.on('data', d => { erroFF += d; });
   const terminou = new Promise((ok, falha) => ff.on('close', cod => cod === 0 ? ok() : falha(new Error('FFmpeg (filmagem): ' + erroFF.slice(0, 300)))));
+  // 02/12/2026: se o Chrome der erro, o FFmpeg também falha (fica sem quadros). Sem este catch, o erro do FFmpeg
+  // derrubava o robô inteiro, escondia o erro verdadeiro e o plano B (telas paradas) nunca rodava.
+  // O erro do FFmpeg continua valendo: é cobrado no "await terminou" lá embaixo.
+  terminou.catch(() => {});
   const escrever = buf => new Promise(ok => { if (ff.stdin.write(buf)) ok(); else ff.stdin.once('drain', ok); });
   const nav = await v.abrirNavegador();
   const inicio = Date.now();

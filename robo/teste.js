@@ -638,6 +638,15 @@ t('animação: a página da cena tem a manchete palavra por palavra, os dados da
   assert.strictEqual(cfg.animacao, true);
 });
 
+// 02/12/2026: o vídeo de fundo usou $('video.fx').map — mas $ pega UM elemento (lista é $$). A página de TODA cena
+// quebrava, nunca ficava pronta, e o giro G261202-1 falhou 4 vezes. Lista (.map, .forEach, .indexOf…) só com $$.
+t('animação: na página, $ (um elemento) nunca é usado como lista', () => {
+  const h = v.htmlAnimado({ tipo: 'cena', duracao: 3, legendas: [], fotos: [{ arquivo: '/tmp/a.mp4', credito: 'Pixabay', video: true, inicio: 0, fim: 3 }],
+    dados: { tela: 'x', indice: 1, total: 1 } });
+  const errados = h.match(/(?<!\$)\$\('[^']*'\)\.(map|forEach|indexOf|filter|some|every|length)\b/g);
+  assert.strictEqual(errados, null, 'use $$ para lista: ' + (errados || []).join(', '));
+});
+
 t('imagem de IA: descrição da cena + foco de cada termo; estilo proíbe rosto reconhecível e texto; tela diz "gerada por IA"', () => {
   const im = require('./imagens');
   const cena = { imagem_ia: 'a supermarket aisle with price tags', imagens: ['supermarket prices', 'shopping cart'] };
