@@ -31,3 +31,5 @@
 {"video_id":"G261201-1","data":"2026-12-01T11:20:47.057Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-01T21:30:00.000Z","titulo":"Mega-Sena sorteia 88 milhões de reais | Giro 60"}
 {"video_id":"G261201-2","data":"2026-12-02T10:37:51.688Z","status":"aguardando_aprovacao","categoria":"giro","duracao":46.708333,"gancho":"Amazônia bate recorde de incêndios em novembro.","titulo":"Amazônia registra recorde de incêndios em novembro | Giro 60","cenas":3,"imagens":4,"minutos_producao":1.7,"trilha":"propria-pulso.mp3"}
 {"video_id":"G261201-2","data":"2026-12-02T10:37:51.690Z","status":"aprovado","titulo":"Amazônia registra recorde de incêndios em novembro | Giro 60","duracao":46.708333,"edicao":"manhã"}
+{"video_id":"G261201-2","data":"2026-12-02T10:38:32.748Z","status":"publicando","via":"buffer_api","rede":"tiktok","publica_em":null,"titulo":"Amazônia registra recorde de incêndios em novembro | Giro 60"}
+{"video_id":"G261201-2","data":"2026-12-02T10:38:36.623Z","status":"publicando","via":"buffer_api","rede":"youtube","publica_em":null,"titulo":"Amazônia registra recorde de incêndios em novembro | Giro 60"}
