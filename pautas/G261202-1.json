@@ -616,7 +616,8 @@
           "family receiving welfare support in brazil"
         ],
         "imagem_ia": "family receiving welfare support in brazil",
-        "imagem_prompt": "family receiving welfare support in brazil"
+        "imagem_prompt": "family receiving welfare support in brazil",
+        "sem_imagem": true
       },
       {
         "noticia": 1,
@@ -629,7 +630,8 @@
           "medical research laboratory"
         ],
         "imagem_ia": "A modern hospital hallway with soft lighting, out of focus, focused on a medical clipboard on a counter, professional and calm atmosphere.",
-        "imagem_prompt": "modern hospital corridor"
+        "imagem_prompt": "modern hospital corridor",
+        "sem_imagem": true
       },
       {
         "noticia": 3,
@@ -684,6 +686,10 @@
     {
       "ts": "2026-12-02T11:11:22.981Z",
       "acao": "revisor: refazer vídeo (no vídeo: Abertura usa imagem da notícia 2 incorretamente no segundo zero.)"
+    },
+    {
+      "ts": "2026-12-02T11:14:51.973Z",
+      "acao": "revisor: refazer vídeo (no vídeo: Abertura em 0s exibe imagem de médico (saúde) em vez do Bolsa Família da notícia 1. · no vídeo: A imagem do médico em 24s não está marcada c)"
     }
   ],
   "descartes_edicao": 0,
@@ -707,18 +713,17 @@
     156
   ],
   "aprovada_em": "2026-12-02T11:05:31.866Z",
-  "producao_pedida": "2026-12-02T11:11:22.981Z",
+  "producao_pedida": "2026-12-02T11:14:51.973Z",
   "revisor_video": {
-    "refeitos": 1,
+    "refeitos": 2,
     "motivos": [
-      "no vídeo: Abertura usa imagem da notícia 2 incorretamente no segundo zero."
+      "no vídeo: Abertura em 0s exibe imagem de médico (saúde) em vez do Bolsa Família da notícia 1.",
+      "no vídeo: A imagem do médico em 24s não está marcada como 'Imagem gerada por IA' e exibe um rosto realista."
     ],
-    "trocas": [
-      {
-        "cena": 1,
-        "termos": "family receiving welfare support in brazil"
-      }
-    ],
-    "sem_imagem": []
+    "trocas": [],
+    "sem_imagem": [
+      1,
+      2
+    ]
   }
 }
