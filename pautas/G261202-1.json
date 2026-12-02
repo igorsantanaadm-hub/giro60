@@ -722,6 +722,10 @@
     {
       "ts": "2026-12-02T21:53:24.471Z",
       "acao": "publicação falhou: instagram: o META_TOKEN não é um token de Página com Instagram ligado (veja docs/meta.md, passo 4) | facebook: o META_TOKEN não é um token de Página com Instagram ligado (veja docs/meta.md, passo 4)"
+    },
+    {
+      "ts": "2026-12-02T22:13:42.829Z",
+      "acao": "publicação falhou: instagram: o META_TOKEN não é um token de Página com Instagram ligado (veja docs/meta.md, passo 4) | facebook: o META_TOKEN não é um token de Página com Instagram ligado (veja docs/meta.md, passo 4)"
     }
   ],
   "descartes_edicao": 0,
@@ -785,7 +789,6 @@
     "versao": 1,
     "aprovado_em": "2026-12-02T20:27:15.665Z"
   },
-  "agendado": "2026-12-02T22:13:24.173Z",
   "buffer_auto": {
     "tiktok": {
       "id": "6b107f4d06e10dd98ff888b3",
@@ -801,5 +804,5 @@
     }
   },
   "redes": {},
-  "falhas_publicacao": 2
+  "falhas_publicacao": 0
 }
