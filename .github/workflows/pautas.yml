@@ -10,6 +10,8 @@ on:
     - cron: '37 18 * * *'   # 15h37: giro da NOITE (publica 18h30)
     - cron: '17 19 * * *'   # 16h17: repescagem da noite
     - cron: '47 19 * * *'   # 16h47: 2ª repescagem da noite
+  repository_dispatch:      # 🏁 largada: a recepção da Cloudflare chama no minuto certo (02/12/2026); o cron acima fica de reserva
+    types: [largada]
   workflow_dispatch:        # botão "Run workflow" para gerar um giro agora (vale para a próxima edição)
 
 permissions:
