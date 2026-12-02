@@ -332,7 +332,12 @@ async function publicarPauta(pauta, agendada) {
   else delete pauta.agendado;
   pauta.falhas_publicacao = desiste ? 0 : falhas;
   salvarPauta(pauta);
+  // o motivo vai também para o log do Actions (02/12/2026: o G261201-1 falhou 3 vezes e o log não dizia por quê)
+  c.log('⚠️ ' + pauta.id + ': publicação não completou (tentativa ' + falhas + '): ' + erros.join(' | '));
   if (agendada) await avisarAgenda(pauta.id, pauta.agendado || null);
+  // o motivo da falha fica também no histórico do giro
+  (pauta.historico = pauta.historico || []).push({ ts: new Date().toISOString(), acao: 'publicação falhou: ' + erros.join(' | ').slice(0, 200) });
+  salvarPauta(pauta);
   await c.telegram('⚠️ ' + pauta.id + ': a publicação não completou.\n' + erros.join('\n') + (links.length ? '\nJá no ar: ' + links.join(' · ') : '') +
     (agendada && !desiste ? '\n\n🔁 Tento de novo em 20 minutos (tentativa ' + falhas + ' de 3).' : '\n\nA pauta continua pronta: toque em 📤 para tentar de novo.'),
   PRONTA(pauta.id));
