@@ -1,7 +1,7 @@
 {
   "id": "G261202-1",
   "criada_em": "2026-12-02T10:58:23.050Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -690,6 +690,18 @@
     {
       "ts": "2026-12-02T11:14:51.973Z",
       "acao": "revisor: refazer vídeo (no vídeo: Abertura em 0s exibe imagem de médico (saúde) em vez do Bolsa Família da notícia 1. · no vídeo: A imagem do médico em 24s não está marcada c)"
+    },
+    {
+      "ts": "2026-12-02T20:27:15.662Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-02T20:27:15.665Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-02T20:27:15.666Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -710,7 +722,8 @@
   "telegram_msg": 156,
   "mensagens": [
     155,
-    156
+    156,
+    161
   ],
   "aprovada_em": "2026-12-02T11:05:31.866Z",
   "producao_pedida": "2026-12-02T11:14:51.973Z",
@@ -725,5 +738,32 @@
       1,
       2
     ]
-  }
+  },
+  "video": {
+    "produzido_em": "2026-12-02T20:27:15.662Z",
+    "duracao": 61.166667,
+    "tamanho_mb": 9,
+    "file_id": "BAACAgEAAxkDAAOhaxB_IiIqFoA--2RYQOg9-w5G0PkAAkwIAAKtYIBEWuchx4sdmlY9BA",
+    "telegram_msg": 161,
+    "prompts": [
+      "storm clouds over city",
+      "heavy rain on window",
+      "storm clouds over city"
+    ],
+    "minutos_producao": 4.3,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-02T20:27:15.665Z"
+  },
+  "revisor_agendar": "2026-12-02T20:27:15.666Z"
 }
