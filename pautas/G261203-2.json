@@ -561,7 +561,8 @@
           "severe storm destruction tornado damage"
         ],
         "imagem_ia": "severe storm destruction tornado damage",
-        "imagem_prompt": "severe storm destruction tornado damage"
+        "imagem_prompt": "severe storm destruction tornado damage",
+        "sem_imagem": true
       }
     ],
     "titulo": "Governo apresenta ajuste fiscal nesta sexta | Giro 60",
@@ -620,6 +621,10 @@
     {
       "ts": "2026-12-03T21:31:36.536Z",
       "acao": "revisor: refazer vídeo (no vídeo: 00:45 A imagem de uma estrada arborizada não combina com a notícia de um tornado.)"
+    },
+    {
+      "ts": "2026-12-03T21:42:59.649Z",
+      "acao": "revisor: refazer vídeo (no vídeo: Aos 38s, a imagem mostra uma praia ou mar em vez de um tornado ou tempestade no Paraná.)"
     }
   ],
   "descartes_edicao": 0,
@@ -662,18 +667,15 @@
     189
   ],
   "aprovada_em": "2026-12-03T21:20:42.801Z",
-  "producao_pedida": "2026-12-03T21:31:36.536Z",
+  "producao_pedida": "2026-12-03T21:42:59.649Z",
   "revisor_video": {
-    "refeitos": 1,
+    "refeitos": 2,
     "motivos": [
-      "no vídeo: 00:45 A imagem de uma estrada arborizada não combina com a notícia de um tornado."
+      "no vídeo: Aos 38s, a imagem mostra uma praia ou mar em vez de um tornado ou tempestade no Paraná."
     ],
-    "trocas": [
-      {
-        "cena": 3,
-        "termos": "severe storm destruction tornado damage"
-      }
-    ],
-    "sem_imagem": []
+    "trocas": [],
+    "sem_imagem": [
+      3
+    ]
   }
 }
