@@ -1,7 +1,7 @@
 {
   "id": "G261203-1",
   "criada_em": "2026-12-03T11:05:36.583Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -699,6 +699,18 @@
     {
       "ts": "2026-12-03T11:09:11.683Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-03T11:12:59.642Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-03T11:12:59.646Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-03T11:12:59.647Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -719,8 +731,40 @@
   "telegram_msg": 181,
   "mensagens": [
     180,
-    181
+    181,
+    184
   ],
   "aprovada_em": "2026-12-03T11:09:11.683Z",
-  "producao_pedida": "2026-12-03T11:09:11.683Z"
+  "producao_pedida": "2026-12-03T11:09:11.683Z",
+  "video": {
+    "produzido_em": "2026-12-03T11:12:59.642Z",
+    "duracao": 40.083333,
+    "tamanho_mb": 9.1,
+    "file_id": "BAACAgEAAxkDAAO4axFOujThz9nCjTe94NhZ67V-kzUAAp8IAAKtYIhEoO0O3MdlS8A9BA",
+    "telegram_msg": 184,
+    "prompts": [
+      "lottery ticket brazil",
+      "money and lottery balls",
+      "lottery ticket brazil",
+      "soccer stadium empty seats",
+      "football match disappointment",
+      "cyber security digital lock",
+      "computer screens with code"
+    ],
+    "minutos_producao": 2.9,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-03T11:12:59.646Z"
+  },
+  "revisor_agendar": "2026-12-03T11:12:59.647Z"
 }
