@@ -558,11 +558,10 @@
         "editoria": "Brasil",
         "destaque": "120 km/h",
         "imagens": [
-          "storm clouds over rural town",
-          "fallen trees after storm"
+          "severe storm destruction tornado damage"
         ],
-        "imagem_ia": "Dark storm clouds over a small town in southern Brazil, strong wind blowing through trees, dramatic afternoon light.",
-        "imagem_prompt": "storm clouds over rural town"
+        "imagem_ia": "severe storm destruction tornado damage",
+        "imagem_prompt": "severe storm destruction tornado damage"
       }
     ],
     "titulo": "Governo apresenta ajuste fiscal nesta sexta | Giro 60",
@@ -617,6 +616,10 @@
     {
       "ts": "2026-12-03T21:20:42.802Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-03T21:31:36.536Z",
+      "acao": "revisor: refazer vídeo (no vídeo: 00:45 A imagem de uma estrada arborizada não combina com a notícia de um tornado.)"
     }
   ],
   "descartes_edicao": 0,
@@ -659,5 +662,18 @@
     189
   ],
   "aprovada_em": "2026-12-03T21:20:42.801Z",
-  "producao_pedida": "2026-12-03T21:20:42.801Z"
+  "producao_pedida": "2026-12-03T21:31:36.536Z",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: 00:45 A imagem de uma estrada arborizada não combina com a notícia de um tornado."
+    ],
+    "trocas": [
+      {
+        "cena": 3,
+        "termos": "severe storm destruction tornado damage"
+      }
+    ],
+    "sem_imagem": []
+  }
 }
