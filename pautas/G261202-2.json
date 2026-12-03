@@ -802,6 +802,10 @@
     {
       "ts": "2026-12-02T21:33:03.138Z",
       "acao": "youtube agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-03T10:30:17.084Z",
+      "acao": "publicação falhou: instagram: Meta: Error validating access token: Session has expired on Wednesday, 02-Dec-26 22:00:00 PST. The current time is Thursday, 03-Dec-26 02:30:16 PST. (código 190) → o META_TOKEN venceu ou fo"
     }
   ],
   "descartes_edicao": 0,
@@ -863,7 +867,7 @@
     "versao": 1,
     "aprovado_em": "2026-12-02T21:32:33.174Z"
   },
-  "agendado": "2026-12-03T10:30:00.000Z",
+  "agendado": "2026-12-03T10:50:16.859Z",
   "buffer_auto": {
     "tiktok": {
       "id": "6b108e8d9850d5cafe6c5cd6",
@@ -877,5 +881,7 @@
       "conta": "Giro 60",
       "criado_em": "2026-12-02T21:33:03.138Z"
     }
-  }
+  },
+  "redes": {},
+  "falhas_publicacao": 1
 }
