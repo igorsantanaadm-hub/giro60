@@ -9,6 +9,10 @@ As notícias que importam em 60 segundos, duas vezes por dia, checadas em 2 veí
 4. Vídeo aprovado → **📤 Publicar agora** ou **🕗 Agendar** no horário da edição (7h30 e 18h30):
    Instagram e Facebook pela Meta, YouTube e TikTok pelo Buffer.
 
+**Notícia sob encomenda:** mande `/pauta <notícia>` no Telegram (ou rode "Notícia sob encomenda" na aba Actions).
+O robô busca e checa na hora, pelo mesmo caminho das outras notícias; se passar, ela entra obrigatoriamente no
+próximo giro (vale 24 h); se não passar, ele diz o motivo.
+
 Para ligar: `docs/configurar.md`. Regras e arquitetura: `CLAUDE.md`. Cotas grátis: `docs/custos.md`.
 
 Testes (sem internet e sem chaves): `npm test`.

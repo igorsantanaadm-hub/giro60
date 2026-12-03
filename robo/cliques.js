@@ -264,6 +264,7 @@ function resumoFila(pautas) {
 }
 
 const AJUDA = ['🤖 Comandos do Robô Giro 60',
+  '/pauta <notícia> — o robô checa agora e, se passar, ela entra no próximo giro (ex.: /pauta Copom decide hoje a taxa de juros)',
   '/fila — como estão os giros (esperando, em produção, agendados)',
   '/ajuda — esta lista',
   '',
@@ -584,6 +585,20 @@ async function principal() {
         await pacoteBuffer(pauta, pauta.agendado);
       } else if (cmd && cmd.comando === 'fila') {
         await c.telegram(resumoFila(todasPautas()));
+      } else if (cmd && cmd.comando === 'pauta') {
+        // notícia sob encomenda: chama o workflow "Notícia sob encomenda", que busca e checa agora; se passar, entra no próximo giro
+        const enc = require('./encomenda');
+        const pedido = enc.limparPedido(cmd.resto);
+        if (!pedido) { await c.telegram('Escreva a notícia depois do comando. Ex.: /pauta Copom decide hoje a taxa de juros'); continue; }
+        if (await c.dispararWorkflow('encomenda.yml', { pauta: pedido, origem: 'telegram' })) {
+          await c.telegram('📝 Recebido: "' + pedido.slice(0, 200) + '".\nO robô vai buscar e checar agora (uns 3 minutos). ' +
+            'Se passar, ela entra OBRIGATORIAMENTE no próximo giro; se não passar, ele explica o motivo.');
+        } else {
+          // não deu para chamar agora: não perde o pedido. Fica guardado e a próxima rodada de pautas checa.
+          const ped = enc.guardarPendente(pedido, 'telegram');
+          await c.telegram('⚠️ Não consegui começar a checagem agora. Guardei "' + pedido.slice(0, 200) + '" (' + ped.id + '): ' +
+            'a próxima rodada de pautas checa e, se passar, põe no giro. Para checar na hora: aba Actions → "Notícia sob encomenda" → "Run workflow".');
+        }
       } else if (m.reply_to_message) {
         const pauta = pautaDaMensagem(todasPautas(), m.reply_to_message.message_id);
         if (!pauta) await c.telegram('Não achei a pauta dessa mensagem. Responda a mensagem que tem os botões.');

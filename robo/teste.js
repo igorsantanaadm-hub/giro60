@@ -814,6 +814,85 @@ t('editor: acha onde está o problema e corta a notícia', () => {
   assert.ok(!p.noticias.some(n => n.n === 2) && p.cortadas[0].n === 2 && p.cortes === 1);
 });
 
+// ================================================================== notícia sob encomenda (/pauta, 03/12/2026)
+const enc = require('./encomenda');
+t('encomenda: pedido limpo, ID sem repetir e prazo de validade do config', () => {
+  assert.strictEqual(enc.limparPedido('  Copom   decide\n hoje  '), 'Copom decide hoje');
+  assert.strictEqual(enc.limparPedido(''), '');
+  assert.strictEqual(enc.limparPedido('x'.repeat(5000)).length, enc.LIMITE);
+  const agora = new Date('2026-12-03T10:55:00Z');   // 7h55 em Brasília
+  const p1 = enc.novoPedido('Copom decide hoje', 'telegram', agora, { pedido_validade_horas: 24 }, []);
+  assert.strictEqual(p1.id, 'P261203-0755');
+  assert.strictEqual(p1.status, 'pendente');
+  assert.strictEqual(p1.vence_em, '2026-12-04T10:55:00.000Z');
+  assert.strictEqual(enc.novoPedido('outro', 'github', agora, {}, [p1.id]).id, 'P261203-0755-2');
+  assert.strictEqual(enc.novoPedido('outro', 'github', agora, {}, [p1.id, p1.id + '-2']).id, 'P261203-0755-3');
+  assert.ok(cfg.pedido_validade_horas > 0, 'falta pedido_validade_horas no config.yml');
+});
+
+t('encomenda: só entra no giro pedido checado, que não estragou e que ainda não foi usado', () => {
+  const agora = new Date('2026-12-03T18:00:00Z');
+  const noticia = noticiaTeste(1, 'economia', 'Copom mantém juros', []);
+  const ped = (id, extra) => Object.assign({ id, pedido: id, pedida_em: '2026-12-03T10:00:00Z', vence_em: '2026-12-04T10:00:00Z', status: 'checada', noticia }, extra);
+  const pedidos = [
+    ped('P1', { pedida_em: '2026-12-03T12:00:00Z' }),
+    ped('P2'),                                                    // o mais antigo vem primeiro
+    ped('P3', { vence_em: '2026-12-03T17:00:00Z' }),              // estragou
+    ped('P4', { status: 'barrada', noticia: null }),              // não passou na checagem
+    ped('P5', { status: 'pendente', noticia: null }),             // ainda não checado
+    ped('P6'), ped('P7'), ped('P8'),
+  ];
+  const giros = [
+    { status: 'agendada', noticias: [{ n: 1, pedido: 'P6' }], cortadas: [] },
+    { status: 'aprovada', noticias: [], cortadas: [{ n: 2, pedido: 'P7' }] },   // cortada pelo editor também conta como usada
+    { status: 'descartada', noticias: [{ n: 1, pedido: 'P8' }] },               // giro descartado: o pedido volta a valer
+  ];
+  assert.deepStrictEqual(enc.pedidosValidos(pedidos, giros, agora).map(p => p.id), ['P2', 'P8', 'P1']);
+  assert.ok(enc.pedidoUsado('P6', giros) && enc.pedidoUsado('P7', giros) && !enc.pedidoUsado('P8', giros));
+});
+
+t('encomenda: notícia pedida entra primeiro no giro, é marcada e o código vê se o roteiro a deixou de fora', () => {
+  const p = pautaTeste();
+  const pedida = Object.assign(noticiaTeste(9, 'economia', 'Copom mantém juros em 10%', p.noticias[0].fontes), { pedido: 'P261203-0755' });
+  const escolhidas = r.escolherNoticias([pedida].concat(p.noticias), 5);
+  assert.strictEqual(escolhidas[0].pedido, 'P261203-0755');
+  assert.strictEqual(escolhidas[0].n, 1);
+  const roteiro = { cenas: [{ noticia: 2 }, { noticia: 3 }] };
+  assert.deepStrictEqual(pa.pedidasFora(roteiro, escolhidas), [1]);
+  roteiro.cenas.push({ noticia: 1 });
+  assert.deepStrictEqual(pa.pedidasFora(roteiro, escolhidas), []);
+  // no Telegram: a pedida aparece marcada; a cortada pelo editor vem com o motivo
+  p.noticias[0].pedido = 'P261203-0755';
+  p.cortadas = [{ n: 4, assunto: 'Outra pedida', pedido: 'P261203-0800', motivos: ['opinião'] }];
+  const msg = pa.formatarPauta(p);
+  assert.ok(msg.includes('📝 você pediu'));
+  assert.ok(msg.includes('cortada pelo editor: Outra pedida — opinião'));
+});
+
+t('encomenda: mensagem do resultado (passou → próximo giro; não passou → motivo)', () => {
+  const noticia = noticiaTeste(1, 'economia', 'Copom mantém juros', [fonte(1, 'g1.globo.com', 'Copom mantém juros', 'x'), fonte(2, 'folha.uol.com.br', 'Juros mantidos', 'y')]);
+  const ok = enc.textoResultado({ id: 'P1', pedido: 'juros', status: 'checada', noticia, vence_em: '2026-12-04T10:00:00Z' },
+    { nome: 'noite', publicar_em: '2026-12-03T21:30:00Z' }, true);
+  assert.ok(/Passou na checagem/.test(ok) && /próximo giro \(edição da noite/.test(ok) && /parecido/.test(ok));
+  const nao = enc.textoResultado({ id: 'P2', pedido: 'boato', status: 'barrada', motivo: 'só uma fonte', fato: 'X aconteceu' });
+  assert.ok(/NÃO entra no giro/.test(nao) && nao.includes('Motivo: só uma fonte') && nao.includes('Fato testado: X aconteceu'));
+});
+
+t('encomenda: workflow válido, texto só por env, grupo próprio, testes antes; /pauta no /ajuda', () => {
+  const yaml = require('js-yaml');
+  const txt = fs.readFileSync(path.join(__dirname, '..', '.github', 'workflows', 'encomenda.yml'), 'utf8');
+  const wf = yaml.load(txt);
+  assert.strictEqual(wf.on.workflow_dispatch.inputs.pauta.required, true);
+  assert.strictEqual(wf.on.workflow_dispatch.inputs.origem.default, 'github');
+  assert.strictEqual(wf.concurrency.group, 'giro-encomenda');
+  const passos = wf.jobs.encomenda.steps;
+  assert.ok(passos.every(p => !p.run || !/\$\{\{\s*(inputs|github\.event)/.test(p.run)), 'o texto do pedido não pode ir direto no comando');
+  assert.ok(passos.findIndex(p => p.run === 'npm test') < passos.findIndex(p => p.run === 'node robo/encomenda.js'));
+  assert.ok(passos.findIndex(p => p.id === 'salvar') < passos.findIndex(p => p.run === 'node robo/encomenda.js --avisar'));
+  assert.ok(require('./cliques').lerComando('/pauta Copom decide').comando === 'pauta');
+  assert.ok(fs.readFileSync(path.join(__dirname, 'cliques.js'), 'utf8').includes("'/pauta <notícia>"));
+});
+
 // ================================================================== largada (Cloudflare, 02/12/2026)
 t('largada: cada horário do config.yml tem o cron de reserva no pautas.yml (Brasília = UTC−3)', () => {
   const yml = fs.readFileSync(path.join(__dirname, '..', '.github', 'workflows', 'pautas.yml'), 'utf8');

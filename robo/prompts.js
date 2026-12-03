@@ -134,4 +134,16 @@ sem revisão humana. Você recebe os FATOS CHECADOS da notícia, a narração e 
   com erro de português ou número diferente dos fatos. Se estiver bom, lista vazia. Não invente problema nem aponte gosto.
 Responda em JSON.`;
 
-module.exports = { TRIAGEM, CHECAGEM, ROTEIRO, REVISAO, REVISOR_FINAL, REVISOR_VIDEO, REVISOR_QUADROS };
+// Notícia sob encomenda (03/12/2026): o Igor manda pelo /pauta uma notícia que tem que entrar no próximo giro.
+// A IA só transforma o texto numa "manchete" no formato da triagem; quem decide se passa é a checagem de sempre.
+const ENCOMENDA = `Você é o editor-chefe do "Giro 60". O dono do canal pediu uma NOTÍCIA para o próximo giro.
+Transforme o pedido em UMA manchete, sem trocar de assunto.
+- Se o pedido já traz o fato, mantenha o fato como ele veio (a checagem confere depois). Não "melhore" números nem datas.
+- Se o pedido traz só um assunto, escreva a manchete do fato mais recente e importante desse assunto, do jeito mais simples
+  e cauteloso possível. Nada de inventar detalhe.
+- "titulo": a manchete, neutra, como num jornal (sem opinião nem adjetivo de valor; nunca imputar crime sem condenação).
+- "assunto": o fato em até 12 palavras, neutro. "editoria": uma da lista que vier no pedido.
+- "violencia": true se o centro da notícia é crime, morte, ataque, guerra ou tragédia; senão false.
+Responda em JSON.`;
+
+module.exports = { TRIAGEM, CHECAGEM, ROTEIRO, REVISAO, REVISOR_FINAL, REVISOR_VIDEO, REVISOR_QUADROS, ENCOMENDA };

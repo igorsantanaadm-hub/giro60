@@ -1,0 +1,79 @@
+name: Notícia sob encomenda
+
+# Você manda uma notícia e o robô busca e checa AGORA, pelo mesmo caminho das notícias do giro (a checagem não afrouxa).
+# Passou: ela entra OBRIGATORIAMENTE no próximo giro, na posição que o impacto mandar. Não passou: ele diz o motivo no Telegram.
+# Dois jeitos de pedir:
+#   - aqui: aba Actions → "Notícia sob encomenda" → "Run workflow" → escreva a notícia → botão verde
+#   - no Telegram: /pauta <notícia>   (o robô dos cliques chama este workflow)
+on:
+  workflow_dispatch:
+    inputs:
+      pauta:
+        description: 'A notícia que tem que entrar no próximo giro (ex.: Copom decide hoje a taxa de juros)'
+        type: string
+        required: true
+      origem:
+        description: 'De onde veio o pedido (não precisa mexer)'
+        type: string
+        default: github
+
+permissions:
+  contents: write         # para guardar o pedido no repositório
+
+# Grupo próprio: o pedido nunca é cancelado por um clique que chegue enquanto ele espera.
+# Ele só cria um arquivo novo (dados/pedidos/<id>.json), então não briga com os outros robôs na hora de salvar.
+concurrency:
+  group: giro-encomenda
+  cancel-in-progress: false
+
+jobs:
+  encomenda:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}              # reserva da IA (grátis): entra se o Gemini falhar
+      TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+      TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      # o texto entra por variável (nunca colado direto no comando), para nenhum caractere virar comando
+      PAUTA: ${{ inputs.pauta }}
+      ORIGEM: ${{ inputs.origem }}
+    steps:
+      - name: Baixar o código (sempre a versão mais nova)
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Preparar o Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Instalar dependências
+        run: npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+
+      - name: Testar as regras (se falhar, o robô não roda)
+        run: npm test
+
+      - name: Buscar e checar a notícia
+        id: checar
+        run: node robo/encomenda.js
+
+      # salva mesmo se a checagem quebrou: aí o pedido fica guardado sem checagem e a próxima rodada de pautas checa
+      - name: Guardar o pedido (antes de avisar, para o "entra no próximo giro" ser verdade)
+        id: salvar
+        if: always() && steps.checar.outcome != 'skipped'
+        run: |
+          git config user.name "robo-giro60"
+          git config user.email "robo-giro60@users.noreply.github.com"
+          git add dados/pedidos 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "encomenda: notícia pedida em $(TZ=America/Sao_Paulo date +%d/%m\ %Hh%M)" && git pull --rebase --autostash && git push)
+
+      - name: Contar no Telegram se passou
+        run: node robo/encomenda.js --avisar
+
+      - name: Avisar no Telegram se não conseguiu salvar
+        if: failure() && steps.salvar.outcome == 'failure'
+        run: node robo/aviso.js "salvar no repositório (notícia sob encomenda)" "O robô checou a notícia, mas não conseguiu gravar o pedido no GitHub (git push). Mande o /pauta de novo ou abra a aba Actions e veja o passo 'Guardar'."

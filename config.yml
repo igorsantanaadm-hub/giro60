@@ -25,6 +25,7 @@ edicoes:
 # Hora de Brasília. Se mudar, mude também o cron do pautas.yml e rode de novo "Instalar a recepção (Cloudflare)".
 largadas: ["05:37", "15:37"]
 validade_horas: 9                 # giro não publicado X horas depois de criado vira notícia velha: o robô não publica
+pedido_validade_horas: 24         # notícia pedida pelo /pauta: se não entrar num giro em X horas desde o pedido, fica de fora
 
 # ---------------------------------------------------------------- agente revisor (30/11/2026)
 # Faz a revisão no seu lugar: aprova a pauta, confere e aprova o vídeo e agenda no horário da edição (as 4 redes).

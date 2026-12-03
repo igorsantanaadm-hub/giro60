@@ -79,6 +79,7 @@ const ARQ = {
   temas: path.join(RAIZ, 'dados', 'temas.jsonl'),          // cada manchete analisada: usada, barrada ou descartada (e por quê)
   noticias: path.join(RAIZ, 'dados', 'noticias.jsonl'),    // notícias que foram ao ar, com as fontes (arquivo do canal)
   videos: path.join(RAIZ, 'dados', 'videos.jsonl'),
+  pedidos: path.join(RAIZ, 'dados', 'pedidos'),            // notícias pedidas pelo /pauta (um arquivo por pedido)
   offset: path.join(RAIZ, 'telegram_offset.json'),
   pautas: path.join(RAIZ, 'pautas'),
 };

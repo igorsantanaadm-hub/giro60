@@ -2,6 +2,7 @@
 // Duas vezes por dia (5h37 para a edição da manhã, 15h37 para a da noite):
 // jornais (RSS) → triagem pela IA → checagem de cada notícia em 2 veículos → roteiro do giro de 60 s → revisão → Telegram.
 // Nada é publicado: o giro só chega para você aprovar.
+// Notícias pedidas pelo /pauta (robo/encomenda.js), já checadas e ainda válidas, entram OBRIGATORIAMENTE no giro.
 const fs = require('fs');
 const path = require('path');
 const c = require('./comum');
@@ -153,6 +154,12 @@ async function checar(cfg, x, fontes) {
     cfg.veiculos_reconhecidos_minimo != null ? cfg.veiculos_reconhecidos_minimo : 1);
 }
 
+// Notícia aprovada na checagem, no formato que o giro guarda (o mesmo para a rodada e para o /pauta)
+function noticiaAprovada(x, checagem, fontes) {
+  return { manchete: x.titulo, veiculo: x.veiculo, link: x.link, assunto: x.assunto, editoria: x.editoria, nota: x.nota, violencia: !!x.violencia, checagem,
+    fontes: fontes.map(({ n, titulo, url, dominio, data, trecho, completo, manchete }) => ({ n, titulo, url, dominio, data, trecho, completo, manchete: !!manchete })) };
+}
+
 // ------------------------------------------------------------------ 4. roteiro do giro
 function blocoNoticias(noticias) {
   return noticias.map(n => {
@@ -174,12 +181,29 @@ async function escrever(cfg, noticias, edicao, extra) {
     titulo: { type: 'STRING' }, descricao: { type: 'STRING' }, pergunta: { type: 'STRING' }, hashtags: { type: 'ARRAY', items: { type: 'STRING' } },
   }, required: ['gancho_fala', 'gancho_tela', 'cenas', 'titulo', 'descricao', 'pergunta', 'hashtags'] };
   const serie = r.serieDaEdicao(edicao && edicao.nome);
+  // notícias pedidas pelo Igor (/pauta): têm que entrar; a posição é a do impacto, como as outras
+  const pedidas = noticias.filter(n => n.pedido).map(n => n.n);
   const pedido = 'SÉRIE: ' + serie.nome + ' de ' + c.dataBR(edicao ? new Date(edicao.publicar_em) : new Date()) +
-    '\nFECHAMENTO FIXO (já incluído pelo sistema, conte no tempo): "' + serie.fala + '"\n\n' + blocoNoticias(noticias) + (extra ? '\n\n' + extra : '');
+    '\nFECHAMENTO FIXO (já incluído pelo sistema, conte no tempo): "' + serie.fala + '"\n\n' + blocoNoticias(noticias) +
+    (pedidas.length ? '\n\nOBRIGATÓRIAS (pedidas pelo dono do canal): notícia(s) ' + pedidas.join(', ') +
+      '. Cada uma TEM que ter a sua cena; a posição é a do impacto, como as outras.' : '') + (extra ? '\n\n' + extra : '');
   const nmax = Math.min(noticias.length, cfg.noticias_por_giro || 5);
   const sistema = P.ROTEIRO.replace('{MIN}', cfg.duracao_min_seg || 30).replace('{MAX}', cfg.duracao_max_seg || 75)
     .replace('{NMIN}', Math.min(cfg.noticias_minimo || 3, nmax)).replace('{NMAX}', nmax);
-  return arrumarRoteiro(await s.gemini(cfg, sistema, pedido, schema, 0.6, 'Roteiro'), noticias, serie);
+  let k = arrumarRoteiro(await s.gemini(cfg, sistema, pedido, schema, 0.6, 'Roteiro'), noticias, serie);
+  // quem guarda é o código: a IA deixou uma pedida de fora? pede de novo, uma vez
+  const faltam = pedidasFora(k, noticias);
+  if (faltam.length) {
+    c.log('roteiro deixou de fora a(s) notícia(s) pedida(s) ' + faltam.join(', ') + ': pedindo de novo');
+    k = arrumarRoteiro(await s.gemini(cfg, sistema, pedido + '\n\nATENÇÃO: o roteiro anterior deixou de fora a(s) notícia(s) obrigatória(s) ' +
+      faltam.join(', ') + '. Inclua todas as obrigatórias.', schema, 0.6, 'Roteiro'), noticias, serie);
+  }
+  return k;
+}
+
+// Números das notícias pedidas pelo /pauta que ficaram sem cena no roteiro (puro, testável)
+function pedidasFora(roteiro, noticias) {
+  return noticias.filter(n => n.pedido && !(roteiro.cenas || []).some(x => x.noticia === n.n)).map(n => n.n);
 }
 
 // O código confere o que a IA devolveu (puro, testável): só notícias que existem, sem repetir, na ordem de impacto
@@ -255,7 +279,7 @@ function formatarPauta(p) {
   l.push('⏳ Vale até ' + ag.diaHoraBR(p.vence_em) + ' (depois disso vira notícia velha e o robô não publica)');
   for (const n of p.noticias) {
     l.push('');
-    l.push((NUM[n.n] || n.n + '.') + ' [' + n.editoria + '] ' + n.checagem.fato_central);
+    l.push((NUM[n.n] || n.n + '.') + ' [' + n.editoria + '] ' + n.checagem.fato_central + (n.pedido ? '  📝 você pediu' : ''));
     for (const a of n.checagem.afirmacoes) l.push('   ' + ICONE[a.status] + ' ' + a.texto + (a.veiculos && a.veiculos.length ? ' (' + a.veiculos.join(', ') + ')' : ''));
     if (n.checagem.ressalvas) l.push('   ⚖️ ' + n.checagem.ressalvas);
     if (n.checagem.lados) l.push('   ↔️ ' + n.checagem.lados);
@@ -269,6 +293,9 @@ function formatarPauta(p) {
   l.push('FIM: ' + k.fechamento_fala);
   if ((p.noticias_fora || []).length) l.push('🗂️ Checadas, mas fora do roteiro: ' + p.noticias_fora.map(n => n.assunto).join(' · ') +
     ' (para incluir, responda pedindo)');
+  // notícia pedida pelo /pauta que não foi ao ar neste giro: o Igor fica sabendo por quê
+  for (const n of (p.noticias_fora || []).filter(x => x.pedido)) l.push('📝 A notícia que você pediu ficou fora do roteiro: ' + n.assunto + ' (volta no próximo giro, se ainda valer)');
+  for (const n of (p.cortadas || []).filter(x => x.pedido)) l.push('📝 A notícia que você pediu foi cortada pelo editor: ' + n.assunto + ' — ' + (n.motivos || []).join(' · '));
   l.push('');
   l.push('📝 Título: ' + k.titulo);
   if (p.alertas.length) { l.push(''); l.push('⚠️ Alertas:'); for (const a of p.alertas) l.push('• ' + a); }
@@ -294,11 +321,17 @@ async function principal() {
     const escolhidas = await triagem(cfg, candidatos, usados);
 
     // 3. checagem, uma notícia por vez, até completar o giro
-    const aprovadas = [];
     let falhasIA = 0;   // checagens seguidas que falharam por causa da IA (Google sobrecarregado)
     const meta = cfg.noticias_por_giro || 5;
     const minimo = cfg.noticias_minimo || 3;
     const checadas = new Set();   // manchetes já checadas nesta rodada (as rodadas extras não repetem)
+    // Notícias pedidas pelo /pauta (03/12/2026): já passaram na MESMA checagem e ainda não estragaram. Entram primeiro,
+    // e escolherNoticias e o roteiro as mantêm (a IA só escolhe a posição). Nunca mais que o máximo do giro.
+    passo = 'notícias pedidas';
+    const pedidos = (await require('./encomenda').pedidosDoGiro(cfg, lerPautas(), agora)).slice(0, meta);
+    const aprovadas = pedidos.map(p => Object.assign({}, p.noticia, { pedido: p.id }));
+    for (const n of aprovadas) checadas.add(r.norm(n.manchete).slice(0, 70));
+    if (pedidos.length) c.log(pedidos.length + ' notícia(s) pedida(s) pelo /pauta entram neste giro: ' + pedidos.map(p => p.id).join(', '));
     const checarLista = async lista => { for (const x of lista) {
       if (aprovadas.length >= meta) break;
       const chave = r.norm(x.titulo).slice(0, 70);
@@ -324,8 +357,7 @@ async function principal() {
         c.acrescentarJsonl(c.ARQ.temas, Object.assign(registro, { status: 'barrada', motivo: 'checagem: ' + String(checagem.motivo).slice(0, 200) }));
         continue;
       }
-      aprovadas.push({ manchete: x.titulo, veiculo: x.veiculo, link: x.link, assunto: x.assunto, editoria: x.editoria, nota: x.nota, violencia: !!x.violencia, checagem,
-        fontes: fontes.map(({ n, titulo, url, dominio, data, trecho, completo, manchete }) => ({ n, titulo, url, dominio, data, trecho, completo, manchete: !!manchete })) });
+      aprovadas.push(noticiaAprovada(x, checagem, fontes));
     } };
     const ordem = ordemDeChecagem(escolhidas, escolhidas.length);
     const limite = cfg.candidatas_checadas || 8, extras = cfg.candidatas_extras || 8;
@@ -437,4 +469,5 @@ async function principal() {
 }
 
 if (require.main === module) principal();
-module.exports = { arrumarRoteiro, separarNoticias, principal, coletar, formatarPauta, escrever, revisar, refazerRoteiro, assuntosUsados, proximoNumero, ordemDeChecagem, jaTemGiro, blocoNoticias };
+module.exports = { arrumarRoteiro, separarNoticias, principal, coletar, formatarPauta, escrever, revisar, refazerRoteiro, assuntosUsados, proximoNumero, ordemDeChecagem, jaTemGiro, blocoNoticias,
+  lerPautas, pesquisarNoticia, checar, noticiaAprovada, pedidasFora };
