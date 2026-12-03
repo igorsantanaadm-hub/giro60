@@ -1,0 +1,663 @@
+{
+  "id": "G261203-2",
+  "criada_em": "2026-12-03T21:15:20.456Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2026-12-04T10:30:00.000Z"
+  },
+  "vence_em": "2026-12-04T11:30:00.000Z",
+  "tema": "Dólar sobe e Ibovespa cai com dúvidas sobre novo pacote fiscal · Lula acerta com líderes apresentação de novas medidas fiscais · Paraná confirma tornado com ventos de 120 km/h e rastro de destruição",
+  "noticias": [
+    {
+      "manchete": "Lula acerta com Alcolumbre e Motta apresentação de medidas fiscais nesta sexta-feira",
+      "veiculo": "g1 Política",
+      "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/03/lula-acerta-com-alcolumbre-e-motta-apresentacao-de-medidas-fiscais-nesta-sexta-feira.ghtml",
+      "assunto": "Lula acerta com líderes apresentação de novas medidas fiscais",
+      "editoria": "política",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O presidente Luiz Inácio Lula da Silva acertou com os presidentes do Senado, Davi Alcolumbre, e da Câmara dos Deputados, Hugo Motta, que o governo apresentará nesta sexta-feira as medidas da segunda etapa do ajuste fiscal ao Congresso.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "meionews.com",
+              "g1",
+              "estudio87.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A intenção do governo é iniciar a análise no Legislativo já na próxima semana por meio de sugestão de mudança na Constituição e um projeto de lei.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A estratégia prevê medidas para contenção de despesas e aumento de receitas, com potencial de gerar entre R$ 70 bilhões e R$ 80 bilhões.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "meionews.com",
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O presidente Lula acertou com os presidentes da Câmara, Hugo Motta, e do Senado, Davi Alcolumbre, a apresentação das medidas da segunda etapa do ajuste fiscal ao Congresso nesta sexta-feira.",
+        "ressalvas": "O conteúdo exato das medidas está sujeito à apresentação oficial.",
+        "lados": "",
+        "data_do_fato": "03/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente, relevante e está amplamente confirmado pelas matérias.",
+        "ajustes": [
+          "rebaixei \"A intenção do governo é iniciar a análise no Legis…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Lula acerta com Motta e Alcolumbre apresentação de novo pacote fiscal ...",
+          "url": "https://www.meionews.com/politica/lula-acerta-com-motta-e-alcolumbre-apresentacao-de-novo-pacote-fiscal-nesta-sexta-4-582847",
+          "dominio": "meionews.com",
+          "data": "Thu, 03 Dec 2026 16:00:00 GMT",
+          "trecho": "Presidente Lula acerta com líderes da Câmara e Senado para apresentar novas medidas do ajuste fiscal ao Congresso nesta sexta-feira. R$ 80 bilhões com as",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Ajuste fiscal: Lula e cúpula do Congresso definem novas medidas | G1",
+          "url": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/03/lula-acerta-com-alcolumbre-e-motta-apresentacao-de-medidas-fiscais-nesta-sexta-feira.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Thu, 03 Dec 2026 15:45:22 GMT",
+          "trecho": "Após reunião de quase duas horas nesta quinta-feira (3), o presidente Luiz Inácio Lula da Silva (PT) acertou com os presidentes do Senado, Davi Alcolumbre (União Brasil-AP), e da Câmara dos Deputados, Hugo Motta (Republicanos-PB), que o governo apresentará nesta sexta (4) as medidas da segunda etapa do ajuste fiscal ao Congresso. Adicione o g1 como Fonte Preferida no Google Adicionar [...] Segundo apurou o blog, novamente um líder ligado ao governo irá apresentar as propostas – que serão uma sugestão de mudança na Constituição e um projeto de lei – para acelerar a tramitação. A intenção do governo é iniciar a análise no Legislativo já na próxima semana. Na primeira etapa do ajuste fiscal, o senador Jaques Wagner (PT-BA) foi o responsável pela apresentação do projeto de lei complementar aprovado no mês passado. [...] Adicionar Além dos presidentes de poderes, participaram do encontro dest",
+          "completo": "Após reunião de quase duas horas nesta quinta-feira (3), o presidente Luiz Inácio Lula da Silva (PT) acertou com os presidentes do Senado, Davi Alcolumbre (União Brasil-AP), e da Câmara dos Deputados, Hugo Motta (Republicanos-PB), que o governo apresentará nesta sexta (4) as medidas da segunda etapa do ajuste fiscal ao Congresso. Adicione o g1 como Fonte Preferida no Google Adicionar Além dos presidentes de poderes, participaram do encontro desta quinta: Luiz Carlos Trabuco (futuro ministro da Fazenda), Dario Durigan (atual titular da pasta), Bruno Moretti (ministro do Planejamento), Gabriel Galípolo (presidente do Banco Central) e Camilo Santana (líder do PT no Senado). Segundo apurou o blog , novamente um líder ligado ao governo irá apresentar as propostas – que serão uma sugestão de mudança na Constituição e um projeto de lei – para acelerar a tramitação. A intenção do governo é iniciar a análise no Legislativo já na próxima semana. Na primeira etapa do ajuste fiscal, o senador Jaques Wagner (PT-BA) foi o responsável pela apresentação do projeto de lei complementar aprovado no mês passado. Atual ministro da Fazenda, Darío Durigan, e o futuro, Luiz Carlos Trabuco, passam o dia em reuniões Atual ministro da Fazenda, Darío Durigan, e o futuro, Luiz Carlos Trabuco, passam o dia em reuniões A estratégia do governo prevê medidas para contenção de despesas e aumento de receitas, com criação de gatilhos que reduziriam gastos sempre que a dívida pública estivesse em alta. Além disso, pode ser incluída uma proposta de corte de até R$ 15 bilhões de emendas parlamentares. A ideia é aprovar a segunda etapa com um potencial de gerar entre R$ 70 bilhões e R$ 80 bilhões. A primeira etapa tem a capacidade de gerar até R$ 50 bilhões entre contenção de gastos e aumento de receitas. Na nova fase do ajuste fiscal, o governo pode tratar de: - metas para redução de gastos anuais com a Previdência - metas para redução do Benefício de Prestação Continuada (BPC) - revisão das emendas parlamentares - redução de gastos da maquina pública - transferência de despesas para investimentos - revisão na aposentadoria de servidores do Itamaraty Congresso promulga a PEC da Segurança — Foto: Edilson Rodrigues/Agência Senado",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Lula acerta com Alcolumbre e Motta apresentação de medidas fiscais ...",
+          "url": "https://www.estudio87.com/site2/noticias/lula-acerta-com-alcolumbre-e-motta-apresentao-de-medidas-fiscais-nesta-sextafeira",
+          "dominio": "estudio87.com",
+          "data": "Thu, 03 Dec 2026 18:00:00 GMT",
+          "trecho": "Após reunião de quase duas horas nesta quinta-feira (3), o presidente Luiz Inácio Lula da Silva (PT) acertou com os presidentes do Senado, Davi Alcolumbre",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Moretti apresenta PEC fiscal a líderes governistas | Coluna do Gayer | SBT News",
+          "url": "https://sbtnews.sbt.com.br/colunas/coluna-do-gayer/moretti-apresenta-pec-fiscal-a-lideres-governistas",
+          "dominio": "sbtnews.sbt.com.br",
+          "data": "Tue, 01 Dec 2026 23:29:10 GMT",
+          "trecho": "A equipe econômica validou os detalhes da PEC com o presidente Luiz Inácio Lula da Silva na tarde desta terça-feira. O conteúdo é mantido sob sigilo. O objetivo da reunião é fazer com que a matéria chegue ao Congresso acertada com a base governista. O primeiro pacote, encaminhado na forma de projeto de lei complementar, não foi apresentado anterioremente aos líderes e enfrentou resistências dentro do PT e do PSOL. [...] Moretti apresenta PEC fiscal a líderes governistas Objetivo é alinhar proposta com a base antes do envio ao Congresso, após resistências do PT e do PSOL ao primeiro pacote Avatar de Eduardo GayerBruno Moretti, ministro do Planejamento e Orçamento Divulgação/Lula Marques/Agência Brasil Bruno Moretti, ministro do Planejamento e Orçamento Divulgação/Lula Marques/Agência Brasil [...] O ministro do Planejamento e Orçamento, Bruno Moretti, vai apresentar aos líderes da base gov",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Enquanto governo discute novo pacote fiscal, PT apresenta proposta paralela com mudanças em meta do BC e investimentos fora da regra fiscal",
+          "url": "https://oglobo.globo.com/economia/noticia/2026/12/02/pt-apresenta-proposta-paralela-com-medidas-fiscais-enquanto-governo-discute-novo-pacote.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Wed, 02 Dec 2026 21:00:00 GMT",
+          "trecho": "Mais recente Próxima Lula vai se reunir com presidentes da Câmara e do Senado para debater nova proposta de ajuste fiscal Economia de Cada Dia Recomendadas para você Foto da Recomendação A Caixa e a compra do BRB: os problemas do banco são estruturais e antecedem os negócios fechados com o Master Foto da Recomendação Zezé Motta revela paixão real por Marcos Paulo na novela 'Corpo a corpo': 'Perdi para a Malu Mader' Foto da Recomendação [...] A bancada do PT na Câmara apresentou hoje um conjunto de propostas econômicas que pretende negociar com o governo do presidente Luiz Inácio Lula da Silva (PT), paralelamente à elaboração do novo pacote de ajuste fiscal pela equipe econômica. - Como será novo pacote fiscal? Governo deve 'dividir' ganhos entre resultado nas contas e ampliar investimentos públicos - RH do Executivo: Com reformulação de carreiras de servidores federais, governo planeja r",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Dólar hoje avança acima de R$ 5,60 com exterior e transição na Fazenda no radar",
+      "veiculo": "InfoMoney",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcTE5R29KLV9Fb0R6alY4WTB1TW9HMVhnS0RDS2FLQWJDcWs1bVpTVkR5SEJLSTJsenh5X2pXSGg3MUZ6c2xyOHR4NC1lX2FMT3BBc2VMMV9pWnlNYVB6d09tUEV0OEVSNFhkUVRYMjRicjlsczRxclpxVFFHdnZwRHhkSWpVaHdTcmlSV2YtQmM4TkRCVlV3MzRVdFLSAaIBQVVfeXFMTVJFYzFtM25oanRmTzVtSjFjTmdWVFlYNWNBa0gwRnNpMjkwWHZpOHdYakdkQTdicERFTl96ZHIxRDh0NXoybGIyNGR2Z3dPS19IdEZYLWxicDU5WDc5OGZYQ1VNR0EyTlFaRE5IejlTajlERlNQYjZJYWdnNElJci0zQUFnWkxYUzVTT0JhQXZnU05oOE5ZbEM5aDBmWFo4cFlB?oc=5",
+      "assunto": "Dólar avança com mercado atento à transição na Fazenda",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O dólar à vista opera em alta perante o real nesta quinta-feira (3), acima dos R$ 5,60, impulsionado pelo exterior e pela transição de comando no Ministério da Fazenda.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "InfoMoney",
+              "spacemoney.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Às 9h09, o dólar à vista subia 0,51%, cotado a R$ 5,616 na venda.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "InfoMoney",
+              "spacemoney.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O ministro da Fazenda, Dario Durigan, e o futuro titular da pasta, Luiz Carlos Trabuco, deram início ao processo de transição em reunião em Brasília na véspera.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "InfoMoney"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O dólar avança acima de R$ 5,60 nesta quinta-feira (3), impulsionado pelo exterior e pela atenção do mercado à transição na Fazenda.",
+        "ressalvas": "As cotações do câmbio variam ao longo do dia com o andamento das negociações de mercado.",
+        "lados": "",
+        "data_do_fato": "03/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está devidamente confirmado pelas matérias recentes do dia 03/12/2026.",
+        "ajustes": [
+          "rebaixei \"O ministro da Fazenda, Dario Durigan, e o futuro t…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Dólar hoje avança acima de R$ 5,60 com exterior e transição na Fazenda no radar",
+          "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-03122026",
+          "dominio": "infomoney.com.br",
+          "data": "Thu, 03 Dec 2026 12:15:04 GMT",
+          "trecho": "No Brasil, o mercado seguia atento à expectativa por medidas fiscais, à formação da nova equipe econômica e às indicações para diretorias do Banco Central. Na véspera, o ministro da Fazenda, Dario Durigan, e o futuro titular da pasta, Luiz Carlos Trabuco, deram início ao processo de transição em reunião em Brasília, mas não anunciaram medidas. Continua depois da publicidade Durigan participa nesta quinta-feira, a partir das 14h, de um seminário internacional de lideranças femininas. [...] IM Trader XPI Rico Clear Publicidade O dólar à vista opera com alta perante o real nesta quinta-feira (3), novamente acima dos R$ 5,60, enquanto no exterior a moeda norte-americana também subia ante uma cesta de divisas fortes, em uma sessão em que as atenções seguem voltadas para a transição de comando no Ministério da Fazenda. Dólar: Confira a cotação e fechamento diário do dólar comercial Ibovespa Ho",
+          "completo": "IM Trader XPI Rico Clear Publicidade O dólar à vista opera com alta perante o real nesta quinta-feira (3), novamente acima dos R$ 5,60, enquanto no exterior a moeda norte-americana também subia ante uma cesta de divisas fortes, em uma sessão em que as atenções seguem voltadas para a transição de comando no Ministério da Fazenda. Dólar: Confira a cotação e fechamento diário do dólar comercial Ibovespa Hoje Ao Vivo: Confira o que movimenta Bolsa, Dólar e Juros nesta quinta Índices futuros dos EUA recuam Produção industrial, PMIs e reunião sobre pacote fiscal são destaques desta quinta InfoMoney reúne as principais informações que devem movimentar os mercados nesta quinta-feira (3) Qual é a cotação do dólar hoje? Às 9h09, o dólar à vista subia 0,51%, a R$ 5,616 na venda. O dólar futuro para janeiro DOLF27 — o mais líquido no mercado brasileiro — subia 0,41% na B3, aos R$ 5,645. Na quarta-feira o dólar à vista encerrou a sessão com variação positiva de apenas 0,01%, a R$5,5872. Às 11h30, o Banco Central promove seu leilão regular de rolagem de swap cambial, com oferta de 75.000 contratos para 4 de janeiro. Dólar comercial - Compra: R$ 5,615 - Venda: R$ 5,616 O que aconteceu com dólar hoje? No Brasil, o mercado seguia atento à expectativa por medidas fiscais, à formação da nova equipe econômica e às indicações para diretorias do Banco Central. Na véspera, o ministro da Fazenda, Dario Durigan, e o futuro titular da pasta, Luiz Carlos Trabuco, deram início ao processo de transição em reunião em Brasília, mas não anunciaram medidas. Continua depois da publicidade Durigan participa nesta quinta-feira, a partir das 14h, de um seminário internacional de lideranças femininas. (Com Reuters)",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Dólar fecha a R$ 5,5872 com mercado atento ao PIB e à transição na Fazenda",
+          "url": "https://spdiario.com.br/noticias/economia/dolar-fecha-a-r-55872-com-mercado-atento-ao-pib-e-a-transicao-na-fazenda.html",
+          "dominio": "spdiario.com.br",
+          "data": "Wed, 02 Dec 2026 23:00:00 GMT",
+          "trecho": "O dólar comercial encerrou as negociações desta quarta-feira (2) praticamente estável frente ao real, registrando leve variação positiva de 0,01% e cotado a",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Dólar sobe a R$ 5,61 com transição na Fazenda",
+          "url": "https://www.spacemoney.com.br/economia/dolar-hoje/dolar-sobe-acima-de-5-60-transicao-fazenda",
+          "dominio": "spacemoney.com.br",
+          "data": "Thu, 03 Dec 2026 12:00:00 GMT",
+          "trecho": "Dólar sobe 0,51% e vai a R$ 5616 com exterior forte e transição na Fazenda no radar; veja o que move o câmbio hoje.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Dólar e Ibovespa operam em alta, com foco em dados econômicos e exterior | G1",
+          "url": "https://g1.globo.com/economia/noticia/2026/11/30/dolar-ibovespa.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Mon, 30 Nov 2026 12:00:26 GMT",
+          "trecho": "A moeda americana encerrou a última semana com uma queda acumulada de 7,07%, enquanto a bolsa subiu 6,13% no período. O movimento veio impulsionado pela confirmação de Luiz Carlos Trabuco como ministro da Fazenda a partir de 2027. Veja mais. [...] ▶️ A confirmação de Trabuco para o Ministério da Fazenda também segue no radar. O banqueiro é próximo de Lula (PT), e sua indicação foi vista pelos investidores como um sinal de maior compromisso do governo com o equilíbrio das contas públicas. [...] Desde quarta-feira (25), empresários próximos a Lula vinham conversando com Trabuco para convencê-lo a assumir a Fazenda. Aos 75 anos, o executivo tem bom trânsito entre integrantes do governo, empresários e representantes do mercado financeiro. Na montagem do novo governo, a indicação de Trabuco ganhou força nos bastidores após uma reunião com Lula, fora da agenda oficial, na segunda-feira (23).",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Enfoque - Informações Financeiras",
+          "url": "https://enfoque.com.br/noticias/03-12-2026/dolar-dispara-para-r-568-com-incerteza-sobre-impacto-de-novo-pacote-fiscal-o-dolar-a-vista-registrou-forte-alta-diante-do-real-nesta-5f-com-investidores-voltando-a-embutir-no-cambio-domestico-o-premio-de-risco-fiscal-a-piora-do-mercado-ocorreu-no-inicio-da-tarde-apos-informacao-apurada-pelo-estadao-de-que-lula-hellip?k=167257",
+          "dominio": "enfoque.com.br",
+          "data": "Thu, 03 Dec 2026 20:00:00 GMT",
+          "trecho": "o presidente foi convencido de que a medida seria vista como estelionato eleitoral e traria poucos ganhos no curto prazo. Desta forma, parte do impacto fiscal da PEC teria sido reduzido. Lá fora, o dólar também subiu frente aos pares, com o mercado à espera dos números do payroll nesta 6ªf e se antecipando ao aumento dos juros pelo Fed na próxima semana. O dólar à vista fechou em alta de 1,77%, a R$ 5,6864, na máxima do dia. Na mínima, a moeda marcou R$ 5,5885. Às 17h03, o dólar futuro para [...] O dólar à vista registrou forte alta diante do real nesta 5ªF, com investidores voltando a embutir no câmbio doméstico o prêmio de risco fiscal. A piora do mercado ocorreu no início da tarde, após informação apurada pelo Estadão, de que Lula teria derrubado a discussão sobre conter gastos com saúde e educação. A ideia era que o crescimento das despesas com essas duas áreas ficasse limitada ao te",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Paraná confirma 18º tornado do ano, com ventos de 120 km/h e rastro de destruição de 1,7 km",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcTRyVFlBRm1DTlphWENjVHVZalFNR094SlhkelQ3YmdxV0NGNGxIRmFydmliVHlJd1Z0Mjg4QklWZVNLLWhIeko3aEZGczBEd3lvUzNyLURDWVl5amZEOGM4RlJyN05HRTZTLWtHLUQ5bEVYZ1NWQ0tUZF9Dbkd1akRNbF9oT0VkYk1EZHVRZktXNVBseDFkZGpBMkVMZEXSAa4BQVVfeXFMT2FxMWc4azBITlp0VmxCN1lOVDJxNFVDYnNQRUhxbEpnOW5keFZXQ2tWTVNkSGF2R2dQZmFCWjBUYlk2aHJsaTNSczNyTWVBSVIwUkhYN3VDUkFZaVdTVkFUX1JSNFN5bnlFdnB5YTVPRlc2N0pkZ0lvSG9WNVUzcEV0SERibWNvQi1KdGYzTU5laEVnbEt0eERTdmJLaHNYZ3ptRXlscXJBLVJ3dnlB?oc=5",
+      "assunto": "Paraná confirma tornado com ventos de 120 km/h e rastro de destruição",
+      "editoria": "Brasil",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Paraná registrou o 18º tornado do ano, com ventos de 120 km/h e rastro de destruição de 1,7 km, segundo confirmação divulgada em 03/12/2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "independentes": 6,
+            "oficial": false,
+            "veiculos": [
+              "oestenoticias.com.br",
+              "g1",
+              "conexao24horas.com.br",
+              "obemdito.com.br",
+              "bemparana.com.br",
+              "correiodolago.com.br",
+              "soumaispop.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O fenômeno meteorológico atingiu o município de Barracão, no sudoeste do estado, na noite de terça-feira.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "conexao24horas.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Simepar classificou o tornado na categoria F1 da escala Fujita.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "oestenoticias.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Paraná confirmou o 18º tornado do ano, com ventos de 120 km/h e rastro de destruição de 1,7 km, atingindo a cidade de Barracão na noite de terça-feira, segundo órgãos oficiais e o Simepar.",
+        "ressalvas": "Detalhes adicionais sobre os estragos materiais específicos ou eventuais feridos não constam em todas as fontes.",
+        "lados": "",
+        "data_do_fato": "01/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente, amplamente confirmado por múltiplas matérias e fontes confiáveis dentro do escopo fornecido.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Paraná confirma 18º tornado do ano, com ventos de 120 km/h e rastro de destruição de 1,7 km - Oeste Notícias",
+          "url": "https://oestenoticias.com.br/noticia/1433/parana-confirma-18o-tornado-do-ano-com-ventos-de-120-km-h-e-rastro-de-destruicao-de-1-7-km",
+          "dominio": "oestenoticias.com.br",
+          "data": "Thu, 03 Dec 2026 18:00:00 GMT",
+          "trecho": "Paraná confirma 18º tornado do ano, com ventos de 120 km/h e rastro de destruição de 1,7 km. Simepar classificou tornado na categoria F1 da escala Fujita.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Paraná confirma 18º tornado do ano, com ventos de 120 km/h e rastro de destruição de 1,7 km | G1",
+          "url": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/03/parana-tornado-destruicao-de-17-km.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Thu, 03 Dec 2026 16:00:00 GMT",
+          "trecho": "Paraná confirma 18º tornado do ano, com ventos de 120 km/h e rastro de destruição de 1,7 km · Fenômeno atingiu Barracão, no sudoeste do estado, na noite de terça",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Simepar confirma tornado com ventos de 120 km/h e rastro de destruição em Barracão",
+          "url": "https://conexao24horas.com.br/noticia/10980/tornado-com-ventos-de-120-km-h-deixa-rastro-de-destruicao-em-barracao.html",
+          "dominio": "conexao24horas.com.br",
+          "data": "Thu, 03 Dec 2026 17:00:00 GMT",
+          "trecho": "Um tornado com ventos de aproximadamente 120 km/h atingiu Barracão, no Sudoeste do Paraná, na noite de terça-feira (1º). O fenômeno foi confirmado pelo",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Simepar confirma 18º tornado do ano no Paraná, com ventos de até 120 km/h e rastro de destruição",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jNmE0am9rd2hidVNVLXBmY0dNLUg5XzZDZnpFUUhaLVp4ejdsY0lHbjVwMXZ3Wmx4MGRZdXNieVd6dm9DT05WWkxPc0lfVGRqd0JMVmdiaUo1ZWM2V05yQ1BoLVdJX3JCamhrTVJDeFkwbW5QRnFVY2luMjnSAYIBQVVfeXFMTWpTM3JfeHR1M3pJdTdpcW5id3ZfZXVSUXFxS3ZvX3p5MS1iWFRCU1BaNVdxMUJwMkw2eWs4aU1xN1lyejVaQlVvMkNTN0l0WnljMHdmWkI4cGo3THpzcU9KbUhRWHplVldXUzE5bDk1NWFXcHBQRDJWR2JBanNMZFZrZw?oc=5",
+          "dominio": "obemdito.com.br",
+          "data": "2026-12-03",
+          "trecho": "Simepar confirma 18º tornado do ano no Paraná, com ventos de até 120 km/h e rastro de destruição",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Simepar confirma mais um tornado no Paraná; 18 casos em 2026 que ainda não acabou",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ya3VpRTRDdUlBT0ppUnNNTFBHY3JpTnNVaWU4S2lBOUxza2lGRHl5MEU1ZTJyeERmTWpBaUNBaHB5amNYMlNWeUk2Z2hyMTZqUnk1ZnNqY3hUalZwNmxlTThqenE1QmxSaWljTHFET1B1SXVnZkFmQdIBfkFVX3lxTE45b2lKOFB1WnF0ZzhELXdhMEhVZlFKMjg1bGo4YmlaX190NUdsdjUyQ2pCU1JBVjcxQTRHeGd2cjZrazFTWUViUFRnOWZ0N0xTQWhQUFBPTUd3cnp0bXlMTVhMYXVkWjQydE8weVcwMm85dEJCNzkwRWdOMW0xZw?oc=5",
+          "dominio": "bemparana.com.br",
+          "data": "2026-12-03",
+          "trecho": "Simepar confirma mais um tornado no Paraná; 18 casos em 2026 que ainda não acabou",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Paraná confirma 18º tornado do ano em Barracão, com ventos de 120 km/h e rastro de 1,7 km",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbjdVejYtWXlSeTN2TXNQS0drT2p0dzljVUNGTDB3dDFnRFNZWWxxbTNwRFpHbnN1YlVWRjVteVlGTXNxWDBROTh6djlnVGhWRGYxWm5pczVjeGJ1VmxHcFd2VDRZZ1pIdldfQVNqQm9Day1uM0NMRFVHWkNUd0tpbVc2VHozQmdqdE80Si1QeTdDVlBjNGwwaXlOYzAxb0R0ek9FbHdsNk5kZ29QSG1QMEZTRTFpT3k0R09jdG42Wk9DUEtNYjNsVHp4N29na3Vu?oc=5",
+          "dominio": "correiodolago.com.br",
+          "data": "2026-12-03",
+          "trecho": "Paraná confirma 18º tornado do ano em Barracão, com ventos de 120 km/h e rastro de 1,7 km",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Paraná Confirma 18º Tornado Do Ano, Com Rastro De Destruição De 1,7 Km",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNGpkWldjUWhzM0dNUzVBZlUyREdqa3hOYWxmc1VvZ2dVV2M1d0lqdzZYZ08tQ0l4OWhZbDF2aUV6X2t1ZExoQlVwMV9WMkpNekE2QkJ4Z1lmRFNzQi1zWXNma0Y4enpORUNYeGhpWGlYT2YtbHIzSXZHdjNiSjdnM2dxZUxpTGFoZUhvOEZ2Rk9kVGd6OGJkY20yd1pIOWo1aWxSMktwSTVmUQ?oc=5",
+          "dominio": "soumaispop.com.br",
+          "data": "2026-12-03",
+          "trecho": "Paraná Confirma 18º Tornado Do Ano, Com Rastro De Destruição De 1,7 Km",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Amazonas já tem 57 municípios com situação de emergência decretada",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/amazonas-tem57-municipios-com-situacao-de-emergencia-decretada",
+      "assunto": "Amazonas atinge marca de 57 municípios com situação de emergência decretada",
+      "editoria": "Brasil",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Amazonas chega a 57 municípios com situação de emergência reconhecida pelo governo federal.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              6
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "iporanews.com",
+              "portalms67.com.br",
+              "mancheterio.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A situação é decorrente de eventos climáticos e da seca na região.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "iporanews.com",
+              "portalms67.com.br",
+              "bandnewsdifusora.com.br",
+              "infoamazonia.org"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O estado do Amazonas atinge a marca de 57 municípios com situação de emergência reconhecida pelo governo federal.",
+        "ressalvas": "Nenhuma ressalva relevante informada.",
+        "lados": "",
+        "data_do_fato": "03/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas fontes confiáveis na data de hoje.",
+        "ajustes": [
+          "rebaixei \"A situação é decorrente de eventos climáticos e da…\" (só 0 veículo reconhecido entre iporanews.com, portalms67.com.br, bandnewsdifusora.com.br, infoamazonia.org)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Chega a 57 os municípios do Amazonas em situação de emergência - Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/meio-ambiente/audio/2026-12/chega-57-os-municipios-do-amazonas-em-situacao-de-emergencia",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Thu, 03 Dec 2026 16:00:00 GMT",
+          "trecho": "Sobe para 57 o número de municípios do Amazonas com situação de emergência reconhecida pelo governo federal. Anamã, Apuí, Boa Vista do Ramos, Japurá e",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Chega a 57 os municípios do Amazonas em situação de emergência",
+          "url": "https://iporanews.com/chega-a-57-os-municipios-do-amazonas-em-situacao-de-emergencia",
+          "dominio": "iporanews.com",
+          "data": "Thu, 03 Dec 2026 17:00:00 GMT",
+          "trecho": "Com a nova atualização, o Amazonas chega a 57 municípios com reconhecimento federal, num cenário que reforça a dimensão dos impactos dos eventos climáticos",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Chega a 57 os municípios do Amazonas em situação de emergência",
+          "url": "https://portalms67.com.br/chega-a-57-os-municipios-do-amazonas-em-situacao-de-emergencia",
+          "dominio": "portalms67.com.br",
+          "data": "Thu, 03 Dec 2026 16:00:00 GMT",
+          "trecho": "Com a nova atualização, o Amazonas chega a 57 municípios com reconhecimento federal, num cenário que reforça a dimensão dos impactos dos eventos climáticos",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "AM chega a 57 cidades com emergência reconhecida pelo Governo Federal por causa da seca",
+          "url": "https://www.bandnewsdifusora.com.br/categoria/amazonas/am-chega-a-57-cidades-com-emergencia-reconhecida-pelo-governo-federal-por-causa-da-seca",
+          "dominio": "bandnewsdifusora.com.br",
+          "data": "Wed, 02 Dec 2026 21:00:00 GMT",
+          "trecho": "Segundo o Boletim da Defesa Civil do Amazonas atualizado 55 cidades estão em situação de emergência no estado e pelo menos 170 mil e 200 famílias foram",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Seca e fumaça dificultam resgates fluviais e aéreos de pacientes em terras indígenas na região de Parintins - InfoAmazonia",
+          "url": "https://infoamazonia.org/2026/12/03/seca-e-fumaca-dificultam-resgates-fluviais-e-aereos-de-pacientes-em-terras-indigenas-na-regiao-de-parintins",
+          "dominio": "infoamazonia.org",
+          "data": "Thu, 03 Dec 2026 13:57:37 GMT",
+          "trecho": "A fumaça tomou conta das ruas. Não conseguimos enxergar do outro lado do rio. Kassio Oliveira, 24 anos, fotógrafo em Parintins A situação de emergência é agravada pela escassez severa de chuvas na região, que tem sido ainda mais intensa do que o esperado para o período sob influência do El Niño de 2026-27, segundo análise da empresa franco-brasileira de restauração MORFO, com base em dados da Administração Oceânica e Atmosférica Nacional dos Estados Unidos (NOAA). [...] Assim como em Parintins, outros municípios do Amazonas e do Pará têm suspendido atividades presenciais em escolas e instituições de ensino por conta da piora da qualidade do ar provocada pelas queimadas. O governo estadual do Amazonas anunciou, em 25 de novembro, a interrupção das aulas presenciais da rede estadual em 27 municípios. A medida abrange Manaus e cidades como Parintins, Maués, Itapiranga, Itacoatiara, Manacapu",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Amazonas chega a 57 municípios em situação de emergência",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVU5EXzFtYVlkWC1NUW5Nd0JYcDVqblRRaVlkejVUZDMxNVpyWDZjaUtiamdtTk5FMmpmNXJqMFZkSmxrWUtDeVU3ZjhTckExazladWI1WV9sSjM1Wmdia3pYWm9UcWFBeU00dDlaV3U2MG1Pc1FIZ1VucklLR0dBS2lrLXJDTlNwcWVfNA?oc=5",
+          "dominio": "mancheterio.com.br",
+          "data": "2026-12-03",
+          "trecho": "Amazonas chega a 57 municípios em situação de emergência",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Ajuste fiscal de até oitenta bilhões de reais chega ao Congresso nesta sexta.",
+    "gancho_tela": "Ajuste fiscal de R$ 80 bi",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "O governo apresenta nesta sexta-feira a segunda etapa do ajuste fiscal ao Congresso, após acordo entre o presidente Lula e os presidentes do Senado, Davi Alcolumbre, e da Câmara, Hugo Motta. A estratégia prevê contenção de despesas e aumento de receitas, com potencial de gerar entre setenta bilhões e oitenta bilhões de reais.",
+        "tela": "Governo apresenta ajuste fiscal nesta sexta",
+        "editoria": "política",
+        "destaque": "R$ 80 bi",
+        "imagens": [
+          "brazilian national congress building",
+          "politicians meeting in brasilia"
+        ],
+        "imagem_ia": "The Brazilian National Congress building in Brasilia under a clear sky, modern architecture viewed from street level.",
+        "imagem_prompt": "brazilian national congress building"
+      },
+      {
+        "noticia": 2,
+        "fala": "E no mercado financeiro, o dólar à vista opera em alta nesta quinta-feira, acima de cinco reais e sessenta centavos. A cotação foi impulsionada pelo exterior e pela atenção à transição de comando no Ministério da Fazenda.",
+        "tela": "Dólar sobe acima de cinco reais",
+        "editoria": "economia",
+        "destaque": "R$ 5,60",
+        "imagens": [
+          "brazilian real banknotes",
+          "financial graph going up"
+        ],
+        "imagem_ia": "A close-up of Brazilian real banknotes with financial charts displayed on a computer monitor in the background, soft office lighting.",
+        "imagem_prompt": "brazilian real banknotes"
+      },
+      {
+        "noticia": 5,
+        "fala": "No Paraná, órgãos oficiais confirmaram o décimo oitavo tornado do ano no estado. O fenômeno teve ventos de cento e vinte quilômetros por hora e atingiu a cidade de Barracão.",
+        "tela": "Paraná registra décimo oitavo tornado",
+        "editoria": "Brasil",
+        "destaque": "120 km/h",
+        "imagens": [
+          "storm clouds over rural town",
+          "fallen trees after storm"
+        ],
+        "imagem_ia": "Dark storm clouds over a small town in southern Brazil, strong wind blowing through trees, dramatic afternoon light.",
+        "imagem_prompt": "storm clouds over rural town"
+      }
+    ],
+    "titulo": "Governo apresenta ajuste fiscal nesta sexta | Giro 60",
+    "descricao": "Governo apresenta novas medidas do ajuste fiscal ao Congresso. Veja também a alta do dólar e o tornado registrado no Paraná.",
+    "pergunta": "Você acha que o ajuste fiscal vai impactar sua vida? 👇",
+    "hashtags": [
+      "economia",
+      "politica",
+      "brasil"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 62,
+  "alertas": [
+    "abertura longa (13 palavras; o ideal é até 9)"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-03T21:15:20.456Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-03T21:17:54.658Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- impacto "
+    },
+    {
+      "ts": "2026-12-03T21:19:04.831Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-03T21:19:13.864Z",
+      "acao": "revisor: cortou Dólar sobe e Ibovespa cai com dúvidas sobre novo pacote fiscal"
+    },
+    {
+      "ts": "2026-12-03T21:19:34.657Z",
+      "acao": "ajuste: Algumas notícias foram CORTADAS pelo editor e não existem mais. Monte o giro só com as notícias da lista, com abertura n"
+    },
+    {
+      "ts": "2026-12-03T21:20:32.467Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-03T21:20:40.758Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-03T21:20:42.801Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-03T21:20:42.802Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): abertura longa (13 palavras; o ideal é até 9)"
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (2 problemas)",
+      "ajustar (4 problemas)",
+      "cortar (1 problema)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-03T21:20:40.758Z"
+  },
+  "versao": 5,
+  "cortadas": [
+    {
+      "n": 3,
+      "assunto": "Dólar sobe e Ibovespa cai com dúvidas sobre novo pacote fiscal",
+      "manchete": "Dólar sobe pelo 4º dia seguido e fecha a R$ 5,68, com dúvidas sobre novo pacote fiscal; Ibovespa cai",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/03/dolar-ibovespa.ghtml",
+      "veiculo": "g1 Economia",
+      "editoria": "economia",
+      "motivos": [
+        "revisor: abertura: Abertura: A abertura é a cotação do dólar, mas o fato mais forte e de maior impacto geral do giro é a apresentação do pacote fiscal do governo na sexta-feira; troque a abertura para anunciar"
+      ]
+    }
+  ],
+  "cortes": 1,
+  "telegram_msg": 189,
+  "mensagens": [
+    188,
+    189
+  ],
+  "aprovada_em": "2026-12-03T21:20:42.801Z",
+  "producao_pedida": "2026-12-03T21:20:42.801Z"
+}
