@@ -1,7 +1,7 @@
 {
   "id": "G261203-2",
   "criada_em": "2026-12-03T21:15:20.456Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -625,6 +625,18 @@
     {
       "ts": "2026-12-03T21:42:59.649Z",
       "acao": "revisor: refazer vídeo (no vídeo: Aos 38s, a imagem mostra uma praia ou mar em vez de um tornado ou tempestade no Paraná.)"
+    },
+    {
+      "ts": "2026-12-03T22:00:40.612Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-03T22:00:40.615Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-03T22:00:40.616Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -664,7 +676,8 @@
   "telegram_msg": 189,
   "mensagens": [
     188,
-    189
+    189,
+    194
   ],
   "aprovada_em": "2026-12-03T21:20:42.801Z",
   "producao_pedida": "2026-12-03T21:42:59.649Z",
@@ -677,5 +690,35 @@
     "sem_imagem": [
       3
     ]
-  }
+  },
+  "video": {
+    "produzido_em": "2026-12-03T22:00:40.612Z",
+    "duracao": 54.875,
+    "tamanho_mb": 11.1,
+    "file_id": "BAACAgEAAxkDAAPCaxHmiJW3yAoIdANHDReSgIqaaa4AAuAHAAICKpFEug_Y6HCqbHA9BA",
+    "telegram_msg": 194,
+    "prompts": [
+      "brazilian national congress building",
+      "politicians meeting in brasilia",
+      "brazilian national congress building",
+      "brazilian real banknotes",
+      "financial graph going up",
+      "brazilian real banknotes"
+    ],
+    "minutos_producao": 8.6,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-03T22:00:40.615Z"
+  },
+  "revisor_agendar": "2026-12-03T22:00:40.616Z"
 }
