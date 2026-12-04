@@ -1,0 +1,639 @@
+{
+  "id": "G261204-1",
+  "criada_em": "2026-12-04T10:19:25.562Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-12-04T21:30:00.000Z"
+  },
+  "vence_em": "2026-12-04T22:30:00.000Z",
+  "tema": "Preço da carne bovina deve subir com queda na produção · Lula descarta limites para Previdência, BPC e saúde no ajuste fiscal · Mutirão nacional oferece consultas gratuitas para prevenção do câncer de pele · Acidente em centro nuclear na Rússia deixa cinco mortos",
+  "noticias": [
+    {
+      "manchete": "Câncer de pele: 32% dos brasileiros nunca verificam pintas e manchas; mutirão terá consultas gratuitas neste sábado (5) por todo o país",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd1h1Z2kxRlNOS1pLZTFVT1BxYkxDX2FYQzkzeWh2SUdZczA3NzBDN2NaVl9KVlp3Mjljc2J3NzBoNm0zdUpteFhhSkk3enBOV1ZWRE9TaXRfdkdybDREd0ZCS2ViT3Q5cUxpSXd6UFZSU0UtU1JzcUtETVcyaUlDUUgyemNNUFZVajg3OTY4Mm5VV2t5bGo0UHFJQlBhT1hoalBMUzV0aVpoUjlubFpoQ0NxaDjSAcMBQVVfeXFMT25haUgxTFpLUFNqbnhqNzlYS1pKTkhuUThrU1VyNDVhQzNlNllwZi1oT0M2QmxEY3JGUW5LdUw2QXJqQVdSY2g1WXdHdXROLXEwejBybm1jZDdaREtmNlpjSzBUTDZSRnRmcXhiZEpTeVNuZ2stUTh6dU9hUmROaTdrM01QWGQxX1dReVpERlJCdlNyMmVGWGZxTjR1M3cxSjBMNExQQlhta0Vhb1g1Zk5Cc1hUTGhhSHp0NW00TzVjdnpN?oc=5",
+      "assunto": "Mutirão nacional oferece consultas gratuitas para prevenção do câncer de pele",
+      "editoria": "saúde e ciência",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Uma pesquisa da Sociedade Brasileira de Dermatologia em parceria com o Datafolha aponta que 32% dos brasileiros nunca verificam pintas e manchas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "sbd.org.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A Sociedade Brasileira de Dermatologia promove um mutirão nacional de atendimento dermatológico gratuito neste sábado, 5 de dezembro, em todo o país.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              7
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "sbd.org.br",
+              "correiodopovopenedo.com.br",
+              "piauihoje.com"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Um mutirão nacional promovido pela Sociedade Brasileira de Dermatologia oferece consultas gratuitas neste sábado (5) em todo o país, enquanto pesquisa Datafolha aponta que 32% dos brasileiros nunca verificam pintas e manchas.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "04/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central e os dados secundários estão amplamente confirmados por fontes confiáveis (SBD e G1) e correspondem a eventos atuais.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Câncer de pele: mutirão oferece consultas gratuitas no sábado | G1",
+          "url": "https://g1.globo.com/saude/noticia/2026/12/04/cancer-de-pele-pintas-manchas-mutirao-gratuito-sabado-5-brasil.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Fri, 04 Dec 2026 07:00:01 GMT",
+          "trecho": "Diante desse cenário, a SBD promove, neste sábado (5), um mutirão nacional de atendimento dermatológico gratuito para identificar lesões suspeitas de câncer de pele. A iniciativa faz parte da campanha Dezembro Laranja e contará com 2 mil dermatologistas voluntários em mais de 100 postos de atendimento espalhados pelo país, das 9h às 15h (confira aqui os locais de atendimento). Para participar, basta comparecer a um dos postos levando um documento de identidade. [...] A pesquisa também aponta que 52% dos brasileiros conhecem a campanha Dezembro Laranja, criada em 2014 para ampliar a conscientização sobre a prevenção e o diagnóstico precoce do câncer de pele. [...] O presidente da Sociedade Brasileira de Dermatologia, Carlos Barcaui, destaca que a pesquisa nos mostra uma distância importante entre conhecer os riscos e adotar medidas de prevenção no cotidiano: “É fundamental reforçar que o ",
+          "completo": "Câncer de pele: 32% dos brasileiros nunca verificam pintas e manchas; mutirão terá consultas gratuitas neste sábado (5) por todo o país — Foto: Adobe Stock Adicione o g1 como Fonte Preferida no Google Adicionar Quase um em cada três brasileiros (32%) nunca verifica as próprias pintas e manchas, apesar de o câncer de pele ser o tipo de tumor maligno mais frequente no Brasil e no mundo. Além disso, 58% da população não usam protetor solar no rosto diariamente e 72% não aplicam o produto no corpo com essa frequência. Os dados são de uma nova pesquisa nacional da Sociedade Brasileira de Dermatologia (SBD), realizada em parceria com o Instituto Datafolha, que revela uma distância entre o conhecimento sobre os riscos da exposição solar e a adoção de medidas de prevenção no dia a dia. Diante desse cenário, a SBD promove, neste sábado (5), um mutirão nacional de atendimento dermatológico gratuito para identificar lesões suspeitas de câncer de pele. A iniciativa faz parte da campanha Dezembro Laranja e contará com 2 mil dermatologistas voluntários em mais de 100 postos de atendimento espalhados pelo país, das 9h às 15h (confira aqui os locais de atendimento). Para participar, basta comparecer a um dos postos levando um documento de identidade. Caso o dermatologista identifique uma lesão suspeita, o paciente receberá orientações e será encaminhado para a realização dos exames necessários para confirmar ou descartar o diagnóstico e dar continuidade ao tratamento, quando indicado. Bom Dia Responde tira dúvidas sobre câncer de pele Bom Dia Responde tira dúvidas sobre câncer de pele Segundo estimativas do Instituto Nacional de Câncer (Inca) para o triênio 2026-2028, o Brasil deverá registrar, anualmente, mais de 272 mil novos casos de câncer de pele, sendo: - 263.280 casos de câncer de pele não melanoma; - 9.360 casos de melanoma, o tipo mais agressivo da doença. O presidente da Sociedade Brasileira de Dermatologia, Carlos Barcaui, destaca que a pesquisa nos mostra uma distância importante entre conhecer os riscos e adotar medidas de prevenção no cotidiano: “É fundamental reforçar que o cuidado com a pele não deve acontecer apenas durante o verão ou em momentos de lazer, mas fazer parte da rotina ao longo de todo o ano”, afirma. Brasileiros conhecem os riscos, mas falham na prevenção O levantamento aponta que 77% dos brasileiros associam espontaneamente a exposição solar excessiva ou sem proteção ao câncer de pele. Em 2016, esse percentual era de aproximadamente 80%. Apesar do conhecimento sobre os riscos, 61% da população, o equivalente a cerca de 103 milhões de brasileiros, realizam atividades ao ar livre pelo menos quatro vezes por semana. A pesquisa também revela que o hábito de observar a própria pele, importante para identificar precocemente alterações suspeitas, ainda é pouco frequente: apenas 30% dos brasileiros afirmam verificar regularmente suas pintas e manchas, pelo menos uma vez ao ano. Entre os principais resultados do levantamento, estão: - 32% nunca verificam suas pintas e manchas; - 58% não utilizam protetor solar no rosto diariamente; - 72% não utilizam protetor solar no corpo diariamente; - 25% afirmam já ter apresentado algum problema de pele causado pela exposição solar excessiva; - 9%, o equivalente a aproximadamente 15,4 milhões de brasileiros, relatam ter algum familiar que já teve câncer de pele associado à exposição excessiva ao sol; - 64% procuram um dermatologista quando apresentam problemas de pele ou desejam cuidar melhor da saúde do órgão. Homens usam menos protetor solar do que mulheres A pesquisa identificou diferenças nos hábitos de proteção solar entre homens e mulheres. Enquanto 72% dos homens afirmam não aplicar protetor solar no rosto diariamente, entre as mulheres esse percentual é de 45%. Mesmo entre aqueles que utilizam o produto diariamente, a reaplicação ainda é um desafio: 38% não reaplicam o protetor no rosto e 41% não fazem a reaplicação no corpo. Durante atividades de lazer ao ar livre, quando a exposição solar tende a ser maior, os cuidados também são insuficientes: - 51% dos entrevistados não aplicam protetor solar no rosto; - 63% não utilizam o produto no corpo. O dermatologista e coordenador do Consenso Brasileiro de Fotoproteção da SBD, Sérgio Schalka, reforça que a fotoproteção completa, que inclui o uso do protetor solar nas atividades rotineiras do dia a dia e no lazer, é essencial na prevenção dos efeitos nocivos do sol, com destaque para a prevenção do câncer de pele. Proteção solar das crianças também preocupa Entre os entrevistados que têm filhos de até 15 anos, a pesquisa identificou falhas nos cuidados com a pele das crianças durante atividades de lazer ao ar livre. Segundo o levantamento: - 31% não aplicam protetor solar no rosto dos filhos; - 37% não aplicam o produto no corpo; - Apenas 30% mantêm a proteção no rosto das crianças independentemente das condições climáticas; - Apenas 26% mantêm esse cuidado em relação ao corpo. De acordo com o Ministério da Saú",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Campanha Dezembro Laranja promove dia de atendimento gratuito para identificar sinais suspeitos de câncer de pele - SBD",
+          "url": "https://www.sbd.org.br/campanha-dezembro-laranja-promove-dia-de-atendimento-gratuito-para-identificar-sinais-suspeitos-de-cancer-de-pele",
+          "dominio": "sbd.org.br",
+          "data": "Thu, 03 Dec 2026 16:21:51 GMT",
+          "trecho": "“Os dados mostram a necessidade de ampliar a conscientização da população sobre os cuidados com a pele e a importância da avaliação dermatológica. O Dia do Atendimento é uma oportunidade para identificar precocemente lesões suspeitas de câncer de pele e orientar a população sobre prevenção e diagnóstico precoce”, ressalta Dr. Barcaui Mutirão contará com dermatologistas voluntários [...] Com o mote “Cuide dos Sinais”,a Sociedade Brasileira de Dermatologia (SBD) promove, por meio da campanha Dezembro Laranja, de prevenção do câncer de pele, o Dia do Atendimento gratuito em 5 de dezembro (sábado), das 9h às 15h, que oferece consultas dermatológicas à população em todo o país. A ação tem como objetivo identificar lesões suspeitas da doença, ampliar o acesso à informação e reforçar a importância do diagnóstico precoce. Consulte a lista de postos de atendimento no site da SBD. [...] Desde 1999",
+          "completo": "Dezembro-Laranja-25.JPG.webp Com o mote “Cuide dos Sinais”, a Sociedade Brasileira de Dermatologia (SBD) promove, por meio da campanha Dezembro Laranja, de prevenção do câncer de pele, o Dia do Atendimento gratuito em 5 de dezembro (sábado), das 9h às 15h, que oferece consultas dermatológicas à população em todo o país. A ação tem como objetivo identificar lesões suspeitas da doença, ampliar o acesso à informação e reforçar a importância do diagnóstico precoce. Consulte a lista de postos de atendimento no site da SBD. www.dezembrolaranja.com.br Uma nova pesquisa nacional da SBD, realizada em parceria com o Instituto Datafolha, revela que 32% da população brasileira afirmam nunca verificar suas pintas e manchas. Quando considerados os hábitos de observação da pele, apenas 30% dizem realizar essa avaliação regularmente, pelo menos uma vez ao ano. “Queremos chamar a atenção para a importância de observar a própria pele e buscar um médico dermatologista diante de pintas que apresentem mudanças de tamanho, forma ou cor, feridas que não cicatrizam ou outras alterações suspeitas. A identificação precoce desses sinais é fundamental para ampliar as possibilidades de tratamento e reduzir o risco de complicações”, alerta o presidente da SBD, Dr. Carlos Barcaui. Dados da pesquisa também apontam que os cuidados com a pele ainda não fazem parte da rotina de uma parcela significativa dos brasileiros. Embora 77% associem espontaneamente a exposição solar excessiva ou sem proteção ao câncer de pele, 61% da população, o equivalente a aproximadamente 103 milhões de brasileiros, se expõe ao ar livre durante as atividades diárias pelo menos quatro vezes por semana. Segundo estimativas do Instituto Nacional de Câncer (INCA) para o triênio 2026–2028, o Brasil deverá registrar, por ano, 263.280 novos casos de câncer de pele não melanoma e 9.360 casos de melanoma, tipo mais agressivo da doença. “Os dados mostram a necessidade de ampliar a conscientização da população sobre os cuidados com a pele e a importância da avaliação dermatológica. O Dia do Atendimento é uma oportunidade para identificar precocemente lesões suspeitas de câncer de pele e orientar a população sobre prevenção e diagnóstico precoce”, ressalta Dr. Barcaui Mutirão contará com dermatologistas voluntários O mutirão contará com a participação de 2.000 dermatologistas voluntários em mais de 100 postos espalhados pelo Brasil. Caso o paciente apresente lesão suspeita de câncer de pele, será orientado e encaminhado para a investigação diagnóstica, com a realização dos exames necessários para confirmar ou descartar a suspeita, e para dar continuidade ao tratamento, se indicado. Desde 1999, a iniciativa proporcionou mais de 618 mil atendimentos, e mais de 78 mil casos suspeitos da doença foram identificados. Em 2025, a mobilização nacional realizou 17.562 atendimentos dermatológicos gratuitos. Entre os diagnósticos identificados em 2025, os casos de carcinoma basocelular (CBC) corresponderam a 13,96%, outras pré-neoplasias (11,67%), carcinoma espinocelular (CEC) (4,49%), melanoma (2,30%) e outros tumores malignos (1,08%). Como participar Qualquer pessoa poderá fazer uma avaliação da saúde da pele, especialmente quem possui fatores de risco para o câncer de pele, como histórico familiar, muitas pintas, sardas ou que tenha sofrido queimaduras solares severas. Basta comparecer em um dos postos de atendimento, disponíveis em todas as regiões do país, levando documento de identidade. Consulte a lista de postos de atendimento no site da SBD www.dezembrolaranja.com.br para conferir a nova pesquisa Datafolha na íntegra. Clique aqui A campanha Dezembro Laranja conta com o patrocínio da Mantecorp (Episol), Kenvue (Sundown, Neutrogena e Minesol) e La Roche-Posay, além do apoio da UV Line. As empresas parceiras contribuem para fortalecer as iniciativas de conscientização sobre a importância da proteção solar e da prevenção do câncer de pele.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "HU2 promove mutirão gratuito de detecção do câncer de pele",
+          "url": "https://csp.unifesp.br/csp/noticias/mutirao-dezembro-laranja-hu2",
+          "dominio": "csp.unifesp.br",
+          "data": "Tue, 01 Dec 2026 10:00:00 GMT",
+          "trecho": "A iniciativa oferece orientação e atendimento dermatológico gratuito à população, com foco na identificação precoce de lesões suspeitas e na prevenção da doença",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Câncer de pele: mutirão oferece consultas gratuitas neste sábado",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcFN3ZXNTM0ZLV1g0eHBSRUw0QU9KRUdLR0dtTno5X3l5amRzVE5tVVlqVDVGdlY1UzV0Ty1yZ0VRMUlkUE8tcUExOGlKVS1IbElUWF9Dc3Z4RjhsLV9GY3lLUkctR2NCUFpHVUZwdjFmeUNOUjNBUENaUXNlTzdvVzVndmlVeG9BMmRFVFh3M0lKSWZWM1RPcGZ1ZHpCeGg0UGViTVlqYkJwVVRDR2Y3MlI5QnZwRlpS?oc=5",
+          "dominio": "correiodopovopenedo.com.br",
+          "data": "2026-12-04",
+          "trecho": "Câncer de pele: mutirão oferece consultas gratuitas neste sábado",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Mutirão oferece exames gratuitos para detectar câncer de pele",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQkxzSFlrZGVnTDJIZHJSWklESGVYaE9CZFdRUzk5N2QxSzltTXZ4Yy1BZVRMVTlUclZ3Vzk2dG9LbXJ5NFJqSGRJRlRvMXlGa0RDdDRyMGRfWDRGZXBuSjc4S2lHVDNZbXRrbDdTSzVPQUpOMkdqTExRYVlqR3Y5MkFGSkw3akNheTNwVExHbUc?oc=5",
+          "dominio": "amazonas1.com.br",
+          "data": "2026-12-03",
+          "trecho": "Mutirão oferece exames gratuitos para detectar câncer de pele",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Dia D gratuito: Milhares de médicos avaliam pele para achar câncer em todo o Brasil",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcW5UNlRuZ2hmeGlGTFpOU2xWcDFhUFZhYjQ0M0xtQXFhOGs2elZNMzBIaFJhcF9tbl84N2Z0OXhaS3dfZW9VZU05aDJqeWdKaHBnc0JtR05JVlFoaFFQb2dlN25XU1NabzJRT2tvVHRmejY0Z3FfbVI0N2NicjRESEp4TlZGUVJtVXYyb0Nma0xBcDhvdG5McENqN1NvczhWeC1OZnhPMnZIemlTdmRrMzhqT3FUOUc3VG9WbUVoNjY?oc=5",
+          "dominio": "bra1.com.br",
+          "data": "2026-12-03",
+          "trecho": "Dia D gratuito: Milhares de médicos avaliam pele para achar câncer em todo o Brasil",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Mutirão nacional oferece exames gratuitos para câncer de pele",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQUE4T2ZnZGRCemltcU5BWUJEaC1FX2NJWUpBMzROV1ViZjRyTzJ1TkF4SXBwX3ZSdlltckhCOGxnV3dETGxtM2pFTjNkQzdkbTZjOW94ZlplUC1fX0s5SjUyU1laaGV5SEthREQwUUlMOWpZQ2NxQWxDalB1MkEtemJJRW5DTl9hZWVkZWZOd1oxM2szY1VzZlRZcFZ3RDZJZ3Y5bHFDUVB0WHZiQjZv0gG0AUFVX3lxTE44WWVYbkxEWjQ0WXBCdVRNN3ZpUnVCaEFhOUpUSGhTQmlZLUdtZVdVckJzenNvU1ZaaWFNbUhIV3dzV0JCUWtGS1lWa01tTE1xTUYzQ3BuYmJSR243emxDUHhKdGtHR09kMGFKU2Vld0IzRWh6UWRqWWh5dEJ6YVZMYVhrLWpGY2VhOFE4STN0c19XWnlxakNibWJYVWVKSjVtRm5WNVRHdU5sUlREcFhPTlkxbQ?oc=5",
+          "dominio": "piauihoje.com",
+          "data": "2026-12-03",
+          "trecho": "Mutirão nacional oferece exames gratuitos para câncer de pele",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Lula descarta limitar previdência, BPC e pisos de saúde e educação na PEC do ajuste",
+      "veiculo": "Valor Econômico",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMnhlTDZDM3lFenNTLW9EY0J3MTVlNUp1eWJkSEFKSG9FcGJHdDJza0N5eWpHNUx5Rzl4UE1rQ09hdG9fYk9xSG9qejBSOWk3cnItbDE0b0pvaUJmU2xMWDFYU3BPaFNkZGU3clZ1VVVDelhWLVVGRmQ1Y296QzN4bGF3QjFZY0ZIMUdsbjZySDlvLU9icFZmWU5zZ3d3emIxTFZYVy1WeFJEWGwybEgyV3Bwcng2VzZxZENUbUtQa2UzbU1QZ0hGRXZCZ0FOckXSAd4BQVVfeXFMT1lfejhFTW1Wakt3VGRiek43VG5raGxvMVZSN1p4OXBNTTd4TWdTdFJ0YUktMUZEdEJuY1ZlQmJKTmNndk52TTVJcnhJZldneDEzRGhzWWNyWmROdnRNUVFRR3JIdXJ6b2lOUEVQd3VKcDBGVVh6dy12Qm1JZ1BWQkdqR3RhWmJxSDVkM2R2amp2QXpnTl9qaXFHS1J5bExvb1N3bnpxX3lUVW9tSTl5SllidmdZWUZpMkp3QVZCWDQwSDkyY0pHNS1pQ1hIOUFITGtLNHItUEF6TEQwZVR3?oc=5",
+      "assunto": "Lula descarta limites para Previdência, BPC e saúde no ajuste fiscal",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O presidente Luiz Inácio Lula da Silva barrou a inclusão de mudanças nos pisos da saúde e da educação na PEC do ajuste fiscal.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Valor",
+              "Folha"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O governo descartou alterar os critérios de concessão dos benefícios previdenciários e do BPC, segundo fontes do Executivo.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Valor"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A elaboração do pacote de ajuste fiscal foi marcada por divergências entre os ministérios da Fazenda e do Planejamento.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Valor",
+              "Folha"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O presidente Luiz Inácio Lula da Silva barrou a inclusão de mudanças nos pisos de saúde e educação na PEC de ajuste fiscal, descartando também mexer em regras da Previdência e do BPC, segundo fontes do Executivo.",
+        "ressalvas": "O texto da PEC ainda está em construção e pode sofrer alterações antes do anúncio oficial.",
+        "lados": "O Ministério da Fazenda defendia medidas de caráter mais estrutural e restrições nos pisos e gastos, enquanto o Ministério andou em sentido contrário para blindar políticas sociais.",
+        "data_do_fato": "03/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, está confirmada por fontes primárias nas matérias e reflete com precisão os fatos relatados sem exageros.",
+        "ajustes": [
+          "rebaixei \"O governo descartou alterar os critérios de conces…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Lula descarta limitar previdência, BPC e pisos de saúde e educação na PEC do ajuste | Brasil | Valor Econômico",
+          "url": "https://valor.globo.com/brasil/noticia/2026/12/03/lula-descarta-limitar-previdncia-bpc-e-pisos-de-sade-e-educao-na-pec-do-ajuste.ghtml",
+          "dominio": "valor.globo.com",
+          "data": "Thu, 03 Dec 2026 20:47:45 GMT",
+          "trecho": "O governo descartou incluir na Proposta de Emenda à Constituição (PEC) de ajuste fiscal mudanças nas regras de crescimento dos pisos da saúde e da educação, nos critérios de concessão dos benefícios previdenciários e do Benefício de Prestação Continuada (BPC) e na política de valorização do salário mínimo, segundo fontes do Executivo. A elaboração do pacote foi marcada por divergências entre os ministérios da Fazenda e do Planejamento e Orçamento quanto à profundidade do ajuste. Embora o texto [...] Essas medidas, porém, não encontraram respaldo suficiente dentro do governo, tampouco foram validadas pelo presidente Luiz Inácio Lula da Silva. O governo nega que Lula tenha defendido ou cogitado submeter o crescimento dos recursos destinados à Saúde e à Educação aos limites do arcabouço fiscal, por exemplo. [...] Na área previdenciária e assistencial, o governo avalia estabelecer uma meta a",
+          "completo": "Lula descarta limitar previdência, BPC e pisos de saúde e educação na PEC do ajuste A elaboração do pacote foi marcada por divergências entre os ministérios da Fazenda e do Planejamento e Orçamento quanto à profundidade do ajuste O governo descartou incluir na Proposta de Emenda à Constituição (PEC) de ajuste fiscal mudanças nas regras de crescimento dos pisos da saúde e da educação, nos critérios de concessão dos benefícios previdenciários e do Benefício de Prestação Continuada (BPC) e na política de valorização do salário mínimo, segundo fontes do Executivo. A elaboração do pacote foi marcada por divergências entre os ministérios da Fazenda e do Planejamento e Orçamento quanto à profundidade do ajuste. Embora o texto ainda esteja em construção, a tendência é que prevaleça o desenho elaborado pela pasta comandada por Bruno Moretti. Enquanto a Fazenda defendia mudanças de caráter mais estrutural nas despesas obrigatórias, em linha com propostas pleiteadas pelo mercado, o Planejamento priorizou medidas consideradas politicamente mais viáveis, tendo em vista os compromissos assumidos durante a campanha eleitoral. Entre as alternativas discutidas pela Fazenda estavam limitar o crescimento dos pisos da Saúde e da Educação ao ritmo de expansão das despesas permitido pelo arcabouço fiscal e estabelecer limites para gastos hoje fora desse teto, como a complementação da União ao Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação (Fundeb). Essas medidas, porém, não encontraram respaldo suficiente dentro do governo, tampouco foram validadas pelo presidente Luiz Inácio Lula da Silva. O governo nega que Lula tenha defendido ou cogitado submeter o crescimento dos recursos destinados à Saúde e à Educação aos limites do arcabouço fiscal, por exemplo. A divergência entre as duas pastas quanto à adoção de medidas fiscais não é recente. Após a edição do primeiro pacote de ajuste, no mês passado, um integrante do governo comentou que poderia haver medidas adicionais. “Mas eu acho muito difícil que sejam aquelas da lista do mercado, \\[como] desvincular o salário mínimo da Previdência, congelar o BPC, reduzir o crescimento real do salário mínimo”, disse. Tais propostas não teriam lugar depois de um processo eleitoral em que ambos os candidatos se comprometeram a não fazer tais \"maldades\", ponderou. Na avaliação dessa fonte, ainda há espaço significativo para ganhos de eficiência e melhorias na gestão do gasto público, que permitiriam conter o crescimento das despesas sem necessariamente promover grandes mudanças paramétricas. A expectativa do mercado era de que a participação do futuro ministro da Fazenda, Luiz Carlos Trabuco, na elaboração do pacote resultasse em medidas mais rigorosas de contenção das despesas. Nos bastidores de Brasília, contudo, já havia dúvidas sobre a possibilidade de avançar nessa direção, tanto pelo prazo apertado para o encaminhamento da PEC quanto pelo fato de as discussões sobre o conteúdo da proposta já estarem em curso antes mesmo da indicação do banqueiro. Internamente, a nova proposta tem sido chamada de “PEC do Moretti 2”, em alusão ao pacote de ajuste fiscal anterior, apelidado de “Plano Moretti”, no qual o ministro do Planejamento também teve papel central na formulação das medidas. Entre alguns interlocutores, a avaliação é de que essa PEC, nos moldes em que vem sendo construída, tem caráter mais paliativo do que estrutural, por não enfrentar de forma mais abrangente a dinâmica de crescimento das despesas obrigatórias. Há também ressalvas quanto ao potencial de economia do pacote, com a percepção de que as estimativas de redução de despesas, em torno de R$ 50 bilhões, podem estar infladas. O presidente Lula se reuniu nesta quinta-feira (3) para discutir o conteúdo da PEC com os ministros da Fazenda, Dario Durigan, e do Planejamento e Orçamento, Bruno Moretti, além de Trabuco, do presidente do Banco Central, Gabriel Galípolo, e dos presidentes da Câmara dos Deputados, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União-AP). As diferentes versões do texto ajudam a explicar as mudanças nas sinalizações sobre o conteúdo do pacote ao longo das últimas semanas e a própria indefinição quanto à data de sua divulgação. Enquanto alguns interlocutores do governo trabalham com a possibilidade de anúncio nesta sexta-feira (4), outros apontam para segunda-feira (7). As medidas em discussão envolvem a criação de gatilhos de redução de despesas associados ao crescimento da dívida pública, que podem atingir os gastos da União com precatórios e emendas parlamentares, por exemplo. Na área previdenciária e assistencial, o governo avalia estabelecer uma meta anual de economia de despesas, com nível constitucional, a partir de um maior controle sobre a concessão administrativa de benefícios da Previdência e do BPC, uma espécie de \"pente fino\". Há intenção também de buscar reduzir o impacto da judicialização sobre essas despesas. Em relação aos prec",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Lula barra mudança em pisos de saúde e educação - 03/12/2026 - Economia - Folha",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/12/lula-barra-mudanca-em-pisos-de-saude-e-educacao-apos-impasse-na-equipe-economica-sobre-pec.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Thu, 03 Dec 2026 15:10:00 GMT",
+          "trecho": "Segundo pessoas a par das discussões ouvidas pela Folha, o Ministério da Fazenda, sob o comando de Dario Durigan, almejava colocar na Constituição a possibilidade de reduzir o limite de expansão de gastos previsto no arcabouço fiscal e prever a aplicação dessa mesma trava na correção dos pisos de saúde e educação, sempre que houvesse aumento da dívida em relação ao PIB (Produto Interno Bruto). [...] Outro gatilho deve prever um comando constitucional para fixar metas de contenção de gastos com Previdência Social e BPC, benefício pago a idosos e pessoas com deficiência de baixa renda. A ideia é que a equipe econômica tenha alguma autonomia para estabelecer esses objetivos, que induziram um crescimento mais lento dessas despesas no Orçamento. [...] Além disso, eventual redução dos limites vai afetar a regra de correção do salário mínimo, pois o ganho real está diretamente atrelado aos índi",
+          "completo": "O presidente Luiz Inácio Lula da Silva (PT) barrou a mudança nos pisos de saúde e educação após a discussão da PEC (proposta de emenda à Constituição) com novas medidas de ajuste nas contas públicas abrir um impasse dentro da equipe econômica. Uma ala queria emplacar medidas mais duras, enquanto outro grupo trabalhou para blindar políticas sociais e a regra de valorização do salário mínimo. Segundo pessoas a par das discussões ouvidas pela Folha , o Ministério da Fazenda, sob o comando de Dario Durigan, almejava colocar na Constituição a possibilidade de reduzir o limite de expansão de gastos previsto no arcabouço fiscal e prever a aplicação dessa mesma trava na correção dos pisos de saúde e educação, sempre que houvesse aumento da dívida em relação ao PIB (Produto Interno Bruto). Isso significa que os mínimos dessas áreas cresceriam entre 0,6% e 2,5% acima da inflação ano. Hoje, eles são fixados como um percentual da receita, o que implica variações maiores quando o governo arrecada mais. O Ministério do Planejamento e Orçamento, sob a chefia de Bruno Moretti, foi contra essas medidas e atuou para barrá-las, sob o argumento de que o projeto de lei batizado de plano Moretti, aprovado no mês passado, já vai garantir uma execução menor de despesas a partir do ano que vem. Além disso, a mudança nos pisos renderia uma economia de R$ 3,5 bilhões nos próximos quatro anos, um valor considerado pequeno diante do desgaste político que essa alteração imporia ao governo perante sua base aliada. O governo Lula já enfrentou resistências da esquerda porque um dos pontos do plano Moretti subtrai recursos da base de cálculo do piso da Saúde. Após nova reunião dos ministros com Lula e os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União Brasil-AP), na manhã desta quinta-feira (3) no Palácio da Alvorada, integrantes do Executivo afirmaram à reportagem que a alteração dos pisos deve ficar mesmo de fora da PEC enviada pelo governo. O presidente do Banco Central, Gabriel Galípolo, também foi chamado pelo petista para participar da reunião. Segundo relatos colhidos pela reportagem, costuras da Fazenda para tentar emplacar as mudanças nos pisos e no limite do arcabouço foram feitas nos bastidores com Alcolumbre e Motta. Interlocutores da Fazenda negam essa investida. Procuradas por mensagem no fim da manhã desta quinta, as assessorias dos presidentes do Senado e da Câmara não responderam até a publicação deste texto. Após a publicação do texto, Durigan disse à Folha que Lula ainda não bateu o martelo, quando questionado sobre a possibilidade de mudança nos limites do arcabouço. \"A gente não bateu o martelo ainda porque vamos ter outras rodadas de conversa com o presidente Lula e com os presidentes do Congresso. Provavelmente hoje \\[quinta] mesmo\", afirmou. Alguns parlamentares, inclusive aliados de Lula, afirmam nos bastidores que o Executivo também precisará dar a sua cota de sacrifício, dada a intenção do governo de cortar emendas parlamentares. Em meio à campanha eleitoral para as presidências das duas Casas, a medida seria impopular. Como antecipou a Folha , a PEC deve propor um corte de 30% em todas as emendas (individuais, de bancada e de comissão), o que resultaria em uma economia de aproximadamente R$ 17 bilhões, considerando a previsão de R$ 57 bilhões para essas verbas no ano que vem. Após a reunião, um ministro de Lula disse à Folha , na condição de anonimato, que se incluírem na PEC a mudança nos pisos de saúde e educação, a alteração será desautorizada pelo governo. Outro ponto de divergência é o limite de expansão de despesas previsto no arcabouço fiscal. Hoje, a regra autoriza expansão de 0,6% a 2,5% acima da inflação. O plano Moretti prevê que, quando a queda nas receitas obrigar o governo a congelar despesas, essa contenção precisará ser equivalente ao mínimo necessário para que os gastos cresçam só 2% em termos reais. Em 2027, isso significará na prática um cancelamento de ao menos R$ 12,8 bilhões. Segundo interlocutores, uma ala do governo quer fixar na Constituição a possibilidade de reduzir a expansão do limite para 2%. Uma medida como essa já vinha sendo reivindicada por agentes de mercado, que veem num dispositivo constitucional uma garantia mais firme de que o governo vai segurar as despesas. Já o Planejamento é contra, pois entende que não há diferença prática entre um dispositivo dessa natureza e o que foi aprovado no plano Moretti. Na visão da pasta, o que importa para a trajetória da dívida pública é a despesa efetivamente executada —e que ficará travada pelos congelamentos autorizados no plano já aprovado—, e não o limite dado pelo arcabouço. Além disso, eventual redução dos limites vai afetar a regra de correção do salário mínimo, pois o ganho real está diretamente atrelado aos índices de expansão do arcabouço. Essa é uma consequência que o presidente Lula rejeita. A PEC também prevê outras medidas em caso de aumento da dívida em relação ao PIB, como uma nova ro",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Menos bois, carne mais cara: por que a produção brasileira deve encolher em 2026 e 2027",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/04/menos-bois-carne-mais-cara-por-que-a-producao-brasileira-deve-encolher-em-2026-e-2027.ghtml",
+      "assunto": "Preço da carne bovina deve subir com queda na produção",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A produção brasileira de carne bovina deve encolher em 2026 e 2027, o que pode pressionar os preços ao consumidor.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "tribunaonline.com.br",
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Fórum Mercosul da Carne repudiou as declarações do presidente francês Emmanuel Macron sobre a carne bovina brasileira.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "brasilagro.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "A produção brasileira de carne bovina deve encolher em 2026 e 2027, elevando a pressão sobre os preços ao consumidor.",
+        "ressalvas": "A matéria do G1 que sustenta a projeção é uma manchete sem o texto completo disponível nas fontes.",
+        "lados": "",
+        "data_do_fato": "04/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre a redução da produção e alta de preços está amparado pelas matérias fornecidas, respeitando as restrições da data e escopo.",
+        "ajustes": [
+          "rebaixei \"O Fórum Mercosul da Carne repudiou as declarações …\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Carne bovina em 2027: risco de apagão e alta de preços",
+          "url": "https://tribunaonline.com.br/economia/carne-bovina-2027-risco-apagao",
+          "dominio": "tribunaonline.com.br",
+          "data": "Sat, 28 Nov 2026 10:00:00 GMT",
+          "trecho": "Carne bovina em 2027 terá queda na produção e alta das exportações, o que pode pressionar preços ao consumidor, mas sem risco de desabastecimento.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Setor de carne do Mercosul rebate Macron em defesa de produção brasileira | Brasilagro",
+          "url": "https://www.brasilagro.com.br/conteudo/setor-de-carne-do-mercosul-rebate-macron-em-defesa-de-producao-brasileira.html",
+          "dominio": "brasilagro.com.br",
+          "data": "Wed, 02 Dec 2026 08:00:00 GMT",
+          "trecho": "A consultoria Safras & Mercado destaca que há expectativa de alta para as cotações, sustentada pela oferta restrita de animais terminados e pelo aquecimento da demanda, com a aproximação do auge do consumo no mercado interno. A entrada do 13º salário, em conjunto com o pagamento habitual dos salários na virada do mês, tende a favorecer o consumo doméstico de carne e a reposição entre atacado e varejo. O bom ritmo dos embarques de carne bovina reforça esse cenário de sustentação dos preços. [...] Mercado interno Segundo a Scot, no varejo, durante a última semana, as vendas de carne bovina retomaram o ritmo, dando sustentação aos preços no atacado, que voltaram a subir. No entanto, o preço das proteínas concorrentes (carnes de frango e suína) caíram no período, limitando o espaço para altas mais acentuadas da carne bovina, mesmo em um período sazonalmente favorável às vendas. [...] “O Merc",
+          "completo": "Setor de carne do Mercosul rebate Macron em defesa de produção brasileira Setor de carne do Mercosul rebate Macron em defesa de produção brasileira Presidente da França Emmanuel Macron. Foto Reprodução Correio do Brasil Em documento obtido em primeira mão pela CNN Agro, representantes da cadeia da carne de quatro países defendem a produção brasileira e cobram reciprocidade no acordo entre os blocos As declarações do presidente da França, Emmanuel Macron, sobre a carne bovina brasileira provocaram uma reação conjunta de representantes do setor produtivo de Argentina, Brasil, Paraguai e Uruguai. Em manifestação obtida em primeira mão pela CNN Agro, o Fórum Mercosul da Carne (FMC) repudiou as falas do líder francês e alertou para o risco de exigências sanitárias e ambientais serem utilizadas como instrumentos de restrição comercial pela União Europeia. O documento, assinado por 12 entidades representativas de produtores rurais e da indústria frigorífica dos quatro países, é divulgado dois dias antes da reunião da Comissão Mercosul-UE. Além disso, amplia a dimensão do impasse comercial entre Brasil e União Europeia e cobra equilíbrio e reciprocidade nos compromissos assumidos no âmbito do acordo comercial entre os blocos. “O ocorrido com o Brasil transcende uma situação bilateral e constitui uma preocupação para todo o Mercosul. Nossos países compartilham uma responsabilidade estratégica como fornecedores confiáveis de alimentos para o mundo e enfrentam desafios comuns diante da crescente utilização de exigências regulatórias que podem afetar a competitividade e o acesso aos mercados”, afirma o fórum por meio da nota técnica. Entre as entidades que assinam o documento estão a Confederação da Agricultura e Pecuária do Brasil (CNA), a Associação Brasileira das Indústrias Exportadoras de Carnes (Abiec), a Sociedade Rural Brasileira (SRB) e a Sociedade Rural Argentina (SRA). A manifestação ocorre após Macron utilizar a expressão “carne dopada” ao se referir à produção brasileira e celebrar as restrições europeias à importação do produto. Para o fórum, as declarações do presidente francês representam uma desqualificação injustificada da produção brasileira e desconsideram o histórico de investimentos e controles sanitários da cadeia produtiva de carne bovina no Mercosul. “O setor de carnes de nossos países realizou, durante décadas, importantes investimentos em sanidade animal, tecnologia, rastreabilidade, segurança dos alimentos e certificação, alcançando padrões que lhe permitiram acessar os mercados mais exigentes do mundo”, diz o documento. As entidades destacam que os sistemas produtivos da região estão submetidos a controles oficiais, auditorias e verificações internacionais, que constituem uma garantia para os consumidores. Mercosul alerta para uso político de exigências sanitárias Um dos principais pontos da manifestação é a preocupação com a utilização de exigências sanitárias e ambientais como mecanismos de restrição ao comércio internacional. O fórum defende que eventuais diferenças regulatórias entre os países sejam tratadas por meio de diálogo técnico, cooperação e procedimentos transparentes, proporcionais e fundamentados em evidências científicas. “Os novos requisitos relativos ao uso de antimicrobianos e aos sistemas de controle produtivo não podem se transformar em barreiras injustificadas ao comércio, nem dar lugar a questionamentos sobre a segurança dos alimentos sem fundamentos sanitários devidamente comprovados”, afirma. Na avaliação das entidades, o episódio envolvendo a carne brasileira expõe uma preocupação mais ampla dos exportadores sul-americanos com o avanço de exigências regulatórias que possam comprometer a competitividade da produção regional. “Consideramos especialmente preocupante que questões sanitárias e ambientais sejam utilizadas no debate político e comercial para justificar restrições ou medidas discriminatórias, ou para questionar a legitimidade de sistemas produtivos que cumprem os requisitos internacionais aplicáveis.” Entidades cobram reciprocidade no acordo Mercosul-UE A manifestação também traz um alerta sobre as relações comerciais entre o Mercosul e a União Europeia, em meio às perspectivas de implementação do acordo entre os dois blocos. O fórum considera indispensável preservar o equilíbrio e a reciprocidade dos compromissos assumidos pelas partes e defende que a abertura comercial seja sustentada por regras claras, previsíveis, transparentes e não discriminatórias. “Os benefícios de uma maior integração comercial devem ser compartilhados e não podem ficar subordinados a decisões unilaterais ou a pressões de caráter político”, afirma o documento. As entidades também pedem o aprofundamento do diálogo entre os blocos para evitar que divergências regulatórias ou posicionamentos políticos comprometam o desenvolvimento de uma relação comercial equilibrada e de longo prazo. “O Mercosul é um dos principais fornecedores mundiais de carne bovina e tem uma responsabilidade cres",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Em alta, preço da carne em Goiás não tem previsão de queda",
+          "url": "https://www.maisgoias.com.br/brasil/economia/em-alta-preco-da-carne-em-goias-nao-tem-previsao-de-queda",
+          "dominio": "maisgoias.com.br",
+          "data": "Wed, 02 Dec 2026 10:00:00 GMT",
+          "trecho": "Em alta, preço da carne não tem previsão de queda. Preço da arroba do bi gordo subiu mais de 40%",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Menos bois, carne mais cara: por que a produção brasileira deve encolher em 2026 e 2027",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbE9nYlpWWVA3dmxnRmM3WWZNTmdWdnpCdnRja2lQdDBOVS1LWUY4RzdvbFRDQU1QczZyTHE0eDlYM0xjOWkteUw4QkRYV0lGeW5tb2xWLUVGS2lhd3JEWDV2SVRkNzFoY2Ricy1tOHFBem5xM0JYMlpxdlk4M3N4a0Q4SW1HdDdBYmkzRzl5NnpCZkItMFVxU1pPQmNMUGk0NkRMM1ByYWlVVWI5dnlqdUUzd1hTTVVtdXNNaHFiQVZ1aWVYWFVMUjFnaHR4cmNyZk85OW43cE02R290UDJSMWJIVXNwbjBV0gH3AUFVX3lxTE43alQ0VWFpMFpXc1RZUGFtQUs0Vm5sdV96STRZMnRBLWRXTk5sUjhFTF85cU1hVjY4NVJicVA2R1JzbzlicTl4SFhpaUxNT041LWtReW5say1RYjA0ZVZoQWM2VUJNZGw1N0FGbmhwQ3FERnBSWHc3ajFjek5Nc1dQMVlETGFMYjhRVkpyNGx6QmF4djVQS1RsMUpzWkhVTUVPWUtSNERGUkh3bXdXMU9UTUdvVkI3RndxTGd2ZXgzckw0S3k1OURWNkYtQjIyaUxjOGgwdEYyUl9QUVRFZ21EdUZ4LTRLbXRfeGM1SGJjRnZrZ1B4c1E?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-04",
+          "trecho": "Menos bois, carne mais cara: por que a produção brasileira deve encolher em 2026 e 2027",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Incidente em centro de pesquisa de armas nucleares na Rússia deixa cinco mortos",
+      "veiculo": "g1 Mundo",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/04/incidente-em-centro-de-pesquisa-de-armas-nucleares-na-russia-deixa-mortos.ghtml",
+      "assunto": "Acidente em centro nuclear na Rússia deixa cinco mortos",
+      "editoria": "mundo",
+      "nota": 8,
+      "violencia": true,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Um incêndio em um centro de pesquisa nuclear da Rússia na região de Nizhny Novgorod deixou cinco pessoas mortas, segundo autoridades.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "O Globo"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O incidente ocorreu especificamente na cidade de Sarov, em uma instalação industrial ligada ao centro de pesquisas.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "O Globo"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Um incêndio em um centro de pesquisa nuclear da Rússia deixou cinco mortos, segundo autoridades.",
+        "ressalvas": "Não há informações detalhadas sobre a causa exata do incêndio além de que ocorreu na região de Nizhny Novgorod.",
+        "lados": "",
+        "data_do_fato": "04/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por fontes confiáveis (CNN Brasil e O Globo) e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Incêndio em centro nuclear russo deixa cinco mortos, dizem autoridades",
+          "url": "https://www.cnnbrasil.com.br/internacional/incendio-em-centro-nuclear-russo-deixa-cinco-mortos-dizem-autoridades",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Fri, 04 Dec 2026 09:00:00 GMT",
+          "trecho": "Cinco pessoas morreram em uma ocorrência que provocou um incêndio no centro de pesquisa nuclear da Rússia, na região de Nizhny Novgorod. Não há ameaças à",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Incêndio em centro de pesquisa nuclear da Rússia deixa cinco mortos",
+          "url": "https://oglobo.globo.com/mundo/noticia/2026/12/04/incendio-em-centro-de-pesquisa-nuclear-da-russia-deixa-cinco-mortos.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Fri, 04 Dec 2026 09:00:00 GMT",
+          "trecho": "Um incêndio em uma instalação industrial ligada ao principal centro de pesquisas nucleares da Rússia deixou cinco funcionários mortos em Sarov, na região de",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "GUERRA NA UCRÂNIA • AO MINUTO | Ataques russos fazem 4 mortos em Kiev e 4 em Zaporizhzhia. Rússia afirma ter abatido 918 drones ucranianos - CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/aominuto/6207bf6c0cf2cc58e7e276ff",
+          "dominio": "cnnportugal.iol.pt",
+          "data": "Thu, 03 Dec 2026 10:00:00 GMT",
+          "trecho": "Novas imagens do ataque russo que fez quatro mortos num centro comercial em Kiev Quatro pessoas morreram e sete ficaram feridas. Outra infraestrutura da capital ucraniana foi também atingida. Finlandeses não acreditam que os EUA irão defender a Europa em caso de guerra (abre numa nova janela) Leia mais aqui (abre numa nova janela) \"Há aqui uma provocação constante da Federação Russa, porque está a testar a Europa e os Estados Unidos\" [...] Pelo menos quatro pessoas morreram esta quinta-feira de manhã num novo ataque russo contra o distrito de Obolón, em Kiev, no qual um centro comercial foi atingido, segundo informou a Administração Militar da capital ucraniana. Kiev lançou drones contra a cidade de forma constante ao longo de toda a quarta-feira, e os ataques continuaram também durante as primeiras horas desta quinta-feira. Rússia afirma ter abatido 918 drones ucranianos [...] Os ataque",
+          "completo": "GUERRA NA UCRÂNIA • AO MINUTO Ataques russos fazem 4 mortos em Kiev e 4 em Zaporizhzhia. Rússia afirma ter abatido 918 drones ucranianos O QUE ESTÁ A ACONTECER: - Ataque russo a Kiev mata quatro pessoas (abre numa nova janela) - Rússia afirma ter abatido 918 drones ucranianos (abre numa nova janela) - Rangel vê com \"grande preocupação\" agressividade dos ataques russos (abre numa nova janela) - Rússia alega que a Ucrânia atacou navios a partir de portos albaneses e convocou os embaixadores da Líbia e a Albânia (abre numa nova janela) - Zona industrial em Nizhnekamsk (abre numa nova janela), na Rússia, alvo de um ataque com drones - Rússia ataca dois navios de carga (abre numa nova janela)no Mar Negro. Ataque russo a Zaporizhzhia (abre numa nova janela) faz 4 mortos e 14 feridos - Ataques russos fizeram 24 mortos em Kiev (abre numa nova janela) na quarta-feira Rússia convoca embaixadores francês e britânico A Rússia convocou os embaixadores da França e da Grã-Bretanha ao Ministério dos Negócios Estrangeiros, em Moscovo, segundo noticiou a agência de notícias Interfax esta quinta-feira, escreve a Reuters. México em contacto com a embaixada russa sobre o recrutamento de mexicanos para a guerra Cidadãos mexicanos estão a ser recrutados para combater na guerra entre a Rússia e a Ucrânia, afirmou a presidente Claudia Sheinbaum esta quinta-feira, acrescentando que as autoridades estão em contacto com a embaixada russa para resolver a questão, escreve a Reuters. Rússia ameaça retaliar a detenção de um jornalista russo nos EUA O Ministério dos Negócios Estrangeiros russo ameaçou, esta quinta-feira, os Estados Unidos com uma resposta recíproca devido à detenção, em Washington, do jornalista da televisão pública russa Mikhail Akinchenko. \"Se Washington não libertar imediatamente o nosso jornalista e não lhe pedir desculpas como convém, a parte russa verá-se obrigada a aplicar o princípio da reciprocidade nas relações internacionais neste assunto\", afirmou a porta-voz do Ministério dos Negócios Estrangeiros russo, Maria Zajárova, num comunicado divulgado no site do ministério. Segundo Zajárova, Akínchenko foi detido a 2 de dezembro perto da sua casa. Os agentes do Departamento de Segurança Interna (DHS, na sigla em inglês) confiscaram ainda o carro do jornalista e interrogaram a sua esposa. A diplomata afirmou que o motivo da detenção não foi explicado à parte russa por vias oficiais. \"O jornalista russo possui um visto de entrada nos Estados Unidos da categoria I, que não tem limite de tempo e é válido durante a duração da sua missão editorial, e está acreditado como correspondente do Primeiro Canal junto do Departamento de Estado dos EUA\", acrescentou. A imprensa russa destaca que se trata da primeira detenção de um repórter russo nos Estados Unidos há muito tempo, algo que não aconteceu nem mesmo durante a presidência de Joe Biden, quando as relações entre Washington e Moscovo atingiram o seu ponto mais baixo desde a Guerra Fria. Zelensky ordena maximizar utilização de F-16 para neutralizar drones a jato O Presidente ucraniano transmitiu esta quainta-feira às Forças Armadas que, para fazer face aos ataques com drones a jato russos, deve ser maximizada a utilização de caças F-16 para neutralizar estes aparelhos, mais difíceis de intercetar devido à velocidade. Jared Kushner \"traduz as mensagens belicistas do Kremlin numa mensagem mais aceitável para o resto do mundo\" Marco Rubio e Jared Kushner têm discursos diferentes sobre a guerra na Ucrânia. O comentador de internacional Alberto Cunha questiona os avanços nas negociações anunciados pelo genro de Donald Trump. Diplomatas em Kiev \"têm sido completamente assediados pelas autoridades do Kremlin\" As autoridades russas têm pressionado os diplomatas estrangeiros, incluindo os portugueses, a abandonar Kiev, segundo Francisco Cordeiro Araújo. O especialista em assuntos internacionais explica como essas ameaças têm afetado quem continua a trabalhar na capital ucraniana. \"A Rússia está a sofrer baixas que não consegue compensar com o recrutamento\" Os ataques ucranianos estão a dificultar o abastecimento das tropas russas na linha da frente. O brigadeiro-general Mário Álvares explica os problemas que Moscovo enfrenta também na preparação de novos soldados. Rússia adverte que vai responder se a Polónia começar a abater mísseis sobre a Ucrânia Dmitry Peskov O Kremlin advertiu esta quinta-feira que a Rússia está disposta a responder se a Polónia começar a abater mísseis e drones russos sobre a Ucrânia. \"É inegável que se trataria de uma medida extremamente conflituosa, uma decisão de grande impacto. É claro que obrigaria a Rússia a tomar medidas recíprocas\", afirmou o porta-voz da Presidência russa, Dmitri Peskov, na sua conferência de imprensa telefónica diária. O responsável afirmou que as forças armadas russas \"continuam a vigiar de perto, utilizando todos os seus recursos técnicos, os casos em que drones ucranianos utilizam o espaço aéreo europeu\". Acrescentou que é necessár",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Casos de mpox em crianças: como diferenciar sintomas dos de catapora, herpes e doença mão-pé-boca",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbXQxZnJxUzd2T2ZjSDY4VmtHT2dEN1NJbnFWd1pfUTZSeUVLNDUzNUlkQlNDSWw2b1NaMG9KTHJhX0VuRUlqTUFYSXVWR0UxU0h2S2RSNkk4VTlxNHFESElPZGxJM2wxR3lkd3hJUndtbVF1bThydUVQTTNjb1NleUhsb2N3SVRmd0lWTS1XaE1BTGk0RTVJQmZTVEZZVS1vSGtuSUlLT1dHOTRBSjNGb3lXQzNkVzNUc25LX0tmZGxaYkRpOHFSbzAybERrc3J6TVZKMXp5OTR6b3BoVWRGUNIB7wFBVV95cUxPeVZoU05sMzdiS2FMcUhjV0JDNU04Y2lBWVRSbU56T0I0NnlVT1NQRWQ1dTJqNGZOd3NDQkJ6ZjNhRGFhUnBoRnd0UUZTa05vS2gyMG1UNmd0MUozMktMTmZsRWxEaF9EZU9CNUtZTVR6bk5nOGNIUWY5aEF5VVZTME5YbmpCcU1uMHlyajNLQnZrd1BscFVWNXotWGZBNTVRNjFDQkFpbDMyUEg4WGJGWWVrTW1uOFBVbklzb0gwdXVqNVkzTVdEZWxVOE9XWGFVQmxtT1BTX3gxSHd2Z3dyVDRqbmUyUVQwekxaMXduOA?oc=5",
+      "assunto": "Guia orienta a identificar sintomas de mpox em crianças",
+      "editoria": "saúde e ciência",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Especialistas orientam sobre como diferenciar os sintomas de mpox em crianças de outras doenças como catapora, herpes e mão-pé-boca.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "surgiu.com.br",
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Manchas que viram bolhas, febre e ínguas no pescoço ou na virilha são sintomas típicos da mpox.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "tuasaude.com"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Guias e reportagens orientam a identificar sintomas de mpox em crianças e a diferenciar de outras doenças como catapora, herpes e mão-pé-boca.",
+        "ressalvas": "Trata-se de uma matéria de orientações e cuidados gerais, sem detalhar novos surtos específicos confirmados no texto principal.",
+        "lados": "",
+        "data_do_fato": "04/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado pelas matérias e pela manchete de serviço recente.",
+        "ajustes": [
+          "rebaixei \"Manchas que viram bolhas, febre e ínguas no pescoç…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Mpox em crianças: como diferenciar sintomas de catapora, herpes e mão-pé-boca",
+          "url": "https://surgiu.com.br/2026/12/04/mpox-em-criancas-como-diferenciar-sintomas-de-catapora-herpes-e-mao-pe-boca",
+          "dominio": "surgiu.com.br",
+          "data": "Fri, 04 Dec 2026 10:00:00 GMT",
+          "trecho": "Em crianças, a primeira infecção também pode provocar febre, inflamação das gengivas e feridas dolorosas na boca. Enquanto o herpes costuma formar grupos de",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Mpox: os sintomas, como a doença é transmitida e quando procurar atendimento",
+          "url": "https://www.tuasaude.com/news/2026/12/02/mpox-os-sintomas-como-a-doenca-e-transmitida-e-quando-procurar-atendimento",
+          "dominio": "tuasaude.com",
+          "data": "Wed, 02 Dec 2026 10:00:00 GMT",
+          "trecho": "Manchas que viram bolhas, febre e ínguas no pescoço ou na virilha são os sinais mais típicos da mpox, uma infecção viral que passa de uma pessoa para outra",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Mpox: veja como se proteger, identificar sintomas e o que fazer em caso de suspeita",
+          "url": "https://www.opiniaoce.com.br/ceara/2026/12/01/mpox-veja-como-se-proteger-identificar-sintomas-e-o-que-fazer-em-caso-de-suspeita",
+          "dominio": "opiniaoce.com.br",
+          "data": "Tue, 01 Dec 2026 10:00:00 GMT",
+          "trecho": "A orientação é manter as feridas limpas e secas para evitar infecções bacterianas secundárias. O uso de medicamentos e pomadas por conta própria não é",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Sesau orienta população sobre sintomas, prevenção e atendimento para Mpox",
+          "url": "https://bocadopovonews.com.br/sesau-orienta-populacao-sobre-sintomas-prevencao-e-atendimento-para-mpox",
+          "dominio": "bocadopovonews.com.br",
+          "data": "Wed, 02 Dec 2026 10:00:00 GMT",
+          "trecho": "A orientação é que pessoas que apresentem sintomas compatíveis com a doença procurem uma unidade de saúde para avaliação médica. Entre as principais",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Casos de mpox em crianças: como diferenciar sintomas dos de catapora, herpes e doença mão-pé-boca",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbXQxZnJxUzd2T2ZjSDY4VmtHT2dEN1NJbnFWd1pfUTZSeUVLNDUzNUlkQlNDSWw2b1NaMG9KTHJhX0VuRUlqTUFYSXVWR0UxU0h2S2RSNkk4VTlxNHFESElPZGxJM2wxR3lkd3hJUndtbVF1bThydUVQTTNjb1NleUhsb2N3SVRmd0lWTS1XaE1BTGk0RTVJQmZTVEZZVS1vSGtuSUlLT1dHOTRBSjNGb3lXQzNkVzNUc25LX0tmZGxaYkRpOHFSbzAybERrc3J6TVZKMXp5OTR6b3BoVWRGUNIB7wFBVV95cUxPeVZoU05sMzdiS2FMcUhjV0JDNU04Y2lBWVRSbU56T0I0NnlVT1NQRWQ1dTJqNGZOd3NDQkJ6ZjNhRGFhUnBoRnd0UUZTa05vS2gyMG1UNmd0MUozMktMTmZsRWxEaF9EZU9CNUtZTVR6bk5nOGNIUWY5aEF5VVZTME5YbmpCcU1uMHlyajNLQnZrd1BscFVWNXotWGZBNTVRNjFDQkFpbDMyUEg4WGJGWWVrTW1uOFBVbklzb0gwdXVqNVkzTVdEZWxVOE9XWGFVQmxtT1BTX3gxSHd2Z3dyVDRqbmUyUVQwekxaMXduOA?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-04",
+          "trecho": "Casos de mpox em crianças: como diferenciar sintomas dos de catapora, herpes e doença mão-pé-boca",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Rio registra 29 casos de mpox em crianças; veja o que fazer em caso de suspeita",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SMU9JVXNJTklMZi1ZdDJoSS1tZURXV01DSHY3OS1VMWtwVFBsZ2dIQmttdlJWRmdZcjNDZkhyWVR0ZVlCaUMyNVNsTF95UFA3LWxsNkZTTkttZWMyWFVBSmtNLXdiNUNBMnAzMGZkMA?oc=5",
+          "dominio": "agendadopoder.com.br",
+          "data": "2026-12-04",
+          "trecho": "Rio registra 29 casos de mpox em crianças; veja o que fazer em caso de suspeita",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Mutirão nacional de dermatologia oferece consultas gratuitas neste sábado.",
+    "gancho_tela": "Mutirão de dermatologia neste sábado",
+    "cenas": [
+      {
+        "noticia": 2,
+        "fala": "Mutirão nacional de dermatologia oferece consultas gratuitas neste sábado em todo o país. A ação é da Sociedade Brasileira de Dermatologia, que alerta: trinta e dois por cento dos brasileiros nunca verificam pintas e manchas.",
+        "tela": "Mutirão de dermatologia neste sábado",
+        "editoria": "saúde e ciência",
+        "destaque": "Consultas gratuitas",
+        "imagens": [
+          "dermatologist examining patient skin",
+          "medical office stethoscope"
+        ],
+        "imagem_ia": "A dermatologist in a bright medical office examining a patient skin with a magnifying glass, soft lighting.",
+        "imagem_prompt": "dermatologist examining patient skin"
+      },
+      {
+        "noticia": 3,
+        "fala": "No governo, o presidente Luiz Inácio Lula da Silva barrou a mudança nos pisos da saúde e da educação na Proposta de Emenda à Constituição do ajuste fiscal. O Executivo descartou mexer em regras da Previdência e do Benefício de Prestação Continuada, após divergências entre Fazenda e Planejamento.",
+        "tela": "Lula barra corte na saúde",
+        "editoria": "economia",
+        "destaque": "Saúde e Educação",
+        "imagens": [
+          "brasilia government building",
+          "brazilian flag national congress"
+        ],
+        "imagem_ia": "The National Congress building in Brasilia under a clear blue sky, architectural view.",
+        "imagem_prompt": "brasilia government building"
+      },
+      {
+        "noticia": 1,
+        "fala": "E na economia: a produção brasileira de carne bovina deve encolher em dois mil e vinte e seis e dois mil e vinte e sete. Segundo projeções noticiadas, a queda na oferta pode pressionar os preços para o consumidor.",
+        "tela": "Produção de carne pode encolher",
+        "editoria": "economia",
+        "destaque": "2026 e 2027",
+        "imagens": [
+          "beef steak on butcher table",
+          "supermarket meat counter"
+        ],
+        "imagem_ia": "A butcher counter in a Brazilian supermarket with fresh beef cuts, price tags visible, warm lighting.",
+        "imagem_prompt": "beef steak on butcher table"
+      },
+      {
+        "noticia": 4,
+        "fala": "No mundo: um incêndio em um centro de pesquisa nuclear na Rússia deixou cinco pessoas mortas, segundo as autoridades locais na região de Nizhny Novgorod.",
+        "tela": "Incêndio nuclear na Rússia",
+        "editoria": "mundo",
+        "destaque": "5 mortos",
+        "imagens": [
+          "industrial research facility building",
+          "smoke rising from facility"
+        ],
+        "imagem_ia": "An industrial research facility exterior under an overcast sky, smoke rising in the distance, dramatic tone.",
+        "imagem_prompt": "industrial research facility building"
+      }
+    ],
+    "titulo": "Mutirão de dermatologia e ajuste fiscal | Giro 60",
+    "descricao": "Mutirão nacional de dermatologia oferece consultas gratuitas neste sábado. Veja também as mudanças na PEC do ajuste fiscal.",
+    "pergunta": "Você costuma checar pintas e manchas na pele regularmente? 👇",
+    "hashtags": [
+      "saude",
+      "economia",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 70,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-04T10:19:25.562Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-04T10:27:06.887Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-04T10:27:57.652Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-04T10:28:08.365Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-04T10:28:10.583Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-04T10:28:10.583Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (3 problemas)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-04T10:28:08.365Z"
+  },
+  "versao": 3,
+  "telegram_msg": 204,
+  "mensagens": [
+    203,
+    204
+  ],
+  "aprovada_em": "2026-12-04T10:28:10.583Z",
+  "producao_pedida": "2026-12-04T10:28:10.583Z"
+}
