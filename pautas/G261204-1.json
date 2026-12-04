@@ -1,7 +1,7 @@
 {
   "id": "G261204-1",
   "criada_em": "2026-12-04T10:19:25.562Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -620,6 +620,18 @@
     {
       "ts": "2026-12-04T10:51:12.672Z",
       "acao": "revisor: refazer vídeo (no vídeo: Abertura usa imagem da noticia errada ao mostrar economia em vez de saude aos 0s)"
+    },
+    {
+      "ts": "2026-12-04T10:58:32.419Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-04T10:58:32.427Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-04T10:58:32.430Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -641,7 +653,8 @@
   "telegram_msg": 204,
   "mensagens": [
     203,
-    204
+    204,
+    209
   ],
   "aprovada_em": "2026-12-04T10:28:10.583Z",
   "producao_pedida": "2026-12-04T10:51:12.672Z",
@@ -654,5 +667,37 @@
     "sem_imagem": [
       1
     ]
-  }
+  },
+  "video": {
+    "produzido_em": "2026-12-04T10:58:32.419Z",
+    "duracao": 65.4,
+    "tamanho_mb": 12.2,
+    "file_id": "BAACAgEAAxkDAAPRaxKc2A3rEN-ZL2DmyYz07CsD7FUAAnIIAAICKpFEYiVSWMwn4hw9BA",
+    "telegram_msg": 209,
+    "prompts": [
+      "brasilia government building",
+      "brazilian flag national congress",
+      "brasilia government building",
+      "beef steak on butcher table",
+      "supermarket meat counter",
+      "beef steak on butcher table",
+      "industrial research facility building",
+      "smoke rising from facility"
+    ],
+    "minutos_producao": 6.2,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-04T10:58:32.427Z"
+  },
+  "revisor_agendar": "2026-12-04T10:58:32.430Z"
 }
