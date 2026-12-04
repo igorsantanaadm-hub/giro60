@@ -531,7 +531,8 @@
           "medical office stethoscope"
         ],
         "imagem_ia": "A dermatologist in a bright medical office examining a patient skin with a magnifying glass, soft lighting.",
-        "imagem_prompt": "dermatologist examining patient skin"
+        "imagem_prompt": "dermatologist examining patient skin",
+        "sem_imagem": true
       },
       {
         "noticia": 3,
@@ -615,6 +616,10 @@
     {
       "ts": "2026-12-04T10:38:25.545Z",
       "acao": "revisor: refazer vídeo (no vídeo: 00:52 Erro no número da tela: mostra 1 morto mas o fato checado e a narração dizem 5 mortos.)"
+    },
+    {
+      "ts": "2026-12-04T10:51:12.672Z",
+      "acao": "revisor: refazer vídeo (no vídeo: Abertura usa imagem da noticia errada ao mostrar economia em vez de saude aos 0s)"
     }
   ],
   "descartes_edicao": 0,
@@ -639,13 +644,15 @@
     204
   ],
   "aprovada_em": "2026-12-04T10:28:10.583Z",
-  "producao_pedida": "2026-12-04T10:38:25.545Z",
+  "producao_pedida": "2026-12-04T10:51:12.672Z",
   "revisor_video": {
-    "refeitos": 1,
+    "refeitos": 2,
     "motivos": [
-      "no vídeo: 00:52 Erro no número da tela: mostra 1 morto mas o fato checado e a narração dizem 5 mortos."
+      "no vídeo: Abertura usa imagem da noticia errada ao mostrar economia em vez de saude aos 0s"
     ],
     "trocas": [],
-    "sem_imagem": []
+    "sem_imagem": [
+      1
+    ]
   }
 }
