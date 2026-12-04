@@ -64,7 +64,8 @@ ESTRUTURA (flexível — siga o que as notícias pedem, não uma fórmula):
   tela (a manchete na tela, até 7 palavras; números em ALGARISMOS),
   destaque (o dado mais forte da notícia para aparecer GRANDE na tela: um número com unidade, ex. "R$ 56 bi", "17 mil",
   "+0,4%", ou até 3 palavras-chave, ex. "Fim da escala 6x1"; vazio se não houver nada forte),
-  imagem_ia (DESCRIÇÃO EM INGLÊS, 1 ou 2 frases, de uma cena CONCRETA que ilustre a notícia, para um gerador de imagens:
+  imagem_ia (DESCRIÇÃO EM INGLÊS, 1 ou 2 frases, com UM sujeito principal dito pelo nome exato ("a goat", nunca
+  "an animal"; o gerador não lê a fala e inventa), sem dois bichos ou pessoas parecidos encostados (o gerador funde), de uma cena CONCRETA que ilustre a notícia, para um gerador de imagens:
   o objeto, o lugar e o clima, com detalhes visuais; ex. "a supermarket aisle in Brazil with price tags on rice and beans,
   a shopping cart in the foreground, evening light". NUNCA o rosto de uma pessoa real ou famosa (pessoas só de costas, ao
   longe ou desfocadas), nunca texto, logotipo ou bandeira de partido; não escreva estilo, o sistema acrescenta),
@@ -146,4 +147,17 @@ Transforme o pedido em UMA manchete, sem trocar de assunto.
 - "violencia": true se o centro da notícia é crime, morte, ataque, guerra ou tragédia; senão false.
 Responda em JSON.`;
 
-module.exports = { TRIAGEM, CHECAGEM, ROTEIRO, REVISAO, REVISOR_FINAL, REVISOR_VIDEO, REVISOR_QUADROS, ENCOMENDA };
+
+// Conferência de cada imagem gerada por IA (o Gemini olha a imagem), antes de entrar no vídeo (04/12/2026).
+const CONFERE_IMAGEM = `Você confere imagens geradas por IA para um vídeo de notícias. Vem a DESCRIÇÃO pedida e a IMAGEM.
+Reprove (aprovada = false) se acontecer qualquer um destes:
+- o sujeito principal da descrição (objeto, lugar, bicho) não aparece, ou aparece outro no lugar;
+- aparece um bicho de outra espécie que a descrição não cita (bichos pequenos e distantes no fundo não contam);
+- anatomia errada: pessoa ou bicho com duas cabeças, corpos grudados ou fundidos, braços, pernas, patas ou dedos a mais
+  ou a menos, cara deformada;
+- rosto de pessoa nítido e reconhecível (só valem pessoas de costas, ao longe ou desfocadas);
+- letras, palavras, números, logotipos, bandeiras ou cores de partido visíveis.
+Estilo, cores, enquadramento e pequenos detalhes que não mudam o sentido NÃO são motivo para reprovar.
+Em "problemas", escreva cada problema em português, curto (ex.: "pessoa com três braços"). Aprovada = lista vazia.`;
+
+module.exports = { TRIAGEM, CHECAGEM, ROTEIRO, REVISAO, REVISOR_FINAL, REVISOR_VIDEO, REVISOR_QUADROS, ENCOMENDA, CONFERE_IMAGEM };

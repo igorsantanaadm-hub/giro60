@@ -29,3 +29,9 @@
   O encomenda.yml (grupo próprio) busca e checa pelo mesmo caminho da rodada (pesquisarNoticia + checar + aplicarRegras) e grava dados/pedidos/<id>.json;
   só depois de salvar conta no Telegram se passou ou o motivo. A rodada põe as pedidas na frente; o roteiro tem que dar cena a elas (o código confere e pede 1× de novo).
 - Vale 24 h (pedido_validade_horas); giro descartado devolve o pedido; cortado pelo editor, o Igor vê o motivo. Sem conseguir chamar o workflow, o /pauta guarda e a rodada checa. 71 testes.
+
+## 04/12/2026 — [motor] conferência das imagens de IA
+- Veio do Sabia Não (lá saiu cabra de duas cabeças e um cavalo num vídeo de cabras: prompt sem o nome do bicho e dois bichos colados, que o FLUX-schnell funde).
+- Agora cada imagem de IA é conferida logo depois de gerada (imagens.gerarConferida): o Gemini olha a imagem (reserva: Groq que enxerga) e reprova sujeito errado, bicho a mais, anatomia errada, rosto reconhecível e letras/logos. Refaz até tentativas_imagem (3); não passou, a cena usa a foto de banco, como já fazia.
+- Roteiro: imagem_ia com UM sujeito pelo nome exato e sem bichos/pessoas parecidos encostados. Estilo pede anatomia normal. servicos.gemini aceita imagem junto (inline_data).
+- config.yml: conferir_imagens, tentativas_imagem. Grátis (cota do Gemini; ~1 pedido a mais por imagem). Testes novos de conferência.
