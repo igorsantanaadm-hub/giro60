@@ -611,6 +611,10 @@
     {
       "ts": "2026-12-04T10:28:10.583Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-04T10:38:25.545Z",
+      "acao": "revisor: refazer vídeo (no vídeo: 00:52 Erro no número da tela: mostra 1 morto mas o fato checado e a narração dizem 5 mortos.)"
     }
   ],
   "descartes_edicao": 0,
@@ -635,5 +639,13 @@
     204
   ],
   "aprovada_em": "2026-12-04T10:28:10.583Z",
-  "producao_pedida": "2026-12-04T10:28:10.583Z"
+  "producao_pedida": "2026-12-04T10:38:25.545Z",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: 00:52 Erro no número da tela: mostra 1 morto mas o fato checado e a narração dizem 5 mortos."
+    ],
+    "trocas": [],
+    "sem_imagem": []
+  }
 }
