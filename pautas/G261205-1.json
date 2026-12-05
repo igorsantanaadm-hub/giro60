@@ -612,11 +612,10 @@
         "editoria": "Brasil",
         "destaque": "21.638 focos",
         "imagens": [
-          "amazon rainforest fire smoke",
-          "wildfire aerial view brazil"
+          "amazon rainforest fire deforested area"
         ],
-        "imagem_ia": "an aerial view of smoke over the amazon rainforest in Brazil during the dry season, cinematic lighting",
-        "imagem_prompt": "amazon rainforest fire smoke"
+        "imagem_ia": "amazon rainforest fire deforested area",
+        "imagem_prompt": "amazon rainforest fire deforested area"
       },
       {
         "noticia": 2,
@@ -699,6 +698,10 @@
     {
       "ts": "2026-12-05T08:41:54.507Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-05T08:51:17.109Z",
+      "acao": "revisor: refazer vídeo (no vídeo: 00:00 Imagem da abertura não combina com a notícia de queimadas na Amazônia.)"
     }
   ],
   "descartes_edicao": 0,
@@ -730,5 +733,18 @@
     222
   ],
   "aprovada_em": "2026-12-05T08:41:54.507Z",
-  "producao_pedida": "2026-12-05T08:41:54.507Z"
+  "producao_pedida": "2026-12-05T08:51:17.109Z",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: 00:00 Imagem da abertura não combina com a notícia de queimadas na Amazônia."
+    ],
+    "trocas": [
+      {
+        "cena": 1,
+        "termos": "amazon rainforest fire deforested area"
+      }
+    ],
+    "sem_imagem": []
+  }
 }
