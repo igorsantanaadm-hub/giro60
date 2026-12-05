@@ -1,7 +1,7 @@
 {
   "id": "G261205-3",
   "criada_em": "2026-12-05T10:54:18.675Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -715,6 +715,18 @@
     {
       "ts": "2026-12-05T10:59:33.288Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-05T11:08:22.960Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-05T11:08:22.963Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-05T11:08:22.965Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 1,
@@ -740,8 +752,42 @@
   "telegram_msg": 233,
   "mensagens": [
     232,
-    233
+    233,
+    236
   ],
   "aprovada_em": "2026-12-05T10:59:33.287Z",
-  "producao_pedida": "2026-12-05T10:59:33.287Z"
+  "producao_pedida": "2026-12-05T10:59:33.287Z",
+  "video": {
+    "produzido_em": "2026-12-05T11:08:22.960Z",
+    "duracao": 58,
+    "tamanho_mb": 11.4,
+    "file_id": "BAACAgEAAxkDAAPsaxPwpuOA4XX262DOTetd7gJUxjEAAhIIAAKrKKBE_PyEODzhnlw9BA",
+    "telegram_msg": 236,
+    "prompts": [
+      "central bank building brasilia",
+      "financial documents and pen",
+      "central bank building brasilia",
+      "world map and magnifying glass",
+      "police investigation board",
+      "world map and magnifying glass",
+      "brazilian tax office building",
+      "person working on laptop computer",
+      "brazilian tax office building"
+    ],
+    "minutos_producao": 7.9,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-05T11:08:22.963Z"
+  },
+  "revisor_agendar": "2026-12-05T11:08:22.965Z"
 }
