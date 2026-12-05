@@ -615,7 +615,8 @@
           "amazon rainforest fire deforested area"
         ],
         "imagem_ia": "amazon rainforest fire deforested area",
-        "imagem_prompt": "amazon rainforest fire deforested area"
+        "imagem_prompt": "amazon rainforest fire deforested area",
+        "sem_imagem": true
       },
       {
         "noticia": 2,
@@ -641,7 +642,8 @@
           "customer service desk brazil"
         ],
         "imagem_ia": "a modern office call center in Brazil with workers at desks with computers, warm interior lighting",
-        "imagem_prompt": "call center office workers"
+        "imagem_prompt": "call center office workers",
+        "sem_imagem": true
       },
       {
         "noticia": 3,
@@ -702,6 +704,10 @@
     {
       "ts": "2026-12-05T08:51:17.109Z",
       "acao": "revisor: refazer vídeo (no vídeo: 00:00 Imagem da abertura não combina com a notícia de queimadas na Amazônia.)"
+    },
+    {
+      "ts": "2026-12-05T09:04:20.309Z",
+      "acao": "revisor: refazer vídeo (no vídeo: Abertura usa imagem da notícia 4 em vez da notícia 1 aos 0 segundos.)"
     }
   ],
   "descartes_edicao": 0,
@@ -733,18 +739,16 @@
     222
   ],
   "aprovada_em": "2026-12-05T08:41:54.507Z",
-  "producao_pedida": "2026-12-05T08:51:17.109Z",
+  "producao_pedida": "2026-12-05T09:04:20.309Z",
   "revisor_video": {
-    "refeitos": 1,
+    "refeitos": 2,
     "motivos": [
-      "no vídeo: 00:00 Imagem da abertura não combina com a notícia de queimadas na Amazônia."
+      "no vídeo: Abertura usa imagem da notícia 4 em vez da notícia 1 aos 0 segundos."
     ],
-    "trocas": [
-      {
-        "cena": 1,
-        "termos": "amazon rainforest fire deforested area"
-      }
-    ],
-    "sem_imagem": []
+    "trocas": [],
+    "sem_imagem": [
+      1,
+      3
+    ]
   }
 }
