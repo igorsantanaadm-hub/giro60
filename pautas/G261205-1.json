@@ -732,6 +732,14 @@
     {
       "ts": "2026-12-05T09:15:13.085Z",
       "acao": "youtube agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-05T10:30:46.192Z",
+      "acao": "publicado no instagram"
+    },
+    {
+      "ts": "2026-12-05T10:30:53.505Z",
+      "acao": "publicado no facebook"
     }
   ],
   "descartes_edicao": 0,
@@ -804,7 +812,6 @@
     "versao": 1,
     "aprovado_em": "2026-12-05T09:14:45.883Z"
   },
-  "agendado": "2026-12-05T10:30:00.000Z",
   "buffer_auto": {
     "tiktok": {
       "id": "6b13d61feaa13026b6589230",
@@ -817,6 +824,18 @@
       "quando": "2026-12-05T10:30:00.000Z",
       "conta": "Giro 60",
       "criado_em": "2026-12-05T09:15:13.085Z"
+    }
+  },
+  "redes": {
+    "instagram": {
+      "id": "18171282646418031",
+      "permalink": "https://www.instagram.com/reel/DgkEYlNhYwA/",
+      "quando": "2026-12-05T10:30:41+0000"
+    },
+    "facebook": {
+      "id": "1722588186301742",
+      "permalink": "https://www.facebook.com/reel/1722588186301742/",
+      "quando": "2026-12-05T10:30:53.505Z"
     }
   }
 }
