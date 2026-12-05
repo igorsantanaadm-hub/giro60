@@ -1,0 +1,747 @@
+{
+  "id": "G261205-3",
+  "criada_em": "2026-12-05T10:54:18.675Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-12-05T21:30:00.000Z"
+  },
+  "vence_em": "2026-12-05T22:30:00.000Z",
+  "tema": "Mensagens revelam ordens do dono do banco BMP, liquidado pelo Banco Central · Facção criminosa PCC é identificada em oito novos países, aponta levantamento · Receita Federal libera CNPJ técnico para autônomos e liberais",
+  "noticias": [
+    {
+      "manchete": "'Manda tirar a grana': as mensagens do dono do BMP, banco liquidado pelo BC",
+      "veiculo": "UOL Notícias",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWU9KamQ2cGVpQ3NuYWhhMmFkX1pJOWxiRko1cGpjVkFPRWludGRhckZfSlFsV2tuT3cydHNLeGM5YTNVcGtRLWE2LUpaQVEySkNfRDl2am1uNTFzaWdVc2wyUzFvZVhtaHJrUEpRR214bjlHNVgxVlNCUHRiY2JyNlhtUzdKTFh2Tl9qMHZKSWJFc3RsOFprZWFWc1h3aHNHVHMzUmpaamIzUllrNmVYbzR3Z01sZjRHbkpURXFPbWlkSU1LbWNyb3drNA?oc=5",
+      "assunto": "Mensagens revelam ordens do dono do banco BMP, liquidado pelo Banco Central",
+      "editoria": "economia",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Banco Central decretou a liquidação extrajudicial de duas instituições do conglomerado BMP.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "Estadão",
+              "brasil247.com",
+              "administradores.com.br",
+              "UOL",
+              "istoedinheiro.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A medida foi motivada por violações graves, reiteradas e persistentes de deveres legais e regulamentares segundo o Banco Central.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Estadão",
+              "brasil247.com",
+              "administradores.com.br",
+              "istoedinheiro.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Os bens dos controladores e ex-administradores das instituições ficaram indisponíveis.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Estadão",
+              "brasil247.com",
+              "administradores.com.br",
+              "istoedinheiro.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Banco Central decretou a liquidação extrajudicial da BMP Sociedade de Crédito Direto e da BMP Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte por violações graves e persistentes.",
+        "ressalvas": "O conteúdo sobre mensagens do dono do BMP citado na manchete externa não está detalhado ou confirmado no texto principal das matérias fornecidas.",
+        "lados": "",
+        "data_do_fato": "04/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre a liquidação extrajudicial do grupo BMP pelo Banco Central está confirmado pelas fontes fornecidas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Banco Central decreta liquidação extrajudicial de duas instituições do grupo BMP - Estadão",
+          "url": "https://www.estadao.com.br/economia/banco-central-decreta-liquidacao-extrajudicial-de-duas-instituicoes-do-grupo-bmp-npr",
+          "dominio": "estadao.com.br",
+          "data": "Fri, 04 Dec 2026 12:50:49 GMT",
+          "trecho": "Gerando resumo O Banco Central determinou nesta sexta-feira, 4, a liquidação extrajudicial da BMP Sociedade de Crédito Direto e da BMP Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte, ambas do mesmo grupo econômico. Os atos foram assinados pelo presidente do BC, Gabriel Galípolo. A autoridade monetária também determinou a indisponibilidade dos bens do controlador e dos ex-administradores das instituições. [...] A liquidação extrajudicial das duas entidades que compunham o conglomerado prudencial BMP, na manhã desta sexta-feira, foi motivada pela constatação de violações graves, reiteradas e persistentes de deveres legais e regulamentares essenciais ao regular funcionamento de instituições integrantes do Sistema Financeiro Nacional (SFN), bem como por graves violações às normas legais que disciplinam a atividade da instituição, de acordo com nota divulgada pelo Banc",
+          "completo": "Gerando resumo O Banco Central determinou nesta sexta-feira, 4, a liquidação extrajudicial da BMP Sociedade de Crédito Direto e da BMP Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte , ambas do mesmo grupo econômico. Os atos foram assinados pelo presidente do BC, Gabriel Galípolo . A autoridade monetária também determinou a indisponibilidade dos bens do controlador e dos ex-administradores das instituições. Liquidação de entidades do conglomerado BMP foi motivada por violações graves e persistentes A liquidação extrajudicial das duas entidades que compunham o conglomerado prudencial BMP, na manhã desta sexta-feira, foi motivada pela constatação de violações graves, reiteradas e persistentes de deveres legais e regulamentares essenciais ao regular funcionamento de instituições integrantes do Sistema Financeiro Nacional (SFN), bem como por graves violações às normas legais que disciplinam a atividade da instituição, de acordo com nota divulgada pelo Banco Central. Vista aerea da fachada do predio do Banco Central do Brasil. Foto ilustrativa. O conglomerado está enquadrado no segmento S5 da regulação prudencial e tem baixa representatividade, ainda segundo o BC, com 0,012% do ativo total do SFN. As entidades liquidadas não possuem captações por intermédio de instrumentos cobertos pelo Fundo Garantidor de Créditos (FGC) . “O Banco Central continuará tomando todas as medidas cabíveis para apurar as responsabilidades nos termos de suas competências legais”, diz, em nota. A instituição afirma também que o resultado das apurações poderá levar à aplicação de medidas sancionadoras de caráter administrativo e a comunicações às autoridades competentes, observadas as disposições legais aplicáveis. Nos termos da lei, ficam indisponíveis, a partir de hoje, os bens dos controladores e dos ex-administradores da instituição. Liquidações do BMP transformarão mercado de BAAS e são motivadas por conduta O mercado de Banking as a Service (BaaS) , modelo pelo qual empresas de diferentes setores oferecem serviços financeiros a seus clientes por meio de instituições autorizadas pelo Banco Central, deverá passar pela maior transformação de sua história. Uma ampla frente de atuação mais rigorosa sobre esse segmento foi tomada na manhã desta sexta-feira pela autoridade monetária, após identificar irregularidades em operações que envolvem instituições financeiras e empresas contratantes desses serviços. As indicações que levaram às liquidações têm a ver com temores de infiltração do crime organizado no Sistema Financeiro Nacional (SFN). Conforme apurou a Broadcast , o BMP atuava como um dos principais players do mercado de BaaS no País, com clientes como Casas Bahia e Mercado Livre . Esse modelo de relação comercial permite que empresas ofereçam contas e outros serviços financeiros sem necessariamente serem instituições bancárias. Um dos pontos de atenção é a responsabilidade das instituições autorizadas que dão suporte a essas operações, inclusive na proteção dos recursos e no cumprimento das normas do sistema financeiro. À reportagem foi relatado que a instituição oferecia também um serviços de “conta protegida” contra bloqueio judicial, que contava com cerca de 800 tomadores, muitos deles empresas de grande porte. Essas operações são consideradas de alto risco. As instituições do conglomerado liquidadas nesta manhã, segundo fontes, contam com uma característica um pouco diferente das que costumam nortear esse tipo de operação no BC: não tinham problemas de liquidez e solvência, que justificariam a decisão do BC por motivos prudenciais. A decisão foi motivada justamente por motivos de conduta. Leia também - Jornada de trabalho: portaria regulamenta compensação e acúmulo de folgas em regimes especiais - Presidente do FGC é afastado após reportagem mostrar proximidade com Daniel Vorcaro, do Master - PIB global em 2026: OCDE eleva previsão para 3,2%, apesar de guerra e inflação alta; saiba por quê ‘Cortar na carne’ A intenção com as liquidações desta manhã é “cortar na carne” e fazer com que instituições financeiras que atuem de forma irregular não fiquem impunes. Com as medidas desta manhã, o BC mostra que não vai tolerar comportamentos inadequados de entidades autorizadas a funcionar. Conforme relatos feitos à Broadcast , quando houve ataques sobre essas instituições no ano passado, houve um boato no mercado de que poderia se tratar de um “autogolpe”. A intenção seria usar esse episódio para a distribuição de recursos dessas instituições. As liquidações ocorrem um dia depois de a Polícia Federal indicar sete sócios, diretores e controladores de áreas estratégicas do BMP por uma sequência de crimes contra o sistema financeiro e lavagem de dinheiro, no âmbito da Operação Cliente Fantasma . Conta Pronta Instituição de Pagamento Também na manhã desta sexta-feira, o Banco Central decretou a liquidação extrajudicial da Conta Pronta Instituição de Pagamento . Os atos também foram assinados pelo Galípolo. A autoridade m",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Banco Central decreta liquidação extrajudicial de entidades do BMP e da Conta Pronta – Brasil 247",
+          "url": "https://www.brasil247.com/economia/banco-central-decreta-liquidacao-extrajudicial-de-entidades-do-bmp-e-da-conta-pronta",
+          "dominio": "brasil247.com",
+          "data": "Fri, 04 Dec 2026 12:19:39 GMT",
+          "trecho": "247 – O Banco Central decretou nesta sexta-feira (4) a liquidação extrajudicial de duas entidades ligadas ao grupo BMP e da instituição de pagamento Conta Pronta Ltda., após constatar irregularidades na condução dos negócios. A medida sobre o BMP atinge a Sociedade de Crédito Direto (SCD) e a Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda. (SCMEPP), ambas sediadas no município de São Paulo. [...] Segundo a autoridade monetária, a decisão referente aos dois braços do BMP ocorreu devido a violações graves, reiteradas e persistentes de deveres legais, bem como de regras aplicadas aos integrantes do Sistema Financeiro Nacional. Com o decreto em vigor nesta sexta-feira, os bens pertencentes aos controladores e aos antigos administradores das instituições foram declarados indisponíveis. [...] Em nota oficial, o Banco Central esclareceu que as entidades liquidadas d",
+          "completo": "247 – O Banco Central decretou nesta sexta-feira (4) a liquidação extrajudicial de duas entidades ligadas ao grupo BMP e da instituição de pagamento Conta Pronta Ltda., após constatar irregularidades na condução dos negócios. A medida sobre o BMP atinge a Sociedade de Crédito Direto (SCD) e a Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda. (SCMEPP), ambas sediadas no município de São Paulo. Segundo a autoridade monetária, a decisão referente aos dois braços do BMP ocorreu devido a violações graves, reiteradas e persistentes de deveres legais, bem como de regras aplicadas aos integrantes do Sistema Financeiro Nacional. Com o decreto em vigor nesta sexta-feira, os bens pertencentes aos controladores e aos antigos administradores das instituições foram declarados indisponíveis. Em nota oficial, o Banco Central esclareceu que as entidades liquidadas do grupo não realizavam captação financeira por meio de instrumentos cobertos pelo Fundo Garantidor de Créditos (FGC). A instituição destacou também a baixa representatividade das companhias, que respondiam por cerca de 0,012% do Sistema Financeiro Nacional. A autoridade também determinou a liquidação extrajudicial da Conta Pronta Instituição de Pagamento Ltda. O órgão regulador fundamentou o encerramento forçado das operações no grave comprometimento verificado na situação econômico-financeira da empresa, somado a violações severas das normas legais que disciplinam o setor. A entidade representava menos de 0,00015% do ativo total do sistema financeiro do país. Por se tratar de uma instituição de pagamento, a Conta Pronta igualmente não mantinha captações vinculadas a instrumentos segurados pelo Fundo Garantidor de Créditos. As acusações e irregularidades apontadas pela autarquia ainda passam por procedimentos formais de averiguação administrativa e não constituem condenação judicial definitiva. “O Banco Central continuará tomando todas as medidas cabíveis para apurar as responsabilidades nos termos de suas competências legais. O resultado das apurações poderá levar à aplicação de medidas sancionadoras de caráter administrativo e a comunicações às autoridades competentes, observadas as disposições legais aplicáveis”, informou o comunicado divulgado pelo Banco Central a respeito dos processos em curso.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "BMP: Banco Central decreta liquidação de duas empresas do grupo | Administradores",
+          "url": "https://www.administradores.com.br/noticias/bmp-banco-central-decreta-liquidacao-de-duas-empresas-do-grupo",
+          "dominio": "administradores.com.br",
+          "data": "Fri, 04 Dec 2026 12:00:00 GMT",
+          "trecho": "O Banco Central do Brasil decretou, nesta sexta-feira (4), a liquidação extrajudicial das duas instituições que compunham o conglomerado prudencial BMP: a BMP Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda (SCMEPP) e a BMP Sociedade de Crédito Direto (SCD). Ambas as entidades possuem sede em São Paulo (SP). [...] Segundo o comunicado oficial do Banco Central, a medida foi motivada pela constatação de “violações graves, reiteradas e persistentes de deveres legais e regulamentares essenciais ao regular funcionamento de instituições integrantes do Sistema Financeiro Nacional (SFN)”. O regulador citou ainda graves infrações às normas legais que disciplinam especificamente a atividade das instituições. Impacto no sistema financeiro e indisponibilidade de bens [...] O conglomerado BMP está enquadrado no segmento S5 da regulação prudencial, que abrange instituições ",
+          "completo": "O Banco Central do Brasil decretou, nesta sexta-feira (4), a liquidação extrajudicial das duas instituições que compunham o conglomerado prudencial BMP: a BMP Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda (SCMEPP) e a BMP Sociedade de Crédito Direto (SCD) . Ambas as entidades possuem sede em São Paulo (SP). Segundo o comunicado oficial do Banco Central, a medida foi motivada pela constatação de “violações graves, reiteradas e persistentes de deveres legais e regulamentares essenciais ao regular funcionamento de instituições integrantes do Sistema Financeiro Nacional (SFN)”. O regulador citou ainda graves infrações às normas legais que disciplinam especificamente a atividade das instituições. Impacto no sistema financeiro e indisponibilidade de bens O conglomerado BMP está enquadrado no segmento S5 da regulação prudencial, que abrange instituições de menor porte. De acordo com os dados do Banco Central repercutidos pelo Valor Econômico e pelo G1, o grupo tem baixa representatividade no cenário nacional, detendo 0,012% do ativo total do Sistema Financeiro Nacional. Com a decretação da liquidação, os bens dos controladores e dos ex-administradores das instituições ficam indisponíveis a partir de hoje. O Banco Central informou que “continuará tomando todas as medidas cabíveis para apurar as responsabilidades nos termos de suas competências legais”, o que pode resultar em sanções administrativas e comunicações às autoridades competentes para possíveis investigações criminais ou cíveis. Situação para clientes e FGC Um ponto relevante para o mercado é que as entidades liquidadas do grupo BMP não possuem captações por intermédio de instrumentos cobertos pelo Fundo Garantidor de Créditos (FGC) . Isso significa que eventuais credores ou clientes com recursos nas instituições não contam com a proteção de ressarcimento oferecida pelo fundo em casos de intervenção ou liquidação. Liquidação paralela: Conta Pronta Em uma decisão separada, também publicada nesta sexta-feira, o Banco Central decretou a liquidação extrajudicial da Conta Pronta Instituição de Pagamento Ltda . Conforme divulgado pelo UOL, os motivos incluem o grave comprometimento da situação econômico-financeira da empresa e violações a regras do setor. A Conta Pronta detinha menos de 0,00015% do ativo total do SFN em setembro de 2026 e, por ser instituição de pagamento, também não possui cobertura do FGC.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "BMP: BC decreta liquidação após investigações e ataque ao Pix",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/12/04/bmp-liquidada-pelo-banco-central-hoje-foi-alvo-de-investigacoes-e-ataque-cibernetico.ghtm",
+          "dominio": "economia.uol.com.br",
+          "data": "Fri, 04 Dec 2026 17:52:17 GMT",
+          "trecho": "O que aconteceu Banco Central decretou a liquidação extrajudicial de duas instituições do conglomerado BMP, com sede em São Paulo. A decisão atinge a BMP Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte (SCMEPP) e a BMP Sociedade de Crédito Direto (SCD). [...] Grupo tem baixa representatividade no sistema financeiro e estava enquadrado no segmento S5 da regulação prudencial. O conglomerado respondia por 0,012% do ativo total do sistema financeiro, de acordo com o BC. Entidades liquidadas não têm captações cobertas pelo FGC (Fundo Garantidor de Créditos). Com isso, clientes e investidores não contam com a proteção do fundo, segundo o Banco Central. [...] Autoridade monetária apontou violações graves e reiteradas de deveres legais essenciais ao Sistema Financeiro Nacional (SFN). O BC afirmou ter identificado descumprimento continuado de normas que disciplinam a ativid",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "BC decreta liquidação extrajudicial da BMP e da Conta Pronta; entenda - ISTOÉ DINHEIRO",
+          "url": "https://istoedinheiro.com.br/bc-liquidacao-extrajudicial-bmp-conta-pronta",
+          "dominio": "istoedinheiro.com.br",
+          "data": "Fri, 04 Dec 2026 13:27:47 GMT",
+          "trecho": "Com as medidas, os bens dos controladores e dos ex-administradores das instituições ficam indisponíveis a partir desta sexta-feira, nos termos da lei. Motivos da liquidação extrajudicial da BMP De acordo com o Banco Central, a decisão sobre as duas entidades da BMP decorre de violações graves, reiteradas e persistentes de deveres legais e regulamentares essenciais ao funcionamento de instituições do Sistema Financeiro Nacional (SFN). [...] 04/12/2026 - 10:27 O Banco Central (BC) decretou nesta sexta-feira, 4 de dezembro de 2026, a liquidação extrajudicial da BMP Sociedade de Crédito Direto e da BMP Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte. As instituições integram o mesmo grupo econômico. Em decisão separada, a autoridade monetária determinou a liquidação extrajudicial da Conta Pronta Instituição de Pagamento. Os atos foram assinados pelo presidente do BC, G",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Veja quais são os oito novos países onde o PCC foi identificado e a lista dos 36 com presença da facção",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPZkxlaTRRSWVmS1otVmJIZkk5SHVYNmhkU2lfSS1fZ3VIS0tENi15YVM1YWRHaW9kMHl5X3FXckN4X2o3R1dsWUFnVFpzNkViY2VNZ1lwNFExMWVZRm1UYXE4am9ZcWhQOF9pX2ZPLTFvSmRLdkx1UUNrcUNaOXJsNUoyNW9vb2pzeUg1VXI4d1FUU01POVRGQldwYV9fdHRiVE4zSS1LeU8yc0RBQmlPcExqQ3dabnlnRnhnOVhGNkVMSzhTNkNCVFVUa2l3eGw3aVktWm1TdUVHdG5sLUFuZkJOM0hyQ0lMSHZrSERGZGRIaHNj0gGDAkFVX3lxTFA3QjVfQURwaUhaWV9UeDJ3VnFkOUxpSDNaZ0QtRTZ0bnZKUTN1a0dOcFdUQjJIOEY2NklxLS1GM1lLRlFsTUVLSzE1YXZJMllURzM2NkFIbXp6cGJHTlZpMHlNdGFENmJIcldmN3BCZGVEZmJnQ0tpODlvWVMtQ1NBWVd4anNJbmVLanptM2twUGdjd0haMVJaQU4xU3ZwWFl4YU5SdUFSakFnZE9TeHN4TEJZR0NVMGNTQnZ0aXVVYzFBbVJUMk5WV1Q5VG9wY3NzZ18wbldkdDdmdkhJc0VEa01GOWtUcjFKU1JMYUg4RFRMTUJIWUFwUG9XVXcxNnJ2RUU?oc=5",
+      "assunto": "Facção criminosa PCC é identificada em oito novos países, aponta levantamento",
+      "editoria": "Brasil",
+      "nota": 8,
+      "violencia": true,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Um levantamento do Ministério Público de São Paulo (MP-SP) apontou que a facção criminosa PCC está presente em 36 países, com integrantes identificados em oito novos países em relação ao levantamento anterior.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "g1"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Os oito novos países adicionados à lista são África do Sul, Angola, Bulgária, Etiópia, Islândia, Itália, Rússia e Suécia, segundo as investigações.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "De acordo com o promotor de Justiça Lincoln Gakiya, do Gaeco, a presença da facção nesses países indica uma hipótese de permanência em caráter definitivo e um aumento expressivo de integrantes batizados no exterior, inclusive estrangeiros.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "g1"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "Um levantamento do Ministério Público de São Paulo apontou que a facção criminosa PCC está presente em 36 países, registrando integrantes em oito novos países em relação à lista anterior.",
+        "ressalvas": "O próprio Ministério Público ressalta que o levantamento ainda não está completo, pois há investigações em andamento e informações que dependem de cooperação internacional.",
+        "lados": "",
+        "data_do_fato": "05/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, amplamente confirmada por múltiplas matérias com dados oficiais do Ministério Público de São Paulo e sem extrapolações.",
+        "ajustes": [
+          "rebaixei \"Os oito novos países adicionados à lista são Áfric…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "PCC avança na África e na Rússia e está presente em 36 países; veja lista | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/brasil/pcc-avanca-na-africa-e-na-russia-e-esta-presente-em-36-paises-veja-lista",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Fri, 04 Dec 2026 16:29:24 GMT",
+          "trecho": "Um levantamento feito pelo Gaeco (Grupo de Atuação Especial de Combate ao Crime Organizado) do MPSP (Ministério Público do Estado de São Paulo) apontou o avanço do PCC (Primeiro Comando da Capital) em ao menos 36 países. Segundo o MP, a facção tem integrantes identificados em oito países a mais do que no levantamento anterior, divulgado em junho do ano passado. [...] PCC avança na África e na Rússia e está presente em 36 países; veja lista Facção criminosa tem integrantes identificados em oito países a mais do que no levantamento anterior, divulgado em junho do ano passado Julia Fariase Rafael Saldanha, da CNN Brasil, em São Paulo [...] A relação de países com a presença da facção foi levantada por meio de investigações realizadas pelo promotor Lincoln Gakiya, do Gaeco de Presidente Prudente, uma das principais autoridades a investigar a facção no país. Repercussão mundial Em um artigo p",
+          "completo": "PCC avança na África e na Rússia e está presente em 36 países; veja lista Facção criminosa tem integrantes identificados em oito países a mais do que no levantamento anterior, divulgado em junho do ano passado Julia Fariase Rafael Saldanha, da CNN Brasil, em São Paulo Um levantamento feito pelo Gaeco (Grupo de Atuação Especial de Combate ao Crime Organizado) do MPSP (Ministério Público do Estado de São Paulo) apontou o avanço do PCC (Primeiro Comando da Capital) em ao menos 36 países . Segundo o MP, a facção tem integrantes identificados em oito países a mais do que no levantamento anterior, divulgado em junho do ano passado. A lista mostra uma significativa ampliação da organização criminosa , que surgiu no estado de São Paulo, mas vem atuando internacionalmente. Entre os países que entrataram para a lista desde 2025 estão África do Sul, Angola, Etiópia e a Rússia. Veja a lista completa: - África do Sul - Argentina - Alemanha - Angola - Bélgica - Bolívia - Bulgária - Chile - Colômbia - Equador - Espanha - Etiópia - Estados Unidos - França - Guiana Francesa - Holanda - Inglaterra - Irlanda - Islândia - Itália - Japão - Líbano - México - Paraguai - Peru - Países Baixos - Portugal - República da Guiana - Rússia - Sérvia - Suécia - Suíça - Suriname - Turquia - Uruguai - Venezuela A relação de países com a presença da facção foi levantada por meio de investigações realizadas pelo promotor Lincoln Gakiya, do Gaeco de Presidente Prudente, uma das principais autoridades a investigar a facção no país . Repercussão mundial Em um artigo publicado no New York Times , pesquisadores da FGV (Fundação Getúlio Vargas) apontam que as facções são forças políticas transnacionais, principalmente na América Latina. No texto, Matias Spektor e Oto Montagner citam o PCC , o Tren de Aragua da Venezuela, e o Cartel de Jalisco Nueva Generación do México como exemplos de grupos que controlam bairros, prisões e economias locais em seus territórios — mas que não estão confinados nessas fronteiras . PCC sem fronteiras: como funciona expansão internacional das facções Eles explicam no artigo \"Você Não Pode Fazer um Ataque de Drones em uma Cadeia Global de Drogas\" , que as facções latino-americanas operam em escala global. \"Investigações de autoridades norte-americanas e europeias sugerem coordenação com sindicatos dos Balcãs em Antuérpia; lavagem de ouro por meio de centros financeiros em Dubai; e o fornecimento de precursores químicos para drogas sintéticas de fabricantes na China\". Em abril deste ano, uma reportagem do Wall Street Journal comparou a dimensão do PCC com a máfia italiana na Europa . \"Com a dimensão dos grupos criminosos organizados italianos e a eficiência de uma corporação multinacional, o PCC ajudou a impulsionar apreensões recordes de cocaína na Europa e desencadeou violentas guerras territoriais no coração dos principais portos da Bélgica e da Holanda\", diz a matéria. Então, como combater? Segundo os pesquisadores da FGV, as facções internacionais adaptam suas atuações ao terreno local, podendo utilizar força bruta e compartilhamento de poder para assumir o controle do crime . Por isso, eles enfatizam que não é eficiente desmantelar redes criminosas destruindo centros geográficos e matando ou prendendo líderes dos grupos. \"Você não pode bombardear uma cadeia de suprimentos de drogas que se estende da Califórnia a Guangdong. Enquanto a demanda global por drogas permanecer alta, os ataques militares aumentam principalmente o prêmio de risco, tornando os mercados criminosos mais lucrativos e seus operadores mais adaptáveis \", afirmam Matias e Oto. Para os especialistas, facções como PCC e CV podem ficar vulneráveis justamente por fragilidades no controle do alcance global. Por isso, o combate ideal seria uma união entre cooperação internacional com táticas de inteligência . Classificação dos EUA Em maio deste ano, os Estados Unidos classificaram o PCC e o Comando Vermelho como FTO (Organizações Terroristas Estrangeiras) e SDGT (Terroristas Globais Especialmente Designados). À época, o Departamento de Estado afirmou que as duas facções representam uma ameaça transnacional. Dias depois, ao anunciar sanções contra integrantes e empresas ligadas ao esquema de lavagem de dinheiro da facção, o Departamento do Tesouro dos Estados Unidos classificou o PCC como “a maior organização criminosa transnacional do Hemisfério Ocidental”, destacando sua capacidade de expandir operações para além das fronteiras brasileiras.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Veja quais são os oito novos países onde o PCC foi identificado e a lista dos 36 com presença da facção | G1",
+          "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/05/veja-quais-sao-os-oito-novos-paises-onde-o-pcc-foi-identificado-e-a-lista-dos-36-com-presenca-da-faccao.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Sat, 05 Dec 2026 03:00:00 GMT",
+          "trecho": "Os novos países são África do Sul, Angola, Bulgária, Etiópia, Islândia, Itália, Rússia e Suécia. No levantamento anterior, eram 28 países. A ampliação inclui três países africanos — África do Sul, Angola e Etiópia —, quatro europeus — Bulgária, Islândia, Itália e Suécia — e a Rússia, que se estende por dois continentes. [...] O levantamento identifica integrantes do PCC em países da América do Sul, América do Norte, Europa, África, Ásia e Oriente Médio. Veja abaixo a relação completa dos 36 países. PCC expande presença no mundo e está em 36 países — Foto: Arte/g1 Veja os oito novos países - África do Sul - Angola - Bulgária - Etiópia - Islândia - Itália - Rússia - Suécia Veja a lista dos 36 países onde o PCC foi identificado [...] PCC expande presença pela África e Europa e é mapeado em 36 países PCC expande presença pela África e Europa e é mapeado em 36 países Adicione o g1 como Fonte ",
+          "completo": "PCC expande presença pela África e Europa e é mapeado em 36 países PCC expande presença pela África e Europa e é mapeado em 36 países Adicione o g1 como Fonte Preferida no Google Adicionar O Primeiro Comando da Capital (PCC) ampliou sua presença internacional e agora tem integrantes identificados em 36 países. O novo levantamento do Ministério Público de São Paulo (MP-SP), obtido pelo g1 e pela GloboNews, acrescentou oito países à lista anterior, divulgada há pouco mais de um ano. Os novos países são África do Sul, Angola, Bulgária, Etiópia, Islândia, Itália, Rússia e Suécia . No levantamento anterior, eram 28 países. A ampliação inclui três países africanos — África do Sul, Angola e Etiópia —, quatro europeus — Bulgária, Islândia, Itália e Suécia — e a Rússia, que se estende por dois continentes. O levantamento identifica integrantes do PCC em países da América do Sul, América do Norte, Europa, África, Ásia e Oriente Médio. Veja abaixo a relação completa dos 36 países. PCC expande presença no mundo e está em 36 países — Foto: Arte/g1 Veja os oito novos países - África do Sul - Angola - Bulgária - Etiópia - Islândia - Itália - Rússia - Suécia Veja a lista dos 36 países onde o PCC foi identificado - África do Sul - Alemanha - Angola - Argentina - Bélgica - Bolívia - Brasil - Bulgária - Chile - Colômbia - Equador - Espanha - Estados Unidos - Etiópia - França - Guiana - Guiana Francesa - Holanda (Países Baixos) - Inglaterra - Irlanda - Islândia - Itália - Japão - Líbano - México - Paraguai - Peru - Portugal - Rússia - Sérvia - Suécia - Suíça - Suriname - Turquia - Uruguai - Venezuela Presença internacional indica tentativa de permanência Para o promotor de Justiça Lincoln Gakiya, do Grupo de Atuação Especial de Combate ao Crime Organizado (Gaeco), a ampliação da lista em pouco mais de um ano indica uma mudança no perfil da atuação internacional da facção. \"A presença do PCC nesses 36 países hoje me parece que já demonstra uma hipótese de permanência em caráter definitivo\", afirma. Segundo as investigações, o grupo deixou de atuar no exterior apenas como uma estrutura de apoio à logística do tráfico internacional de drogas e passou a ampliar o número de integrantes, especialmente na Europa. A facção também estaria reproduzindo fora do Brasil a divisão de tarefas que utiliza internamente, com integrantes responsáveis pela coordenação regional, administração dos negócios do tráfico e disciplina do grupo. Gakiya afirma que as investigações identificaram um aumento expressivo de integrantes batizados, inclusive estrangeiros que não são brasileiros. \"O que a gente tem visto hoje é um aumento expressivo do número de integrantes do PCC, batizados nesses países, sobretudo da Europa. É alguns da África e da Ásia, inclusive com batismos já registrados de estrangeiros, de nacionais desses países que não são brasileiros\", diz. Como o Ministério Público identificou a presença da facção O mapeamento é feito a partir de informações obtidas em investigações do Gaeco e da cooperação com autoridades estrangeiras. Entre os métodos utilizados estão a análise de celulares e arquivos armazenados em serviços de nuvem, além do cruzamento de informações sobre integrantes, apelidos, telefones e funções. Os investigadores também analisam as comunicações internas da facção. O PCC mantém uma estrutura chamada de \"sintonia dos estados e países\", responsável pela comunicação com integrantes que estão fora do Brasil. O Ministério Público compartilha informações com autoridades estrangeiras. Segundo Gakiya, já houve troca de dados com Itália, Estados Unidos e França. O promotor ressalta que o levantamento ainda não está completo, já que existem investigações em andamento e informações que dependem da cooperação internacional. África aparece como rota do tráfico internacional A inclusão de três países africanos chama a atenção para a importância do continente nas rotas internacionais da cocaína produzida na América do Sul. Segundo Gakiya, a África é utilizada principalmente como passagem da droga que sai do Brasil em direção à Europa e à Ásia. \"A cocaína, ela sai do Brasil com destino principal para a Europa, passando pela África\", afirma. A pesquisadora Maria Isabel Couto, do Instituto Fogo Cruzado, avalia que a presença da facção no continente também está relacionada à diversificação das rotas e à possibilidade de estabelecer conexões com organizações criminosas locais. Para ela, a estratégia do PCC é ampliar sua participação em diferentes etapas do mercado internacional de drogas, incluindo processamento, transporte e distribuição, além de atividades como lavagem de dinheiro e tráfico de armas. O pesquisador Bruno Paes Manso, do Núcleo de Estudos da Violência da Universidade de São Paulo (NEV-USP), também avalia que a facção se consolidou como uma rede de transporte da cocaína produzida nos Andes para outros continentes. Ele ressalta, porém, que a presença internacional não significa necessariamente que o PCC pretenda controlar diretamente o",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "PCC avança no exterior, monta operação na África pela 1ª vez e está presente em 36 países | G1",
+          "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/04/pcc-avanca-no-exterior-monta-operacao-na-africa-pela-1a-vez-e-esta-presente-em-36-paises.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Fri, 04 Dec 2026 08:00:01 GMT",
+          "trecho": "Segundo o promotor, as investigações apontam que a facção utiliza o continente africano principalmente como uma rota de passagem da cocaína produzida na América do Sul em direção à Europa e à Ásia. \"A cocaína, ela sai do Brasil com destino principal para a Europa, passando pela África\", afirma o promotor. A nova lista acrescenta oito países ao mapeamento anterior: África do Sul, Angola, Bulgária, Etiópia, Islândia, Itália, Rússia e Suécia. [...] PCC expande presença pela África e Europa e é mapeado em 36 países PCC expande presença pela África e Europa e é mapeado em 36 países Adicione o g1 como Fonte Preferida no Google Adicionar O Primeiro Comando da Capital (PCC) ampliou sua presença internacional e agora tem integrantes identificados em 36 países, oito a mais do que no levantamento anterior, divulgado há pouco mais de um ano. [...] Na divisão por continentes, são três países africano",
+          "completo": "PCC expande presença pela África e Europa e é mapeado em 36 países PCC expande presença pela África e Europa e é mapeado em 36 países Adicione o g1 como Fonte Preferida no Google Adicionar O Primeiro Comando da Capital (PCC) ampliou sua presença internacional e agora tem integrantes identificados em 36 países , oito a mais do que no levantamento anterior, divulgado há pouco mais de um ano. O novo mapeamento do Ministério Público de São Paulo obtido com exclusividade pelo g1 e a GloboNews inclui três países do continente africano — África do Sul, Angola e Etiópia —, além de quatro novos países europeus e a Rússia , país que se estende por dois continentes. O avanço reforça a expansão da facção para além da América do Sul e indica uma estratégia de ampliação de sua participação no tráfico internacional de cocaína. A presença de integrantes em diferentes países também é vista como um sinal de que o grupo busca estabelecer relações permanentes com organizações criminosas locais e ampliar sua participação nas diferentes etapas do negócio. O espraiamento da facção ocorreu em meio a discussão do fortalecimento do combate ao crime organizado e a volta do Ministério da Segurança, recriado nesta quinta-feira (3). Nesta semana, o vice-presidente, Geraldo Alckmin (PSB) foi escolhido como ministro da pasta e uma força-tarefa de combate ao crime organizado transnacional na América do Sul foi anunciada. O promotor de Justiça Lincoln Gakiya, do Grupo de Atuação Especial de Combate ao Crime Organizado (Gaeco), do Ministério Público de São Paulo, afirma que a expansão do PCC foi identificada em pouco mais de um ano. \"A presença do PCC nesses 36 países hoje me parece que já demonstra uma hipótese de permanência em caráter definitivo\", diz. A avaliação dos investigadores é que o PCC deixou de atuar nesses países apenas como uma estrutura de apoio ao tráfico internacional de drogas e passou a desenvolver uma presença própria, mais estável e permanente. As apurações indicam que a facção, antes focada em supervisionar a logística da remessa de cocaína e fiscalizar parceiros estrangeiros, vem ampliando significativamente seu quadro de integrantes na Europa e, em menor escala, em países da África e da Ásia, replicando a distribuição de tarefas usadas no Brasil, com integrantes responsáveis pela coordenação regional, pela administração dos negócios do tráfico e pela disciplina interna do grupo. Segundo o promotor, as investigações apontam que a facção utiliza o continente africano principalmente como uma rota de passagem da cocaína produzida na América do Sul em direção à Europa e à Ásia. \"A cocaína, ela sai do Brasil com destino principal para a Europa, passando pela África\", afirma o promotor. A nova lista acrescenta oito países ao mapeamento anterior: África do Sul, Angola, Bulgária, Etiópia, Islândia, Itália, Rússia e Suécia. Na divisão por continentes, são três países africanos, quatro europeus e um transcontinental, a Rússia. O levantamento também identifica integrantes do PCC em países da América do Sul, América do Norte, Ásia e Oriente Médio. O relatório tem sido apresentado a embaixadas e consulados fora do país para cooperação internacional no combate a crimes transnacionais em pelo menos quatro continentes. PCC expande presença no mundo e está em 36 países — Foto: Arte/g1 Como o MP mapeia a presença do PCC no exterior Segundo o promotor Lincoln Gakiya, o levantamento sobre a presença internacional do PCC é feito a partir de informações obtidas em investigações do Gaeco e da cooperação com autoridades estrangeiras. Entre os principais métodos utilizados estão: - Análise de celulares e serviços de nuvem: investigadores examinam dados extraídos de aparelhos e arquivos armazenados em serviços como o iCloud. Foi nesse tipo de material que foram encontradas informações sobre integrantes da facção no exterior. - Comunicações internas da facção: o PCC mantém uma estrutura chamada de \"sintonia dos estados e países\", responsável pela comunicação com integrantes que estão fora do Brasil. As informações incluem nomes, apelidos, telefones e funções dos membros. - Identificação de integrantes e funções: os investigadores cruzam informações para identificar quem são os integrantes, onde estão e quais atividades desempenham em outros países. - Cooperação internacional: o MP-SP compartilha informações com autoridades estrangeiras. Lincoln citou trocas de dados com Itália, Estados Unidos e França. - Investigações em andamento: o promotor ressalta que o levantamento ainda não está completo, pois há apurações em curso e informações que dependem da cooperação internacional. Em maio de 2026, o governo dos Estados Unidos, sob a administração de Donald Trump, anunciou a classificação do PCC e do Comando Vermelho como organizações terroristas. A medida abre caminho para o bloqueio de bens, sanções financeiras contra suspeitos ou empresas ligadas às facções, restrições de vistos e deportações, além de tornar crime federal nos EUA o \"apoio material",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Receita Federal libera CNPJ técnico para autônomos e profissionais liberais",
+      "veiculo": "Folha de S.Paulo",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU0c5amc2dGMxUDVwMTdTSWlSb21kQ2hHM3lHUEM4by1HcG1ucXhHdEJPaUhZcWJzbzNhM09uemhUYnFhMUt0a21XNjBNYlJaeWtlTlFuUjBRTHVRLTliNXVRTEItTi1tX2JicFROTWtQTm1BRVJKYko3Z2ZGdHV3dGg4d0N6THBBRkVwQWxMSk9nV3dfbUotRXBoX2oyMUNLM0s3cnNCc0RHdEY1Y1lzQkoxNXFsUFlSdVhObDczeHpEcDllT1E?oc=5",
+      "assunto": "Receita Federal libera CNPJ técnico para autônomos e liberais",
+      "editoria": "economia",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Receita Federal liberou o sistema que permite a criação gratuita de CNPJ para pessoas físicas que exercem atividade econômica, conhecido como CNPJ técnico.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "Folha",
+              "g1",
+              "gov.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O cadastro não transforma a pessoa física em pessoa jurídica nem altera as regras do Imposto de Renda e do INSS.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Folha",
+              "g1"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A medida está ligada à reforma tributária para identificar contribuintes do IBS e da CBS.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "Folha",
+              "g1",
+              "gov.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A inscrição deve ser feita até 1º de janeiro de 2027 para os profissionais obrigados.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Folha"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A Receita Federal disponibilizou o sistema para a criação do chamado CNPJ técnico, voltado a identificar pessoas físicas que exercem atividade econômica e que serão contribuintes dos novos tributos da reforma tributária.",
+        "ressalvas": "O cadastro não é obrigatório para todos os autônomos, havendo dispensas como para os chamados nanoempreendedores e MEIs.",
+        "lados": "",
+        "data_do_fato": "30/11/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, oficial e está amplamente confirmada pelas matérias fornecidas.",
+        "ajustes": [
+          "rebaixei \"A inscrição deve ser feita até 1º de janeiro de 20…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Receita libera CNPJ técnico para autônomos e liberais - 04/12/2026 - Economia - Folha",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-libera-cnpj-tecnico-para-autonomos-e-profissionais-liberais.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Fri, 04 Dec 2026 17:55:00 GMT",
+          "trecho": "A Receita Federal liberou nesta semana o sistema que permite a criação gratuita de CNPJ para pessoas físicas que executam atividade econômica, chamado informalmente de \"CNPJ técnico\". A medida está ligada à reforma tributária e não representa a abertura formal de uma empresa. Ou seja, esse CNPJ não transforma a pessoa física em pessoa jurídica. [...] A inscrição deve ser feita até 1º de janeiro de 2027 (veja abaixo o procedimento passo a passo). O cadastro é obrigatório para alguns profissionais liberais, trabalhadores autônomos, titulares de cartório e para locadores com mais de três imóveis e receita de aluguéis acima de R$ 240 mil/ano (veja regras sobre imóveis). Quem é MEI (Microempreendedor Individual) ou sócio de empresa cadastrada para a atividade exercida não precisa de um novo CNPJ. [...] O número serve para identificar a atividade exercida e permitir que a pessoa física aprovei",
+          "completo": "A Receita Federal liberou nesta semana o sistema que permite a criação gratuita de CNPJ para pessoas físicas que executam atividade econômica, chamado informalmente de \"CNPJ técnico\". A medida está ligada à reforma tributária e não representa a abertura formal de uma empresa. Ou seja, esse CNPJ não transforma a pessoa física em pessoa jurídica. O número serve para identificar a atividade exercida e permitir que a pessoa física aproveite como crédito os tributos que incidem sobre as despesas que possui. Também permite que os impostos sobre os serviços prestados sejam recuperados como créditos pelos clientes, quando esses são empresas contribuintes ou autônomos com CNPJ. Para isso, será necessária a emissão de nota fiscal eletrônica no portal nacional ou da prefeitura. QUEM PRECISA E QUEM NÃO PRECISA SE CADASTRAR A inscrição deve ser feita até 1º de janeiro de 2027 (veja abaixo o procedimento passo a passo). O cadastro é obrigatório para alguns profissionais liberais, trabalhadores autônomos, titulares de cartório e para locadores com mais de três imóveis e receita de aluguéis acima de R$ 240 mil/ano (veja regras sobre imóveis). Quem é MEI (Microempreendedor Individual) ou sócio de empresa cadastrada para a atividade exercida não precisa de um novo CNPJ. Também está dispensado o nanoempreendedor, que é a pessoa que fatura até R$ 55 mil —valor que sobe para R$ 220 mil no caso de motoristas de transporte individual de passageiros ou de entrega de bens, incluindo quem trabalha por meio de aplicativos. COMO FAZER O CADASTRO Para realizar o procedimento, o interessado deve acessar o portal de serviços da Receita Federal e digitar na busca \"CNPJ pessoa física com atividade econômica\" (https://servicos.receitafederal.gov.br/servico/cnpj-pessoa-fisica). Haverá então o pedido para digitar os dados da sua conta gov.br, que precisa ter selo prata ou ouro. Com isso, o sistema já faz o preenchimento automático dos dados cadastrais básicos. Cabe ao profissional escolher informar qual a atividade, informar se trabalha em um local definido, sem estabelecimento fixo ou por meio de canais digitais, e complementar os dados de contato. Para o indivíduo que exerce mais de uma ocupação, será necessário obter inscrições separadas para cada atividade econômica. Na própria tela, o contribuinte declara ciência de que estará enquadrado no regime regular dos novos tributos sobre bens e serviços, a contribuição federal (CBS) e o imposto de estados e municípios (IBS). Para a profissão vinculada a um conselho profissional, há uma autodeclaração de regularidade junto a essa entidade. IMPOSTO DE RENDA NÃO MUDA Gabriel Santana Vieira, sócio da GSV Contabilidade e GSV Advocacia, afirma que o profissional com CNPJ técnico continua a declarar o Imposto de Renda normalmente e permanece sujeito às regras do carnê-leão, quando aplicáveis. Ele afirma que uma das principais dúvidas dos profissionais da saúde é como fica o Receita Saúde diante dessa nova obrigação. \"Minha orientação é emitir os dois documentos, uma vez que possuem finalidades distintas. Enquanto o recibo do Receita Saúde permite ao paciente comprovar a despesa para fins de dedução no Imposto de Renda, a NFS-e \\[Nota Fiscal Eletrônica de Serviços] atende às obrigações relacionadas ao IBS e à CBS.\" Ele afirma ainda que os profissionais devem avaliar junto a um contador se vale a pena permanecer atuando como pessoa física, com o CNPJ técnico, ou se é mais vantajoso constituir uma empresa optante pelo Simples Nacional. \"Não existe uma solução única para todos os profissionais.\" EMISSÃO DE NOTAS FISCAIS Gabriela Maciel, advogada tributarista e CEO da LIA TAX, afirma que os prestadores de serviços cadastrados terão de emitir NFS-e (Nota Fiscal Eletrônica de Serviços) no Emissor Nacional do governo federal ou no sistema da prefeitura ligado ao padrão nacional. \"A regra é uma nota por serviço, inclusive quando o cliente é pessoa física\", afirma. Segundo a advogada, serviços como odontologia e fisioterapia não estão na lista de atividades permitidas ao MEI, por isso, esses profissionais também não podem ser nanoempreendedores. \"Ou seja, mesmo faturando menos de R$ 55 mil por ano, não entram na dispensa.\" Ela lembra que serviços de saúde têm redução de 60% nas alíquotas dos dois tributos, e a tabela oficial já prevê um código específico para o autônomo nesse caso.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "CNPJ técnico: veja quais profissionais precisam fazer novo cadastro | G1",
+          "url": "https://g1.globo.com/empreendedorismo/noticia/2026/12/03/cnpj-tecnico.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Thu, 03 Dec 2026 06:00:00 GMT",
+          "trecho": "- profissionais liberais que exercem suas atividades como pessoa física, como médicos, dentistas, advogados, engenheiros, arquitetos, psicólogos e consultores; - trabalhadores autônomos; - pessoas físicas que realizam determinadas operações imobiliárias; - titulares de cartórios; - outras pessoas físicas que se enquadrem como contribuintes ou responsáveis tributários do IBS e da CBS. ➡️ Mas nem todos os profissionais dessas categorias serão obrigados a fazer a inscrição. [...] O CNPJ técnico não transforma a pessoa física em empresa, não cria uma pessoa jurídica nem altera automaticamente as regras do Imposto de Renda e do INSS. — Foto: Pexels Adicione o g1 como Fonte Preferida no Google Adicionar Muita gente se assustou ao ouvir falar pela primeira vez no chamado CNPJ técnico, cujo cadastro foi disponibilizado pela Receita Federal na última segunda-feira (30), como parte da reforma trib",
+          "completo": "O CNPJ técnico não transforma a pessoa física em empresa, não cria uma pessoa jurídica nem altera automaticamente as regras do Imposto de Renda e do INSS. — Foto: Pexels Adicione o g1 como Fonte Preferida no Google Adicionar Muita gente se assustou ao ouvir falar pela primeira vez no chamado CNPJ técnico , cujo cadastro foi disponibilizado pela Receita Federal na última segunda-feira (30), como parte da reforma tributária. Nas redes sociais, começaram a circular vídeos afirmando que todo autônomo precisará abrir um CNPJ, que quem trabalha por conta própria será obrigado a virar empresa ou que qualquer pessoa que recebe aluguel terá de pagar novos impostos. ⚠️ Mas não é bem assim. O novo cadastro não transforma ninguém em empresa e também não será obrigatório para todos os brasileiros. A nova inscrição foi criada para identificar determinadas pessoas físicas que exercem atividade econômica e serão contribuintes dos dois novos tributos sobre o consumo previstos na reforma tributária: o IBS e a CBS. \"O chamado CNPJ técnico é um instrumento de identificação fiscal das pessoas físicas que se enquadram como contribuintes do IBS e da CBS. A inscrição não significa abrir uma empresa, constituir uma sociedade ou deixar de ser pessoa física\", explica o advogado tributarista Marco Antônio Ruzene. Para explicar o que muda na prática, o g1 reuniu informações da Receita Federal e de especialistas para responder às principais dúvidas sobre o assunto. Abaixo, entenda: Micro e pequenas empresas precisam se adaptar às novas regras da reforma tributária Micro e pequenas empresas precisam se adaptar às novas regras da reforma tributária O que é o CNPJ técnico? Apesar do nome, o CNPJ técnico não transforma a pessoa física em empresa. Trata-se de uma inscrição criada pela Receita Federal para identificar pessoas que exercem atividade econômica e que passarão a ter obrigações relacionadas ao IBS (Imposto sobre Bens e Serviços) e à CBS (Contribuição sobre Bens e Serviços). O cadastro permite que essas pessoas sejam identificadas pelos sistemas dos órgãos responsáveis pela cobrança dos impostos, emitam os documentos fiscais exigidos pelas novas regras e cumpram as obrigações ligadas aos novos tributos. A Receita Federal ressalta que a inscrição tem finalidade exclusivamente cadastral. Portanto, o CNPJ técnico: - Não altera a condição da pessoa perante a lei: ela continua sendo pessoa física; - Não cria uma pessoa jurídica; - Não exige a elaboração de contrato social; - Não transforma o contribuinte em MEI; - Não altera automaticamente a tributação do Imposto de Renda nem as regras de contribuição previdenciária. Por que esse cadastro foi criado? A partir de 2027, avança a implementação das novas regras de tributação sobre o consumo. Os impostos e contribuições do sistema atual serão gradualmente substituídos por dois novos tributos: - a CBS, que substituirá PIS e Cofins; - o IBS, que substituirá ICMS e ISS ao longo do período de transição. Com isso, a Receita Federal precisou criar um mecanismo para identificar pessoas físicas que, em determinadas situações, também passarão a ser contribuintes desses tributos. - 📎 A inscrição não cria uma obrigação tributária nem transforma automaticamente uma pessoa em contribuinte, destaca a advogada tributarista Gabriela Maciel. \"O CPF continua existindo normalmente, e o profissional segue sendo pessoa física para fins de Imposto de Renda e INSS. O objetivo do cadastro é identificar quem já se enquadra nas hipóteses previstas pela reforma e precisa cumprir as obrigações ligadas ao IBS e à CBS\", explica. O advogado Marco Antônio Ruzene complementa: \"o objetivo do CNPJ técnico é justamente integrar essas pessoas aos sistemas de documentação fiscal, apuração, controle e recolhimento dos novos tributos\". Quem precisa fazer o CNPJ técnico? A obrigatoriedade vale apenas para pessoas físicas que se enquadrarem como contribuintes do IBS e da CBS , os dois tributos criados pela reforma tributária. Por isso, o simples fato de exercer uma atividade remunerada não significa que será obrigatório fazer o cadastro. O novo cadastro foi desenvolvido para atender: - profissionais liberais que exercem suas atividades como pessoa física , como médicos, dentistas, advogados, engenheiros, arquitetos, psicólogos e consultores; - trabalhadores autônomos; - pessoas físicas que realizam determinadas operações imobiliárias; - titulares de cartórios; - outras pessoas físicas que se enquadrem como contribuintes ou responsáveis tributários do IBS e da CBS. ➡️ Mas nem todos os profissionais dessas categorias serão obrigados a fazer a inscrição. Primeiro, será necessário verificar se eles se enquadram nas regras dos novos tributos e se têm direito a alguma das dispensas previstas em lei. Um dos principais grupos dispensados é o dos chamados nanoempreendedores . - 🔎 Nanoempreendedores são pessoas físicas que exercem atividade econômica por conta própria e têm faturamento anual inferior a 50% do limite estabelecido para o micr",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Receita Federal libera cadastro para CNPJ Técnico: saiba o que muda para fisioterapeutas e terapeutas ocupacionais",
+          "url": "https://www.crefito2.gov.br/home_profissional/conteudo/receita_federal_libera_cadastro_para_cnpj_tecnico_saiba_o_que_muda_para_fisioterapeutas_e_terapeutas_ocupacionaisbr_br__8111",
+          "dominio": "crefito2.gov.br",
+          "data": "Wed, 02 Dec 2026 10:00:00 GMT",
+          "trecho": "Todos os Fisioterapeutas e Terapeutas Ocupacionais Autônomos precisarão aderir ao CNPJ Técnico obrigatoriamente. Fisioterapeutas e terapeutas ocupacionais",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "CNPJ da Pessoa Física — Receita Federal",
+          "url": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/programas-e-atividades/cnpj-da-pessoa-fisica",
+          "dominio": "gov.br",
+          "data": "Mon, 30 Nov 2026 18:00:00 GMT",
+          "trecho": "30/11/2026 \\- Implantação da primeira versão do aplicativo coletor de Pessoa Física com Atividade Econômica (PFAE), contemplando Inscrição e alteração das categorias de profissional autônomo/liberal, pessoa física contribuinte de CBS/IBS nas operações com bens imóveis, titular de serviços notariais e de registro e demais pessoas físicas e entidades sem personalidade jurídica. [...] A inscrição destina-se a pessoas físicas que, em razão da atividade econômica exercida ou da condição em que atuam perante a Administração Tributária, necessitam de identificação cadastral específica no CNPJ, como produtores rurais, titulares de serventias extrajudiciais, trabalhadores autônomos e outros casos definidos em norma. [...] Nesta página, você encontrará informações sobre quem deve se inscrever, os prazos aplicáveis, os procedimentos cadastrais e as principais orientações relacionadas ao registro de",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Trump confirma queda de avião de combate dos EUA no Estreito de Ormuz e sugere que ele teria sido abatido",
+      "veiculo": "O GLOBO",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNank2UHdJSy1UZm9vQ1VmRGR0WmtSNlpLX3REMGRhSlVKc3FLU3o5blBJS0FtWDQ2blpMbWx6cVBGUV9abkFuMHJlT3U4WlBuamRSbDZzQWFrMUdXa0FraURoX0FpN2hSdlZxS0V0b1QyV0l3ZHZTRTRoRG5yWHluM09iOE5Zc0NWLUU2bnpPUXpsdWVOamNMOHR2UVZySktpX2MyUGVwekFRWlhkbHVKT0VLZDJjejFLMk1oTzJSYkFjUnAwUFRNTUdpa09wd3hYSHBBSjBoUVU1Nm4zM0xiN1VHR3VocmMxM2RmRzhMZjZOdWvSAYICQVVfeXFMT0RZQzFzN0lQOEw2Y2VzeDlYWHN5SGFqczVJd3hTLUYxY3E3Q25RUll3QnZsWGtQM1c1X25VNlFqTHVEazRSc08yMWFqZ19ZVGhkVTFFSFZGY0xmM2JCYUN4ZnA2TF93d2wzM2JFVjVqaU9BR0JYQ0JZTDBnU0pLZFhrZnNKc05rd3h2RzUyaDZzWDlMZGZxUC1xRW5OdnVXcnJMWnNBUkN2ZUpDWWlvMFlCRnRVYldicTVNQng3ZUhQZERlbFVuWTdudVE0akNWWEtpMFpRS25SaEtmc19fVG5rcU1oa0w3UFRjQTlmLU9OQUpiZGVxT0dSbEJnbW5LT0hB?oc=5",
+      "assunto": "Trump confirma queda de avião de combate dos EUA no Estreito de Ormuz",
+      "editoria": "mundo",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Um avião de combate dos EUA caiu no Estreito de Ormuz.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "O Globo",
+              "publico.pt",
+              "rr.pt"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O presidente Donald Trump confirmou a queda e sugeriu que o avião pode ter sido abatido.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "O Globo"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O piloto foi resgatado e está em segurança.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "O Globo",
+              "publico.pt"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Pentágono considera provável um abate por míssil iraniano.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "publico.pt"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Um avião de combate F-16 dos EUA caiu perto do Estreito de Ormuz, com confirmação do presidente Donald Trump de que o piloto foi resgatado e está em segurança.",
+        "ressalvas": "As causas exatas da queda ainda não estão totalmente nítidas.",
+        "lados": "",
+        "data_do_fato": "04/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente, amplamente confirmado pelas matérias fornecidas e o piloto foi resgatado com segurança.",
+        "ajustes": [
+          "rebaixei \"O presidente Donald Trump confirmou a queda e suge…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Trump confirma queda de avião de combate dos EUA no Estreito de Ormuz e sugere que ele teria sido abatido",
+          "url": "https://oglobo.globo.com/mundo/noticia/2026/12/04/trump-confirma-queda-de-aviao-de-combate-dos-eua-no-estreito-de-ormuz-e-sugere-que-ele-teria-sido-abatido.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Sat, 05 Dec 2026 00:00:00 GMT",
+          "trecho": "De acordo com o presidente Donald Trump, o piloto foi resgatado e está bem e em segurança. Embora as causas não estejam nítidas, a queda pode servir como um",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Caça F-16 dos EUA despenha-se junto ao estreito de Ormuz, piloto foi ...",
+          "url": "https://www.publico.pt/2026/12/04/mundo/noticia/caca-f16-eua-despenhase-junto-estreito-ormuz-piloto-resgatado-2197324",
+          "dominio": "publico.pt",
+          "data": "Fri, 04 Dec 2026 23:00:00 GMT",
+          "trecho": "Caça F-16 dos EUA despenha-se junto ao estreito de Ormuz, piloto foi resgatado. Pentágono considera provável um abate por míssil iraniano, mas as causas estão",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Caça F-16 despenha-se perto do Estreito de Ormuz",
+          "url": "https://rr.pt/noticia/mundo/2026/12/04/caca-f-16-despenha-se-perto-do-estreito-de-ormuz/496285",
+          "dominio": "rr.pt",
+          "data": "Fri, 04 Dec 2026 21:00:00 GMT",
+          "trecho": "Um caça F-16 das Forças Armadas dos Estados Unidos da América (EUA) despenhou-se esta sexta-feira perto do estreito de Ormuz, avançou o jornal",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Caça F-16 dos EUA cai perto do Estreito de Ormuz, e piloto é resgatado por barco-robô, diz jornal",
+      "veiculo": "g1 Mundo",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/04/caca-f-16-dos-eua-cai-perto-do-estreito-de-ormuz-e-piloto-e-resgatado-por-barco-robo-diz-jornal.ghtml",
+      "assunto": "Caça F-16 dos EUA cai perto do Estreito de Ormuz e piloto é resgatado",
+      "editoria": "mundo",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Um caça F-16 dos Estados Unidos caiu perto do Estreito de Ormuz e o piloto foi resgatado por uma embarcação não tripulada.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "independentes": 7,
+            "oficial": false,
+            "veiculos": [
+              "euronews.com",
+              "cmjornal.pt",
+              "iol.pt",
+              "noticiasaominuto.com",
+              "publico.pt",
+              "g1",
+              "bntonline.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O presidente Donald Trump afirmou que o piloto está em excelente forma e que a causa do incidente permanece sob investigação.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "euronews.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Pentágono considera provável um abate por míssil iraniano, mas as causas oficiais continuam a ser apuradas.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              5
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "publico.pt"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Um caça F-16 dos EUA caiu perto do Estreito de Ormuz e o piloto foi resgatado com vida por um barco-drone, segundo autoridades e notícias divulgadas nesta sexta-feira.",
+        "ressalvas": "A causa exata da queda ainda está sob investigação pelas autoridades militares.",
+        "lados": "",
+        "data_do_fato": "04/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por várias fontes confiáveis e é recente.",
+        "ajustes": [
+          "rebaixei \"O presidente Donald Trump afirmou que o piloto est…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Embarcação não tripulada resgata piloto de F-16 dos EUA no Estreito de Ormuz | Euronews",
+          "url": "https://pt.euronews.com/2026/12/05/embarcacao-nao-tripulada-resgata-piloto-de-f-16-dos-eua-no-estreito-de-ormuz",
+          "dominio": "pt.euronews.com",
+          "data": "Sat, 05 Dec 2026 09:17:06 GMT",
+          "trecho": "Sertac Aktan O presidente dos EUA, Donald Trump, afirmou que o piloto de um F-16 foi resgatado e está “em excelente forma” após o caça se ter perdido perto do Irão. As causas da queda permanecem desconhecidas. Um caça F-16 norte-americano caiu no estreito de Ormuz, mas o piloto está “bem” e em “excelente forma”, afirmou o presidente Donald Trump na sexta-feira, acrescentando que continua a não ser claro o que aconteceu exatamente ao avião, se foi abatido ou se sofreu uma avaria mecânica. [...] O Comando Central dos EUA (CENTCOM) escreveu também, numa breve declaração na plataforma X, que “o piloto continua em bom estado” e que “a causa exata do incidente está a ser investigada”. Um barco não tripulado ajudou a resgatar o piloto, que fez “uma ejeção de emergência perto da costa de Omã e está agora a receber cuidados médicos”, segundo um responsável norte-americano, que falou sob condição ",
+          "completo": "Sertac Aktan O presidente dos EUA, Donald Trump, afirmou que o piloto de um F-16 foi resgatado e está “em excelente forma” após o caça se ter perdido perto do Irão. As causas da queda permanecem desconhecidas. Um caça F-16 norte-americano caiu no estreito de Ormuz, mas o piloto está “bem” e em “excelente forma”, afirmou o presidente Donald Trump na sexta-feira, acrescentando que continua a não ser claro o que aconteceu exatamente ao avião, se foi abatido ou se sofreu uma avaria mecânica. O Comando Central dos EUA (CENTCOM) escreveu também, numa breve declaração na plataforma X, que “o piloto continua em bom estado” e que “a causa exata do incidente está a ser investigada”. Um barco não tripulado ajudou a resgatar o piloto, que fez “uma ejeção de emergência perto da costa de Omã e está agora a receber cuidados médicos”, segundo um responsável norte-americano, que falou sob condição de anonimato. O acidente reforça os riscos elevados que a presença militar dos Estados Unidos no Médio Oriente representa para Washington desde que Trump lançou a guerra contra o Irão no final de fevereiro, apesar de ter repetidamente afirmado que as operações militares terminaram ou estão “praticamente concluídas”. O caso levanta também novas questões sobre a forma como os Estados Unidos vão responder se atribuírem ao Irão a queda do caça, incluindo se retomarão os combates numa altura em que os eleitores norte-americanos rejeitaram o conflito nas urnas e a região teme um regresso a uma guerra total. Trump afirmou: “Estamos a tentar ser simpáticos”. “Podemos entrar muito rapidamente, muito em breve. Podemos esperar um pouco. Podemos acabar com eles quando quisermos, mas estamos à espera deles. Estamos a tentar ser simpáticos. Ser simpático normalmente não resulta. Digo-o logo à partida, mas estamos a tentar ser simpáticos.” Ir para os atalhos de acessibilidade Notícias relacionadas",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "F-16 dos EUA cai perto do estreito de Ormuz durante missão. Piloto foi resgatado por barco-drone",
+          "url": "https://www.cmjornal.pt/mundo/detalhe/f-16-dos-eua-cai-perto-do-estreito-de-ormuz-durante-missao-piloto-foi-resgatado-por-barco-drone",
+          "dominio": "cmjornal.pt",
+          "data": "Fri, 04 Dec 2026 22:00:00 GMT",
+          "trecho": "Um caça F-16 dos EUA caiu, esta sexta-feira, perto do Estreito de Ormuz. O piloto foi resgatado por um barco-drone, uma embarcação não tripulada norte",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "F-16 americano cai perto do Estreito de Ormuz. Piloto foi resgatado por drone aquático",
+          "url": "https://cnnportugal.iol.pt/estreito-de-ormuz/drone-aquatico/f-16-americano-cai-perto-do-estreito-de-ormuz-piloto-foi-resgatado-por-drone-aquatico/20261204/6b134cfe0cf294b9345ece47",
+          "dominio": "cnnportugal.iol.pt",
+          "data": "Fri, 04 Dec 2026 23:00:00 GMT",
+          "trecho": "Um F-16 dos EUA caiu esta sexta-feira perto do Estreito de Ormuz e as forças armadas dos EUA realizaram uma operação bem-sucedida para resgatar o piloto,",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Caça F-16 da Força Aérea dos EUA despenha-se perto do Estreito de Ormuz",
+          "url": "https://www.noticiasaominuto.com/mundo/3094862/caca-f-16-da-forca-aerea-dos-eua-despenha-se-perto-do-estreito-de-ormuz",
+          "dominio": "noticiasaominuto.com",
+          "data": "Fri, 04 Dec 2026 23:00:00 GMT",
+          "trecho": "Um caça F-16 despenhou-se, esta sexta-feira, junto ao Estreito de Ormuz, e o piloto conseguiu sobreviver. A informação é avançada pelo Wall Street Journal,",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Caça F-16 dos EUA despenha-se junto ao estreito de Ormuz, piloto foi resgatado",
+          "url": "https://www.publico.pt/2026/12/04/mundo/noticia/caca-f16-eua-despenhase-junto-estreito-ormuz-piloto-resgatado-2197324",
+          "dominio": "publico.pt",
+          "data": "Fri, 04 Dec 2026 23:00:00 GMT",
+          "trecho": "Caça F-16 dos EUA despenha-se junto ao estreito de Ormuz, piloto foi resgatado Pentágono considera provável um abate por míssil iraniano, mas as causas estão",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Caça F-16 dos EUA cai perto do Estreito de Ormuz, e piloto é resgatado por barco-robô, diz jornal",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR3RUR1VCdTlwbU5NVkNad09RWElqcXZQaXBISjc5MzU3UjRFYTV3QzZLZm41Znpfb2trbDZCd3dfNzFfckV0ZVFoaW43WDMtRDJIS2VwNFF1M0NOak4xOGVxMFhnRXB5dm9OdnlTaFhseWd1TjkyT0llLXlrbkFKM01zYW05dVNEcUFDWHlfWFViWUx1bzFmR0dUeWJ2dldhOVdZXzJfRk5aRnFPLVpEVWRlck5Xamg2TWt4LWUtSWZiamx5VGlVd1hkUUxDNGJ1WlgxZ0FLMlBaQ3dyX2thdNIB7wFBVV95cUxNNFN3Y0xXTFVWVjNKRnZsWUhWaFZOeDllUm5uQ1BDSDhDZkkyTWkzR3hIV2xLenJUb1lpSlNOdzNCVXUzTXI3VzM3cGZlOXZnZy1GUjlyVHhteXpvZWktLWU0bEtEc2tyUXBRbXgyVi1HU00xUW1vNFV4cTVhSTQ5SGQ4OGNXUzY2Rll1emVWNXNjTy04RV9TcTZCVVNxSUhHSWxTQ0FrV21iY1hMZFZsU1FXaV9PM2hYMTNhdmdYclJrZWV2S0RLWVE4Z2x6ck1yb0pXLWNXSUJqclh3eExnbnhiR2ttVkxRbzJQTTJ1WQ?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-04",
+          "trecho": "Caça F-16 dos EUA cai perto do Estreito de Ormuz, e piloto é resgatado por barco-robô, diz jornal",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "F-16 cai perto do Estreito de Ormuz e piloto é resgatado",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeEY3MTRNcFBFbG1CTjVjeThxWGFqUXZ2X0QwYUVZeU9RM2haalE2UGg3MVVpNkJoRTVqT1lkclFYMmFMRVpjZGRua1dTT2g0RVZRTTg0X0ZvODdfUlRTbjhndEMzTHVxTTFrVzhIYk5rY2R6Ti1oay1INmhMRk1jaHFB?oc=5",
+          "dominio": "bntonline.com.br",
+          "data": "2026-12-04",
+          "trecho": "F-16 cai perto do Estreito de Ormuz e piloto é resgatado",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Banco Central decreta liquidação de duas instituições financieras.",
+    "gancho_tela": "Banco Central decreta liquidação",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "O Banco Central decretou a liquidação extrajudicial da BMP Sociedade de Crédito Direto e da BMP Sociedade de Crédito ao Microempreendedor. A decisão foi motivada por violações graves e persistentes de normas, e os bens dos controladores ficaram indisponíveis.",
+        "tela": "Banco Central decreta liquidação da BMP",
+        "editoria": "economia",
+        "destaque": "Liquidação extrajudicial",
+        "imagens": [
+          "central bank building brasilia",
+          "financial documents and pen"
+        ],
+        "imagem_ia": "a modern bank building facade in Brazil with a large glass entrance, bright daylight",
+        "imagem_prompt": "central bank building brasilia"
+      },
+      {
+        "noticia": 2,
+        "fala": "E no Brasil: um levantamento do Ministério Público de São Paulo apontou que a facção criminosa PCC está presente em trinta e seis países. Segundo o órgão, foram identificados integrantes em oito novos países em relação à lista anterior.",
+        "tela": "PCC presente em trinta e seis países",
+        "editoria": "Brasil",
+        "destaque": "Trinta e seis países",
+        "imagens": [
+          "world map and magnifying glass",
+          "police investigation board"
+        ],
+        "imagem_ia": "a large world map spread out on a wooden table with push pins marking locations, soft lighting",
+        "imagem_prompt": "world map and magnifying glass"
+      },
+      {
+        "noticia": 5,
+        "fala": "Agora, economia: a Receita Federal liberou o sistema para a criação gratuita do chamado CNPJ técnico para pessoas físicas. A medida é voltada a identificar contribuintes dos novos tributos da reforma tributária, sem alterar as regras do Imposto de Renda.",
+        "tela": "Receita libera sistema para CNPJ técnico",
+        "editoria": "economia",
+        "destaque": "CNPJ técnico",
+        "imagens": [
+          "brazilian tax office building",
+          "person working on laptop computer"
+        ],
+        "imagem_ia": "a person sitting at a desk using a laptop in a modern office, warm indoor light",
+        "imagem_prompt": "brazilian tax office building"
+      }
+    ],
+    "titulo": "Banco Central decreta liquidação da BMP | Giro 60",
+    "descricao": "O Banco Central decretou a liquidação extrajudicial de instituições do conglomerado BMP. Veja também dados sobre o PCC e o CNPJ técnico.",
+    "pergunta": "Você acompanha as novidades da economia e do mercado? 👇",
+    "hashtags": [
+      "bancocentral",
+      "economia",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 58,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-05T10:54:18.675Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-05T10:58:59.114Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-05T10:59:23.433Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-05T10:59:31.266Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-05T10:59:33.287Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-05T10:59:33.288Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 1,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: abertura: Na abertura, corrigir o erro de português na palavra \"financieras\" para \"financeiras\"."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: abertura: Na abertura, corrigir o erro de português na palavra \"financieras\" para \"financeiras\"."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (1 problema)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-05T10:59:31.266Z"
+  },
+  "versao": 3,
+  "telegram_msg": 233,
+  "mensagens": [
+    232,
+    233
+  ],
+  "aprovada_em": "2026-12-05T10:59:33.287Z",
+  "producao_pedida": "2026-12-05T10:59:33.287Z"
+}
