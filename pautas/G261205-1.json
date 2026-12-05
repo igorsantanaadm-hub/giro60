@@ -1,0 +1,734 @@
+{
+  "id": "G261205-1",
+  "criada_em": "2026-12-05T08:37:09.764Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2026-12-05T10:30:00.000Z"
+  },
+  "vence_em": "2026-12-05T17:37:09.764Z",
+  "tema": "Apreensão de canetas emagrecedoras dispara no Brasil em 2026 · Pior novembro de queimadas na Amazônia em 22 anos, aponta MPF · Fim da escala 6x1 muda rotina de telemarketing e motoristas · STF tem votos para manter lei da dosimetria que pode reduzir pena de Bolsonaro",
+  "noticias": [
+    {
+      "manchete": "Leonardo Sakamoto: Fogo sufoca a Amazônia no pior novembro em 22 anos; MPF aponta grilagem",
+      "veiculo": "UOL Notícias",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeUdOUzBvOWkwMzI4WDdESkpGTGVDLW92bUZFdlFDVThyaU8xbVgtdmNjSEl2aUJrVjVXeHVCbkExaFR2Yzl3d0I0cFA4bkdxVTU2dmYwSExYWlJyZEREaENiZUZYcUozT0w5OWJwbGhjWWJiX1AzQmpMbE1LT3Y1QjBob3dhSV9aUUk2RDRZRDFlNXRoZnpmNkdtRFZSb1FOdE10N2VaMHh4bGFHYWVvd0tDanRVcFZRUFF5SGlMdkRubDRkaFZZb1pvTVFTZUF2VTlmM21B?oc=5",
+      "assunto": "Pior novembro de queimadas na Amazônia em 22 anos, aponta MPF",
+      "editoria": "Brasil",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Amazônia registrou 21.638 focos de queimadas em novembro de 2026, sendo o maior número para o mês desde 2004, segundo o INPE.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "midianinja.org",
+              "UOL",
+              "noticiasagricolas.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Ministério Público Federal (MPF) acionou a Justiça Federal cobrando medidas emergenciais e apontando que quase todos os incêndios no Pará são criminosos e ligados à grilagem.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "midianinja.org",
+              "UOL",
+              "noticiasagricolas.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Pará concentrou a maior parte dos focos de calor do bioma em novembro, com 14.582 registros.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "midianinja.org",
+              "UOL",
+              "noticiasagricolas.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A Amazônia registrou em novembro de 2026 o pior volume de queimadas para o mês em 22 anos, com 21.638 focos de calor contabilizados pelo INPE, levando o MPF a apontar grilagem e ajuizar ação na Justiça.",
+        "ressalvas": "As investigações sobre a autoria exata dos incêndios seguem em curso e alguns suspeitos detidos foram soltos em audiência de custódia por falta de provas diretas da ação criminosa individual.",
+        "lados": "",
+        "data_do_fato": "novembro de 2026",
+        "veredito": "PASSA",
+        "motivo": "Fato recente, amplamente confirmado por múltiplas fontes confiáveis com dados idênticos do INPE e do MPF.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Amazônia registra recorde de queimadas em 22 anos para novembro; MPF aponta incêndios criminosos",
+          "url": "https://midianinja.org/amazonia-registra-recorde-de-queimadas-em-22-anos-para-novembro-mpf-aponta-incendios-criminosos",
+          "dominio": "midianinja.org",
+          "data": "Thu, 03 Dec 2026 19:40:45 GMT",
+          "trecho": "A Amazônia encerrou novembro com 21.638 focos de calor, mais que o dobro do registrado no mesmo mês do ano passado. É o maior número para novembro desde 2004, segundo o Instituto Nacional de Pesquisas Espaciais (INPE). Em cidades como Manaus, no Amazonas, e Santarém, no Pará, a fumaça das queimadas tomou conta das ruas, levou à suspensão de aulas e afetou a saúde dos moradores. [...] Na região do Marajó, no Pará, moradores de comunidades tradicionais têm enfrentado o fogo sem estrutura adequada de proteção e assistência. O MPF, que caracteriza a situação como racismo ambiental, pede a distribuição gratuita de máscaras, a investigação dos autores e financiadores dos incêndios criminosos, o embargo de áreas queimadas ilegalmente e uma indenização mínima de R$ 200 milhões por danos ambientais e morais coletivos. [...] O aquecimento das águas do Oceano Pacífico Equatorial altera a circulação",
+          "completo": "Amazônia registra recorde de queimadas em 22 anos para novembro; MPF aponta incêndios criminosos El Niño intensifica a seca na região, onde o uso ilegal do fogo está associado à expansão de pastagens, ao desmatamento e à grilagem de terras públicas Por Vinícius Francisco A Amazônia encerrou novembro com 21.638 focos de calor, mais que o dobro do registrado no mesmo mês do ano passado. É o maior número para novembro desde 2004, segundo o Instituto Nacional de Pesquisas Espaciais (INPE). Em cidades como Manaus, no Amazonas, e Santarém, no Pará, a fumaça das queimadas tomou conta das ruas, levou à suspensão de aulas e afetou a saúde dos moradores. O Pará concentra cerca de 67% dos focos registrados no bioma em novembro. Na segunda-feira (30), o Ministério Público Federal (MPF) acionou a Justiça Federal para cobrar medidas emergenciais de combate ao fogo. Segundo o órgão, quase todos os incêndios que atingem o estado são criminosos. Dados do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama), encaminhados ao MPF, relacionam as queimadas à limpeza ilegal de pastagens e à ação de organizações criminosas que utilizam o fogo para se apropriar de terras públicas. Brigadistas que trabalham nessas áreas também têm sido ameaçados por esses grupos. Agronegócio e disputa por terras No Amazonas, oito em cada dez focos de calor registrados na primeira quinzena de outubro estavam em imóveis rurais privados inscritos no Cadastro Ambiental Rural (CAR), segundo levantamento do INPE realizado a pedido do g1. Uma investigação da Ambiental Media, publicada em 2020 com apoio do Pulitzer Center, já havia identificado uma concentração de focos de calor em médias e grandes propriedades. Em 2019, essas fazendas concentraram 72% dos registros em propriedades rurais nos quatro municípios que mais desmataram a Amazônia naquele ano: Altamira e São Félix do Xingu, no Pará; Porto Velho, em Rondônia; e Lábrea, no Amazonas. As terras públicas também estão na mira. Um estudo do Instituto de Pesquisa Ambiental da Amazônia (IPAM), que analisou 19 municípios amazonenses, mostrou que cerca de 40% dos focos registrados entre janeiro e 14 de outubro deste ano estavam em florestas públicas sem destinação oficial, áreas especialmente vulneráveis à grilagem. Segundo o instituto, cerca de 78% das áreas desmatadas nessas florestas são posteriormente transformadas em pastagens. Embora os dados ajudem a entender a relação entre as queimadas e a atividade agropecuária, os registros por satélite não permitem, por si só, identificar os responsáveis pelos incêndios. O uso do fogo para tomar terras e expulsar comunidades é denunciado há anos pela Articulação Agro é Fogo, que reúne movimentos sociais, organizações e pastorais que atuam junto a povos indígenas, quilombolas e comunidades tradicionais. Em seu dossiê sobre grilagem, desmatamento e incêndios, a articulação reúne casos de famílias que perderam plantações, moradias e espaços comunitários em meio a disputas territoriais. Somente em 2021, foram registrados 142 conflitos envolvendo o uso do fogo, que atingiram mais de 37 mil famílias em todo o Brasil, segundo dados da Comissão Pastoral da Terra (CPT). O documento também alerta para a necessidade de distinguir os incêndios criminosos das práticas tradicionais de manejo do fogo, utilizadas há gerações por povos indígenas e comunidades rurais. A estação das queimadas Quem vive em Manaus conhece bem os períodos de chuva e de seca que marcam o ano na região. Para o professor e pesquisador Gabriel Mota , morador da capital amazonense, essa divisão já não dá conta de explicar o que acontece na cidade. “Observo que, desde 2022, apareceu uma nova estação, misturada exatamente com a estação mais quente, que é a das queimadas e da fumaça. Chega agosto, a população começa a inalar fumaça pura”, conta em entrevista à Mídia NINJA. Mota mora em um bairro às margens do Rio Negro e diz que os moradores da região estão entre os primeiros a receber a fumaça que vem do sul do Amazonas. Nos dias mais críticos, ficar em casa também não é garantia de proteção, principalmente quando falta água ou energia elétrica. “Imagina conviver com o calor amazônico e inalando fumaça? É um cenário apocalíptico.” Neste ano, a situação se agravou com o El Niño . Na segunda-feira (30), o Centro Nacional de Monitoramento e Alertas de Desastres Naturais (Cemaden) confirmou que o fenômeno atingiu intensidade muito forte, com potencial para superar os episódios de 2015-2016 e 2023-2024. O aquecimento das águas do Oceano Pacífico Equatorial altera a circulação atmosférica e a distribuição das chuvas. Na Amazônia, com menos chuva e temperaturas elevadas, a vegetação perde umidade e o fogo se espalha com mais facilidade, sobretudo em áreas onde a floresta já foi desmatada ou degradada. “A seca não inicia o fogo, mas sim as pessoas. A seca favorece sua propagação”, explicou Ane Alencar, diretora de Ciência do IPAM, em publicação do instituto em outubro. Nas comunidades rib",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Fogo sufoca a Amazônia no pior novembro em 22 anos",
+          "url": "https://noticias.uol.com.br/colunas/leonardo-sakamoto/2026/12/04/fogo-sufoca-a-amazonia-no-pior-novembro-em-22-anos-mpf-aponta-grilagem.htm",
+          "dominio": "noticias.uol.com.br",
+          "data": "Sat, 05 Dec 2026 01:47:41 GMT",
+          "trecho": "Quem acendeu esse fogo é a pergunta que procuradores, policiais, cientistas e indígenas tentam responder. Em ação apresentada em 30 de novembro, o MPF (Ministério Público Federal) afirma que quase todos os incêndios no Pará são criminosos e estão ligados ao desmatamento ilegal e à grilagem de terras públicas. O órgão processa a União, o governo paraense, 28 municípios e órgãos federais. Na ação, cobra uma resposta articulada à crise. [...] A fumaça que chega a Alter do Chão vem também de longe. Leila diz que imagens de satélite mostram sua origem na região do Chapadão, entre Santarém, Uruará e Mojuí dos Campos. Segundo o MPF, a grilagem de terras federais ali está ligada à derrubada da floresta para o plantio de soja e milho. Os procuradores apontam que a intensificação das queimadas coincide com o asfaltamento da PA-370, a Transuruará, rodovia licenciada pelo governo do Pará e concluída",
+          "completo": "Assine UOL Fogo sufoca a Amazônia no pior novembro em 22 anos; MPF aponta grilagem Vista aérea de desmatamento com fogo na rodovia BR-319, no Amazonas, em 2021 Quem vive às margens do Tapajós, no oeste do Pará, deixou de ver o outro lado do rio. No novembro com mais fogo na Amazônia em 22 anos, a fumaça das queimadas cobriu cidades e floresta, levou gente intoxicada aos postos de saúde e esvaziou salas de aula. Na terça-feira (1º/12), 58 pessoas foram atendidas por problemas causados pela fumaça em Santarém, o maior número registrado em um único dia. Cinco eram bebês com menos de um ano. Na quarta (2/12), a Ufopa (Universidade Federal do Oeste do Pará) classificou o ar como péssimo em todos os municípios onde mantém campi: o índice chegou a 377 em Monte Alegre, 360 em Itaituba e 233 em Santarém. Na escala brasileira de qualidade do ar, a pior faixa começa em 201 pontos. A universidade anunciou a suspensão das atividades presenciais nas oito unidades para quinta-feira (3/12). O satélite de referência do INPE (Instituto Nacional de Pesquisas Espaciais) detectou 21.638 focos de fogo no bioma Amazônia em novembro, o maior número para o mês desde 2004 e o terceiro maior desde o início da série, em 1998. O Pará concentrou 14.582 registros, mais de dois terços do total. Quem acendeu esse fogo é a pergunta que procuradores, policiais, cientistas e indígenas tentam responder. Em ação apresentada em 30 de novembro, o MPF (Ministério Público Federal) afirma que quase todos os incêndios no Pará são criminosos e estão ligados ao desmatamento ilegal e à grilagem de terras públicas. O órgão processa a União, o governo paraense, 28 municípios e órgãos federais. Na ação, cobra uma resposta articulada à crise. A pesquisadora Erika Berenguer, das universidades de Oxford e Lancaster, estuda os efeitos do fogo sobre a floresta amazônica. Ela concorda que a origem das ignições é quase sempre humana, e faz uma distinção: há incêndios deliberados para destruir a vegetação e há fogo usado em pastos, áreas derrubadas e roçados que escapa para a mata seca sem intenção deliberada. Entender as duas situações, diz, muda o que se pode fazer para evitá-las. A Repórter Brasil percorreu o Amapá e o oeste do Pará em novembro. Em Santarém e Itaituba, entre os dias 24 e 29, o sol aparecia como uma bola laranja atrás de um filtro cinza. O ar pesava, a garganta arranhava e, ao fim do dia, roupa e cabelo cheiravam a fumaça. Na primeira quinzena do mês, a cena era semelhante em Macapá e em Oiapoque, na fronteira com a Guiana Francesa. Esta última cidade registrou 104 focos entre 1º e 13 de novembro, sua maior contagem para esse período desde 2003, segundo dados do INPE. A Defesa Civil Nacional reconheceu a situação de emergência no município em 16 de novembro. Em Alter do Chão, distrito de Santarém conhecido pelas praias de rio que lhe renderam o apelido de \"Caribe amazônico\", as brigadas controlavam as chamas e depois encontravam novos focos. \"Apagamos um foco e aparecem mais cinco\", diz Leila Borari, diretora de projetos da Associação de Mulheres Indígenas Suraras do Tapajós. À noite, com menos vento, a fumaça se adensa. \"Estamos há quase dois meses sem uma noite de sono tranquila\", relata. Numa reunião com a Prefeitura de Santarém, em 23 de novembro, Leila resumiu o que os Borari encontram depois das queimadas: \"Toda vez que apaga um fogo, sobe uma cerca\". A frase virou título do dossiê entregue em 1º de dezembro à comitiva de seis ministros enviada a Santarém para acompanhar a crise e ouvir as reivindicações da região. Os cinco municípios com mais focos no bioma ficam no Pará: Portel, no Marajó, com 1.250; Almeirim, no Baixo Amazonas, com 1.231; Pacajá, com 792; Prainha, com 726; e Uruará, com 645. Mazagão, no Amapá, aparece em sexto, com 485. Polícia diz que homens presos na BR-163 recebiam para provocar incêndios Na região de São Jorge, às margens da BR-163, a Polícia Civil prendeu em flagrante três homens em 20 de novembro, suspeitos de incendiar vegetação. Segundo os policiais, eles disseram que recebiam pelo serviço e tinham o consentimento do dono da área. Na audiência de custódia, em que um juiz examina a legalidade e a necessidade de manter a prisão, os três negaram ter iniciado o fogo e foram soltos. O magistrado considerou que a presença dos trabalhadores não comprovava, por si, quem havia ateado fogo. Determinou que a polícia apurasse também a possível participação do proprietário do terreno. A ação do MPF descreve outros episódios na região de São Jorge, próxima à Flona (Floresta Nacional) do Tapajós. Segundo informações do ICMBio (Instituto Chico Mendes de Conservação da Biodiversidade) citadas pelos procuradores, um fazendeiro ateou fogo nos limites da unidade de conservação e ameaçou brigadistas. O ICMBio pediu escolta à Companhia Independente de Policiamento Ambiental de Santarém, que informou estar impedida de prestá-la por uma restrição da Secretaria de Segurança Pública do Pará. Na mesma rodovia, o conselho indígena da Terra",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Queimadas na Amazônia atingem maior nível em 22 anos para novembro, aponta Inpe - Notícias Agrícolas",
+          "url": "https://www.noticiasagricolas.com.br/noticias/tempo-e-clima/432338-queimadas-na-amazonia-atingem-maior-nivel-em-22-anos-para-novembro-aponta-inpe.html",
+          "dominio": "noticiasagricolas.com.br",
+          "data": "Wed, 02 Dec 2026 16:41:22 GMT",
+          "trecho": "O Ministério Público Federal (MPF) também acionou a Justiça para cobrar medidas e responsabilização da União, de órgãos federais, do governo do Pará e de 28 prefeituras diante do avanço dos incêndios. [...] De acordo com o Ministério do Meio Ambiente e Mudança do Clima, o governo federal reconheceu situação de emergência florestal em municípios atingidos pelos incêndios. São 38 cidades no Amazonas e 16 no Amapá. No Pará, 103 municípios declararam emergência em razão dos incêndios florestais. [...] A força-tarefa de enfrentamento envolve órgãos ambientais e de segurança pública, como Ibama, ICMBio, Polícia Federal, Polícia Rodoviária Federal e as polícias civis dos estados atingidos. As investigações buscam identificar os responsáveis pelos incêndios e impedir que áreas devastadas sejam utilizadas para atividades econômicas ilegais. Investigações apontam suspeita de ação criminosa",
+          "completo": "Queimadas na Amazônia atingem maior nível em 22 anos para novembro, aponta Inpe Logotipo Notícias Agrícolas Queimadas na Amazônia atingem maior nível em 22 anos para novembro, aponta Inpe Bioma registrou 21,6 mil focos de incêndio no mês, com concentração no Pará; número acumulado em 2026 já supera todo o ano passado A Amazônia registrou 21.638 focos de queimadas em novembro de 2026, segundo dados do Instituto Nacional de Pesquisas Espaciais (Inpe). O número coloca o mês entre os piores da série histórica para novembro, iniciada em 1998, ficando atrás apenas de 2004, quando foram contabilizados 26.424 focos, e de 2002, com 23.660 registros. O resultado chama a atenção porque o avanço das queimadas normalmente perde força a partir de outubro, mas, neste ano, os focos continuaram aumentando ao longo de novembro. Com isso, o acumulado de 2026 chegou a 70.125 ocorrências na Amazônia, volume 62,6% superior aos 43.131 focos registrados durante todo o ano de 2025. O Pará concentrou a maior parte dos incêndios no último mês, com 14.582 focos. Entre os dez municípios brasileiros com mais registros em novembro, nove estão no estado. Portel liderou o ranking, com 1.250 ocorrências, seguido por Almeirim, com 1.231, Pacajá (792), Prainha (726) e Uruará (645). A única cidade fora do Pará entre as dez primeiras foi Mazagão, no Amapá, com 485 focos. Diante do agravamento da situação, uma comitiva de ministros do governo federal esteve em Santarém, no Pará, para acompanhar os impactos dos incêndios, coordenar medidas de enfrentamento e dialogar com autoridades locais. De acordo com o Ministério do Meio Ambiente e Mudança do Clima, o governo federal reconheceu situação de emergência florestal em municípios atingidos pelos incêndios. São 38 cidades no Amazonas e 16 no Amapá. No Pará, 103 municípios declararam emergência em razão dos incêndios florestais. Além das ações de combate, o governo anunciou o repasse de R$ 94 milhões do Fundo Amazônia ao Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), para reforçar o trabalho de prevenção e enfrentamento do fogo em áreas de conservação. O ministro do Meio Ambiente, João Paulo Capobianco, também informou que as áreas atingidas por incêndios criminosos serão embargadas, com o objetivo de impedir sua exploração econômica e garantir a recuperação da vegetação nativa. Fumaça também preocupa autoridades de saúde Os incêndios têm provocado impactos que vão além dos danos ambientais. Em Santarém, foram registrados 38 casos de intoxicação por fumaça apenas na segunda-feira (30). Ao longo de 2026, o município já contabiliza 218 atendimentos relacionados ao problema. O Ministério da Saúde acompanha a situação e avalia a necessidade de reforçar o atendimento à população, inclusive com o possível envio da Força Nacional do SUS, caso a capacidade da rede regional seja comprometida. A força-tarefa de enfrentamento envolve órgãos ambientais e de segurança pública, como Ibama, ICMBio, Polícia Federal, Polícia Rodoviária Federal e as polícias civis dos estados atingidos. As investigações buscam identificar os responsáveis pelos incêndios e impedir que áreas devastadas sejam utilizadas para atividades econômicas ilegais. Investigações apontam suspeita de ação criminosa As autoridades investigam a possível atuação de grupos organizados por trás de parte dos incêndios. Entre as hipóteses estão o uso do fogo para avançar sobre terras públicas, facilitar a grilagem e promover a limpeza de áreas de pastagem sem os cuidados necessários, fazendo com que as chamas alcancem a vegetação nativa. O Ministério Público Federal (MPF) também acionou a Justiça para cobrar medidas e responsabilização da União, de órgãos federais, do governo do Pará e de 28 prefeituras diante do avanço dos incêndios. O cenário é agravado pelas condições climáticas, especialmente pela falta de chuva e pela estiagem prolongada, que deixam a vegetação mais vulnerável à propagação das chamas. A combinação entre fatores ambientais e ações humanas aumenta os riscos de novos focos e dificulta o trabalho das equipes de combate. Já segue nosso Canal oficial no WhatsApp? Receba em primeira mão as principais notícias do agronegócio Seguir canal 0 comentário Previsão do tempo: chuva volumosa e ventos de até 60 km/h no litoral do RJ Previsão do tempo: chuva volumosa e ventos de até 60 km/h no litoral do RJ Frente fria aumenta risco de temporais no Sul e Sudeste e provoca queda nas temperaturas Frente fria aumenta risco de temporais no Sul e Sudeste e provoca queda nas temperaturas Queimadas na Amazônia atingem maior nível em 22 anos para novembro, aponta Inpe Queimadas na Amazônia atingem maior nível em 22 anos para novembro, aponta Inpe Paraná tem alerta de tempestade em todo o estado, com risco de granizo e danos às lavouras Paraná tem alerta de tempestade em todo o estado, com risco de granizo e danos às lavouras Frente fria aumenta risco de temporais no Sul, Sudeste e Centro-Oeste nesta quarta-feira Frente fria aumenta risco de ",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Fogo sufoca a Amazônia no pior novembro em 22 anos; MPF aponta grilagem",
+          "url": "https://noticiapublica.com.br/noticias/fogo-sufoca-a-amazonia-no-pior-novembro-em-22-anos-mpf-aponta-grilagem",
+          "dominio": "noticiapublica.com.br",
+          "data": "Fri, 04 Dec 2026 16:00:00 GMT",
+          "trecho": "No novembro com mais fogo na Amazônia em 22 anos, a fumaça das queimadas cobriu cidades e floresta, levou gente intoxicada aos postos de saúde e esvaziou",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    },
+    {
+      "manchete": "Canetas emagrecedoras: mais de 500 mil unidades foram apreendidas em 2026, alta de 1.541% em relação a 2025",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/05/canetas-emagrecedoras-mais-de-500-mil-unidades-foram-apreendidas-em-2026-alta-de-1541percent-em-relacao-a-2025.ghtml",
+      "assunto": "Apreensão de canetas emagrecedoras dispara no Brasil em 2026",
+      "editoria": "saúde e ciência",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Mais de 500 mil unidades de canetas emagrecedoras foram apreendidas em 2026, representando uma alta de 1.541% em relação a 2025.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "noticiaplus.com.br",
+              "jornaldeminas.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "As apreensões somaram R$ 157,2 milhões em valor de mercado em 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "noticiaplus.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Mais de 500 mil unidades de canetas emagrecedoras foram apreendidas em 2026, registrando uma alta de 1.541% em relação a 2025, segundo dados divulgados.",
+        "ressalvas": "A matéria 1 está incompleta no trecho final sobre os valores.",
+        "lados": "",
+        "data_do_fato": "2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas matérias recentes e consistentes com a manchete.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Previsão do tempo hoje para Curitiba (PR): céu nublado com possibilidade de garoa o dia todo; à noite as nuvens diminuem devagar | G1",
+          "url": "https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-curitiba-pr-ceu-nublado-com-possibilidade-de-garoa-o-dia-todo-a-noite-as-nuvens-diminuem-devagar.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Sat, 05 Dec 2026 04:00:00 GMT",
+          "trecho": "Canetas emagrecedoras: mais de 500 mil unidades foram apreendidas em 2026, alta de 1.541% em relação a 2025. As apreensões em 2026 representam R$157,2",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Receita apreende 548 mil canetas para emagrecimento em 2026; alta supera 1.500%",
+          "url": "https://noticiaplus.com.br/noticia/receita-apreende-548-mil-canetas-para-emagrecimento-em-2026-alta-supera-1500-9889611",
+          "dominio": "noticiaplus.com.br",
+          "data": "Sat, 05 Dec 2026 03:00:00 GMT",
+          "trecho": "O volume representa crescimento de 1.541,2% em comparação ao mesmo período de 2025. Em valores de mercado, as apreensões somaram R$ 157,2 milhões neste ano",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "FGC afasta presidente Daniel Lima após revelação de diálogos com Vorcaro",
+          "url": "https://www.piranot.com.br/2026/12/04/noticias/economia/fgc-afasta-daniel-lima-apos-dialogos-com-vorcaro",
+          "dominio": "piranot.com.br",
+          "data": "Fri, 04 Dec 2026 18:00:00 GMT",
+          "trecho": "452 mensagens, 52 ligações e cerca de dez encontros entre 2023 e novembro de 2025. Apreensão de canetas emagrecedoras irregulares sobe 1.541% em 2026 00:00",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Quase metade dos brasileiros de 60 a 69 anos não recebe aposentadoria ou pensão | G1",
+          "url": "https://jornaldeminas.com.br/quase-metade-dos-brasileiros-de-60-a-69-anos-nao-recebe-aposentadoria-ou-pensao-g1",
+          "dominio": "jornaldeminas.com.br",
+          "data": "Sat, 05 Dec 2026 03:00:00 GMT",
+          "trecho": "aqueles de 60 a 69 anos —, 24,8% trabalhavam em 2025. em 2025, uma alta de 79%. Canetas emagrecedoras: apreensões da Receita Federal saltam 1.541% Paulo",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Fim da escala 6x1: veja o que muda para telemarketing, motoristas e outras profissões",
+      "veiculo": "g1 Política",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/05/fim-da-escala-6x1-veja-o-que-muda-para-telemarketing-motoristas-e-outras-profissoes.ghtml",
+      "assunto": "Fim da escala 6x1 muda rotina de telemarketing e motoristas",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O fim da escala 6x1 traz regras específicas e mudança na jornada de trabalho para operadores de telemarketing, motoristas e outras profissões.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "seudinheiro.com",
+              "g1",
+              "jornaldebrasilia.com.br",
+              "InfoMoney"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "No telemarketing e teleatendimento, a jornada cairá em etapas até atingir 30 horas semanais em dezembro de 2028.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "InfoMoney"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O fim da escala 6x1 estabelece regras específicas e redução gradual na jornada de trabalho para profissões como telemarketing e motoristas.",
+        "ressalvas": "Detalhes específicos de cada profissão ainda estão em fase de implementação e transição.",
+        "lados": "",
+        "data_do_fato": "04/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, está confirmada pelas matérias fornecidas e cumpre todos os critérios de apuração.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Fim da 6×1 tem regras específicas para telemarketing, motoristas e outros profissionais; carga horária pode chegar a 30 horas semanais",
+          "url": "https://www.seudinheiro.com/2026/carreiras/fim-da-6x1-tem-regras-especificas-para-telemarketing-motoristas-e-outros-profissionais-carga-horaria-pode-chegar-a-30-horas-semanais-giov",
+          "dominio": "seudinheiro.com",
+          "data": "Fri, 04 Dec 2026 18:00:00 GMT",
+          "trecho": "o fim da escala 6x1 diminuirá a jornada de 44 horas para 42 horas por semana, com duas folgas semanais. não muda e continua sendo 36 horas.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Fim da escala 6x1: veja o que muda para telemarketing, motoristas e outras profissões - G1",
+          "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/05/fim-da-escala-6x1-veja-o-que-muda-para-telemarketing-motoristas-e-outras-profissoes.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Sat, 05 Dec 2026 05:00:00 GMT",
+          "trecho": "Operadores de telemarketing terão redução gradual de jornada até atingir 30 horas semanais em dezembro de 2028. A transição não causará redução de remuneração.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Veja o que muda para telemarketing, petroleiro, caminhoneiro e mais 9 profissões com o fim da escala 6×1",
+          "url": "https://jornaldebrasilia.com.br/noticias/economia/veja-o-que-muda-para-telemarketing-petroleiro-caminhoneiro-e-mais-9-profissoes-com-o-fim-da-escala-6x1",
+          "dominio": "jornaldebrasilia.com.br",
+          "data": "Fri, 04 Dec 2026 17:00:00 GMT",
+          "trecho": "Veja o que muda para telemarketing, petroleiro, caminhoneiro e mais 9 profissões com o fim da escala 6×1. Principal alteração é no telemarketing, que conseguiu",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Governo define regras do fim da escala 6×1 para diversas categorias; confira",
+          "url": "https://www.infomoney.com.br/brasil/governo-define-regras-do-fim-da-escala-6x1-para-diversas-categorias-confira",
+          "dominio": "infomoney.com.br",
+          "data": "Fri, 04 Dec 2026 13:00:00 GMT",
+          "trecho": "No teleatendimento e no telemarketing, a jornada cairá em etapas até chegar às 6 horas diárias e 30 horas semanais de efetiva atividade em 16 de dezembro de",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "STF tem cinco votos para manter lei da dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
+      "veiculo": "BBC News Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o?at_medium=RSS&at_campaign=rss",
+      "assunto": "STF tem votos para manter lei da dosimetria que pode reduzir pena de Bolsonaro",
+      "editoria": "política",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Supremo Tribunal Federal iniciou o julgamento da lei da dosimetria no plenário virtual, registrando quatro votos pela sua validade até o momento.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "midiamax.com.br",
+              "Metrópoles",
+              "cartacapital.com.br",
+              "BBC"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O ministro Alexandre de Moraes votou pela constitucionalidade integral da lei, sendo acompanhado por Dias Toffoli, Gilmar Mendes e Cristiano Zanin.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "midiamax.com.br",
+              "Metrópoles",
+              "cartacapital.com.br",
+              "BBC"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "A lei da dosimetria pode reduzir a pena do ex-presidente Jair Bolsonaro e de outros condenados pelos atos de 8 de janeiro de 2023.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "midiamax.com.br",
+              "Metrópoles",
+              "cartacapital.com.br",
+              "BBC",
+              "dw.com"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "O julgamento no plenário virtual tem prazo para ser concluído em 15 de dezembro de 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "midiamax.com.br",
+              "cartacapital.com.br",
+              "dw.com"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O Supremo Tribunal Federal tem quatro votos para manter a validade da lei da dosimetria, em julgamento iniciado em plenário virtual que pode reduzir a pena do ex-presidente Jair Bolsonaro.",
+        "ressalvas": "O julgamento está em andamento e pode ser interrompido por pedido de vista ou destaque até o prazo final em 15 de dezembro.",
+        "lados": "",
+        "data_do_fato": "04/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas fontes jornalísticas com dados consistentes e recentes sobre o julgamento no STF.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "STF tem quatro votos para manter lei da dosimetria, que pode reduzir pena de Bolsonaro",
+          "url": "https://midiamax.com.br/brasil/2026/stf-tem-quatro-votos-manter-lei-dosimetria-pode-reduzir-pena-bolsonaro",
+          "dominio": "midiamax.com.br",
+          "data": "Sat, 05 Dec 2026 01:11:32 GMT",
+          "trecho": "Se a lei for considerada constitucional pelo STF, a pena de Bolsonaro pode cair de 27 anos e 3 meses de prisão para cerca de 22 anos. Além disso, ele poderá progredir do regime fechado em menos de quatro anos. Sem a lei, ele só mudaria de regime após sete anos de cumprimento de pena. A redução, porém, não é automática. As defesas dos condenados terão que solicitar à Justiça a revisão das penas. Nos casos do 8 de janeiro, Moraes, como relator dos processos, é quem fará essa análise. [...] Uma quarta mudança prevista na lei da dosimetria não beneficia o ex-presidente. Segundo as novas regras, haverá redução entre 1/3 e 2/3 das penas se os crimes forem praticados em contexto de “multidão”. Esse benefício, no entanto, não alcança quem foi considerado pela Justiça como organizador, financiador ou líder dos atos, caso de Bolsonaro. (Publicação da BBC Brasil) [...] “O legislador tem liberdade p",
+          "completo": "O Supremo Tribunal Federal (STF) começou a julgar nesta sexta-feira (4/12) se mantém a validade da lei da dosimetria, que pode reduzir a pena do ex-presidente Jair Bolsonaro e beneficiar outros 454 condenados pelos atos de 8 de janeiro de 2023, em que as sedes dos Três Poderes foram invadidas e depredadas, publicou a BBC Brasil. Quatro ministros já votaram a favor da nova lei — Alexandre de Moraes, relator de quatro ações que questionam a norma, foi o primeiro a se manifestar e foi acompanhado integralmente por Dias Toffoli, Gilmar Mendes e Cristiano Zanin. O julgamento ocorre no plenário virtual, modalidade em que os ministros apenas depositam seus votos escritos. Faltam votar seis ministros. Eles têm até dia 15 de dezembro para se manifestar. O julgamento, porém, pode ser interrompido se houver pedido de vista (quando um ministro pede mais tempo para analisar o caso) ou se algum ministro pedir destaque — o que significa que o caso seria enviado para julgamento no plenário físico da Corte. Se a lei for considerada constitucional pelo STF, a pena de Bolsonaro pode cair de 27 anos e 3 meses de prisão para cerca de 22 anos. Além disso, ele poderá progredir do regime fechado em menos de quatro anos. Sem a lei, ele só mudaria de regime após sete anos de cumprimento de pena. A redução, porém, não é automática. As defesas dos condenados terão que solicitar à Justiça a revisão das penas. Nos casos do 8 de janeiro, Moraes, como relator dos processos, é quem fará essa análise. O ministro, alvo do bolsonarismo por ter sido o relator do julgamento que condenou Bolsonaro por tentativa de golpe, votou pela constitucionalidade de toda a lei da dosimetria, aprovada pelo Congresso Nacional. O julgamento ocorre em um momento em que o ministro está pressionado por ameaças de impeachment no Senado, após surgirem suspeitas de envolvimento ilegal com o ex-banqueiro Daniel Vorcaro, do Banco Master. Ao votar pela constitucionalidade da lei da dosimetria, Moraes considerou legítima a escolha do Congresso por reduzir penas. Por outro lado, o ministro reforçou que seria inconstitucional conceder anistia aos condenados, com perdão dos crimes. “A Constituição não autoriza que instrumentos destinados à preservação da ordem constitucional sejam convertidos em fatores de seu enfraquecimento”, escreveu na decisão. “Não há, portanto, dúvidas sobre a inconstitucionalidade de eventuais indultos ou anistias que pretendam conceder perdão – total ou parcial – a condenados pelos gravíssimos crimes contra o Estado Democrático de Direito e tentativa de golpe de Estado”, continuou. O que prevê a lei da dosimetria e como Bolsonaro seria beneficiado? A lei da dosimetria alterou o Código Penal e a Lei de Execução Penal para diminuir as penas dos condenados pelos atos de 8 de janeiro e permitir uma progressão mais rápida de regime — ou seja, para evoluir do regime de prisão fechado para um regime semi-aberto ou aberto. Uma das mudanças estabelece que uma pessoa não pode sofrer uma condenação simultânea dos crimes de abolição violenta do Estado Democrático de Direito e de tentativa de golpe de Estado. Dessa forma, quando houver essa dupla condenação, a pena menor deverá ser desconsiderada. Em compensação, a pena mais alta será ampliada de um sexto até metade, conforme previsto no artigo 70 do Código Penal. Segundo o defensor público Felipe Lima de Almeida, professor convidado de direito penal na Fundação Getúlio Vargas, no caso de Bolsonaro seria desconsiderada a pena recebida pelo crime de abolição violenta do Estado Democrático de Direito, fixada em seis anos e seis meses de reclusão. Por outro lado, a pena de oito anos e dois meses de reclusão recebida pelo crime de tentativa de golpe de Estado seria ampliada em um sexto para 9 anos, 6 meses e 10 dias. Ele explica que aumentos maiores que um sexto só costumam ocorrer quando há mais de dois crimes cujas penas são descartadas — diferente da situação do ex-presidente, em que apenas a condenação por abolição violenta do Estado Democrático de Direito seria desconsiderada. O voto de Moraes Ao votar pela constitucionalidade da norma, Moraes destacou que a lei da dosimetria não aboliu nenhum tipo penal, mas apenas estabeleceu nova regra de “concurso de crimes” (forma de calcular as penas quando há dois ou mais crimes praticados). Segundo o ministro, se a lei tivesse previsto a anulação de um dos crimes, seria inconstitucional, pois isso significaria uma anistia aos condenados. “A alteração legislativa não realizou abolitio criminis em relação a qualquer dos tipos penais, nem tampouco determinou a absorção do menos grave pelo mais grave, pois essas duas hipóteses, flagrantemente, consistiriam inconstitucional clemência, anistia ou perdão em relação a um dos delitos, vedada pelos argumentos anteriormente apresentados”, escreveu na decisão. “A nova legislação não afastou a responsabilidade por qualquer dos crimes, nem tampouco diminuiu a pena de qualquer deles; mas sim, estabeleceu nova regra de concurso de cri",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "STF tem placar de 4 a 0 para manter lei que pode reduzir pena de Bolsonaro",
+          "url": "https://www.metropoles.com/colunas/manoela-alcantara/stf-julga-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro",
+          "dominio": "metropoles.com",
+          "data": "Fri, 04 Dec 2026 15:02:00 GMT",
+          "trecho": "O Supremo Tribunal Federal (STF) tem placar de 4 a 0 pela constitucionalidade integral da Lei da Dosimetria, que pode reduzir as penas de condenados pelos atos de 8 de Janeiro e pela tentativa de golpe de Estado, entre eles o ex-presidente Jair Bolsonaro (PL). As quatro ações que tratam do tema são analisadas em plenário virtual. [...] Moraes concluiu: “Desse modo, a nova Lei de Dosimetria, ao expandir o universo subjetivo potencialmente atingido pelo benefício da remição, passou a abarcar e a encorajar um número expressivamente maior de condenados a trabalharem e a estudarem”. [...] Moraes afirmou que seria inconstitucional uma legislação que extinguisse um dos crimes ou eliminasse a responsabilização dos condenados pelo delito menos grave. Na avaliação do ministro, a Lei da Dosimetria não configura uma forma de anistia porque preserva a punição pelos dois crimes, alterando apenas as re",
+          "completo": "Manoela Alcântara STF tem placar de 4 a 0 para manter lei que pode reduzir pena de Bolsonaro Os ministros do STF julgam em plenário virtual quatro ações que questionam a Lei da Dosimetria, aprovada pelo Congresso Nacional STF tem placar de 4 a 0 para manter lei que pode reduzir pena de Bolsonaro O Supremo Tribunal Federal (STF) tem placar de 4 a 0 pela constitucionalidade integral da Lei da Dosimetria, que pode reduzir as penas de condenados pelos atos de 8 de Janeiro e pela tentativa de golpe de Estado, entre eles o ex-presidente Jair Bolsonaro (PL). As quatro ações que tratam do tema são analisadas em plenário virtual. Relator dos casos, o ministro Alexandre de Moraes foi o primeiro a votar, nesta sexta-feira (4/12). O magistrado rejeitou todos os argumentos de inconstitucionalidade apresentados ao Supremo e foi acompanhado por Dias Toffoli, Gilmar Mendes e Cristiano Zanin. Em voto de 155 páginas no plenário virtual, Moraes considerou legítimas as mudanças feitas pelo Congresso Nacional nas regras de aplicação e cumprimento das penas. Moraes fez, contudo, uma ressalva sobre o cálculo das penas pelos crimes de golpe de Estado e abolição violenta do Estado Democrático de Direito, pelos quais Bolsonaro foi condenado. Entre no canal de WhatsApp da Coluna Manoela Alcântara Segundo o ministro, as penas pelos dois crimes devem continuar sendo somadas quando forem praticados por meio de condutas distintas. A nova regra pode reduzir a pena quando uma mesma conduta, no mesmo contexto, configurar os dois crimes. Nessa hipótese, será aplicada a pena do crime mais grave, aumentada de um sexto até a metade. Inconstitucionalidade de anistia Moraes também afastou a tese de que a legislação representaria uma forma de anistia aos condenados. Segundo o ministro, o Congresso preservou a existência e a autonomia dos dois crimes, alterando apenas as regras de cálculo da pena final. “A nova legislação, repita-se, não extinguiu nenhum dos crimes (abolitio criminis) , o que significaria inconstitucional anistia em relação a um deles”, escreveu Moraes. O ministro prosseguiu: “A nova lei, igualmente, não determinou que o crime mais grave absorvesse o menos grave, o que, também, significaria inconstitucional anistia em relação ao crime menos grave.” Moraes também considerou constitucional a redução de um terço a dois terços das penas para quem cometeu os crimes em meio a uma multidão, desde que não tenha financiado nem liderado os atos. Na avaliação do ministro, cabe ao Congresso estabelecer critérios diferenciados de punição, desde que respeitados os limites constitucionais. “A Constituição Federal não impõe a maximização punitiva nem engessa o legislador na formatação das frações de diminuição ou de agravação de penas, apesar de dispor, especificamente sobre a inafiançabilidade, imprescritibilidade e a insuscetibilidade de graça ou anistia para certos delitos”, salientou Moraes. O ministro acrescentou: “A definição abstrata de crimes e sanções situa-se, primordialmente, no espaço de liberdade de conformação do legislador, a quem compete instituir regras gerais de política criminal com base em evidências criminológicas e empíricas.” Moraes afirmou que seria inconstitucional uma legislação que extinguisse um dos crimes ou eliminasse a responsabilização dos condenados pelo delito menos grave. Na avaliação do ministro, a Lei da Dosimetria não configura uma forma de anistia porque preserva a punição pelos dois crimes, alterando apenas as regras de cálculo da pena final. Regime prisional Moraes também votou para manter a regra que permite aos condenados por crimes contra o Estado Democrático de Direito progredir para um regime menos rigoroso após cumprir um sexto da pena, desde que atendam aos demais requisitos legais. O ministro ainda considerou constitucional o trecho da lei que permite aos condenados em prisão domiciliar abater parte da pena com atividades como trabalho e estudo. “Nessa perspectiva, a inovação legislativa não reside na criação do instituto da remição, há muito incorporado ao sistema de execução penal brasileiro, mas na sua extensão expressa aos condenados submetidos ao regime domiciliar, conferindo maior segurança jurídica à matéria, superando divergências interpretativas e ampliando o âmbito de incidência do benefício”, escreveu. Moraes concluiu: “Desse modo, a nova Lei de Dosimetria, ao expandir o universo subjetivo potencialmente atingido pelo benefício da remição, passou a abarcar e a encorajar um número expressivamente maior de condenados a trabalharem e a estudarem”.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "STF tem 4 votos a favor da Lei da Dosimetria, que reduz a pena de Bolsonaro",
+          "url": "https://www.cartacapital.com.br/politica/moraes-vota-por-validar-a-lei-da-dosimetria-que-reduz-a-pena-de-bolsonaro",
+          "dominio": "cartacapital.com.br",
+          "data": "Fri, 04 Dec 2026 14:03:33 GMT",
+          "trecho": "Em seu voto, Moraes concluiu que a alteração realizada no Senado foi, de fato, um ajuste de redação, não uma mudança de mérito. Entendeu também que a lei não promoveu o abolitio criminis (não descriminalizou qualquer conduta) nem determinou que um crime absorvesse o outro, apenas redefiniu critérios abstratos de dosimetria e execução penal. [...] Os ministros do Supremo Tribunal Federal Alexandre de Moraes, Dias Toffoli, Gilmar Mendes e Cristiano Zanin votaram, nesta sexta-feira 4,por validar a Lei da Dosimetria, aprovada pelo Congresso Nacional para reduzir as penas de golpistas envolvidos nos ataques de 8 de Janeiro de 2023 — principalmente a do ex-presidente Jair Bolsonaro (PL), condenado pela Corte a 27 anos e três meses de prisão. [...] O Congresso Nacional e a Procuradoria-Geral da República defendem, por sua vez, negar as ações, sustentando que o rito regimental foi respeitado, qu",
+          "completo": "Justiça STF tem 4 votos a favor da Lei da Dosimetria, que reduz a pena de Bolsonaro O julgamento ocorre no plenário virtual do STF e deve terminar em 15 de dezembro 04.12.2026 11h03 Atualizado há 4 horas Leonardo MiazzoSTF tem 4 votos a favor da Lei da Dosimetria, que reduz a pena de Bolsonaro STF tem 4 votos a favor da Lei da Dosimetria, que reduz a pena de Bolsonaro ApoieSiga-nos no Seguir no Google News Os ministros do Supremo Tribunal Federal Alexandre de Moraes, Dias Toffoli, Gilmar Mendes e Cristiano Zanin votaram, nesta sexta-feira 4,por validar a Lei da Dosimetria, aprovada pelo Congresso Nacional para reduzir as penas de golpistas envolvidos nos ataques de 8 de Janeiro de 2023 — principalmente a do ex-presidente Jair Bolsonaro (PL), condenado pela Corte a 27 anos e três meses de prisão. O julgamento ocorre no plenário virtual do STF e deve terminar em 15 de dezembro. A data de encerramento pode, no entanto, mudar se algum ministro pedir vista — mais tempo para estudar os autos — ou destaque — o que zeraria o placar e forçaria o agendamento de uma sessão presencial. Moraes, relator do caso, defendeu a rejeição de quatro ações diretas de inconstitucionalidade, apresentadas pela Associação Brasileira de Imprensa, pela Federação PSOL-Rede, pelo PDT e pela Federação Brasil da Esperança (PT, PCdoB e PV). Toffoli, Mendes e Zanin acompanharam integralmente o colega. As ADIs contestam mudanças no Código Penal e na Lei de Execução Penal aplicáveis a condenados por crimes contra o Estado Democrático de Direito, entre elas a aplicação apenas da pena mais grave (em vez da soma) quando tentativa de abolição violenta do Estado Democrático de Direito e golpe de Estado ocorrem no mesmo contexto, a redução de um terço a dois terços da pena para participantes em contexto de multidão que não sejam líderes nem financiadores, a progressão de regime após cumprimento de um sexto da pena (em delitos sem violência ou grave ameaça) e a remição por trabalho ou estudo no regime domiciliar. Na ofensiva contra a norma, os autores apontam vício formal na tramitação — sob o argumento de que o Senado promoveu uma alteração de mérito disfarçada de “emenda de redação” sem devolver o texto à Câmara dos Deputados — e desvio material, apontando que a lei funciona como anistia indireta aos condenados pelo 8 de Janeiro de 2023. O Congresso Nacional e a Procuradoria-Geral da República defendem, por sua vez, negar as ações, sustentando que o rito regimental foi respeitado, que cabe ao Legislativo calibrar penas e regras de execução penal, e que a lei tem caráter geral e abstrato para futuros processos. Em seu voto, Moraes concluiu que a alteração realizada no Senado foi, de fato, um ajuste de redação, não uma mudança de mérito. Entendeu também que a lei não promoveu o abolitio criminis (não descriminalizou qualquer conduta) nem determinou que um crime absorvesse o outro, apenas redefiniu critérios abstratos de dosimetria e execução penal. “A opção legislativa do Congresso Nacional é constitucional, pois foi legítima e razoável, dentro das possibilidades infraconstitucionais existentes para aplicação das regras no ‘concurso de crimes’, sem apresentar desvio de finalidade ou atentar com a razoabilidade e o princípio da individualização da pena”, diz um trecho do voto do relator. Na última quarta-feira 2, Moraes já havia rechaçado um pedido de PSOL e Rede para levar o julgamento ao plenário presencial. Segundo o relator, não há prejuízo à discussão do tema no ambiente virtual. Apoie o jornalismo que chama as coisas pelo nome Muita gente esqueceu o que escreveu, disse ou defendeu. Nós não. O compromisso de CartaCapital com os princípios do bom jornalismo permanece o mesmo. O combate à desigualdade nos importa. A denúncia das injustiças importa. Importa uma democracia digna do nome. Importa o apego à verdade factual e a honestidade. Estamos aqui, há mais de 30 anos, porque nos importamos. Como nossos fiéis leitores, CartaCapital segue atenta. Se o bom jornalismo também importa para você, nos ajude a seguir lutando. Assine a edição semanal de CartaCapital ou contribua com o quanto puder. Leia também Entrevistas Lei que reduz pena de Bolsonaro é inconstitucional por abuso de poder, avalia Pedro Serrano Por Leonardo Miazzo Justiça Instituto Vladimir Herzog pede julgamento presencial da Lei da Dosimetria no STF Por Wendal Carmo",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Moraes, Toffoli e Gilmar votam a favor de lei da dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento - BBC News Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o",
+          "dominio": "bbc.com",
+          "data": "Fri, 04 Dec 2026 14:54:19 GMT",
+          "trecho": "O Supremo Tribunal Federal (STF) começou a julgar nesta sexta-feira (4/12) se mantém a validade da lei da dosimetria, que pode reduzir a pena do ex-presidente Jair Bolsonaro e beneficiar outros 454 condenados pelos atos de 8 de janeiro de 2023, em que as sedes dos Três Poderes foram invadidas e depredadas. [...] Se a lei for considerada constitucional pelo STF, a pena de Bolsonaro pode cair de 27 anos e 3 meses de prisão para cerca de 22 anos. Além disso, ele poderá progredir do regime fechado em menos de quatro anos. Sem a lei, ele só mudaria de regime após sete anos de cumprimento de pena. Moraes, alvo do bolsonarismo por ter sido o relator do julgamento que condenou Bolsonaro por tentativa de golpe, votou pela constitucionalidade de toda a lei da dosimetria, aprovada pelo Congresso Nacional. [...] Três ministros já votaram a favor da nova lei — Alexandre de Moraes, relator de quatro a",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "STF julga lei que pode reduzir pena de Bolsonaro",
+          "url": "https://www.dw.com/pt-br/stf-julga-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro/a-80127433",
+          "dominio": "dw.com",
+          "data": "Thu, 03 Dec 2026 20:16:26 GMT",
+          "trecho": "O Supremo poderádeclarar a lei integralmente inconstitucional, invalidar apenas alguns dispositivos ou manter a norma em sua totalidade. Constitucionalistas ouvidos pela DW avaliam que a norma pode ser questionada do ponto de vista político, mas não necessariamente constitucional. Para eles, a definição de penas e de regras para o cumprimento das condenações pertence, em regra, à esfera de atuação do Congresso. [...] STF julga Lei da Dosimetria, que pode reduzir pena de Bolsonaro 3 de dezembro de 2026Atos golpistas em Brasília Sob pressão política e após mais de seis meses de suspensão, o Supremo Tribunal Federal (STF) começa a julgar nesta sexta-feira (04/12) a constitucionalidade da Lei da Dosimetria. A análise ocorre no plenário virtual, e os ministros podem votar até 15 de dezembro. [...] O que é a Lei da Dosimetria A norma altera regras de dosimetria, cálculo usado para fixar a pena",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Como desenvolvimento da IA ameaça segurança da internet — e até que ponto devemos realmente nos preocupar?",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/05/como-desenvolvimento-da-ia-ameaca-seguranca-da-internet-e-ate-que-ponto-devemos-realmente-nos-preocupar.ghtml",
+      "assunto": "Desenvolvimento da inteligência artificial ameaça segurança da internet",
+      "editoria": "tecnologia",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Agência de Segurança Nacional dos Estados Unidos (NSA) e grandes empresas de tecnologia emitiram alertas e declarações conjuntas pedindo a rápida transição para a criptografia pós-quântica devido aos avanços da inteligência artificial.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "BBC",
+              "sapo.pt",
+              "timesbrasil.com.br",
+              "dn.pt"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Oito grandes empresas de tecnologia — Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle — assinaram uma declaração conjunta recomendando a adoção urgente de novos padrões de segurança.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "sapo.pt",
+              "timesbrasil.com.br",
+              "dn.pt"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "As autoridades dos EUA e especialistas esclareceram que os avanços recentes da inteligência artificial ainda não representam uma ameaça imediata e generalizada aos atuais sistemas de encriptação.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "BBC",
+              "sapo.pt",
+              "timesbrasil.com.br"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "A Agência de Segurança Nacional dos EUA (NSA) e oito gigantes tecnológicas emitiram alertas urgentes e pediram a migração acelerada para a criptografia pós-quântica, afirmando que os avanços no desenvolvimento da inteligência artificial representam potenciais ameaças futuras aos sistemas criptográficos atuais.",
+        "ressalvas": "Os detalhes específicos das descobertas que afetam a criptografia não foram totalmente revelados e os especialistas reforçam que não há uma quebra imediata ou generalizada dos sistemas atuais.",
+        "lados": "",
+        "data_do_fato": "03/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, amplamente confirmada por múltiplas fontes confiáveis com fatos detalhados e sem extrapolações.",
+        "ajustes": [
+          "rebaixei \"Oito grandes empresas de tecnologia — Amazon, Anth…\" (só 0 veículo reconhecido entre sapo.pt, timesbrasil.com.br, dn.pt)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Como desenvolvimento da IA ameaça segurança da internet — e até que ponto devemos realmente nos preocupar? | G1",
+          "url": "https://g1.globo.com/tecnologia/noticia/2026/12/05/como-desenvolvimento-da-ia-ameaca-seguranca-da-internet-e-ate-que-ponto-devemos-realmente-nos-preocupar.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Sat, 05 Dec 2026 06:00:00 GMT",
+          "trecho": "O Escritório Federal de Segurança da Informação da Alemanha afirmou que, atualmente, não acredita que haja uma \"ameaça imediata ou generalizada\". Mas destacou que o rápido progresso da IA representa um \"desafio significativo\". Já o Centro Nacional de Cibersegurança da Holanda alertou que os dados roubados hoje poderão ser decifrados no futuro, em ataques \"colete hoje, decifre mais tarde\". [...] A agência afirmou que empresas de IA informaram ao governo americano sobre \"descobertas recentes que atingem a segurança de alguns dos sistemas de criptografia utilizados atualmente\". Os detalhes destas descobertas ainda não são conhecidos. Mas oito das maiores empresas de tecnologia emitiram uma declaração conjunta em apoio à orientação da NSA. Elas afirmam que estão \"trabalhando em conjunto\" para ajudar empresas e governos a criar as proteções necessárias. [...] \"É muito parecido com uma moeda g",
+          "completo": "Sigla em inglês para inteligência artificial. — Foto: Aly Song/Reuters Adicione o g1 como Fonte Preferida no Google Adicionar Surgiram recentemente novos alertas de governos e grandes empresas de tecnologia sobre a segurança de computadores. Desta vez, o assunto é o complexo tema da criptografia. Há muito tempo, os especialistas neste campo vêm alertando que chegará um dia em que os computadores quânticos (aparelhos avançados e muito poderosos) romperão com as formas tradicionais de manter a segurança de informações importantes. O último alerta é um lembrete de que este dia está chegando. E existem receios de que a velocidade de desenvolvimento da IA possa fazer com que ele chegue mais cedo que o esperado. O que vem se pedindo é que as organizações levem este alerta a sério e ajam agora para manter seus sistemas em segurança, antes que seja tarde demais. Aqui estão os principais pontos que precisamos saber sobre a criptografia e a computação quântica. Agora no g1 Agora no g1 O que é a criptografia e a computação quântica? A criptografia é uma forma de manter a segurança contra hackers de informações como contas bancárias, pagamentos online e mensagens privadas. Ela usa cálculos complicados para travar as informações e apenas o destinatário tem a chave para desbloqueá-las. Os algoritmos empregados são suficientemente complexos para impedir os computadores comuns de decifrá-los. Mas está sendo desenvolvida uma nova geração de equipamentos: os computadores quânticos. Em vez de trabalhar com os números 1 e 0, como os computadores binários comuns, eles existem em um terceiro estado. \"É muito parecido com uma moeda girando\", compara o especialista em segurança em nuvem Paul Hampton, da empresa de cibersegurança Thales. \"Não é nem cara, nem coroa. Ela fica em um estado indeterminado.\" Em termos práticos, \"ele oferece um atalho considerável para solucionar alguns dos problemas matemáticos mais complicados do mundo\", o que decifraria facilmente os cálculos empregados pela criptografia tradicional. No estágio atual, ainda não chegamos ao ponto de existir um computador com este poder. Mas espera-se que os pesquisadores consigam produzi-lo no futuro. O governo dos Estados Unidos publicou um alerta para que as empresas atualizem suas medidas de cibersegurança, em resposta aos avanços cada vez mais rápidos da tecnologia. — Foto: Getty Images via BBC Até que ponto devemos ficar preocupados? Nós já sabemos há algum tempo sobre o \"Dia Q\", o ponto em que os computadores quânticos serão capazes de decifrar a criptografia. Mas ele ainda não chegou. As empresas e governos já começaram a criar criptografia pós-quântica, empregando cálculos tão complicados que nem os computadores quânticos deverão conseguir decifrá-los, segundo se acredita. Estas organizações incluem os bancos e as empresas de alta tecnologia. Os recentes alertas da Agência de Segurança Nacional dos EUA (NSA, na sigla em inglês) e do Centro Nacional de Cibersegurança do Reino Unido (NCSC) são um lembrete de que todas as empresas deveram implementar este nível de proteção até o início de 2031. \"O que eles dizem é que, se você tiver estes planos, tire da gaveta e comece a executá-los, talvez com um pouco mais de rapidez do que o esperado\", explica o ex-chefe de tecnologia do futuro do Banco da Inglaterra, William Lovell. \"Mas não é que eles estejam dizendo que não há solução. Apenas precisaremos andar mais rápido do que talvez achássemos.\" Para deixar claro, o anúncio \"não diz que a criptografia atual, de repente, foi decifrada\", afirma Madelein van Der Hout, analista da empresa Forrester Research. Um receio é que dados criptografados já roubados corram risco no futuro, o que é conhecido no setor como \"colete agora, decifre mais tarde\". Ou seja, os hackers podem não ter, no momento, as ferramentas necessárias para destravar os dados protegidos. Mas, no futuro, eles poderão usar computação quântica e IA para decifrá-los. Mas este é outro ponto que já conhecemos há algum tempo. Por isso, as empresas estão mudando para a criptografia pós-quântica. Dito isso, \"se fôssemos observar uma quebra da criptografia que utilizamos hoje, ainda não seria imediata, não seria barato e não seria algo que pudesse ser conduzido em massa\", explica Hampton. O que dizem os governos e as empresas de tecnologia? A NSA chamou a atenção para esta questão ao publicar uma declaração pedindo às empresas que protejam seus dados o mais breve possível. A agência afirmou que empresas de IA informaram ao governo americano sobre \"descobertas recentes que atingem a segurança de alguns dos sistemas de criptografia utilizados atualmente\". Os detalhes destas descobertas ainda não são conhecidos. Mas oito das maiores empresas de tecnologia emitiram uma declaração conjunta em apoio à orientação da NSA. Elas afirmam que estão \"trabalhando em conjunto\" para ajudar empresas e governos a criar as proteções necessárias. A Cloudflare, que protege grande parte da internet, afirma que será \"totalmente pós-quântica",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Como desenvolvimento da IA ameaça segurança da internet — e até que ponto devemos realmente nos preocupar? - BBC News Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/cm7021n84pyko",
+          "dominio": "bbc.com",
+          "data": "Fri, 04 Dec 2026 17:16:33 GMT",
+          "trecho": "O Escritório Federal de Segurança da Informação da Alemanha afirmou que, atualmente, não acredita que haja uma \"ameaça imediata ou generalizada\". Mas destacou que o rápido progresso da IA representa um \"desafio significativo\". Já o Centro Nacional de Cibersegurança da Holanda alertou que os dados roubados hoje poderão ser decifrados no futuro, em ataques \"colete hoje, decifre mais tarde\". [...] A agência afirmou que empresas de IA informaram ao governo americano sobre \"descobertas recentes que atingem a segurança de alguns dos sistemas de criptografia utilizados atualmente\". Os detalhes destas descobertas ainda não são conhecidos. Mas oito das maiores empresas de tecnologia emitiram uma declaração conjunta em apoio à orientação da NSA. Elas afirmam que estão \"trabalhando em conjunto\" para ajudar empresas e governos a criar as proteções necessárias. [...] \"É muito parecido com uma moeda g",
+          "completo": "Como desenvolvimento da IA ameaça segurança da internet — e até que ponto devemos realmente nos preocupar? Homem estuda computação quântica em diversas telas de computador Crédito, Getty Images Article Information - - Author, Imran Rahman-Jones - Role, Repórter de tecnologia, BBC News - Published - Tempo de leitura: 7 min Surgiram recentemente novos alertas de governos e grandes empresas de tecnologia sobre a segurança de computadores. Desta vez, o assunto é o complexo tema da criptografia. Há muito tempo, os especialistas neste campo vêm alertando que chegará um dia em que os computadores quânticos (aparelhos avançados e muito poderosos) romperão com as formas tradicionais de manter a segurança de informações importantes. O último alerta é um lembrete de que este dia está chegando. E existem receios de que a velocidade de desenvolvimento da IA possa fazer com que ele chegue mais cedo que o esperado. - Novo app da BBC News Brasil: receba nossos alertas, vídeos e análises. Baixe aqui na Google Play Store (Android) e aqui na App Store (iOS). O que vem se pedindo é que as organizações levem este alerta a sério e ajam agora para manter seus sistemas em segurança, antes que seja tarde demais. Aqui estão os principais pontos que precisamos saber sobre a criptografia e a computação quântica. O que é a criptografia e a computação quântica? A criptografia é uma forma de manter a segurança contra hackers de informações como contas bancárias, pagamentos online e mensagens privadas. Ela usa cálculos complicados para travar as informações e apenas o destinatário tem a chave para desbloqueá-las. Os algoritmos empregados são suficientemente complexos para impedir os computadores comuns de decifrá-los. Mas está sendo desenvolvida uma nova geração de equipamentos: os computadores quânticos. Em vez de trabalhar com os números 1 e 0, como os computadores binários comuns, eles existem em um terceiro estado. \"É muito parecido com uma moeda girando\", compara o especialista em segurança em nuvem Paul Hampton, da empresa de cibersegurança Thales. \"Não é nem cara, nem coroa. Ela fica em um estado indeterminado.\" Em termos práticos, \"ele oferece um atalho considerável para solucionar alguns dos problemas matemáticos mais complicados do mundo\", o que decifraria facilmente os cálculos empregados pela criptografia tradicional. No estágio atual, ainda não chegamos ao ponto de existir um computador com este poder. Mas espera-se que os pesquisadores consigam produzi-lo no futuro. Até que ponto devemos ficar preocupados? Pule Promoção app e continue lendo Fim da Promoção app Nós já sabemos há algum tempo sobre o \"Dia Q\", o ponto em que os computadores quânticos serão capazes de decifrar a criptografia. Mas ele ainda não chegou. As empresas e governos já começaram a criar criptografia pós-quântica, empregando cálculos tão complicados que nem os computadores quânticos deverão conseguir decifrá-los, segundo se acredita. Estas organizações incluem os bancos e as empresas de alta tecnologia. Os recentes alertas da Agência de Segurança Nacional dos EUA (NSA, na sigla em inglês) e do Centro Nacional de Cibersegurança do Reino Unido (NCSC) são um lembrete de que todas as empresas deveram implementar este nível de proteção até o início de 2031. \"O que eles dizem é que, se você tiver estes planos, tire da gaveta e comece a executá-los, talvez com um pouco mais de rapidez do que o esperado\", explica o ex-chefe de tecnologia do futuro do Banco da Inglaterra, William Lovell. \"Mas não é que eles estejam dizendo que não há solução. Apenas precisaremos andar mais rápido do que talvez achássemos.\" Para deixar claro, o anúncio \"não diz que a criptografia atual, de repente, foi decifrada\", afirma Madelein van Der Hout, analista da empresa Forrester Research. Um receio é que dados criptografados já roubados corram risco no futuro, o que é conhecido no setor como \"colete agora, decifre mais tarde\". Ou seja, os hackers podem não ter, no momento, as ferramentas necessárias para destravar os dados protegidos. Mas, no futuro, eles poderão usar computação quântica e IA para decifrá-los. Mas este é outro ponto que já conhecemos há algum tempo. Por isso, as empresas estão mudando para a criptografia pós-quântica. Dito isso, \"se fôssemos observar uma quebra da criptografia que utilizamos hoje, ainda não seria imediata, não seria barato e não seria algo que pudesse ser conduzido em massa\", explica Hampton. O que dizem os governos e as empresas de tecnologia? A NSA chamou a atenção para esta questão ao publicar uma declaração pedindo às empresas que protejam seus dados o mais breve possível. A agência afirmou que empresas de IA informaram ao governo americano sobre \"descobertas recentes que atingem a segurança de alguns dos sistemas de criptografia utilizados atualmente\". Os detalhes destas descobertas ainda não são conhecidos. Mas oito das maiores empresas de tecnologia emitiram uma declaração conjunta em apoio à orientação da NSA. Elas afirmam que estão \"trabalhando e",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "\"Já não é um exercício\": Oito gigantes tecnológicas lançam alerta urgente sobre ameaça à segurança da Internet",
+          "url": "https://executivedigest.sapo.pt/ja-nao-e-um-exercicio-oito-gigantes-tecnologicas-lancam-alerta-urgente-sobre-ameaca-a-seguranca-da-internet",
+          "dominio": "executivedigest.sapo.pt",
+          "data": "Thu, 03 Dec 2026 11:09:07 GMT",
+          "trecho": "Ciaran Martin, antigo diretor do Centro Nacional de Cibersegurança do Reino Unido (NCSC), considera que os avanços nas capacidades matemáticas da inteligência artificial poderão acelerar a fragilização de alguns dos sistemas criptográficos existentes. O atual responsável pelo organismo, Richard Horne, defende que as organizações que gerem dados de elevado valor ou infraestruturas críticas devem acelerar a transição, concluindo as ações consideradas prioritárias até 1 de janeiro de 2031. [...] Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle subscreveram uma declaração conjunta em que defendem a rápida transição para a criptografia pós-quântica, uma tecnologia concebida para resistir a potenciais tentativas de desencriptação por computadores quânticos avançados. Apesar da urgência do apelo, as autoridades norte-americanas esclareceram que os recentes progressos da ",
+          "completo": "Oito das maiores empresas tecnológicas norte-americanas, entre as quais a OpenAI, a Microsoft e a Google, apelaram às organizações para que adotem, o mais rapidamente possível, sistemas de encriptação mais avançados. De acordo com o jornal britânico The Guardian, o alerta surge depois de a Agência de Segurança Nacional dos Estados Unidos (NSA) ter revelado que recentes descobertas na área da inteligência artificial representam uma ameaça significativa para alguns dos sistemas criptográficos atualmente utilizados na proteção de informações sensíveis. Escolher › Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle subscreveram uma declaração conjunta em que defendem a rápida transição para a criptografia pós-quântica, uma tecnologia concebida para resistir a potenciais tentativas de desencriptação por computadores quânticos avançados. Apesar da urgência do apelo, as autoridades norte-americanas esclareceram que os recentes progressos da inteligência artificial ainda não representam uma ameaça imediata e generalizada aos atuais sistemas de encriptação. Dados encriptados já estão a ser recolhidos para futuros ataques Os sistemas criptográficos desempenham um papel fundamental na segurança da Internet, desde a autenticação de páginas de empresas até à proteção dos dados transmitidos online. Há muito que os especialistas alertam para a possibilidade de os futuros computadores quânticos conseguirem quebrar os mecanismos de encriptação atualmente utilizados, comprometendo a segurança de informações pessoais, empresariais e governamentais. Uma das principais preocupações das autoridades é a possibilidade de informações encriptadas estarem já a ser recolhidas por agentes mal-intencionados, que aguardam pelo desenvolvimento de tecnologias capazes de as desencriptar. Jon Crowcroft, professor de sistemas de comunicação na Universidade de Cambridge, explica que o acesso futuro a dados recolhidos atualmente poderá ter consequências particularmente graves em determinados contextos. Matthew Prince, CEO da empresa de cibersegurança Cloudflare, confirmou ter recebido informações sobre descobertas relevantes, cujos detalhes ainda não podem ser divulgados. O responsável garantiu que existe tempo para agir antes da eventual divulgação das novas técnicas, mas deixou um aviso sobre a urgência da transição: “Já não é um exercício.” Inteligência artificial pode encurtar a vida útil dos atuais sistemas de segurança Como recorda o The Guardian, os alertas surgem após vários dias de especulação sobre possíveis falhas em algoritmos criptográficos identificadas através de investigações com recurso à inteligência artificial. Na segunda-feira, a Anthropic anunciou uma descoberta com potenciais implicações a longo prazo para uma forma de criptografia pós-quântica. Embora a própria empresa e especialistas independentes tenham considerado reduzido o seu impacto prático, as declarações posteriores da NSA levantaram a possibilidade de existirem outras descobertas ainda não divulgadas. Ciaran Martin, antigo diretor do Centro Nacional de Cibersegurança do Reino Unido (NCSC), considera que os avanços nas capacidades matemáticas da inteligência artificial poderão acelerar a fragilização de alguns dos sistemas criptográficos existentes. O atual responsável pelo organismo, Richard Horne, defende que as organizações que gerem dados de elevado valor ou infraestruturas críticas devem acelerar a transição, concluindo as ações consideradas prioritárias até 1 de janeiro de 2031. Apesar dos avisos, os especialistas afastam, para já, um cenário de emergência generalizada. Rafe Pilling, responsável da empresa de cibersegurança Sophos, garante que não existe uma ameaça imediata aos mecanismos de encriptação utilizados em larga escala na Internet. Também Madelein van der Hout, analista da Forrester, considera que os recentes anúncios devem servir de incentivo à modernização dos sistemas de segurança, e não ser interpretados como prova de uma emergência criptográfica ainda por confirmar.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "IA e computação quântica acendem alerta sobre segurança digital - Times Brasil | CNBC",
+          "url": "https://timesbrasil.com.br/empresas-e-negocios/ia-e-computacao-quantica-acendem-alerta-sobre-seguranca-digital",
+          "dominio": "timesbrasil.com.br",
+          "data": "Fri, 04 Dec 2026 11:56:39 GMT",
+          "trecho": "Isso pode ter “implicações reais” para os sistemas de segurança digital, alertaram as agências. A NSA ressaltou que os avanços em inteligência artificial “não representam uma ameaça imediata e generalizada a essa criptografia”. Ainda assim, a agência está preocupada com a possibilidade de que o rápido desenvolvimento da IA passe a ameaçar, em breve, os padrões atuais de criptografia. A NSA não especificou quais padrões poderiam estar vulneráveis. [...] Em um comunicado conjunto incomum, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle recomendaram que as organizações adotem os padrões do NIST e “acelerem a migração o mais rápido possível”. Um dos motivos é que a inteligência artificial está acelerando a identificação de vulnerabilidades nos sistemas atuais de criptografia, segundo Ben Packman, diretor de estratégia da PQShield. [...] Criptografia, criptografia de ",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Gigantes da tecnologia alertam para ameaça da IA e pedem adoção urgente de criptografia pós-quântica",
+          "url": "https://www.dn.pt/internacional/no-subestimem-isto-gigantes-tecnolgicas-alertam-para-ameaa-da-ia-e-pedem-atualizao-urgente-de-sistemas-de-encriptao",
+          "dominio": "dn.pt",
+          "data": "Thu, 03 Dec 2026 11:08:18 GMT",
+          "trecho": "Segundo escreve o site Politico, o alerta surge depois de três agências de segurança norte-americanas, entre as quais a Agência de Segurança Nacional (NSA), terem advertido para os riscos que os avanços dos sistemas de inteligência artificial podem representar para a segurança dos sistemas criptográficos, uma vez que os modelos mais avançados conseguem resolver problemas matemáticos complexos que poderão ter implicações nos mecanismos utilizados para proteger informação sensível. [...] Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle divulgaram uma declaração conjunta na quarta-feira, na qual dizem que \"apoiam fortemente\" o apelo do governo dos EUA para a adoção da chamada criptografia pós-quântica, acrescentando que a tecnologia deve ser implementada “o mais rapidamente possível”, para manter a segurança de infraestruturas críticas, serviços bancários online, men",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Amazônia registra mais de vinte e um mil focos de queimadas.",
+    "gancho_tela": "21 mil focos de queimadas",
+    "cenas": [
+      {
+        "noticia": 4,
+        "fala": "A Amazônia registrou vinte e um mil seiscentos e trinta e oito focos de queimadas em novembro de dois mil e vinte e seis, o maior número para o mês desde dois mil e quatro segundo o INPE. O Ministério Público Federal acionou a Justiça Federal apontando grilagem e cobrando medidas emergenciais.",
+        "tela": "Amazônia tem pior novembro em 22 anos",
+        "editoria": "Brasil",
+        "destaque": "21.638 focos",
+        "imagens": [
+          "amazon rainforest fire smoke",
+          "wildfire aerial view brazil"
+        ],
+        "imagem_ia": "an aerial view of smoke over the amazon rainforest in Brazil during the dry season, cinematic lighting",
+        "imagem_prompt": "amazon rainforest fire smoke"
+      },
+      {
+        "noticia": 2,
+        "fala": "Mais de quinhentas mil unidades de canetas emagrecedoras foram apreendidas em dois mil e vinte e seis. O número representa uma alta de mil quinhentas e quarenta e um por cento em relação a dois mil e vinte e cinco, somando cento e cinquenta e sete milhões e duzentos mil reais em valor de mercado.",
+        "tela": "Apreensão de canetas sobe 1.541%",
+        "editoria": "saúde e ciência",
+        "destaque": "1.541%",
+        "imagens": [
+          "weight loss pens healthcare",
+          "medical device seizure police"
+        ],
+        "imagem_ia": "a modern medical laboratory in Brazil with seized medical pens on a table, soft lighting, professional setting",
+        "imagem_prompt": "weight loss pens healthcare"
+      },
+      {
+        "noticia": 1,
+        "fala": "No trabalho, o fim da escala seis por um traz mudanças. No telemarketing, a jornada cairá em etapas até atingir trinta horas semanais em dezembro de dois mil e vinte e oito.",
+        "tela": "Fim da escala 6x1 muda jornada",
+        "editoria": "economia",
+        "destaque": "30 horas semanais",
+        "imagens": [
+          "call center office workers",
+          "customer service desk brazil"
+        ],
+        "imagem_ia": "a modern office call center in Brazil with workers at desks with computers, warm interior lighting",
+        "imagem_prompt": "call center office workers"
+      },
+      {
+        "noticia": 3,
+        "fala": "No Supremo Tribunal Federal, quatro votos mantêm a validade da lei da dosimetria. O julgamento pode reduzir a pena de condenados pelos atos de oito de janeiro de dois mil e vinte e três.",
+        "tela": "STF vota lei da dosimetria",
+        "editoria": "política",
+        "destaque": "4 votos no STF",
+        "imagens": [
+          "brazilian supreme court building",
+          "justice scale legal documents"
+        ],
+        "imagem_ia": "the supreme court building facade in Brasilia under a clear blue sky, architectural photography",
+        "imagem_prompt": "brazilian supreme court building"
+      }
+    ],
+    "titulo": "Amazônia registra mais de 21 mil focos de queimadas | Giro 60",
+    "descricao": "A Amazônia registrou mais de 21 mil focos de queimadas em novembro de 2026. Confira as principais notícias do dia no Giro 60.",
+    "pergunta": "Você ficou assustado com esses dados da Amazônia? 👇",
+    "hashtags": [
+      "amazonia",
+      "queimadas",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 82,
+  "alertas": [
+    "duração estimada de 82 s, fora da faixa de 30 a 75 s",
+    "abertura longa (11 palavras; o ideal é até 9)"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-05T08:37:09.764Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-05T08:41:21.607Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-05T08:41:44.172Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- cena 2: "
+    },
+    {
+      "ts": "2026-12-05T08:41:50.996Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-05T08:41:54.507Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-05T08:41:54.507Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: pergunta: Você ficou assustado com esses dados da Amazônia?"
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): duração estimada de 82 s, fora da faixa de 30 a 75 s",
+      "ficou assim (forma, não conteúdo): abertura longa (11 palavras; o ideal é até 9)",
+      "ficou assim (forma, não conteúdo): revisor: pergunta: Você ficou assustado com esses dados da Amazônia?"
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (5 problemas)",
+      "ajustar (3 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-05T08:41:50.996Z"
+  },
+  "versao": 3,
+  "telegram_msg": 222,
+  "mensagens": [
+    220,
+    221,
+    222
+  ],
+  "aprovada_em": "2026-12-05T08:41:54.507Z",
+  "producao_pedida": "2026-12-05T08:41:54.507Z"
+}
