@@ -1,7 +1,7 @@
 {
   "id": "G261205-1",
   "criada_em": "2026-12-05T08:37:09.764Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -708,6 +708,18 @@
     {
       "ts": "2026-12-05T09:04:20.309Z",
       "acao": "revisor: refazer vídeo (no vídeo: Abertura usa imagem da notícia 4 em vez da notícia 1 aos 0 segundos.)"
+    },
+    {
+      "ts": "2026-12-05T09:14:45.879Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-05T09:14:45.883Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-05T09:14:45.885Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -736,7 +748,8 @@
   "mensagens": [
     220,
     221,
-    222
+    222,
+    227
   ],
   "aprovada_em": "2026-12-05T08:41:54.507Z",
   "producao_pedida": "2026-12-05T09:04:20.309Z",
@@ -750,5 +763,34 @@
       1,
       3
     ]
-  }
+  },
+  "video": {
+    "produzido_em": "2026-12-05T09:14:45.879Z",
+    "duracao": 59.2,
+    "tamanho_mb": 10.7,
+    "file_id": "BAACAgEAAxkDAAPjaxPWBcNwGN-Yv215gC8fHJ2iyYIAAvoHAAKrKKBE8DwljyoJ0-k9BA",
+    "telegram_msg": 227,
+    "prompts": [
+      "weight loss pens healthcare",
+      "medical device seizure police",
+      "weight loss pens healthcare",
+      "brazilian supreme court building",
+      "justice scale legal documents"
+    ],
+    "minutos_producao": 9.4,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-05T09:14:45.883Z"
+  },
+  "revisor_agendar": "2026-12-05T09:14:45.885Z"
 }
