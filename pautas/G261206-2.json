@@ -1,7 +1,7 @@
 {
   "id": "G261206-2",
   "criada_em": "2026-12-06T10:37:17.657Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -671,6 +671,18 @@
     {
       "ts": "2026-12-06T10:47:21.282Z",
       "acao": "revisor: refazer vídeo (no vídeo: 00:17 A imagem mostra um castelo medieval europeu em vez de uma instituição financeira ou tecnologia Pix. · no vídeo: 00:27 A imagem mostra )"
+    },
+    {
+      "ts": "2026-12-06T10:56:04.982Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-06T10:56:04.985Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-06T10:56:04.986Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -696,7 +708,8 @@
   "telegram_msg": 251,
   "mensagens": [
     250,
-    251
+    251,
+    255
   ],
   "aprovada_em": "2026-12-06T10:40:09.024Z",
   "producao_pedida": "2026-12-06T10:47:21.282Z",
@@ -717,5 +730,38 @@
       }
     ],
     "sem_imagem": []
-  }
+  },
+  "video": {
+    "produzido_em": "2026-12-06T10:56:04.982Z",
+    "duracao": 69.041667,
+    "tamanho_mb": 17,
+    "file_id": "BAACAgEAAxkDAAP_axU_RJxAM5QblBRekDUTTLOu1A8AAqAKAAKrKKhEfXP7L8Z-Hxo9BA",
+    "telegram_msg": 255,
+    "prompts": [
+      "brazilian central bank building",
+      "brazilian central bank building",
+      "brazilian central bank building",
+      "modern hospital exterior brasilia",
+      "modern hospital exterior brasilia",
+      "modern hospital exterior brasilia",
+      "medical laboratory microscope",
+      "scientific research equipment",
+      "medical laboratory microscope"
+    ],
+    "minutos_producao": 7.8,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-06T10:56:04.985Z"
+  },
+  "revisor_agendar": "2026-12-06T10:56:04.986Z"
 }
