@@ -1,0 +1,701 @@
+{
+  "id": "G261206-2",
+  "criada_em": "2026-12-06T10:37:17.657Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-12-06T21:30:00.000Z"
+  },
+  "vence_em": "2026-12-06T22:30:00.000Z",
+  "tema": "Pix ganha novas ferramentas de segurança e devolução · Jair Bolsonaro recebe alta após dias internado em Brasília · Novo teste para prevenção do câncer de colo de útero avança",
+  "noticias": [
+    {
+      "manchete": "Pix vai ter novas ferramentas de segurança e facilitar a devolução de dinheiro",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTTJKOWdRRXBpVjc2QzBReDVxdDQ5WEMtMnEybE1ZOTh4a2tWbGh0Z3hKbFhHampRZXQzZm8tR2xkU1VWTWFYUHJ5VHBycmlFVkt6eWY5Ml9IQVVqYUJiMFJ4MTROdzJIX2V5X2RYRWRfTmNXeFhkaFNoSGRCN1FVRGk2NTZJdGozTVNRVmJoYzZkNUJCMmIyM0pZWGLSAasBQVVfeXFMTnJ1ZzI2TGVnczZqLW1TYlRWR2tRajVycXBYaFZ4QTVUUW5hb3N1ckVIUDhuUW9YeVRlMDFGNWxRZFFwVHNVb3JkQmNOYjVuMTVXeEJzVF90TG1ZODNFRkt6LWUyb3B1dWVPLUFDc2dXbHpSV0RYS2FjcHpkbkpyTGZmLTdiZEVGdzRGZUt6V1FnUGNnU3lhaXZBX1duOHNSRllDdk05SElQR0pz?oc=5",
+      "assunto": "Pix ganha novas ferramentas de segurança e devolução",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Banco Central prepara novas ferramentas de segurança e recursos para facilitar a devolução de dinheiro enviado por engano via Pix.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "campograndenews.com.br",
+              "bonde.com.br",
+              "cartacapital.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "As novidades apresentadas na reunião do Fórum Pix têm previsão de lançamento para o ano de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "campograndenews.com.br",
+              "bonde.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Banco Central vai criar um indicador de probabilidade de fraude para avaliar o risco de cada transação.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "campograndenews.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Banco Central está desenvolvendo novas ferramentas para o Pix com foco em segurança, incluindo recursos para facilitar a devolução de dinheiro enviado por engano e a criação de um indicador de probabilidade de fraude para o ano de 2027.",
+        "ressalvas": "Ainda não há detalhes exatos ou data definida de como o recurso de devolução funcionará, segundo as matérias.",
+        "lados": "",
+        "data_do_fato": "06/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, amplamente confirmada por múltiplas fontes confiáveis sobre anúncios oficiais feitos pelo Banco Central.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Pix vai ter novas ferramentas de segurança e facilitar a devolução de dinheiro | G1",
+          "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/05/pix-novas-ferramentas-de-seguranca.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Sun, 06 Dec 2026 00:36:10 GMT",
+          "trecho": "\"A inteligência artificial também passa a ser agora um novo aliado do Pix. E o que ela vai fazer é entender o processo transacional do Pix e conseguir identificar quando essa transação é muito próxima ou tem um risco muito elevado. Então, esses dados da inteligência artificial se convergem para criar uma nova inteligência para ajudar a prevenir e não mais apenas a tentar recuperar o recurso financeiro fruto de um golpe ou de uma fraude\", explica Ivo Mósca, diretor-executivo de Inovação, [...] O Banco Central também anunciou outra novidade: a criação de um indicador de probabilidade de fraude. O banco vai dar uma espécie de nota para cada transação do Pix, avaliando o risco da operação. Isso deve ajudar as instituições financeiras a decidir se autorizam ou rejeitam os pagamentos. Pix vai ter novas ferramentas de segurança. — Foto: Reprodução / Jornal Nacional [...] O usuário que possuir u",
+          "completo": "Pix vai ganhar novas ferramentas de segurança e de devolução de dinheiro enviado por engano Pix vai ganhar novas ferramentas de segurança e de devolução de dinheiro enviado por engano Adicione o g1 como Fonte Preferida no Google Adicionar O Pix vai ganhar ferramentas novas de segurança e recursos para facilitar a devolução de dinheiro enviado por engano. A Rosa Silva, faxineira, errou ao fazer um Pix e contou com a honestidade para ter o dinheiro de volta. \"Por causa do número do telefone, que no final era 47, eu botei 37. E, graças a Deus, a pessoa me devolveu o Pix\" , conta Rosa. Já a Mirtes de Souza, aposentada, recebeu um valor inesperado. \"Deu bastante trabalho, precisou ir ao banco. Provar que a gente não era dono daquele Pix\" , diz Mirtes. Para evitar esse tipo de transtorno, o Banco Central está desenvolvendo uma ferramenta que deve ser lançada ano que vem. A ideia é facilitar a devolução de valores enviados para a chave errada. Também em 2027, o mecanismo usado para contestar transferências suspeitas de fraude deve passar por mudanças. \"Ela é importante porque, quando eu vou fazer o pagamento para uma loja ou para uma pessoa, até aquela que eu fiz na rede social, o meu banco vai me avisar: essa chave é suspeita. Você quer realmente que ela faça o crédito? Isso me dá a chance de pensar sobre o que eu estou fazendo. Mas é importante saber que nesse modelo não há só a participação da sua denúncia. Existe ainda o outro lado: confirmar a história\", Ricardo Leocadio, especialista em segurança de dados. O Banco Central também anunciou outra novidade: a criação de um indicador de probabilidade de fraude . O banco vai dar uma espécie de nota para cada transação do Pix, avaliando o risco da operação. Isso deve ajudar as instituições financeiras a decidir se autorizam ou rejeitam os pagamentos. Pix vai ter novas ferramentas de segurança. — Foto: Reprodução / Jornal Nacional \"A inteligência artificial também passa a ser agora um novo aliado do Pix. E o que ela vai fazer é entender o processo transacional do Pix e conseguir identificar quando essa transação é muito próxima ou tem um risco muito elevado. Então, esses dados da inteligência artificial se convergem para criar uma nova inteligência para ajudar a prevenir e não mais apenas a tentar recuperar o recurso financeiro fruto de um golpe ou de uma fraude\" , explica Ivo Mósca, diretor-executivo de Inovação, Produtos e Segurança da Federação Brasileira de Bancos (Febraban). O usuário que possuir uma chave considerada suspeita vai receber um alerta do banco e terá até sete dias para contestar. O Banco Central também prepara novas regras para o uso da conta-salário no agendamento de pagamentos e para bloquear mensagens indevidas enviadas no campo de descrição do Pix.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Pix terá ferramenta para recuperar transferências por engano",
+          "url": "https://www.campograndenews.com.br/brasil/cidades/pix-tera-ferramenta-para-facilitar-devolucao-de-dinheiro-enviado-por-engano",
+          "dominio": "campograndenews.com.br",
+          "data": "Sun, 06 Dec 2026 00:00:00 GMT",
+          "trecho": "O Banco Central prepara mudanças no Pix para 2027, entre elas uma ferramenta para facilitar a devolução de valores enviados por engano, ainda sem detalhes ou data. Também haverá um indicador de probabilidade de fraude em tempo real, compartilhado com os bancos, e um recurso opcional para ocultar mensagens ofensivas. A agenda prevê melhorias no Pix Automático, na gestão de chaves, no bloqueio preventivo e na fiscalização. As propostas foram apresentadas no Fórum Pix. [...] Pix terá ferramenta para facilitar devolução de dinheiro enviado por engano Banco Central também prevê novos mecanismos de combate a fraudes e melhorias no sistema de pagamentos em 2027 Pix ter&aacute; ferramenta para facilitar devolu&ccedil;&atilde;o de dinheiro enviado por engano [...] A proposta é simplificar o processo de devolução de valores transferidos equivocadamente pelo próprio pagador. O Banco Central, no ent",
+          "completo": "Pix terá ferramenta para facilitar devolução de dinheiro enviado por engano Banco Central também prevê novos mecanismos de combate a fraudes e melhorias no sistema de pagamentos em 2027 Pix ter&aacute; ferramenta para facilitar devolu&ccedil;&atilde;o de dinheiro enviado por engano Quem enviar dinheiro por engano via Pix poderá contar com uma nova ferramenta para facilitar a recuperação dos valores. A medida faz parte do pacote de mudanças que o BC (Banco Central) prepara para 2027, com foco na segurança e no aprimoramento do sistema de pagamentos instantâneos. RESUMO Nossa ferramenta de IA resume a notícia para você! O Banco Central prepara mudanças no Pix para 2027, entre elas uma ferramenta para facilitar a devolução de valores enviados por engano, ainda sem detalhes ou data. Também haverá um indicador de probabilidade de fraude em tempo real, compartilhado com os bancos, e um recurso opcional para ocultar mensagens ofensivas. A agenda prevê melhorias no Pix Automático, na gestão de chaves, no bloqueio preventivo e na fiscalização. As propostas foram apresentadas no Fórum Pix. A proposta é simplificar o processo de devolução de valores transferidos equivocadamente pelo próprio pagador. O Banco Central, no entanto, ainda não detalhou como o recurso funcionará nem estabeleceu uma data para disponibilizá-lo. Outra novidade será a criação de um indicador de probabilidade de fraude, que analisará cada transação em tempo real. As informações serão compartilhadas com as instituições financeiras, que poderão utilizá-las para autorizar ou rejeitar transferências suspeitas, prevenindo golpes antes que o dinheiro seja enviado. O Banco Central também pretende combater o uso do Pix para o envio de ameaças, ofensas e mensagens intimidatórias. Entre as medidas previstas estão campanhas educativas e o desenvolvimento de uma ferramenta que permitirá ocultar mensagens consideradas inadequadas nos aplicativos bancários. Caberá ao usuário decidir se deseja ativar o recurso. Também estão previstas melhorias no Pix Automático, modalidade que permite o pagamento de contas recorrentes, como mensalidades e assinaturas, sem a necessidade de autorizar individualmente cada operação. A agenda inclui ainda mudanças na gestão das chaves Pix, aperfeiçoamento dos mecanismos de bloqueio preventivo de recursos e ampliação dos instrumentos de fiscalização das instituições financeiras. As propostas foram apresentadas durante a 29ª Reunião Plenária do Fórum Pix e integram a agenda de desenvolvimento, regulamentação e implementação do sistema para 2027. Receba as principais notícias do Estado pelo Whats. Clique aqui para acessar o canal do Campo Grande News e siga nossas redes sociais . Veja Também Indígena de MS que sofreu tortura na ditadura cobra reparação aos 85 anos Ind&iacute;gena de MS que sofreu tortura na ditadura cobra repara&ccedil;&atilde;o aos 85 anos Paço Paralelo investiga cinco crimes, com penas de até 12 anos de prisão Pa&ccedil;o Paralelo investiga cinco crimes, com penas de at&eacute; 12 anos de pris&atilde;o MP cobra regras sobre encaminhamento de pacientes para transplante renal MP cobra regras sobre encaminhamento de pacientes para transplante renal Após mais de um ano de alta, idosa deixa a Santa Casa para acolhimento Ap&oacute;s mais de um ano de alta, idosa deixa a Santa Casa para acolhimento",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Pix terá nova ferramenta para devolução e travas contra golpes em ...",
+          "url": "https://www.bonde.com.br/bondenews/pix-tera-nova-ferramenta-para-devolucao-e-travas-contra-golpes-em",
+          "dominio": "bonde.com.br",
+          "data": "Sun, 06 Dec 2026 08:00:00 GMT",
+          "trecho": "O BC (Banco Central) prepara uma nova ferramenta para facilitar a devolução de valores enviados por engano via Pix, com implementação prevista para 2027.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Vídeo: Pix vai ganhar novas ferramentas de segurança e de devolução de dinheiro enviado por engano | Jornal Nacional | G1",
+          "url": "https://g1.globo.com/jornal-nacional/video/pix-vai-ganhar-novas-ferramentas-de-seguranca-e-de-devolucao-de-dinheiro-enviado-por-engano-15312207.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Sun, 06 Dec 2026 00:00:00 GMT",
+          "trecho": "&lt;iframe src=\"//www.googletagmanager.com/ns.html?id=GTM-5PWZB8V\"&gt;&lt;/iframe&gt; Pular para o conteúdo Jornal Nacional Pix vai ganhar novas ferramentas de segurança e de devolução de dinheiro enviado por engano Banco Central desenvolve os mecanismos. Ferramentas devem ser lançadas no ano que vem. Editorias menu g1 Editorias Agro Editorias Agro Primeira Página Agro de gente pra gente Globo Rural Carnaval 2026 Editorias Carnaval 2026 primeira página Rio de Janeiro São Paulo Pernambuco Minas [...] Resumo da Notícia Memória TEM Comunidade Esporte Mogi das Cruzes e Suzano São Paulo Mogi das Cruzes e Suzano Primeira Página Bom Dia Diário Diário TV 1ª Edição Diário TV 2ª Edição Diário Comunidade Concursos Esporte Piracicaba e região São Paulo Piracicaba e região Primeira Página Bom Dia Cidade Jornal da EPTV 1ª Edição Jornal da EPTV 2ª Edição Terra da Gente Esporte Pres. Prudente e Região R",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Pix terá novas funções para combater fraudes e melhorar experiência em ...",
+          "url": "https://www.cartacapital.com.br/toquetec/pix-tera-novas-funcoes-para-combater-fraudes-e-melhorar-experiencia-em-2027",
+          "dominio": "cartacapital.com.br",
+          "data": "Mon, 30 Nov 2026 10:00:00 GMT",
+          "trecho": "A proposta é criar uma ferramenta automatizada que permita ao pagador solicitar a devolução de forma mais direta, especialmente em situações comprovadas de",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Jair Bolsonaro recebe alta após 16 dias internado em Brasília",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/jair-bolsonaro-recebe-alta-apos-16-dias-internado-em-brasilia",
+      "assunto": "Jair Bolsonaro recebe alta após dias internado em Brasília",
+      "editoria": "política",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O ex-presidente Jair Bolsonaro recebeu alta neste sábado (5) do Hospital DF Star, em Brasília, após 16 dias de internação.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "g1",
+              "jornalopcao.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Bolsonaro estava internado por conta de uma obstrução intestinal e pneumonia.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "g1",
+              "jornalopcao.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O ex-presidente seguirá com acompanhamento domiciliar e tratamento clínico com sua equipe médica.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "g1",
+              "jornalopcao.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Bolsonaro cumpre prisão domiciliar humanitária autorizada pelo ministro do STF Alexandre de Moraes.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "g1",
+              "jornalopcao.com.br"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O ex-presidente Jair Bolsonaro recebeu alta médica neste sábado (5) do Hospital DF Star, em Brasília, após passar 16 dias internado para tratamento de obstrução intestinal e pneumonia.",
+        "ressalvas": "Nenhuma ressalva relevante.",
+        "lados": "",
+        "data_do_fato": "05/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente, amplamente confirmado pelas matérias e sem contradições entre as fontes.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Jair Bolsonaro recebe alta após 16 dias internado em Brasília | Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/jair-bolsonaro-recebe-alta-apos-16-dias-internado-em-brasilia",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Sun, 06 Dec 2026 02:54:00 GMT",
+          "trecho": "O ex-presidente Jair Bolsonaro recebeu alta neste sábado (5) do Hospital DF Star, em Brasília, onde estava internado por conta de uma obstrução intestinal e uma pneumonia. De acordo com nota divulgada pelo hospital, ele deverá seguir acompanhamento domiciliar com uma equipe médica assistente. [...] Bolsonaro foi internado no dia 20 de novembro, após sentir fortes dores abdominais em sua casa, onde cumpre prisão domiciliar. Três dias depois, uma nova bateria de exames identificou uma pneumonia broncoaspirativa bilateral, motivo pelo qual seguiu internado. Jair Bolsonaro cumpre prisão de 27 anos e três meses por tentativa de golpe de Estado. Em março de 2026, o ministro do Supremo Tribunal Federal Alexandre de Moraes, relator do caso, autorizou a prisão domiciliar do ex-presidente. [...] Ex.Presidente Jair Bolsonaro. Foto: Tânia Rego/Agência Brasil/Arquivo Brasília (DF), 24/12/2025 - Um ap",
+          "completo": "Geral Jair Bolsonaro recebe alta após 16 dias internado em Brasília Brasília (DF), 24/12/2025 - Um apoiador do ex-presidente Jair Bolsonaro faz oração na frente do Hospital DF Star, onde será realizado uma cirurgia de hérnia inguinal e tratar de um soluço persistente. Hoje (24), Bolsonaro fará exames pré-operatórios. O procedimento cirúrgico será realizado amanhã (25). A internação deve durar de cinco a sete dias, segundo os advogados do ex-presidente. Foto: Marcelo Camargo/Agência Brasil O ex-presidente Jair Bolsonaro recebeu alta neste sábado (5) do Hospital DF Star, em Brasília, onde estava internado por conta de uma obstrução intestinal e uma pneumonia. De acordo com nota divulgada pelo hospital, ele deverá seguir acompanhamento domiciliar com uma equipe médica assistente. Bolsonaro foi internado no dia 20 de novembro, após sentir fortes dores abdominais em sua casa, onde cumpre prisão domiciliar. Três dias depois, uma nova bateria de exames identificou uma pneumonia broncoaspirativa bilateral, motivo pelo qual seguiu internado. Jair Bolsonaro cumpre prisão de 27 anos e três meses por tentativa de golpe de Estado. Em março de 2026, o ministro do Supremo Tribunal Federal Alexandre de Moraes, relator do caso, autorizou a prisão domiciliar do ex-presidente. Bolsonaro é diagnosticado com pneumonia e continuará internado Brasília (DF) 14/09/2025 O ex-presidente Jair Bolsonaro, acompanhado de seu filho, Jair Renan, deixa hospital sob forte esquema de segurança, após passar por procedimentos. Foto: Fabio Rodrigues-Pozzebom/ Agência Brasil Bolsonaro segue internado na UTI sem previsão de alta Ex.Presidente Jair Bolsonaro. Foto: Tânia Rego/Agência Brasil/Arquivo Brasília (DF), 24/12/2025 - Um apoiador do ex-presidente Jair Bolsonaro faz oração na frente do Hospital DF Star, onde será realizado uma cirurgia de hérnia inguinal e tratar de um soluço persistente. Hoje (24), Bolsonaro fará exames pré-operatórios. O procedimento cirúrgico será realizado amanhã (25). A internação deve durar de cinco a sete dias, segundo os advogados do ex-presidente. Foto: Marcelo Camargo/Agência Brasil Brasil avança às quartas de final da Copa do Mundo de vela no RJ, em 05/12/2026 Brasília, DF 30/11/2026 O presidente Luiz Inácio Lula da Silva participa do Ato Brasil pela Igualdade Racial 2026. A cerimônia encerra o Mês da Consciência Negra, com anúncio de iniciativas para a garantia dos direitos quilombolas, ampliação do acesso a políticas públicas e promoção da igualdade racial. Foto: Fabio Rodrigues-Pozzebom/ Agência Brasil Política Lula retira lesão no braço e passa por cirurgia nas pálpebras em SP Amazônia-11/12/2024 Amazônia tem o maior número de queimadas e incêndios em 17 anos. Fumaça de queimadas em Santarém. Foto: Agência Santarém/Divulgação Meio Ambiente STF: governo do Amazonas contesta responsabilidade por crise de fumaça Rio de Janeiro (RJ), 05/12/2026 – Trem do Samba na Estação Central do Brasil traz shows com músicos da Velha Guarda das Escolas de Samba e parte rumo a Oswaldo Cruz. Foto: Fernando Frazão/Agência Brasil 03/12/;2026 - Brigadistas combate incêndios florestais em Alter do Chão, Santarém (PA). Foto: Brigada de Alter do Chão Ver mais",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Jair Bolsonaro recebe alta após 16 dias internado em Brasília | G1",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/05/jair-bolsonaro-recebe-alta-apos-dias-internado-em-brasilia.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Sat, 05 Dec 2026 22:59:51 GMT",
+          "trecho": "Já preso na Superintendência da Polícia Federal, em Brasília, Bolsonaro foi internado no hospital DF Star e operado em 25 de dezembro de 2025 para corrigir uma hérnia inguinal bilateral. A cirurgia foi autorizada por Alexandre de Moraes depois de um laudo da Polícia Federal. O procedimento foi a oitava cirurgia de Bolsonaro desde a facada de 2018. [...] Em 1º de maio de 2026, Bolsonaro foi novamente internado no DF Star, com autorização de Alexandre de Moraes e parecer favorável da PGR, para passar por uma cirurgia no ombro direito. O procedimento foi realizado para reparar o manguito rotador. Segundo relatórios médicos enviados ao STF, Bolsonaro havia apresentado melhora clínica geral depois do quadro de pneumonia bilateral. Quadro de saúde [...] Na madrugada de 6 de janeiro de 2026, o ex-presidente passou mal e caiu na sala onde cumpria pena. Segundo o cirurgião Claudio Birolini, Bolso",
+          "completo": "O ex-presidente Jair Bolsonaro (PL) recebeu alta neste sábado (5), após passar 16 dias internado por conta de um diagnóstico de obstrução intestinal e pneumonia. Adicione o g1 como Fonte Preferida no Google Adicionar \"A sequência agora é tratamento clínico, fisioterapia em casa. Ele já vai para casa em uma situação bem melhor do que na semana passada\", afirmou o médico do ex-presidente, Brasil Caiado. Bolsonaro foi internado em 20 de novembro no hospital DF Star, em Brasília. Exames identificaram uma obstrução parcial no intestino delgado associada a aderências na parede abdominal, decorrentes das sucessivas cirurgias feitas desde a facada sofrida em 2018. Uma nova bateria de exames também identificou uma pneumonia bilateral decorrente de broncoaspiração, situação em que conteúdo do aparelho digestivo chega às vias respiratórias. Segundo a equipe médica que acompanha o ex-presidente, o quadro pulmonar foi menos intenso do que o registrado em uma internação anterior de Bolsonaro, em março (relembre o histórico de saúde dele mais abaixo). Agora no g1 Agora no g1 🔎 Bolsonaro cumpre atualmente uma pena de 27 anos e 3 meses de prisão. Desde o dia 24 de março deste ano, ele está sob prisão domiciliar humanitária, autorizada pelo relator do caso no Supremo Tribunal Federal ( STF ), ministro Alexandre de Moraes Moraes. Mais cedo, a ex-primeira-dama Michelle Bolsonaro publicou que o ex-presidente está bem de saúde e recebeu uma visita durante a manhã, antes de receber alta médica. \"Meu amor está bem, graças a Deus! Banho tomado, cabelinho arrumado, cortei a franja dele, e hidratado. Enquanto ele recebe a sua visita, vou para casa, onde organizamos o chá revelação do meu novo sobrinho, para descobrir o sexo do bebê. Volto à tarde para levar meu galego pra casa. Obrigada pelas orações de todos vocês\", escreveu Michelle em uma rede social. O ex-presidente Jair Bolsonaro foi condenado a 27 anos e 3 meses de prisão — Foto: Pablo Porciuncula/AFP Desde que começou a cumprir a pena por tentativa de golpe de Estado, em novembro de 2025, Bolsonaro voltou ao hospital diversas vezes. O quadro de saúde também foi levado em consideração pelo ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), ao autorizar, em março de 2026, que o ex-presidente passasse a cumprir temporariamente prisão domiciliar por razões humanitárias. Sequelas da facada Bolsonaro foi esfaqueado em 6 de setembro de 2018, durante um ato de campanha em Juiz de Fora (MG), e passou pela primeira cirurgia ainda na cidade. Em 12 de setembro de 2018, já internado em São Paulo, precisou ser operado novamente para desobstruir o intestino. Em janeiro de 2019, foi submetido a uma nova cirurgia, desta vez para retirar a bolsa de colostomia colocada depois da facada. Em setembro de 2019, voltou a ser operado para corrigir uma hérnia que surgiu na cicatriz de uma das intervenções anteriores. O ex-presidente também passou por procedimentos sem relação direta com o atentado. Em janeiro de 2020, fez uma vasectomia. Em setembro de 2020, passou por uma cirurgia para a retirada de um cálculo na bexiga. Em julho de 2021, quando ainda ocupava a Presidência da República, Bolsonaro foi levado para São Paulo após apresentar um quadro de obstrução intestinal, além de dores abdominais e soluços persistentes. As aderências intestinais, cicatrizações decorrentes das cirurgias realizadas após a facada, são uma das possíveis causas das obstruções apresentadas pelo ex-presidente. Em abril de 2025, Bolsonaro voltou a passar mal durante um evento no Rio Grande do Norte e precisou ser hospitalizado. Na ocasião, o vereador Carlos Bolsonaro afirmou que o pai havia sido avaliado por problemas relacionados às aderências provocadas pelas cirurgias anteriores. Cirurgia de hérnia e crises de soluço Já preso na Superintendência da Polícia Federal, em Brasília, Bolsonaro foi internado no hospital DF Star e operado em 25 de dezembro de 2025 para corrigir uma hérnia inguinal bilateral. A cirurgia foi autorizada por Alexandre de Moraes depois de um laudo da Polícia Federal. O procedimento foi a oitava cirurgia de Bolsonaro desde a facada de 2018. A operação durou cerca de três horas e meia e terminou sem intercorrências. Durante a internação, os médicos também fizeram ajustes nas medicações utilizadas pelo ex-presidente para controlar crises de soluço e o refluxo gastroesofágico. Queda na prisão Poucos dias depois de receber alta, Bolsonaro voltou a precisar de atendimento médico. Na madrugada de 6 de janeiro de 2026, o ex-presidente passou mal e caiu na sala onde cumpria pena. Segundo o cirurgião Claudio Birolini, Bolsonaro sofreu um traumatismo cranioencefálico leve. Em 7 de janeiro de 2026, ele foi levado ao DF Star, onde realizou exames como tomografia, ressonância e eletroencefalograma. Os resultados descartaram a suspeita de uma crise convulsiva, e Bolsonaro retornou à Superintendência da Polícia Federal. Ainda em janeiro de 2026, Bolsonaro foi transferido para a Papudinha, em Brasília, o",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Bolsonaro recebe alta hospitalar após 16 dias de internação em Brasília - Jornal Opção",
+          "url": "https://www.jornalopcao.com.br/ultimas-noticias/bolsonaro-recebe-alta-hospitalar-apos-16-dias-de-internacao-em-brasilia-902812",
+          "dominio": "jornalopcao.com.br",
+          "data": "Sat, 05 Dec 2026 23:30:42 GMT",
+          "trecho": "Bolsonaro recebe alta hospitalar após 16 dias de internação em Brasília João Paulo Alexandre Joa Paulo 05 dezembro 2026 às 20h30 jair-bolsonaro-saude-stf COMPARTILHAR O ex-presidente Jair Bolsonaro (PL) recebeu alta hospitalar neste sábado, 5, após permanecer 16 dias internado no Hospital DF Star, em Brasília. A informação foi confirmada pela unidade de saúde, que informou que o ex-presidente continuará sob acompanhamento domiciliar da equipe médica responsável pelo seu tratamento. [...] Na sexta-feira, 4, o cardiologista Brasil Caiado informou que Bolsonaro apresentava um quadro clínico estável, com melhora tanto das condições digestivas quanto das respiratórias. Confira a nota do hospital: O hospital DF Star informa que o ex-presidente da República Jair Messias Bolsonaro recebeu alta hospitalar no dia de hoje. Deverá seguir acompanhamento domiciliar com a equipe médica assistente. [...",
+          "completo": "Bolsonaro recebe alta hospitalar após 16 dias de internação em Brasília João Paulo Alexandre Joa Paulo 05 dezembro 2026 às 20h30 jair-bolsonaro-saude-stf COMPARTILHAR O ex-presidente Jair Bolsonaro (PL) recebeu alta hospitalar neste sábado, 5, após permanecer 16 dias internado no Hospital DF Star, em Brasília. A informação foi confirmada pela unidade de saúde, que informou que o ex-presidente continuará sob acompanhamento domiciliar da equipe médica responsável pelo seu tratamento. Com a alta, Bolsonaro retorna à prisão domiciliar humanitária, concedida em março deste ano pelo ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), em razão de seu estado de saúde. Mais cedo, a ex-primeira-dama Michelle Bolsonaro havia antecipado, por meio das redes sociais, a possibilidade de o marido deixar o hospital neste sábado. Na publicação, ela afirmou que o ex-presidente apresentava melhora em seu quadro clínico. “Meu amor está bem, graças a Deus! Banho tomado, cabelinho arrumado, cortei a franja dele, e hidratado”, escreveu Michelle. “Volto à tarde para levar meu galego para casa. Obrigada pelas orações de todos vocês!”, completou. Internação Bolsonaro deu entrada no Hospital DF Star no último dia 20 de novembro, após apresentar fortes dores abdominais. Inicialmente, o ex-presidente foi diagnosticado com uma suboclusão intestinal. Dois dias depois, exames identificaram um quadro de pneumonia broncoaspirativa bilateral. Durante o período em que esteve na Unidade de Terapia Intensiva (UTI), a equipe médica chegou a considerar a realização de uma nova cirurgia, mas descartou a intervenção diante da evolução satisfatória do tratamento clínico. Na última quarta-feira, 2, os médicos optaram por prolongar a administração de antibióticos por mais quatro dias, após exames apontarem a persistência de sinais inflamatórios nos pulmões. Na sexta-feira, 4, o cardiologista Brasil Caiado informou que Bolsonaro apresentava um quadro clínico estável, com melhora tanto das condições digestivas quanto das respiratórias. Confira a nota do hospital: O hospital DF Star informa que o ex-presidente da República Jair Messias Bolsonaro recebeu alta hospitalar no dia de hoje. Deverá seguir acompanhamento domiciliar com a equipe médica assistente.",
+          "manchete": false
+        }
+      ],
+      "n": 5
+    },
+    {
+      "manchete": "Prevenção ao câncer de colo de útero: teste mais potente que substitui Papanicolau avança no Brasil",
+      "veiculo": "O GLOBO",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWDgxVi1nZmotVU9DVmlDZnVoNGdPZ2w5ZkRGazBWcjQxOGh6UVlOVWpwem83d3ZSeER3aUotNEFOa2I0U096dEhvdksxNWlZMUtIVU1KZkotSWhiLWh0OEZaSkZqdzFWZWF2Z1I4WV95VWZYOU13cUY5Ym1OZDZhQUkxeWJLV2loNmxRU0tCTjV1Y3N0X0EyUFo5RVNBSUtDMUZUTENtWE5hbG1FTFVvSkZ3SVFMMG9GT2l2X1VCbU1Ta29hdFZxZklzdjcyalF2bFBnLUl1bWRLdWtWdTgwYjgxd3hkMXJqcUHSAfgBQVVfeXFMTXpSS3A3ZXFMOXZJVFlCUnpoSlpMQk5Rc25mTlM3RGpoM1V4ZzZJRjhxdlNJdS1kTDJUZTdDMjNlMm8tUFllRm5qbFRZaERHMWNuWWtFekpLbFdRaXJtOHRvRzNRSUpvMy1DY2x0aTkwWnFNVEh2NFl2bHA2YTVZdWhFRW9BMUlmZ002clUyb3FCY0JYc2c5TTFib1NQQTdvdzZPNU9DQ0hKMHZqZTl5Z05QVzJGTUY3YXNZMGt1NEMxRWN3Q3FQR0Y3OHVNRDktVU1fRzBFOGhuaVBIYkVuajZQc3FnbTd2Rlk5YXdqZFNPVWRNMngxazQ?oc=5",
+      "assunto": "Novo teste para prevenção do câncer de colo de útero avança",
+      "editoria": "saúde e ciência",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O teste molecular de DNA-HPV para prevenção do câncer de colo de útero avança no Brasil.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "O Globo",
+              "draamirahazime.com.br",
+              "gazetasp.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O exame identifica tipos do papilomavírus humano associados ao câncer antes do surgimento de lesões.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3,
+              4
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "gazetasp.com.br",
+              "pr.gov.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O teste molecular de DNA-HPV, considerado mais potente e eficaz que o Papanicolau, avança na prevenção ao câncer de colo de útero no Brasil.",
+        "ressalvas": "Detalhes sobre a implementação nacional exata no SUS variam conforme as iniciativas locais e diretrizes.",
+        "lados": "",
+        "data_do_fato": "06/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas fontes recentes e fidedignas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Prevenção ao câncer de colo de útero: teste mais potente que substitui Papanicolau avança no Brasil",
+          "url": "https://oglobo.globo.com/saude/noticia/2026/12/06/prevencao-ao-cancer-de-colo-de-utero-teste-mais-potente-que-substitui-papanicolau-avanca-no-brasil.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Sun, 06 Dec 2026 07:00:00 GMT",
+          "trecho": "Com o teste molecular, vamos ter uma redução importante de novos casos e mortes pelo câncer do colo de útero, que são evitáveis. Lembro ainda da vacina",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Novo rastreamento do câncer do colo do útero: o que muda com o exame DNA-HPV",
+          "url": "https://draamirahazime.com.br/novo-rastreamento-do-cancer-do-colo-do-utero-o-que-muda-com-o-exame-dna-hpv",
+          "dominio": "draamirahazime.com.br",
+          "data": "Thu, 03 Dec 2026 10:00:00 GMT",
+          "trecho": "As novas diretrizes propõem um rastreamento organizado com o teste molecular de DNA-HPV, que se mostrou mais eficaz do que a citologia para prevenir o câncer.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "SUS começa a oferecer exame que detecta HPV antes de lesões e pode mudar a prevenção do câncer do colo do útero no Brasil",
+          "url": "https://www.gazetasp.com.br/brasil/sus-comeca-a-oferecer-exame-que-detecta-hpv-antes-de-lesoes-e-pode-mudar-a-prevencao-do-cancer-do-colo-do-utero-no-brasil",
+          "dominio": "gazetasp.com.br",
+          "data": "Thu, 03 Dec 2026 10:00:00 GMT",
+          "trecho": "Teste DNA-HPV identifica tipos do papilomavírus humano associados ao câncer e pode ampliar para cinco anos o intervalo entre exames.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Paranavaí oferece teste molecular de DNA-HPV pelo SUS para prevenir câncer do colo do útero",
+          "url": "https://paranavai.pr.gov.br/cidadao/noticia/paranavai-oferece-teste-molecular-de-dnahpv-pelo-sus-para-prevenir-cancer-do-colo-do-utero",
+          "dominio": "paranavai.pr.gov.br",
+          "data": "Fri, 04 Dec 2026 10:00:00 GMT",
+          "trecho": "Exame identifica a presença do vírus antes do surgimento de lesões e amplia as possibilidades de rastreamento da doença.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Autocoleta de DNA pode ampliar acesso de mulheres ao rastreio de câncer",
+          "url": "https://www.metropoles.com/saude/autocoleta-de-dna-pode-ampliar-acesso-de-mulheres-ao-rastreio-de-cancer",
+          "dominio": "metropoles.com",
+          "data": "Thu, 03 Dec 2026 10:00:00 GMT",
+          "trecho": "Autocoleta no teste DNA-HPV amplia o rastreamento do câncer do colo do útero e ajuda a detectar lesões ou a doença em estágios iniciais.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Navio-petroleiro pega fogo após atingir mina perto do Estreito de Ormuz, diz Irã",
+      "veiculo": "g1 Mundo",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/06/navio-petroleiro-pega-fogo-apos-atingir-mina-perto-do-estreito-de-ormuz-diz-ira.ghtml",
+      "assunto": "Navio-petroleiro pega fogo após atingir mina perto do Estreito de Ormuz",
+      "editoria": "mundo",
+      "nota": 8,
+      "violencia": true,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Um navio-petroleiro pegou fogo após atingir uma mina naval a leste do Estreito de Ormuz, segundo o Exército do Irã.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "terrabrasilnoticias.com",
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O incidente ocorreu neste domingo, segundo informou o Exército do Irã.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              5
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Um navio-petroleiro pegou fogo após atingir uma mina naval perto do Estreito de Ormuz, segundo informou o Exército do Irã neste domingo (6).",
+        "ressalvas": "O comunicado não identificou o navio nem forneceu detalhes sobre vítimas ou tripulação.",
+        "lados": "",
+        "data_do_fato": "06/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas matérias recentes e oficiais, sendo válido para publicação.",
+        "ajustes": [
+          "rebaixei \"O incidente ocorreu neste domingo, segundo informo…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Petroleiro explode após atingir mina marítima no Estreito de Ormuz | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/petroleiro-explode-apos-atingir-mina-maritima-no-estreito-de-ormuz",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Thu, 03 Dec 2026 09:15:31 GMT",
+          "trecho": "Um petroleiro explodiu e pegou fogo após atingir uma mina marítima enquanto tentava deixar o Estreito de Ormuz por uma rota ao sul que o Irã considera não autorizada, informou nesta quinta-feira a Marinha da Guarda Revolucionária, em comunicado divulgado pela agência de notícias semioficial Fars. Segundo a Guarda Revolucionária, a embarcação tentava deixar o estreito de forma clandestina, sob a proteção de aeronaves militares dos Estados Unidos. [...] O comunicado não identificou o navio nem forneceu outros detalhes. Exclusivo: CNN acompanha situação em Ormuz com impasse entre Irã e EUA O Estreito de Ormuz permanece como um dos principais pontos de tensão no impasse entre o Irã e os Estados Unidos. Uma reportagem gravada na cidade de Bandar Abbas, na costa do Golfo Pérsico, pelo correspondente da CNN Internacional Fred Pleitgen mostra de perto a movimentação no epicentro da guerra entre ",
+          "completo": "Petroleiro explode após atingir mina marítima no Estreito de Ormuz Embarcação tentava deixar a região por uma rota considerada não autorizada pelo Irã e contava com escolta militar dos EUA Navio-tanque em chamas após ser atingido por projétil no Estreito de Ormuz Um petroleiro explodiu e pegou fogo após atingir uma mina marítima enquanto tentava deixar o Estreito de Ormuz por uma rota ao sul que o Irã considera não autorizada, informou nesta quinta-feira a Marinha da Guarda Revolucionária, em comunicado divulgado pela agência de notícias semioficial Fars. Segundo a Guarda Revolucionária, a embarcação tentava deixar o estreito de forma clandestina, sob a proteção de aeronaves militares dos Estados Unidos. O comunicado não identificou o navio nem forneceu outros detalhes. Exclusivo: CNN acompanha situação em Ormuz com impasse entre Irã e EUA O Estreito de Ormuz permanece como um dos principais pontos de tensão no impasse entre o Irã e os Estados Unidos. Uma reportagem gravada na cidade de Bandar Abbas, na costa do Golfo Pérsico, pelo correspondente da CNN Internacional Fred Pleitgen mostra de perto a movimentação no epicentro da guerra entre os dois países. Nos últimos dias, a CNN mostrou declarações de ambos os lados do conflito, que evidenciam que a situação permanece extremamente delicada, mais de nove meses após o início da guerra. À CNN , autoridades militares iranianas ameaçam atacar data centers e criar \"a maior crise econômica do século\" caso os EUA voltem a bombardear o país persa. Trump, do outro lado, diz que os norte-americanos não buscam mais um acordo para pôr fim ao conflito. Com informações de Reuters",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Irã diz que dois petroleiros explodiram após atingirem minas em Ormuz | G1",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/01/ira-diz-que-petroleiros-explodiram-apos-atingirem-minas-navais-perto-do-estreito-de-ormuz.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Tue, 01 Dec 2026 07:33:09 GMT",
+          "trecho": "Em um comunicado divulgado pela mídia estatal iraniana, a Guarda Revolucionária afirmou que um terceiro navio-petroleiro pegou fogo após atingir uma mina naval em águas ao norte da península de Musandam, em Omã, enquanto seguia por uma rota que o Irã considera não autorizada. O comunicado não identificou o navio nem sua bandeira, e não forneceu informações sobre a tripulação ou eventuais vítimas. [...] Crianças jogam futebol na praia de Bandar Abbas, no Irã, diante de navios no Estreito de Ormuz, em 30 de novembro de 2026. — Foto: Razieh Poudat/ISNA via WANA Adicione o g1 como Fonte Preferida no Google Adicionar Três navios-petroleiros atingiram minas navais ao tentar deixar o Estreito de Ormuz nesta terça-feira (1º), provocando explosões e incêndios, segundo a Marinha da Guarda Revolucionária do Irã. [...] O anúncio seguiu-se a declarações anteriores da Guarda Revolucionária de que outr",
+          "completo": "Crianças jogam futebol na praia de Bandar Abbas, no Irã, diante de navios no Estreito de Ormuz, em 30 de novembro de 2026. — Foto: Razieh Poudat/ISNA via WANA Adicione o g1 como Fonte Preferida no Google Adicionar Três navios-petroleiros atingiram minas navais ao tentar deixar o Estreito de Ormuz nesta terça-feira (1º), provocando explosões e incêndios, segundo a Marinha da Guarda Revolucionária do Irã. Em um comunicado divulgado pela mídia estatal iraniana, a Guarda Revolucionária afirmou que um terceiro navio-petroleiro pegou fogo após atingir uma mina naval em águas ao norte da península de Musandam, em Omã, enquanto seguia por uma rota que o Irã considera não autorizada. O comunicado não identificou o navio nem sua bandeira, e não forneceu informações sobre a tripulação ou eventuais vítimas. O anúncio seguiu-se a declarações anteriores da Guarda Revolucionária de que outros dois navios-petroleiros — também não identificados — haviam atingido minas, causando explosões, ao tentarem deixar o estreito pela mesma rota. 👉 O Irã tem alertado embarcações para que não utilizem rotas de navegação não aprovadas pelo país, citando o risco de colisão com minas marítimas, em meio a um impasse com os Estados Unidos pelo controle dessa via navegável estratégica . EUA destroem drone do Irã que tentava instalar minas no Estreito de Ormuz EUA destroem drone do Irã que tentava instalar minas no Estreito de Ormuz O Irã fechou o Estreito de Ormuz após os ataques realizados por Israel e pelos Estados Unidos no fim de fevereiro e que iniciaram a guerra ainda aberta entre Washington e Teerã. O governo iraniano declarou que não reabrirá o estreito para a navegação normal a menos que Washington atenda às suas exigências, o que inclui o levantamento do bloqueio naval aos portos iranianos e o fim da guerra. Agências de segurança marítima, contudo, têm relatado com frequência incidentes envolvendo navios na região, descrevendo-os como ataques por projéteis de origem desconhecida. Esses relatórios costumam abranger um número menor de ocorrências do que as relatadas pela Guarda Revolucionária e nem sempre coincidem com elas. Agora no g1 Agora no g1",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Exército do Irã diz que navio-petroleiro pegou fogo após atingir mina a leste ...",
+          "url": "https://terrabrasilnoticias.com/2026/12/exercito-do-ira-diz-que-navio-petroleiro-pegou-fogo-apos-atingir-mina-a-leste-do-estreito-de-ormuz",
+          "dominio": "terrabrasilnoticias.com",
+          "data": "Sun, 06 Dec 2026 10:00:00 GMT",
+          "trecho": "Exército do Irã informou que um navio-petroleiro pegou fogo após atingir uma mina naval a leste do Estreito de Ormuz.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Explosão de um petroleiro no estreito de Ormuz, segundo o Irã",
+          "url": "https://www.democrata.es/pt/internacional/o-ira-afirma-que-um-petroleiro-explodiu-e-iniciou-um-incendio-apos-atingir-uma-mina-no-estreito-de-ormuz",
+          "dominio": "democrata.es",
+          "data": "Thu, 03 Dec 2026 10:00:00 GMT",
+          "trecho": "O Irã denuncia que um petroleiro explodiu após colidir com uma mina no estreito de Ormuz e acusa os EUA de oferecer uma cobertura aérea ineficaz.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Navio-petroleiro pega fogo após atingir mina perto do Estreito de ...",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/06/navio-petroleiro-pega-fogo-apos-atingir-mina-perto-do-estreito-de-ormuz-diz-ira.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Sun, 06 Dec 2026 10:00:00 GMT",
+          "trecho": "Um navio-petroleiro pegou fogo após atingir uma mina naval a leste do Estreito de Ormuz, informou o Exército do Irã neste domingo (6), segundo a agência de",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Nova corrida espacial: por que países estão posicionando armas em órbita e como isso representa um risco para o mundo",
+      "veiculo": "g1 Mundo",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/06/nova-corrida-espacial-por-que-paises-estao-posicionando-armas-em-orbita-e-como-isso-representa-um-risco-para-o-mundo.ghtml",
+      "assunto": "Países posicionam armas em órbita na nova corrida espacial",
+      "editoria": "tecnologia",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A China testou uma nova arma espacial na órbita da Terra, segundo fontes, Pentágono e reportagem da Reuters.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Valor",
+              "g1",
+              "Exame"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A Rússia pode colocar em órbita um satélite equipado com arma nuclear, o Sputnik-S, segundo reportagens da mídia alemã e agências de inteligência da OTAN.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "theconversation.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "A Força Espacial dos Estados Unidos confirmou a instalação de armas em órbita pela primeira vez, segundo especialista.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              4
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "R7"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Potências como China, Rússia e Estados Unidos protagonizam movimentações e testes associados ao desenvolvimento e à presença de armamentos e equipamentos militares na órbita da Terra.",
+        "ressalvas": "A Rússia nega as acusações sobre o plano de colocar armas nucleares no espaço e classifica as informações como propaganda.",
+        "lados": "A Rússia rejeita categoricamente as alegações, afirmando cumprir o Tratado do Espaço Sideral; de outro lado, agências de inteligência, autoridades dos EUA e relatórios apontam ameaças e testes de armamentos espaciais por parte de Pequim e Moscou.",
+        "data_do_fato": "Dezembro de 2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente, amplamente respaldado por múltiplas matérias sobre os testes da China e as suspeitas sobre a Rússia no contexto da corrida espacial.",
+        "ajustes": [
+          "rebaixei \"A Rússia pode colocar em órbita um satélite equipa…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "China testou nova arma espacial em meio à corrida militar em órbita, dizem fontes | Mundo",
+          "url": "https://valor.globo.com/mundo/noticia/2026/12/01/china-testou-nova-arma-espacial-em-meio-corrida-militar-em-rbita-dizem-fontes.ghtml",
+          "dominio": "valor.globo.com",
+          "data": "Tue, 01 Dec 2026 10:00:00 GMT",
+          "trecho": "Episódio amplia preocupações com militarização do espaço, em meio à corrida entre EUA, Rússia e Pequim pelo desenvolvimento de armamentos capazes de",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "A Rússia está prestes a lançar uma arma nuclear na órbita da Terra? Um especialista em direito espacial explica a ameaça",
+          "url": "https://theconversation.com/a-russia-esta-prestes-a-lancar-uma-arma-nuclear-na-orbita-da-terra-um-especialista-em-direito-espacial-explica-a-ameaca-297955",
+          "dominio": "theconversation.com",
+          "data": "Tue, 01 Dec 2026 15:25:14 GMT",
+          "trecho": "Já em dezembro. É nesse prazo que a Rússia poderia colocar em órbita um satélite equipado com uma arma nuclear, segundo reportagens da mídia alemã. Se a notícia parece familiar em relação a manchetes anteriores, é porque de fato é. Em 2024, os Estados Unidos fizeram uma alegação semelhante, embora sem indicar nenhuma janela de lançamento em potencial. Essas últimas reportagens afirmam que o satélite, o Sputnik-S, foi montado há vários anos e está armazenado perto de Moscou. [...] Pedra angular do direito espacial internacional que prevalece até hoje, o Tratado do Espaço Sideral é também um acordo de controle de armas. Nos termos do Artigo IV, os países se comprometem a não: colocar em órbita ao redor da Terra quaisquer objetos que transportem armas nucleares ou qualquer outro tipo de arma de destruição em massa, instalar tais armas em corpos celestes ou posicionar tais armas no espaço si",
+          "completo": "Já em dezembro. É nesse prazo que a Rússia poderia colocar em órbita um satélite equipado com uma arma nuclear, segundo reportagens da mídia alemã. Se a notícia parece familiar em relação a manchetes anteriores, é porque de fato é. Em 2024, os Estados Unidos fizeram uma alegação semelhante, embora sem indicar nenhuma janela de lançamento em potencial. Essas últimas reportagens afirmam que o satélite, o Sputnik-S, foi montado há vários anos e está armazenado perto de Moscou. Agências de inteligência dos países da OTAN teriam supostamente compartilhado informações sobre o satélite. Nesta semana, o secretário-geral da aliança afirmou que proteger o território da OTAN inclui mantê-lo a salvo de ameaças com sistemas espaciais. A embaixada da Rússia em Berlim afirmou que “rejeita categoricamente todas essas alegações infundadas”. Ecoando a negação de Moscou de 2024, a embaixada classificou as notícias como “propaganda”, acrescentando que a Rússia “cumpre rigorosamente o Tratado do Espaço Sideral de 1967”. Mas o que é esse tratado e o que ele diz sobre armas nucleares? E como a comunidade internacional poderia responder ou mesmo verificar o que há a bordo de um satélite? Uma lição sobre cooperação A perspectiva da instalação de armas nucleares no espaço ajudou a impulsionar as negociações para o tratado invocado pela Rússia. Durante a Guerra Fria, os EUA e a União Soviética encontraram um ponto em comum para manter essas armas fora da órbita do planeta. Foi uma lição de cooperação, apesar da competição e do conflito, que vale a pena relembrar no que é definido como a “corrida espacial”. Pedra angular do direito espacial internacional que prevalece até hoje, o Tratado do Espaço Sideral é também um acordo de controle de armas. Nos termos do Artigo IV, os países se comprometem a não: colocar em órbita ao redor da Terra quaisquer objetos que transportem armas nucleares ou qualquer outro tipo de arma de destruição em massa, instalar tais armas em corpos celestes ou posicionar tais armas no espaço sideral de qualquer outra forma. Colocar uma arma nuclear em órbita já constituiria, por si só, uma violação da proibição, mesmo que ela nunca fosse detonada. Se ocorresse uma detonação, isso violaria o Tratado de Proibição Parcial de Testes Nucleares de 1963, que proíbe explosões nucleares no espaço sideral e na atmosfera. Uma “aurora” nuclear Não se tem conhecimento de nenhum país que já tenha colocado uma arma nuclear em órbita. Mas há exemplos históricos de Estados que detonaram armas nucleares fora da Terra. Em uma noite de verão de 1962, os habitantes do Havaí olharam para o céu e viram o que foi, na verdade, uma “aurora” nuclear. Uma testemunha ocular, na época uma adolescente, que observava com seu irmão de um local com vista para Pearl Harbor, lembrou-se do “céu explodindo” e de como ele mais tarde ficou “de um vermelho-sangue intenso que perdurou”. Os EUA haviam detonado uma arma nuclear a cerca de 400 quilômetros acima do Oceano Pacífico, em um teste secreto de codinome Starfish Prime. Os EUA e a União Soviética testavam armas nucleares no espaço quase em sincronia, cada um demonstrando suas capacidades tecnológicas cada vez mais avançadas. O Starfish Prime foi mais do que um espetáculo visual. Dos 24 satélites em órbita na época ou lançados nas semanas seguintes, pelo menos um terço sofreu danos. Uma luz brilhante, alaranjada, semelhante a uma aurora, no céu. Capnez/Wikimedia O que acontece no espaço é uma ameaça para a Terra Hoje, a Agência Espacial Europeia (ESA) estima que existam cerca de 15.800 satélites em funcionamento na órbita da Terra. Esses satélites sustentam infraestruturas essenciais das quais dependemos diariamente, desde a navegação para o transporte até a sincronização de horários para o setor bancário e as telecomunicações. Quer percebamos ou não, somos todos “cidadãos do espaço”. Alguns satélites também dão suporte a funções de comando, controle e comunicações nucleares. Outros fornecem alertas antecipados sobre ataques com mísseis. Pesquisadores do Instituto Internacional de Pesquisa para a Paz de Estocolmo analisam esse “nexo espacial-nuclear”. Durante um conflito, líderes podem interpretar um ataque a um satélite de alerta precoce como “um precursor de um primeiro ataque nuclear”. A forma como respondem a essa ambiguidade pode acarretar riscos de escalada e ter grande importância. Mitigando a ameaça por meio da verificação Então, o que a comunidade global pode fazer para mitigar ameaças possíveis e reais de armas nucleares no espaço? Como integrante permanente do Conselho de Segurança das Nações Unidas, a Rússia poderia vetar uma resolução em resposta à alegação atual. De fato, em 2024, ela vetou um projeto de resolução dos EUA e do Japão que reafirmava a proibição do Artigo IV. O Tratado do Espaço Sideral não estabelece nenhum procedimento específico para verificar se um satélite transporta uma arma nuclear, nem qualquer outro instrumento internacional o faz. Três centros de estudos que atuam",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "China diz se opor à corrida armamentista e à militarização do espaço | G1 - Globo",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/02/china-diz-se-opor-a-corrida-armamentista-militarizacao-espaco-sideral.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Wed, 02 Dec 2026 10:00:00 GMT",
+          "trecho": "As declarações ocorrem após a Reuters ter revelado nesta semana que a China testou em outubro uma nova arma espacial na órbita da Terra, o que alarmou os EUA (",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Tratado que proíbe militarização do espaço é ignorado pelas três potências, diz especialista",
+          "url": "https://noticias.r7.com/internacional/tratado-que-proibe-militarizacao-do-espaco-e-ignorado-pelas-tres-potencias-diz-especialista-02122026",
+          "dominio": "noticias.r7.com",
+          "data": "Thu, 03 Dec 2026 10:00:00 GMT",
+          "trecho": "A Força Espacial dos Estados Unidos confirmou a instalação de armas em órbita pela primeira vez. O tratado de 1967, que proíbe a proliferação de armas no espaç",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "China testou nova arma no espaço que ameaça segurança dos EUA, diz Pentágono",
+          "url": "https://exame.com/mundo/china-testou-nova-arma-no-espaco-que-ameaca-seguranca-dos-eua-diz-pentagono",
+          "dominio": "exame.com",
+          "data": "Wed, 02 Dec 2026 10:00:00 GMT",
+          "trecho": "A China realizou recentemente o teste de uma nova arma espacial, em um movimento que pode representar uma ameaça à segurança nacional dos Estados Unidos.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Pix vai mudar em dois mil e vinte e sete.",
+    "gancho_tela": "Pix em 2027",
+    "cenas": [
+      {
+        "noticia": 2,
+        "fala": "O Banco Central está preparando novas ferramentas para o Pix. A ideia é criar um indicador de probabilidade de fraude para avaliar o risco de cada transação. Além disso, o sistema deve ganhar recursos para facilitar a devolução de dinheiro enviado por engano. A previsão é que as novidades cheguem em dois mil e vinte e sete.",
+        "tela": "Pix terá novas ferramentas de segurança",
+        "editoria": "economia",
+        "destaque": "Pix 2027",
+        "imagens": [
+          "smartphone with brazilian currency",
+          "mobile banking app screen"
+        ],
+        "imagem_ia": "a modern smartphone displaying a digital payment app screen on a wooden table, soft office background, natural lighting",
+        "imagem_prompt": "smartphone with brazilian currency"
+      },
+      {
+        "noticia": 5,
+        "fala": "E tem mais: o ex-presidente Jair Bolsonaro recebeu alta médica neste sábado do Hospital DF Star, em Brasília. Ele passou dezesseis dias internado para tratamento de obstrução intestinal e pneumonia. Bolsonaro vai continuar o tratamento em casa e cumpre prisão domiciliar humanitária autorizada pelo Supremo Tribunal Federal.",
+        "tela": "Bolsonaro recebe alta após dezesseis dias",
+        "editoria": "política",
+        "destaque": "Alta médica",
+        "imagens": [
+          "modern hospital building exterior",
+          "brazilian flag blurred background"
+        ],
+        "imagem_ia": "a large modern glass hospital building exterior during daytime with trees around, blurred foreground, realistic style",
+        "imagem_prompt": "modern hospital building exterior"
+      },
+      {
+        "noticia": 1,
+        "fala": "Na saúde, o teste molecular de DNA-HPV avança no Brasil como uma ferramenta importante na prevenção ao câncer de colo de útero. O exame identifica tipos do papilomavírus humano associados ao câncer antes mesmo do surgimento de lesões.",
+        "tela": "Teste de DNA-HPV avança no Brasil",
+        "editoria": "saúde e ciência",
+        "destaque": "DNA-HPV",
+        "imagens": [
+          "medical laboratory microscope",
+          "scientific research equipment"
+        ],
+        "imagem_ia": "a modern scientific laboratory with a microscope on a clean white desk, blue and white lighting, professional look",
+        "imagem_prompt": "medical laboratory microscope"
+      }
+    ],
+    "titulo": "Pix vai ganhar novas ferramentas de segurança | Giro 60",
+    "descricao": "O Banco Central prepara novidades para o Pix em 2027 com foco em segurança e devolução de valores. Veja também as principais notícias do dia no Giro 60.",
+    "pergunta": "Você acha que as novas regras vão dar mais segurança para o Pix? 👇",
+    "hashtags": [
+      "pix",
+      "economia",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 69,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-06T10:37:17.657Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-06T10:39:44.879Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-06T10:40:01.148Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-06T10:40:07.140Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-06T10:40:09.024Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-06T10:40:09.025Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: abertura: Abertura é uma frase solta que não diz o fato principal e parece lista de assuntos, troque pelo fato mais forte da notícia 5 ou 2."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: abertura: Abertura é uma frase solta que não diz o fato principal e parece lista de assuntos, troque pelo fato mais forte da notícia 5 ou 2."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (1 problema)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-06T10:40:07.140Z"
+  },
+  "versao": 3,
+  "telegram_msg": 251,
+  "mensagens": [
+    250,
+    251
+  ],
+  "aprovada_em": "2026-12-06T10:40:09.024Z",
+  "producao_pedida": "2026-12-06T10:40:09.024Z"
+}
