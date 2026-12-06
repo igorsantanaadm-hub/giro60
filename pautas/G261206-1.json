@@ -1,7 +1,7 @@
 {
   "id": "G261206-1",
   "criada_em": "2026-12-06T08:37:10.328Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -811,6 +811,18 @@
     {
       "ts": "2026-12-06T08:40:10.027Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-06T08:46:02.569Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-06T08:46:02.572Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-06T08:46:02.573Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -833,8 +845,40 @@
   "mensagens": [
     241,
     242,
-    243
+    243,
+    246
   ],
   "aprovada_em": "2026-12-06T08:40:10.026Z",
-  "producao_pedida": "2026-12-06T08:40:10.026Z"
+  "producao_pedida": "2026-12-06T08:40:10.026Z",
+  "video": {
+    "produzido_em": "2026-12-06T08:46:02.569Z",
+    "duracao": 45.166667,
+    "tamanho_mb": 10.3,
+    "file_id": "BAACAgEAAxkDAAP2axUgyjosjRIpB0vo39_Fh72KmSkAAoIKAAKrKKhEB9tnXeU0QtU9BA",
+    "telegram_msg": 246,
+    "prompts": [
+      "university entrance exam students in Brazil",
+      "college campus building facade Brazil",
+      "university entrance exam students in Brazil",
+      "womens soccer match stadium",
+      "female soccer players celebrating goal",
+      "firefighters battling forest fire",
+      "amazon rainforest smoke wildfire"
+    ],
+    "minutos_producao": 5,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-06T08:46:02.572Z"
+  },
+  "revisor_agendar": "2026-12-06T08:46:02.573Z"
 }
