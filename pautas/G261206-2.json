@@ -598,11 +598,10 @@
         "editoria": "economia",
         "destaque": "Pix 2027",
         "imagens": [
-          "smartphone with brazilian currency",
-          "mobile banking app screen"
+          "brazilian central bank building"
         ],
-        "imagem_ia": "a modern smartphone displaying a digital payment app screen on a wooden table, soft office background, natural lighting",
-        "imagem_prompt": "smartphone with brazilian currency"
+        "imagem_ia": "brazilian central bank building",
+        "imagem_prompt": "brazilian central bank building"
       },
       {
         "noticia": 5,
@@ -611,11 +610,10 @@
         "editoria": "política",
         "destaque": "Alta médica",
         "imagens": [
-          "modern hospital building exterior",
-          "brazilian flag blurred background"
+          "modern hospital exterior brasilia"
         ],
-        "imagem_ia": "a large modern glass hospital building exterior during daytime with trees around, blurred foreground, realistic style",
-        "imagem_prompt": "modern hospital building exterior"
+        "imagem_ia": "modern hospital exterior brasilia",
+        "imagem_prompt": "modern hospital exterior brasilia"
       },
       {
         "noticia": 1,
@@ -669,6 +667,10 @@
     {
       "ts": "2026-12-06T10:40:09.025Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-06T10:47:21.282Z",
+      "acao": "revisor: refazer vídeo (no vídeo: 00:17 A imagem mostra um castelo medieval europeu em vez de uma instituição financeira ou tecnologia Pix. · no vídeo: 00:27 A imagem mostra )"
     }
   ],
   "descartes_edicao": 0,
@@ -697,5 +699,23 @@
     251
   ],
   "aprovada_em": "2026-12-06T10:40:09.024Z",
-  "producao_pedida": "2026-12-06T10:40:09.024Z"
+  "producao_pedida": "2026-12-06T10:47:21.282Z",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: 00:17 A imagem mostra um castelo medieval europeu em vez de uma instituição financeira ou tecnologia Pix.",
+      "no vídeo: 00:27 A imagem mostra um estádio de futebol brasileiro em vez de uma cena relacionada a um hospital ou prisão domiciliar."
+    ],
+    "trocas": [
+      {
+        "cena": 1,
+        "termos": "brazilian central bank building"
+      },
+      {
+        "cena": 2,
+        "termos": "modern hospital exterior brasilia"
+      }
+    ],
+    "sem_imagem": []
+  }
 }
