@@ -44,3 +44,9 @@
 - YouTube: novo `robo/youtube.js`. Quando o Buffer falha (ex.: VARzeiro "Post not found"), pergunta direto à YouTube Data API (mesma chave grátis dos inscritos, 3 unidades por rodada) e acha o vídeo pelo horário de publicação (até 3 h). Linha marcada com `fonte: "youtube"`.
 - `seguidores.js` passou a exportar `idCanalYoutube` (mesma lógica de antes). Testes novos sem internet.
 - Ficam de fora: seguidores do TikTok (API oficial exige aprovação do app) e do X (API agora é paga por uso).
+
+## 07/12/2026 — [motor] imagens conferidas, bancos livres, cartões e menos avisos
+- Edição decidida pela largada (agenda.edicaoDaRodada): cron atrasado não faz mais a edição seguinte; perto da hora só registra. Telegram sem rotina: sai "no ar", "Uso desta rodada", resumo das 21h37 e relatório de segunda; fica só erro e o aviso do token da Meta (inválido ou ≤ 14 dias).
+- Abertura com imagem errada: o revisor via 3 numerações (lista, cena, "imagem da notícia N") e mandava trocar a cena errada. Agora tudo é "cena N" na ordem do vídeo.
+- Toda imagem (IA, foto de banco, vídeo pela miniatura, foto da matéria) é conferida contra a NOTÍCIA; reprovada, vai para a próxima. Bancos novos com licença e crédito automáticos: agências (Brasil/Senado/Câmara), Openverse, Wikimedia (CC0/PDM/BY/BY-SA); ordem em `ordem_imagens`, Pixabay por último antes da IA.
+- Política e economia viram cartão de texto+número (`cartoes`, campo `destaque`/`contexto` do roteiro). Acervo (.acervo no actions/cache) guarda as imagens aprovadas: o refazer troca só as cenas reclamadas. Do Sabia Não: pausa na falta de cota da Cloudflare, conta CF_IMAGENS_*, tentativas_imagem 2.

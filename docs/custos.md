@@ -18,6 +18,12 @@ com o Jararaca e o Sabia Não? tudo o que usa a mesma conta ou a mesma chave. Es
 | Meta Graph API (Reels) | grátis, app do Jararaca | 50 publicações por 24 h por conta | 2 por dia | 24/11/2026 |
 | Cloudflare Workers (recepção) | grátis, mesma conta | 100 mil chamadas/dia | algumas dezenas | 24/11/2026 |
 | Buffer (YouTube e TikTok) | Free | 3 canais por organização; 10 posts na fila por canal | 2 posts por dia por rede | 24/11/2026 |
+| **Openverse** (fotos livres) | grátis, sem chave | anônimo: 100 pedidos/min e 1.000/dia (por IP; no Actions o IP muda) | 1 a 2 buscas por cena ≈ 10 a 20 por vídeo | 07/12/2026 |
+| **Wikimedia Commons** (fotos livres) | grátis, sem chave | sem cota fixa (pede User-Agent e uso moderado) | 1 a 2 buscas por cena | 07/12/2026 |
+| Agência Brasil, Agência Senado, Agência Câmara (foto da matéria) | grátis, sem chave | política de reprodução: citar a agência e o autor (Brasil: CC BY; Senado e Câmara: "reprodução autorizada mediante citação") | 1 página por fonte de agência da notícia | 07/12/2026 |
+| Conferência das imagens (Gemini, reserva Groq) | mesma chave do Gemini | mesma cota do Gemini | 1 chamada por candidata, no máximo `conferencias_max` (40) por vídeo; se o Gemini falha 1 vez, o resto do vídeo vai pelo Groq | 07/12/2026 |
+| GitHub Actions cache (acervo de imagens aprovadas) | grátis | 10 GB por repositório (o GitHub apaga o mais antigo; cache sem uso some em 7 dias) | poucos MB por vídeo, só 2 dias guardados (`acervo_dias`) | 07/12/2026 |
+| Cloudflare Workers AI (imagens FLUX) | grátis | 10 mil neurônios/dia por conta; conta própria opcional em `CF_IMAGENS_*` | até ~5 imagens por vídeo; acabou a cota, o robô pausa a IA por `pausa_cota_imagens_horas` (4 h) | 07/12/2026 |
 | YouTube Data API v3 (inscritos do canal) | grátis, sem cartão (chave YOUTUBE_API_KEY) | 10.000 unidades/dia | 1 consulta por dia | 04/12/2026 |
 
 ## Os dois limites que apertam
