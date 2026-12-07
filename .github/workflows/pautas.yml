@@ -13,6 +13,11 @@ on:
   repository_dispatch:      # 🏁 largada: a recepção da Cloudflare chama no minuto certo (02/12/2026); o cron acima fica de reserva
     types: [largada]
   workflow_dispatch:        # botão "Run workflow" para gerar um giro agora (vale para a próxima edição)
+    inputs:
+      origem:
+        description: 'Deixe "manual". (O robô usa "editor" quando descarta um giro e busca outro da mesma edição.)'
+        required: false
+        default: manual
 
 permissions:
   contents: write           # para salvar o giro e a memória de assuntos no repositório
@@ -51,7 +56,8 @@ jobs:
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          FORCAR: ${{ github.event_name == 'workflow_dispatch' }}
+          # botão = gera para a próxima edição; largada, crons e o editor = edição da largada (correção de 07/12)
+          FORCAR: ${{ github.event_name == 'workflow_dispatch' && inputs.origem != 'editor' }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}                # agente revisor: chamar a produção do vídeo
         run: node robo/pautas.js
 

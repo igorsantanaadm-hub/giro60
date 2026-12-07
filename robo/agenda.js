@@ -25,9 +25,9 @@ function edicoes(cfg) {
   return lista.sort((a, b) => a.hora * 60 + a.minuto - (b.hora * 60 + b.minuto));
 }
 
-// A qual edição pertence uma rodada de pautas feita agora? A próxima cujo horário ainda está a mais de 20 min.
-// Devolve { nome, texto, publicar_em (ISO) }. Ex.: pautas às 5h37 → manhã (7h30); às 15h37 → noite (18h30).
-function edicaoDaRodada(cfg, agora = new Date()) {
+// A próxima edição cujo horário ainda está a mais de 20 min (vale para o botão "Run workflow", o /pauta e os avisos).
+// Devolve { nome, texto, publicar_em (ISO) }. Ex.: às 5h37 → manhã (7h30); às 15h37 → noite (18h30); às 21h → manhã de amanhã.
+function proximaEdicao(cfg, agora = new Date()) {
   const p = c.partesBR(agora);
   for (let dia = 0; dia <= 1; dia++) {
     for (const e of edicoes(cfg)) {
@@ -36,6 +36,28 @@ function edicaoDaRodada(cfg, agora = new Date()) {
     }
   }
   return null;
+}
+
+// A qual edição pertence uma RODADA AUTOMÁTICA de pautas (largada, repescagens, novo giro pedido pelo editor)?
+// Correção de 07/12/2026: antes era "a próxima edição a mais de 20 min da hora em que o robô roda". Um cron de
+// reserva atrasado (o GitHub chega a atrasar 1 h) que caía depois das 7h10 montava o giro da NOITE às 7h37
+// (G261205-2/-3, G261206-2); a largada das 15h37 achava o giro pronto e parava, e notícia das 7h ia ao ar às 18h30.
+// Agora a edição é a da ÚLTIMA LARGADA que já começou (config.yml → largadas; folga de 10 min para o relógio):
+// 5h37 até 15h36 = manhã; 15h37 até 5h36 = noite. Se o horário dessa edição já está a menos de 20 min (ou passou),
+// a rodada chegou tarde: devolve atrasada = true e o robô NÃO monta giro (nunca pula para a edição seguinte).
+// Sem largadas no config, vale a regra antiga (próxima edição).
+function edicaoDaRodada(cfg, agora = new Date()) {
+  const largadas = (cfg.largadas || []).map(h => String(h).split(':').map(Number)).filter(([h, m]) => h >= 0 && h < 24 && m >= 0 && m < 60);
+  if (!largadas.length) { const e = proximaEdicao(cfg, agora); return e && Object.assign(e, { atrasada: false }); }
+  const p = c.partesBR(agora);
+  let ultima = null;
+  for (const dia of [-1, 0]) for (const [h, m] of largadas) {
+    const t = emBR(p.ano, p.mes, p.dia, h, m).getTime() + dia * 86400000;
+    if (t <= agora.getTime() + 10 * 60000 && (ultima === null || t > ultima)) ultima = t;
+  }
+  const e = proximaEdicao(cfg, new Date(ultima));
+  if (!e) return null;
+  return Object.assign(e, { largada: new Date(ultima).toISOString(), atrasada: Date.parse(e.publicar_em) - agora.getTime() < 20 * 60000 });
 }
 
 // Próximo horário de edição que ainda não tem outro vídeo agendado
@@ -95,4 +117,4 @@ function interpretarHorario(texto, agora = new Date()) {
 const diaHoraBR = iso => new Intl.DateTimeFormat('pt-BR', { timeZone: c.FUSO, weekday: 'short', day: '2-digit', month: '2-digit',
   hour: '2-digit', minute: '2-digit' }).format(new Date(iso));
 
-module.exports = { quandoHora, edicoes, edicaoDaRodada, proximoLivre, interpretarHorario, diaHoraBR, MAX_DIAS };
+module.exports = { quandoHora, edicoes, proximaEdicao, edicaoDaRodada, proximoLivre, interpretarHorario, diaHoraBR, MAX_DIAS };

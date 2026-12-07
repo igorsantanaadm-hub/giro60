@@ -307,10 +307,18 @@ async function principal() {
   const cfg = c.lerConfig();
   const agora = new Date();
   const hoje = agora.toISOString();
-  const edicao = ag.edicaoDaRodada(cfg, agora);
+  // Rodando pelo botão (Run workflow), FORCAR=true: sempre gera, para a próxima edição.
+  // Rodada automática (largada, cron de reserva, novo giro pedido pelo editor): a edição é a da largada (agenda.edicaoDaRodada);
+  // chegou tarde para ela, não monta nada (07/12/2026: cron atrasado da manhã montava o giro da noite às 7h37).
+  const manual = process.env.FORCAR === 'true';
+  const edicao = manual ? ag.proximaEdicao(cfg, agora) : ag.edicaoDaRodada(cfg, agora);
+  if (!edicao) { c.log('sem edição no config.yml; nada a fazer'); return; }
+  if (!manual && edicao.atrasada) {
+    c.log('rodada atrasada: a edição da ' + edicao.nome + ' (' + ag.diaHoraBR(edicao.publicar_em) + ') já está em cima da hora; ' +
+      'o giro da edição seguinte começa na largada dela'); return;
+  }
   // As rodadas de repescagem só trabalham se a principal não entregou o giro desta edição.
-  // Rodando pelo botão (Run workflow), FORCAR=true e sempre gera.
-  if (process.env.FORCAR !== 'true' && jaTemGiro(lerPautas(), edicao)) { c.log('já tem giro da edição ' + edicao.nome + '; nada a fazer'); return; }
+  if (!manual && jaTemGiro(lerPautas(), edicao)) { c.log('já tem giro da edição ' + edicao.nome + '; nada a fazer'); return; }
   let passo = 'coleta';
   try {
     // 1 e 2. coleta e triagem
@@ -428,7 +436,8 @@ async function principal() {
       pauta.status = 'descartada';
       pauta.historico.push({ ts: new Date().toISOString(), acao: 'descartada pelo editor' });
       c.salvarJson(path.join(c.ARQ.pautas, id + '.json'), pauta);
-      const buscou = await c.dispararWorkflow('pautas.yml', {});
+      // origem "editor": a nova rodada é da MESMA edição (pela largada), nunca pula para a seguinte
+      const buscou = await c.dispararWorkflow('pautas.yml', { origem: 'editor' });
       await c.telegram('🗑 ' + id + ' — ' + rv.textoDecisao(decisao, modoRev) + '\n' +
         (buscou ? '🔁 Buscando outro giro para a edição da ' + edicao.nome + ' agora.' : '🔁 O robô busca outro giro na próxima repescagem.'));
       return;

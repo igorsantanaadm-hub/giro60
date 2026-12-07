@@ -118,8 +118,35 @@ t('edições: pautas das 5h37 são da manhã (7h30); das 15h37 são da noite (18
   assert.deepStrictEqual([manha.nome, manha.publicar_em], ['manhã', '2026-11-24T10:30:00.000Z']);
   const noite = agd.edicaoDaRodada(cfg, new Date('2026-11-24T18:37:00Z'));      // 15h37
   assert.deepStrictEqual([noite.nome, noite.publicar_em], ['noite', '2026-11-24T21:30:00.000Z']);
-  const tarde = agd.edicaoDaRodada(cfg, new Date('2026-11-25T00:00:00Z'));      // 21h: a próxima é a manhã de amanhã
+  assert.ok(!manha.atrasada && !noite.atrasada);
+  // botão "Run workflow" (e o /pauta): a próxima edição, como antes
+  const tarde = agd.proximaEdicao(cfg, new Date('2026-11-25T00:00:00Z'));      // 21h: a próxima é a manhã de amanhã
   assert.deepStrictEqual([tarde.nome, tarde.publicar_em], ['manhã', '2026-11-25T10:30:00.000Z']);
+});
+
+t('edições: cron atrasado da manhã NÃO monta o giro da noite (bug de G261205-2/-3 e G261206-2, 07/12)', () => {
+  // repescagem das 6h47 que o GitHub atrasou para 7h37: continua sendo a manhã, que já passou → atrasada, não monta nada
+  const atrasado = agd.edicaoDaRodada(cfg, new Date('2026-12-05T10:37:00Z'));
+  assert.deepStrictEqual([atrasado.nome, atrasado.publicar_em, atrasado.atrasada], ['manhã', '2026-12-05T10:30:00.000Z', true]);
+  // às 7h15 também é tarde (menos de 20 min para as 7h30); às 6h47 ainda dá
+  assert.strictEqual(agd.edicaoDaRodada(cfg, new Date('2026-12-05T10:15:00Z')).atrasada, true);
+  assert.strictEqual(agd.edicaoDaRodada(cfg, new Date('2026-12-05T09:47:00Z')).atrasada, false);
+  // às 11h (meio do dia), ainda é a rodada da manhã: atrasada, e nunca a noite
+  assert.strictEqual(agd.edicaoDaRodada(cfg, new Date('2026-12-05T14:00:00Z')).nome, 'manhã');
+  // a largada da Cloudflare pode chegar uns segundos antes das 15h37: já vale a noite
+  const cedo = agd.edicaoDaRodada(cfg, new Date('2026-12-05T18:36:50Z'));
+  assert.deepStrictEqual([cedo.nome, cedo.publicar_em, cedo.atrasada], ['noite', '2026-12-05T21:30:00.000Z', false]);
+  // repescagem da noite atrasada para depois da meia-noite: ainda é a noite de ontem, atrasada (nunca a manhã seguinte)
+  const madrugada = agd.edicaoDaRodada(cfg, new Date('2026-12-06T03:30:00Z'));   // 0h30 de 06/12
+  assert.deepStrictEqual([madrugada.nome, madrugada.publicar_em, madrugada.atrasada], ['noite', '2026-12-05T21:30:00.000Z', true]);
+  // sem largadas no config: regra antiga (próxima edição)
+  const semLargada = agd.edicaoDaRodada(Object.assign({}, cfg, { largadas: [] }), new Date('2026-12-05T10:37:00Z'));
+  assert.deepStrictEqual([semLargada.nome, semLargada.atrasada], ['noite', false]);
+  // o editor que descarta um giro pede outro da MESMA edição (origem "editor" não força a próxima edição)
+  const wf = require('js-yaml').load(fs.readFileSync(path.join(__dirname, '..', '.github', 'workflows', 'pautas.yml'), 'utf8'));
+  assert.strictEqual(wf.on.workflow_dispatch.inputs.origem.default, 'manual');
+  assert.ok(fs.readFileSync(path.join(__dirname, 'pautas.js'), 'utf8').includes("dispararWorkflow('pautas.yml', { origem: 'editor' })"));
+  assert.ok(/inputs\.origem != 'editor'/.test(fs.readFileSync(path.join(__dirname, '..', '.github', 'workflows', 'pautas.yml'), 'utf8')));
 });
 
 t('agenda: entende horário escrito no fuso de Brasília', () => {

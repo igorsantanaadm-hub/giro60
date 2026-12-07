@@ -68,8 +68,8 @@ function pedidosValidos(pedidos, listaPautas, agora = new Date()) {
 
 // Qual giro vai levar o pedido: o da próxima rodada; se o giro dela já saiu, o da edição seguinte
 function proximoGiro(cfg, listaPautas, agora = new Date()) {
-  let e = ag.edicaoDaRodada(cfg, agora);
-  if (e && pautas.jaTemGiro(listaPautas, e)) e = ag.edicaoDaRodada(cfg, new Date(Date.parse(e.publicar_em)));
+  let e = ag.proximaEdicao(cfg, agora);
+  if (e && pautas.jaTemGiro(listaPautas, e)) e = ag.proximaEdicao(cfg, new Date(Date.parse(e.publicar_em)));
   return e;
 }
 

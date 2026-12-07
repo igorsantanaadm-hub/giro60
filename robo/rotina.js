@@ -33,7 +33,7 @@ function resumo(pautas, cfg, agora = new Date()) {
   const travadas = abertos.filter(p => p.status === 'aprovada' && !p.video && p.aprovada_em && agora - Date.parse(p.aprovada_em) > 3600000).map(p => p.id);
   if (travadas.length) l.push('⚠️ Aprovados há mais de 1 h e ainda sem vídeo: ' + travadas.join(', ') +
     '. Abra a aba Actions → "Produzir vídeo" → "Run workflow" (deixe o campo vazio).');
-  const proxima = ag.edicaoDaRodada(cfg, agora);
+  const proxima = ag.proximaEdicao(cfg, agora);
   if (proxima) l.push('', '🗞️ Próxima edição: ' + proxima.nome + ' de ' + ag.diaHoraBR(proxima.publicar_em) + ' (o giro chega umas 2 h antes).');
   return l.join('\n');
 }
