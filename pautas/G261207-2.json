@@ -1,7 +1,7 @@
 {
   "id": "G261207-2",
   "criada_em": "2026-12-07T18:37:14.299Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -714,6 +714,18 @@
     {
       "ts": "2026-12-07T18:57:32.811Z",
       "acao": "revisor: refazer vídeo (no vídeo: Aos 32s, o número na tela (71,44%) é diferente dos fatos checados e da fala (71%).)"
+    },
+    {
+      "ts": "2026-12-07T19:04:48.076Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-07T19:04:48.079Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-07T19:04:48.080Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -735,7 +747,8 @@
   "telegram_msg": 272,
   "mensagens": [
     271,
-    272
+    272,
+    276
   ],
   "aprovada_em": "2026-12-07T18:47:37.494Z",
   "producao_pedida": "2026-12-07T18:57:32.811Z",
@@ -747,6 +760,79 @@
     "trocas": [],
     "sem_imagem": []
   },
-  "imagens_refazer": [],
-  "imagens_recusadas": []
+  "imagens_recusadas": [],
+  "video": {
+    "produzido_em": "2026-12-07T19:04:48.076Z",
+    "duracao": 53.166667,
+    "tamanho_mb": 6.5,
+    "file_id": "BAACAgEAAxkDAAIBFGsXA0-OFMe0FoPufwQO0Gx97a6_AAJfCgAClmi5RITjeLzUzXisPQQ",
+    "telegram_msg": 276,
+    "prompts": [
+      "ocean search vessel",
+      "indian ocean seascape",
+      "indigenous village aerial amazon",
+      "remote healthcare center brazil"
+    ],
+    "minutos_producao": 5,
+    "voz": "Kokoro (reserva: Gemini (voz): resposta sem áudio)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [
+        {
+          "id": "pixabayv:135658",
+          "banco": "video",
+          "credito": "Pixabay / Natures_Embrace",
+          "ia": false,
+          "video": true,
+          "do_acervo": true
+        },
+        {
+          "id": "wikimedia:File:View from the bow of the Fugro Discovery in the southern Indian Ocean (1).jpg",
+          "banco": "wikimedia",
+          "credito": "ATSB, photo by ABIS Chris Beerens, RAN. / CC BY 4.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        }
+      ],
+      [
+        {
+          "id": "pixabay:2466467",
+          "banco": "pixabay",
+          "credito": "Pixabay / CiganaVida",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        },
+        {
+          "id": "pixabay:2184940",
+          "banco": "pixabay",
+          "credito": "Pixabay / 12019",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      []
+    ],
+    "creditos": [
+      "Pixabay / Natures_Embrace",
+      "ATSB, photo by ABIS Chris Beerens, RAN. / CC BY 4.0",
+      "Pixabay / CiganaVida",
+      "Pixabay / 12019"
+    ],
+    "aprovado_em": "2026-12-07T19:04:48.079Z"
+  },
+  "revisor_agendar": "2026-12-07T19:04:48.080Z"
 }
