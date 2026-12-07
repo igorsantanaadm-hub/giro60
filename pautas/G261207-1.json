@@ -1,0 +1,747 @@
+{
+  "id": "G261207-1",
+  "criada_em": "2026-12-07T08:37:13.633Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2026-12-07T10:30:00.000Z"
+  },
+  "vence_em": "2026-12-07T17:37:13.633Z",
+  "tema": "Governo apresenta novo pacote fiscal com regra para dívida · LG suspende produção global após ataque hacker · Palmeiras embarca para o Mundial após vencer a Copa do Brasil",
+  "noticias": [
+    {
+      "manchete": "LG suspende produção em todas as fábricas do mundo após ataque hacker",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRDNjSnVtallwT3U1YThrSTdKTjZGTGFQeVBPS0pOdG9odU1PcXBNcnBCSG43WTV4emRLU2FKckE3QkdoUmJna1V2Z0FfTDVXVU1yQ0p6Yjg0U2xmWmRYSGRIaGxvNlZnTEVrTGZDaFA3Q1hxcWpuTHNUakZFYU9oRUxLck45U3FiYnVHcE81emxXeWVTcUFEcExYaHJrcnBhaTlxZHhkXzIxWVFlNGJ2bUlfRHh6MnZUVVY1dUpVdzlicFlZ0gHTAUFVX3lxTE1WSTNUcTE2TnBxdkROWFg3YlV1NnptQ2syZktsWER3OUlhMktBZFNVOWtTdV90M1VhVkVWRGZ2OGJJVnBMRTBUc0FVd2NKVVprQVdRTEo4Q0tNVk1BRW9oenVrVVpORTQyazBpNHh2NVBnNE5YMmozSzhiSXJ0RjkyZExLYW1TNmMyVFhQOWRtZlVmcHk2U0dJaE8tWE00cFpDalhmcmVTNTFIWk96Z2FjMUo5OEpLRHBxdjdqTE1kREpabFExaksyX2pVbTktdXZ5bzQ?oc=5",
+      "assunto": "LG suspende produção global após ataque hacker",
+      "editoria": "tecnologia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A LG Energy Solution suspendeu a produção em todas as fábricas do mundo após detectar um ataque cibernético.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br",
+              "Folha",
+              "g1",
+              "Estadão",
+              "reporterpb.com.br"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O ataque cibernético foi detectado na madrugada de domingo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br",
+              "Folha"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A empresa desligou proativamente os sistemas em todas as operações globais para evitar danos maiores e implementou uma solução para lidar com o incidente.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Folha"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "As ações da empresa caíram até 5,5%.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "A sul-coreana LG Energy Solution suspendeu a produção em suas fábricas ao redor do mundo nesta segunda-feira (7) após detectar um ataque cibernético no dia anterior.",
+        "ressalvas": "A extensão exata dos danos operacionais e o tempo de paralisação não foram detalhados.",
+        "lados": "",
+        "data_do_fato": "06/12/2026 e 07/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, amplamente confirmada por múltiplas fontes e trata de um fato de relevância global ocorrido nas últimas horas.",
+        "ajustes": [
+          "rebaixei \"A empresa desligou proativamente os sistemas em to…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "LG Energy suspende fábricas no mundo após ataque hacker",
+          "url": "https://tvsimbrasil.com.br/brasil/negocios/noticia/2026/12/07/lg-energy-suspende-fabricas-mundo-ataque-hacker",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "Mon, 07 Dec 2026 07:00:00 GMT",
+          "trecho": "LG Energy Solution suspendeu a produção em todas as fábricas do mundo após ataque cibernético detectado no domingo (6) · Ações caíram até 5,5%, e a paralisação",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "LG suspende produção de baterias após ciberataque - 07/12/2026 - Economia - Folha",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/12/lg-suspende-producao-de-baterias-no-mundo-apos-ataque-hacker.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Mon, 07 Dec 2026 03:21:00 GMT",
+          "trecho": "A sul-coreana LG Energy Solution anunciou nesta segunda-feira (7) a suspensão da produção em suas fábricas ao redor do mundo após detectar um ataque cibernético no dia anterior. A companhia é uma das maiores fabricantes mundiais de baterias para veículos elétricos e está entre as empresas de maior valor de mercado da Coreia do Sul. [...] Em comunicado, a empresa afirmou que identificou o ataque na madrugada de domingo (6) e que \"desligou proativamente os sistemas em todas as suas operações globais para evitar danos maiores\". A LG acrescentou que implementou \"uma solução para lidar com o incidente cibernético e concluiu sua adoção em todos os seus sistemas\". A companhia mantém fábricas em diversos países, entre elas uma unidade no estado da Geórgia, nos Estados Unidos, em parceria com o grupo automotivo Hyundai. [...] O episódio ocorre em meio a uma onda de ataques cibernéticos contra emp",
+          "completo": "A sul-coreana LG Energy Solution anunciou nesta segunda-feira (7) a suspensão da produção em suas fábricas ao redor do mundo após detectar um ataque cibernético no dia anterior. A companhia é uma das maiores fabricantes mundiais de baterias para veículos elétricos e está entre as empresas de maior valor de mercado da Coreia do Sul. Em comunicado, a empresa afirmou que identificou o ataque na madrugada de domingo (6) e que \"desligou proativamente os sistemas em todas as suas operações globais para evitar danos maiores\". A LG acrescentou que implementou \"uma solução para lidar com o incidente cibernético e concluiu sua adoção em todos os seus sistemas\". A companhia mantém fábricas em diversos países, entre elas uma unidade no estado da Geórgia, nos Estados Unidos, em parceria com o grupo automotivo Hyundai. O episódio ocorre em meio a uma onda de ataques cibernéticos contra empresas e governos ao redor do mundo e ao crescente receio de que ferramentas de inteligência artificial tornem essas ações mais rápidas e fáceis de executar.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "LG suspende produção em fábricas do mundo após ataque hacker",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRDNjSnVtallwT3U1YThrSTdKTjZGTGFQeVBPS0pOdG9odU1PcXBNcnBCSG43WTV4emRLU2FKckE3QkdoUmJna1V2Z0FfTDVXVU1yQ0p6Yjg0U2xmWmRYSGRIaGxvNlZnTEVrTGZDaFA3Q1hxcWpuTHNUakZFYU9oRUxLck45U3FiYnVHcE81emxXeWVTcUFEcExYaHJrcnBhaTlxZHhkXzIxWVFlNGJ2bUlfRHh6MnZUVVY1dUpVdzlicFlZ0gHTAUFVX3lxTE1WSTNUcTE2TnBxdkROWFg3YlV1NnptQ2syZktsWER3OUlhMktBZFNVOWtTdV90M1VhVkVWRGZ2OGJJVnBMRTBUc0FVd2NKVVprQVdRTEo4Q0tNVk1BRW9oenVrVVpORTQyazBpNHh2NVBnNE5YMmozSzhiSXJ0RjkyZExLYW1TNmMyVFhQOWRtZlVmcHk2U0dJaE8tWE00cFpDalhmcmVTNTFIWk96Z2FjMUo5OEpLRHBxdjdqTE1kREpabFExaksyX2pVbTktdXZ5bzQ?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-07",
+          "trecho": "LG suspende produção em fábricas do mundo após ataque hacker",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "LG suspende produção global de baterias após ataque hacker",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUG1nSVBPVXpvTGZYWnJBek4tcWVsUVZQT0ZSNGZzeXJaelR6U3gza1VfQXB6SGFjeFo1djB4U1lDNWpucldyVXBLOXM2VFpSUU1PMWxmbk5ZQ000bUtmWjZZT1dsVEhXbUV0RWIxZElnY3hjLVk3VUt1ODk4WWVQZWNyZ0JHQTctbGZiNzZkQklSWDQ4Ni1qRzdtcFhBRGJFclBvX05QRdIBrAFBVV95cUxPaUZxdElmU19DVmpOalRFc2xzOTF5NGZvUnVMc196N1dtRkQ3NXVxejB3c25IbnE1d09HemJPLTFra0lfenF1NnlPb082dlM4ZlpxeWw0NWhqQk84dlBZeDAtbDR4TWR3QVVVcS1fOU9mNVBuVjVib0hyN05sTGpoZnVtSFVrdW1tUDdxczMzUmd5Wm9JMXROV2RremVNVzRObE54dFd3dHlORXJw?oc=5",
+          "dominio": "estadao.com.br",
+          "data": "2026-12-07",
+          "trecho": "LG suspende produção global de baterias após ataque hacker",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "LG suspende produção de baterias no mundo após ataque hacker",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN29zWEw3MkxwT0lyNUF4MktjU3MzZmt1YVpUQ21ENUdWbEZYZWpnWVhDdDM5WmVTWGw1Nk5xQ3ZveTdGRW85cUxLd0J5dldiV1NSMWkwczZZZHZCRWw3dUdOTTBYdVdBN1JWOUNHLVQ3LW82T3AxbWxEQzZkZnMteldsaWR1bzFucjQwdDVrS2hBNTJxRVlTZjBOeUdRdWVNeXpCd09PRW5TSnBsN293RGU5Tkt6bjV1VkFiQlo1TVk1blNvS2c?oc=5",
+          "dominio": "reporterpb.com.br",
+          "data": "2026-12-07",
+          "trecho": "LG suspende produção de baterias no mundo após ataque hacker",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Governo apresenta novo pacote fiscal com impacto de até R$ 80 bi e regra para atrelar gasto à evolução da dívida",
+      "veiculo": "O GLOBO",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNT25nM1hNVllTNHVVVWNyQURkZGRPTUUzRVNRSmRBR2RYalhveXJINkRCRGY2NDhNN0JJMWFudTN4NC1fN1dOYnM0R0NwNnNIV3k5MU5hSElSOXpfNXRnYURLZ2JNMi1vMlVHR3JZb0FUTzBUaVlUaUxSTDJWYjVSaVg4a1dHZTMtTWhHbEh4RGZoZ0gtUEV6dUNoZUl0VWxrbjNkak8tZ1lnRzlqUTQyclRpUDYtNFRVa1lGeldQdUZ1M1JKQTVrZWd0S1BUWC1yYXJNTWhHZFhCYTdoWXB2YkFaRUhDdnRJX25wbkJGQ3F0MHl0amh2clU1M3NVMDTSAY4CQVVfeXFMT1EydkNKR1k4aEpMQ25pUWs4LWE1RlhTQWduMzBWTWdaZkNrak9MNV9aaExjVTJXUllUTlA0Qm1OaDdBclJ1S3RncDdvbS02MDI0UTVCMVJ2M1BBSGVWZFdRNURZbElEczkzTFY1V2ViZUIxRzh3bGh3MDlSTWRwVmdRcjdhNHpscEI5QUZMNHg2S2RDQzVGd2hYazI1dzBSVnpPMjRmQ2lRNTNkSHBXbTBRWGJPZkZsOEpxMkE0OGJyaEY4cGN4UDZHR19sZGhZUy1Pdk1GQk9qRmpEYzBYR0tSZmtHb3pvTlVLWkdlQm5TelVBdVZ3azJQcTVaUHBKaEpJX2M1RWdUQkY3STJ3?oc=5",
+      "assunto": "Governo apresenta novo pacote fiscal com regra para dívida",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A equipe econômica do governo de Luiz Inácio Lula da Silva apresenta um novo pacote de ajuste fiscal com impacto estimado entre R$ 70 bilhões e R$ 80 bilhões, segundo técnicos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "O Globo",
+              "timesbrasil.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O pacote inclui uma regra para atrelar a expansão real dos gastos a 2% caso a dívida pública esteja em alta, proposta que deve constar em uma PEC.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "O Globo"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O presidente Luiz Inácio Lula da Silva descartou a hipótese de promover mudanças nos pisos de saúde e educação ou nos benefícios previdenciários e do BPC.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "O Globo"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Entre as medidas de arrecadação estão a elevação da CSLL para os bancos de 20% para 25% e uma taxação mínima de 10% de Imposto de Renda para produtores rurais com rendimento superior a R$ 600 mil.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "O Globo"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O governo brasileiro apresenta nesta segunda-feira um novo pacote fiscal com impacto estimado entre R$ 70 bilhões e R$ 80 bilhões, contendo medidas de contenção de despesas e aumento de arrecadação, incluindo regra para limitar gastos caso a dívida pública suba.",
+        "ressalvas": "As medidas dependem de tramitação e aprovação no Congresso Nacional por meio de Proposta de Emenda à Constituição (PEC) e projetos de lei.",
+        "lados": "",
+        "data_do_fato": "07/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, o fato central está amplamente confirmado pelas matérias fornecidas e os dados correspondem ao anúncio governamental reportado.",
+        "ajustes": [
+          "rebaixei \"O pacote inclui uma regra para atrelar a expansão …\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"O presidente Luiz Inácio Lula da Silva descartou a…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"Entre as medidas de arrecadação estão a elevação d…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Governo apresenta novo pacote fiscal com impacto de até R$ 80 bi e regra para atrelar gasto à evolução da dívida",
+          "url": "https://oglobo.globo.com/economia/noticia/2026/12/07/governo-apresenta-novo-pacote-fiscal-com-impacto-de-ate-r-80-bi-e-regra-para-atrelar-gasto-a-evolucao-da-divida.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Mon, 07 Dec 2026 02:00:00 GMT",
+          "trecho": "Parte do pacote será apresentado por meio de uma proposta de emenda à Constituição (PEC) de autoria do senador Jaques Wagner (PT-BA) e relatoria do senador Camillo Santana (PT-CE), que deve assumir a Casa Civil no quarto mandato de Lula. É nesta PEC que estará inserido o limite real de 2% dos gastos em caso de aumento da dívida. [...] Do lado da contenção de gastos, a proposta deve prever uma espécie de gatilho que limitará a expansão real de gastos a 2% caso a dívida pública esteja em alta. Em outubro, a dívida bruta chegou a 83,7% do PIB, maior patamar desde 2021. Ao longo do mandato de Lula 3, houve um salto de 12 pontos percentuais neste indicador, considerado elemento-chave para analisar as contas públicas pelos economistas. [...] A nova etapa do ajuste, porém, também deve incorporar medidas que aumentam a arrecadação, como o aumento da tributação sobre bancos e o agronegócio.",
+          "completo": "Governo apresenta novo pacote fiscal com impacto de até R$ 80 bi e regra para atrelar gasto à evolução da dívida Medidas também devem incluir aumento da tributação sobre bancos e o agronegócio O ministro do Planejamento, Bruno Moretti, e o ministro da Fazenda, Dario Durigan: 20% do bloqueio deve atingir emendas parlamentares A equipe econômica do presidente Luiz Inácio Lula da Silva apresenta nesta segunda-feira o novo pacote de ajuste fiscal que, segundo técnicos, deve ter um impacto entre R$ 70 bilhões e R$ 80 bilhões. Durante a semana passada, integrantes do governo e do Congresso já haviam sinalizado o plano de contenção de despesas que estará incluído no pacote, como o contingenciamento de emendas parlamentares, redução dos recursos do fundo partidário e pente-fino em benefícios previdenciários. A nova etapa do ajuste, porém, também deve incorporar medidas que aumentam a arrecadação, como o aumento da tributação sobre bancos e o agronegócio. Do lado da contenção de gastos, a proposta deve prever uma espécie de gatilho que limitará a expansão real de gastos a 2% caso a dívida pública esteja em alta. Em outubro, a dívida bruta chegou a 83,7% do PIB, maior patamar desde 2021. Ao longo do mandato de Lula 3, houve um salto de 12 pontos percentuais neste indicador, considerado elemento-chave para analisar as contas públicas pelos economistas. O presidente Lula, porém, descartou a hipótese levantada por parte da equipe econômica de promover mudanças nos pisos de saúde e educação. Na visão de aliados do petista, preservar as duas áreas é condição para que ele não seja acusado de “estelionato eleitoral”. — Enquanto eu for presidente, não haverá nem corte na saúde e nem na educação e nem mexer nos benefícios — afirmou no domingo, em live. O presidente admitiu, porém, que o governo poderá ampliar o pente-fino nos benefícios sociais para identificar pagamentos indevidos: — O que pode acontecer é que você vai fazer uma fiscalização mais rígida, então é preciso que a gente faça com seriedade uma investigação para garantir que todos aqueles que têm o direito recebam. O presidente indicou a integrantes do governo que não pretende alterar critérios de concessão dos benefícios previdenciários e do Benefício de Prestação Continuada (BPC), pago a idosos e pessoas com deficiência de baixa renda, nem as regras de reajuste do salário mínimo. Entre as medidas desenhadas pelo lado da arrecadação está a elevação de 20% para 25% da Contribuição Social sobre o Lucro Líquido (CSLL) para os bancos. Também está em elaboração a cobrança de taxação mínima de 10% de Imposto de Renda (IRPF) de produtores rurais com rendimento anual maior que R$ 600 mil. A ideia é alcançar os empresários mais ricos do agronegócio. As medidas foram apresentadas ao futuro ministro da Fazenda, Luiz Carlos Trabuco. Parte do pacote será apresentado por meio de uma proposta de emenda à Constituição (PEC) de autoria do senador Jaques Wagner (PT-BA) e relatoria do senador Camillo Santana (PT-CE), que deve assumir a Casa Civil no quarto mandato de Lula. É nesta PEC que estará inserido o limite real de 2% dos gastos em caso de aumento da dívida. Também haverá um projeto de lei com tramitação iniciada pela Câmara, de autoria de Paulo Pimenta (PT-RS) e é nele que devem ser incluídas as propostas de aumento da CSLL para bancos e de taxação do agro. As medidas devem vir acompanhadas de decreto presencial, segundo interlocutores do Planalto. As medidas terão como tripé assegurar o equilíbrio das contas públicas, estimular o crescimento da economia e os investimentos públicos. Por isso, o pacote está sendo chamado por líderes governistas de “medidas para o equilíbrio fiscal e investimento Mais recente Próxima Novo pacote fiscal será apresentado hoje e deve incluir medidas para ampliar investimento público Economia de Cada Dia Recomendadas para você Foto da Recomendação Fumar maconha pode causar câncer de testículo, anuncia Organização Mundial de Saúde Foto da Recomendação Antonio Banderas revela a receita de paella que aprendeu com a mãe: estes são os ingredientes e o segredo para prepará-la Foto da Recomendação Brax renegocia contrato com a FFU após crise com bets Foto da Recomendação Milei acusa Lula de prejudicar o Mercosul com política protecionista Foto da Recomendação Em visita ao Brasil, Samuel L. Jackson ganha pintura exclusiva do artista brasileiro Kobra; veja vídeo Foto da Recomendação Com aliados em ministérios, Camilo inaugura ‘República do Ceará’ no Lula 4 Foto da Recomendação Governador de Alagoas renuncia a menos de um mês fim do mandato; sucessor chama manobra de 'absurdo' Foto da Recomendação",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Governo prepara novo pacote de ajuste fiscal de até R$ 80 bi, mas mercado questiona alcance das medidas e teme avanço da dívida - Times Brasil | CNBC",
+          "url": "https://timesbrasil.com.br/brasil/economia-brasileira/governo-prepara-novo-pacote-de-ajuste-fiscal-de-ate-r-80-bi-mas-mercado-questiona-alcance-das-medidas-e-teme-avanco-da-divida",
+          "dominio": "timesbrasil.com.br",
+          "data": "Fri, 04 Dec 2026 12:57:44 GMT",
+          "trecho": "Siga o Times Brasil - Licenciado Exclusivo CNBC no Economia Brasileira Governo prepara novo pacote de ajuste fiscal de até R$ 80 bi, mas mercado questiona alcance das medidas e teme avanço da dívida Publicado 04/12/2026 • 09:57 Atualizado há 34 minutos",
+          "completo": "Siga o Times Brasil - Licenciado Exclusivo CNBC no Economia Brasileira Governo prepara novo pacote de ajuste fiscal de até R$ 80 bi, mas mercado questiona alcance das medidas e teme avanço da dívida Publicado 04/12/2026 • 09:57 Atualizado há 34 minutos",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Novo pacote fiscal de Lula: entenda as medidas em discussão",
+          "url": "https://investnews.com.br/economia/novo-pacote-fiscal-de-lula-entenda-as-medidas-em-discussao",
+          "dominio": "investnews.com.br",
+          "data": "Fri, 04 Dec 2026 13:53:00 GMT",
+          "trecho": "O resultado primário corresponde à diferença entre receitas e despesas do governo antes do pagamento dos juros da dívida pública. Quando as receitas superam as despesas, há superávit primário. Quando ocorre o contrário, há déficit primário. Segundo estimativas do governo, a primeira etapa pode melhorar o resultado primário de 2027 entre R$ 45,1 bilhões e R$ 56,1 bilhões. [...] 4. Revisão dos pagamentos de precatórios Os precatórios também aparecem entre os pontos em discussão. Eles são dívidas do poder público reconhecidas pela Justiça, cujo pagamento é determinado por decisão judicial definitiva. Quando uma pessoa ou empresa ganha uma ação contra a União, por exemplo, e não há mais possibilidade de recurso, o governo pode ser obrigado a pagar o valor por meio de um precatório. [...] Com a segunda fase, o Executivo pretende ampliar o esforço de ajuste das contas públicas, com potencial a",
+          "completo": "O governo acertou com os presidentes da Câmara dos Deputados, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União Brasil-AP), que as propostas seriam apresentadas ao Congresso nesta sexta-feira (4). A nova etapa deve incluir uma proposta de emenda à Constituição (PEC) e um projeto de lei. A intenção é iniciar a análise das medidas pelos parlamentares já na próxima semana. Segundo informações publicadas pela Bloomberg, a equipe econômica trabalha com uma estimativa de aproximadamente R$ 50 bilhões em redução de despesas e pelo menos R$ 20 bilhões em medidas para ampliar a arrecadação. A diferença entre as estimativas de R$ 70 bilhões e R$ 80 bilhões depende do conjunto de iniciativas que será efetivamente incluído no pacote. Quais medidas estão em discussão no novo pacote fiscal? 1. Corte de emendas parlamentares Uma das propostas em análise é reduzir os recursos destinados às emendas parlamentares. O governo discute a possibilidade de cortar até R$ 15 bilhões dessas verbas. As emendas são recursos do Orçamento federal indicados por deputados e senadores para financiar obras, projetos e serviços em estados e municípios. Na prática, permitem que os parlamentares direcionem dinheiro público para atender a demandas de suas bases eleitorais. A discussão envolve uma redução de aproximadamente 30% nas emendas obrigatórias. A medida, porém, depende de negociação com o Congresso, já que atinge diretamente recursos que os parlamentares utilizam para financiar projetos em suas regiões. Também há discussões sobre os recursos destinados aos fundos partidário e eleitoral, que financiam, respectivamente, o funcionamento dos partidos e as campanhas eleitorais. 2. Revisão de benefícios tributários Outra frente envolve a redução de benefícios fiscais concedidos pelo governo federal a empresas e setores da economia. Os benefícios tributários são mecanismos pelos quais a União deixa de arrecadar parte dos impostos que normalmente seriam cobrados. Isso pode ocorrer por meio de isenções, alíquotas reduzidas, deduções ou regimes especiais de tributação. A revisão dessas vantagens pode aumentar a arrecadação sem a necessidade de criar um novo imposto. O objetivo é reduzir as renúncias fiscais e ampliar a quantidade de recursos que efetivamente entram nos cofres públicos. O governo ainda precisa detalhar quais setores ou incentivos poderiam ser atingidos e qual seria o potencial de arrecadação da medida. 3. Mudanças nas despesas com Previdência e BPC O pacote também envolve discussões sobre mecanismos para conter o crescimento das despesas com aposentadorias, pensões e Benefício de Prestação Continuada (BPC). Uma das possibilidades é estabelecer metas para limitar o avanço desses gastos. A ideia seria criar mecanismos de controle que possam ser acionados caso as despesas cresçam acima de determinados parâmetros. A Previdência Social concentra uma parcela expressiva do Orçamento federal. Como os pagamentos de aposentadorias e pensões são despesas obrigatórias, o governo não pode simplesmente deixar de executá-los para cumprir uma meta fiscal. O BPC, por sua vez, garante o pagamento de um salário mínimo mensal a idosos com 65 anos ou mais e pessoas com deficiência de baixa renda. Diferentemente da aposentadoria, o benefício não exige contribuição prévia ao Instituto Nacional do Seguro Social (INSS). A discussão sobre o BPC envolve o crescimento das despesas com o programa e a possibilidade de estabelecer mecanismos para controlar sua evolução. Ainda não há definição sobre eventuais mudanças nas regras de concessão. É importante destacar que estabelecer metas para conter o crescimento das despesas não significa necessariamente reduzir o valor dos benefícios pagos atualmente. O alcance das medidas dependerá do texto final apresentado pelo governo. 4. Revisão dos pagamentos de precatórios Os precatórios também aparecem entre os pontos em discussão. Eles são dívidas do poder público reconhecidas pela Justiça, cujo pagamento é determinado por decisão judicial definitiva. Quando uma pessoa ou empresa ganha uma ação contra a União, por exemplo, e não há mais possibilidade de recurso, o governo pode ser obrigado a pagar o valor por meio de um precatório. Essas despesas pressionam o Orçamento porque representam compromissos financeiros que precisam ser cumpridos. A estimativa é que os pagamentos se aproximem de R$ 100 bilhões em 2027. Desse total, aproximadamente R$ 60 bilhões ficariam fora do limite de despesas considerado na meta fiscal, segundo informações publicadas pela Bloomberg. A discussão envolve encontrar formas de lidar com esse volume de pagamentos e seus efeitos sobre as contas públicas. O tema é relevante porque o tratamento fiscal dos precatórios interfere na avaliação do resultado das contas do governo. 5. Limites para despesas com programas sociais Outra possibilidade é estabelecer limites para as dotações orçamentárias de determinados programas sociais. A dotação orçamentária é o valor reservado no Orçamento pa",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Após vencer Copa do Brasil, Palmeiras embarca para o Mundial; conheça o Toluca, adversário do time brasileiro",
+      "veiculo": "O GLOBO",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUDcxWjNkRmwyN3hlYlJtWnNJNFAzTHl1RlFGYUFMR3B3bXMzU1hPTHB1TDgxZGI4ZzIyVjg3ZjBfd3A3enVqMl94ZUdja2VvVUU1Y2MwUkZnVG5mQm1ENFpaNi1ONTE2aFZ5WW1LRnFzTC0xd21rMERLdmktWV9RUTZyQktwTnVUejlpT1RjWDlxRGNBdzJkbzkwTDc2dmxGdndqdXlYczRaRU9TZEctM0xBZVNjUUppY2JPUDFVMkhXZWRwbE9hT3JRYzVTQkYxOUtuQjFOYzI1N29PeERubkwtRklZN21hejIwS2ZNVVdaWnFBNkpGbQ?oc=5",
+      "assunto": "Palmeiras embarca para o Mundial após vencer a Copa do Brasil",
+      "editoria": "esportes",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Palmeiras venceu o Grêmio por 2 a 1 e conquistou o título da Copa do Brasil de 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "palmeiras.com.br",
+              "O Globo",
+              "sportsbettingdime.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A partida final foi realizada neste domingo (06) no Estádio Mané Garrincha, em Brasília (DF).",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "palmeiras.com.br",
+              "sportsbettingdime.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Os gols da vitória do Palmeiras foram marcados por Flaco López e Jhon Arias.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "palmeiras.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O Palmeiras conquistou a competição pela quinta vez em sua história.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "palmeiras.com.br",
+              "O Globo"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Palmeiras venceu o Grêmio por 2 a 1 neste domingo (06), no Mané Garrincha, e conquistou o pentacampeonato da Copa do Brasil.",
+        "ressalvas": "Detalhes sobre a viagem para o Mundial e o adversário Toluca mencionados na manchete principal do GLOBO não estão detalhados nas matérias do corpo fornecidas.",
+        "lados": "",
+        "data_do_fato": "06/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central da conquista da Copa do Brasil pelo Palmeiras sobre o Grêmio está amplamente confirmado por fontes oficiais e jornalísticas recentes, sem extrapolações.",
+        "ajustes": [
+          "rebaixei \"A partida final foi realizada neste domingo (06) n…\" (só 0 veículo reconhecido entre palmeiras.com.br, sportsbettingdime.com)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Palmeiras vence Grêmio no Mané Garrincha e se torna pentacampeão da Copa do Brasil – Palmeiras",
+          "url": "https://palmeiras.com.br/noticias/palmeiras-vence-gremio-no-mane-garrincha-e-se-torna-pentacampeao-da-copa-do-brasil",
+          "dominio": "palmeiras.com.br",
+          "data": "Sun, 06 Dec 2026 21:00:00 GMT",
+          "trecho": "O Palmeiras venceu o Grêmio por 2 a 1 (gols de Flaco López e Jhon Arias), neste domingo (06), no Mané Garrincha, em Brasília (DF), e conquistou o título da Copa do Brasil pela 5ª vez na história, alcançando Grêmio e Flamengo, ambos com cinco, e ficando atrás apenas do Cruzeiro, com seis. Este é o 14º título do Verdão desde 2020, período em que se sagrou tricampeão da Libertadores (2020, 2021 e 2026), bicampeão brasileiro (2022 e 2023), pentacampeão paulista (2020, 2022, 2023, 2024 e 2026), [...] O Palmeiras está invicto há cinco jogos em Brasília (DF): vitórias sobre Flamengo, na Supercopa do Brasil de 2023, e Vasco, no Campeonato Brasileiro de 2024, empate com o Água Santa, no Campeonato Paulista de 2025, nova vitória sobre o Vasco, no Brasileiro de 2025, e vitória sobre o Grêmio, na Copa do Brasil de 2026. [...] 2023, 2024 e 2026), bicampeão da Copa do Brasil (2020 e 2026) e campeão da",
+          "completo": "Departamento de Comunicação O Palmeiras venceu o Grêmio por 2 a 1 (gols de Flaco López e Jhon Arias), neste domingo (06), no Mané Garrincha, em Brasília (DF), e conquistou o título da Copa do Brasil pela 5ª vez na história , alcançando Grêmio e Flamengo, ambos com cinco, e ficando atrás apenas do Cruzeiro, com seis. Este é o 14º título do Verdão desde 2020 , período em que se sagrou tricampeão da Libertadores (2020, 2021 e 2026), bicampeão brasileiro (2022 e 2023), pentacampeão paulista (2020, 2022, 2023, 2024 e 2026), bicampeão da Copa do Brasil (2020 e 2026) e campeão da Supercopa do Brasil (2023) e da Recopa Sul-Americana (2022). Clique aqui para ver a ficha técnica, estatísticas e tudo sobre o jogo! O Palmeiras registra atualmente a maior sequência de vitórias em confrontos de mata-mata na história do clube: são 12 triunfos consecutivos em 2026, superando a antiga marca recorde de 10 triunfos obtida entre 2020 e 2021. O Palmeiras está invicto há cinco jogos em Brasília (DF): vitórias sobre Flamengo, na Supercopa do Brasil de 2023, e Vasco, no Campeonato Brasileiro de 2024, empate com o Água Santa, no Campeonato Paulista de 2025, nova vitória sobre o Vasco, no Brasileiro de 2025, e vitória sobre o Grêmio, na Copa do Brasil de 2026. No retrospecto geral de jogos, o Palmeiras alcançou a 50ª vitória sobre o Grêmio (são 50 triunfos contra 23 derrotas, além de 39 empates). O Tricolor é o 18º clube que o Verdão mais venceu na história , logo atrás do Flamengo, 17º com 50, sendo o 5º fora do estado de São Paulo (atrás só dos cariocas Vasco, com 67, Fluminense, com 66, Botafogo, com 54, e Flamengo, com 50). MARCAS INDIVIDUAIS &gt; A comissão técnica portuguesa já disputou 80 confrontos de mata-mata ou valendo taça pelo Palmeiras (obteve 58 classificações ou títulos, quatro empates e 18 eliminações ou vice-campeonatos). Em Copa do Brasil, são 19 confrontos, dois títulos, 12 classificações e cinco eliminações. &gt; No geral, Abel Ferreira é o técnico com mais títulos na história do Palmeiras, com 13, seguido por Oswaldo Brandão, com 10, e Vanderlei Luxemburgo, com oito. É também o técnico estrangeiro com mais títulos no futebol brasileiro , seguido pelo uruguaio Felix Magno, com oito. &gt; Entre todos os campeões da história do Palmeiras no geral, Gustavo Gómez abriu mais vantagem na liderança (soma 15, seguido por Ademir da Guia, Dudu atacante, Junqueira, Marcos Rocha, Mayke, Raphael Veiga e Weverton, todos com 12), Piquerez pulou da 14ª à 9ª posição (tem 11, ao lado de Lima, Luan, Rony, Zé Rafael e Waldemar Fiume) e Murilo pulou do 17º ao 15º posto (tem dez, ao lado de Dudu meio-campista e Gabriel Menino). Do atual elenco, os mais próximos do trio são Marcelo Lomba e Flaco López, com sete cada. &gt; Gómez ainda entrou para a lista dos bicampeões de Copa do Brasil pelo Palmeiras (ao lado do goleiro Jailson, campeão em 2015 e 2020, e do meio-campista Valdivia, campeão em 2012 e 2015), Murilo se isolou na 4ª posição entre os zagueiros com mais títulos pelo Verdão no total (soma dez, atrás de Luan, com 11, Junqueira, com 12, e Gustavo Gómez, com 15) e Piquerez encostou nos líderes entre os laterais mais campeões pelo clube (soma 11 contra 12 de Marcos Rocha e Mayke). &gt; Gustavo Gómez superou Cléber e alcançou a 6ª posição no ranking de palmeirenses com mais partidas na Copa do Brasil (soma 30, ao lado de Weverton e Zinho) e também superou o próprio Cléber e alcançou a 6ª posição em vitórias pelo clube na competição (soma 18, ao lado de Marcos). &gt; Murilo superou Luan e se isolou na 9ª posição entre os zagueiros com mais triunfos pelo Palmeiras na história (157). &gt; Jhon Arias superou Armero e se isolou na 6ª posição da lista de colombianos com mais triunfos pelo Palmeiras (35). Também superou Richard Ríos e alcançou Asprilla na 4ª posição entre os colombianos com mais bolas na rede pelo clube (12). &gt; Flaco López alcançou Raphael Veiga e Viola na 6ª posição entre os maiores artilheiros do Palmeiras na Copa do Brasil (sete gols). Também superou Canhotinho e Julinho Botelho e se isolou na 26ª posição entre os maiores artilheiros da história do clube (82) e superou Keirrison e alcançou a si próprio na 4ª posição entre os palmeirenses com mais bolas na rede em uma mesma temporada neste século (25, ao lado da marca de 25 gols que atingiu em 2025).",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Análise: Palmeiras domina o Grêmio, é penta merecidamente da Copa do Brasil e viaja com moral para o Intercontinental",
+          "url": "https://oglobo.globo.com/esportes/noticia/2026/12/06/analise-palmeiras-domina-o-gremio-e-penta-merecidamente-da-copa-do-brasil-e-viaja-com-moral-para-o-intercontinental.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Mon, 07 Dec 2026 00:00:00 GMT",
+          "trecho": "Neste domingo, o alviverde conquistou a Copa do Brasil pela quinta vez em sua história, com vitória dominante dominante por 2 a 1 sobre o Grêmio, no Mané",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Grêmio X Palmeiras Prévia, Estatísticas e Análise na Final da Copa do Brasil",
+          "url": "https://www.sportsbettingdime.com/br/noticias/futebol/gremio-x-palmeiras-copa-do-brasil-2026",
+          "dominio": "sportsbettingdime.com",
+          "data": "Sun, 06 Dec 2026 11:00:00 GMT",
+          "trecho": "Neste domingo, 6 de dezembro, Grêmio e Palmeiras se enfrentam pela grande final da Copa do Brasil 2026. Pela primeira vez, a decisão será disputada em jogo",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Abel compara desafio do Palmeiras no Mundial à escalada no Everest",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQUxJc0hnVnVrX3c5ZHFYcFJnbk5fNjRpMHAtQlFKa3A3MVVZcmtsb0RPZW00T01fNm9sWGJJY0NFWE9ndFoyMFFMaFFXQi1QR3BOTVloeEZCZVN6UW1zUk5ROWFRQ1ZuWGxNMzF0TFlVUEpZUjZRamVJZkJGN3loMzdrMW9vSzB6REZfTFNUMU45NFNRTVdpWkFFdzBqMEI0U1lnWlpzNVNNRmVvMmFBbnhkMjRaU2IwemdjVGNpaDd1MXNwaDJZeW1B?oc=5",
+          "dominio": "uol.com.br",
+          "data": "2026-12-07",
+          "trecho": "Abel compara desafio do Palmeiras no Mundial à escalada no Everest",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Rival do Palmeiras no Mundial, Toluca é eliminado do Campeonato Mexicano",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeDNMOWs0M0UyUmNBT2hEMFlmakg1aFVSZjJZQ1RfQnZYVmFuYmMyRGloeWhGcVRLeU1oaGx6UnFEMk1NaldqNVBIa0E5aWxjdjg0RzFQM3lWN2E3YU1SZGhfZFpneENUWVpzS011aHFoaE5JVk95UUZ3VEV1Y2VaZmhMWTBzVEJxYzBsU0g2c2dnY1BXRFgxUWlXYWFscXZONXp6WHhHSEx0azJhZjlWM1VScDlhY01fcEo1N3F3WnZ3cF84OGpEb04wWTh0WkE?oc=5",
+          "dominio": "band.com.br",
+          "data": "2026-12-06",
+          "trecho": "Rival do Palmeiras no Mundial, Toluca é eliminado do Campeonato Mexicano",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Palmeiras no Mundial do Catar: horário da estreia contra o Toluca e chaveamento até o PSG",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdFZFbUhxV0xFcDZjS0FKWGkyUFZuVXhkMUlpQVVEZ0pQVDBMUGowa1ZCSmpPSHlwQjhYdHNHM2hXNHFUNThmWlBzOHBtU2N1dlN5eXUtNzNKOG43cXVOSmltSlo2MmFQYWdKSDMyWERJSURqM1p1X1ltVW52NmJ0S3lMY0prUXdrUjNvaHh1MzJvOE0?oc=5",
+          "dominio": "brasileirao.com.br",
+          "data": "2026-12-07",
+          "trecho": "Palmeiras no Mundial do Catar: horário da estreia contra o Toluca e chaveamento até o PSG",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Rival do Palmeiras no Intercontinental, Toluca é eliminado com time alternativo do Mexicano",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPZm55OW50UzVjVkhHLThobndoU24ySy1TMkVPUHV0YlJBbzMxR3RDOUEyYkd3VHZMS3pBSVhUaEFQSExyWHA5VTBnSGxnRnBNeFpjY0tnN0tlY0VVelg3ZkYyVjlBbVRyZS1ONzdtdkFSYi1vczllSmp2dzhIUzNjc05OMTFlVUZOQTZ6Nk1kbTN6VjFBZldkZkJ2dWZ2am00T3M5dGxOQ0tDckEyQzRIMEdla2ZNZGFwTllSMS1nR2lwbG5jZ0RFTFNZSFI1ZWhtbjBSUTRrYVp5dUx2TktWV2ZCUENRUDFxYU95aEx0YkJUaDh5MGJRbEdDTWRMcnZwOTFab3RuRGpTSXJw?oc=5",
+          "dominio": "itatiaia.com.br",
+          "data": "2026-12-06",
+          "trecho": "Rival do Palmeiras no Intercontinental, Toluca é eliminado com time alternativo do Mexicano",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Calendário econômico: decisões de juros no Brasil e nos EUA são destaques da semana",
+      "veiculo": "InfoMoney",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeXBzZndPZWJBeWNHcWEwMzNsTEhCRjlhamRfXzdBeVRrNkhLTTFqRm1LelFnN3l4T2ZjNzVvRy0xc1pkV2dwbkhPdjRBVllmc2YwTV9kR2ZQNk9pN2RBMEExa0xtNS1ObGlSc1RQOXNtMUZYU2hsY3dfYW55QXo0RUhsVmVuSGI4TFAwQmtBU2tVSm52TWIyYzZxdkFNZjV2eEhQM3JyT0ZxM3BjUnZjN1YwWG9XZGtw0gG-AUFVX3lxTE9kZGdCNmJCeTU4cWsydFRxbXFuOUc4U1BoUjI4eWJVNkxyUEZzYTZWTWdLMGh5czR5S0lqZzNTR3JZOU1OdEhPSGtUUVVUZGd6ZFRaYzdNN082allEamhPYWZ1bTVaRmpSdTVnMWZnOHh3S2xkaEV5M3dnLVFuUzBzT1JNVXh2S0I5RElDTkJ6SHdfcVpGTVhZZTBfbUdQTkE0ZFVZaHUwUVA5Z3NveXhhNlFhZWZPclY1UkM4bnc?oc=5",
+      "assunto": "Mercado aguarda decisões cruciais de juros no Brasil e EUA",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "As decisões de política monetária do Copom no Brasil e do Federal Reserve nos Estados Unidos na quarta-feira (9) são os grandes destaques do calendário econômico da semana entre 7 e 11 de dezembro de 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "esmaelmorais.com.br",
+              "Estadão",
+              "InfoMoney",
+              "Veja"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "A expectativa do mercado é de manutenção da taxa Selic em 13,75% ao ano pelo Banco Central brasileiro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "esmaelmorais.com.br",
+              "Estadão",
+              "Veja"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A agenda econômica brasileira da semana também inclui a divulgação do IPCA, das vendas no varejo, do setor de serviços e do IBC-Br.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "esmaelmorais.com.br",
+              "Estadão",
+              "Veja"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O calendário econômico da semana entre 7 e 11 de dezembro de 2026 tem como principal destaque a Superquarta do dia 9, com as decisões de juros do Copom no Brasil e do Federal Reserve nos Estados Unidos.",
+        "ressalvas": "A matéria [1] menciona equivocadamente datas de 2022 em um trecho, mas o contexto geral e as demais matérias confirmam que o calendário refere-se a dezembro de 2026.",
+        "lados": "",
+        "data_do_fato": "07/12/2026 a 11/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia sobre o calendário econômico e as decisões de juros da Superquarta está amplamente confirmada por múltiplas fontes confiáveis.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Semana traz decisão de juros no Brasil e nos Estados Unidos",
+          "url": "https://www.esmaelmorais.com.br/calendario-economico-decisao-juros-brasil-eua-semana",
+          "dominio": "esmaelmorais.com.br",
+          "data": "Mon, 07 Dec 2026 00:21:34 GMT",
+          "trecho": "O grande destaque do calendário econômico entre os dias 7 e 11 de novembro de 2022 será a Superquarta, no dia 9, quando o Brasil e os Estados Unidos anunciam suas decisões de política monetária. A informação é do InfoMoney. No Brasil, o Comitê de Política Monetária (Copom) do Banco Central toma mais uma decisão sobre a trajetória dos juros, após interromper a queda iniciada neste ano. Todo o mercado espera que a taxa Selic seja mantida em 13,75%, em uma decisão unânime, segundo a publicação. [...] Nos Estados Unidos, a agenda começa na terça-feira com a divulgação da balança comercial de outubro. O destaque fica na quarta-feira, quando as atenções se voltam para a decisão de política monetária do Banco Central americano, com taxa de juros prevista em 4,25%. Já na quinta-feira, serão publicados os pedidos semanais de auxílio-desemprego e o resultado fiscal mensal, referente a novembro. es",
+          "completo": "O grande destaque do calendário econômico entre os dias 7 e 11 de novembro de 2022 será a Superquarta, no dia 9, quando o Brasil e os Estados Unidos anunciam suas decisões de política monetária. A informação é do InfoMoney. No Brasil, o Comitê de Política Monetária (Copom) do Banco Central toma mais uma decisão sobre a trajetória dos juros, após interromper a queda iniciada neste ano. Todo o mercado espera que a taxa Selic seja mantida em 13,75%, em uma decisão unânime, segundo a publicação. Para o Itaú, o Copom também não deve fazer alterações significativas na descrição do balanço de riscos ou em sua sinalização para as próximas reuniões. De acordo com os analistas, o Comitê deve reiterar que o contexto atual apresenta um cenário desafiador para a política monetária e exige serenidade e cautela em sua condução, caracterizado por uma taxa Selic significativamente contracionista, incertezas em torno do cenário base, maiores expectativas de inflação e uma desaceleração mais acentuada da atividade econômica. O banco destaca que, desde a última decisão de política monetária, o ambiente externo permaneceu adverso, apesar de alguma queda nos preços do petróleo. No cenário doméstico, o Itaú aponta uma moderação mais acentuada na atividade econômica e sinais mais claros de arrefecimento no mercado de trabalho. Nos Estados Unidos, o Comitê Federal de Mercado Aberto (Fomc, na sigla em inglês) deve seguir no ciclo de alta da taxa de juros no país. Para o Bradesco, a entidade monetária deverá decidir por uma alta de 0,25 ponto percentual, acompanhada da sinalização de mais um aumento em janeiro, após a projeção prévia do banco de uma pausa no ciclo. A taxa de juros americana é esperada em 4,25%. A agenda doméstica abre a semana com a divulgação do Índice Geral de Preços – Disponibilidade Interna (IGP-DI) de novembro, pela Fundação Getulio Vargas (FGV), além do Relatório Focus, do Banco Central, e dos dados semanais da balança comercial, publicados pela Secretaria de Comércio Exterior (Secex). Também estão previstos os números de produção e venda de veículos da Associação Nacional dos Fabricantes de Veículos Automotores (Anfavea). Na terça-feira, a agenda reúne o IPC-S, da FGV, e a Pesquisa Mensal de Comércio de outubro, do Instituto Brasileiro de Geografia e Estatística (IBGE), que tem projeção de queda de 0,5% na comparação mensal. A aguardada quarta-feira traz as divulgações do IPC semanal da Fundação Instituto de Pesquisas Econômicas (Fipe), a primeira prévia de dezembro do IGP-M e a Pesquisa Industrial Mensal – Regional, referente a outubro. O Banco Central também apresenta os dados semanais do fluxo cambial e o Índice de Commodities Brasil (IC-Br), de novembro. O principal compromisso do dia será a decisão de política monetária do Banco Central, com expectativa de taxa de juros em 13,75%. Na quinta-feira, o IBGE publica a Pesquisa Mensal de Serviços de outubro, cuja projeção é de estabilidade, com variação de 0,0% na comparação mensal. A semana se encerra com a divulgação do IPCA de novembro, na sexta-feira, com expectativa de alta de 0,37% na comparação mensal, e o índice de atividade econômica IBC-Br, referente a outubro, com projeção de crescimento de 0,5% na mesma base de comparação. Também está prevista a divulgação do Índice de Confiança do Empresário Industrial (ICEI), pela Confederação Nacional da Indústria (CNI). Nos Estados Unidos, a agenda começa na terça-feira com a divulgação da balança comercial de outubro. O destaque fica na quarta-feira, quando as atenções se voltam para a decisão de política monetária do Banco Central americano, com taxa de juros prevista em 4,25%. Já na quinta-feira, serão publicados os pedidos semanais de auxílio-desemprego e o resultado fiscal mensal, referente a novembro. esmaelmorais-128x128 Jornalista e Advogado. Especialista em política nacional e bastidores do poder. Desde 2009 é autor do Blog do Esmael. Blog do Esmael . Republicação permitida com crédito e link para esta página.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Copom, Fed e IPCA marcam calendário econômico da semana - Estadão",
+          "url": "https://www.estadao.com.br/einvestidor/cenarios-e-mercado/super-quarta-e-destaque-na-agenda-da-semana-copom-e-fed-tomam-a-ultima-decisao-sobre-juros-de-2026",
+          "dominio": "estadao.com.br",
+          "data": "Sun, 06 Dec 2026 09:00:00 GMT",
+          "trecho": "No Brasil, a Selic chega à reunião em 13,75% ao ano, patamar mantido pelo Banco Central (BC) em novembro depois do corte realizado em setembro. Nos Estados Unidos, a faixa dos Fed Funds está entre 3,75% e 4,00%, após o Federal Open Market Committee (FOMC) manter os juros em outubro por dez votos a dois. As duas dissidências naquele encontro defenderam uma alta de 0,25 ponto percentual. [...] Na reunião de novembro, o Copom manteve os juros e destacou uma combinação de inflação ainda elevada, expectativas afastadas da meta e desaceleração mais intensa da atividade econômica. A ata classificou a Selic como “substancialmente contracionista” e reforçou a necessidade de cautela na condução da política monetária. A coincidência das decisões de juros de Brasile EUA no mesmo dia é chamada de “Super Quarta” pelo mercado financeiro. [...] O calendário econômico de 7 a 11 de dezembro tem a Super Qu",
+          "completo": "Gerando resumo Calendário econômico de 7 a 11 de dezembro tem decisões do Copom e do Fed, IPCA, inflação dos EUA, varejo, serviços e IBC-Br O calendário econômico de 7 a 11 de dezembro tem a Super Quarta como protagonista. Neste dia (9), o Comitê de Política Monetária (Copom) e o Federal Reserve (Fed, o banco central norte-americano) tomam suas últimas decisões de juros de 2026, mas sem conhecer ainda os principais índices de inflação de novembro de seus países. O Índice de Preços ao Consumidor (CPI, na sigla em inglês) dos Estados Unidos será divulgado apenas na quinta-feira (10), enquanto o Índice Nacional de Preços ao Consumidor Amplo (IPCA) brasileiro sai na sexta (11). No Brasil, a Selic chega à reunião em 13,75% ao ano, patamar mantido pelo Banco Central (BC) em novembro depois do corte realizado em setembro. Nos Estados Unidos, a faixa dos Fed Funds está entre 3,75% e 4,00%, após o Federal Open Market Committee (FOMC) manter os juros em outubro por dez votos a dois. As duas dissidências naquele encontro defenderam uma alta de 0,25 ponto percentual. A semana não se resume aos bancos centrais. O Brasil divulga vendas do varejo na terça, serviços na quinta e, na sexta, IPCA e Índice de Atividade Econômica do Banco Central (IBC-Br) . China, zona do euro, Austrália, Nova Zelândia e Canadá também aparecem na agenda entre indicadores de atividade, inflação e decisões de política monetária. Confira os principais eventos. Segunda-feira, 7 de dezembro A semana começa com uma atualização do crescimento europeu. A Eurostat divulga as estimativas regulares do Produto Interno Bruto (PIB) da zona do euro no terceiro trimestre. A leitura anterior mostrou expansão de 0,4% frente ao segundo trimestre e de 1,3% em relação ao mesmo período de 2025. A publicação de segunda-feira poderá revisar esses números e acrescentar detalhes sobre a composição da atividade. Também entram na agenda as reservas internacionais da China e uma nova leitura do PIB japonês do terceiro trimestre. Terça-feira, 8 de dezembro O varejo coloca a atividade brasileira de volta no centro da agenda. O Instituto Brasileiro de Geografia e Estatística (IBGE) publica a Pesquisa Mensal de Comércio referente a outubro. Em setembro, o volume de vendas do varejo avançou 0,2% frente a agosto e 1,7% na comparação anual. A divulgação de outubro está confirmada no calendário oficial do instituto para terça-feira. No exterior , a China divulga sua balança comercial de novembro. Austrália e Nova Zelândia também têm decisões de política monetária previstas, enquanto os índices de preços ao consumidor e ao produtor chineses entram no calendário já na noite de terça-feira no horário de Brasília. Quarta-feira, 9 de dezembro A quarta-feira concentra as principais decisões da semana. Nos Estados Unidos, termina a reunião de dois dias do FOMC , colegiado responsável pela política monetária norte-americana. Além da decisão sobre os Fed Funds , o Fed publica novas projeções econômicas e realiza a tradicional entrevista coletiva após o encontro. A reunião está oficialmente marcada para 8 e 9 de dezembro. A faixa atual dos juros norte-americanos é de 3,75% a 4,00% ao ano. Na reunião anterior, em outubro, o Fed decidiu mantê-la nesse nível. O placar foi de dez votos a dois, com Lisa Cook e Beth Hammack defendendo uma elevação de 0,25 ponto percentual. Horas depois, o Copom anuncia sua própria decisão. O comitê do Banco Central se reúne nos dias 8 e 9 de dezembro, encerrando o calendário de reuniões de 2026. A Selic está atualmente em 13,75% ao ano . Na reunião de novembro, o Copom manteve os juros e destacou uma combinação de inflação ainda elevada, expectativas afastadas da meta e desaceleração mais intensa da atividade econômica. A ata classificou a Selic como “substancialmente contracionista” e reforçou a necessidade de cautela na condução da política monetária. A coincidência das decisões de juros de Brasile EUA no mesmo dia é chamada de “ Super Quarta ” pelo mercado financeiro. O Banco do Canadá também anuncia sua decisão de juros na quarta-feira. Quinta-feira, 10 de dezembro Um dia depois do Fed, chega a inflação norte-americana de novembro. O Bureau of Labor Statistics (BLS, escritório de estatísticas trabalhistas dos Estados Unidos) divulga o CPI . O indicador mede a variação dos preços pagos pelos consumidores norte-americanos e está entre as principais referências utilizadas para acompanhar a trajetória da inflação no país. Em outubro, o CPI avançou 0,4% no mês, enquanto o núcleo, que exclui alimentos e energia, subiu 0,3%. O BLS confirma a divulgação referente a novembro para 10 de dezembro. No Brasil, o IBGE publica a Pesquisa Mensal de Serviços de outubro. Em setembro, o volume do setor recuou 0,1% frente a agosto e também 0,1% na comparação com setembro de 2025. Foi a primeira queda interanual após 29 meses consecutivos de resultados positivos. A divulgação de outubro está oficialmente programada para quinta-feira. Sexta-feira, 11 de dezembro A semana termina c",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Calendário econômico: decisões de juros no Brasil e nos EUA são destaques da semana",
+          "url": "https://www.infomoney.com.br/mercados/calendario-economico-decisao-de-juros-no-brasil-e-nos-eua-e-destaque-da-semana",
+          "dominio": "infomoney.com.br",
+          "data": "Sun, 06 Dec 2026 19:00:00 GMT",
+          "trecho": "econômico: decisões de juros no Brasil e nos EUA são destaques da semana. O grande destaque da semana entre 7 e 11 de dezembro será a SuperQuarta, no dia 9.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Super Quarta: Fed e Copom decidem juros em semana de inflação e indicadores econômicos | VEJA",
+          "url": "https://veja.abril.com.br/coluna/macro-intelligence/super-quarta-fed-e-copom-decidem-juros-em-semana-de-inflacao-e-indicadores-economicos",
+          "dominio": "veja.abril.com.br",
+          "data": "Fri, 04 Dec 2026 19:00:43 GMT",
+          "trecho": "A agenda econômica da próxima semana será marcada pelas decisões de política monetária nos Estados Unidos e no Brasil. Na quarta-feira, 9, o Federal Reserve (Fed) e o Comitê de Política Monetária (Copom) anunciam suas decisões sobre os juros. Enquanto o banco central americano deve elevar a taxa básica em 0,25 ponto percentual, para o intervalo de 4% a 4,25% ao ano, a expectativa é de manutenção da Selic em 13,75% ao ano pelo Banco Central brasileiro. [...] Além das decisões de juros, a agenda reúne indicadores importantes de inflação e atividade. Nos Estados Unidos, o destaque é o índice de preços ao consumidor (CPI), na quinta-feira, 10. No Brasil, o mercado acompanha os dados de vendas no varejo, do setor de serviços, o IPCA e o IBC-Br. No exterior, também entram no radar os números do PIB da zona do euro e do Japão, os dados de comércio e inflação da China e os indicadores de ativida",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Brasileiro recrutado pelo Exército da Rússia está preso na Ucrânia: 'a última notícia que tive', diz esposa",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQU1ST2RsQXlZQ1V0UXRDUkg1X2I5R2tmNXhodG5PYmdhbEpsT1NDTGFLOFVNS2UzT2RzSEZuRWxETGk5YXZ4cVBUM3gwYndhWWZaU3MwWXdOTmc4VkVrVHdZYWtiQmUxdGxSOXd2ZjdveGllVW00MmtCLURya3pnMUU3akpQdTBfUDlMRVVMR1lpai0zek9SQ0NmWVJZNGdCZVhOQnZlSWdvWEhBcE1IY05mRG1GSkNZZVFmRVNZblctUFdlYVpMdC1maVRNbGJJeVByTDV5SHNmWDNMNjJPMjVybjJUUzU2T0Mtd2ZDMnc4Z9IBgAJBVV95cUxOc0Z4Z0wzSk5iazlsaDVqNGRZVVo3QlhrbVQxRXVmcWhiOXVoaDlKRV9zRFNUSVg2RFozQ2lKcjJTLWpOaHhkN2RoYXA4a3pTcTYyYmRuWXpZMDRKbWZydEVPNl9nVHowUUpBRXpUZEI3SUdES1hLQUJpSGlrdjZQUS1KdjV1bXI4VEtoMzhXU3FGUklVOXkyYUNpazhuVWltakh4Mlh2WHVtNDRaY2RCTTVScFVYR3lpYjRUYzdTT0FMM1Z1YXc0SDlWV3BFOFRJbF81Q3NJUTg5TEpDWGVuZW5vNTlDOXp5WFBUcDNub0RrUk1GbzhYT0JFeVA4bEZN?oc=5",
+      "assunto": "Brasileiro recrutado pelo Exército russo está preso na Ucrânia",
+      "editoria": "mundo",
+      "nota": 8,
+      "violencia": true,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Um brasileiro de 30 anos recrutado pelo Exército da Rússia está preso na Ucrânia, segundo relato de sua esposa.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "folhadecuritiba.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A esposa soube da detenção por meio de mensagens e cartas enviadas pela Cruz Vermelha Internacional.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Itamaraty informou que tem ciência da situação, acompanha o caso e está em contato com a família.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Um brasileiro recrutado pelo Exército da Rússia está preso na Ucrânia, segundo informou sua esposa após receber avisos da Cruz Vermelha.",
+        "ressalvas": "A esposa não sabe em qual região ele está preso nem o motivo exato da detenção.",
+        "lados": "",
+        "data_do_fato": "07/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, o fato central está confirmado por matéria detalhada de grande veículo e corroborado por outra fonte.",
+        "ajustes": [
+          "rebaixei \"A esposa soube da detenção por meio de mensagens e…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"O Itamaraty informou que tem ciência da situação, …\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Brasileiro que saiu de RR com promessa de emprego na Rússia está preso | G1",
+          "url": "https://g1.globo.com/rr/roraima/noticia/2026/12/07/brasileiro-recrutado-pelo-exercito-da-russia-esta-preso-na-ucrania-a-ultima-noticia-que-tive-diz-esposa.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Mon, 07 Dec 2026 06:05:22 GMT",
+          "trecho": "Adicionar O brasileiro Marcelo Alexandre da Silva Pereira, de 30 anos, recrutado pelo Exército da Rússia para lutar na guerra contra a Ucrânia, está preso, segundo a esposa dele, Gisele Pereira, de 25 anos, que mora em Boa Vista. Ela afirmou que soube da detenção por meio de uma mensagem enviada pela Cruz Vermelha, organização humanitária internacional que atua na proteção de prisioneiros de guerra. [...] Uma reportagem do jornal americano \"The New York Times\" publicada em novembro, relata que dezenas de brasileiros foram atraídos por recrutadores também brasileiros para se juntarem ao Exército russo, com a promessa de pagamento de US$ 50 mil (cerca de R$ 287 mil) a US$ 100 mil (R$ 574 mil). [...] A proposta indicava que eles assumiriam funções longe da linha de frente — por exemplo em cozinhas ou no conserto de armas. No entanto, ao chegarem à Rússia, eles foram enviados diretamente par",
+          "completo": "Família de brasileiro diz que ele foi atraído para trabalhar como motorista e acabou obrig Família de brasileiro diz que ele foi atraído para trabalhar como motorista e acabou obrig Adicione o g1 como Fonte Preferida no Google Adicionar O brasileiro Marcelo Alexandre da Silva Pereira , de 30 anos, recrutado pelo Exército da Rússia para lutar na guerra contra a Ucrânia, está preso , segundo a esposa dele, Gisele Pereira , de 25 anos, que mora em Boa Vista. Ela afirmou que soube da detenção por meio de uma mensagem enviada pela Cruz Vermelha, organização humanitária internacional que atua na proteção de prisioneiros de guerra. Gisele disse que soube da prisão de Marcelo em junho, também por meio da Cruz Vermelha . Antes disso, a última vez que conseguiu falar com o marido foi em maio, cinco meses atrás. Em outubro, ela recebeu uma carta escrita por ele. No texto, Marcelo dizia estar \"bem\" e acreditar que voltaria para casa em breve. Contexto : Marcelo morava em Boa Vista com Gisele e os três filhos pequenos. Há um ano, no dia 30 de novembro de 2025, ele deixou a família após aceitar uma proposta de emprego para trabalhar como motorista. Segundo a esposa, quando chegou à Rússia ele foi obrigado a assinar um contrato com o Ministério da Defesa russo para servir no Exército. \"O último contato que tive com ele mesmo foi dia 10 de maio \\[de 2026], que ele falou assim: 'Eu vou para uma missão e dentro de 14 dias eu tô de volta'. E ele nunca chegou\", explicou Gisele. Na carta recebida por Gisele, escrita por Marcelo em um papel timbrado da Cruz Vermelha, ele demonstrou esperança de voltar para casa em breve: \"Escrevendo para mandar notícias, dizer que estou bem, com esperança de sair daqui em pouco tempo, peço que responda essa carta e mande notícias de como estão as coisas por aí\". ✉️ Quando o combatente é feito prisioneiro de guerra, o Comitê Internacional da Cruz Vermelha coleta e entrega cartas breves contendo apenas notícias familiares . A Terceira Convenção de Genebra garante aos presos o direito de enviar e receber cartas e cartões postais. Nesse um ano, Gisele afirma ter tentando contato com o Ministério das Relações Exteriores (Itamaraty) em busca de apoio para trazer Marcelo de volta ao Brasil, mas sem sucesso. A reportagem procurou o Itamaraty, que informou ter ciência, acompanha a situação, e que está em contato com a família. A Embaixada busca obter maiores informações junto ao governo local. Ela disse que também não sabe em que região ele está preso e nem o motivo. \"A mulher que me deu o primeiro recado não soube explicar, só sabia dizer que ele tava preso\". \"O que tem que fazer agora é o Itamaraty tentar ajudar ele, mas é uma coisa que não tem o que fazer. Eu não consigo mais fazer nada. Se ele retornar futuramente, ele terá a sua casa para morar e não será abandonado\", disse Gisele. Uma reportagem do jornal americano \"The New York Times\" publicada em novembro, relata que dezenas de brasileiros foram atraídos por recrutadores também brasileiros para se juntarem ao Exército russo, com a promessa de pagamento de US$ 50 mil (cerca de R$ 287 mil) a US$ 100 mil (R$ 574 mil). A proposta indicava que eles assumiriam funções longe da linha de frente — por exemplo em cozinhas ou no conserto de armas . No entanto, ao chegarem à Rússia, eles foram enviados diretamente para o front da guerra da Ucrânia , mesmo com pouquíssimo treinamento, como é o caso de Marcelo, que não tinha experiência militar. Marcelo Alexandre da Silva Pereira, de 29 anos, chegou a Moscou no dia no dia 3 de dezembro de 2025 — Foto: Arquivo 'Breve estarei em casa' Gisele recebeu a carta do marido no dia 2 de outubro. O documento havia sido escrito um mês antes , em 2 de setembro. Marcelo não explicou como foi preso. \"Oi, amor. Escrevendo para mandar notícias minhas. Estou ‘bem’, com esperança de sair daqui em pouco tempo. (...) Estou bem e com muitas saudades. Feliz aniversário a você e pro \\[filho] também. Não esqueço um segundo vocês. Te amo e amo nossos filhos, não esqueçam disso. Breve estarei em casa reunidos novamente, estou vivo e vou cumprir com minha palavra de retorno para casa. Te amo, saudades. Cuida das crianças. Manda fotos de vocês, por favor. Até mais breve\", escreveu Marcelo na carta. Carta enviada à Gisele por Marcelo — Foto: Arquivo pessoal Ida à Rússia 🔍 A Rússia está em guerra contra a Ucrânia desde fevereiro de 2022, quando o presidente russo Vladimir Putin autorizou uma ofensiva militar contra o território ucraniano. Desde então, a guerra provocou milhares de mortes , milhões de refugiados e intensos combates . O contrato de Marcelo citava que ele deve atuar como atirador, utilizando um fuzil AK-74 . Ele não tinha experiência com o serviço militar. \"Ele não fala outra língua. Só fala português\", disse Gisele. Como Marcelo e Gisele não são casados no papel, à época, a documentação dele foi enviada ao Itamaraty em busca de ajuda com os dados da mãe, Alessandra da Silva, de 47 anos. Ela disse que só soube que o filho far",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "A guerra na Ucrânia está a começar a ser esquecida? — Debate – Observador",
+          "url": "https://observador.pt/programas/contra-corrente/a-guerra-na-ucrania-esta-a-comecar-a-ser-esquecida-debate",
+          "dominio": "observador.pt",
+          "data": "Fri, 04 Dec 2026 12:39:04 GMT",
+          "trecho": "Sim, em Berlim, o Exército Vermelho deixou um rastro de crianças sem pai. Pronto, tudo isto. E depois o próprio dia a dia, a necessidade de refazer o dia a dia. Os homens que estavam presos, seja pelos americanos, seja pelos russos, alemães, seja o contrário também, quer dizer, as pessoas... [...] do FSB, do SRV, do GRU, dos diversos serviços de intelligence russos, que através do recrutamento de agentes ou de operacionais em vários países, preparavam ataques contra veículos militares da NATO na Lituânia, contra fábricas da Ucrânia, na Polônia e também na Letônia. Isto vem se somar à guerra cognitiva e de percepções que eles estão a realizar, utilizando não apenas as redes sociais, mas a manipulação da opinião pública, utilizando aquilo que são as comunidades russófonas, e a Alemanha é [...] pró-russos, e não apenas militares, mas o facto de se chamar alguém, general, tenente, dá ali um ",
+          "completo": "Esta transcrição foi gerada automaticamente por Inteligência Artificial e pode conter erros ou imprecisões. Muito bom dia. Os bombardeamentos russos a Kiev provocaram esta semana estragos nas embaixadas do Reino Unido e da Alemanha, sinal de que se corre o risco de uma escalada do conflito. Até porque, num encontro de ministros dos negócios estrangeiros da NATO, a Polônia defendeu a ideia de que devia ser possível abater mísseis russos dirigidos ao seu território ainda sobre os céus da Ucrânia. Mais a norte, a Estônia fechou a sua fronteira terrestre com a Rússia, um sinal de agravamento da tensão na região dos Bálticos. A guerra na Ucrânia está a caminho de completar cinco anos e, apesar dos sinais contraditórios dos Estados Unidos, não parece haver boas perspectivas para um acordo de cessar-fogo. José Manuel, bom dia. Bom dia. Será que estamos a habituar-nos à guerra na Ucrânia e a deixarmo-nos de preocupar com esse conflito? Eu diria que em muitos aspectos é o que parece, porque, de facto, é uma guerra que está a durar há muito tempo e isto acontece quase sempre quando as guerras duram muito tempo, quando os problemas, uma parte deles quase psicológicos do momento inicial, os outros econômicos que derivam disso, vão sendo acomodados ou ultrapassados, e de repente estamos perante uma situação que já não abre noticiários, já não vem às primeiras páginas, já não tem sequer notícias todos os dias, mas as pessoas vão dando atenção ou a outros conflitos ou a outros temas. Nós próprios aqui temos há bastantes semanas ou meses mesmo, que não fazemos um programa sobre a situação na Ucrânia e justifica-se, mas vamos tentar fazer, de alguma forma, uma espécie de ponto da situação para perceber onde é que estamos. Primeiro, o que é que se passa militarmente, digamos assim? Porque nós temos notícias, como tu disseste, quase todos os dias. Hoje em dia, quase só notícias da guerra de drones e de mísseis, mas há mais coisas a passar-se. Portanto, todos nos recordamos que as zonas de conflito mais direto são as zonas a sul, no Donbass, onde há uma espécie de máquina trituradora de seres humanos, que continua, infelizmente, a funcionar e podemos falar de um número de vítimas diárias muito elevado. Portanto, nessa zona, aquilo que eu pude perceber é que a guerra, em muitos aspectos, é um bocadinho mais móvel do que foi durante muito tempo, no sentido de não ser apenas uma guerra de trincheiras, mas é uma guerra muito exigente em termos de vidas humanas, sobretudo do lado russo, o que não é também problema para o lado russo. Portanto, por isso, vamos ver o que é que pode acontecer. Tem havido ali, portanto, a zona de maior conflito e maior tensão é aquela espécie de fortaleza, Slaviansk, onde os ucranianos não querem ceder, porque a partir daí seria uma espécie de terreno livre para as tropas russas entrarem para o coração da Ucrânia. Nessa zona, tem havido avanços e recuos, mas o essencial dessa fortaleza continua na mão dos ucranianos e, passados estes anos todos, medem-se por poucos quilômetros quadrados, avanços e recuos, e tem havido avanços e recuos dos dois lados. Aqui, o que é mais pesado para ambos os lados é o custo humano. Portanto, temos aqui um custo humano para a Ucrânia que nós não conhecemos exatamente porque os números são secretos, não são divulgados. E o custo para os russos, tem havido vários números. Os números indicados por associações de defesa dos direitos humanos na Rússia, números recentes, são muito impressionantes, porque apontam para cerca de um milhão e meio de baixas. Mas, sobretudo, aquilo que é mais impressionante é a proporção entre baixas, no sentido, baixas é tudo, não é só mortos, é mortos e feridos. E a proporção entre mortos e desaparecidos/feridos, que é praticamente um para um, quando o habitual é ser um para três, um para cinco, em condições em que as pessoas não sejam usadas como carne para canhão. E aquilo que parece continuar a acontecer na Rússia é um total desrespeito pelos soldados. Nem sequer no tempo da Segunda Guerra Mundial e do stalinismo teria havido este grau de desrespeito. Portanto, não há, por exemplo, praticamente preocupação nenhuma em recuperar os feridos, são abandonados à sua sorte e à morte. E isto é algo que apenas se justifica por termos um exército que paradoxalmente é de voluntários, boa parte dele. Portanto, são pessoas que, para ganharem alguma coisa, sobretudo não vêm das grandes cidades, vêm dos meios rurais, a Rússia é um país imenso, e portanto têm prémios. E a questão que se tem colocado muitas vezes, mas até agora não rompeu a corda, digamos assim, é saber se isso chega para alimentar esta máquina de morte que a Rússia montou na frente de batalha do Donbass. Portanto, Putin quer evitar mobilizações gerais, porque sabe que isso provoca reações, sobretudo em Moscou e São Petersburgo, nas grandes cidades, provoca a fuga de pessoas. A única vez que ele fez isso, de repente havia não sei quantos, mas longas filas de carros a tentar passar a fronteira, po",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Brasileiro recrutado pelo Exército da Rússia está preso na Ucrânia, afirma esposa",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUWdwWU5DbUFaSmJ0a2c1djVSaW4zVHI1dDBaY3ZpY1Z4RnVFTGZFU3NBLVZmYWZ2Z2FTbGQzS0N3Y3ZGTkVsOVY2X1NBSnRhTEVlZmU1dno5d2ZyelJFdkpxQURJMVVlUFZHN0xMU3ZoN1BSRW5LVFQ2YVc1WllfYXlVaUxsNmttTEcwejNKNm0xanFUQzhXSjFVRnlwRmhnZTl0V0Q3RVhSaUdpcEZsaUhB?oc=5",
+          "dominio": "folhadecuritiba.com.br",
+          "data": "2026-12-07",
+          "trecho": "Brasileiro recrutado pelo Exército da Rússia está preso na Ucrânia, afirma esposa",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "LG suspende fábricas no mundo após ataque cibernético.",
+    "gancho_tela": "LG suspende fábricas no mundo",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Atenção: a LG Energy Solution suspendeu a produção em todas as fábricas ao redor do mundo nesta segunda-feira. A paralisação aconteceu depois que a empresa detectou um ataque cibernético na madrugada de domingo. A extensão exata dos danos ainda não foi detalhada.",
+        "tela": "LG suspende fábricas após ataque cibernético",
+        "editoria": "tecnologia",
+        "destaque": "Fábricas paradas",
+        "imagens": [
+          "modern factory assembly line electronics",
+          "cybersecurity hacker code screen",
+          "industrial robotics manufacturing plant"
+        ],
+        "imagem_ia": "a modern electronics manufacturing factory floor with automated robotic arms and glowing computer screens in the background, blue ambient light",
+        "imagem_prompt": "modern factory assembly line electronics"
+      },
+      {
+        "noticia": 2,
+        "fala": "E tem mais: o governo brasileiro apresenta hoje um novo pacote fiscal com impacto estimado entre setenta e oitenta bilhões de reais. A medida traz ações de corte de gastos e novas regras para limitar despesas caso a dívida pública suba. No entanto, o texto ainda vai precisar passar pelo Congresso Nacional.",
+        "tela": "Governo anuncia pacote de até R$ 80 bi",
+        "editoria": "economia",
+        "destaque": "R$ 80 bi",
+        "imagens": [
+          "brazilian national congress building",
+          "brazilian real banknotes economy",
+          "brasilia financial district aerial view"
+        ],
+        "imagem_ia": "the national congress building in brasilia under a cloudy sky with a modern glass facade, architectural detail in daytime light",
+        "imagem_prompt": "brazilian national congress building"
+      },
+      {
+        "noticia": 4,
+        "fala": "Agora, no esporte: o Palmeiras venceu o Grêmio por dois a um e conquistou o pentacampeonato da Copa do Brasil neste domingo.",
+        "tela": "Palmeiras é penta da Copa do Brasil",
+        "editoria": "esportes",
+        "destaque": "Pentacampeão",
+        "imagens": [
+          "football stadium celebration fans",
+          "soccer trophy on grass field",
+          "brazilian football match action"
+        ],
+        "imagem_ia": "a crowded football stadium in brazil with green grass on the pitch and bright stadium floodlights illuminating the scene at night",
+        "imagem_prompt": "football stadium celebration fans"
+      }
+    ],
+    "titulo": "LG suspende fábricas no mundo após ataque | Giro 60",
+    "descricao": "LG Energy Solution suspende produção global após ataque cibernético. Veja também as principais notícias desta segunda-feira no Giro 60.",
+    "pergunta": "O que você achou das novas regras do pacote fiscal? 👇",
+    "hashtags": [
+      "tecnologia",
+      "lg",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 58,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-07T08:37:13.633Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-07T08:39:17.956Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-07T08:39:33.204Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-07T08:39:37.917Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-07T08:39:40.127Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-07T08:39:40.128Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: abertura: Na abertura, troque para o fato mais forte que prender o público, em vez de começar direto com a LG."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: abertura: Na abertura, troque para o fato mais forte que prender o público, em vez de começar direto com a LG."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (3 problemas)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-07T08:39:37.917Z"
+  },
+  "versao": 3,
+  "telegram_msg": 261,
+  "mensagens": [
+    260,
+    261
+  ],
+  "aprovada_em": "2026-12-07T08:39:40.127Z",
+  "producao_pedida": "2026-12-07T08:39:40.127Z"
+}
