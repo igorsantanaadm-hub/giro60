@@ -827,7 +827,7 @@ t('agente revisor: vídeo limpo aprova; com problema refaz; quebrado não vai ao
 
 t('agente revisor assiste o vídeo: imagem ruim → troca; ainda ruim → fica de fora; sem conseguir assistir → aprova com aviso', () => {
   const rv = require('./revisor');
-  const sozinho = Object.assign({}, cfg, { revisor: 'sozinho' });
+  const sozinho = Object.assign({}, cfg, { revisor: 'sozinho', cartoes: {} });
   const antes = new Date('2026-11-24T09:00:00Z');
   const ok = { checagem: { problemas: [], duracao: 50 } };
   assert.strictEqual(rv.decidirVideo(pautaTeste(), ok, sozinho, antes, { problemas: [], trocas: [] }).acao, 'aprovar');
@@ -990,6 +990,144 @@ t('encomenda: workflow válido, texto só por env, grupo próprio, testes antes;
   assert.ok(fs.readFileSync(path.join(__dirname, 'cliques.js'), 'utf8').includes("'/pauta <notícia>"));
 });
 
+// ================================================================== imagens: bancos, licenças, acervo, cartões (07/12/2026)
+t('licenças: só as que deixam uso comercial e modificação; crédito com autor e licença', () => {
+  for (const ok of ['cc0', 'pdm', 'pd', 'Public domain', 'by', 'by-sa', 'cc-by-4.0', 'cc-by-sa-3.0', 'CC BY-SA 2.5', 'CC BY 3.0 BR', 'cc-by-sa-3.0-igo'])
+    assert.ok(ft.licencaLivre(ok), ok + ' deveria valer');
+  for (const nao of ['by-nc', 'by-nd', 'cc-by-nc-sa-4.0', 'CC BY-NC 2.0', 'GFDL', 'Attribution', '', 'copyrighted'])
+    assert.ok(!ft.licencaLivre(nao), nao + ' não pode');
+  assert.strictEqual(ft.nomeLicenca('by', '2.0'), 'CC BY 2.0');
+  assert.strictEqual(ft.nomeLicenca('cc-by-sa-4.0'), 'CC BY-SA 4.0');
+  assert.strictEqual(ft.nomeLicenca('pd'), 'domínio público');
+  assert.strictEqual(ft.creditoComLicenca('<a href="x">NASA</a> Goddard', 'CC BY 2.0'), 'NASA Goddard / CC BY 2.0');
+  assert.ok(ft.creditoComLicenca('Autores do estudo: Fulano de Tal, Beltrano da Silva, Ciclano Souza', 'CC BY 4.0').length < 60);
+});
+
+t('foto da matéria: Agência Brasil, Senado e Câmara com crédito da casa; Reuters e Divulgação ficam de fora', () => {
+  const ab = ft.AGENCIAS[0], sen = ft.AGENCIAS[1], cam = ft.AGENCIAS[2];
+  assert.strictEqual(ft.agenciaDe('https://agenciabrasil.ebc.com.br/economia/noticia/x'), ab);
+  assert.strictEqual(ft.agenciaDe('https://www12.senado.leg.br/noticias/materias/x'), sen);
+  assert.strictEqual(ft.agenciaDe('https://g1.globo.com/x'), null);
+  const og = u => '<meta property="og:image" content="' + u + '" />';
+  const f1 = ft.fotoDaMateria(og('https://imagens.ebc.com.br/a.jpg') + '<figcaption class="credito-foto abs">© Fernando Frazão/Agência Brasil</figcaption>', ab);
+  assert.deepStrictEqual([f1.url, f1.credito], ['https://imagens.ebc.com.br/a.jpg', 'Foto: Fernando Frazão/Agência Brasil']);
+  assert.strictEqual(ft.fotoDaMateria(og('https://imagens.ebc.com.br/b.jpg') + '<figcaption class="credito-foto">© REUTERS/Fulano/Agência Brasil</figcaption>', ab), null);
+  assert.strictEqual(ft.fotoDaMateria(og('https://imagens.ebc.com.br/c.jpg') + '<figcaption class="credito-foto">© Anvisa/Divulgação</figcaption>', ab), null);
+  assert.strictEqual(ft.fotoDaMateria(og('https://imagens.ebc.com.br/d.jpg'), ab), null, 'sem crédito, não reproduz');
+  const f2 = ft.fotoDaMateria(og('https://www12.senado.leg.br/x/foto.jpg') + '<img credito="Saulo Cruz/Agência Senado">', sen);
+  assert.strictEqual(f2.credito, 'Foto: Saulo Cruz/Agência Senado');
+  // Câmara: o og:image é a imagem padrão; a foto está na figure da matéria (a versão grande, sem o "-768x473")
+  const htmlCam = og('https://www.camara.leg.br/tema/imagem-padrao.jpg') + '<div class="materia__creditos">Da Agência Câmara - 07/12</div>' +
+    '<figure class="materia__midia" data-midia="1"><img src="https://www.camara.leg.br/midias/image/2026/12/img1-768x473.jpg" alt="x">' +
+    '<figcaption><span class="materia__creditos-imagem">Foto: Kayo Magalhães / Câmara dos Deputados</span></figcaption></figure>';
+  const f3 = ft.fotoDaMateria(htmlCam, cam);
+  assert.deepStrictEqual([f3.url, f3.miniatura], ['https://www.camara.leg.br/midias/image/2026/12/img1.jpg', 'https://www.camara.leg.br/midias/image/2026/12/img1-768x473.jpg']);
+  assert.strictEqual(f3.credito, 'Foto: Kayo Magalhães / Câmara dos Deputados (Agência Câmara)', 'leva a assinatura que a Câmara pede');
+});
+
+t('imagens: ordem do config; notícia da cena; conta própria da Cloudflare; pausa quando a cota acaba', () => {
+  assert.deepStrictEqual(pr.ordemImagens({}, 0), pr.ORDEM_PADRAO);
+  assert.ok(pr.ORDEM_PADRAO.indexOf('pixabay') === pr.ORDEM_PADRAO.length - 2, 'Pixabay é o último banco antes da IA');
+  assert.deepStrictEqual(pr.ordemImagens({ imagens: 'banco' }, 1), ['agencias', 'openverse', 'wikimedia', 'pixabay'], 'sem IA e sem vídeo fora da 1ª parte');
+  assert.deepStrictEqual(pr.ordemImagens({ ordem_imagens: ['ia', 'pixabay', 'video'], fundo_video: false }, 0), ['ia', 'pixabay']);
+  assert.deepStrictEqual(cfg.ordem_imagens, pr.ORDEM_PADRAO, 'o config.yml segue a ordem pedida (Pixabay por último antes da IA)');
+  assert.strictEqual(cfg.tentativas_imagem, 2);
+  const p = pautaTeste();
+  const ctx = pr.contextoDaCena(p, p.roteiro.cenas[1]);
+  assert.ok(ctx.fontes.includes('https://agenciabrasil.ebc.com.br/materia-1') && ctx.fontes.includes('https://senado.leg.br/materia-2'));
+  assert.strictEqual(ctx.noticia.fato, 'Senado aprova projeto da reforma do setor elétrico.');
+  const im = require('./imagens');
+  const nova = im.contaImagens({ CF_IMAGENS_ACCOUNT_ID: 'contaNova', CF_IMAGENS_TOKEN: 'tokNovo', CF_ACCOUNT_ID: 'velha', CF_API_TOKEN: 'tokVelho' });
+  assert.deepStrictEqual([nova.conta, nova.token], ['contaNova', 'tokNovo']);
+  assert.ok(im.temContaImagens({ CF_ACCOUNT_ID: 'a', CF_API_TOKEN: 'b' }) && !im.temContaImagens({ CF_IMAGENS_ACCOUNT_ID: 'a' }));
+  const salvo = { a: process.env.CF_ACCOUNT_ID, b: process.env.CF_API_TOKEN };
+  process.env.CF_ACCOUNT_ID = 'velha'; process.env.CF_API_TOKEN = 'tokVelho';
+  try {
+    const velha = im.contaImagens({ CF_IMAGENS_ACCOUNT_ID: 'contaNova' });   // só um dos dois segredos novos: fica na antiga
+    assert.deepStrictEqual([velha.conta, velha.token], ['velha', 'tokVelho']);
+  } finally {
+    if (salvo.a === undefined) delete process.env.CF_ACCOUNT_ID; else process.env.CF_ACCOUNT_ID = salvo.a;
+    if (salvo.b === undefined) delete process.env.CF_API_TOKEN; else process.env.CF_API_TOKEN = salvo.b;
+  }
+  assert.ok(im.ehFaltaDeCota(new Error('Cloudflare: HTTP 429 {"errors":[]} → acabou a cota')) && !im.ehFaltaDeCota(new Error('Cloudflare: HTTP 500')));
+  const est = { esgotada_em: '2026-12-07T00:35:00Z' };
+  assert.ok(im.pausaDaCota(est, Date.parse('2026-12-07T03:00:00Z'), 4));
+  assert.strictEqual(im.pausaDaCota(est, Date.parse('2026-12-07T05:00:00Z'), 4), null);
+  assert.strictEqual(im.pausaDaCota(null, Date.now(), 4), null);
+  assert.strictEqual(require('./servicos').mimeDaImagem(Buffer.from('RIFF0000WEBPVP8 ')), 'image/webp');
+  assert.strictEqual(require('./servicos').mimeDaImagem(Buffer.from([0xff, 0xd8, 0xff, 0xe0])), 'image/jpeg');
+});
+
+t('acervo: imagem aprovada volta no refazer; termos novos mudam a chave; giro velho é apagado', () => {
+  const ac = require('./acervo');
+  const pasta = fs.mkdtempSync(path.join(os.tmpdir(), 'giro-acervo-'));
+  try {
+    const cena = { noticia: 3, editoria: 'esportes', imagens: ['soccer stadium'], imagem_ia: 'a stadium' };
+    const k1 = ac.chave(cena, 0);
+    assert.strictEqual(k1, ac.chave(Object.assign({}, cena), 0), 'a mesma cena dá a mesma chave');
+    assert.notStrictEqual(k1, ac.chave(cena, 1));
+    assert.notStrictEqual(k1, ac.chave(Object.assign({}, cena, { imagens: ['football fans'] }), 0), 'trocar os termos (revisor ou Igor) troca a imagem');
+    const origem = path.join(pasta, 'origem.mp4'); fs.writeFileSync(origem, 'video');
+    assert.ok(ac.guardar('G261207-1', k1, { arquivo: origem, credito: 'Pixabay / x', id: 'pixabayv:1', banco: 'video', video: true, conferida: true }, path.join(pasta, 'acervo')));
+    const lida = ac.ler('G261207-1', k1, path.join(pasta, 'novo', 'foto0-0.jpg'), path.join(pasta, 'acervo'));
+    assert.ok(lida.arquivo.endsWith('foto0-0.mp4') && fs.readFileSync(lida.arquivo, 'utf8') === 'video');
+    assert.deepStrictEqual([lida.id, lida.video, lida.do_acervo], ['pixabayv:1', true, true]);
+    assert.strictEqual(ac.ler('G261207-1', 'n9-f0-x', path.join(pasta, 'y.jpg'), path.join(pasta, 'acervo')), null);
+    assert.strictEqual(ac.limpar(2, Date.now(), path.join(pasta, 'acervo')), 0);
+    assert.strictEqual(ac.limpar(2, Date.now() + 3 * 86400000, path.join(pasta, 'acervo')), 1);
+  } finally { fs.rmSync(pasta, { recursive: true, force: true }); }
+  // o refazer só troca a imagem reclamada e nunca repete a recusada
+  const p = pautaTeste();
+  const porCena = [[{ id: 'openverse:a' }], [{ id: 'wikimedia:b' }], [{ id: 'pixabay:c' }, { id: 'pixabay:d' }]];
+  const r1 = pr.imagensReclamadas(p, { motivos: ['no vídeo: 30s, a imagem da cena 3 mostra outro esporte'], trocas: [] }, porCena);
+  assert.deepStrictEqual(r1, { noticias: [p.roteiro.cenas[2].noticia], ids: ['pixabay:c', 'pixabay:d'] });
+  const r2 = pr.imagensReclamadas(p, { motivos: ['no vídeo: 00:21 o número da tela está errado'], trocas: [{ cena: 1, termos: 'x' }] }, porCena);
+  assert.deepStrictEqual(r2.ids, ['openverse:a'], 'erro de texto não troca imagem; a troca pedida sim');
+  assert.deepStrictEqual(pr.creditosDasImagens([[{ credito: 'A / CC0' }, { credito: '', ia: true }], [{ credito: 'A / CC0' }, null]]), ['A / CC0']);
+  // os créditos vão na legenda das redes
+  const comCredito = Object.assign(pautaTeste(), { video: { creditos: ['Eurico Zimbres / CC BY-SA 2.5', 'Foto: Saulo Cruz/Agência Senado'] } });
+  assert.ok(r.legendaRede(comCredito, 'instagram').includes('Imagens: Eurico Zimbres / CC BY-SA 2.5 · Foto: Saulo Cruz/Agência Senado'));
+  assert.ok(!r.legendaRede(pautaTeste(), 'instagram').includes('Imagens:'));
+  // o workflow traz e leva o acervo (cache do GitHub) e passa os segredos da conta própria da Cloudflare
+  const wf = require('js-yaml').load(fs.readFileSync(path.join(__dirname, '..', '.github', 'workflows', 'producao.yml'), 'utf8'));
+  const passos = wf.jobs.video.steps;
+  const iRest = passos.findIndex(x => x.uses === 'actions/cache/restore@v4'), iProd = passos.findIndex(x => x.run === 'node robo/producao.js'),
+    iSave = passos.findIndex(x => x.uses === 'actions/cache/save@v4');
+  assert.ok(iRest >= 0 && iRest < iProd && iProd < iSave, 'acervo: trazer antes, guardar depois');
+  assert.strictEqual(passos[iSave].with.path, '.acervo');
+  assert.ok(/always\(\)/.test(passos[iSave].if), 'guarda mesmo se a produção falhar');
+  assert.ok(passos[iProd].env.CF_IMAGENS_TOKEN && passos[iProd].env.CF_IMAGENS_ACCOUNT_ID);
+  assert.ok(fs.readFileSync(path.join(__dirname, '..', '.gitignore'), 'utf8').includes('.acervo/'), 'o acervo nunca vai para o git');
+});
+
+t('cartões: política e economia viram tela de texto e números, sem foto; o ícone segue o assunto', () => {
+  assert.deepStrictEqual(v.cartaoDaCena(cfg, { editoria: 'Política', tela: 'Senado aprova reforma' }), { icone: 'colunas' });
+  assert.deepStrictEqual(v.cartaoDaCena(cfg, { editoria: 'economia', destaque: '+0,4%', tela: 'Inflação sobe' }), { icone: 'grafico' });
+  assert.strictEqual(v.cartaoDaCena(cfg, { editoria: 'política', tela: 'STF julga lei da dosimetria' }).icone, 'balanca');
+  assert.strictEqual(v.cartaoDaCena(cfg, { editoria: 'economia', destaque: 'R$ 56 bi', tela: 'Governo libera' }).icone, 'moeda');
+  assert.strictEqual(v.cartaoDaCena(cfg, { editoria: 'esportes', tela: 'x' }), null);
+  // no Varzeiro: arbitragem (lista ou mapa no config)
+  assert.deepStrictEqual(v.cartaoDaCena({ cartoes: { arbitragem: 'apito' } }, { editoria: 'Arbitragem', tela: 'Juiz erra lance' }), { icone: 'apito' });
+  assert.strictEqual(v.cartaoDaCena({ cartoes: { arbitragem: 'apito' } }, { editoria: 'arbitragem', tela: 'Cartão vermelho anulado' }).icone, 'cartoes');
+  assert.ok(v.cartaoDaCena({ cartoes: ['economia'] }, { editoria: 'economia', tela: 'x' }));
+  // a página do cartão: ícone, número grande, frase-chave; nenhuma foto; texto neutralizado
+  const html = v.htmlAnimado({ tipo: 'cena', duracao: 4, legendas: [], fotos: [],
+    dados: { tela: 'Inflação sobe', editoria: 'economia', destaque: '+0,4%', contexto: 'no mês <script>', cartao: { icone: 'grafico' }, indice: 1, total: 3 } });
+  assert.ok(html.includes('class="cartao"') && html.includes('class="icone"') && html.includes('+0,4%') && html.includes('no mês &lt;script&gt;'));
+  assert.ok(!html.includes('<img class="fx"') && !html.includes('id="cred"'), 'sem foto e sem rótulo de imagem');
+  const parada = v.htmlTela('cena', { tela: 'Inflação sobe', editoria: 'economia', destaque: '+0,4%', contexto: 'no mês', cartao: { icone: 'grafico' } });
+  assert.ok(parada.includes('+0,4%') && parada.includes('<svg') && !parada.includes('<img'));
+  // o revisor não pede imagem para cena em cartão
+  const rv = require('./revisor');
+  const sozinho = Object.assign({}, cfg, { revisor: 'sozinho' });
+  const p = pautaTeste();   // cena 2 é de política
+  const d = rv.decidirVideo(p, { checagem: { problemas: [], duracao: 50 } }, sozinho, new Date('2026-11-24T09:00:00Z'),
+    { problemas: ['no vídeo: 14s, sem foto na notícia 2'], trocas: [{ cena: 2, termos: 'congress' }] });
+  assert.deepStrictEqual(d.trocas, []);
+  // o roteiro pede o destaque e a frase-chave
+  assert.ok(/contexto/.test(require('./prompts').ROTEIRO) && /CARTÃO/.test(require('./prompts').REVISOR_VIDEO));
+});
+
 // ================================================================== largada (Cloudflare, 02/12/2026)
 t('largada: cada horário do config.yml tem o cron de reserva no pautas.yml (Brasília = UTC−3)', () => {
   const yml = fs.readFileSync(path.join(__dirname, '..', '.github', 'workflows', 'pautas.yml'), 'utf8');
@@ -1067,4 +1205,85 @@ async function testesConferencia() {
     const res = await im.gerarConferida('a goat', 'x.jpg', { cfg: cfgImg({ conferir_imagens: false }), gerar: f2.gerar, conferir: f2.conferir });
     assert.deepStrictEqual([res.aprovada, res.tentativas, f2.pedidos.length], [true, 1, 1]);
   });
+  await testesBancos(ta);
+}
+
+// Bancos de imagem com conferência (07/12/2026): banco, internet e IA de mentira (nada sai da máquina).
+async function testesBancos(ta) {
+  const im = require('./imagens');
+  const pasta = fs.mkdtempSync(path.join(os.tmpdir(), 'giro-bancos-'));
+  const buscarDeVerdade = c.buscar, openverseDeVerdade = ft.BANCOS.openverse, wikiDeVerdade = ft.BANCOS.wikimedia;
+  // "internet" falsa: qualquer endereço devolve uns bytes com o próprio endereço dentro
+  c.buscar = async url => ({ ok: true, status: 200, arrayBuffer: async () => Buffer.from('img:' + url), text: async () => '' });
+  try {
+    await ta('bancos: confere cada candidata contra a notícia; reprovada não volta; aprovada é baixada inteira', async () => {
+      ft.BANCOS.openverse = async () => [
+        { id: 'openverse:praia', tipo: 'foto', url: 'https://x/praia.jpg', miniatura: 'https://x/praia-p.jpg', credito: 'A / CC BY 2.0' },
+        { id: 'openverse:fogo', tipo: 'foto', url: 'https://x/fogo.jpg', miniatura: 'https://x/fogo-p.jpg', credito: 'B / CC0' }];
+      const vistos = [];
+      const conferir = async (arquivo, cand) => { vistos.push(fs.readFileSync(arquivo, 'utf8')); return { aprovada: cand.id !== 'openverse:praia', problemas: ['praia em notícia de queimada'], conferida: true }; };
+      const evitar = new Set();
+      const f = await ft.buscarImagem({ termo: 'amazon rainforest fire', destino: path.join(pasta, 'a.jpg'), evitar, banco: 'openverse', conferir });
+      assert.deepStrictEqual(vistos, ['img:https://x/praia-p.jpg', 'img:https://x/fogo-p.jpg'], 'a conferência olha a miniatura');
+      assert.strictEqual(fs.readFileSync(f.arquivo, 'utf8'), 'img:https://x/fogo.jpg', 'a aprovada é baixada inteira');
+      assert.deepStrictEqual([f.credito, f.conferida, f.banco], ['B / CC0', true, 'openverse']);
+      assert.ok(evitar.has('openverse:praia') && evitar.has('openverse:fogo'));
+      // teto de conferências por imagem: sem conta sobrando, nem tenta
+      assert.strictEqual(await ft.buscarImagem({ termo: 'x', destino: path.join(pasta, 'b.jpg'), banco: 'openverse', conferir, conta: { feitas: 6 }, maxConferencias: 6 }), null);
+      // banco que precisa de chave (Pixabay) fica de fora sem ela
+      const chave = process.env.PIXABAY_API_KEY; delete process.env.PIXABAY_API_KEY;
+      assert.ok(!ft.bancoDisponivel('pixabay') && !ft.bancoDisponivel('video') && ft.bancoDisponivel('wikimedia'));
+      if (chave) process.env.PIXABAY_API_KEY = chave;
+    });
+    await ta('imagem da cena: segue a ordem do config; tudo reprovado cai na IA conferida; cota esgotada pula a IA', async () => {
+      ft.BANCOS.openverse = async () => [{ id: 'openverse:ruim', tipo: 'foto', url: 'https://x/r.jpg', miniatura: 'https://x/r.jpg', credito: 'R / CC0' }];
+      ft.BANCOS.wikimedia = async () => [{ id: 'wikimedia:boa', tipo: 'foto', url: 'https://x/w.jpg', miniatura: 'https://x/w-p.jpg', credito: 'W / CC BY-SA 4.0' }];
+      const p = pautaTeste();
+      const cfgX = Object.assign({}, cfg, { ordem_imagens: ['openverse', 'wikimedia', 'ia'], conferir_imagens: true, conferencias_max: 99 });
+      const salvo = { conferir: im.conferirImagem };
+      im.CONFERENCIA.desligada = false; im.CONFERENCIA.semGemini = false; im.CONFERENCIA.feitas = 0;
+      const pedidos = [];
+      // a conferência de verdade é trocada por uma falsa que reprova tudo do Openverse
+      const conferirCandidata = im.conferirCandidata;
+      im.conferirCandidata = async (arq, ctx) => { pedidos.push(ctx); return { aprovada: !/r\.jpg/.test(fs.readFileSync(arq, 'utf8')), problemas: ['outro assunto'], conferida: true }; };
+      try {
+        const f = await pr.imagemDaCena(p, p.roteiro.cenas[2], 0, 'soccer stadium', path.join(pasta, 'c.jpg'), new Set(), cfgX);
+        assert.strictEqual(f.banco, 'wikimedia');
+        assert.strictEqual(pedidos[0].noticia.fato, p.noticias.find(n => n.n === p.roteiro.cenas[2].noticia).checagem.fato_central, 'compara com a notícia');
+        assert.strictEqual(pedidos[0].descricao, 'soccer stadium');
+        // cota esgotada há pouco e nada nos bancos: não chama a Cloudflare, devolve null (a produção usa a foto genérica)
+        ft.BANCOS.wikimedia = async () => [];
+        const env = { a: process.env.CF_ACCOUNT_ID, t: process.env.CF_API_TOKEN };
+        process.env.CF_ACCOUNT_ID = 'conta'; process.env.CF_API_TOKEN = 'tok';
+        const estado = c.lerJson(im.ARQ_COTA, null);
+        im.marcarCota(new Date().toISOString());
+        try {
+          assert.strictEqual(await pr.imagemDaCena(p, p.roteiro.cenas[2], 0, 'soccer stadium', path.join(pasta, 'd.jpg'), new Set(), cfgX), null);
+          assert.strictEqual(im.USO.cota_esgotada, true);
+        } finally {
+          if (estado) c.salvarJson(im.ARQ_COTA, estado); else im.liberarCota();
+          if (env.a === undefined) delete process.env.CF_ACCOUNT_ID; else process.env.CF_ACCOUNT_ID = env.a;
+          if (env.t === undefined) delete process.env.CF_API_TOKEN; else process.env.CF_API_TOKEN = env.t;
+        }
+      } finally { im.conferirCandidata = conferirCandidata; im.conferirImagem = salvo.conferir; }
+    });
+    await ta('conferência: teto por vídeo; a IA recebe o tipo da imagem e a notícia', async () => {
+      im.CONFERENCIA.desligada = false; im.CONFERENCIA.feitas = 0;
+      let chamadas = 0;
+      const conferir = async () => { chamadas++; return { aprovada: false, problemas: ['x'] }; };
+      const cfgT = Object.assign({}, cfg, { conferir_imagens: true, conferencias_max: 2 });
+      for (let i = 0; i < 4; i++) await im.conferirCandidata('x.jpg', {}, { cfg: cfgT, conferir });
+      assert.strictEqual(chamadas, 2, 'depois do teto, passa sem conferir');
+      assert.deepStrictEqual(await im.conferirCandidata('x.jpg', {}, { cfg: cfgT, conferir }), { aprovada: true, problemas: [], conferida: false });
+      im.CONFERENCIA.feitas = 0;
+      const txt = im.pedidoConferencia({ tipo: 'video', descricao: 'forest fire', noticia: { manchete: 'Amazônia tem pior novembro', fato: '21 mil focos.', editoria: 'Brasil' } });
+      assert.ok(txt.includes('QUADRO de amostra de um VÍDEO') && txt.includes('NOTÍCIA: Amazônia tem pior novembro — 21 mil focos.') && txt.includes('BUSCA USADA: forest fire'));
+      assert.ok(im.pedidoConferencia('a goat').includes('imagem GERADA POR IA') && im.pedidoConferencia('a goat').includes('DESCRIÇÃO PEDIDA: a goat'));
+      const P = require('./prompts');
+      assert.ok(/Copacabana/.test(P.CONFERE_IMAGEM) && /anatomia/.test(P.CONFERE_IMAGEM), 'o prompt cita os erros reais e mantém a anatomia');
+    });
+  } finally {
+    c.buscar = buscarDeVerdade; ft.BANCOS.openverse = openverseDeVerdade; ft.BANCOS.wikimedia = wikiDeVerdade;
+    fs.rmSync(pasta, { recursive: true, force: true });
+  }
 }

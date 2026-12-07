@@ -123,6 +123,14 @@ function cortarNoticias(pauta, numeros, motivos) {
 
 // ------------------------------------------------------------------ decisão do vídeo (pura, testável)
 // res = resultado da produção ({ checagem: { problemas, duracao }, falhaAnimacao, semFoto })
+// Quais partes do vídeo (1 = 1ª notícia) têm imagem reclamada: as trocas pedidas + os motivos que falam de imagem,
+// foto, rosto ou cena chocante (a abertura conta como a 1ª notícia). Puro, testável.
+function cenasComImagemRuim(roteiro, motivos, posicoes = []) {
+  const k = roteiro || {};
+  return unicos(posicoes.concat(...(motivos || []).filter(m => /imagem|foto|rosto|chocante|v[íi]deo de fundo/i.test(m)).map(m => localizar(m, k).noticias
+    .map(n => (k.cenas || []).findIndex(x => x.noticia === n) + 1).filter(i => i > 0))));
+}
+
 // visao = o que o revisor viu assistindo ({ problemas, trocas, avisos }); null = não assistiu (só no teste sem internet)
 // Devolve { acao, motivos, ... }: aprovar (avisos) · refazer (trocas | semImagem) · falhou (vídeo quebrado) · descartar · chamar (sombra)
 function decidirVideo(pauta, res, cfg, agora = new Date(), visao = null) {
@@ -135,13 +143,14 @@ function decidirVideo(pauta, res, cfg, agora = new Date(), visao = null) {
   if (!motivos.length) return { acao: 'aprovar', motivos: [], avisos };
   if (modo(cfg) !== 'sozinho') return { acao: 'chamar', motivos };
   const refeitos = (pauta.revisor_video && pauta.revisor_video.refeitos) || 0;
-  if (refeitos === 0) return { acao: 'refazer', motivos, trocas: (visao && visao.trocas) || [] };
-  // 2ª vez: na dúvida, a imagem fica de fora (a cena usa o fundo da cor da editoria)
+  // cena em CARTÃO (sem foto de propósito, 07/12/2026) não tem imagem para trocar
+  const cartao = i => !!require('./visual').cartaoDaCena(cfg, ((pauta.roteiro || {}).cenas || [])[i - 1]);
+  const trocas = ((visao && visao.trocas) || []).filter(x => !cartao(x.cena));
+  if (refeitos === 0) return { acao: 'refazer', motivos, trocas };
+  // 2ª vez: na dúvida, a imagem fica de fora (a cena usa a foto genérica da editoria)
   const k = pauta.roteiro || {};
-  const ruins = unicos(((visao && visao.trocas) || []).map(x => x.cena)
-    .concat(...vistos.filter(m => /imagem|foto|rosto|chocante/i.test(m)).map(m => localizar(m, k).noticias
-      .map(n => (k.cenas || []).findIndex(x => x.noticia === n) + 1).filter(i => i > 0))))
-    .filter(i => !((k.cenas || [])[i - 1] || {}).sem_imagem);
+  const ruins = cenasComImagemRuim(k, vistos, trocas.map(x => x.cena))
+    .filter(i => !((k.cenas || [])[i - 1] || {}).sem_imagem && !cartao(i));
   if (refeitos === 1 && ruins.length) return { acao: 'refazer', motivos, semImagem: ruins };
   // vídeo quebrado não vai ao ar; o resto vai (o que ficou vai nos avisos)
   const quebrado = ((res.checagem && res.checagem.problemas) || []).filter(m => /sem áudio|sem imagem|tamanho/i.test(m));
@@ -337,4 +346,4 @@ function textoDecisao(d, m) {
 }
 
 module.exports = { MODOS, modo, GRAVE, localizar, decidirPauta, decidirSemRevisor, aplicarTextoSeguro, cortarNoticias, decidirVideo,
-  linhaDoTempo, faixasDasCenas, fatosPorPosicao, comoCena, assistirVideo, olharQuadros, leituraFinal, revisarPauta, textoDecisao };
+  linhaDoTempo, faixasDasCenas, fatosPorPosicao, comoCena, cenasComImagemRuim, assistirVideo, olharQuadros, leituraFinal, revisarPauta, textoDecisao };
