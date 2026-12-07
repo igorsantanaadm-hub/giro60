@@ -715,6 +715,10 @@
     {
       "ts": "2026-12-07T08:39:40.128Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-07T08:52:37.115Z",
+      "acao": "revisor: refazer vídeo (no vídeo: Aos 21 segundos, o texto na tela mostra R$ 61 bi enquanto a narração e o fato checado dizem 70 a 80 bilhões.)"
     }
   ],
   "descartes_edicao": 0,
@@ -743,5 +747,13 @@
     261
   ],
   "aprovada_em": "2026-12-07T08:39:40.127Z",
-  "producao_pedida": "2026-12-07T08:39:40.127Z"
+  "producao_pedida": "2026-12-07T08:52:37.115Z",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: Aos 21 segundos, o texto na tela mostra R$ 61 bi enquanto a narração e o fato checado dizem 70 a 80 bilhões."
+    ],
+    "trocas": [],
+    "sem_imagem": []
+  }
 }
