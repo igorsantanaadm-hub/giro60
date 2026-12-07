@@ -660,7 +660,8 @@
           "brasilia financial district aerial view"
         ],
         "imagem_ia": "the national congress building in brasilia under a cloudy sky with a modern glass facade, architectural detail in daytime light",
-        "imagem_prompt": "brazilian national congress building"
+        "imagem_prompt": "brazilian national congress building",
+        "sem_imagem": true
       },
       {
         "noticia": 4,
@@ -719,6 +720,10 @@
     {
       "ts": "2026-12-07T08:52:37.115Z",
       "acao": "revisor: refazer vídeo (no vídeo: Aos 21 segundos, o texto na tela mostra R$ 61 bi enquanto a narração e o fato checado dizem 70 a 80 bilhões.)"
+    },
+    {
+      "ts": "2026-12-07T09:06:38.644Z",
+      "acao": "revisor: refazer vídeo (no vídeo: 00:24 - O texto na tela diz \"R$ 75 bi\" enquanto o locutor fala R$ 80 bi e os fatos checados confirmam a faixa de 70 a 80 bi.)"
     }
   ],
   "descartes_edicao": 0,
@@ -747,13 +752,15 @@
     261
   ],
   "aprovada_em": "2026-12-07T08:39:40.127Z",
-  "producao_pedida": "2026-12-07T08:52:37.115Z",
+  "producao_pedida": "2026-12-07T09:06:38.644Z",
   "revisor_video": {
-    "refeitos": 1,
+    "refeitos": 2,
     "motivos": [
-      "no vídeo: Aos 21 segundos, o texto na tela mostra R$ 61 bi enquanto a narração e o fato checado dizem 70 a 80 bilhões."
+      "no vídeo: 00:24 - O texto na tela diz \"R$ 75 bi\" enquanto o locutor fala R$ 80 bi e os fatos checados confirmam a faixa de 70 a 80 bi."
     ],
     "trocas": [],
-    "sem_imagem": []
+    "sem_imagem": [
+      2
+    ]
   }
 }
