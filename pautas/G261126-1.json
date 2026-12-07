@@ -1,7 +1,7 @@
 {
   "id": "G261126-1",
   "criada_em": "2026-11-26T12:46:27.094Z",
-  "status": "video_aprovado",
+  "status": "descartada",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -628,6 +628,10 @@
     {
       "ts": "2026-11-26T12:55:41.918Z",
       "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-07T13:59:31.000Z",
+      "acao": "descartada (limpeza em lote pedida pelo dono em 07/12)"
     }
   ],
   "telegram_msg": 53,

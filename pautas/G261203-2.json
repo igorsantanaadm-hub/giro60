@@ -1,7 +1,7 @@
 {
   "id": "G261203-2",
   "criada_em": "2026-12-03T21:15:20.456Z",
-  "status": "video_aprovado",
+  "status": "descartada",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -657,6 +657,10 @@
     {
       "ts": "2026-12-04T11:19:14.325Z",
       "acao": "publicação falhou: instagram: Meta: Error validating access token: Session has expired on Wednesday, 02-Dec-26 22:00:00 PST. The current time is Friday, 04-Dec-26 03:19:13 PST. (código 190) → o META_TOKEN venceu ou foi "
+    },
+    {
+      "ts": "2026-12-07T13:59:31.000Z",
+      "acao": "descartada (limpeza em lote pedida pelo dono em 07/12)"
     }
   ],
   "descartes_edicao": 0,

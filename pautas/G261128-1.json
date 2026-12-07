@@ -1,7 +1,7 @@
 {
   "id": "G261128-1",
   "criada_em": "2026-11-28T09:24:50.712Z",
-  "status": "video_aprovado",
+  "status": "descartada",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -684,6 +684,10 @@
     {
       "ts": "2026-11-28T10:42:35.272Z",
       "acao": "youtube agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-07T13:59:31.000Z",
+      "acao": "descartada (limpeza em lote pedida pelo dono em 07/12)"
     }
   ],
   "telegram_msg": 73,

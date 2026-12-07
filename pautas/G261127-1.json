@@ -1,7 +1,7 @@
 {
   "id": "G261127-1",
   "criada_em": "2026-11-27T09:43:09.868Z",
-  "status": "com_video",
+  "status": "descartada",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -694,6 +694,10 @@
     {
       "ts": "2026-11-27T11:19:47.782Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-07T13:59:31.000Z",
+      "acao": "descartada (limpeza em lote pedida pelo dono em 07/12)"
     }
   ],
   "telegram_msg": 60,

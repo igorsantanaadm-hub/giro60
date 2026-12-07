@@ -1,7 +1,7 @@
 {
   "id": "G261202-1",
   "criada_em": "2026-12-02T10:58:23.050Z",
-  "status": "video_aprovado",
+  "status": "descartada",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -726,6 +726,10 @@
     {
       "ts": "2026-12-02T22:13:42.829Z",
       "acao": "publicação falhou: instagram: o META_TOKEN não é um token de Página com Instagram ligado (veja docs/meta.md, passo 4) | facebook: o META_TOKEN não é um token de Página com Instagram ligado (veja docs/meta.md, passo 4)"
+    },
+    {
+      "ts": "2026-12-07T13:59:31.000Z",
+      "acao": "descartada (limpeza em lote pedida pelo dono em 07/12)"
     }
   ],
   "descartes_edicao": 0,

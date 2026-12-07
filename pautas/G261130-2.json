@@ -1,7 +1,7 @@
 {
   "id": "G261130-2",
   "criada_em": "2026-11-30T10:35:09.305Z",
-  "status": "aprovada",
+  "status": "descartada",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -660,6 +660,10 @@
     {
       "ts": "2026-11-30T10:39:07.445Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-07T13:59:31.000Z",
+      "acao": "descartada (limpeza em lote pedida pelo dono em 07/12)"
     }
   ],
   "revisor": {

@@ -1,7 +1,7 @@
 {
   "id": "G261201-2",
   "criada_em": "2026-12-01T21:11:29.386Z",
-  "status": "video_aprovado",
+  "status": "descartada",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -695,6 +695,10 @@
     {
       "ts": "2026-12-02T10:38:36.623Z",
       "acao": "youtube agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-07T13:59:31.000Z",
+      "acao": "descartada (limpeza em lote pedida pelo dono em 07/12)"
     }
   ],
   "descartes_edicao": 0,
