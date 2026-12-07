@@ -323,7 +323,8 @@ async function publicarPauta(pauta, agendada) {
   if (!erros.length) {
     delete pauta.agendado; delete pauta.falhas_publicacao;
     salvarPauta(pauta);
-    await c.telegram('🚀 ' + pauta.id + ' no ar' + (agendada ? ' (agendada)' : '') + '!\n' + links.join('\n'));
+    // tudo certo: sem mensagem (07/12/2026, pedido do Igor: menos avisos). Se alguma rede falhar, o aviso ⚠️ abaixo diz quais.
+    c.log('🚀 ' + pauta.id + ' no ar' + (agendada ? ' (agendada)' : '') + ': ' + links.join(' '));
     return;
   }
   // deu erro: agendada tenta de novo em 20 min (até 3 vezes); "publicar agora" devolve os botões

@@ -746,6 +746,24 @@ t('resumo diário: mostra os giros do dia e avisa aprovado sem vídeo', () => {
   assert.ok(txt.includes('sem vídeo: G261124-2'), txt);
 });
 
+t('menos avisos (07/12): sem "no ar", sem "uso da rodada", sem resumo; token da Meta só avisa se vencendo ou inválido', () => {
+  const agora = new Date('2026-12-07T23:00:00Z');
+  assert.strictEqual(rt.avisarToken({ valido: false, erro: 'expirou' }, agora), true);
+  assert.strictEqual(rt.avisarToken(null, agora), true);
+  assert.strictEqual(rt.avisarToken({ valido: true, nunca: true }, agora), false);
+  assert.strictEqual(rt.avisarToken({ valido: true, nunca: false, vence_em: '2026-12-15T00:00:00Z' }, agora), true);    // 7 dias
+  assert.strictEqual(rt.avisarToken({ valido: true, nunca: false, vence_em: '2027-01-30T00:00:00Z' }, agora), false);   // 50 dias
+  const fonteDe = a => fs.readFileSync(path.join(__dirname, a), 'utf8');
+  assert.ok(!/telegram\('🚀/.test(fonteDe('cliques.js')), 'publicação certa não manda mensagem');
+  assert.ok(!/telegram\('📊 Uso desta rodada/.test(fonteDe('pautas.js')));
+  assert.ok(!/c\.telegram\(texto\)/.test(fonteDe('rotina.js')), 'o resumo diário não é mais mandado');
+  const yaml = require('js-yaml');
+  const wfm = yaml.load(fs.readFileSync(path.join(__dirname, '..', '.github', 'workflows', 'metricas.yml'), 'utf8'));
+  assert.deepStrictEqual(wfm.on.schedule.map(x => x.cron), ['17 1 * * *'], 'só a coleta diária fica na agenda');
+  assert.strictEqual(wfm.on.workflow_dispatch.inputs.tarefa.default, 'coletar');
+  assert.ok(!/relatorio/.test(wfm.jobs.metricas.steps.find(p => p.env && p.env.TAREFA).env.TAREFA), 'a agenda nunca manda o relatório');
+});
+
 t('agente revisor: aprova pauta limpa, corrige com alerta e, sem conserto, decide sozinho (na dúvida, fica de fora)', () => {
   const rv = require('./revisor');
   const sozinho = Object.assign({}, cfg, { revisor: 'sozinho', revisor_tentativas: 2 });

@@ -1,7 +1,8 @@
-// 🗓️ Robô Giro 60 — RESUMO DIÁRIO (21h37)
-// Conta como foram os giros do dia, lembra do que ficou parado e confere o token da Meta.
-const fs = require('fs');
-const path = require('path');
+// 🗓️ Robô Giro 60 — CONFERÊNCIA DIÁRIA DO TOKEN DA META (21h37)
+// 07/12/2026 (pedido do Igor: menos avisos): o resumo do dia NÃO é mais mandado no Telegram. Fica só a conferência do
+// token da Meta, que avisa quando ele está inválido ou perto de vencer. A função resumo() continua aqui (testada),
+// para voltar a mandar se o Igor quiser.
+
 const c = require('./comum');
 const ag = require('./agenda');
 
@@ -38,24 +39,28 @@ function resumo(pautas, cfg, agora = new Date()) {
   return l.join('\n');
 }
 
+// O token da Meta merece aviso? Inválido, ou vence em até DIAS_AVISO_TOKEN dias (puro, testável).
+// Token que "nunca expira", ou que ainda tem mais tempo: silêncio.
+const DIAS_AVISO_TOKEN = 14;
+function avisarToken(v, agora = new Date()) {
+  if (!v || !v.valido) return true;
+  if (v.nunca || !v.vence_em) return false;
+  return Date.parse(v.vence_em) - agora.getTime() <= DIAS_AVISO_TOKEN * 86400000;
+}
+
 async function principal() {
   try {
-    const pautas = fs.existsSync(c.ARQ.pautas)
-      ? fs.readdirSync(c.ARQ.pautas).filter(a => a.endsWith('.json')).map(a => c.lerJson(path.join(c.ARQ.pautas, a), null)).filter(Boolean)
-      : [];
-    let texto = resumo(pautas, c.lerConfig());
     // confere todo dia se o token da Meta ainda vale (lição do Sabia: venceu sem ninguém perceber até a publicação falhar)
-    if (process.env.META_TOKEN) {
-      const meta = require('./meta');
-      const v = await meta.validadeToken();
-      if (!v.valido || !v.nunca) texto += '\n\n' + meta.textoValidade(v);
-    }
-    await c.telegram(texto);
+    if (!process.env.META_TOKEN) { c.log('sem META_TOKEN: nada a conferir'); return; }
+    const meta = require('./meta');
+    const v = await meta.validadeToken();
+    if (avisarToken(v)) await c.telegram('🔑 Robô Giro 60 — token da Meta\n' + meta.textoValidade(v));
+    else c.log('token da Meta ok');
   } catch (e) {
-    await c.avisarErro('resumo diário', e);
+    await c.avisarErro('conferência do token da Meta', e);
     process.exit(1);
   }
 }
 
 if (require.main === module) principal();
-module.exports = { resumo };
+module.exports = { resumo, avisarToken, DIAS_AVISO_TOKEN };

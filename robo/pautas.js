@@ -467,9 +467,10 @@ async function principal() {
       else await c.telegram('🎬 ' + id + ': produção do vídeo pedida pelo revisor. Ele mesmo confere o vídeo e agenda para ' +
         ag.diaHoraBR(edicao.publicar_em) + '.');
     }
-    await c.telegram('📊 Uso desta rodada: ' + s.USO.gemini + ' chamadas à IA' + (s.USO.reserva ? ' (' + s.USO.reserva + ' no modelo reserva)' : '') +
-      ' · ' + s.USO.tavily + ' créditos da Tavily (1.000 por mês, somando os robôs que usam a mesma chave)' +
-      (falhas.length ? '\n⚠️ Feeds que falharam: ' + falhas.join(', ') : ''));
+    // o uso da rodada fica só no log (07/12/2026: a mensagem "📊 Uso desta rodada" saiu do Telegram); feed com falha ainda avisa
+    c.log('uso desta rodada: ' + s.USO.gemini + ' chamadas à IA' + (s.USO.reserva ? ' (' + s.USO.reserva + ' no modelo reserva)' : '') +
+      ' · ' + s.USO.tavily + ' créditos da Tavily');
+    if (falhas.length) await c.telegram('⚠️ Giro ' + id + ': feeds que falharam nesta rodada: ' + falhas.join(', '));
     c.log('fim: giro ' + id + ' com ' + noticias.length + ' notícias');
   } catch (e) {
     await c.avisarErro('pautas — ' + passo, new Error(e.message + '\n🔁 Repescagem automática daqui a 40 minutos (se ainda não tiver giro desta edição).'));
