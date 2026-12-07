@@ -855,7 +855,21 @@ t('agente revisor assiste o vídeo: imagem ruim → troca; ainda ruim → fica d
   // linha do tempo: em que segundo começa cada parte
   const lt = rv.linhaDoTempo([{ tipo: 'gancho', cena: -1, duracao: 3 }, { tipo: 'cena', cena: 0, duracao: 5 }, { tipo: 'cena', cena: 0, duracao: 4 },
     { tipo: 'cena', cena: 1, duracao: 10 }, { tipo: 'fechamento', cena: -2, duracao: 3 }], { cenas: [{ noticia: 1 }] });
-  assert.deepStrictEqual(lt, ['ABERTURA (imagem da notícia 1): 0s a 3s', 'NOTÍCIA 1: 3s a 12s', 'NOTÍCIA 2: 12s a 22s', 'FECHAMENTO: 22s a 25s']);
+  assert.deepStrictEqual(lt, ['ABERTURA (mesma imagem da NOTÍCIA 1): 0s a 3s', 'NOTÍCIA 1: 3s a 12s', 'NOTÍCIA 2: 12s a 22s', 'FECHAMENTO: 22s a 25s']);
+});
+
+t('revisor do vídeo: uma numeração só (posição no vídeo); "abertura errada" falso não tira a imagem certa (07/12)', () => {
+  const rv = require('./revisor');
+  // como no G261205-1: a 1ª notícia do vídeo é a nº 3 da lista da pauta
+  const p = pautaTeste();
+  p.roteiro.cenas = [p.roteiro.cenas[2], p.roteiro.cenas[0], p.roteiro.cenas[1]];
+  const fatos = rv.fatosPorPosicao(p);
+  assert.deepStrictEqual(fatos.map(n => n.n), [1, 2, 3]);
+  assert.strictEqual(fatos[0].assunto, p.noticias.find(n => n.n === p.roteiro.cenas[0].noticia).assunto);
+  assert.ok(p.noticias.every((n, i) => n.n === i + 1), 'a pauta não é alterada');
+  // o que o revisor diz em posição ("notícia 2") vira "cena 2" e aponta a 2ª parte do vídeo
+  assert.strictEqual(rv.comoCena('Aos 30s, a imagem da notícia 2 não combina'), 'Aos 30s, a imagem da cena 2 não combina');
+  assert.deepStrictEqual(rv.localizar('no vídeo: a imagem da cena 2 não combina', p.roteiro).noticias, [p.roteiro.cenas[1].noticia]);
 });
 
 t('agente revisor: agenda no horário da edição; edição passada e ainda válido → publica agora', () => {
