@@ -710,6 +710,10 @@
     {
       "ts": "2026-12-07T18:47:37.494Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-07T18:57:32.811Z",
+      "acao": "revisor: refazer vídeo (no vídeo: Aos 32s, o número na tela (71,44%) é diferente dos fatos checados e da fala (71%).)"
     }
   ],
   "descartes_edicao": 0,
@@ -734,5 +738,15 @@
     272
   ],
   "aprovada_em": "2026-12-07T18:47:37.494Z",
-  "producao_pedida": "2026-12-07T18:47:37.494Z"
+  "producao_pedida": "2026-12-07T18:57:32.811Z",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: Aos 32s, o número na tela (71,44%) é diferente dos fatos checados e da fala (71%)."
+    ],
+    "trocas": [],
+    "sem_imagem": []
+  },
+  "imagens_refazer": [],
+  "imagens_recusadas": []
 }
