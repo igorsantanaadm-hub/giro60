@@ -1,7 +1,7 @@
 {
   "id": "G261207-1",
   "criada_em": "2026-12-07T08:37:13.633Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -724,6 +724,18 @@
     {
       "ts": "2026-12-07T09:06:38.644Z",
       "acao": "revisor: refazer vídeo (no vídeo: 00:24 - O texto na tela diz \"R$ 75 bi\" enquanto o locutor fala R$ 80 bi e os fatos checados confirmam a faixa de 70 a 80 bi.)"
+    },
+    {
+      "ts": "2026-12-07T09:13:18.545Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-07T09:13:18.548Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-07T09:13:18.549Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -749,7 +761,8 @@
   "telegram_msg": 261,
   "mensagens": [
     260,
-    261
+    261,
+    266
   ],
   "aprovada_em": "2026-12-07T08:39:40.127Z",
   "producao_pedida": "2026-12-07T09:06:38.644Z",
@@ -762,5 +775,34 @@
     "sem_imagem": [
       2
     ]
-  }
+  },
+  "video": {
+    "produzido_em": "2026-12-07T09:13:18.545Z",
+    "duracao": 54.791667,
+    "tamanho_mb": 9.2,
+    "file_id": "BAACAgEAAxkDAAIBCmsWeK1qA4D3_T0SXaJfAsmi2rgnAALOCAAClmixRIAeER6cdLg1PQQ",
+    "telegram_msg": 266,
+    "prompts": [
+      "modern factory assembly line electronics",
+      "cybersecurity hacker code screen",
+      "industrial robotics manufacturing plant",
+      "football stadium celebration fans",
+      "soccer trophy on grass field"
+    ],
+    "minutos_producao": 5.6,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-07T09:13:18.548Z"
+  },
+  "revisor_agendar": "2026-12-07T09:13:18.549Z"
 }
