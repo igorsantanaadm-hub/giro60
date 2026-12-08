@@ -1,7 +1,7 @@
 {
   "id": "G261208-2",
   "criada_em": "2026-12-08T18:07:39.767Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -603,6 +603,18 @@
     {
       "ts": "2026-12-08T18:13:44.084Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-08T18:18:55.255Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-08T18:18:55.258Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-08T18:18:55.260Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -627,5 +639,61 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-08T18:13:44.083Z",
-  "producao_pedida": "2026-12-08T18:13:44.083Z"
+  "producao_pedida": "2026-12-08T18:13:44.083Z",
+  "video": {
+    "produzido_em": "2026-12-08T18:18:55.255Z",
+    "duracao": 59.4,
+    "tamanho_mb": 5.5,
+    "file_id": "BAACAgEAAxkDAAIBHWsYSg5L80R5dd68z8M2BnTxTeEkAAKvFgACYwTIRGRfJ1XFl4CtPQQ",
+    "telegram_msg": 285,
+    "prompts": [
+      "comic books graphic novels pile",
+      "new york city skyline silhouette"
+    ],
+    "minutos_producao": 4.2,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [],
+      [
+        {
+          "id": "pixabayv:84005",
+          "banco": "video",
+          "credito": "Pixabay / Oliver_GR",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:d89f4c63-7aaf-4ac7-8c20-9943437ab22a",
+          "banco": "openverse",
+          "credito": "david_shankbone / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / Oliver_GR",
+      "david_shankbone / CC BY 2.0"
+    ],
+    "aprovado_em": "2026-12-08T18:18:55.258Z"
+  },
+  "mensagens": [
+    285
+  ],
+  "revisor_agendar": "2026-12-08T18:18:55.260Z"
 }
