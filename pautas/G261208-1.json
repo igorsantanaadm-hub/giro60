@@ -1,0 +1,782 @@
+{
+  "id": "G261208-1",
+  "criada_em": "2026-12-08T08:37:12.667Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2026-12-08T10:30:00.000Z",
+    "largada": "2026-12-08T08:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-08T17:37:12.667Z",
+  "tema": "Governo propõe imposto de 5 por cento sobre big techs · Governo prepara cobrança de IOF sobre investimentos em LCI e LCA · Câmara deve votar redução da maioridade penal · Buraco na camada de ozônio se fecha após pico",
+  "noticias": [
+    {
+      "manchete": "Governo Lula propõe imposto de 5% sobre a receita de big techs que atuam no Brasil",
+      "veiculo": "g1 Política",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/08/governo-lula-propoe-imposto-de-5percent-sobre-a-receita-de-big-techs-que-atuam-no-brasil.ghtml",
+      "assunto": "Governo propõe imposto de 5 por cento sobre big techs",
+      "editoria": "política",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O governo Lula apresentou uma proposta para taxar big techs que atuam no Brasil através da criação da Contribuição Sobre Domínio Econômico (CIDE) Digital.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "O Globo",
+              "Estadão",
+              "correiodopovo.com.br",
+              "SBT News"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "A proposta fixa em 5% o imposto sobre a receita de grandes empresas de tecnologia.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A estimativa da equipe econômica é arrecadar R$ 7 bilhões com a CIDE-Digital em 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "Estadão",
+              "SBT News"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O pacote também inclui o aumento da CSLL para instituições financeiras de 20% para 25%.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "O Globo",
+              "Estadão"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O governo Lula propôs um novo imposto de 5% sobre a receita de big techs que atuam no Brasil, por meio da criação de uma CIDE Digital, como parte de um novo pacote fiscal apresentado nesta segunda-feira (7).",
+        "ressalvas": "O texto ainda precisa ser discutido e aprovado pelo Congresso Nacional.",
+        "lados": "",
+        "data_do_fato": "07/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente, apoiado por múltiplas fontes jornalísticas e sem extrapolações.",
+        "ajustes": [
+          "rebaixei \"A proposta fixa em 5% o imposto sobre a receita de…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Governo Lula propõe imposto de 5% sobre a receita de big techs que atuam no Brasil | G1",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/08/governo-lula-propoe-imposto-de-5percent-sobre-a-receita-de-big-techs-que-atuam-no-brasil.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Tue, 08 Dec 2026 05:00:00 GMT",
+          "trecho": "O projeto estabelece exceções para que empresas de serviços financeiros, de publicidade sem a compra de anúncios em plataformas ou com base de dados de usuários, e de companhias para fins jornalísticos, não paguem o novo tributo. A lista de empresas que devem pagar o novo imposto vai ser determinada pela Receita Federal, seguindo esses critérios, caso o texto seja aprovado pelo Congresso e transformado em lei. [...] Da esquerda para a direita: o líder do governo Lula na Câmara, Paulo Pimenta, o ministro do Planejamento, Bruno Moretti, e o ministro da Fazenda, Dario Durigan. — Foto: Gabriela Pires/MPO Adicione o g1 como Fonte Preferida no Google Adicionar O líder do governo na Câmara, Paulo Pimenta (PT-RS), apresentou nesta segunda-feira (7) o projeto para taxar big techs que atuam no Brasil. A proposta fixa em 5% o imposto sobre a receita de grandes empresas de tecnologia. [...] A estima",
+          "completo": "Da esquerda para a direita: o líder do governo Lula na Câmara, Paulo Pimenta, o ministro do Planejamento, Bruno Moretti, e o ministro da Fazenda, Dario Durigan. — Foto: Gabriela Pires/MPO Adicione o g1 como Fonte Preferida no Google Adicionar O líder do governo na Câmara, Paulo Pimenta (PT-RS), apresentou nesta segunda-feira (7) o projeto para taxar big techs que atuam no Brasil. A proposta fixa em 5% o imposto sobre a receita de grandes empresas de tecnologia. A expectativa da equipe econômica é aprovar o texto no Congresso Nacional ainda em 2026. O tempo para a aprovação é curto, pois restam apenas duas semanas antes do recesso parlamentar. No entanto, governistas contam com o fato de o pacote ter sido negociado com os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União-AP), antes mesmo de ser apresentado. O projeto de Pimenta deve ser discutido na terça-feira (8) entre os líderes da Câmara. Como funcionaria o novo imposto O texto propõe a criação da Contribuição Sobre Domínio Econômico (CIDE) Digital. Fernando Nakagawa e Gerson Camarotti analisam pacote fiscal anunciado pelo governo Fernando Nakagawa e Gerson Camarotti analisam pacote fiscal anunciado pelo governo As empresas que pagariam o novo tributo, de acordo com a proposta, são: - aquelas com receita bruta global de ao menos 750 milhões de euros; e - aquelas com receita bruta no Brasil de ao menos R$ 100 milhões. O projeto estabelece exceções para que empresas de serviços financeiros, de publicidade sem a compra de anúncios em plataformas ou com base de dados de usuários, e de companhias para fins jornalísticos, não paguem o novo tributo. A lista de empresas que devem pagar o novo imposto vai ser determinada pela Receita Federal, seguindo esses critérios, caso o texto seja aprovado pelo Congresso e transformado em lei. A estimativa é que o governo arrecade R$ 7 bilhões com a CIDE-Digital em 2027. Até 2030, a projeção é que a arrecadação atinja R$ 29,6 bilhões., Segundo o projeto de Pimenta, o valor arrecadado será direcionado para ações de proteção de crianças e adolescentes no ambiente digital e para políticas de saúde mental no Sistema Único de Saúde (SUS). O imposto também deve custear ações de prevenção a fraudes e golpes no ambiente digital. O objetivo, de acordo com a proposta, é \"corrigir a assimetria entre a riqueza gerada no país e a contribuição dos grandes agentes digitais, financiar políticas voltadas aos danos desses modelos de negócio e aprimorar a progressividade do sistema tributário\". Aumento de imposto para bancos Outra iniciativa do pacote fiscal de Lula é aumentar o imposto para bancos. O tema foi incluído no projeto apresentado pelo líder do governo na Câmara, Paulo Pimenta. A ideia é aumentar de 20% para 25% a Contribuição Social sobre o Lucro Líquido (CSLL) de instituições financeiras. Segundo Pimenta, o aumento é justificável porque o setor tem \"rentabilidade elevada e persistente\" e a proposta permite que os setores que mais lucram tenham impostos maiores. O texto retira ainda a exceção de ganhos com a atividade rural do imposto sobre altas rendas – para quem ganha mais de R$ 600 mil por ano. Para o líder do governo, retirar essa isenção da lei é uma forma de ajustar o imposto mínimo para aqueles que mais ganham no país. Decreto com a taxação de LCI e LCA Atualmente, esses títulos são isentos do Imposto de Renda e, sobre eles, também não incide o IOF. A decisão será implementada por decreto presidencial. O ministro do Planejamento, Bruno Moretti, afirmou que o objetivo da medida não é arrecadar recursos, mas sim regular o mercado.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Governo propõe taxar big techs, elevar imposto de bancos e incluir renda do agro no IR mínimo em pacote fiscal",
+          "url": "https://oglobo.globo.com/economia/noticia/2026/12/07/governo-propoe-taxar-big-techs-elevar-imposto-de-bancos-e-incluir-renda-do-agro-no-ir-minimo-em-pacote-fiscal.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Mon, 07 Dec 2026 19:34:31 GMT",
+          "trecho": "Investimentos hoje isentos de Imposto de Renda, como as Letras de Crédito Imobiliário (LCI) e as Letras de Crédito do Agronegócio (LCA), passariam a pagar Imposto sobre Operações Financeiras (IOF), com arrecadação estimada em R$ 4 bilhões. Em 2025, o governo tentou cobrar IR de 5% sobre esses papéis por meio de uma medida provisória editada como alternativa ao aumento do IOF, mas a MP perdeu a validade depois de ser retirada de pauta pela Câmara. [...] O novo pacote fiscal do governo de Luiz Inácio Lula da Silva tem medidas para ampliar a arrecadação, repetindo a estratégia adotada desde o início do terceiro mandato do presidente. Entre elas estão o aumento da tributação de bancos, a inclusão da renda agrícola no Imposto de Renda mínimo cobrado das altas rendas e a cobrança da Contribuição de Intervenção no Domínio Econômico (Cide) sobre as big techs. As ações têm impacto de mais de R$ 3",
+          "completo": "Carregando... Acesse sua conta ou cadastre-se grátis Últimas Notícias Newsletter O GLOBO por dentro 101 Brasileiros -- Política Voltar Política Página Principal Sonar - A escuta das redes Pulso Rali Eleições 2026 Brasil Voltar Brasil Página Principal Educação Voltar Educação Página Principal Enem 2026 Voltar Enem 2026 Página Principal Prêmio Jovem Cientista Clima Extremo Meio Ambiente Segurança Pública Direitos Humanos São Paulo Minas Gerais Rio Voltar Rio Página Principal Bairros Carnaval Web Summit Rio Diálogos RJ Mundo Voltar Mundo Página Principal Clima e Ciência Guerra na Ucrânia Conflito Israel X Hamas Economia Voltar Economia Página Principal Defesa do Consumidor Defesa - reclamação Tecnologia Finanças Negócios Imposto de Renda Concurso público Calcule Saúde Voltar Saúde Página Principal Medicina Bem-estar Vida Boa Calcule Viver o câncer Cultura Voltar Cultura Página Principal TV Voltar TV BBB Filmes Streaming Música Livros Teatro Horóscopo Esportes Voltar Esportes Página Principal Futebol Voltar Futebol Futebol 2026 Botafogo Flamengo Fluminense Vasco Fórmula 1 Intercolegial Opinião Colunistas e blogs O Globo Plus Internacional Voltar Internacional English Español -- Patrícia Kogut Play Ela Rio Show Viagem Rio Gastronomia SP Gastronomia Vinhos de Portugal Um só planeta -- Acervo Clube O Globo -- Jogos Palavras cruzadas Desafio dos Dez Erros GeoMontagem Circuitos Desafio da Memória Sudoku Nunca Quatro Interligados -- Vídeos Fotos Infográficos -- Conteúdo de Marca Voltar Conteúdo de Marca Página Principal Acontece em SP Comércio em Pauta Dino Longevidade Morar Bem Pulse Brand Santander Empresas SESC RJ - SESCKEAR Fale Conosco WhatsApp do GLOBO Edição Impressa Meu O Globo Portal do Assinante Prêmio Faz Diferença Princípios Editoriais princípios editoriais termos de uso política de privacidade Aplicativo O Globo Navegue direto pelo app ABRIR g1 ge gshow valor cbn todos os sites Menu oglobo / Economia Economia Entrar Carregando... Economia Últimas O GLOBO Plus Política Brasil Rio Mundo Economia Saúde Cultura Esportes Colunistas Clube Newsletters Edição digital PUBLICIDADE Economia Governo propõe taxar big techs, elevar imposto de bancos e incluir renda do agro no IR mínimo em pacote fiscal Medidas de receita passam de R$ 30 bilhões; proposta também cobra IOF de LCI e LCA e proíbe compensação de créditos tributários com contribuição previdenciária Image 1 0.5x 1x 1.25x 1.5x 2x 00:00 00:00 10min Por Thaís Barcellos, Fabio Graner e Bernardo Lima— Brasília 07/12/2026 15h22 Atualizado há 30 minutos Facebook Twitter BlueSky Whatsapp Presentear matéria Whatsapp Email Copiar link Seguir no Image 2: Luiz Carlos Trabuco e Dario Durigan: futuro e atual ministro da Fazenda/i.s3.glbimg.com/v1/AUTH da025474c0c44edd99332dddb09cabe8/internal photos/bs/2026/p/8/B7fHtbR0aASUnTcwe34w/arte.png) Luiz Carlos Trabuco e Dario Durigan: futuro e atual ministro da Fazenda — Foto: Fotos de Cristiano Mariz/Agência O Globo O novo pacote fiscal do governo de Luiz Inácio Lula da Silva tem medidas para ampliar a arrecadação, repetindo a estratégia adotada desde o início do terceiro mandato do presidente. Entre elas estão o aumento da tributação de bancos, a inclusão da renda agrícola no Imposto de Renda mínimo cobrado das altas rendas e a cobrança da Contribuição de Intervenção no Domínio Econômico (Cide) sobre as big techs. As ações têm impacto de mais de R$ 30 bilhões. Fabio Graner : Governo apresenta pacote com impacto de R$ 100 bi e reforça desaceleração das despesas Pacote fiscal: Governo deve repetir estratégia e novas medidas devem começar a tramitar pelo Senado No caso dos bancos, a proposta eleva a alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) de 20% para 25%, com arrecadação estimada em R$ 5 bilhões. A alta vem um ano depois de o Congresso aprovar o aumento gradual da CSLL das fintechs, escalonado até 2028. Perfil: Trabuco, o ‘filósofo banqueiro’ que agora será ministro da Fazenda. Entenda o apelido Para o agronegócio, a proposta inclui a renda agrícola no imposto mínimo de até 10% cobrado de pessoas físicas que ganham mais de R$ 600 mil por ano, com receita estimada em R$ 6 bilhões. O imposto mínimo foi criado em 2025, na mesma lei que isentou do IR quem ganha até R$ 5 mil por mês. A alíquota sobe gradualmente a partir de R$ 600 mil e chega a 10% para rendas acima de R$ 1,2 milhão por ano. Pela regra atual, o resultado da atividade rural já entra no cálculo, mas a parcela isenta dessa renda fica de fora. Bastidores: Lula barrou mudanças nos pisos de saúde e educação em pacote fiscal As big techs passariam a pagar a Cide, tributo que a União pode criar para intervir em um setor da economia. A receita estimada é de R$ 7 bilhões. Enquanto governo discute novo pacote fiscal... PT apresenta proposta paralela com mudanças em meta do BC e investimentos fora da regra fiscal Investimentos hoje isentos de Imposto de Renda, como as Letras de Crédito Imobiliário (LCI) e as Letras de Crédito do Agronegócio (LCA), passariam a",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Governo propõe taxação de Big Techs em novo pacote fiscal; entenda - Estadão",
+          "url": "https://www.estadao.com.br/tecmundo/big-techs/governo-propoe-taxacao-de-big-techs-em-novo-pacote-fiscal-entenda",
+          "dominio": "estadao.com.br",
+          "data": "Mon, 07 Dec 2026 21:18:05 GMT",
+          "trecho": "Clientes encontram mais de R$ 7 mil em novo aplicativo da Caixa; veja como consultar O governo Lula pretende taxar as Big Techs para ampliar a arrecadação federal. A informação foi confirmada após o anúncio do novo pacote fiscal. A medida foi divulgada nesta segunda-feira (7) e pode gerar uma receita de aproximadamente R$ 7 bilhões aos cofres públicos, caso aprovada. [...] A proposta do governo é que as gigantes de tecnologia passem a pagar a Contribuição de Intervenção no Domínio Econômico (CIDE). Esse tipo de tributo pode ser instituído pela União como uma forma de intervir em determinados segmentos da economia. [...] Detalhes adicionais sobre essa taxação das Big Techs não foram disponibilizados, mas integra uma série de medidas que visam ampliar a arrecadação do governo federal em mais de R$ 30 bilhões. O que mais o pacote fiscal contempla?",
+          "completo": "Clientes encontram mais de R$ 7 mil em novo aplicativo da Caixa; veja como consultar O governo Lula pretende taxar as Big Techs para ampliar a arrecadação federal. A informação foi confirmada após o anúncio do novo pacote fiscal. A medida foi divulgada nesta segunda-feira (7) e pode gerar uma receita de aproximadamente R$ 7 bilhões aos cofres públicos, caso aprovada. A proposta do governo é que as gigantes de tecnologia passem a pagar a Contribuição de Intervenção no Domínio Econômico (CIDE) . Esse tipo de tributo pode ser instituído pela União como uma forma de intervir em determinados segmentos da economia. Diferente de impostos comuns, A CIDE serve como um instrumento da política econômica para influenciar preços, incentivar a produção nacional ou equilibrar um mercado específico . Uma das regras desse tributo é que todo o valor arrecadado deve ser obrigatoriamente investido na área que justificou a criação dessa contribuição. No Brasil, há dois principais tipos de CIDE em atividade: a de combustíveis e a de remessas. A CIDE para combustíveis incide sobre a importação e a comercialização de petróleo, gás natural e derivados. A arrecadação vai para programas de infraestrutura de transportes, projetos ambientais ligados ao setor e afins. Já o CIDE para remessas cobra uma alíquota de 10% sobre valores enviados ao exterior por empresas brasileiras para pagar royalties, transferência de tecnologia, etc. O dinheiro arrecadado financia o Fundo Nacional de Desenvolvimento Científico e Tecnológico (FNDCT). Pacote também indica tributações de instituições financeiras, investimentos e no setor agrícola Detalhes adicionais sobre essa taxação das Big Techs não foram disponibilizados, mas integra uma série de medidas que visam ampliar a arrecadação do governo federal em mais de R$ 30 bilhões. O que mais o pacote fiscal contempla? - Além da tributação das gigantes de tecnologia, o governo cogita aumentar de 20% para 25% a alíquota de Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos, com expectativa de arrecadação de R$ 5 bilhões; - Outra medida envolve a cobrança do Imposto sobre Operações Financeiras (IOF) em investimentos atualmente isentos do Imposto de Renda, como LCI e LCA, objetivando uma arrecadação de R$ 4 bilhões; - Emendas parlamentares, custo da máquina pública e fundos partidários e eleitorais devem receber uma redução na casa dos 40%; - Todas as medidas devem gerar um impacto de cerca de R$ 100 bilhões. Por falar em grandes empresas, a SpaceX e Tesla não chegaram a um acordo e encerraram as negociações para fusão. Não esqueça de continuar ligado no TecMundo para acompanhar outros artigos como esse e não perder as principais informações da indústria de tecnologia.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Governo Lula propõe taxação de big techs no Brasil",
+          "url": "https://www.correiodopovo.com.br/not%C3%ADcias/economia/governo-lula-propoe-taxacao-de-big-techs-no-brasil-1.1771169",
+          "dominio": "correiodopovo.com.br",
+          "data": "Mon, 07 Dec 2026 20:00:00 GMT",
+          "trecho": "Novo tributo sobre multinacionais de tecnologia visa ajuste fiscal e equilíbrio das contas públicas, segundo o Ministério do Planejamento.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Governo propõe novo imposto para big techs que pode render até R$ 7 bi",
+          "url": "https://sbtnews.sbt.com.br/noticia/economia/big-techs-e-fundo-eleitoral-entram-no-ajuste-fiscal",
+          "dominio": "sbtnews.sbt.com.br",
+          "data": "Mon, 07 Dec 2026 20:00:00 GMT",
+          "trecho": "O governo Lula propôs nesta segunda-feira (7) criar uma Contribuição de Intervenção no Domínio Econômico (Cide) sobre as big techs.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA",
+      "veiculo": "Agência Brasil",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVnkyMFpWOU10SlZXVkthWFVjZ0RDMUl2N2RSdzFhdUdUUUlwMjI0U1NOZV9UTEZENEhxSS05MjVXVjFvTDlxQnBDLWUtU2JvY0tmdkNSRWtYVFRZWDRLUHlpaVB1ekJSN05VbVF6bktub2RzSmVEaVZMVDJqbHZfYjVrM0dyOXd0cFVzRTBSNV9mTkRPZmZoS0JDeHpqb0MtZUxyd09kVHVkb2JheXJBN0FuRi1ocnl4X0FSblZvaW1jZUtx?oc=5",
+      "assunto": "Governo prepara cobrança de IOF sobre investimentos em LCI e LCA",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O governo federal prepara a edição de um decreto para instituir a cobrança de Imposto sobre Operações Financeiras (IOF) sobre novas aplicações em títulos incentivados, como LCI e LCA.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "jornalggn.com.br",
+              "Agência Brasil",
+              "Folha",
+              "InfoMoney"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "A medida integra o novo pacote de ajuste fiscal anunciado em 7 de dezembro de 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "jornalggn.com.br",
+              "Agência Brasil",
+              "Folha"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A alíquota de IOF deverá equivaler a 5% do Imposto de Renda, segundo o ministro da Fazenda, Dario Durigan.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "jornalggn.com.br",
+              "Agência Brasil"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A cobrança não atingirá os investimentos já existentes, aplicando-se apenas a novas operações (fluxo, e não estoque), conforme afirmou o ministro do Planejamento, Bruno Moretti.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "jornalggn.com.br",
+              "Agência Brasil",
+              "InfoMoney"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O uso do decreto para alterar a cobrança do IOF dispensa a aprovação prévia do Congresso Nacional.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "jornalggn.com.br",
+              "Agência Brasil",
+              "Folha"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O governo federal anunciou nesta segunda-feira (7) que prepara um decreto para instituir a cobrança de IOF sobre novas aplicações em títulos incentivados, como LCI e LCA, integrando um novo pacote de ajuste fiscal.",
+        "ressalvas": "A alíquota exata e os detalhes finais da regulamentação ainda serão definidos e o decreto precisa ser publicado.",
+        "lados": "",
+        "data_do_fato": "07/12/2026",
+        "veredito": "PASSA",
+        "motivo": "Fato central verdadeiro e amplamente confirmado por múltiplas fontes jornalísticas com base no anúncio oficial do governo.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Governo prepara IOF sobre novas aplicações em LCI e LCA",
+          "url": "https://jornalggn.com.br/economia/governo-prepara-iof-sobre-novas-aplicacoes-em-lci-e-lca",
+          "dominio": "jornalggn.com.br",
+          "data": "Mon, 07 Dec 2026 21:28:20 GMT",
+          "trecho": "O governo já havia tentado modificar a tributação dos títulos incentivados por meio da Medida Provisória 1.303, apresentada em junho de 2025. A proposta previa a cobrança de 5% de Imposto de Renda sobre novas emissões de LCI, LCA, Certificados de Recebíveis Imobiliários (CRI), Certificados de Recebíveis do Agronegócio (CRA) e debêntures incentivadas. [...] Embora a alíquota ainda não tenha sido divulgada, o ministro da Fazenda, Dario Durigan, sinalizou que deverá corresponder a uma cobrança equivalente a 5% do Imposto de Renda. A mudança não atingirá os títulos que já estão nas carteiras dos investidores, sendo aplicada apenas às novas operações, conforme as regras que serão estabelecidas pelo decreto. [...] O governo federal prepara um decreto para instituir a cobrança de Imposto sobre Operações Financeiras (IOF) sobre novas aplicações em títulos de renda fixa atualmente isentos de Impo",
+          "completo": "O governo federal prepara um decreto para instituir a cobrança de Imposto sobre Operações Financeiras (IOF) sobre novas aplicações em títulos de renda fixa atualmente isentos de Imposto de Renda (IR), como as Letras de Crédito Imobiliário (LCI) e do Agronegócio (LCA). A medida integra o novo pacote de ajuste fiscal anunciado nesta segunda-feira (7) e pretende reduzir as diferenças tributárias entre os produtos financeiros. Embora a alíquota ainda não tenha sido divulgada, o ministro da Fazenda, Dario Durigan, sinalizou que deverá corresponder a uma cobrança equivalente a 5% do Imposto de Renda. A mudança não atingirá os títulos que já estão nas carteiras dos investidores, sendo aplicada apenas às novas operações, conforme as regras que serão estabelecidas pelo decreto. Na prática, o governo pretende alterar o tratamento tributário de títulos que atualmente oferecem isenção de Imposto de Renda para pessoas físicas e também não estão sujeitos à cobrança de IOF. O ministro do Planejamento, Bruno Moretti, afirmou que a iniciativa não pretende atingir os investimentos existentes. “Não é medida arrecadatória, é regulatória. Não pega o estoque, só o fluxo”, declarou. A equipe econômica argumenta que a isenção desses títulos criou distorções no mercado financeiro, favorecendo a intermediação de recursos sem necessariamente ampliar, na mesma proporção, o financiamento das atividades produtivas. Outro objetivo é reduzir a diferença de tratamento tributário entre os títulos privados incentivados e os papéis emitidos pelo Tesouro Nacional, que estão sujeitos ao Imposto de Renda. Na avaliação do governo, a mudança pode melhorar as condições de financiamento da dívida pública e reduzir vantagens tributárias entre diferentes produtos financeiros. As Letras de Crédito Imobiliário (LCI) e do Agronegócio (LCA) são títulos de renda fixa emitidos por instituições financeiras. Ao adquirir esses papéis, o investidor empresta recursos ao banco e recebe uma remuneração conforme as condições contratadas. Os recursos captados estão relacionados ao financiamento dos setores imobiliário e agropecuário, respectivamente. A regulamentação ainda deverá detalhar as condições da cobrança, incluindo as alíquotas aplicáveis e a relação definitiva de títulos alcançados. Decreto integra pacote de ajuste fiscal A escolha do IOF permite que o governo implemente a mudança por decreto presidencial, uma vez que o tributo pode ter suas alíquotas alteradas pelo Executivo, respeitadas as regras constitucionais. Dessa forma, a medida dispensa a aprovação prévia do Congresso Nacional, diferentemente de alterações na legislação do Imposto de Renda. O governo já havia tentado modificar a tributação dos títulos incentivados por meio da Medida Provisória 1.303, apresentada em junho de 2025. A proposta previa a cobrança de 5% de Imposto de Renda sobre novas emissões de LCI, LCA, Certificados de Recebíveis Imobiliários (CRI), Certificados de Recebíveis do Agronegócio (CRA) e debêntures incentivadas. A medida provisória, porém, perdeu a validade em outubro de 2025 sem ser votada pela Câmara dos Deputados. Com isso, o governo passou a considerar o IOF como alternativa para implementar a mudança. Embora Moretti tenha afirmado que a finalidade da cobrança é regulatória, e não arrecadatória, a iniciativa foi contabilizada entre as medidas com impacto sobre as receitas públicas. O decreto e um projeto de lei que integram o pacote somam uma estimativa de R$ 22 bilhões anuais. Entre as propostas do projeto está o aumento da alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) de instituições financeiras, de 20% para 25%. O pacote também prevê medidas de redução de despesas por meio de uma proposta de emenda à Constituição (PEC). Segundo a equipe econômica, os cortes podem representar R$ 78 bilhões por ano. Somadas as medidas de aumento de receitas e redução de gastos, o governo estima um impacto de aproximadamente R$ 100 bilhões anuais e de quase R$ 400 bilhões entre 2027 e 2030.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA | Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Mon, 07 Dec 2026 20:00:00 GMT",
+          "trecho": "O novo pacote de ajuste fiscal anunciado nesta segunda-feira (7) prevê a edição de um decreto para cobrar Imposto sobre Operações Financeiras (IOF) sobre novas aplicações em títulos incentivados, como as letras de Crédito Imobiliário (LCI) e do Agronegócio (LCA). A alíquota exata de IOF ainda não foi anunciada, mas será equivalente a 5% do Imposto de Renda (IR), segundo o ministro da Fazenda, Dario Durigan. [...] Um dos pontos destacados pela equipe econômica é que a cobrança não atingirá os investimentos já existentes. O ministro do Planejamento, Bruno Moretti, explicou que a medida valerá apenas para novas operações, sem alterar as condições dos títulos que já estão nas carteiras dos investidores. “Não é medida arrecadatória, é regulatória. Não pega o estoque, só o fluxo”, afirmou. [...] O governo já havia tentado mudar a tributação dos títulos incentivados por meio da Medida Provisóri",
+          "completo": "Economia Governo prepara cobrança de IOF sobre títulos isentos, como LCI e LCA Brasília (DF), 07/12/2026 - Ministro do Planejamento, Orçamento e Gestão, Bruno Moretti, o ministro da Fazenda, Dario Durigan, e o futuro ministro da Fazenda, Luiz Carlos Trabuco, durante entrevista coletiva da apresentação do pacote fiscal com estimativa de economia de até R$ 645 bilhões entre 2027 e 2030, combinando travas de gastos via PEC, cortes de emendas e custeio, além de aumento de tributos sobre bancos e alta renda no agro.. Foto: Gabriela Pires/MPO O novo pacote de ajuste fiscal anunciado nesta segunda-feira (7) prevê a edição de um decreto para cobrar Imposto sobre Operações Financeiras (IOF) sobre novas aplicações em títulos incentivados, como as letras de Crédito Imobiliário (LCI) e do Agronegócio (LCA). A alíquota exata de IOF ainda não foi anunciada, mas será equivalente a 5% do Imposto de Renda (IR), segundo o ministro da Fazenda, Dario Durigan. Atualmente, esses investimentos são isentos de Imposto de Renda para pessoas físicas e também não sofrem incidência de IOF. Com a mudança, a tributação passará a alcançar novas operações, mas não os títulos que já foram comprados pelos investidores. Durigan afirmou que o governo pretende preparar o decreto e encaminhá-lo ao presidente Luiz Inácio Lula da Silva. “Vamos preparar esse decreto, levar para o presidente dentro do processo de transição com o ministro Trabuco, para que se tenha o IOF que equivalha a 5% do Imposto de Renda nos títulos isentos”, declarou. Como será a cobrança Na prática, o governo pretende aplicar o IOF sobre novas operações com títulos que hoje contam com isenção tributária. O percentual anunciado pelo ministro equivale a uma cobrança de 5% do Imposto de Renda. Mas isso não significa que será aplicado um Imposto de Renda de 5% diretamente sobre esses investimentos. O IOF é um tributo federal que incide sobre determinadas operações financeiras, como empréstimos, câmbio e algumas aplicações. Uma de suas características é permitir que o governo altere alíquotas por decreto presidencial, sem a necessidade de aprovação prévia do Congresso Nacional. Ainda não foram divulgados todos os detalhes da regulamentação, como a possibilidade de aplicação de alíquotas diferentes e a lista definitiva de títulos que serão alcançados. Só novas aplicações Um dos pontos destacados pela equipe econômica é que a cobrança não atingirá os investimentos já existentes. O ministro do Planejamento, Bruno Moretti, explicou que a medida valerá apenas para novas operações, sem alterar as condições dos títulos que já estão nas carteiras dos investidores. “Não é medida arrecadatória, é regulatória. Não pega o estoque, só o fluxo”, afirmou. Isso significa que quem já possui LCI ou LCA não terá a aplicação atual tributada pela nova regra. A cobrança será aplicada às operações realizadas depois da entrada em vigor do decreto, conforme as condições que forem estabelecidas. Objetivos O governo argumenta que a isenção desses títulos criou uma distorção no mercado financeiro. Na avaliação da equipe econômica, os benefícios tributários têm favorecido a intermediação financeira, mas nem sempre se traduzem em financiamento proporcionalmente maior para atividades produtivas. Outro objetivo é reduzir a diferença de tratamento entre os títulos incentivados e os papéis emitidos pelo Tesouro Nacional, que estão sujeitos à tributação do Imposto de Renda. Segundo Durigan, a equipe econômica identificou um desequilíbrio regulatório que afeta a dívida pública e a concorrência entre diferentes produtos financeiros. O governo sustenta que a mudança pode melhorar as condições de financiamento da dívida pública, ao reduzir a vantagem tributária dos títulos privados incentivados em relação aos títulos públicos. O que são LCI e LCA As LCIs e LCAs são títulos de renda fixa emitidos por instituições financeiras. Ao comprar esses papéis, o investidor empresta dinheiro ao banco e recebe uma remuneração conforme as condições contratadas. - LCI: Letra de Crédito Imobiliário, vinculada ao financiamento do setor imobiliário. - LCA: Letra de Crédito do Agronegócio, relacionada ao financiamento de atividades do agronegócio. Atualmente, esses investimentos são isentos de Imposto de Renda para pessoas físicas. A vantagem tributária ajuda a tornar os papéis atrativos para investidores, enquanto os recursos captados podem ser direcionados ao financiamento dos respectivos setores. Com a cobrança de IOF, o retorno líquido dessas aplicações poderá ser afetado, dependendo das regras e do prazo de cada investimento. Decreto dispensa Congresso A escolha do IOF permite ao governo implementar a mudança por meio de decreto presidencial. Diferentemente de uma alteração no Imposto de Renda, que depende de aprovação do Legislativo, o IOF pode ter suas alíquotas modificadas pelo Executivo, respeitadas as regras constitucionais. O governo já havia tentado mudar a tributação dos títulos incentivados por meio da Medida Provisória 1.30",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Novo pacote do governo inclui taxação de IOF de LCA e LCI - 07/12/2026 - Economia - Folha",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/12/novo-pacote-de-ajuste-do-governo-inclui-cobranca-de-iof-sobre-titulos-como-lca-e-lci.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Mon, 07 Dec 2026 15:24:00 GMT",
+          "trecho": "Cobrança de IOF sobre todos os tipos de títulos incentivados, usados por empresas e setores para captar recursos de forma mais barata para financiar suas atividades. A medida deve alcançar papéis como LCAs e LCIs, além de debêntures incentivadas. A previsão é arrecadar mais R$ 4 bilhões. [...] O novo pacote de medidas fiscais do governo do presidente Luiz Inácio Lula da Silva (PT) inclui a cobrança de IOF (Imposto sobre Operações Financeiras) de títulos incentivados, como LCAs (Letras de Crédito do Agronegócio) e LCIs (Letras de Crédito Imobiliário). O governo vai editar um decreto para instituir a cobrança do IOF sobre todos os títulos incentivados, usados por empresas e setores para captar recursos de forma mais barata para financiar suas atividades. [...] O IOF é um tributo regulatório, e mudanças na alíquota não exigem aprovação do Congresso. A previsão é arrecadar mais R$ 4 bilhões ",
+          "completo": "O novo pacote de medidas fiscais do governo do presidente Luiz Inácio Lula da Silva (PT) inclui a cobrança de IOF (Imposto sobre Operações Financeiras) de títulos incentivados, como LCAs (Letras de Crédito do Agronegócio) e LCIs (Letras de Crédito Imobiliário). O governo vai editar um decreto para instituir a cobrança do IOF sobre todos os títulos incentivados, usados por empresas e setores para captar recursos de forma mais barata para financiar suas atividades. O IOF é um tributo regulatório, e mudanças na alíquota não exigem aprovação do Congresso. A previsão é arrecadar mais R$ 4 bilhões por ano para os cofres do governo com a taxação. A medida vai alcançar, além das LCAs e LCIs, as debêntures incentivadas —títulos de dívida de renda fixa emitidos por empresas para financiar projetos prioritários de infraestrutura (como energia, saneamento, transportes e logística) com isenção de Imposto de Renda sobre os rendimentos para pessoas físicas. Na avaliação do Tesouro Nacional, a oferta desses títulos sem imposto tem atrapalhado as emissões de títulos públicos e dificultado o financiamento da dívida pública. O governo argumenta que a isenção acaba tornando a emissão de dívida mais custosa para o Tesouro, que precisa remunerar melhor o investidor para compensar o fato de ele colocar seu dinheiro em um investimento que é tributado, como os títulos do governo. A equipe econômica do ex-ministro da Fazenda, Fernando Haddad, e de governos anteriores tentaram mexer com a isenção do Imposto de Renda, mas não obtiveram sucesso pelo forte lobby das empresas desses setores no Congresso. Agora, a opção do governo é tributar usando o IOF por meio de um decreto presidencial. Além de Haddad, o ex-ministro da Fazenda, Joaquim Levy, tentou acabar com a isenção de IR das LCAs e LCIs em 2015, no governo Dilma Rousseff, mas a proposta foi abandonada. O ex-ministro da Economia, Paulo Guedes, chegou a estudar e defender o fim da isenção da LCA e LCI no governo Jair Bolsonaro (PL). Mas a proposta também não avançou, barrada pela resistência política dos dois setores, especialmente do agronegócio, que tem uma bancada influente no Congresso e fazia parte da base aliada bolsonarista. NOVO PACOTE FISCAL A taxação das LCAs e LCIs faz parte da segunda rodada do pacote de ajuste fiscal que será apresentado nesta segunda-feira (7) pelo Ministério da Fazenda, que prevê arrecadar R$ 22 bilhões com medidas de alta de tributos. Como mostrou a Folha, na semana passada , a medida estava na mesa das discussões da equipe econômica atual com o futuro ministro da Fazenda, Luiz Carlos Trabuco. As medidas foram elaboradas pela equipe dos ministros Bruno Moretti (Planejamento e Orçamento) e Dario Durigan (Fazenda). O novo pacote prevê ainda o aumento da CSLL (Contribuição Social sobre o Lucro Líquido) dos bancos e uma taxação sobre as big techs. Será instituída uma Cide (Contribuição de Intervenção no Domínio Econômico) a ser cobrada das big techs, as maiores empresas de tecnologia do mundo que dominam as plataformas digitais. Um projeto de lei também propõe o aumento de 20% para 25% da alíquota da CSLL das instituições financeiras, medida com a qual o governo prevê receitas de mais de R$ 5 bilhões. A previsão é arrecadar mais de R$ 7 bilhões com a Cide para as Big Techs. O governo também estima mais R$ 6 bilhões de arrecadação com a reinclusão dos rendimentos com atividade agrícola na base de cálculo da taxação mínima do Imposto de Renda para os super-ricos. Desde o início de 2026, contribuintes de alta renda (que ganham acima de R$ 50 mil por mês) estão sujeitos a um imposto mínimo de 10% de Imposto de Renda, considerando a alíquota efetiva (após isenções e deduções). A medida aprovada pelo Congresso, porém, blindou a renda do agronegócio contra essa cobrança, e a proposta do governo é acabar com esse benefício. Além do projeto e do decreto, o pacote terá uma PEC (proposta de emenda à Constituição). Ela vai prever um gatilho para proibir a chamada compensação cruzada com tributos da Previdência Social sempre que a dívida estiver em trajetória de alta. Na prática, as empresas terão que recolher um valor maior de contribuição previdenciária. Hoje, empresas que compram insumos para sua produção podem usar os tributos pagos nessas aquisições para abater dos impostos devidos na venda de seus artigos. No geral, isso ocorre dentro da mesma categoria de tributo, mas algumas companhias acabam usando créditos de PIS/Cofins, por exemplo, para quitar faturas de outros tributos, como contribuição previdenciária e Imposto de Renda. A prática é conhecida como compensação cruzada. O governo estima um ganho de R$ 10 bilhões com essa medida, mas a cifra não está sendo contabilizada no impacto total do pacote porque as empresas podem compensar os créditos em outros tributos —o que reduziria a potência final da iniciativa. A PEC vai prever ainda que, em caso de alta da dívida, o governo poderá cortar até 20% dos benefícios fiscais que não são autofruíveis —ou seja, que ",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Governo confirma IOF sobre títulos isentos de Imposto de Renda, como LCI e LCA",
+          "url": "https://www.infomoney.com.br/onde-investir/governo-confirma-iof-sobre-titulos-isentos-de-imposto-de-renda-como-lci-e-lca",
+          "dominio": "infomoney.com.br",
+          "data": "Mon, 07 Dec 2026 19:18:55 GMT",
+          "trecho": "O Ministério da Fazenda prepara o decreto separadamente, com o objetivo de disciplinar dos títulos incentivados. A cobrança não atingirá o estoque, valendo para o fluxo de novas aplicações de todos os títulos, o que incluiria LCI, LCA, CRI, CRA e debêntures incentivadas. [...] Apesar do caráter regulatório, o governo incluiu o decreto na conta das medidas de receita por transparência, já que a cobrança terá efeito sobre a arrecadação, segundo Moretti. O decreto e o projeto de lei que acompanha o pacote somam R$ 22 bilhões por ano. Pelo projeto de lei, a alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos sobe de 20% para 25%. [...] Publicidade O governo vai editar um decreto para cobrar Imposto sobre Operações Financeiras (IOF) dos títulos incentivados, papéis hoje isentos de Imposto de Renda para a pessoa física. Membros da equipe econômica confirmaram a medida nesta",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    },
+    {
+      "manchete": "Câmara dos Deputados deve votar redução da maioridade penal para todos os crimes nesta terça",
+      "veiculo": "g1 Política",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/08/camara-dos-deputados-deve-votar-reducao-maioridade-penal-para-todos-os-crimes-nesta-terca.ghtml",
+      "assunto": "Câmara deve votar redução da maioridade penal",
+      "editoria": "política",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Uma comissão especial da Câmara dos Deputados deve votar nesta terça-feira (8) uma PEC que reduz a maioridade penal.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              7
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "O Globo",
+              "g1",
+              "SBT News",
+              "partidoliberal.org.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O relator na Câmara, deputado Mendonça Filho, propôs responsabilizar e prender adolescentes de 16 anos que cometerem qualquer crime.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A PEC ainda precisará passar por duas votações no plenário da Câmara e, posteriormente, ser analisada pelo Senado.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Uma comissão especial da Câmara dos Deputados deve votar nesta terça-feira (8) uma proposta de emenda à Constituição (PEC) que reduz a maioridade penal para 16 anos.",
+        "ressalvas": "A matéria ainda será votada pela comissão e precisará passar por votações no plenário da Câmara e do Senado.",
+        "lados": "Parlamentares da oposição apoiam e esperam o avanço da PEC, enquanto parlamentares de esquerda oferecem resistência à medida nos termos propostos.",
+        "data_do_fato": "08/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas matérias recentes e oficiais do dia da publicação.",
+        "ajustes": [
+          "rebaixei \"O relator na Câmara, deputado Mendonça Filho, prop…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"A PEC ainda precisará passar por duas votações no …\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Comissão da Câmara deve votar PEC que reduz maioridade penal",
+          "url": "https://oglobo.globo.com/politica/noticia/2026/12/08/comissao-da-camara-deve-votar-pec-que-reduz-maioridade-penal.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Tue, 08 Dec 2026 02:00:00 GMT",
+          "trecho": "A proposta de emenda à Constituição (PEC) que reduz a maioridade penal deve ser votada por uma comissão especial nesta terça-feira.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Redução da maioridade penal: Câmara vota PEC para todos os crimes | G1",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/08/camara-dos-deputados-deve-votar-reducao-maioridade-penal-para-todos-os-crimes-nesta-terca.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Tue, 08 Dec 2026 03:00:00 GMT",
+          "trecho": "Pesquisa mostra o que pensa o brasileiro sobre maioridade penal Pesquisa mostra o que pensa o brasileiro sobre maioridade penal Adicione o g1 como Fonte Preferida no Google Adicionar A comissão especial da Câmara dos Deputados que analisa a proposta de emenda à Constituição (PEC) que reduz a maioridade penal deve votar nesta teça-feira (8) a proposta. O relator na Câmara, deputado Mendonça Filho (PL-PE), propôs responsabilizar e prender adolescentes de 16 anos que cometerem qualquer crime. [...] A expectativa de integrantes da oposição é que a PEC seja enviada para o plenário da Câmara ainda nesta terça, onde ainda precisaria passar por duas votações. Depois, senadores ainda precisarão analisar a matéria. A redução da maioridade penal nos termos propostos, abrangendo todos os crimes, enfrenta resistência de parlamentares de esquerda. [...] O líder do PT no Senado, Camilo Santana (CE), ap",
+          "completo": "Pesquisa mostra o que pensa o brasileiro sobre maioridade penal Pesquisa mostra o que pensa o brasileiro sobre maioridade penal Adicione o g1 como Fonte Preferida no Google Adicionar A comissão especial da Câmara dos Deputados que analisa a proposta de emenda à Constituição (PEC) que reduz a maioridade penal deve votar nesta teça-feira (8) a proposta. O relator na Câmara, deputado Mendonça Filho (PL-PE), propôs responsabilizar e prender adolescentes de 16 anos que cometerem qualquer crime. A expectativa de integrantes da oposição é que a PEC seja enviada para o plenário da Câmara ainda nesta terça, onde ainda precisaria passar por duas votações. Depois, senadores ainda precisarão analisar a matéria. A redução da maioridade penal nos termos propostos, abrangendo todos os crimes, enfrenta resistência de parlamentares de esquerda. O líder do PT no Senado, Camilo Santana (CE), apresentou uma PEC exatamente para reduzir a maioridade para 16 anos nos casos de crimes hediondos formais – ou seja, não incluiria os crimes equiparados, como o tráfico de drogas. O texto, no entanto, está parado no Senado até que a Câmara tenha uma definição sobre o tema. Por outro lado, integrantes da oposição pediam inicialmente a redução da maioridade e a possibilidade de prender adolescentes de 14 anos, no caso de crimes hediondos. Além da prisão a partir de 16 anos para todos os outros crimes. Plenário da Câmara dos Deputados — Foto: Bruno Spada / Câmara dos Deputados Como funciona atualmente Atualmente, adolescentes que cometem crimes graves já são sancionados por lei com internações involuntárias. Nesse mecanismo, previsto no Estatuto da Criança e do Adolescente (ECA), a internação pode ser feita por até 3 anos em ambientes exclusivos para adolescentes, com separação deles por idade. A ideia é proteger adolescentes de interação sem supervisão com adultos ou ainda com adolescentes mais velhos mesmo durante a medida de privação de liberdade. É uma forma de manter a integridade dos jovens, além de evitar a cooptação deles pelo crime. Depois de serem liberados, adolescentes ainda podem ser colocados em regime de semi-liberdade ou liberdade assistida. Com isso, são obrigados a participar de medidas socioeducativas, além de manterem suas atividades pedagógicas, inclusive durante a internação. Proposta de Mendonça Além de reduzir a maioridade penal para 16 anos , o deputado e ex-ministro da Educação de Michel Temer, Mendonça Filho, também coloca que os adolescentes entre 16 e 18 anos devem ser presos em estabelecimentos penais separados dos de adultos. Maioridade penal pelo mundo — Foto: Arte/g1 Também coloca que devem ter \"tratamento menos gravoso\" do que àquele dado a maiores de 18 anos. O deputado, no entanto, não indica o que significaria esse tratamento menos gravoso. Seu parecer coloca ainda que Estados e a União deverão adequar os sistemas de justiça e penal para receber os adolescentes presos. O relator fez a união de diversos textos apresentados na Câmara sobre a maioridade penal. Como já mostrou um levantamento da TV Globo e do g1 , o Congresso já teve mais de 50 propostas nessa linha desde a Constituição de 1988. Custeio O deputado Mendonça Filho, relator da proposta de redução da maioridade penal — Foto: Marina Ramos / Câmara dos Deputados Para custear as mudanças necessárias no sistema penitenciário, o relator coloca que o Fundo Nacional de Segurança Pública e o Fundo Penitenciário Nacional devem receber 10% da receita que o governo arrecadar com apostas e loterias. Também inclui valores confiscados pela exploração ilegal das bets. Mendonça eleva ainda de 10% para 15% o direcionamento de recursos do Fundo Social do Pré-Sal para a segurança pública. Para isso, ele altera um trecho da PEC da Segurança, que ainda não entrou em vigor.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Comissão especial pode votar parecer sobre redução da maioridade penal nesta quarta-feira",
+          "url": "https://www.camara.leg.br/noticias/1323243-comissao-especial-pode-votar-parecer-sobre-reducao-da-maioridade-penal-para-nesta-quarta-feira",
+          "dominio": "camara.leg.br",
+          "data": "Wed, 02 Dec 2026 08:00:00 GMT",
+          "trecho": "Uma delas é a PEC 8/26, que trata da redução excepcional da maioridade penal em casos de crimes hediondos e de extrema crueldade contra pessoas e animais. A",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Comissão da Câmara deve votar hoje redução da maioridade penal",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS0I0NVVocUw1VkEzWThZaUdMUW04V2I5VHVnelhVWFpoM0c4V1BSYkI5M19iLTZnV3BvbmZMNmN4YXdyNHVzODBrZEZEMXMyM0ROYWRUQ2VkNEd2bjlyN3RQNTc3Mm5vQWgySHM2SzhVM1RKaV9RcDF0eHhsYnZfeVRWdGxTVHY2anh1SV9OUDd6M3A3NzNPSTBZT0d5MFlSdjQ4dUtrSWVwQQ?oc=5",
+          "dominio": "sbtnews.sbt.com.br",
+          "data": "2026-12-08",
+          "trecho": "Comissão da Câmara deve votar hoje redução da maioridade penal",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Redução da maioridade penal: 6 pontos para entender proposta que deve ser votada no Congresso",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUGc1U0hqWUFMUDFWYUIzNVVyVFNVME13eWhvQ0tjNUFHY1VFc1NFSnRMd3JGbm53cGtoLVNoa0k4NDlNQi1QZzgwVk93Q1hsVGt6OGVVX25naXA3RXB2cUhudGhvdXBMbEZWNG0zSzZobWEzM0FudVAyRnQ4SXRmY1RfVkZQYVZwa09ucEI4VGtNSEZSRmJ6NWZtQ1dPdEJsQnc2R3B6VjJvTk91N19JLThwSlNpT2dLUXZNc1FvNlQtc3dsVlHSAcsBQVVfeXFMTTNpRDJuUk9FYmNrdUMzU2dZODVJTE5wZS1vLUJvXzlfVzF4NGUxaEt0M1dNVnFpaVNSNHdlOXRUY3hRb0c4cXhkak9LLW9qbzlJbjFXbDJyT2xqSDZMV3hzbk92UGpqOS1VM3RSUk9WQlNPVTg1cXA4bHl2RWVSYjZZWVo0OGYyOGNQQ2tEMHBqdGVETHl4S2YyaEd2YlNGM1RkcHZncGFrY3RuaGRlcmFFWWdFM1BUOFBxY1JGTVNyS1NneXlGX19ZRDg?oc=5",
+          "dominio": "estadao.com.br",
+          "data": "2026-12-08",
+          "trecho": "Redução da maioridade penal: 6 pontos para entender proposta que deve ser votada no Congresso",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "PT quer trocar redução de maioridade por maior internação para adolescentes",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRWw1OGFxYTZDWDVhRFNaWko3d0dMV1VNbXM3R0FCU05udU50UUNjdS1MbnAzLWtmZ1hJN1VyM3dKc1JCbGZJS1o3Mk5GRDJkYUVobVFxSHlMRU9RX3Z3V0NKd2NDblVaRktLZDJ0NDlaeHNuS0VRQmZHS0d0X1NibzZKa29KUWpqbElWdUd1X3p5Rk8wcFhZZWtnY0RkbjJmdDBhU0lfVFJ6OTZnTGZReDVtNUljZFo5eWI4d3hlUU0zNDZkbEHSAcoBQVVfeXFMTnpPbkVUTGhXVGhSS0pXd2l0S05PQkdza3RKLW94LXItR2FtVFZnOUpycDNxTHVtZkdELWp3dDNKMmlxOVdOT0kzRmhaTUFZaDd3NEJPYlNLc2lMNEhjN3FzWkRDRXNNQk5fQ0ZiY2dVVHpJeDVqQ0dLX1pSbm5POG0zSnU3Z2NVYVo1OGY1ZGZqWFJYT2IxYTJibmxVajU5SFdKTEQzRzJWajFLel85QnNJbXdjakhucG4tN0wtYW44ODgwbFlTMFlQUQ?oc=5",
+          "dominio": "bol.uol.com.br",
+          "data": "2026-12-07",
+          "trecho": "PT quer trocar redução de maioridade por maior internação para adolescentes",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Comissão pode votar nesta terça-feira parecer de Mendonça Filho (PL-PE) que reduz a maioridade penal para 16 anos",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM2lJMzhESFpkRW54b1VUeE5VaEJjaGs3MW1CeDAyanhuWjczb0lSdjRIUkxnc3FDaDFYOWtRVDloNkNSZFJRVE50Uk9DMUZEQjZRVEktOXFEUGZsLWdNZ2NQVFVoUGtDZHZaMFZUT084aktnSGk5a09zSDIySEI2NFNZR2tmaVFfY0FuOA?oc=5",
+          "dominio": "partidoliberal.org.br",
+          "data": "2026-12-07",
+          "trecho": "Comissão pode votar nesta terça-feira parecer de Mendonça Filho (PL-PE) que reduz a maioridade penal para 16 anos",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Por que o maior buraco na camada de ozônio se fechou abruptamente semanas depois de chegar a um dos seus maiores tamanhos em 50 anos",
+      "veiculo": "O GLOBO",
+      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPdEJrZWMydFpibk9UU2JaNldROFBxaGRIcURQQzQxNXJycEVXZ0w5RUZRa2VOMXlJelRtSHVOQm4wVTVDOGxsOXZnbXNNOHdHT1FoM1FoWE1mZmJvTGFzeHhSczc1U2FSOC1scGwya1l3ZFZ5WmdZVjVncFlBRzlDdklka1Z5LXdsbDk5TzdOSWlucG8wWDlJQlByOGlEV3NlM0tzMjJ0eWtNbVhOV2tpRnBSeTJHeWprZDRRak1Lb1I4d1lneUszOGZlUHU2bGo5NDJ0TnJUYno0SDZTekFJNG9YSmY2dzZlUktFT0R0S0xYWXczTkZ3YWxwU2QzR3F4bWRfV3VaNG4yQnp2TGRZOTRZbk9NWlZ6RURNSzlCeEZJT1l2aXgzRnpheXrSAbsCQVVfeXFMT0NGaV9QQjJ6RkF6NnRMLTB6ZVg5UkJqQUhZbC1keEI0MWl1MVVFVEJmdG5ELUk3TWRzNkFhWW9hVkIxRHBqNW1ndDBZWlQwYjdua0RXMFBWSmtrQTNsMl9ZWVUyR1ZjSjhTbHQ2QWJTaGNLd0xoZWlyYXBVUnVUZ0dKTlhTS2FrOVYwRXBIMTB1bmZ2QmJvSm1sc0VVdG1tQy1FWjdyTE5ubkZRVWJHbjNDZGYwakN3Vk5LMHFhOVBpMmVBbHhpQ0FMYkIydkxhMGIzTk43aGh2a2hINlc2STl4QmthTnY0b1VrTGJvRnI4SU41TzljUE9KZDJzUmtLcjkxNnJjZEZveWZzWThnRnFfYkw1REJ2d05rVWlvUWVxc2poZEFvVWpaOW5iVXJhTzJBZFc3ME44QlBF?oc=5",
+      "assunto": "Buraco na camada de ozônio se fecha após pico",
+      "editoria": "saúde e ciência",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O terceiro maior buraco na camada de ozônio já registrado se fechou de forma abrupta no dia 5 de dezembro de 2026 sobre a Antártica, segundo dados do Serviço de Monitoramento da Atmosfera do Copernicus.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "aloalobahia.com",
+              "ndmais.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O buraco chegou a ocupar uma área de 27,44 milhões de quilômetros quadrados, sendo superado apenas pelas extensões registradas em 2000 e 2015.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "ndmais.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Apesar das dimensões, a perda de ozônio na atmosfera foi relativamente menos intensa neste ano, o que cientistas apontam como sinal de recuperação contínua.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O terceiro maior buraco na camada de ozônio registrado sobre a Antártica fechou-se de forma abrupta em 5 de dezembro de 2026, após atingir a extensão de 27,44 milhões de quilômetros quadrados, conforme dados divulgados pelo observatório europeu Copernicus.",
+        "ressalvas": "Apesar da grande área, a intensidade da perda de ozônio foi menor que em anos de recordes absolutos.",
+        "lados": "",
+        "data_do_fato": "05/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato é recente, amplamente confirmado pelas matérias com dados oficiais do observatório Copernicus e sem contradições.",
+        "ajustes": [
+          "rebaixei \"Apesar das dimensões, a perda de ozônio na atmosfe…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "3º maior buraco na camada de ozônio se fecha abruptamente; entenda | G1",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/07/buraco-camada-de-ozonio.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Mon, 07 Dec 2026 18:27:13 GMT",
+          "trecho": "Um dos indicadores analisados pelos pesquisadores é o chamado déficit de massa de ozônio, que calcula a quantidade da substância que precisaria ser reposta na atmosfera para que toda a região afetada atingisse o limite usado para definir o buraco. Esse indicador atingiu seu pico em meados de outubro de 2026, acima da média histórica, mas permaneceu abaixo dos níveis observados em outros anos em que o buraco também teve grandes dimensões. [...] 🌍 ENTENDA: a camada de ozônio é uma região da estratosfera que funciona como uma espécie de filtro natural, absorvendo grande parte da radiação ultravioleta emitida pelo Sol. Essa radiação, quando chega em excesso à superfície da Terra, pode provocar câncer de pele, catarata e danos aos ecossistemas. De acordo com os pesquisadores, o buraco começou a se formar em meados de agosto, seguindo o padrão sazonal observado nas últimas décadas. [...] “Ape",
+          "completo": "Projeção do Copernicus mostra a camada de ozônio sobre a Antártica em 5 de dezembro de 2026, quando o terceiro maior buraco já registrado se fechou. — Foto: CAMS/ECMWF Adicione o g1 como Fonte Preferida no Google Adicionar O buraco na camada de ozônio sobre a Antártica atingiu em 2026 a terceira maior extensão desde o início dos registros , em 1979, mas se fechou de forma abrupta no último sábado (5). Dados divulgados nesta segunda-feira (7) pelo Serviço de Monitoramento da Atmosfera do Copernicus , observatório europeu que acompanha as condições atmosféricas do planeta, indicam que o buraco chegou a ocupar uma área de 27,44 milhões de quilômetros quadrados , quase duas vezes o tamanho do continente gelado. A extensão foi superada apenas pelas registradas em 2000 e 2015 . Apesar das dimensões, os cientistas ressaltam que a perda de ozônio na atmosfera foi relativamente menos intensa neste ano, o que é considerado um sinal encorajador de que a camada continua em recuperação. 🌍 ENTENDA: a camada de ozônio é uma região da estratosfera que funciona como uma espécie de filtro natural, absorvendo grande parte da radiação ultravioleta emitida pelo Sol. Essa radiação, quando chega em excesso à superfície da Terra, pode provocar câncer de pele, catarata e danos aos ecossistemas. De acordo com os pesquisadores, o buraco começou a se formar em meados de agosto , seguindo o padrão sazonal observado nas últimas décadas. Normalmente, o fenômeno atinge sua maior extensão entre 7 de setembro e 14 de outubro . Considerando a área média registrada nesse intervalo, o buraco de 2026 foi o quarto maior da série histórica, atrás apenas dos observados em 1998, 2001 e 2015. A extensão permaneceu bem acima da média durante boa parte da temporada, até o fim de novembro, antes de diminuir rapidamente no início de dezembro. O resultado contrasta com o observado em 2025, quando o buraco na camada de ozônio foi um dos menores e de menor duração já registrados. Segundo os cientistas, essa diferença evidencia o quanto as condições meteorológicas na estratosfera podem influenciar a formação do fenômeno de um ano para outro. “O buraco na camada de ozônio de 2026 surpreendeu a comunidade científica por sua grande extensão, mas profundidade relativamente pequena, evidenciando os complexos processos atmosféricos que influenciam a destruição do ozônio em um clima em transformação”, disse Laurence Rouil, diretora do Serviço de Monitoramento da Atmosfera do Copernicus. “Apesar de seu tamanho considerável, a intensidade relativamente limitada da perda de ozônio é um sinal encorajador de recuperação contínua, possibilitada pela ação global coordenada para eliminar gradualmente as substâncias que destroem a camada de ozônio”, acrescentou. Animação do Copernicus mostra a evolução do buraco na camada de ozônio sobre a Antártica em 2026, desde sua formação em agosto até seu fechamento em 5 de dezembro. — Foto: CAMS/ECMWF O que explica isso? Um dos indicadores analisados pelos pesquisadores é o chamado déficit de massa de ozônio , que calcula a quantidade da substância que precisaria ser reposta na atmosfera para que toda a região afetada atingisse o limite usado para definir o buraco. Esse indicador atingiu seu pico em meados de outubro de 2026 , acima da média histórica, mas permaneceu abaixo dos níveis observados em outros anos em que o buraco também teve grandes dimensões. Ou seja, embora o fenômeno tenha ocupado uma área extensa, a destruição do ozônio dentro dessa região foi relativamente menos intensa . Os pesquisadores atribuem as dimensões do buraco neste ano principalmente à intensidade do chamado vórtice polar estratosférico , um sistema de ventos que circula em torno da Antártica e ajuda a manter o ar extremamente frio sobre o continente. Essas baixas temperaturas favorecem a formação de nuvens na estratosfera que desempenham um papel fundamental nas reações químicas responsáveis pela destruição do ozônio quando a luz solar volta a atingir a região, na primavera do Hemisfério Sul. Em 2026, esse sistema de ventos permaneceu particularmente intenso até o fim de novembro. Condições semelhantes também foram observadas entre 2020 e 2023, quando foram registrados grandes buracos na camada de ozônio. As razões exatas para a intensidade do vórtice nesses períodos, porém, ainda são investigadas pelos cientistas. Agora no g1 Agora no g1 Segundo o Copernicus, esses episódios estão associados às condições meteorológicas na estratosfera e não representam uma reversão do processo de recuperação da camada de ozônio. Desde a assinatura do Protocolo de Montreal, em 1987, o uso de substâncias que destroem o ozônio, como os clorofluorocarbonos (CFCs) , utilizados principalmente em sprays, equipamentos de refrigeração e espumas, caiu vertiginosamente em todo o mundo. Cerca de 99% das substâncias controladas pelo acordo já tiveram sua produção e seu consumo eliminados gradualmente . E a expectativa é que, mantendo-se as atuais políticas, a camada de ozônio reto",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Buraco na camada de ozônio se fecha após atingir a 3ª maior extensão da categoria na história; entenda",
+          "url": "https://aloalobahia.com/noticias/2026/12/07/buraco-na-camada-de-ozonio-se-fecha-apos-atingir-a-3a-maior-extensao-da-categoria-na-historia-entenda",
+          "dominio": "aloalobahia.com",
+          "data": "Tue, 08 Dec 2026 02:00:00 GMT",
+          "trecho": "Um buraco na camada de ozônio sobre a Antártica se fechou de forma abrupta no último sábado (5). O balanço foi divulgado nesta segunda-feira (7) pelo",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Terceiro maior buraco na camada de ozônio em 47 anos fecha de forma abrupta sobre a Antártida; veja o que se sabe",
+          "url": "https://ndmais.com.br/meio-ambiente/terceiro-maior-buraco-na-camada-de-ozonio-em-47-anos-fecha-de-forma-abrupta-sobre-a-antartida-veja-o-que-se-sabe",
+          "dominio": "ndmais.com.br",
+          "data": "Tue, 08 Dec 2026 02:00:00 GMT",
+          "trecho": "Monitorado há 47 anos, o buraco na camada de ozônio sobre a Antártida fechou de forma abrupta no último sábado (5), após atingir uma área máxima de 27,44",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 5
+    },
+    {
+      "manchete": "Taxas dos DIs viram para o positivo com reação ruim do mercado ao pacote fiscal",
+      "veiculo": "InfoMoney",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcWVXZ1RNRHJzUVJ2V0dTbktEeDBYN2VnWTZxMDRCYnpGVWprelV6OEZXekpsX3dCRkRYV3lfNEs4QWxxNV9HT3RCdGtHY2NCYWpBSjdYeG5oaDlFblZiM0lyRmRoQjFNY2c4ZU1YRVF5Um1oTHFjV1FhUk10MlBYOTFOVlVieVRzQWRCb1dpWDZhLVNSN1lZQnc2UnFtRFNEZV95dEIyR0VlTWN3T05ocFl5WlpwSFh1bFHSAb8BQVVfeXFMUG9EVXVRUVZkMWpmMnNFRmVXM09TY1d5Y1h5aEViVnJyTWVLajVKWVpPSzhoYzA3NmdyMmU3alNBZncySDQwRTRIeWZCUU85TTRLOGhtQ0IzcVpyVGhBN2tYRTZObGQya0FWajM1djA4azdlNGhfQ2o3dUVIOVhKT1liVE82cnRKcE9YdEhhRUxkYkJwWWZLYzNrRUlQZ3J1cWpQUld4bnZDcVRwbjN6SnRfaHdGUGpRSjBxTUdqNVk?oc=5",
+      "assunto": "Taxas dos DIs sobem com reação negativa do mercado ao pacote fiscal",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "As taxas dos DIs viraram para o positivo e encerraram a segunda-feira com leves altas após a reação do mercado aos detalhes do pacote fiscal apresentado pelo governo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "InfoMoney",
+              "katavnews.com.br",
+              "investing.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O pacote fiscal prevê impacto total estimado pelo governo de cerca de R$ 400 bilhões até 2030, incluindo contenção de despesas e aumento de arrecadação.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "InfoMoney",
+              "katavnews.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Durante a coletiva de imprensa, o futuro ministro da Fazenda, Luiz Carlos Trabuco, detalhou o pacote de ajuste e afirmou que as medidas são potentes e robustas.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "InfoMoney"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "As taxas dos DIs viraram para o positivo com a reação negativa do mercado ao pacote fiscal anunciado pelo governo nesta segunda-feira (7).",
+        "ressalvas": "O mercado reagiu negativamente por considerar o pacote insuficiente e com medidas politicamente frágeis.",
+        "lados": "",
+        "data_do_fato": "07/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias com fontes confiáveis e dados recentes.",
+        "ajustes": [
+          "rebaixei \"Durante a coletiva de imprensa, o futuro ministro …\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Taxas dos DIs viram para o positivo com reação ruim do mercado ao pacote fiscal",
+          "url": "https://www.infomoney.com.br/mercados/taxas-dos-dis-viram-para-o-positivo-com-reacao-ruim-do-mercado-ao-pacote-fiscal",
+          "dominio": "infomoney.com.br",
+          "data": "Mon, 07 Dec 2026 21:08:15 GMT",
+          "trecho": "“A PEC apresentada traz ‌uma sensação de ser insuficiente e (de ter) medidas politicamente frágeis para reverter a trajetória das contas ​públicas. Então o mercado já ficou insatisfeito, já está precificando mais risco de novo”, acrescentou. Após marcar a mínima de 14,140% (-31 pontos-base) às 14h10, antes do anúncio das medidas, a taxa do DI para janeiro de 2035 marcou a máxima de 14,540% (+9 pontos-base), às 16h19, já durante a entrevista coletiva em Brasília. [...] “Embora a nomeação do Trabuco tenha trazido expectativa positiva… essa boa vontade tem se desgastado na medida em que a dificuldade para viabilizar um ajuste fiscal crível se torna cada vez mais evidente”, afirmou Rodrigo Marcatti, economista e CEO da Veedha Investimentos. [...] No conjunto, conforme apresentação do governo, as medidas dos gatilhos de despesas e outras ações focadas nos gastos terão um impacto de R$297,8 bi",
+          "completo": "Publicidade SÃO PAULO, 7 Dez (Reuters) – As taxas dos DIs viraram ⁠para o positivo durante a tarde e encerraram a segunda-feira com leves altas, em uma reação ⁠ruim do mercado aos detalhes do pacote fiscal que será encaminhado pelo governo ao Congresso. O impacto total das medidas, conforme ‌estimativa do governo, é próximo de R$ 400 bilhões até 2030. Entre outros pontos, o pacote prevê limitação do crescimento de despesas, gatilhos para contenção da dívida pública e medidas para aumento de arrecadação. No fim da tarde, a taxa do DI (Depósito Interfinanceiro) para janeiro de 2028 estava ‌em 13,805%, com alta de 4 pontos-base ante o ajuste anterior de 13,765%. Já a taxa do DI para janeiro de 2035 estava em 14,47%, com elevação de 2 pontos-base ante 14,453%. As taxas dos DIs tinham se firmado em baixa no fim da manhã, chegando a ceder mais de 25 pontos-base em alguns contratos, na medida em que estavam sendo divulgadas na imprensa algumas das propostas que seriam anunciadas pelo governo. Ibovespa: por que índice virou para queda após o anúncio do novo pacote fiscal? O governo apresentou nesta segunda-feira um novo conjunto de medidas fiscais, com iniciativas de contenção de despesas e de elevação de receitas, que terão impacto adicional de cerca de R$100 bilhões nas contas públicas no próximo ano À tarde, em coletiva de imprensa com a presença do futuro ministro da Fazenda, Luiz Carlos Trabuco, o governo detalhou o pacote de ajuste, que prevê a ⁠limitação no ‌crescimento real (descontada a inflação) das despesas para abaixo de 1,8% sempre que a dívida estiver em alta. Além disso, toda vez que a dívida bruta ⁠como proporção do Produto Interno Bruto (PIB) subir no ano anterior ao da elaboração do projeto orçamentário do exercício seguinte, alguns gatilhos serão ativados. Continua depois da publicidade Do lado das despesas, os gatilhos também incluem a redução de 30% do custeio definido na Lei de Diretrizes Orçamentárias (LDO), com exceção da saúde e da educação, além da diminuição de 30% das emendas parlamentares individuais, de bancada e de comissão. Já os gatilhos de receita incluem a redução de 20% dos benefícios tributários e a vedação da compensação cruzada de contribuintes da seguridade. O governo ​também vai propor a elevação da alíquota de Contribuição Social sobre o Lucro Líquido (CSLL) cobrada dos bancos de 20% para 25%. Também será cobrado Imposto de Renda (IR) da renda agrícola de pessoas físicas com ganhos altos, além de Cide de grandes plataformas digitais e ​imposto de títulos incentivados. No conjunto, conforme apresentação do governo, as medidas dos gatilhos de despesas e outras ações focadas nos gastos terão um impacto de R$297,8 bilhões de 2027 a 2030. Já as medidas de arrecadação somarão R$93,1 bilhões no mesmo período.Apesar disso, o mercado reagiu negativamente ao pacote. Continua depois da publicidade “Embora a nomeação do Trabuco tenha trazido expectativa positiva… essa boa vontade tem se desgastado na medida em que a dificuldade para viabilizar um ajuste fiscal crível se torna cada vez mais evidente”, afirmou Rodrigo Marcatti, economista e CEO da Veedha Investimentos. “A PEC apresentada traz ‌uma sensação de ser insuficiente e (de ter) medidas politicamente frágeis para reverter a trajetória das contas ​públicas. Então o mercado já ficou insatisfeito, já está precificando mais risco de novo”, acrescentou. Após marcar a mínima de 14,140% (-31 pontos-base) às 14h10, antes do anúncio das medidas, a taxa do DI para janeiro de 2035 marcou a máxima de 14,540% (+9 pontos-base), às 16h19, já durante a entrevista coletiva em Brasília. Continua depois da publicidade Entre os motivos do desconforto com ⁠o pacote, dois profissionais ouvidos pela Reuters chamaram a atenção ​para o fato de que o ​governo decidiu limitar em 1,8% o crescimento das despesas, quando mais cedo o mercado vinha trabalhando com um parâmetro de 1,5% em função de notícias divulgadas na imprensa. Durante a coletiva, ⁠Trabuco afirmou que as medidas fiscais anunciadas são potentes e robustas, acrescentando ​que novas providências poderão ser tomadas sob a orientação do presidente Luiz Inácio Lula da Silva. Questionado por jornalistas, Trabuco também disse que sua equipe no ministério está sendo montada e não confirmou que o economista Felipe Salto comandará o Tesouro Nacional. Mais cedo, o jornal O Globo havia informado que Salto deve ser ​o secretário do Tesouro. Continua depois da publicidade No exterior, os rendimentos dos Treasuries cediam no fim da tarde, com as atenções voltadas para a decisão sobre juros do Federal Reserve, na quarta-feira. Às 17h19 o rendimento do Treasury de dez anos — referência global para ​decisões de investimento — caía 2 pontos-base, a ⁠5,006%. Também na quarta-feira, o Comitê de Política Monetária (Copom) do Banco Central anunciará o novo patamar da taxa básica Selic, hoje em 13,75% ao ano. A expectativa majoritária é de manutenção, mas ⁠os investidores estarão atentos aos recados do colegiado sobr",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Taxas dos DIs sobem após reação ruim do mercado ao pacote fiscal",
+          "url": "https://katavnews.com.br/noticia/taxas-de-juros-futuros-viram-para-cima-apos-reacao-ruim-ao-pacote-fiscal",
+          "dominio": "katavnews.com.br",
+          "data": "Mon, 07 Dec 2026 22:00:00 GMT",
+          "trecho": "Juros futuros (DIs) viraram para alta nesta segunda (7) após anúncio de pacote fiscal de R$ 400 bilhões até 2030 pelo governo federal.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Taxas dos DIs têm quedas firmes com noticiário sobre pacote fiscal",
+          "url": "https://economia.uol.com.br/noticias/reuters/2026/12/07/taxas-dos-dis-tem-quedas-firmes-com-noticiario-sobre-pacote-fiscal.htm",
+          "dominio": "economia.uol.com.br",
+          "data": "Mon, 07 Dec 2026 15:08:31 GMT",
+          "trecho": "Uma fonte disse à Reuters que o pacote terá como principal pilar a limitação do crescimento dos gastos federais abaixo de 2% sempre que a dívida pública estiver em trajetória de alta. Em reação, as taxas dos DIs despencaram, enquanto o dólar passou a ceder mais de 1% ante o real. No domingo, o ‌presidente Luiz Inácio Lula da Silva já havia afirmado que o governo está promovendo ajustes no orçamento para que o Brasil possa voltar a crescer. [...] Taxas dos DIs têm quedas firmes com noticiário sobre pacote fiscal Por Fabricio de Castro SÃO PAULO, 7 Dez (Reuters) - As taxas dos DIs passaram a exibir baixas firmes nesta segunda-feira, superiores a 25 pontos-base nos contratos mais longos, em ​meio ao surgimento de informações na imprensa sobre o ​novo pacote de ajuste fiscal do governo. [...] No mesmo horário, o rendimento do Treasury ‌de dez anos -- referência global para decisões ‌de inves",
+          "completo": "Taxas dos DIs têm quedas firmes com noticiário sobre pacote fiscal Por Fabricio de Castro SÃO PAULO, 7 Dez (Reuters) - As taxas dos DIs passaram a exibir baixas firmes nesta segunda-feira, superiores a 25 pontos-base nos contratos mais longos, em ​meio ao surgimento de informações na imprensa sobre o ​novo pacote de ajuste fiscal do governo. A notícia de que o economista Felipe Salto vai integrar a equipe de transição do futuro ministro da Fazenda, Luiz Carlos Trabuco, também repercutia nas mesas de operação. Às ​11h57, a taxa do DI (Depósito ⁠Interfinanceiro) para janeiro ​de 2028 estava em 13,66%, em baixa de 11 pontos-base ante ⁠o ajuste de 13,765% da sessão anterior. Já a ​taxa do DI para janeiro de 2035 estava em 14,195%, em queda de 26 pontos-base ante 14,453% da sessão anterior. No mesmo horário, o rendimento do Treasury ‌de dez anos -- referência global para decisões ‌de investimento -- mostrava ​estabilidade, a 5,022%. O jornal O Estado de S. Paulo informou pouco antes das 11h que a perspectiva do governo é de que o limite de crescimento real (descontada a inflação) das despesas ‌caia de 2,5% para 1,5%, considerando o novo pacote a ser apresentado ao Congresso e o projeto de lei já sancionado pelo presidente Luiz Inácio Lula da Silva em novembro. Uma fonte disse à Reuters que o pacote terá como principal pilar a limitação do crescimento dos gastos federais abaixo de 2% sempre que a dívida pública estiver em trajetória de alta. Em reação, as taxas dos DIs despencaram, enquanto o dólar passou a ceder mais de 1% ante o real. No domingo, o ‌presidente Luiz Inácio Lula da Silva já havia afirmado que o governo está promovendo ajustes no orçamento para que o Brasil possa voltar a crescer. O governo anunciará ​em uma coletiva de imprensa às 15h desta segunda-feira a nova etapa do plano de equilíbrio das contas públicas, informou o Ministério ‌do Planejamento e Orçamento. A entrevista contará com a presença dos atuais ministros do Planejamento, Bruno Moretti, e da Fazenda, Dario Durigan, além do futuro ministro da Fazenda, Luiz Carlos ‌Trabuco. Na manhã desta segunda-feira, uma fonte ‌informou à Reuters que Felipe Salto, atual economista-chefe e sócio da Warren Investimentos, vai integrar a equipe de transição de Trabuco. No ⁠exterior, os rendimentos dos Treasuries oscilavam perto da estabilidade, com as atenções voltadas para a decisão sobre juros do Federal Reserve, na quarta-feira. Também na quarta-feira o Comitê de Política Monetária (Copom) do Banco Central anunciará o novo patamar da taxa básica Selic, hoje em 13,75% ao ano. A expectativa ​majoritária é de manutenção, mas ​os investidores estarão atentos aos recados do colegiado sobre a política monetária para o ano de 2027, já tendo em vista o pacote fiscal do governo. Nesta manhã, o boletim Focus mostrou que a mediana das projeções dos economistas do mercado para a inflação no fim de 2026 foi de 5,17% para 5,18% e no encerramento de 2027 passou de 5,19% para 5,32%. A Selic calculada seguiu em 13,75% e 13,00%, nesta ordem. O Focus mostrou ⁠ainda que o Produto Interno Bruto (PIB) projetado para 2026 seguiu em 1,70% e para 2027 passou de ​0,90% para 0,71%, sugerindo continuidade da desaceleração da economia.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Taxas dos DIs viram para o positivo com reação ruim do mercado ao ...",
+          "url": "https://br.investing.com/news/economy-news/taxas-dos-dis-viram-para-o-positivo-com-reacao-ruim-do-mercado-ao-pacote-fiscal-do-governo-2147403",
+          "dominio": "br.investing.com",
+          "data": "Mon, 07 Dec 2026 20:00:00 GMT",
+          "trecho": "Taxas dos DIs viram para o positivo com reação ruim do mercado ao pacote fiscal do governo. ... A expectativa majoritária é de manutenção, mas os",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Taxas dos DIs têm poucas oscilações enquanto mercado aguarda pacote fiscal | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/mercado/taxas-dos-dis-tem-poucas-oscilacoes-enquanto-mercado-aguarda-pacote-fiscal",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Mon, 07 Dec 2026 13:22:44 GMT",
+          "trecho": "As taxas dos DIs abriram a segunda-feira (7) com oscilações modestas, ​com os investidores à espera dos detalhes sobre ​o novo pacote de ajuste fiscal do governo a ser apresentado à tarde, em uma manhã até o momento de leve queda para os rendimentos dos Treasuries no exterior. [...] O novo pacote fiscal, conforme o jornal O Globo, incluirá uma limitação de 2% para o ‌crescimento ⁠dos gastos pelos ‌próximos quatro anos, além de um possível aumento de impostos sobre bancos e taxação de produtores rurais com renda elevada. O pacote também vai proibir, de acordo com o jornal, novas ⁠vinculações de despesas à receita, mas sem alterar ⁠vinculações existentes. [...] Às 10h11, a taxa do DI (Depósito Interfinanceiro) para janeiro de 2028 estava em 13,78%, ante o ajuste de 13,765% da sessão anterior. Já a taxa do DI para janeiro de 2035 estava em ⁠14,46%, ante 14,453% da sessão anterior. No ​mesmo",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Sete bilhões de reais em imposto para big techs.",
+    "gancho_tela": "7 bi em imposto para big techs",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "O governo propôs um novo imposto de cinco por cento sobre a receita de big techs que atuam no Brasil. A medida faz parte de um pacote fiscal apresentado nesta segunda-feira. A equipe econômica estima arrecadar sete bilhões de reais em dois mil e vinte e sete. O texto ainda precisa ser aprovado pelo Congresso.",
+        "tela": "Novo imposto para big techs",
+        "editoria": "política",
+        "destaque": "R$ 7 bi",
+        "imagens": [
+          "big tech office buildings",
+          "smartphone screen with social media apps"
+        ],
+        "imagem_ia": "a modern smartphone displaying financial charts and tech company logos on a wooden office desk, soft lighting, close up",
+        "contexto": "de arrecadação prevista com a CIDE Digital",
+        "imagem_prompt": "big tech office buildings"
+      },
+      {
+        "noticia": 4,
+        "fala": "E tem mais novidade no pacote fiscal. O governo prepara um decreto para cobrar imposto sobre operações financeiras em novos investimentos em títulos como LCI e LCA. A cobrança será de cinco por cento sobre o imposto de renda e não atinge quem já investiu.",
+        "tela": "IOF em novas aplicações de LCI e LCA",
+        "editoria": "economia",
+        "destaque": "5%",
+        "imagens": [
+          "brazilian real and coins",
+          "financial calculator and documents"
+        ],
+        "imagem_ia": "a calculator and financial documents on a wooden table in a home office, warm lighting, macro shot",
+        "contexto": "do imposto de renda sobre novas LCI e LCA",
+        "imagem_prompt": "brazilian real and coins"
+      },
+      {
+        "noticia": 2,
+        "fala": "Na política, uma comissão especial da Câmara deve votar nesta terça-feira uma proposta para reduzir a maioridade penal. A matéria ainda precisa passar pelo plenário da Câmara e do Senado. Oposição apoia o avanço, enquanto a esquerda resiste.",
+        "tela": "Votação da redução da maioridade penal",
+        "editoria": "política",
+        "destaque": "PEC",
+        "imagens": [
+          "brazilian national congress building",
+          "political meeting room in brasília"
+        ],
+        "imagem_ia": "the national congress building in Brasília under a clear blue sky, wide angle architectural photography",
+        "contexto": "para alterar a regra da maioridade penal",
+        "imagem_prompt": "brazilian national congress building"
+      }
+    ],
+    "titulo": "Governo propõe imposto de 5% para big techs | Giro 60",
+    "descricao": "Governo propõe novo imposto de 5% sobre big techs e prepara IOF em títulos como LCI e LCA em novo pacote fiscal.",
+    "pergunta": "O pacote fiscal anunciado pelo governo muda seus investimentos? 👇",
+    "hashtags": [
+      "impostos",
+      "economia",
+      "politica",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 67,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-08T08:37:12.667Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-08T08:40:00.270Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-08T08:40:22.541Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- impacto "
+    },
+    {
+      "ts": "2026-12-08T08:40:27.038Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-08T08:40:29.080Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-08T08:40:29.080Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (2 problemas)",
+      "ajustar (2 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-08T08:40:27.038Z"
+  },
+  "versao": 3,
+  "telegram_msg": 280,
+  "mensagens": [
+    279,
+    280
+  ],
+  "aprovada_em": "2026-12-08T08:40:29.080Z",
+  "producao_pedida": "2026-12-08T08:40:29.080Z"
+}
