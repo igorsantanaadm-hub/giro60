@@ -238,8 +238,8 @@ const CSS_EXTRAS = `
 .mp-cid{position:absolute;font-size:52px;font-weight:900;color:#fff;background:${COR.vermelho};padding:6px 20px;border-radius:8px;white-space:nowrap;
   transform-origin:50% 0;box-shadow:0 14px 40px rgba(0,0,0,.5);opacity:0}
 body.mapa .destaque{top:830px}
-#segue{position:absolute;left:50%;top:1290px;width:640px;margin-left:-320px;text-align:center;font-size:52px;font-weight:900;letter-spacing:2px;
-  color:#fff;background:${COR.vermelho};padding:20px 0;border-radius:80px;box-shadow:0 20px 60px rgba(230,57,70,.45);opacity:0}
+#segue{position:absolute;left:50%;top:1318px;width:640px;margin-left:-320px;text-align:center;font-size:52px;font-weight:900;letter-spacing:2px;
+  color:#fff;background:${COR.vermelho};padding:14px 0;border-radius:80px;box-shadow:0 20px 60px rgba(230,57,70,.45);opacity:0}
 `;
 
 // Instante (na cena) em que a voz diz um nome, pelas palavras da legenda; senão, o padrão (puro, testável)
