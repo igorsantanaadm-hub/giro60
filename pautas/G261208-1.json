@@ -1,7 +1,7 @@
 {
   "id": "G261208-1",
   "criada_em": "2026-12-08T08:37:12.667Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -754,6 +754,18 @@
     {
       "ts": "2026-12-08T08:40:29.080Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-08T08:43:56.083Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-08T08:43:56.087Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-08T08:43:56.089Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -775,8 +787,38 @@
   "telegram_msg": 280,
   "mensagens": [
     279,
-    280
+    280,
+    282
   ],
   "aprovada_em": "2026-12-08T08:40:29.080Z",
-  "producao_pedida": "2026-12-08T08:40:29.080Z"
+  "producao_pedida": "2026-12-08T08:40:29.080Z",
+  "video": {
+    "produzido_em": "2026-12-08T08:43:56.083Z",
+    "duracao": 60.5,
+    "tamanho_mb": 3.3,
+    "file_id": "BAACAgEAAxkDAAIBGmsXw0t5774oXGhTWjav4h3QQ5R2AAKQFAACYwTARNkcwF12OceaPQQ",
+    "telegram_msg": 282,
+    "prompts": [],
+    "minutos_producao": 2.5,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      []
+    ],
+    "creditos": [],
+    "aprovado_em": "2026-12-08T08:43:56.087Z"
+  },
+  "revisor_agendar": "2026-12-08T08:43:56.089Z"
 }
