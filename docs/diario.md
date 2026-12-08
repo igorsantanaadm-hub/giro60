@@ -50,3 +50,9 @@
 - Abertura com imagem errada: o revisor via 3 numerações (lista, cena, "imagem da notícia N") e mandava trocar a cena errada. Agora tudo é "cena N" na ordem do vídeo.
 - Toda imagem (IA, foto de banco, vídeo pela miniatura, foto da matéria) é conferida contra a NOTÍCIA; reprovada, vai para a próxima. Bancos novos com licença e crédito automáticos: agências (Brasil/Senado/Câmara), Openverse, Wikimedia (CC0/PDM/BY/BY-SA); ordem em `ordem_imagens`, Pixabay por último antes da IA.
 - Política e economia viram cartão de texto+número (`cartoes`, campo `destaque`/`contexto` do roteiro). Acervo (.acervo no actions/cache) guarda as imagens aprovadas: o refazer troca só as cenas reclamadas. Do Sabia Não: pausa na falta de cota da Cloudflare, conta CF_IMAGENS_*, tentativas_imagem 2.
+
+## 08/12/2026 — gráfico do Banco Central, mapa do IBGE e telas mais vivas (vindos da fábrica)
+- Teste na pasta `fabrica` (refez o giro de 03/12) aprovado pelo Igor; ele pediu para levar tudo ao robô. Novo `robo/dados_oficiais.js`.
+- Dólar/Selic/IPCA na manchete de economia → gráfico da série do BC que se desenha com a fala (linha no número dito, bolha com valor e data). Notícia do Brasil com 1 estado citado → mapa do IBGE: Brasil → estado (no nome dito) → cidade em vermelho. Sem imagem nessas cenas; falhou a API, volta ao cartão/foto.
+- Faixa vermelha de transição em toda cena, logo que "bate" na abertura e botão "SEGUE O CANAL" pulsando no fim. Config: `dados_oficiais`, `graficos`, `mapas`.
+- Ficou de fora (precisa de decisão): crachá com nome e cargo de quem é citado (cargo errado na tela é erro factual; exige campo novo no roteiro checado por código).

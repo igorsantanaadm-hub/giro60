@@ -13,6 +13,7 @@ const acervo = require('./acervo');
 const v = require('./visual');
 const voz = require('./voz');
 const video = require('./video');
+const oficiais = require('./dados_oficiais');
 
 const BOTOES_VIDEO = id => ({ inline_keyboard: [
   [{ text: '✅ Aprovar vídeo', callback_data: 'va|' + id }],
@@ -175,9 +176,18 @@ async function produzir(pauta, pasta, opcoes = {}) {
   const fotos = [];   // fotos[cena][n]
   const usadas = new Set(pauta.imagens_recusadas || []);   // o revisor já recusou: não volta
   const cartoes = (k.cenas || []).map(cena => v.cartaoDaCena(cfg, cena));
+  // Dados oficiais (08/12/2026): dólar, Selic ou IPCA viram GRÁFICO do Banco Central; notícia do Brasil com 1 estado
+  // citado vira MAPA do IBGE com zoom no estado e na cidade. Nesses casos a cena não busca imagem. Falhou? Segue como antes.
+  const extras = [];
+  for (const [i, cena] of (k.cenas || []).entries()) {
+    extras[i] = cfg.dados_oficiais === false ? null : await oficiais.extrasDaCena(cena, cfg);
+    if (extras[i]) c.log('2/4 notícia ' + (i + 1) + ': ' + (extras[i].grafico ? 'gráfico (' + extras[i].grafico.rotulo + ')'
+      : 'mapa (' + extras[i].mapa.nome_uf + (extras[i].mapa.nome_cidade ? ', ' + extras[i].mapa.nome_cidade : '') + ')'));
+  }
   for (const [i, cena] of (k.cenas || []).entries()) {
     const termos = (cena.imagens && cena.imagens.length ? cena.imagens : [cena.imagem_prompt]).filter(Boolean);
     fotos[i] = [];
+    if (extras[i]) continue;
     if (cartoes[i]) { c.log('2/4 notícia ' + (i + 1) + ': cartão de texto e números (' + cena.editoria + '), sem imagem'); continue; }
     // o editor tirou a imagem desta cena (não combinava): foto genérica da editoria, que nunca destoa (02/12/2026: antes
     // ficava só a cor de fundo, e o Igor achou fraco)
@@ -230,7 +240,10 @@ async function produzir(pauta, pasta, opcoes = {}) {
     return { tela: s.tela, editoria: cena ? cena.editoria : (cartao ? principal.editoria : ''), indice: s.cena + 1, total,
       rotulo: s.tipo === 'fechamento' ? rotuloFechamento : rotulo, serie: k.serie || '',
       destaque: base ? base.destaque : '', contexto: cartao && base ? base.contexto || '' : '', cartao,
-      fonte: cena ? fonteDaCena(cena) : '' };
+      fonte: cena ? fonteDaCena(cena) : '',
+      // a abertura repete o gráfico/mapa da 1ª notícia (ela fala do mesmo assunto)
+      grafico: s.tipo === 'fechamento' ? null : ((extras[cena ? s.cena : 0] || {}).grafico || null),
+      mapa: s.tipo === 'fechamento' ? null : ((extras[cena ? s.cena : 0] || {}).mapa || null) };
   };
   const trilha = opcoes.semTrilha ? null : video.acharTrilha();
   const audios = narr.audios.map(a => a.destino);

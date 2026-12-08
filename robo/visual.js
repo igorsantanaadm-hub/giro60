@@ -211,6 +211,80 @@ const CSS_ANIM = `
 #legt .lw.a{color:${COR.noite};background:${COR.amarelo};border-radius:10px;padding:0 .1em;margin:0 -.04em}
 `;
 
+// ------------------------------------------------------------------ GRÁFICO e MAPA com dado oficial (08/12/2026)
+// Vindos do teste da "fábrica": a série do Banco Central se desenha enquanto a voz fala; o mapa do IBGE começa no
+// Brasil inteiro e dá zoom no estado e na cidade NA HORA em que a voz diz o nome. Dados: robo/dados_oficiais.js.
+const CSS_EXTRAS = `
+#wipe{position:absolute;top:-10%;left:0;width:1300px;height:120%;z-index:9;pointer-events:none;
+  background:linear-gradient(90deg,transparent,${COR.vermelho} 18%,${COR.vermelho} 82%,transparent);transform:skewX(-14deg) translateX(-1700px)}
+.gf-rot{position:absolute;left:60px;top:330px;font-size:30px;font-weight:800;color:${COR.cinza};letter-spacing:2px;text-transform:uppercase;z-index:2}
+.gf{position:absolute;left:0;top:0;z-index:1}
+.gf .gr{stroke:rgba(255,255,255,.12);stroke-width:2}.gf .gr.v{stroke-dasharray:6 8}
+.gf .grt{fill:${COR.cinza};font-size:26px;font-weight:700;text-anchor:end;font-family:Archivo,Arial}
+.gf .grm{fill:${COR.cinza};font-size:26px;font-weight:800;font-family:Archivo,Arial;letter-spacing:2px}
+.gf .linha{fill:none;stroke:${COR.amarelo};stroke-width:8;stroke-linejoin:round;stroke-linecap:round}
+.gf .ref{stroke:${COR.vermelho};stroke-width:4;stroke-dasharray:14 10}
+.gf .reft{fill:${COR.vermelho};font-size:32px;font-weight:900;font-family:Archivo,Arial}
+.gf-bolha{position:absolute;z-index:3;transform:translate(-100%,-130%);background:${COR.amarelo};color:${COR.noite};font-size:46px;font-weight:900;
+  padding:8px 18px;border-radius:12px;white-space:nowrap;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.gf-bolha small{display:block;font-size:22px;font-weight:800;opacity:.75}
+.mp{position:absolute;left:0;top:0}
+.mp .uf{fill:rgba(255,255,255,.06);stroke:rgba(255,255,255,.55);stroke-width:2;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.mp .uf.alvo{stroke:${COR.amarelo};stroke-width:4}
+.mp .mun path{fill:none;stroke:rgba(255,255,255,.5);stroke-width:1;vector-effect:non-scaling-stroke}
+.mp .cid{fill:rgba(230,57,70,.15);stroke:${COR.vermelho};stroke-width:5;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.mp-uf{position:absolute;transform:translate(-50%,-50%);font-size:60px;font-weight:900;letter-spacing:4px;color:${COR.amarelo};
+  text-shadow:0 4px 20px rgba(0,0,0,.8);opacity:0;white-space:nowrap;text-transform:uppercase}
+.mp-cid{position:absolute;font-size:52px;font-weight:900;color:#fff;background:${COR.vermelho};padding:6px 20px;border-radius:8px;white-space:nowrap;
+  transform-origin:50% 0;box-shadow:0 14px 40px rgba(0,0,0,.5);opacity:0}
+body.mapa .destaque{top:830px}
+#segue{position:absolute;left:50%;top:1290px;width:640px;margin-left:-320px;text-align:center;font-size:52px;font-weight:900;letter-spacing:2px;
+  color:#fff;background:${COR.vermelho};padding:20px 0;border-radius:80px;box-shadow:0 20px 60px rgba(230,57,70,.45);opacity:0}
+`;
+
+// Instante (na cena) em que a voz diz um nome, pelas palavras da legenda; senão, o padrão (puro, testável)
+function momentoDoNome(cena, nome, padrao) {
+  const n = s => norm(s).replace(/[^a-z0-9]/g, '');
+  const alvo = String(nome || '').split(/\s+/).map(n).filter(Boolean);
+  const ws = [].concat(...(cena.legendas || []).map(l => l.palavras || []));
+  if (alvo.length) for (let i = 0; i + alvo.length <= ws.length; i++) {
+    if (alvo.every((a, j) => n(ws[i + j].p) === a)) return ws[i].inicio;
+  }
+  return padrao;
+}
+// Número de um destaque ("R$ 5,60" → 5.6; "13,75%" → 13.75); sem número, null (puro)
+function numeroDoDestaque(d) {
+  const m = String(d || '').match(/(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d+))?/);
+  return m ? Number(m[1].replace(/\./g, '') + (m[2] ? '.' + m[2] : '')) : null;
+}
+// Desenho do gráfico (puro): pontos na tela, grade, meses, linha de referência no número da fala
+function desenhoDoGrafico(g, destaque) {
+  const vs = g.pontos.map(p => p.v);
+  let lo = Math.min(...vs), hi = Math.max(...vs);
+  const passo = [0.05, 0.1, 0.25, 0.5, 1, 2, 2.5, 5, 10, 25, 50, 100].find(x => (hi - lo) / x <= 6) || 100;
+  lo = Math.floor(lo / passo) * passo; hi = Math.ceil(hi / passo) * passo; if (hi === lo) hi = lo + passo;
+  const X0 = 150, X1 = 990, Y0 = 430, Y1 = 860;
+  const px = i => X0 + (X1 - X0) * i / Math.max(1, g.pontos.length - 1), py = v => Y1 - (Y1 - Y0) * (v - lo) / (hi - lo);
+  const casasGrade = passo === 0.05 || passo === 0.25 ? 2 : passo < 1 || passo === 2.5 ? 1 : 0;
+  let grade = '';
+  for (let v = lo; v <= hi + 1e-9; v += passo) grade += `<line x1="${X0}" x2="${X1}" y1="${py(v).toFixed(1)}" y2="${py(v).toFixed(1)}" class="gr"/>` +
+    `<text x="${X0 - 14}" y="${(py(v) + 9).toFixed(1)}" class="grt">${v.toFixed(casasGrade).replace('.', ',')}</text>`;
+  const MES = ['JAN', 'FEV', 'MAR', 'ABR', 'MAI', 'JUN', 'JUL', 'AGO', 'SET', 'OUT', 'NOV', 'DEZ'];
+  const longa = new Set(g.pontos.map(p => p.data.slice(6))).size > 1 && g.pontos.length > 120;
+  let ant = '';
+  g.pontos.forEach((p, i) => {
+    const m = p.data.slice(3, 5);
+    if (m === ant) return; ant = m;
+    if (longa && !['01', '07'].includes(m)) return;        // série longa: só janeiro e julho
+    grade += `<line x1="${px(i).toFixed(1)}" x2="${px(i).toFixed(1)}" y1="${Y0}" y2="${Y1}" class="gr v"/>` +
+      `<text x="${px(i).toFixed(1)}" y="${Y1 + 44}" class="grm">${MES[+m - 1]}${longa ? '/' + p.data.slice(8) : ''}</text>`;
+  });
+  const ref = numeroDoDestaque(destaque);
+  const temRef = ref != null && ref > lo && ref < hi;
+  return { X0, Y1, grade, pts: g.pontos.map((p, i) => [+px(i).toFixed(1), +py(p.v).toFixed(1)]),
+    ref: temRef ? { y: +py(ref).toFixed(1), texto: String(destaque) } : null };
+}
+
 // O roteiro da animação que roda dentro da página (as funções de robo/animacao.js são coladas aqui)
 const SCRIPT_ANIM = (contagemFn) => `
 const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
@@ -245,8 +319,43 @@ function videos(t){
     const alvo=Math.max(0,t-f.inicio)%Math.max(.5,vd.duration-.1); if(Math.abs(vd.currentTime-alvo)<.001) return null;
     return new Promise(ok=>{ const fim=()=>{vd.removeEventListener('seeked',fim);ok();}; vd.addEventListener('seeked',fim); setTimeout(fim,1500); vd.currentTime=alvo; }); }));
 }
+function faixa(t){ const w=$('#wipe'); if(w) w.style.transform='skewX(-14deg) translateX('+(-1700+3200*easeOut(t/.55))+'px)'; }
+const suave=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;};
+const easeOut2=x=>{x=clamp(x);return 1-Math.pow(1-x,2);};
+function grafico(t){
+  const g=C.grafico; if(!g) return;
+  const p=easeOut2((t-g.t0)/(g.t1-g.t0)), P=g.pts, f=p*(P.length-1), i=Math.min(P.length-2,Math.floor(f)), r=f-i;
+  const x=P[i][0]+(P[i+1][0]-P[i][0])*r, y=P[i][1]+(P[i+1][1]-P[i][1])*r, k=Math.round(f);
+  $('#gfclip').setAttribute('width',(x-g.X0+12).toFixed(1));
+  const pt=$('#gfpt'); pt.setAttribute('cx',x.toFixed(1)); pt.setAttribute('cy',y.toFixed(1));
+  const b=$('#gfb'); b.style.left=Math.max(330,x)+'px'; b.style.top=y+'px'; b.style.opacity=clamp((t-g.t0)/.3);
+  $('#gfv').textContent=g.fmt[0]+(g.vs[i]+(g.vs[i+1]-g.vs[i])*r).toFixed(g.casas).replace('.',',')+g.fmt[1]; $('#gfd').textContent='em '+g.datas[k];
+  const q=(Math.max(0,t-g.t1)%1.2)/1.2, pu=$('#gfpu'); pu.setAttribute('cx',x.toFixed(1)); pu.setAttribute('cy',y.toFixed(1));
+  pu.setAttribute('r',(16+40*q).toFixed(1)); pu.setAttribute('opacity',t<g.t1?0:(1-q).toFixed(2));
+  const rf=$('#gfref'); if(rf) rf.setAttribute('opacity',clamp((t-g.tref)/.4));
+}
+function mapa(t){
+  const m=C.mapa; if(!m) return;
+  const z1=suave((t-m.tUF)/1.3), z2=m.cam2?suave((t-m.tZ)/1.4):0;
+  const A=z2>0?m.cam1:m.cam0, B=z2>0?m.cam2:m.cam1, p=z2>0?z2:z1;
+  const k=Math.exp(Math.log(A.k)+(Math.log(B.k)-Math.log(A.k))*p), fa=B.k===A.k?p:(k-A.k)/(B.k-A.k);
+  $('#mpcam').setAttribute('transform','translate('+(A.x+(B.x-A.x)*fa).toFixed(2)+','+(A.y+(B.y-A.y)*fa).toFixed(2)+') scale('+k.toFixed(4)+')');
+  const uf=$('#mpuf'); if(uf) uf.style.fill='rgba(255,209,102,'+(0.08+0.32*z1-0.25*z2).toFixed(3)+')';
+  $('#mpmun').setAttribute('opacity',(0.55*z1).toFixed(2));
+  $('#mplu').style.opacity=(clamp((t-m.tUF-1.1)/.4)*(m.cam2?1-clamp((t-m.tZ)/.3):1)).toFixed(2);
+  if(!m.cam2) return;
+  $('#mpcid').style.fill='rgba(230,57,70,'+(0.15+0.75*clamp((t-m.tZ-.6)/.8)).toFixed(3)+')';
+  const a=clamp((t-m.tCid)/.4); $('#mpalvo').setAttribute('opacity',a.toFixed(2));
+  const lc=$('#mplc'); lc.style.opacity=a.toFixed(2); lc.style.transform='translate(-50%,0) scale('+(.6+.4*easeBack(a)).toFixed(3)+')';
+  const dq=Math.max(0,t-m.tCid), q1=(dq/1.1)%1, q2=((dq+.55)/1.1)%1;
+  $('#mpp1').setAttribute('r',(26+80*q1).toFixed(1)); $('#mpp1').setAttribute('opacity',(1-q1).toFixed(2));
+  $('#mpp2').setAttribute('r',(26+80*q2).toFixed(1)); $('#mpp2').setAttribute('opacity',(1-q2).toFixed(2));
+}
 window.setT=function(t){
+  faixa(t);
   if(C.tipo==='fechamento'){
+    const sg=$('#segue'); if(sg){ const t0=Math.max(.8,C.duracao-2.6), a=clamp((t-t0)/.3), bate=t>t0+.4?1+.05*Math.abs(Math.sin((t-t0-.4)*Math.PI*1.4)):1;
+      sg.style.opacity=a; sg.style.transform='scale('+((.5+.5*easeBack((t-t0)/.35))*bate).toFixed(3)+')'; }
     const lg=$('.logo'); if(lg){const p=easeBack(t/.5); lg.style.transform='scale('+(.7+.3*p)+')'; lg.style.opacity=clamp(t/.25);}
     $$('.w').forEach((w,i)=>entra(w,.25+i*.06,t,36)); entra($('#sub'),.6,t,30); legenda(t); return;
   }
@@ -254,10 +363,12 @@ window.setT=function(t){
   $$('.w').forEach((w,i)=>entra(w,.08+i*.045,t,36,.32));
   const ft=$('.foto'); if(ft){ft.style.opacity=easeOut((t+.15)/.3);}
   fotos(t);
-  const dt=$('.destaque'); if(dt&&C.destaque){ const t0=C.tipo==='gancho'?.6:.45; const p=easeBack((t-t0)/.35);
+  const dt=$('.destaque'); if(dt&&C.destaque&&!C.grafico){ const t0=C.tipo==='gancho'?.6:.45; const p=easeBack((t-t0)/.35);
     dt.style.opacity=clamp((t-t0)/.12); dt.style.transform='scale('+(.6+.4*p)+') rotate('+((1-clamp((t-t0)/.35))*-4)+'deg)';
     dt.textContent=contagem(C.destaque,(t-t0)/.9); }
   const fo=$('#fonte'); if(fo) fo.style.opacity=clamp((t-.6)/.3);
+  grafico(t); mapa(t);
+  if(C.tipo==='gancho'){ const lg=$('.logo'); if(lg){ const p=easeBack(t/.45); lg.style.transformOrigin='0 0'; lg.style.transform='scale('+(1.7-.7*p).toFixed(3)+')'; } }
   const ic=$('.icone'); if(ic){ const p=easeBack((t-.1)/.4); ic.style.opacity=clamp((t-.1)/.2)*.92; ic.style.transform='scale('+(.5+.5*p)+')'; }
   entra($('#ctx'),.9,t,30);
   const bar=$('.pontos i.agora b'); if(bar) bar.style.width=(clamp(t/C.duracao)*100)+'%';
@@ -278,7 +389,8 @@ window.addEventListener('load',()=>{
 //         dados: { tela, editoria, destaque, fonte, indice, total, rotulo, serie } }
 function htmlAnimado(cena) {
   const d = cena.dados || {}, tipo = cena.tipo;
-  let h = cabeca().replace('</style>', CSS_ANIM + (cena.tipo === 'fechamento' ? '' : CSS_CHEIA) + '</style>');
+  let h = cabeca().replace('</style>', CSS_ANIM + (cena.tipo === 'fechamento' ? '' : CSS_CHEIA) + CSS_EXTRAS + '</style>');
+  const extras = {};   // tempos do gráfico e do mapa, que vão para dentro da página
   const manchete = palavrasDaManchete(d.tela || (tipo === 'fechamento' ? 'Siga o *Giro 60*' : ''))
     .map(w => `<span class="w${w.am ? ' am' : ''}">${esc(w.p)}</span>`).join(' ');
   if (tipo === 'fechamento') {
@@ -294,7 +406,46 @@ function htmlAnimado(cena) {
     const etiqueta = tipo === 'gancho' ? (d.serie || 'Giro de notícias') : d.editoria;
     if (etiqueta) h += `<div class="etiqueta" style="opacity:0;background:${tipo === 'gancho' ? COR.vermelho : corEditoria(d.editoria)}">${esc(etiqueta)}</div>`;
     h += `<div class="manchete" data-caber><div>${manchete}</div></div>`;
-    if (d.cartao) {
+    if (d.grafico) {
+      // GRÁFICO (08/12/2026): a série oficial se desenha; bolha amarela com o valor e a data seguindo a ponta da linha
+      const g = desenhoDoGrafico(d.grafico, d.destaque), linha = 'M' + g.pts.map(p => p.join(',')).join('L');
+      h = h.replace('<body>', '<body class="grafico">');
+      h += `<div class="gf-rot">${esc(d.grafico.rotulo)} · Banco Central</div>
+        <svg class="gf" width="${LARGURA}" height="${ALTURA}" viewBox="0 0 ${LARGURA} ${ALTURA}">
+        <defs><linearGradient id="gfa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${corEditoria(d.editoria)}" stop-opacity=".6"/><stop offset="1" stop-color="${corEditoria(d.editoria)}" stop-opacity="0"/></linearGradient>
+        <clipPath id="gfc"><rect id="gfclip" x="${g.X0 - 12}" y="0" width="0" height="${ALTURA}"/></clipPath></defs>
+        ${g.grade}
+        <g clip-path="url(#gfc)"><path d="${linha}L${g.pts[g.pts.length - 1][0]},${g.Y1}L${g.X0},${g.Y1}Z" fill="url(#gfa)"/><path class="linha" d="${linha}"/></g>
+        ${g.ref ? `<g id="gfref" opacity="0"><line x1="${g.X0}" x2="990" y1="${g.ref.y}" y2="${g.ref.y}" class="ref"/><text x="${g.X0 + 10}" y="${g.ref.y + 40}" class="reft">${esc(g.ref.texto)}</text></g>` : ''}
+        <circle id="gfpu" r="16" fill="none" stroke="${COR.amarelo}" stroke-width="4" opacity="0"/>
+        <circle id="gfpt" r="13" fill="${COR.amarelo}" stroke="${COR.noite}" stroke-width="5" cx="${g.pts[0][0]}" cy="${g.pts[0][1]}"/></svg>
+        <div class="gf-bolha" id="gfb" style="opacity:0"><span id="gfv"></span><small id="gfd"></small></div>` +
+        (d.fonte ? `<div class="fonte" id="fonte">Fonte: ${esc(d.fonte)}</div>` : '');
+      const t1 = Math.max(2.5, Math.min(cena.duracao * 0.6, momentoDoNome(cena, String(d.destaque || '').split(/\s+/).pop(), cena.duracao * 0.45) + 0.4));
+      extras.grafico = { pts: g.pts, X0: g.X0, t0: 0.5, t1,
+        tref: g.ref ? Math.min(t1 - 0.6, momentoDoNome(cena, String(d.destaque).split(/\s+/).slice(-1)[0], t1 - 1)) : 0,
+        vs: d.grafico.pontos.map(p => p.v), datas: d.grafico.pontos.map(p => p.data.slice(0, 5)), casas: d.grafico.casas,
+        fmt: [d.grafico.prefixo || '', d.grafico.sufixo || ''] };
+    } else if (d.mapa && d.mapa.geo) {
+      // MAPA (08/12/2026): Brasil → estado (quando a voz diz o nome) → cidade, com o contorno do município em vermelho
+      const m = d.mapa, G = m.geo;
+      h = h.replace('<body>', '<body class="mapa">');
+      h += `<div class="foto" style="opacity:0"><svg class="mp" width="${LARGURA}" height="${ALTURA}" viewBox="0 0 ${LARGURA} ${ALTURA}">
+        <g id="mpcam">${G.estados.map(e => `<path class="uf${e.alvo ? ' alvo' : ''}"${e.alvo ? ' id="mpuf"' : ''} d="${e.d}"/>`).join('')}
+        <g id="mpmun" class="mun" opacity="0"><path d="${G.municipios}"/></g>${G.cidade ? `<path id="mpcid" class="cid" d="${G.cidade}"/>` : ''}</g></svg>
+        <div class="mp-uf" id="mplu" style="left:${G.pUF[0]}px;top:${G.pUF[1]}px">${esc(m.nome_uf)}</div>` +
+        (G.pCid ? `<svg class="mp" id="mpalvo" opacity="0" width="${LARGURA}" height="${ALTURA}" viewBox="0 0 ${LARGURA} ${ALTURA}">
+          <circle id="mpp1" cx="${G.pCid[0]}" cy="${G.pCid[1]}" r="26" fill="none" stroke="${COR.vermelho}" stroke-width="6"/>
+          <circle id="mpp2" cx="${G.pCid[0]}" cy="${G.pCid[1]}" r="26" fill="none" stroke="${COR.vermelho}" stroke-width="4"/></svg>
+          <div class="mp-cid" id="mplc" style="left:${G.pCid[0]}px;top:${G.pCid[1] + 50}px">${esc(m.nome_cidade)} (${esc(m.sigla)})</div>` : '') +
+        `</div><div class="sombra cima"></div><div class="sombra baixo"></div><div class="credito-ia" id="cred">Mapa: IBGE</div>` +
+        (d.fonte ? `<div class="fonte" id="fonte">Fonte: ${esc(d.fonte)}</div>` : '') +
+        (d.destaque ? `<div class="destaque">${esc(d.destaque)}</div>` : '');
+      const tUF = momentoDoNome(cena, m.nome_uf, 0.6);
+      const tCid = G.pCid ? momentoDoNome(cena, m.nome_cidade, Math.max(tUF + 3, cena.duracao * 0.6)) : null;
+      extras.mapa = { cam0: G.cam0, cam1: G.cam1, cam2: G.pCid ? G.cam2 : null, tUF: Math.max(0.3, tUF - 0.2),
+        tZ: tCid == null ? 0 : Math.max(tUF + 1.6, tCid - 1.7), tCid: tCid == null ? 0 : Math.max(tUF + 2, tCid) };
+    } else if (d.cartao) {
       // CARTÃO (07/12/2026): ícone, número grande, frase-chave e manchete, sem foto
       h = h.replace('</style>', CSS_CARTAO + '</style>').replace('<body>', `<body class="cartao" style="--cor:${corEditoria(d.editoria)}aa">`);
       h += `<div class="icone" style="opacity:0">${ICONES[d.cartao.icone] || ICONES.grafico}</div>` +
@@ -314,10 +465,12 @@ function htmlAnimado(cena) {
       (d.destaque ? `<div class="destaque"${tamDestaque}>${esc(d.destaque)}</div>` : '');
     }
   }
-  h += `<div class="legenda" id="leg"${tipo === 'fechamento' ? ' style="top:1420px"' : ''}><div id="legt"></div></div>`;
+  if (tipo === 'fechamento') h += '<div id="segue">SEGUE O CANAL</div>';
+  h += `<div class="legenda" id="leg"${tipo === 'fechamento' ? ' style="top:1420px"' : ''}><div id="legt"></div></div><div id="wipe"></div>`;
   const dados = { tipo, duracao: cena.duracao, destaque: d.destaque || '',
     legendas: (cena.legendas || []).map(l => ({ inicio: l.inicio, fim: l.fim, palavras: l.palavras.map(w => [w.p, w.inicio, w.fim]) })),
     fotos: (cena.fotos || []).map(f => ({ inicio: f.inicio, fim: f.fim, credito: f.credito || '', ia: !!f.ia, video: !!f.video })) };
+  Object.assign(dados, extras);
   const { contagem } = require('./animacao');
   return h + '<script>window.C=' + JSON.stringify(dados).replace(/</g, '\\u003c') + ';' + SCRIPT_ANIM(contagem.toString()) + '</script></body></html>';
 }
@@ -350,4 +503,4 @@ async function renderizar(telas) {
 }
 
 module.exports = { LARGURA, ALTURA, COR, htmlTela, htmlAnimado, palavrasDaManchete, renderizar, abrirNavegador, destacar, corEditoria,
-  cartaoDaCena, iconeDoCartao, ICONES };
+  cartaoDaCena, iconeDoCartao, ICONES, momentoDoNome, numeroDoDestaque, desenhoDoGrafico };

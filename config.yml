@@ -131,6 +131,11 @@ acervo_dias: 2                    # imagens aprovadas ficam guardadas X dias: o 
 cartoes:
   política: colunas
   economia: grafico
+# Dados oficiais na tela (08/12/2026): notícia de dólar, Selic ou IPCA vira GRÁFICO do Banco Central; notícia com 1 estado
+# citado vira MAPA do IBGE com zoom no estado e na cidade. Nesses casos a cena não busca imagem. false = desliga.
+dados_oficiais: true
+graficos: [economia]               # editorias que podem virar gráfico (false = nunca)
+mapas: [brasil]                    # editorias que podem virar mapa (false = nunca)
 video_fps: 24                     # quadros por segundo do vídeo animado (24 = cinema; mais = mais minutos do GitHub)
 # Voz: "gemini" (mais natural; 1 pedido por vídeo na cota grátis) ou "kokoro" (roda no servidor).
 # Se o Gemini falhar, o vídeo sai com o Kokoro (avisa no Telegram). Rode "Amostras de voz" para ouvir as opções.

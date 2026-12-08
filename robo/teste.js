@@ -1128,6 +1128,65 @@ t('cartões: política e economia viram tela de texto e números, sem foto; o í
   assert.ok(/contexto/.test(require('./prompts').ROTEIRO) && /CARTÃO/.test(require('./prompts').REVISOR_VIDEO));
 });
 
+// ================================================================== dados oficiais (08/12/2026)
+t('dados oficiais: dólar/Selic/IPCA viram gráfico só na manchete de economia; "milhões de dólares" não', () => {
+  const of = require('./dados_oficiais');
+  const cena = (editoria, tela, fala = '', destaque = '') => ({ editoria, tela, fala, destaque, contexto: '' });
+  assert.strictEqual(of.serieDaCena(cena('economia', 'Dólar sobe acima de cinco reais'), cfg).codigo, 1);
+  assert.strictEqual(of.serieDaCena(cena('economia', 'Copom mantém a Selic'), cfg).codigo, 432);
+  assert.strictEqual(of.serieDaCena(cena('economia', 'Inflação de outubro fica em 0,4%'), cfg).codigo, 433);
+  assert.strictEqual(of.serieDaCena(cena('economia', 'IPCA desacelera', 'A inflação acumulada em doze meses caiu.'), cfg).codigo, 13522);
+  assert.strictEqual(of.serieDaCena(cena('Brasil', 'Polícia apreende milhões de dólares'), cfg), null);
+  assert.strictEqual(of.serieDaCena(cena('economia', 'Empresa capta 2 bilhões de dólares'), cfg), null);
+  assert.strictEqual(of.serieDaCena(cena('política', 'Dólar sobe'), cfg), null, 'só nas editorias do config');
+  assert.strictEqual(of.serieDaCena(cena('economia', 'Dólar sobe'), Object.assign({}, cfg, { graficos: false })), null);
+});
+
+t('dados oficiais: mapa só com 1 estado citado (com maiúscula) e cidade única do estado', () => {
+  const of = require('./dados_oficiais');
+  const cena = fala => ({ editoria: 'Brasil', fala });
+  const muns = [{ id: 4102604, nome: 'Barracão' }, { id: 4106902, nome: 'Curitiba' }, { id: 4125506, nome: 'São José dos Pinhais' }];
+  const pr = of.localDaCena(cena('No Paraná, o tornado atingiu a cidade de Barracão.'), cfg, muns);
+  assert.deepStrictEqual([pr.uf, pr.sigla, pr.cidade, pr.nome_cidade], [41, 'PR', 4102604, 'Barracão']);
+  assert.strictEqual(of.localDaCena(cena('No Paraná, chuva forte.'), cfg, muns).cidade, null, 'sem cidade: só o estado');
+  assert.strictEqual(of.localDaCena(cena('No Paraná, chuva em Curitiba e em Barracão.'), cfg, muns).cidade, null, '2 cidades: só o estado');
+  assert.strictEqual(of.localDaCena(cena('Chuva no Paraná e em Santa Catarina.'), cfg), null, '2 estados: sem mapa');
+  assert.strictEqual(of.localDaCena(cena('Em Mato Grosso do Sul, seca.'), cfg).sigla, 'MS', 'MS ganha de MT');
+  assert.strictEqual(of.localDaCena(cena('Em Porto Alegre, enchente.'), cfg).sigla, 'RS', 'capital sozinha vale');
+  assert.strictEqual(of.localDaCena(cena('o rio paraná secou'), cfg), null, 'minúscula não é estado');
+  assert.strictEqual(of.localDaCena({ editoria: 'política', fala: 'No Paraná, eleição.' }, cfg), null, 'só nas editorias do config');
+  assert.strictEqual(of.localDaCena(cena('Na Bahia, festa em São José dos Pinhais.'), cfg, muns).cidade, 4125506);
+});
+
+t('dados oficiais: geometria do mapa cabe na caixa e dá zoom no estado e na cidade', () => {
+  const of = require('./dados_oficiais');
+  const q = (x0, y0, x1, y1, cod) => ({ properties: { codarea: cod }, geometry: { type: 'Polygon', coordinates: [[[x0, y0], [x1, y0], [x1, y1], [x0, y1], [x0, y0]]] } });
+  const ufs = { features: [q(-74, -34, -50, 5, '11'), q(-54, -27, -48, -22, '41')] };
+  const muns = { features: [q(-53.7, -26.4, -53.4, -26.1, '4102604'), q(-50, -26, -49, -25, '4106902')] };
+  const g = of.geometriaDoMapa(ufs, muns, 41, 4102604);
+  assert.ok(g.estados.length === 2 && g.estados[1].alvo && g.estados[1].d.startsWith('M'));
+  assert.ok(g.cam1.k > 1 && g.cam2.k > g.cam1.k, 'zoom cresce: Brasil → estado → cidade');
+  assert.ok(g.pCid[0] > 40 && g.pCid[0] < 1040 && g.pCid[1] > 300 && g.pCid[1] < 810, 'a cidade fica no meio da área do mapa');
+  assert.strictEqual(of.geometriaDoMapa(ufs, muns, 99, null), null);
+});
+
+t('gráfico e mapa nas telas animadas: linha de referência no número da fala, tempo pelo nome dito', () => {
+  const pontos = [['01/09/2026', 5.1], ['01/10/2026', 5.0], ['03/11/2026', 5.5], ['03/12/2026', 5.61]].map(([data, v]) => ({ data, v }));
+  const d = v.desenhoDoGrafico({ pontos }, 'R$ 5,60');
+  assert.strictEqual(d.pts.length, 4);
+  assert.ok(d.ref && d.ref.texto === 'R$ 5,60' && d.ref.y > 430 && d.ref.y < 860);
+  assert.strictEqual(v.desenhoDoGrafico({ pontos }, 'R$ 9,00').ref, null, 'fora da escala: sem linha');
+  assert.strictEqual(v.numeroDoDestaque('13,75%'), 13.75);
+  assert.strictEqual(v.numeroDoDestaque('R$ 1.200'), 1200);
+  const cena = { duracao: 10, legendas: [{ palavras: [{ p: 'No', inicio: 0.2 }, { p: 'Paraná,', inicio: 0.5 }, { p: 'em', inicio: 1 }, { p: 'Barracão.', inicio: 4 }] }] };
+  assert.strictEqual(v.momentoDoNome(cena, 'Paraná', 9), 0.5);
+  assert.strictEqual(v.momentoDoNome(cena, 'Barracão', 9), 4);
+  assert.strictEqual(v.momentoDoNome(cena, 'Curitiba', 9), 9);
+  const html = v.htmlAnimado({ tipo: 'cena', duracao: 10, legendas: cena.legendas.map(l => ({ inicio: 0, fim: 10, palavras: l.palavras.map(w => ({ ...w, fim: w.inicio + .3 })) })), fotos: [],
+    dados: { tela: 'Dólar sobe', editoria: 'economia', destaque: 'R$ 5,60', grafico: { rotulo: 'Dólar · PTAX de venda', prefixo: 'R$ ', casas: 4, pontos } } });
+  assert.ok(html.includes('class="grafico"') && html.includes('Banco Central') && html.includes('"grafico":{'));
+});
+
 // ================================================================== largada (Cloudflare, 02/12/2026)
 t('largada: cada horário do config.yml tem o cron de reserva no pautas.yml (Brasília = UTC−3)', () => {
   const yml = fs.readFileSync(path.join(__dirname, '..', '.github', 'workflows', 'pautas.yml'), 'utf8');
