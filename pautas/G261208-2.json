@@ -1,0 +1,631 @@
+{
+  "id": "G261208-2",
+  "criada_em": "2026-12-08T18:07:39.767Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-12-08T21:30:00.000Z"
+  },
+  "vence_em": "2026-12-09T03:07:39.767Z",
+  "tema": "Banco Central aponta que milhões de brasileiros têm bilhões em dinheiro esquecido · Alerta de ciclone indica risco de temporais severos e fortes rajadas de vento · Dívida global atinge recorde histórico e chega a 372 trilhões de dólares · Morre Frank Miller, criador de HQs icônicas, aos 69 anos",
+  "noticias": [
+    {
+      "manchete": "Ciclone vai detonar onda de tempestades e trazer chuva forte com vendavais",
+      "veiculo": "MetSul Meteorologia",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LNEg1R29IUGZsdDk1eVpHU2VSLU5vUFQxcEZtaGxkOGFLOW9qR2U2Q2NIQnR1VV9MV29fSkpvbHRxWlB2c2xhM2U5WDhaN0RrcElXS2I2ZENsQ1luRmlpR092MUhWWjA4bTA0?oc=5",
+      "assunto": "Alerta de ciclone indica risco de temporais severos e fortes rajadas de vento",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Uma nova sequência de tempestades e a possível formação de um ciclone extratropical devem atingir o Sul do Brasil a partir de quarta-feira, com chuva intensa, granizo e ventos de até 90 km/h, segundo a Climatempo e o Inmet.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "metsul.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A Defesa Civil de São Paulo emitiu 27 alertas e ativou o Gabinete Especial da Operação El Niño devido a ventos fortes e chuvas associados a um ciclone extratropical que avança pelo Sul do país.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": true,
+            "veiculos": [
+              "sp.gov.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Um ciclone extratropical e uma nova sequência de tempestades trazem risco de chuvas fortes, granizo e vendavais com rajadas de até 90 km/h para a Região Sul e provocam fortes ventos e estragos no estado de São Paulo.",
+        "ressalvas": "A formação e a trajetória exata do novo ciclone extratropical ainda dependem da evolução das condições atmosféricas.",
+        "lados": "",
+        "data_do_fato": "07/12/2026 e 08/12/2026",
+        "veredito": "PASSA",
+        "motivo": "As informações sobre os alertas de tempestade e os impactos do ciclone estão rigorosamente baseadas nas matérias oficiais e de meteorologia fornecidas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Defesa Civil de SP emite 27 alertas e aciona Gabinete Especial da Operação El Niño em atenção a ventos fortes na região metropolitana - Agência SP, a agência de notícias de São Paulo",
+          "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-de-sp-emite-27-alertas-e-coloca-capital-e-regiao-metropolitana-em-atencao-para-ventos-fortes",
+          "dominio": "agenciasp.sp.gov.br",
+          "data": "Mon, 07 Dec 2026 11:16:23 GMT",
+          "trecho": "A Defesa Civil de São Paulo emitiu 27 alertas entre a 0h e as 6h52 desta segunda-feira (7) em razão das condições meteorológicas adversas no estado, com alerta severo para toda a Região Metropolitana, incluindo a capital paulista, devido às fortes rajadas de vento. O Governo de São Paulo ativou de forma remota o Gabinete Especial da Operação El Niño e acionou as concessionárias de energia devido à queda de luz em algumas regiões. [...] Os ventos são reflexo de um ciclone extratropical que avança pelo Sul do país, projetando rajadas para o interior do continente e mantendo toda a faixa leste paulista, incluindo a região de Sorocaba, em estado de atenção ao longo do dia. A faixa leste engloba a região metropolitana de São Paulo, o litoral paulista e o Vale do Paraíba. Em alertas mais amplos, podem entrar regiões vizinhas do leste paulista, como Campinas e Sorocaba. [...] Na capital paulist",
+          "completo": "Defesa Civil de SP emite 27 alertas e aciona Gabinete Especial da Operação El Niño em atenção a ventos fortes na região metropolitana Defesa Civil de SP emite 27 alertas e aciona Gabinete Especial da Operação El Niño em atenção a ventos fortes na região metropolitana A Defesa Civil de São Paulo emitiu 27 alertas entre a 0h e as 6h52 desta segunda-feira (7) em razão das condições meteorológicas adversas no estado, com alerta severo para toda a Região Metropolitana, incluindo a capital paulista, devido às fortes rajadas de vento. O Governo de São Paulo ativou de forma remota o Gabinete Especial da Operação El Niño e acionou as concessionárias de energia devido à queda de luz em algumas regiões. Às 9h30 desta segunda-feira (7), 729.837 clientes da Enel São Paulo estavam sem energia elétrica, o equivalente a 8,2% dos consumidores. Em Ribeirão Pires, o fornecimento estava interrompido para todos os 44.480 clientes da cidade. Na capital paulista, cerca 432.876 consumidores estavam sem luz, o equivalente a 7,14% do total. O Gabinete Especial da Operação El Niño é mobilizado por meio do Centro de Gerenciamento de Emergências para intensificar o monitoramento e a articulação das ações de preparação e resposta às ocorrências por causa do mau tempo. LEIA TAMBÉM: Defesa Civil reforça orientações à população para os dias de chuva Os ventos são reflexo de um ciclone extratropical que avança pelo Sul do país, projetando rajadas para o interior do continente e mantendo toda a faixa leste paulista, incluindo a região de Sorocaba, em estado de atenção ao longo do dia. A faixa leste engloba a região metropolitana de São Paulo, o litoral paulista e o Vale do Paraíba. Em alertas mais amplos, podem entrar regiões vizinhas do leste paulista, como Campinas e Sorocaba. Na capital paulista, as rajadas já atingiram 74,9 km/h na Zona Sul e 70,4 km/h na região do Aeroporto de Congonhas. O maior índice registrado no estado nas últimas horas ocorreu em Paranapanema, com 76,7 km/h. Em relação às chuvas, os maiores volumes acumulados nas últimas 24 horas foram registrados em Rio das Pedras, com 157 mm, Monte Mor, com 152 mm, e Sumaré, com 150 mm. Maiores rajadas de vento registradas: - Paranapanema: 76,7 km/h - São Paulo – Zona Sul: 74,9 km/h - Ariranha: 73,8 km/h - São Bernardo do Campo: 73,0 km/h - São Paulo – Aeroporto de Congonhas: 70,4 km/h - Iperó: 69,8 km/h - Piraju: 68,4 km/h - Cotia: 66,3 km/h - Quadra: 63,3 km/h Maiores volumes acumulados de chuva nas últimas 24 horas: - Rio das Pedras: 157 mm - Monte Mor: 152 mm - Sumaré: 150 mm - Itupeva: 124 mm - Lençóis Paulista: 112 mm - Salto: 109 mm - Capivari: 104 mm - Araçatuba: 102 mm - Bento de Abreu: 100 mm - Castilho e Cabreúva: 99 mm Previsão para esta segunda-feira O tempo segue instável em todo o território paulista ao longo desta segunda-feira (7), com pancadas de chuva de moderada a forte intensidade, acompanhadas de raios e rajadas de vento, especialmente no período da tarde. Grande parte do estado permanece em alerta, com destaque para os municípios na divisa com Minas Gerais, onde há possibilidade de chuva contínua e expressiva. Na faixa leste, incluindo a capital, os acumulados podem ultrapassar os 50 mm em pontos isolados. Os ventos devem soprar entre 40 km/h e 70 km/h na maior parte do estado, podendo superar os 90 km/h no sul paulista, próximo à divisa com o Paraná, com risco de quedas de árvores e interrupção no fornecimento de energia elétrica. Na capital, os termômetros variam entre 19°C e 27°C; em Bauru, as temperaturas ficam entre 16°C e 28°C. Balanço das ocorrências Além dos ventos fortes desta segunda-feira, as chuvas registradas nos últimos dias mobilizam equipes da Defesa Civil e do Corpo de Bombeiros em diversas regiões do estado. De acordo com o boletim atualizado às 6h50, duas ocorrências seguem com buscas por desaparecidos no interior. O Corpo de Bombeiros registrou 191 ocorrências relacionadas às chuvas na Grande SP entre 0h e 6h desta segunda-feira (7): 184 foram quedas e ocorrências com árvores, sete por desabamentos, desmoronamentos e destelhamento e uma de inundação. Em Tarumã, na noite de domingo, um veículo foi arrastado pela enxurrada na Rua Jasmim, no Centro, e caiu em um lago. Três ocupantes foram resgatados em estado estável e levados ao pronto-socorro da região; o Corpo de Bombeiros realiza buscas por uma quarta vítima que estaria no carro. Na mesma cidade, uma residência foi alagada na Avenida Flamboyant, sem feridos. Em Piracicaba, por volta das 3h30 desta segunda-feira, uma enxurrada atingiu o km 163 da Rodovia SP-147, na altura da Vila Rezende, no sentido oeste. Segundo relatos feitos ao resgate, uma pessoa teria sido arrastada pela água na pista. Equipes dos Bombeiros fazem buscas no local. Confira as demais ocorrências por município até as 8h desta segunda-feira: - Cotia: Por volta das 5h20, uma residência desabou na Rua Ziembinsky, no Jardim do Museu. Um homem de 58 anos sofreu ferimentos na cabeça e recebeu atendimento. - Laranjal Paulista",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Novo ciclone pode se formar; Sul pode ter ventos de até 90 km/h | G1",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/08/novo-ciclone-pode-se-formar-nesta-semana-sul-tera-temporais-e-ventos-de-ate-90-kmh.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Tue, 08 Dec 2026 03:00:01 GMT",
+          "trecho": "“Há previsão de ventos bem intensos, que podem provocar destelhamento de casas e queda de árvores. Teremos de ficar muito atentos aos alertas meteorológicos”, afirma. O Instituto Nacional de Meteorologia (Inmet) também prevê uma semana de chuva frequente no Sul, principalmente no Rio Grande do Sul, em Santa Catarina e no Paraná. O órgão emitiu um aviso laranja de perigo para tempestades nos três estados para quarta-feira. [...] Em pontos de Santa Catarina e do Paraná, também há previsão de volumes elevados e rajadas de até 90 km/h. Agora no g1 Agora no g1 O Inmet alerta que a combinação de calor, umidade e mudanças na direção e na velocidade dos ventos em diferentes altitudes pode favorecer a formação de tempestades organizadas, inclusive supercélulas. [...] No Nordeste, o calor e o tempo seco devem continuar predominando em grande parte do interior. Em Teresina (PI), os termômetros pode",
+          "completo": "Chuva em Porto Alegre (RS) em sexta-feira, 10 de maio de 2024. — Foto: Nelson Almeida/AFP Adicione o g1 como Fonte Preferida no Google Adicionar Uma nova sequência de tempestades deve atingir o Sul do Brasil ao longo desta semana, principalmente a partir de quarta-feira (9). A previsão é de chuva intensa, granizo e rajadas de vento de até 90 km/h , além da possibilidade de formação de um novo ciclone extratropical nas proximidades da região. 🌀Os ciclones extratropicais são sistemas de baixa pressão atmosférica – regiões causadoras de tempo adverso em grande escala – que surgem normalmente em latitudes médias. Eles são formados pelo contraste de temperaturas de diferentes massas de ar (quente e fria). Segundo a Climatempo, uma área de baixa pressão deve se organizar entre o norte da Argentina e o Uruguai, favorecida pela atuação de correntes de vento em diferentes altitudes. É esse sistema que pode dar origem ao ciclone extratropical e a uma frente fria, mas sua formação e trajetória ainda dependem da evolução das condições atmosféricas. De acordo com César Soares, meteorologista da Climatempo, os efeitos do sistema devem ser mais intensos nos três estados do Sul do que em São Paulo e no Rio de Janeiro. “Há previsão de ventos bem intensos, que podem provocar destelhamento de casas e queda de árvores. Teremos de ficar muito atentos aos alertas meteorológicos”, afirma. O Instituto Nacional de Meteorologia ( Inmet ) também prevê uma semana de chuva frequente no Sul, principalmente no Rio Grande do Sul, em Santa Catarina e no Paraná. O órgão emitiu um aviso laranja de perigo para tempestades nos três estados para quarta-feira. Antes disso, nesta terça-feira (8), a previsão indica períodos de sol e calor em grande parte do interior gaúcho e catarinense . As temperaturas podem superar os 30°C em diferentes localidades, mas as pancadas devem começar a ganhar força no noroeste do Rio Grande do Sul e em áreas do Paraná. Na quarta-feira, as instabilidades devem se espalhar pelos três estados. O norte e o oeste gaúcho, o oeste de Santa Catarina e o oeste, sudoeste e sul do Paraná estão entre as áreas que podem registrar os temporais mais intensos. Ainda de acordo com a Climatempo, municípios como Santo Ângelo, Ijuí, Santa Rosa e Três Passos, no Rio Grande do Sul, podem acumular mais de 70 milímetros de chuva em apenas 24 horas. Em pontos de Santa Catarina e do Paraná, também há previsão de volumes elevados e rajadas de até 90 km/h. Agora no g1 Agora no g1 O Inmet alerta que a combinação de calor, umidade e mudanças na direção e na velocidade dos ventos em diferentes altitudes pode favorecer a formação de tempestades organizadas, inclusive supercélulas . Essas tempestades podem provocar granizo, ventania e fenômenos conhecidos como microexplosões, que ocorrem quando correntes intensas de ar descem das nuvens e se espalham ao atingir o solo. Isso não significa, porém, que esses fenômenos necessariamente ocorrerão. A previsão indica que a chuva deve continuar em parte do Sul até o fim de semana. Segundo o Inmet, os acumulados podem superar 300 milímetros em pontos isolados do oeste do Rio Grande do Sul entre os dias 7 e 14 de dezembro. No Sudeste, a semana também deve ser marcada por pancadas frequentes. Uma frente fria que avança pelo oceano, na altura do norte do Rio de Janeiro e do Espírito Santo, deve favorecer o transporte de umidade para a região. Nesta terça-feira há previsão de chuva forte principalmente no norte e nordeste de São Paulo, na Grande São Paulo, no Triângulo Mineiro, no sul de Minas Gerais, no Rio de Janeiro e no sul do Espírito Santo. A chuva deve continuar nos próximos dias, mesmo após o afastamento da frente fria. Isso ocorre porque o calor, a umidade e a atuação de outros sistemas atmosféricos ainda favorecem a formação de nuvens carregadas. Temperaturas mínimas previstas para esta terça em todo o Brasil. — Foto: CPTEC/Inpe Entre segunda-feira (7) e sexta (11), os acumulados podem superar 90 milímetros em pontos do centro-oeste paulista, do Triângulo Mineiro, do Sul de Minas e da Zona da Mata, segundo a Climatempo. No Centro-Oeste, a combinação de calor e umidade também deve provocar temporais, principalmente em Mato Grosso e Mato Grosso do Sul. A chuva pode ganhar força no sul e leste de Mato Grosso, no oeste sul-mato-grossense e em áreas do sul de Goiás. Segundo o Inmet, os acumulados podem superar 300 milímetros em pontos isolados do centro-sul de Mato Grosso do Sul ao longo da semana. No Nordeste, o calor e o tempo seco devem continuar predominando em grande parte do interior. Em Teresina (PI), os termômetros podem chegar aos 38°C na quarta-feira. Há previsão de pancadas principalmente na faixa litorânea entre o Rio Grande do Norte e Alagoas, além de áreas da Bahia. As rajadas de vento podem alcançar 70 km/h no litoral entre Ceará e Rio Grande do Norte. Já no Norte, a chuva deve atingir principalmente Acre, Rondônia, Amazonas e Roraima. O Amapá também pode registrar pancadas devido à influênc",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Ciclone vai detonar onda de tempestades e trazer chuva forte com vendavais",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LNEg1R29IUGZsdDk1eVpHU2VSLU5vUFQxcEZtaGxkOGFLOW9qR2U2Q2NIQnR1VV9MV29fSkpvbHRxWlB2c2xhM2U5WDhaN0RrcElXS2I2ZENsQ1luRmlpR092MUhWWjA4bTA0?oc=5",
+          "dominio": "metsul.com",
+          "data": "2026-12-08",
+          "trecho": "Ciclone vai detonar onda de tempestades e trazer chuva forte com vendavais",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "'Dinheiro esquecido': BC diz que R$ 6,3 bilhões podem ser resgatados; 23,6 milhões de pessoas têm direito",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYXBpRFVDSmFCSW45Z09nUVl5YTFlUlpZam9mRlRjVi1jSk81U3dNa1M3REJPNy0tVG55bThYakZQeFRPUTlUd0tqTnFxLWg1RWZKRndvdElxRERuS2RQeENCS0dRX1NMUk12QnVmQ2g1eFdoSjl5bzJxd0x1N2J2aFlCYTdGbWJBdGhGZXdTSWdtekhRR1VPU3RqMnRTMjk2aHdvdnhGUktTQTBwVjFXa3pmajBDTVBhU0RoUVQxNl9mS3h5LUFjTFVSdHUwR2ROdnplTEhDVC1hQUk1LWF3Ul92Um9lTFBO0gH3AUFVX3lxTE9sUng5RVBEdnVkWUVMQUd0ZnJnRGo4M2JHcDBnRk8wRWRzRjNFeVpKekFZelVjNm1wdnBDNmFHWGlnVXh3akdZNjlMdFZuclVFVUJtbVJMaFJSb3dTR014dlVEOHpCLThpOExKWlhNM0FYT1Nya3dWUnp2MXVuRkpSNlRlYU9PMUVWRnRoMHJqVjNYQjNCZ1Y0elRZa0dNVGpFOUprUEdzdDJNeHNVZTFUZlZhUmRsZmREeG81U1ZOOVZ3N2RtNXRXMzNkM28xeFpNRnpIbkdNSFRsaDFGa2RzVWs5TFhFRFNQQnVIS0FtdU0wdDQtTGs?oc=5",
+      "assunto": "Banco Central aponta que milhões de brasileiros têm bilhões em dinheiro esquecido",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Banco Central aponta que existem R$ 6,3 bilhões em dinheiro esquecido que podem ser resgatados por brasileiros.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "itatiaia.com.br",
+              "jota.info",
+              "g1",
+              "Metrópoles",
+              "expressaorondonia.com.br",
+              "osul.com.br"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "Existem 23,6 milhões de pessoas físicas que têm direito a uma fatia desses recursos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "jota.info",
+              "g1",
+              "expressaorondonia.com.br"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "Segundo o Banco Central, R$ 6,3 bilhões em dinheiro esquecido continuam nos bancos e podem ser resgatados por milhões de pessoas.",
+        "ressalvas": "A maioria dos beneficiários possui valores pequenos, de até R$ 10 a receber.",
+        "lados": "",
+        "data_do_fato": "08/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, amplamente confirmada por múltiplas fontes e dados oficiais do Banco Central publicados no dia.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Brasileiros têm R$ 6,3 bilhões esquecidos em bancos; veja como consultar e resgatar",
+          "url": "https://www.itatiaia.com.br/economia/brasileiros-tem-r-63-bilhoes-esquecidos-em-bancos-veja-como-consultar-e-resgatar",
+          "dominio": "itatiaia.com.br",
+          "data": "Tue, 08 Dec 2026 17:00:00 GMT",
+          "trecho": "Os recursos são identificados pelo Sistema de Valores a Receber (SVR), ferramenta do Banco Central que permite consultar a existência de valores esquecidos em",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Dinheiro esquecido: R$ 6,3 bilhões permanecem nos bancos; maioria tem até R$ 10 a receber",
+          "url": "https://www.jota.info/executivo/dinheiro-esquecido-r-63-bilhoes-permanecem-nos-bancos-maioria-tem-ate-r-10-a-receber",
+          "dominio": "jota.info",
+          "data": "Tue, 08 Dec 2026 17:00:00 GMT",
+          "trecho": "No total, existem R$ 6,3 bilhões em valores esquecidos. Desse valor, R$ 4,6 bilhões são de 23,6 milhões de pessoas físicas, e R$ 1,7 bilhão, de 3,",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "'Dinheiro esquecido': BC diz que R$ 6,3 bilhões podem ser resgatados; 23,6 milhões de pessoas têm direito",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYXBpRFVDSmFCSW45Z09nUVl5YTFlUlpZam9mRlRjVi1jSk81U3dNa1M3REJPNy0tVG55bThYakZQeFRPUTlUd0tqTnFxLWg1RWZKRndvdElxRERuS2RQeENCS0dRX1NMUk12QnVmQ2g1eFdoSjl5bzJxd0x1N2J2aFlCYTdGbWJBdGhGZXdTSWdtekhRR1VPU3RqMnRTMjk2aHdvdnhGUktTQTBwVjFXa3pmajBDTVBhU0RoUVQxNl9mS3h5LUFjTFVSdHUwR2ROdnplTEhDVC1hQUk1LWF3Ul92Um9lTFBO0gH3AUFVX3lxTE9sUng5RVBEdnVkWUVMQUd0ZnJnRGo4M2JHcDBnRk8wRWRzRjNFeVpKekFZelVjNm1wdnBDNmFHWGlnVXh3akdZNjlMdFZuclVFVUJtbVJMaFJSb3dTR014dlVEOHpCLThpOExKWlhNM0FYT1Nya3dWUnp2MXVuRkpSNlRlYU9PMUVWRnRoMHJqVjNYQjNCZ1Y0elRZa0dNVGpFOUprUEdzdDJNeHNVZTFUZlZhUmRsZmREeG81U1ZOOVZ3N2RtNXRXMzNkM28xeFpNRnpIbkdNSFRsaDFGa2RzVWs5TFhFRFNQQnVIS0FtdU0wdDQtTGs?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-08",
+          "trecho": "'Dinheiro esquecido': BC diz que R$ 6,3 bilhões podem ser resgatados; 23,6 milhões de pessoas têm direito",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Dinheiro esquecido: brasileiros podem resgatar R$ 6,3 bilhões, diz BC",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRlZDQnB6LThPVDY0SkZyNnIycGZKVUYzVU54MkdhNDhJRmVZSnRHZGlOUmlFZzN0V1FobzVUdHBmTVNPNDIxVFpvc005NFlxZjNGbi13M2ViLVZGVXh1aDIxdFZJZzBybG9RYlpoTGlLWFZRN2c3SFlGdjFVTU5TZWRTMW1DWWN0RFJ2VHVReHBXV2xkN3lQcXBKcE8zRnRE?oc=5",
+          "dominio": "metropoles.com",
+          "data": "2026-12-08",
+          "trecho": "Dinheiro esquecido: brasileiros podem resgatar R$ 6,3 bilhões, diz BC",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "'Dinheiro esquecido': BC diz que R$ 6,3 bilhões podem ser resgatados; 23,6 milhões de pessoas têm direito",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaVZyaFBlUVV2RUd4MENkeWlxOVg2NXJyRWxRajFFS3RoeTItT040Qm1NRjRNemlHNUpGclZBVVBrdGZhVWRnOElHR0d2aUdBSWlERFR6ZGlzVElUX1hJZkFmb3VPQWVhT3RFVjMxaVgtV0NldkpuVEJLVHU5LTgzUmVraVA3Y0lDbHBtak5XM0dpVDJHT0swMno4dkxjVEJYcWFYSENpSFJtQWVKV2ZNblBobExuc1lfbU1lQWtNMjdRWHYwUTdiR202TWk?oc=5",
+          "dominio": "expressaorondonia.com.br",
+          "data": "2026-12-08",
+          "trecho": "'Dinheiro esquecido': BC diz que R$ 6,3 bilhões podem ser resgatados; 23,6 milhões de pessoas têm direito",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Dinheiro esquecido: Banco Central diz que R$ 6,3 bilhões podem ser resgatados",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWldFUDUxdngtMnMzU2IteGVlellTcDdzNVdiNFYzLTFJNGxRMW54SUtzeks0b1NQU3pEMkZ0RS05VGo1Yjd2eWJHLVYwVHZldjRsNDNVQ0xEa0JuV3c5di1zdldQTDJ0eF9XZF9RQnR2Y1RJdzJaSjZmN1dhaFNRMXVwSUEtcGdJeGo3ekRKbUFfd1B5QllBQXN6TzRRM3I50gGmAUFVX3lxTFBQcF9WT0dVRU1ubTJCTDFIQ0hCX09pLVRFOUNGY0dFaWNLM29DLW1qVUlSZjc4MHZRY29NTWxfYkZyVFZLN1dINzBYRkp2UmtqNlJZWW9aQThIZENGS1BMTHp1VnZCRHlSbk1uUlRxcHVCbVN3UE53MjNZVlR6Y1llV0tuamY0MW1zVVJQTWQ0bk9jMEREOXNNVzVMQ2d1c1I0NkU3c1E?oc=5",
+          "dominio": "osul.com.br",
+          "data": "2026-12-08",
+          "trecho": "Dinheiro esquecido: Banco Central diz que R$ 6,3 bilhões podem ser resgatados",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "O mundo nunca esteve tão endividado: dívida global bate recorde de US$ 372 trilhões",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/08/o-mundo-nunca-esteve-tao-endividado-divida-global-bate-recorde-de-us-372-trilhoes.ghtml",
+      "assunto": "Dívida global atinge recorde histórico e chega a 372 trilhões de dólares",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A dívida global bateu recorde e chegou a US$ 372 trilhões, segundo dados divulgados pelo Instituto de Finanças Internacionais.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "investnews.com.br",
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O envelhecimento da população e os investimentos em IA são os principais responsáveis pelo aumento da dívida global.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "investnews.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "A dívida global atingiu um recorde histórico de US$ 372 trilhões, conforme apontado por levantamento.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "08/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por fonte confiável e matérias recentes.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Dívida global chega a recorde de US$ 372 trilhões, diz Instituto de Finanças Internacionais",
+          "url": "https://investnews.com.br/economia/divida-global-recorde-us-372-trilhoes-iif",
+          "dominio": "investnews.com.br",
+          "data": "Tue, 08 Dec 2026 17:00:00 GMT",
+          "trecho": "Envelhecimento da população e investimentos em IA são os principais responsáveis pelo aumento da dívida global.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "https://www.areabitcoin.org/raw/content/tiktok-vid...",
+          "url": "https://www.areabitcoin.org/raw/content/tiktok-videos.md",
+          "dominio": "areabitcoin.org",
+          "data": "Sun, 06 Dec 2026 18:00:00 GMT",
+          "trecho": "369 7240969727672192261 2023-06-04 23:00 870 22 0 11 A vida do hodler… 💎✊ 370 7241197677923323141 2023-06-05 13:45 4243 173 9 9 Elevar o teto da dívida significa: 🖨️ Brrrr 371 7241577807657127174 2023-06-06 14:20 7447 366 16 29 Binance e Coinbase na mira da SEC 372 7243154573798509830 2023-06-10 20:19 9508 441 16 54 Será o início do fim das shitcoins? [...] 🤼♂️ 853 7554422716225293624 2025-09-26 15:38 16363 626 14 18 Inflação no Zimbábue chegou a níveis extremos e o país imprimiu notas de 100 trilhões de dólares! Economia dizimada pela 854 7555153920998313227 2025-09-28 14:55 722 37 0 2 Se a gente pudesse resumir o sistema fiat em uma imagem… Original: lynk0x (X) 855 7555577435614465292 2025-09-29 18:19 4389 270 4 21 Bitcoin melhor ativo global por 11 anos dos últimos 15 anos! Batendo renda fixa e [...] 989 7666108979457576210 2026-07-24 14:58 2100 141 2 37 Bitcoin de verdade supera E",
+          "completo": "\\ @areabitcoin on TikTok — official Display API &gt; Source: https://open.tiktokapis.com/v2/user/info/ and https://open.tiktokapis.com/v2/video/list/ &gt; Collected: 2026-12-06 &gt; Published: Unknown &gt; Platform: TikTok &gt; Content type: Other &gt; Note: authorized by the account owner (Login Kit). Counters are lifetime totals per &gt; video at collection time. Views are plays, not unique people. Field Value ------- ------- open\\ id -000NJC6H0t8R0dk5-uysu1VMTvpgRBlBkLw display\\ name Area Bitcoin username areabitcoin is\\ verified False follower\\ count 58773 following\\ count 87 likes\\ count 807259 video\\ count 1040 profile\\ deep\\ link https://vm.tiktok.com/ZSsvRaUUf/ Video ID Published (UTC) Views Likes Comments Shares Title --- ---------- ----------------- ------- ------- ---------- -------- ------- 1 6797073491062525189 2020-02-24 17:56 403 19 1 10 Satoshi Costume carnaval cryptocostumes carnival 2 6797893917384658182 2020-02-26 23:00 413 12 0 11 Run Canddle Run! runcanddlerun canddle trade greencanddle wait waitforit cryptocostumes 3 6830455412517539077 2020-05-24 16:55 533 18 1 8 Happy bitcoin halving! halving bitcoin bitcoinhalving 4 6831157835443784965 2020-05-26 14:21 443 17 0 7 diy crypto studio influencer 5 6831993600931351814 2020-05-28 20:24 509 22 0 8 bitcoinbrasil bitcoin usebitcoin bitcoinacceptedhere brasil travel florianopolis usecripto usecrypto 6 6833569339115900166 2020-06-02 02:19 495 17 0 8 bitcoinaccepted bitcoin bar beer ceva cerveja usecrypto usecripto bitcoinbrasil bitcoinacceptedhere 7 6835030371550252293 2020-06-06 00:48 840 16 0 7 byebank liveoncrypto usecripto bitcoin optout nofiat bitcoinlife nobank bank 8 6842022539401776389 2020-06-24 21:01 631 27 0 7 Burning our credit cards! No more banks! byebanks bitcoin liveoncrypto 9 6842832910781795589 2020-06-27 01:26 512 33 4 6 Sabe de nada inoceeente! 🤣 laugh laughter bitcoin joke risada piada 10 6843082624664194310 2020-06-27 17:35 547 32 3 7 Cabelos de pandemia hair cut cabelo haircut ramones titokemcasa 11 6843420482650393861 2020-06-28 15:26 633 28 0 7 Bitcoin happy hour! drink bitcoin moscowmule bar drinks drinksparafazeremcasa crypto emcasa DYOR 12 6849484330201271557 2020-07-14 23:37 596 16 1 7 Jogo da verdade cripto! jogo game verdade nao sim si nope truth not yesornochallenge yesorno 13 6854949591742188806 2020-07-29 17:05 704 22 3 8 User’s feelings... feelings mother friends friendship mobile exchange slowmotion mae como celular happy runn 14 6856094033614261510 2020-08-01 19:06 620 20 0 8 Prioridades... escolhas escolha dente banguela rico ricoepobre pobre feliz triste 15 6857611495736380677 2020-08-05 21:15 597 28 1 6 Vida de Bitcoin user have tenho tenhoounaotenho satoshi user username had naotenho bancos banco bank bankles 16 6859827271209962757 2020-08-11 20:33 2025 41 1 10 O novo valuation! mentes\\ billonarias2020 mentemilionária bitcoin investimentos investir acoes mercado nasdaq val 17 6860459984384265478 2020-08-13 13:28 716 26 0 7 Bitcoin bombando! mentemilionária mentesmillonarias new news bitcoin jornal investimentos financas liberdade l 18 6861993523567168773 2020-08-17 16:39 10557 153 7 9 bullrun bitcoin mentemilionaria mentes\\ billonarias2020 invest investimentos pump graphic ath finanças cripto 19 6863875206100897029 2020-08-22 18:21 1710 59 2 7 emoji emojichallenge emojis viral fyp fy picture challenge jogo emoji 20 6863978874867354886 2020-08-23 01:03 1128 40 3 9 SOBRE bitcoin et mentemilionaria investimentos finanças btc viral foryou fyp fy criarparaganhar disco extra 21 6866113343296392454 2020-08-28 19:06 1113 47 8 5 Como viver com cripto? crypto bitcoin mente mentemilionaria mentesmillonarias criarparaganhar investir finanças 22 6866434853907270918 2020-08-29 15:54 818 36 0 6 Comprar bitcoin todo mês ou esperar as quedas? trade mentesbrilhantes mentesmillonarias criarparaganhar investim 23 6866933029407935749 2020-08-31 00:07 757 24 2 6 check checkchallenge criarparaganhar mentesmillonarias investimentos bitcoin viral foryou fyp trade trabalho 24 6867929029828267265 2020-09-02 16:32 895 39 0 4 Quando não comprar bitcoin? buy compra mentemilionaria crypto investimentos investir btc fyp foryoupage foryo 25 6868615895900572930 2020-09-04 12:57 943 18 0 4 Como é viver só com cripto bitcoin btc mentemilionaria finanças trade cripto dinheiro naotenhodinheiro dinheir 26 6868795720107937026 2020-09-05 00:35 1094 21 1 4 Use Bitcoin nota 200 dog dublagem dinheiro propaganda parodia fun finanças btc cachorros viralatacaramelo 27 6869023935002840322 2020-09-05 15:21 981 30 1 5 Aula domingo! Se liga! edutok aprendecontiktok finanças aula dinheiro educaçaofinanceira 28 6869403681981304065 2020-09-06 15:54 2078 99 13 3 Satoshi me espera!! teletransporte viagemnotempo satoshi edutok fy foryou foryoupage devoltaparaofuturo edutok 29 6871365811316034818 2020-09-11 22:48 1171 41 0 6 Hong kong bitcoin finalsurpresa fy btc edutok news foryou finanças aprendecontiktok bus onibus 30 6873801764391423233 2020-09-18 12:21 2",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "O mundo nunca esteve tão endividado: dívida global bate recorde de US$ 372 trilhões",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSkY2ZUpDT3NKRnY5MFp4XzRHMm1Ib0hXSGNhQS1wRVhNelZISTVMUVJGNmo1Y3lQWHJUdTJGbWlMYWVBd2tvMVJYTUxzS253RGJ1eUVJX1B1TkFEOEIyWDZkcmNZTUk4c0o4OG9wNFJNSkR5VEtOcmFmNnUxUlk0WjIxOXBLc3BGc2J2TGRVYy1JazhZRHdXeTJHM3M2YVFtLVVYN2ZKSDlnR3FNdmh1UHNxbzdPZGpLQ3Z4cG9FeV9lUlhWX29aQnpoeWlzMnFWbmfSAeABQVVfeXFMTXAycExkR1FwUmNWdXl3NjFTZU1iZ0U5dXN2LTFYa01HbFRObHNQSUkxRFVkblFFZTZId29ESVB1Um5sT0lSN0U2bklrN0tzY1dQVlo1UHFoelItSk5BZUEyV2ZMSjdwWlEwc2N4N2RlSWZaMzlDQXVVcG9ocVU4Ym9KOGJCUjhkQ3BheEI0ZkZFTlo0WkYyR2xEMmU3MFkzMU5vYWlmT284VzFVMHNLWU5pb0F1VDhITHdtS0ppS3Q2STRMd1ZHclA3MTdtTHdmR1RGMDNfVHA2S3EydTFwVkQ?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-08",
+          "trecho": "O mundo nunca esteve tão endividado: dívida global bate recorde de US$ 372 trilhões",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Frank Miller, ícone das HQs autor de 'Sin City' e 'O Cavaleiro das Trevas', morre aos 69 anos",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa1l4Ml9HZGItMmFsVDlZRWZXYW1TZy1IVkRzbXJjamtIUUREV1VwOTYzWWJjVklrMjZlM3Q3VFc3a0ltSE44VHFVcGg4Tk5vSlh3VW5uOWc1OWpKRmpoSjI3RzR1RldISkoxVHhabGE5V1N4c29IanlySzZ5ajNBNzFLQ0VWRXZLQkxiOG1adm90aUdHRFdJVlhhRVFFX1d3U3lueExEQ0xsSmRVUUhpaE8tc1FZQ3o5QTZ1eEVPdS1FYXJqZnFmMVBJWnpQOEdPNkI1V1lnV1pILUxLV3VxVlNEWdIB8gFBVV95cUxQaUlKNlVUQVo0b21fUWQ0VjFzcmhfcG5mUnd6SDdiQjVuZ1hZckRmMnlXQy1hSE5nZzNLcU5QSldNdUx5aXFYOXFONTEybk14Q1lzWTVLMlhQR0tjN1Z4R3F5aXAwSWdvbnVqR2N1Mm4xbDhLTkdJSk8yaUtMQzNNRkVKMWxJVldIQmFnZ2sxZXlEVFd3VUVob2tsSnd6emdTMTdPNWFDcDVaYTRGazZESmZvSVpUMGtqSURXTUVoRGZiSHY3SWU3aDBjV3ZyOTNWYmt5VTJzLXVPY0pPNVBmV29PZ1ZvdnYwUER5RHdhSW1XQQ?oc=5",
+      "assunto": "Morre Frank Miller, criador de HQs icônicas, aos 69 anos",
+      "editoria": "cultura",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O quadrinista Frank Miller morreu aos 69 anos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Globo",
+              "Terra",
+              "sucodemanga.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A morte ocorreu em um hospital de Nova York.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Terra",
+              "sucodemanga.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A causa foi decorrente de complicações cardíacas ou problemas de saúde recentes.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Globo",
+              "Terra",
+              "sucodemanga.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O falecimento ocorreu no último domingo, 6 de dezembro de 2026.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "sucodemanga.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O quadrinista e roteirista Frank Miller morreu aos 69 anos em Nova York, em decorrência de complicações de saúde.",
+        "ressalvas": "A data exata varia entre o domingo (6 de dezembro) e o anúncio feito em 8 de dezembro, dependendo da fonte.",
+        "lados": "",
+        "data_do_fato": "06/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente, confirmado por multiplas matérias e os detalhes essenciais coincidem.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Frank Miller, autor de 'Cavaleiro das Trevas' e 'Sin City', morre ...",
+          "url": "https://gshow.globo.com/cultura-pop/noticia/frank-miller-lenda-dos-quadrinhos-morre-aos-69-anos.ghtml",
+          "dominio": "gshow.globo.com",
+          "data": "Tue, 08 Dec 2026 16:00:00 GMT",
+          "trecho": "Frank Miller, lenda dos quadrinhos e criador de obras como Batman: O Cavaleiro das Trevas, faleceu aos 69 anos após enfrentar problemas de saúde recentes.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Frank Miller, quadrinista das HQs de 'O Cavaleiro ...",
+          "url": "https://www.terra.com.br/diversao/frank-miller-quadrinista-das-hqs-de-o-cavaleiro-das-trevas-sin-city-e-demolidor-morre-aos-69-anos,72742a189b38a0b753d409f44b194631zez0fhtv.html",
+          "dominio": "terra.com.br",
+          "data": "Tue, 08 Dec 2026 16:00:00 GMT",
+          "trecho": "O lendário quadrinista Frank Miller morreu aos 69 anos, em Nova York, devido a complicações cardíacas. ... Ele anunciou o trabalho de sua vida aos cinco anos,",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Morre Frank Miller, quadrinista que revolucionou 'Batman' ...",
+          "url": "https://sucodemanga.com.br/morre-frank-miller-lenda-quadrinhos-batman-sin-city-69-anos",
+          "dominio": "sucodemanga.com.br",
+          "data": "Tue, 08 Dec 2026 17:00:00 GMT",
+          "trecho": "O roteirista, desenhista e cineasta Frank Miller morreu no último domingo, 6 de dezembro de 2026, aos 69 anos, em um hospital de Nova York, em decorrência de",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Microsoft pede ação urgente para frear inteligência artificial",
+      "veiculo": "CNN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNHQtZzU3SHhZdW5lOE8wdHJKWThKWi0yVkk4QmR2RnRiOWg5N1pkeEphc29Dc1dXVWNWMGIwT2VlYlZrY0JCYVZiQkZBZHYyR29NSFZpQW5RcVhCZlZsbU9RaldqVDZRa1QwMllNSGU1TFlfOXRVVnBQZ3BqOFdWM3RuQWdRWkE5Wm1zc056VVpkTW1DWGswLVlyU2o2SC1rY3ZfTE5RUGtIQkRyQzhmdGtjLXYycFNCb01DMjFGdnU5MnBpU3FtRkxRVXJ3MkhwZGc?oc=5",
+      "assunto": "Microsoft faz apelo por ação urgente para regulamentação de inteligência artificial",
+      "editoria": "tecnologia",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Microsoft pediu uma ação urgente para frear a inteligência artificial.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "jurua24horas.com",
+              "neofeed.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A big tech solicitou uma legislação bipartidária no primeiro semestre do ano que vem para impedir o lançamento de recursos de IA perigosos.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "jurua24horas.com"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A Microsoft pediu ação urgente e uma legislação bipartidária no primeiro semestre do próximo ano para impedir que empresas lancem recursos perigosos de inteligência artificial.",
+        "ressalvas": "A legislação ainda é um pedido da empresa e depende de tramitação e aprovação futura.",
+        "lados": "",
+        "data_do_fato": "08/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas matérias recentes e a data é atual.",
+        "ajustes": [
+          "rebaixei \"A big tech solicitou uma legislação bipartidária n…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Microsoft pede ação urgente para frear inteligência artificial",
+          "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/microsoft-pede-acao-urgente-para-restringir-inteligencia-artificial",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Tue, 08 Dec 2026 15:00:00 GMT",
+          "trecho": "A big tech pediu uma legislação bipartidária no primeiro semestre do ano que vem, que impeça as companhias de lançar recursos de IA que representem um perigo",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Microsoft pede ação urgente para frear inteligência artificial",
+          "url": "https://jurua24horas.com/noticia/microsoft-pede-acao-urgente-para-frear-inteligencia-artificial",
+          "dominio": "jurua24horas.com",
+          "data": "Tue, 08 Dec 2026 16:00:00 GMT",
+          "trecho": "A big tech pediu uma legislação bipartidária no primeiro semestre do ano que vem, que impeça as companhias de lançar recursos de IA que representem um perigo",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Presidente da Microsoft \"engrossa o coro\" de Bill Gates em pedido de regulação da inteligência artificial",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbU1RaXI4RC1QRHRieTZKZnhQazhaZDZKRkVaTlpTeE9TOHBtSGcyVDVGb3RMa3IwMzRJazR1WDdrNzZvbU11QjBzM3hTTDQ3U196ZzQ5cy1yTE5vekRuY0syWXBYQ3k2OHVBY21jQm9xb0piX0RyQ1plc1phNVhCVUlSU2RsYm1rLVZkSDI3bzJPdmlwZjYwTFFSNzNEWC11WnpnNS04ajQweWtGV3c0LW1RbGRNdnVPallFdXRyaGNzeTltM0NKa216bGxBRElZbGc?oc=5",
+          "dominio": "neofeed.com.br",
+          "data": "2026-12-08",
+          "trecho": "Presidente da Microsoft \"engrossa o coro\" de Bill Gates em pedido de regulação da inteligência artificial",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Ciclone extratropical e tempestades com ventos de noventa quilômetros por hora.",
+    "gancho_tela": "Ciclone e temporais no Sul",
+    "cenas": [
+      {
+        "noticia": 3,
+        "fala": "Uma nova sequência de tempestades e a possível formação de um ciclone extratropical atingem o Sul do Brasil com chuva intensa, granizo e ventos de até noventa quilômetros por hora. Em São Paulo, a Defesa Civil emitiu vinte e sete alertas devido aos fortes ventos.",
+        "tela": "Alerta de tempestade e ciclone",
+        "editoria": "Brasil",
+        "destaque": "90 km/h",
+        "imagens": [
+          "storm clouds over highway brazil",
+          "heavy rain on city street"
+        ],
+        "imagem_ia": "dark stormy clouds gathering over a highway in Brazil, dramatic lighting with heavy rain visible in the distance",
+        "contexto": "de vento em temporais no Sul",
+        "imagem_prompt": "storm clouds over highway brazil"
+      },
+      {
+        "noticia": 2,
+        "fala": "Segundo o Banco Central, seis bilhões e trezentos milhões de reais em dinheiro esquecido continuam nos bancos para resgate. Mais de vinte e três milhões de pessoas têm direito, mas a maioria vai receber valores de até dez reais.",
+        "tela": "Dinheiro esquecido nos bancos",
+        "editoria": "economia",
+        "destaque": "R$ 6,3 bi",
+        "imagens": [
+          "brazilian money banknotes background",
+          "online banking app smartphone screen"
+        ],
+        "imagem_ia": "a modern smartphone showing a digital banking app with a financial balance screen on a wooden table, soft indoor light",
+        "contexto": "em valores esquecidos para resgate",
+        "imagem_prompt": "brazilian money banknotes background"
+      },
+      {
+        "noticia": 1,
+        "fala": "No cenário internacional, a dívida global bateu recorde histórico e chegou a trezentos e setenta e dois trilhões de dólares, conforme levantamento do Instituto de Finanças Internacionais.",
+        "tela": "Dívida global bate recorde",
+        "editoria": "economia",
+        "destaque": "US$ 372 tri",
+        "imagens": [
+          "global economy financial chart graphs",
+          "stock market numbers screen"
+        ],
+        "imagem_ia": "a digital screen displaying global financial graphs and falling numbers in a dark trading room, minimalist style",
+        "contexto": "de dívida global em recorde",
+        "imagem_prompt": "global economy financial chart graphs"
+      },
+      {
+        "noticia": 4,
+        "fala": "Na cultura, o quadrinista e roteirista Frank Miller morreu aos sessenta e nove anos em um hospital de Nova York, em decorrência de complicações de saúde.",
+        "tela": "Morre o quadrinista Frank Miller",
+        "editoria": "cultura",
+        "destaque": "69 anos",
+        "imagens": [
+          "comic books graphic novels pile",
+          "new york city skyline silhouette"
+        ],
+        "imagem_ia": "a stack of vintage comic books on a dark studio table, dramatic side lighting casting long shadows",
+        "contexto": "",
+        "imagem_prompt": "comic books graphic novels pile"
+      }
+    ],
+    "titulo": "Ciclone e tempestades no Sul e São Paulo | Giro 60",
+    "descricao": "Confira o alerta de ciclone e tempestades no Sul e as principais notícias do dia no Giro 60.",
+    "pergunta": "Você está na região afetada pelo alerta de tempestade? 👇",
+    "hashtags": [
+      "ciclone",
+      "tempestade",
+      "noticias",
+      "giro60"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 67,
+  "alertas": [
+    "abertura longa (11 palavras; o ideal é até 9)"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-08T18:07:39.767Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-08T18:12:27.608Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-08T18:12:56.693Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-08T18:13:44.081Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-08T18:13:44.083Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-08T18:13:44.084Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: abertura: Abertura é uma lista de assuntos em vez de apresentar o fato mais forte do giro com uma frase completa."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): abertura longa (11 palavras; o ideal é até 9)",
+      "ficou assim (forma, não conteúdo): revisor: abertura: Abertura é uma lista de assuntos em vez de apresentar o fato mais forte do giro com uma frase completa."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (1 problema)",
+      "ajustar (2 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-08T18:13:44.081Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-08T18:13:44.083Z",
+  "producao_pedida": "2026-12-08T18:13:44.083Z"
+}
