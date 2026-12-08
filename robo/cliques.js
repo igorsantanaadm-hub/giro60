@@ -400,8 +400,8 @@ async function bufferAutomatico(pauta, quandoIso, auto) {
     }
     salvarPauta(pauta);
     const redes = feitos.map(r => r === 'tiktok' ? 'TikTok' : r === 'youtube' ? 'YouTube' : r).join(' e ');
-    await c.telegram('📲 ' + pauta.id + ': ' + redes + (quandoIso ? ' agendado pelo Buffer para ' + ag.diaHoraBR(quandoIso) : ' publicando agora pelo Buffer') +
-      ', com a marcação de conteúdo feito com IA.');
+    // 08/12/2026: deu certo → só log (o dono não quer aviso de post novo); falha continua avisando
+    c.log('📲 ' + pauta.id + ': ' + redes + (quandoIso ? ' agendado pelo Buffer para ' + ag.diaHoraBR(quandoIso) : ' publicando agora pelo Buffer'));
   } finally { fs.rmSync(pasta, { recursive: true, force: true }); }
 }
 
@@ -479,11 +479,11 @@ async function agendarPeloRevisor(cfg) {
         const res = agendar(p, plano.agendar, new Date().toISOString());
         salvarPauta(p);
         await avisarAgenda(p.id, p.agendado);
-        await c.telegram('🤖 ' + res.mensagem, PRONTA(p.id));
+        c.log('🤖 ' + res.mensagem);   // 08/12/2026: sem aviso de post novo (o /fila mostra a agenda)
         await pacoteBuffer(p, p.agendado);
       } else {
         salvarPauta(p);
-        await c.telegram('🤖 ' + p.id + ': o horário da edição já passou e o giro ainda vale até ' + ag.diaHoraBR(p.vence_em) + '. Publicando agora.');
+        c.log('🤖 ' + p.id + ': o horário da edição já passou e o giro ainda vale até ' + ag.diaHoraBR(p.vence_em) + '. Publicando agora.');
         await publicarPauta(p, false);
         await pacoteBuffer(p, null);
       }

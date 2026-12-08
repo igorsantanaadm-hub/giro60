@@ -381,8 +381,9 @@ async function principal() {
       pauta.producao_pedida = new Date().toISOString();
       (pauta.historico = pauta.historico || []).push({ ts: pauta.producao_pedida, acao: 'revisor: refazer vídeo (' + decisao.motivos.join(' · ').slice(0, 150) + ')' });
       c.salvarJson(path.join(c.ARQ.pautas, pauta.id + '.json'), pauta);
-      await c.telegram('🤖 Editor: o vídeo de ' + pauta.id + ' saiu com problema. Refazendo (' + pauta.revisor_video.refeitos + 'ª vez).\n' +
-        decisao.motivos.map(m => '• ' + m).join('\n') + (trocadas.length ? '\n🖼️ ' + trocadas.join(' ') : ''));
+      // 08/12/2026: refazer é rotina do editor → só log
+      c.log('🤖 Editor: o vídeo de ' + pauta.id + ' saiu com problema. Refazendo (' + pauta.revisor_video.refeitos + 'ª vez): ' +
+        decisao.motivos.join(' · ') + (trocadas.length ? ' · 🖼️ ' + trocadas.join(' ') : ''));
       await c.dispararWorkflow('producao.yml', {});
       return;
     }
@@ -392,7 +393,13 @@ async function principal() {
         ? '\nℹ️ ' + decisao.avisos.join(' · ').slice(0, 300) : '') : rv.textoDecisao(decisao, modoRev)) : '';
     const msg = await c.telegramArquivo('sendVideo', { caption: (notaRevisor.trim() + '\n' + legenda).trim().slice(0, 1000), supports_streaming: true,
       width: v.LARGURA, height: v.ALTURA, duration: Math.round(res.checagem.duracao),
-      reply_markup: aprovaSozinho ? undefined : BOTOES_VIDEO(pauta.id) }, { video: res.mp4 });
+      reply_markup: aprovaSozinho ? undefined : BOTOES_VIDEO(pauta.id), disable_notification: aprovaSozinho ? true : undefined }, { video: res.mp4 });
+    // aprovado pelo editor (08/12/2026): o dono não quer aviso de post novo. O envio continua só para o Telegram guardar
+    // a cópia do vídeo (plano B do guardado.js, pelo file_id); a mensagem é apagada em seguida, sem notificar.
+    if (aprovaSozinho && msg && msg.message_id) {
+      try { await c.chamarTelegram('deleteMessage', { chat_id: c.segredo('TELEGRAM_CHAT_ID'), message_id: msg.message_id }); }
+      catch (e) { c.log('não consegui apagar a mensagem do vídeo (' + e.message + ')'); }
+    }
 
     pauta.status = 'com_video';
     pauta.video = {

@@ -443,19 +443,23 @@ async function principal() {
       c.salvarJson(path.join(c.ARQ.pautas, id + '.json'), pauta);
       // origem "editor": a nova rodada é da MESMA edição (pela largada), nunca pula para a seguinte
       const buscou = await c.dispararWorkflow('pautas.yml', { origem: 'editor' });
-      await c.telegram('🗑 ' + id + ' — ' + rv.textoDecisao(decisao, modoRev) + '\n' +
-        (buscou ? '🔁 Buscando outro giro para a edição da ' + edicao.nome + ' agora.' : '🔁 O robô busca outro giro na próxima repescagem.'));
+      // 08/12/2026: sem mensagem (o dono não quer aviso de cada giro); fica no log
+      c.log('🗑 ' + id + ' — ' + rv.textoDecisao(decisao, modoRev) + ' · ' +
+        (buscou ? 'buscando outro giro para a edição da ' + edicao.nome + ' agora' : 'outro giro na próxima repescagem'));
       return;
     }
 
     // 7. Telegram
     passo = 'Telegram';
     const k = require('./cliques');
-    const ids = await c.telegram(formatarPauta(pauta) + (decisao ? '\n\n' + rv.textoDecisao(decisao, modoRev) : ''),
-      aprovaSozinho ? undefined : k.BOTOES(id));   // aprovada pelo revisor: sem botões (não há o que decidir)
-    pauta.telegram_msg = ids[ids.length - 1];
-    pauta.mensagens = ids;
-    c.salvarJson(path.join(c.ARQ.pautas, id + '.json'), pauta);
+    // aprovada pelo revisor (08/12/2026): o giro não vai ao Telegram — o dono não quer aviso de post novo.
+    // Nos modos sombra/desligado o giro vai com os botões, como antes.
+    if (!aprovaSozinho) {
+      const ids = await c.telegram(formatarPauta(pauta) + (decisao ? '\n\n' + rv.textoDecisao(decisao, modoRev) : ''), k.BOTOES(id));
+      pauta.telegram_msg = ids[ids.length - 1];
+      pauta.mensagens = ids;
+      c.salvarJson(path.join(c.ARQ.pautas, id + '.json'), pauta);
+    } else c.log('giro ' + id + ' aprovado pelo editor (sem mensagem no Telegram)');
 
     // 8. aprovada pelo revisor: o mesmo caminho do ✅ Aprovar, e já chama a produção do vídeo
     if (aprovaSozinho) {
@@ -469,8 +473,7 @@ async function principal() {
       if (!(await c.dispararWorkflow('producao.yml', {})))
         await c.avisarErro('revisor — chamar a produção', 'a pauta ' + id + ' foi aprovada, mas não consegui começar a produção. ' +
           'Abra a aba Actions, escolha "Produzir vídeo" e clique em "Run workflow".');
-      else await c.telegram('🎬 ' + id + ': produção do vídeo pedida pelo revisor. Ele mesmo confere o vídeo e agenda para ' +
-        ag.diaHoraBR(edicao.publicar_em) + '.');
+      else c.log('🎬 ' + id + ': produção do vídeo pedida pelo revisor; agenda para ' + ag.diaHoraBR(edicao.publicar_em));
     }
     // o uso da rodada fica só no log (07/12/2026: a mensagem "📊 Uso desta rodada" saiu do Telegram); feed com falha ainda avisa
     c.log('uso desta rodada: ' + s.USO.gemini + ' chamadas à IA' + (s.USO.reserva ? ' (' + s.USO.reserva + ' no modelo reserva)' : '') +
