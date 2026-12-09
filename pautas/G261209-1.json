@@ -1,0 +1,832 @@
+{
+  "id": "G261209-1",
+  "criada_em": "2026-12-09T08:37:14.115Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2026-12-09T10:30:00.000Z",
+    "largada": "2026-12-09T08:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-09T17:37:14.115Z",
+  "tema": "Pesquisa aponta que maioria das mulheres sofreu assédio no trabalho · Comissão da Câmara aprova proposta que reduz maioridade penal · INSS divulga calendário oficial de pagamentos de benefícios para 2027 · Presidente da Microsoft alerta que IA está saindo do controle",
+  "noticias": [
+    {
+      "manchete": "Maioria das mulheres já sofreu assédio ou violência no trabalho",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/maioria-das-mulheres-ja-sofreu-assedio-ou-violencia-no-trabalho",
+      "assunto": "Pesquisa aponta que maioria das mulheres sofreu assédio no trabalho",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": true,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Levantamento dos institutos Patrícia Galvão e GMR revela que 55% das brasileiras já sofreram assédio ou violência no trabalho.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "deubombrasilia.com.br",
+              "Agência Brasil",
+              "conexaoes.com.br",
+              "imirante.com",
+              "pagina1.com.br",
+              "araraquaranews.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Pesquisa aponta que 50% dos agressores saem impunes.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A pesquisa revelou também que 20% das mulheres sofreram abuso ou agressão sexual no emprego.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "conexaoes.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "As experiências mais relatadas pelas entrevistadas são sobrecarga e acúmulo de funções (57%) e desconsideração de opiniões no trabalho (51%).",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              5
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "opiniaoce.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Levantamento dos institutos Patrícia Galvão e GMR revela que 55% das brasileiras já sofreram assédio ou violência no trabalho, segundo as matérias.",
+        "ressalvas": "Detalhes específicos de porcentagem de impunidade, tipos de agressão ou sobrecarga aparecem apenas em fontes isoladas.",
+        "lados": "",
+        "data_do_fato": "08/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Pesquisa revela que 55% das mulheres sofreram assédio no trabalho",
+          "url": "https://www.deubombrasilia.com.br/post/pesquisa-revela-que-55-das-mulheres-sofreram-assedio-no-trabalho",
+          "dominio": "deubombrasilia.com.br",
+          "data": "Wed, 09 Dec 2026 00:00:00 GMT",
+          "trecho": "Mais da metade das mulheres brasileiras (55%) relatam ter enfrentado discriminação, constrangimento, violência ou assédio no ambiente de trabalho,",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Maioria das mulheres já sofreu assédio ou violência no trabalho - Agência Brasil - EBC",
+          "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/maioria-das-mulheres-ja-sofreu-assedio-ou-violencia-no-trabalho",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Tue, 08 Dec 2026 23:00:00 GMT",
+          "trecho": "Levantamento dos institutos Patrícia Galvão e GMR revela que 55% das brasileiras já sofreram assédio no trabalho e 50% dos agressores saem impunes.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Instituto Patrícia Galvão aponta que 55% das brasileiras sofrem assédio no trabalho - Revista Conexão",
+          "url": "https://www.conexaoes.com.br/noticia/instituto-patricia-galvao-aponta-que-55-das-brasileiras-sofrem-assedio-no-trabalho",
+          "dominio": "conexaoes.com.br",
+          "data": "Wed, 09 Dec 2026 00:00:00 GMT",
+          "trecho": "A pesquisa revelou também que 20% das mulheres sofreram abuso ou agressão sexual no emprego, enquanto 20% enfrentaram discriminação étnicoracial e 9% foram",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "55% das mulheres já sofreram assédio ou violência no trabalho",
+          "url": "https://imirante.com/noticias/brasil/2026/12/08/55-mulheres-sofreram-assedio-violencia-trabalho",
+          "dominio": "imirante.com",
+          "data": "Tue, 08 Dec 2026 23:00:00 GMT",
+          "trecho": "Mais da metade das mulheres brasileiras (55%) afirma já ter sofrido discriminação, constrangimento, violência ou assédio no ambiente de trabalho por ser mulher.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Mais da metade das mulheres já sofreu assédio ou violência no trabalho",
+          "url": "https://www.opiniaoce.com.br/brasil/2026/12/08/mais-da-metade-das-mulheres-ja-sofreu-assedio-ou-violencia-no-trabalho",
+          "dominio": "opiniaoce.com.br",
+          "data": "Wed, 09 Dec 2026 01:00:00 GMT",
+          "trecho": "As experiências mais relatadas pelas entrevistadas são sobrecarga e acúmulo de funções (57%), desconsideração de opiniões no trabalho (51%), insinuações,",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Instituto Patrícia Galvão revela que maioria das mulheres sofre assédio",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVV96UlVIRllVUXhyM254allHeWRVSEJfU01CNmlPZzBKRkJFakNqTFhIMnVQLTJ3SVdlWGVBd2ZDRDFwbzBwUnJXUzVZNE1qempuQ3d2Qjd0VUg2UFFjNmNvRkNUbG56SVZfaVNfWFBFczExRVk2NFViV2hrcS1Ja19za3d3WE9fQzlQQnc0Ylp6UFNDMWFhWVN5WE1waHBrdFpCTGlXYnVnZw?oc=5",
+          "dominio": "pagina1.com.br",
+          "data": "2026-12-09",
+          "trecho": "Instituto Patrícia Galvão revela que maioria das mulheres sofre assédio",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Instituto Patrícia Galvão revela que maioria das mulheres sofreu assédio",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaWQ0SWFwdGpXV3N1aGRvQUoyeWNwN09WTEE5OFZ5aDlDenBzZWRwNzBEcUxOdm9fZFBNb1d1UEpMS3A4c1ljb21XYU9FTlB0S3QwTVZnTzVXa2pNRmgyWWJXMExpMU1NeDlCTHNicWNYMkRCZ3hYdXUtOVZLZDQtWXViNjMyeWU1bXAyMUszRS1JZnRWV2JoWlBNdjNFdjJQaEJiT3FzSmRHb0F6ajVhbWFwaHg?oc=5",
+          "dominio": "araraquaranews.com.br",
+          "data": "2026-12-09",
+          "trecho": "Instituto Patrícia Galvão revela que maioria das mulheres sofreu assédio",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Comissão especial da Câmara aprova proposta para reduzir maioridade penal",
+      "veiculo": "g1 Política",
+      "link": "https://g1.globo.com/politica/ao-vivo/camara-votacao-reducao-maioridade-penal.ghtml",
+      "assunto": "Comissão da Câmara aprova proposta que reduz maioridade penal",
+      "editoria": "política",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A comissão especial da Câmara dos Deputados aprovou, nesta terça-feira (8), a Proposta de Emenda à Constituição (PEC) que reduz a maioridade penal de 18 para 16 anos em todos os tipos de crimes.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "CNN Brasil",
+              "BBC",
+              "O Globo",
+              "Agência Brasil",
+              "Câmara"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "A votação na comissão especial registrou 22 votos favoráveis e 7 contrários.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "CNN Brasil",
+              "BBC",
+              "O Globo",
+              "Câmara"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "A proposta segue para análise do plenário da Câmara, onde precisará de pelo menos 308 votos favoráveis em dois turnos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "CNN Brasil",
+              "BBC",
+              "O Globo",
+              "Câmara"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O relator da matéria na comissão é o deputado Mendonça Filho (PL-PE).",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "CNN Brasil",
+              "BBC",
+              "O Globo",
+              "Câmara"
+            ],
+            "reconhecidos": 3
+          }
+        ],
+        "fato_central": "A comissão especial da Câmara dos Deputados aprovou, nesta terça-feira (8), a PEC que reduz a maioridade penal de 18 para 16 anos para todos os crimes, com 22 votos a favor e 7 contrários, encaminhando o texto para o plenário.",
+        "ressalvas": "O texto ainda precisa passar por dois turnos de votação no plenário da Câmara e, posteriormente, pelo Senado Federal.",
+        "lados": "Parlamentares favoráveis argumentam que a medida aumenta a responsabilização proporcional de jovens infratores e melhora o sistema punitivo; parlamentares contrários sustentam que a proposta não resolve os problemas de segurança pública, desconsidera evidências científicas e pode favorecer o aliciamento de jovens pelo crime organizado.",
+        "data_do_fato": "08/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente, amplamente confirmado por múltiplas fontes confiáveis, incluindo o portal oficial da Câmara dos Deputados, sem extrapolações.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Comissão da Câmara aprova PEC que reduz maioridade; texto vai ao plenário | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/comissao-da-camara-aprova-pec-que-reduz-maioridade-penal",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Tue, 08 Dec 2026 20:48:57 GMT",
+          "trecho": "Comissão da Câmara aprova PEC que reduz maioridade; texto vai ao plenário A comissão especial da Câmara dos Deputados aprovou, nesta terça-feira (8), a PEC (proposta de emenda à Constituição) que reduz a maioridade penal de 18 para 16 anos em todos os tipos de crimes. Foram 22 votos favoráveis e 7 contrários. Agora, o texto segue para análise do plenário da Câmara. [...] O relator, deputado Mendonça Filho (PL-PE), defendeu a matéria e argumentou que ela permite que a \"reação estatal aos crimes praticados guarde proporção com a extensão do dano causado e com a culpabilidade do agente, e não apenas com sua idade\". Dos quatro destaques apresentados, um foi aprovado com o apoio do relator. Ele retirou o termo \"penais\", que caracterizava os estabelecimentos que os jovens de 16 e 17 anos cumpririam suas penas separados de adultos. [...] Sobre o texto A PEC prevê ainda que estados e Distrito Fe",
+          "completo": "Comissão da Câmara aprova PEC que reduz maioridade; texto vai ao plenário Aprovada na comissão, a matéria segue para a análise do plenário da Câmara, onde precisa de no mínimo 308 votos favoráveis em dois turnos Luíza Altoé, da CNN Brasil, Brasília A comissão especial da Câmara dos Deputados aprovou, nesta terça-feira (8), a PEC (proposta de emenda à Constituição) que reduz a maioridade penal de 18 para 16 anos em todos os tipos de crimes. Foram 22 votos favoráveis e 7 contrários. Agora, o texto segue para análise do plenário da Câmara. Parlamentares do PT, Psol, PCdoB e Rede criticaram a matéria e sua amplitude, tendo em vista que não será restrita a crimes hediondos. Eles avaliaram que a medida demanda mais discussão e que não resolve os atuais problemas de segurança do país, sendo necessário debater formas de prevenir o ingresso de jovens na criminalidade, assim como meios para fortalecer o sistema socioeducativo. Foram apresentados dois votos em separado contra a aprovação da PEC. Um assinado pela deputada Juliana Cardoso (PT-SP), outro pelos deputados Henrique Vieira (Psol-RJ), Orlando Silva (PCdoB-SP), Talíria Petrone (PSOL-RJ) e Tarcisio Motta (PSOL-RJ). Durante a discussão, o deputado Orlando Silva ainda apontou para uma inconstitucionalidade do texto e relembrou que direitos fundamentais previstos na Constituição não podem ser alterados. “Inevitavelmente, se for votada nos plenários, essa matéria será judicializada”, disse. Membros de partidos da oposição, como do PL, defenderam que a PEC é necessária para responsabilizar proporcionalmente os jovens infratores pelos crimes cometidos. Eles apontaram que a PEC melhora o sistema punitivo e é uma resposta a uma sociedade insatisfeita com a impunidade de criminosos. O relator, deputado Mendonça Filho (PL-PE), defendeu a matéria e argumentou que ela permite que a \"reação estatal aos crimes praticados guarde proporção com a extensão do dano causado e com a culpabilidade do agente, e não apenas com sua idade\". Dos quatro destaques apresentados, um foi aprovado com o apoio do relator. Ele retirou o termo \"penais\", que caracterizava os estabelecimentos que os jovens de 16 e 17 anos cumpririam suas penas separados de adultos. Sobre o texto O substitutivo apresentado por Mendonça Filho torna inimputáveis os menores de 16 anos. Para jovens de 16 e 17 anos, o parecer assegura duas garantias, na forma da lei: privação de liberdade em estabelecimentos separados dos destinados a adultos e tratamento menos gravoso na aplicação e na execução da pena. A regra só passa a valer com a lei regulamentadora, que o Congresso teria 180 dias para votar após a promulgação. Até lá, adolescentes de 16 e 17 anos seguem sob o ECA (Estatuto da Criança e do Adolescente). A PEC prevê ainda que estados e Distrito Federal promoverão as adaptações necessárias no sistema de justiça e de políticas penais para se adequar às novas medidas. A proposta possibilita que os entes federativos aproveitem a estrutura do sistema socioeducativo para o cumprimento das penas. Para custear as mudanças no sistema penitenciário, o texto destina 10% da arrecadação com loterias e apostas ilegais ao Fundo Nacional de Segurança Pública (FNSP) e ao Fundo Penitenciário Nacional (Funpen). O parecer também traz uma reesalva para que as destinações das loterias para o esporte fiquem mantidas. Tais recursos serão destinados progressivamente, um terço ao ano, a partir de 2027, atingindo o total em 2029. Além disso, anualmente, 15% do superávit financeiro do Fundo Social do Pré-Sal será destinado aos fundos, na modalidade não reembolsável. O texto veda a utilização desses novos recursos no FNSP e Funpen para despesas de pessoal, inclusive aquelas de caráter indenizatório. Tramitação Aprovada na comissão, a matéria segue para a análise do plenário da Câmara dos Deputados, onde precisa de no mínimo 308 votos favoráveis em dois turnos. O relator acredita na possibilidade de votação da matéria em Plenário nesta semana. Aprovada, a matéria segue para o plenário do Senado Federal. O presidente, senador Davi Alcolumbre (União-AP), já sinalizou que pretende dar celeridade à votação.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Comissão especial da Câmara aprova redução da maioridade penal para 16 anos; tema vai a Plenário - BBC News Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/c6lyem41m13mo",
+          "dominio": "bbc.com",
+          "data": "Tue, 08 Dec 2026 21:09:14 GMT",
+          "trecho": "Comissão especial da Câmara aprova redução da maioridade penal para 16 anos; tema vai a Plenário A comissão especial da Câmara dos Deputados aprovou, nesta terça-feira (8/12), o texto-base da proposta que reduz de 18 para 16 anos a maioridade penal para todos os crimes. O texto prevê regras diferenciadas para o cumprimento de pena por jovens dessa faixa etária. [...] O deputado federal Mendonça Filho (PL-PE), relator da proposta na comissão especial, juntou três propostas que tramitavam na Câmara e apresentou um único texto favorável à responsabilização criminal para adolescentes a partir dos 16 anos. A proposta teve 22 votos a favor e 7 contra na comissão. A medida precisará ser votada no Plenário, em data ainda a definir. A expectativa é que a proposta seja votada ainda em dezembro. [...] O que diz a proposta aprovada Na apresentação do parecer, Mendonça Filho estimou que as medidas po",
+          "completo": "Comissão especial da Câmara aprova redução da maioridade penal para 16 anos; tema vai a Plenário Jovem de costas, interno em instituição socioeducativa, desfocado em primeiro plano Crédito, Fabio Rodrigues-Pozzebom/ Agência Brasil Article Information - - Author, Rute Pina e Mariana Schreiber - Role, Da BBC News Brasil em São Paulo e Brasília - Published - Tempo de leitura: 7 min A comissão especial da Câmara dos Deputados aprovou, nesta terça-feira (8/12), o texto-base da proposta que reduz de 18 para 16 anos a maioridade penal para todos os crimes. O texto prevê regras diferenciadas para o cumprimento de pena por jovens dessa faixa etária. O deputado federal Mendonça Filho (PL-PE), relator da proposta na comissão especial, juntou três propostas que tramitavam na Câmara e apresentou um único texto favorável à responsabilização criminal para adolescentes a partir dos 16 anos. A proposta teve 22 votos a favor e 7 contra na comissão. A medida precisará ser votada no Plenário, em data ainda a definir. A expectativa é que a proposta seja votada ainda em dezembro. Como a mudança exige alteração da Constituição, ela precisa de apoio de ao menos 308 deputados em dois turnos de votação. No Senado, precisa ser aprovada por 49 dos 81 senadores em dois turnos. O PT e o presidente Luiz Inácio Lula da Silva (PT), historicamente contrários à redução da maioridade penal, passaram a defender durante a campanha eleitoral a responsabilização criminal a partir dos 16 anos apenas para crimes hediondos, como homicídio qualificado, latrocínio, estupro e extorsão mediante sequestro. A posição busca evitar uma mudança mais abrangente, defendida pelo campo bolsonarista. Aliados do senador Flávio Bolsonaro (PL) — que se mudou para os Estados Unidos após perder a eleição presidencial — defendem reduzir a maioridade penal para 16 anos em todos os crimes e permitir a responsabilização de adolescentes a partir dos 14 anos em casos graves e hediondos. Hoje, a Constituição determina que menores de 18 anos são penalmente inimputáveis e, quando cometem infrações, ficam sujeitos às medidas socioeducativas previstas pelo Estatuto da Criança e do Adolescente (ECA). Uma pesquisa Datafolha de junho de 2026 aponta que a redução da maioridade penal no Brasil tem apoio de 79% da população. Mas a aprovação à mudança tem caído. Em 2003, 84% dos brasileiros concordavam com a iniciativa. O maior índice se deu em 2015, com 87% de apoio. Lula Crédito, Reuters Pule Promoção app e continue lendo Fim da Promoção app O tema da segurança pública foi central nas eleições presidenciais. A violência foi citada como o principal problema do Brasil para 20% dos eleitores, em pesquisa Datafolha divulgada em 15 de outubro. Defensores da redução dizem que a medida ajudará a combater a criminalidade no país. Na comissão especial, o deputado federal Delegado Palumbo (Podemos-SP) defendeu que a redução da maioridade penal é necessária para aumentar a responsabilização de adolescentes que cometem crimes. Ele argumentou que as medidas atuais não são suficientes para impedir a reincidência e que a possibilidade de penas mais longas poderia desestimular a prática de infrações. \"Quando a gente solta um bandido como esse, eles sabem que não vai acontecer nada. Eles têm certeza que não vai acontecer nada\", afirmou. Já críticos dizem que a mudança só agrava o problema ao colocar jovens em contato com criminosos experientes nas prisões. O deputado federal Tarcísio Motta (PSOL-RJ), líder da bancada da Federação PSOL-Rede na Câmara, afirmou que a proposta não representa um avanço na política de segurança pública e pode enfraquecer garantias constitucionais. A federação chegou a pedir o adiamento da votação, mas o pedido foi rejeitado. \"A proposta de submeter adolescentes de 16 e 17 anos ao sistema penal adulto não representa um avanço na política de segurança pública, nem uma resposta necessariamente mais justa à violência. Ao contrário, desconsidera evidências científicas, enfraquece garantias constitucionais e pode agravar as condições que favorecem a reprodução da violência\", afirmou. \"Estamos, portanto, tomando uma atitude unica e exclusivamente porque ela trará dividendos eleitorais porque é uma solução simplificadora diante de um problema definitivamente complexo.\" Para o parlamentar, adolescentes devem ser responsabilizados por seus atos, mas o debate deve se concentrar no modelo de responsabilização. Ele defendeu o fortalecimento do sistema socioeducativo como alternativa à transferência desses jovens para o sistema prisional adulto. Levantamento do Fundo das Nações Unidas para a Infância (Unicef) mostra que a maioridade penal aos 18 anos prevalece em quase todos os países da América Latina e do G20, grupo das maiores economias do mundo. A agência é contra a redução. O que diz a proposta aprovada Desputados discutem e votação do parecer da PEC da maioridade penal Crédito, Bruno Spada/Câmara dos Deputados O relator, deputado Mendonça Filho (PL-PE), reuniu em um único parecer ",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Comissão da Câmara aprova PEC que reduz maioridade penal para 16 anos em todos os crimes",
+          "url": "https://oglobo.globo.com/politica/noticia/2026/12/08/comissao-da-camara-aprova-pec-que-reduz-maioridade-penal-para-16-anos-em-todos-os-crimes.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Tue, 08 Dec 2026 20:00:00 GMT",
+          "trecho": "Comissão da Câmara aprova PEC que reduz maioridade penal para 16 anos em todos os crimes A comissão especial da Câmara dos Deputados que analisa a proposta de emenda à Constituição (PEC) que reduz a maioridade penal aprovou, nesta terça-feira, o parecer do deputado Mendonça Filho (PL-PE). O texto prevê a redução de 18 para 16 anos da idade a partir da qual uma pessoa pode responder criminalmente por todos os tipos de crime. O placar foi de 22 votos a 7. Em seguida, todos os destaques foram rejeitados e o texto-base mantido. [...] A proposta ainda precisa passar por dois turnos de votação nos plenários da Câmara e do Senado, com o apoio de pelo menos três quintos dos parlamentares de cada Casa — 308 deputados e 49 senadores. Por se tratar de uma alteração constitucional, a medida não depende de sanção presidencial e poderá ser promulgada diretamente pelo Congresso. [...] O movimento foi u",
+          "completo": "Comissão da Câmara aprova PEC que reduz maioridade penal para 16 anos em todos os crimes Relator da proposta, Mendonça Filho (PL-PE) prevê que texto seja levado ao plenário nesta quarta-feira, apesar das negociações em torno do novo ajuste fiscal Comissão especial aprova maioridade penal A comissão especial da Câmara dos Deputados que analisa a proposta de emenda à Constituição (PEC) que reduz a maioridade penal aprovou, nesta terça-feira, o parecer do deputado Mendonça Filho (PL-PE). O texto prevê a redução de 18 para 16 anos da idade a partir da qual uma pessoa pode responder criminalmente por todos os tipos de crime. O placar foi de 22 votos a 7. Em seguida, todos os destaques foram rejeitados e o texto-base mantido. A votação foi marcada por momentos de tensão. Durante a sessão, estudantes que acompanhavam os trabalhos da comissão especial foram retirados do plenário pela Polícia Legislativa, a pedido do presidente Aluisio Mendes (Republicanos-MA). O relatório foi apresentado na semana passada, quando os integrantes do colegiado pediram mais tempo para analisar a proposta. Agora, os parlamentares devem bater o martelo sobre a votação em plenário na próxima semana, já que os próximos dias devem ser reservados à costura do ajuste fiscal. O parecer representa um meio-termo entre o que é defendido por parte dos aliados do governo, que advogam pela redução da maioridade penal para 16 anos apenas em casos de crimes hediondos, e a bancada bolsonarista, que pleiteia a diminuição para 14 anos em determinadas situações. A bancada do PT na Câmara tentou, sem sucesso, construir um acordo para restringir o alcance da PEC. Como alternativa, os petistas defenderam a ampliação do tempo de internação de adolescentes envolvidos em atos infracionais. Uma das possibilidades discutidas foi avançar com um projeto de autoria do senador Fabiano Contarato (PT-ES), já aprovado pelo Senado, que eleva de três para cinco anos o período máximo de internação, podendo chegar a dez anos nos casos de atos infracionais cometidos com violência ou grave ameaça ou análogos a crimes hediondos e equiparados. Diante da falta de acordo, o PT se posicionou contra a PEC. Durante a sessão, o deputado Alencar Santana (PT-SP) defendeu punições rigorosas para atos infracionais, mas argumentou que o encarceramento de adolescentes pode favorecer seu aliciamento pelo crime organizado. — Se a gente quer garantir a devida segurança no país, as pessoas precisam ser punidas (...) mas a culpa não é de crianças ou adolescentes. Nós vamos encarcerar um adolescente para ser alunos do crime organizado? Nós precisamos fazer o oposto: dar oportunidade. Entre os defensores da proposta, o deputado Benes Leocádio (União-RN) argumentou que adolescentes de 16 e 17 anos já têm responsabilidades em outras esferas da vida civil e, por isso, deveriam responder criminalmente por seus atos. — Essa mudança melhorará o sistema punitivo e a tipificação. Não podemos dar a desculpa de que eles não podem responder por crimes quando já respondem por tantos atos da sociedade civil. A proposta ainda precisa passar por dois turnos de votação nos plenários da Câmara e do Senado, com o apoio de pelo menos três quintos dos parlamentares de cada Casa — 308 deputados e 49 senadores. Por se tratar de uma alteração constitucional, a medida não depende de sanção presidencial e poderá ser promulgada diretamente pelo Congresso. A retomada da discussão sobre a maioridade penal ocorre em meio à disputa entre governo e oposição pelo protagonismo na agenda da segurança pública. Bandeira histórica da direita, a redução voltou ao centro do debate político na reta final da campanha presidencial deste ano, após um período de paralisação dos trabalhos da comissão especial em razão das eleições. Durante sabatina no Jornal Nacional, da TV Globo, em outubro, o presidente Luiz Inácio Lula da Silva (PT) reviu sua posição histórica sobre o tema e se declarou favorável à redução da maioridade penal para 16 anos em casos de crimes hediondos. A manifestação do petista, porém, não eliminou as divergências sobre o assunto em sua base. No Senado, o tema também foi objeto de disputa durante a tramitação da PEC da Segurança Pública, promulgada na semana passada pelo Congresso. Escolhido por Lula para comandar a Casa Civil, o senador Camilo Santana (PT-CE) apresentou, em outubro, uma emenda para reduzir a maioridade penal para 16 anos em casos de crimes hediondos. O movimento foi uma reação à articulação da campanha presidencial do senador Flávio Bolsonaro (PL-RJ), que, por meio de Rogério Marinho (PL-RN), apresentou uma emenda para reduzir a maioridade penal para 14 anos. Camilo afirmou, à época, ter comunicado Lula antes de apresentar a iniciativa, que dividiu a base governista. A redução da maioridade acabou excluída da PEC da Segurança após um entendimento entre os comandos da Câmara e do Senado para que o tema fosse discutido separadamente. Na cerimônia de promulgação da PEC da Segurança, o presidente da Câmara, ",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Comissão da Câmara aprova PEC que reduz maioridade penal para 16 anos | Radioagência Nacional",
+          "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/comissao-da-camara-aprova-pec-que-reduz-maioridade-penal-para-16-anos",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Tue, 08 Dec 2026 22:00:00 GMT",
+          "trecho": "Comissão da Câmara aprova PEC que reduz maioridade penal para 16 anos A comissão especial da Câmara dos Deputados aprovou, nesta terça-feira (8), o texto da proposta de emenda à Constituição (PEC) que reduz a maioridade penal. A PEC passa a responsabilizar jovens a partir dos 16 anos por todos os crimes, mas, até os 18 anos, esses adolescentes deverão ser detidos em unidades prisionais separadas das instalações destinadas aos adultos. [...] \"Deveríamos garantir uma operação inteligente das polícias para que nós pudéssemos efetivamente enfrentar o crime que aflige tantas famílias, e não deveríamos ceder ao discurso fácil, populista. Se houvesse redução da maioridade penal, o impacto para garantir a segurança pública no Brasil seria zero. O que haveria apenas é o fortalecimento do crime organizado e a violação de mais direitos da juventude.\" [...] A proposta dá ao Congresso prazo de 180 di",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Comissão especial aprova redução da maioridade penal para 16 anos para todos os crimes - Portal da Câmara dos Deputados",
+          "url": "https://www.camara.leg.br/noticias/1327405-comissao-especial-aprova-reducao-da-maioridade-penal-para-todos-os-crimes",
+          "dominio": "camara.leg.br",
+          "data": "Tue, 08 Dec 2026 21:00:00 GMT",
+          "trecho": "Comissão especial aprova redução da maioridade penal para 16 anos para todos os crimes deputados mendonça filho e aluisio mendes Com 22 votos favoráveis e 7 contrários, uma comissão especial da Câmara dos Deputados aprovou relatório do deputado Mendonça Filho (PL-PE) que reduz a maioridade penal de 18 para 16 anos para todos os crimes – não apenas os hediondos. A proposta foi encaminhada ao Plenário da Câmara, onde passará por dois turnos de votação. Se aprovada, seguirá para o Senado. [...] Após a aprovação Mendonça Filho afirmou: “O que estamos oferecendo ao Brasil é o que o mundo civilizado pratica”. Acrescentou que espera ver a proposta aprovada no Plenário da Câmara nesta quarta-feira. [...] Conforme a proposta, em caso de condenação à prisão, os jovens entre 16 anos e 18 anos incompletos deverão cumprir a pena em estabelecimentos separados daquelas destinadas aos adultos. O tamanho",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 5
+    },
+    {
+      "manchete": "INSS divulga calendário de pagamentos de benefícios de 2027; veja datas",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/08/inss-divulga-calendario-de-pagamentos-de-beneficios-de-2027-veja-datas.ghtml",
+      "assunto": "INSS divulga calendário oficial de pagamentos de benefícios para 2027",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O INSS divulgou o calendário oficial de pagamentos de benefícios para o ano de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "gov.br",
+              "Agência Brasil",
+              "Exame"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Para quem recebe até um salário mínimo, os depósitos referentes a janeiro de 2027 começam no dia 25 de janeiro e vão até 5 de fevereiro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": true,
+            "veiculos": [
+              "gov.br",
+              "g1",
+              "Agência Brasil",
+              "Veja",
+              "Exame"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "Para os segurados com renda mensal acima do piso nacional, os pagamentos de janeiro serão realizados entre os dias 1º e 5 de fevereiro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": true,
+            "veiculos": [
+              "gov.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O INSS divulgou o calendário oficial de pagamentos de benefícios para 2027, com início em 25 de janeiro para quem recebe até um salário mínimo.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "08/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato é recente, amplamente confirmado por fontes oficiais e jornalísticas confiáveis, sem divergências.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Calendário de pagamentos do INSS de 2027 está disponível — Instituto Nacional do Seguro Social - INSS",
+          "url": "https://www.gov.br/inss/pt-br/calendario-de-pagamentos-do-inss-de-2027-esta-disponivel",
+          "dominio": "gov.br",
+          "data": "Tue, 08 Dec 2026 19:01:00 GMT",
+          "trecho": "Notícias SERVIÇO Calendário de pagamentos do INSS de 2027 está disponível SITE - Calendário de Pagamentos INSS - 2027.png Aposentados, pensionistas e beneficiários de auxílios do Instituto Nacional do Seguro Social (INSS) devem ficar atentos ao calendário de pagamentos de 2027. A programação contempla os depósitos de janeiro a dezembro e estabelece datas diferentes para quem recebe até um salário mínimo e para quem tem renda mensal acima do piso nacional. ㅤ ㅤㅤ [...] Confira o calendário de pagamentos de 2027. Para os segurados que recebem até um salário mínimo, os pagamentos referentes a janeiro começarão no dia 25 de janeiro e seguirão até 5 de fevereiro. Já para os beneficiários com renda mensal acima do piso nacional, os pagamentos de janeiro serão realizados entre os dias 1º e 5 de fevereiro. Como identificar a data de pagamento [...] Para identificar a data correta do pagamento, o s",
+          "completo": "Notícias SERVIÇO Calendário de pagamentos do INSS de 2027 está disponível SITE - Calendário de Pagamentos INSS - 2027.png Aposentados, pensionistas e beneficiários de auxílios do Instituto Nacional do Seguro Social (INSS) devem ficar atentos ao calendário de pagamentos de 2027. A programação contempla os depósitos de janeiro a dezembro e estabelece datas diferentes para quem recebe até um salário mínimo e para quem tem renda mensal acima do piso nacional. ㅤ ㅤㅤ Confira o calendário de pagamentos de 2027. Para os segurados que recebem até um salário mínimo, os pagamentos referentes a janeiro começarão no dia 25 de janeiro e seguirão até 5 de fevereiro. Já para os beneficiários com renda mensal acima do piso nacional, os pagamentos de janeiro serão realizados entre os dias 1º e 5 de fevereiro. Como identificar a data de pagamento Para identificar a data correta do pagamento, o segurado deve observar o último número do cartão de benefício antes do traço, sem considerar o dígito verificador que aparece depois do hífen. Por exemplo, em um benefício com a numeração 010.123.456-8 , o número a ser considerado é o 6 . O número do benefício e as informações sobre os pagamentos podem ser consultados pelo site ou aplicativo Meu INSS, na opção “Extrato de Pagamento”. Outra possibilidade é entrar em contato com a Central de Atendimento 135, que funciona de segunda-feira a sábado, das 7h às 22h. ASCOM",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Calendário INSS 2027: Veja as datas de pagamento de benefícios | G1",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/08/inss-divulga-calendario-de-pagamentos-de-beneficios-de-2027-veja-datas.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Tue, 08 Dec 2026 18:00:00 GMT",
+          "trecho": "Para quem recebe o piso nacional (até um salário mínimo), os depósitos para o primeiro mês do ano vão do dia 25 de janeiro até 5 de fevereiro. Segurados com",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "INSS divulga calendário de pagamentos para 2027",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-divulga-calendario-de-pagamentos-para-2027",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Tue, 08 Dec 2026 22:00:00 GMT",
+          "trecho": "A aposentadoria, a pensão ou o auxílio de janeiro serão depositados de 25 de janeiro a 5 de fevereiro para quem ganha um salário mínimo. Segurados com renda",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Calendário do INSS em 2027: veja as datas de pagamento dos benefícios",
+          "url": "https://veja.abril.com.br/economia/calendario-inss-2027-instituto-divulga-datas-dos-pagamentos-do-ano-que-vem",
+          "dominio": "veja.abril.com.br",
+          "data": "Tue, 08 Dec 2026 14:00:00 GMT",
+          "trecho": "A primeira rodada de depósitos do próximo ano começa em 25 de janeiro para quem recebe até um salário mínimo. Já os segurados com pagamentos acima desse limite",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "INSS divulga calendário de 2027: veja cronograma",
+          "url": "https://exame.com/invest/minhas-financas/inss-divulga-calendario-de-2027-veja-cronograma",
+          "dominio": "exame.com",
+          "data": "Tue, 08 Dec 2026 18:00:00 GMT",
+          "trecho": "O calendário começa em 25 de janeiro para os segurados que recebem até um salário mínimo. Já quem tem direito a valores acima desse montante começará a receber",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Presidente da Microsoft alerta que IA está saindo do controle e cobra medidas urgentes",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdGhWcV9EcWJPZDJhSFJQNHlyM2IzR25PamFfMnNpTElrbWNudzh2Z0Z2UlViUmRmcWhiZ1FCT3hnMkxVdVJLS3RwZ240QzdUM0lYbFNBVDVQb1NNSkJpeWI2UkFVeFlIV1FjNUR0UnA3NVprLWVXLXRhay1zYXE4MnpLZmJ2T3ZnMTMtZ0R2NHdxLVZoeG1hNmEzd3d0cXJjeUdRRGQtaWl2Q2xsWkNLQmdmeTJkLS1LTjVTWFdJX3JhODZ6dm9Pb3dvQlB2cHNhQUJSZnZzTzktaGR5eGczNnBB0gHwAUFVX3lxTE1LcWlXQmJFRjFPczFPT1I1RE9qdkg5Sk1aWi1hRTR4R0VjV3dQNXFlRkZlRVFKTzdtdTFQa09xaXFXQ2JHbzNhTHQtUy1xX2k1LTZ2OExyLUNWSGx6Q0JwaVBiQXZtNUJ1OTVaR2VaUmtKX3J6QVRYSlFTZ3l1a2ZyZjBwUWZiMmlPOUxFaVJhS0pLLVFaN25iejBkWDR1bFJ2TWJwaU1uR3FzenJWWWQ2X0pXQ0JzNVhHSEVVdi1aczYycDNrOFdTeVN0Tld4Q1pwUDh1ejVLX3RxUFQyWUpJeTZkb2tidy1NYUNwYmY1OQ?oc=5",
+      "assunto": "Presidente da Microsoft alerta que IA está saindo do controle",
+      "editoria": "tecnologia",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O presidente da Microsoft, Brad Smith, alertou que a inteligência artificial está escapando do controle e pediu ao Congresso dos Estados Unidos a aprovação de uma lei de segurança para a tecnologia no primeiro semestre de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 6,
+            "oficial": false,
+            "veiculos": [
+              "timesbrasil.com.br",
+              "UOL",
+              "brasilparalelo.com.br",
+              "g1",
+              "correiodopovo-al.com.br",
+              "osul.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O executivo defendeu que os modelos mais avançados passem por avaliação do governo e controles internos antes do lançamento, incluindo autoridade legal explícita para interromper ou adiar liberações consideradas perigosas.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "timesbrasil.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "A proposta da Microsoft inclui cinco frentes, como limites legais para capacidades perigosas, regulação de modelos de ponta, maior controle de provedores de nuvem sobre clientes com grande capacidade de computação, notificação de incidentes e cooperação internacional.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "timesbrasil.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O presidente da Microsoft, Brad Smith, afirmou que a inteligência artificial está saindo do controle e cobrou medidas e regulação urgente dos governos, pedindo uma lei de segurança nos Estados Unidos.",
+        "ressalvas": "Trata-se de uma proposta e de um apelo feito por um executivo do setor privado, ainda dependendo de debate e aprovação legislativa.",
+        "lados": "",
+        "data_do_fato": "08/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, o fato central está plenamente confirmado pelas múltiplas fontes e matérias apresentadas sem distorções.",
+        "ajustes": [
+          "rebaixei \"O executivo defendeu que os modelos mais avançados…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"A proposta da Microsoft inclui cinco frentes, como…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Presidente da Microsoft diz que inteligência artificial está fugindo do controle e pede lei nos Estados Unidos - Times Brasil | CNBC",
+          "url": "https://timesbrasil.com.br/empresas-e-negocios/inteligencia-artificial/presidente-microsoft-inteligencia-artificial-fora-controle-lei",
+          "dominio": "timesbrasil.com.br",
+          "data": "Tue, 08 Dec 2026 13:32:15 GMT",
+          "trecho": "Presidente da Microsoft diz que inteligência artificial está fugindo do controle e pede lei nos Estados Unidos Para o executivo, os modelos mais avançados devem passar por avaliação do governo e por controles das próprias empresas antes do lançamento. “Isso deve incluir autoridade legal explícita para o governo interromper e adiar a liberação de um modelo considerado perigoso demais e exigir melhorias adicionais de segurança antes de sua disponibilização ao público”, afirmou. [...] Ao todo, a Microsoft propõe cinco frentes. A primeira cria limites legais para capacidades perigosas, caso de sistemas feitos para quebrar criptografia ou de modelos que se aperfeiçoam sozinhos. Já a segunda é a regulação dos modelos de ponta, com testes oficiais que complementem avaliações independentes e a supervisão dos conselhos das empresas. Modelos de pesos abertos ficariam fora dessa exigência, para não",
+          "completo": "Siga o Times Brasil - Licenciado Exclusivo CNBC no Inteligência Artificial Presidente da Microsoft diz que inteligência artificial está fugindo do controle e pede lei nos Estados Unidos Publicado 08/12/2026 • 10:32 Atualizado há 11 horas KEY POINTS O presidente da Microsoft, Brad Smith, discursa durante a cerimônia de assinatura do acordo de cooperação entre o Ministério da Defesa polonês e a Microsoft, em Varsóvia, Polônia, em 17 de fevereiro de 2025. Kacper Pempel Reuters (Reprodução CNBC Internacional) Um alerta do presidente da Microsoft, Brad Smith, sobre a inteligência artificial veio acompanhado de um pedido ao Congresso dos Estados Unidos. O executivo, que também é vice-presidente do conselho da companhia, quer uma lei de segurança para a tecnologia aprovada no primeiro semestre de 2027. “A inteligência artificial está escapando do nosso controle”, escreveu Smith em texto publicado nesta terça-feira (8) no blog da empresa, ao citar agentes que agem fora do previsto e o aumento de vazamentos de dados e interrupções de sistemas, informou a CNBC em reportagem de Jordan Novet. Leia também: Setor de supermercados sustentou comércio varejista em outubro, diz IBGE Para o executivo, os modelos mais avançados devem passar por avaliação do governo e por controles das próprias empresas antes do lançamento. “Isso deve incluir autoridade legal explícita para o governo interromper e adiar a liberação de um modelo considerado perigoso demais e exigir melhorias adicionais de segurança antes de sua disponibilização ao público”, afirmou. Ao todo, a Microsoft propõe cinco frentes. A primeira cria limites legais para capacidades perigosas, caso de sistemas feitos para quebrar criptografia ou de modelos que se aperfeiçoam sozinhos. Já a segunda é a regulação dos modelos de ponta, com testes oficiais que complementem avaliações independentes e a supervisão dos conselhos das empresas. Modelos de pesos abertos ficariam fora dessa exigência, para não sobrecarregar desenvolvedores menores. 🔍 Modelos de pesos abertos são aqueles cujos parâmetros ficam disponíveis para que terceiros baixem, usem e modifiquem o sistema. Siga o Times CNBC no Google e receba as principais notícias do Brasil e do Mundo. Em terceiro lugar, os provedores de nuvem teriam de conhecer os clientes que contratam grande capacidade de computação ou acessam modelos de alto risco, a exemplo do que os bancos fazem. “O maior risco vem de agentes mal-intencionados que obtêm capacidade computacional em centros de dados”, escreveu Smith. Segundo ele, o acesso pode ocorrer por compra do serviço ou por invasão de contas de terceiros. As outras duas medidas tratam da capacidade de resposta a incidentes, com notificação obrigatória de casos críticos, e da cooperação entre países. Para esta última, a Microsoft sugere um acordo inspirado nas regras internacionais da aviação civil. O pedido vem em um momento de alerta no setor. Na semana passada, a Agência de Segurança Nacional dos Estados Unidos (NSA) recomendou a atualização imediata de sistemas digitais após um avanço em criptografia ligado à inteligência artificial. Em novembro, o Google também relatou aumento na exploração de falhas de segurança, com invasores recorrendo a modelos capazes de aproveitar rapidamente vulnerabilidades recém-descobertas. Desde setembro, o debate ganhou força no Vale do Silício e em Washington, quando o presidente da Anthropic, Dario Amodei, defendeu um ritmo mais controlado no desenvolvimento dos modelos avançados. Do outro lado, o governo de Donald Trump, com apoio de executivos como Jensen Huang, da Nvidia, resiste a regras mais rígidas. O argumento é que uma desaceleração favoreceria a China. 🔷 Canal 562 ClaroTV+ Canal 562 Sky Canal 592 Vivo Canal 187 Oi Operadoras regionais 🔷 TV SINAL ABERTO: parabólicas canal 562 🔷 ONLINE: www.timesbrasil.com.br YouTube 🔷 FAST Channels: Samsung TV Plus, LG Channels, TCL Channels, Pluto TV, Roku, Zapping Novos Streamings Este conteúdo foi fornecido pela CNBC Internacional e a responsabilidade exclusiva pela tradução para o português é do Times Brasil . Maiores Audiências Após queda no lucro, Banco do Brasil deve ser presidido por ex-executivo do Safra Hackers exigem US$ 12 milhões do Einstein Hospital Israelita para não vazar dados de pacientes Pacote de R$ 100 bilhões deixa salário mínimo, aposentadorias e gastos militares fora do ajuste fiscal Accenture demite CEO das Américas por relacionamento com funcionário EXCLUSIVO: IBM defende ação imediata para proteger sistemas de criptografia diante do avanço da IA",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Microsoft alerta sobre riscos da IA e pede definição de limites",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/08/microsoft-alerta-sobre-riscos-da-ia-e-pede-definicao-de-limites.htm",
+          "dominio": "noticias.uol.com.br",
+          "data": "Tue, 08 Dec 2026 18:00:00 GMT",
+          "trecho": "O presidente da Microsoft, Brad Smith, fez nesta terça-feira (8) um apelo urgente pela imposição de restrições à inteligência artificial (IA),",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Microsoft diz que IA está “saindo do controle” e pede ação do governo",
+          "url": "https://www.brasilparalelo.com.br/noticias/microsoft-diz-que-ia-esta-saindo-do-controle-e-pede-acao-do-governo",
+          "dominio": "brasilparalelo.com.br",
+          "data": "Tue, 08 Dec 2026 19:00:00 GMT",
+          "trecho": "Microsoft afirma que a IA está “saindo do controle” e pede ação do governo para controlar avanço CEO de uma das maiores empresas de tecnologia no mundo faz",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Presidente da Microsoft alerta que IA está saindo do controle e cobra medidas urgentes",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdGhWcV9EcWJPZDJhSFJQNHlyM2IzR25PamFfMnNpTElrbWNudzh2Z0Z2UlViUmRmcWhiZ1FCT3hnMkxVdVJLS3RwZ240QzdUM0lYbFNBVDVQb1NNSkJpeWI2UkFVeFlIV1FjNUR0UnA3NVprLWVXLXRhay1zYXE4MnpLZmJ2T3ZnMTMtZ0R2NHdxLVZoeG1hNmEzd3d0cXJjeUdRRGQtaWl2Q2xsWkNLQmdmeTJkLS1LTjVTWFdJX3JhODZ6dm9Pb3dvQlB2cHNhQUJSZnZzTzktaGR5eGczNnBB0gHwAUFVX3lxTE1LcWlXQmJFRjFPczFPT1I1RE9qdkg5Sk1aWi1hRTR4R0VjV3dQNXFlRkZlRVFKTzdtdTFQa09xaXFXQ2JHbzNhTHQtUy1xX2k1LTZ2OExyLUNWSGx6Q0JwaVBiQXZtNUJ1OTVaR2VaUmtKX3J6QVRYSlFTZ3l1a2ZyZjBwUWZiMmlPOUxFaVJhS0pLLVFaN25iejBkWDR1bFJ2TWJwaU1uR3FzenJWWWQ2X0pXQ0JzNVhHSEVVdi1aczYycDNrOFdTeVN0Tld4Q1pwUDh1ejVLX3RxUFQyWUpJeTZkb2tidy1NYUNwYmY1OQ?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-09",
+          "trecho": "Presidente da Microsoft alerta que IA está saindo do controle e cobra medidas urgentes",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Microsoft alerta para riscos da IA e pede regulação urgente",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeDNveXlzVFNza255dEtHNHlsbVV1bWNqTU1KSk4xSy1GVXRucjZ6SDRkRjh6ck1vX1VBZnJuQXcyRVFaa2FVNlBjM2IyR2JPa3NveGZCa0dOekFRWWp3bUgzUWc3c1o0VWhTV0lBd2VYeWVmcExiY1FvbU1HZU05RzlkOTJWUDZoYW1UZmhRZklic3NrVjQtaEhfcXd6a3RiX3JfQ1Fpd0t5ZDMxZ1Zv?oc=5",
+          "dominio": "correiodopovo-al.com.br",
+          "data": "2026-12-09",
+          "trecho": "Microsoft alerta para riscos da IA e pede regulação urgente",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Presidente da Microsoft alerta que a Inteligência Artificial está saindo do controle e cobra medidas urgentes",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPa2tpdnZBSzhkMmlzSGIzcHpYdWFWOHNJQ1h2b2ppaDlyTTRGM0lGNmZTejdhZ19OY2VsSnlta25kU3pydzIwTlA4Q1Z6SDhiU2ZSNXI5TFdzTDV1WXQ5N05YSmhWU0RfR1RaaV9FUkRkWGt0WmU2REpXNmpMRVdFVTVqSTI3QUp3TEtxOURPQzJUZDlsWmRjX0w1Y1k2MUlqY2ZOekRpZVdWYUNHTzIzdDAyV0x3OG14c1pldU9ZMC1MZzZuaGFvU08tc3h3X1nSAdQBQVVfeXFMT2NwUlF4MGpPQzE1SUFEV01RcWxjaVBvV1lTYVhwVkhkRWVNSEVDM1JOZkxzd18wMkJZR3NKWGJDUl81N3JDNEszeTYtOXRlZWRUZmU2QzZjVWE0ZFBrNnMtS09UMkxBbE5FQWFBQ3ZySngtWExrZTkwWFlZb0xyU3k0UHJTemZoRFF1UTFKZjM3VEJTQTRwV053NzFTVUFtM3cycm1qU20tZ29ncHgtTGpoeDRIVWNmVGFoMnZuZ3VSaGh6NHlxQ0VWSDlwRjAtTHQ3OWw?oc=5",
+          "dominio": "osul.com.br",
+          "data": "2026-12-09",
+          "trecho": "Presidente da Microsoft alerta que a Inteligência Artificial está saindo do controle e cobra medidas urgentes",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Câmara e Senado devem votar pacote de ajuste fiscal nesta quarta",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZHVzWWw3RmhjLUhoRG1YZGwtMXhKWW5wREtIcE9aaVowQkNiMzl6VjdUUHdEZzZfOUNOdGN0cHhyUkp3NVVTY1laNXFZV1BQRVdUbFhHOEhKZFZybTFRUmRUYWhxR1BtMDI1OVNxY3l6M3hzUERvSE94OVVKQzJpb21LRHdZWjQxUXY0WTZuSVFTdEFzUndLb1dmcjVVSEw1RjhDaHdqSFE4aHROUUwtZ21HUElNUnhSczlZ0gHKAUFVX3lxTE5GVkFzU01pOTNfZGZaTkdFV1VURENKWDNFRFFZVVVscnhVYjRRdzg5OElZd2toNG1IT2RXYVdfMlZQRkJSRTRUTnFKU1BPVTcwdXpyY1c5NTZYdWNNYmF0dUp5dWZZY1VBYV9QbGZROC01SEJSNlI0aklGZU14dUlOc19yT0dKX2VGX3VFZl9KUFNyQ3NVci14VzFJNFBTUExKdXBoUHAyNzVXd2ZhLU02c2lZZDFnNk1KVzM3QVk5QUotTlZVRnE0WlE?oc=5",
+      "assunto": "Câmara e Senado votam pacote de ajuste fiscal nesta quarta-feira",
+      "editoria": "política",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Câmara e Senado devem votar o pacote de ajuste fiscal nesta quarta-feira, segundo articulações e notícias recentes do Congresso.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3,
+              5,
+              6
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "reporterdiario.com.br",
+              "CNN Brasil",
+              "Estadão",
+              "clicrbs.com.br"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O líder do governo na Câmara dos Deputados, Paulo Pimenta (PT-RS), afirmou nesta terça-feira (8) que atua pela conclusão da votação do pacote fiscal na semana.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "reporterdiario.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Câmara e Senado devem avançar e votar propostas do pacote de ajuste fiscal do governo nesta quarta-feira.",
+        "ressalvas": "A tramitação envolve diferentes etapas entre projeto de lei e PEC.",
+        "lados": "",
+        "data_do_fato": "09/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia principal sobre a votação do pacote fiscal nesta quarta-feira está confirmada por múltiplas fontes e matérias recentes.",
+        "ajustes": [
+          "rebaixei \"O líder do governo na Câmara dos Deputados, Paulo …\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Dólar abre em leve alta, de olho em dados de emprego nos EUA e pacote fiscal no Brasil | G1",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/04/dolar-ibovespa.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Fri, 04 Dec 2026 12:00:20 GMT",
+          "trecho": "Pacote fiscal segue no radar O governo do presidente Luiz Inácio Lula da Silva (PT) prepara uma segunda etapa do pacote de ajuste fiscal, com medidas para conter o crescimento das despesas públicas e aumentar a arrecadação. A expectativa é que as propostas tenham potencial para gerar entre R$ 70 bilhões e R$ 80 bilhões anuais. [...] Como mostrou o blog do Valdo Cruz, o governo acertou com os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União Brasil-AP), que as medidas serão apresentadas ao Congresso nesta sexta-feira (4). A nova etapa deve incluir uma proposta de emenda à Constituição (PEC) e um projeto de lei. A intenção é iniciar a análise das propostas pelos parlamentares já na próxima semana. [...] Entre os pontos em discussão estão mudanças nas despesas com Previdência e Benefício de Prestação Continuada (BPC), revisão das emendas parlamentares ",
+          "completo": "Entenda o que faz o preço do dólar subir ou cair Entenda o que faz o preço do dólar subir ou cair Adicione o g1 como Fonte Preferida no Google Adicionar O dólar abriu a sessão desta sexta-feira (4) em leve alta, com avanço de 0,09% perto das 9h, cotado a R$ 5,6907 . Já as negociações do Ibovespa, principal índice da bolsa brasileira, começam às 10h. A segunda etapa do pacote de ajuste fiscal do governo, com medidas para conter o crescimento das despesas públicas e aumentar a arrecadação, continua no foco. A expectativa é que as propostas possam gerar um impacto positivo nas contas públicas de entre R$ 70 bilhões e R$ 80 bilhões por ano. Novos dados de emprego nos Estados Unidos também ficam no radar. ▶️ O quadro fiscal do país segue no centro das atenções. A expectativa é que o governo envie um novo pacote de medidas ao Congresso por meio de uma Proposta de Emenda à Constituição (PEC). Do impacto estimado, cerca de R$ 20 bilhões seriam de receitas adicionais e R$ 50 bilhões em despesas. ▶️ Nesta semana, Lula (PT) fez uma série de reuniões para debater as novas medidas fiscais . Além de ministros e líderes do governo, o presidente da República também se encontrou com os chefes do Senado, Davi Alcolumbre (União-AP), e da Câmara, Hugo Motta (Republicanos-PB). - 🔎 A participação de líderes do governo teve o intuito de encontrar um discurso que una a base governista em prol das medidas, uma vez que deputados da própria base se manifestaram publicamente contra o ajuste e contra o anúncio de Luiz Carlos Trabuco para o Ministério da Fazenda. ▶️ Na agenda econômica desta sexta, o destaque fica com o novo relatório de emprego payroll, uma das medidas preferidas do Federal Reserve (Fed, o banco central americano) para avaliar a economia dos Estados Unidos e decidir o rumo dos juros no país. ▶️ Ainda no exterior, o presidente do banco central da China (PBoC), Pan Gongsheng, afirmou que os juros devem continuar baixos no país. A instituição também deve avaliar os impactos da inteligência artificial sobre a economia e a estabilidade financeira. - 🔎 Na véspera, investidores reagiram ao alerta de gigantes da tecnologia sobre os riscos dos avanços da inteligência artificial para a segurança digital. O comunicado ampliou as preocupações com a segurança das transações com criptomoedas. Veja mais. Veja abaixo mais detalhes sobre o dia nos mercados. 💲Dólar - Acumulado da semana: +3,10%; - Acumulado do mês: +2,11%; - Acumulado do ano: +3,59%. 📈Ibovespa - Acumulado da semana: -3,32% - Acumulado do mês: -4,29%; - Acumulado do ano: +5,94%. Pacote fiscal segue no radar O governo do presidente Luiz Inácio Lula da Silva (PT) prepara uma segunda etapa do pacote de ajuste fiscal, com medidas para conter o crescimento das despesas públicas e aumentar a arrecadação. A expectativa é que as propostas tenham potencial para gerar entre R$ 70 bilhões e R$ 80 bilhões anuais. Como mostrou o blog do Valdo Cruz , o governo acertou com os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União Brasil-AP), que as medidas serão apresentadas ao Congresso nesta sexta-feira (4). A nova etapa deve incluir uma proposta de emenda à Constituição (PEC) e um projeto de lei. A intenção é iniciar a análise das propostas pelos parlamentares já na próxima semana. Entre os pontos em discussão estão mudanças nas despesas com Previdência e Benefício de Prestação Continuada (BPC), revisão das emendas parlamentares e redução de gastos da máquina pública. Além disso, investidores também seguem atentos à transição de comando no Ministério da Fazenda, em meio às expectativas de que a chegada de Luiz Carlos Trabuco à pasta resulte em medidas de ajuste fiscal e abra espaço para uma redução dos juros. Em sua primeira manifestação pública, o banqueiro defendeu o cumprimento das metas fiscais, a contenção do crescimento das despesas e a estabilização da dívida pública. ( veja mais aqui ) Gigantes da tecnologia alertam para riscos da IA à segurança digital Gigantes da tecnologia dos Estados Unidos, entre elas OpenAI, Anthropic, Google, Microsoft, Oracle e Apple, divulgaram um comunicado conjunto recomendando que organizações de todo o mundo acelerem a adoção de sistemas mais avançados de proteção de dados, diante dos avanços da IA. - 🔍 As empresas defendem a adoção da chamada criptografia pós-quântica , tecnologia desenvolvida para proteger informações confidenciais contra ataques de computadores mais potentes que os atuais. A preocupação é que a IA acelere a descoberta de falhas nos mecanismos de segurança, antecipando riscos que antes eram considerados mais distantes. O comunicado foi divulgado após a Agência de Segurança Nacional dos Estados Unidos (NSA) afirmar que descobertas feitas por empresas de inteligência artificial representam uma ameaça significativa aos sistemas criptográficos, sem detalhar os resultados dessas pesquisas. O alerta também repercutiu no mercado financeiro, especialmente entre as criptomoedas, que dependem da cr",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Líder do governo quer votar todo o pacote fiscal nesta semana",
+          "url": "https://www.reporterdiario.com.br/noticia/3941543/lider-do-governo-quer-votar-todo-o-pacote-fiscal-nesta-semana",
+          "dominio": "reporterdiario.com.br",
+          "data": "Wed, 09 Dec 2026 00:00:00 GMT",
+          "trecho": "O líder do governo na Câmara dos Deputados, Paulo Pimenta (PT-RS), afirmou nesta terça-feira, 8, que atua pela conclusão da votação do pacote fiscal no",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Congresso deve avançar hoje com novo pacote de ajuste fiscal do governo",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa0ZCMGFCNXVHQjVHM0NYX2Z1REYwUjN5SVU5SDl2ODBaaWd4Y29ET19ZLUNkcnhmamVPdE1nelRPTnNjbHFUamRuTjNOaUhNazQ1dFMtMnBtS1VFaGppUzdCZi1fM2xKMjM2dlJITWc2a24tNDhkeWg1STg3cmprc1JHX3B1SXFQVzQxNW5tZF9VQkU4emRGam5GeU5wUWlUZTNPZm84Q1ZPWUNscDhZ?oc=5",
+          "dominio": "cnnbrasil.com.br",
+          "data": "2026-12-09",
+          "trecho": "Congresso deve avançar hoje com novo pacote de ajuste fiscal do governo",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Câmara aprova votação acelerada de medidas de aumento de arrecadação em pacote do governo Lula",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSlJNMDBVbGpRVHoycnFUd0ZGVDhoTjZObk9GSzJrd3dFdzRuTWxHSGhNOHJpVHVkbU1CVW80dXdaQlI5bmpRQWptQXdSMzJ5aHZEdUhhRVF1aU1RVnVCWjhGY1l0ZVZXTE1velhkUlE0Yk5Pcno5REdMbDIwLWlEUmhkaXFCWTNxdlNNWEhUcG0wT0JzVzJERWx3cU55OTNWM2toY3p1b1ZYdzRwamlURnpDaDF4eGY4LWJOSTNReTc5ZHNMQUY0WTFXTHY0Rm5mVDhuSU5UeFg5dTNkanZpcDhnRQ?oc=5",
+          "dominio": "folha.uol.com.br",
+          "data": "2026-12-08",
+          "trecho": "Câmara aprova votação acelerada de medidas de aumento de arrecadação em pacote do governo Lula",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Câmara deve votar projeto de ajuste fiscal nesta quarta-feira e depois PEC, dizem Motta e relator",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSWpaZmMxc1pkR1I1UFNvRktFMmkwZU9fWV85UUZCMVJ6bi1TR29qTml1YkdfaUpjNi1Lbld5TjZib1JKY0dOdWlURFRjYzNhd2ZydERsRXVBOWNqWm54TnpNWWxDdWNON1BUWHFiWWw4QXZadldlNjlDbUpMbi1UN3dHRUdhUTBZdE9TU1N2YXdLbjVVM2w2RE1peGtoYlZKV2RFb0NnNnNRWHJCU0pXaHhoZUlGZ1ZSdWZRcnZXTzZ0a2FUSlBqdHBnRk1sZ9IB0wFBVV95cUxOUGg3Q09MbGc2N2dIRDZtNkZITXJDUzJmNEtibGcwSnoxNTlFMnZRakdjRE1wS0FMTEY0T0h5UVZzT1BMd0hoVDNBZlpIRXJpXzhrTlNMc1RNTzk4aHp1a3JsX2NtYTNKMmk3czh4SXRVanBKZFM4Qk5EYzFubXg5NjNWRmRlSmx5YUhtQm9pa2tFSldxY3NQS2JDNldkMWdhWk8zQWE1M01ZUkFkaGc2eGV1TEl4NGhnUUo2SnAwLXZHVWI0S1FsYmNIZjZhaTlnN01R?oc=5",
+          "dominio": "estadao.com.br",
+          "data": "2026-12-08",
+          "trecho": "Câmara deve votar projeto de ajuste fiscal nesta quarta-feira e depois PEC, dizem Motta e relator",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Câmara aprova urgência do projeto de lei do pacote fiscal apresentado pelo governo; votação deve ocorrer nesta quarta-feira",
+          "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPcHJ5Y29xUE9zVHBDTVpsU0F4eXlGRGs0YkRINVk2UEw2N2Vpblh4MHFRbkJlc1NMUTZZblFxLUFtRXp5OHhvS0NQaXUzWG00enRYcUV0QjZZN0tSMk1rcjNzRm9MMnJiSFkxRnJwWXNHTFM3VElld2NOQjVCcnh5NnFwTEM3VDFXaXUtdHYxdmRDYWhYVmtRc2tjeTV3YmNjbjZDd3duOG5BN2JfWkdSV1NWOUh6MmpPcFp4Z2hNaGNPVWk4SGZzRnFRMGxaejI1ajlPZDRsSWQzcVRacjhrN25lZW41SWF2TjB5ZTBpN2VfU0Nia01EREUwalpLSnM3aVRxejBNYUxZeHpfVGRxY2Y1bWpXR21uRXo2cUpTQnJQUllCVzNsT1NzQ1l6TkEtajFfNQ?oc=5",
+          "dominio": "gauchazh.clicrbs.com.br",
+          "data": "2026-12-09",
+          "trecho": "Câmara aprova urgência do projeto de lei do pacote fiscal apresentado pelo governo; votação deve ocorrer nesta quarta-feira",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Cinquenta e cinco por cento das brasileiras sofreram assédio.",
+    "gancho_tela": "55% sofreram assédio",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Levantamento dos institutos Patrícia Galvão e GMR revela que mais da metade das mulheres no Brasil já enfrentou algum tipo de violência ou assédio no ambiente profissional. A pesquisa traz um alerta sobre o clima nas empresas.",
+        "tela": "Assédio no trabalho atinge 55%",
+        "editoria": "Brasil",
+        "destaque": "55%",
+        "imagens": [
+          "brazilian women working office",
+          "professional women corporate environment"
+        ],
+        "imagem_ia": "A diverse group of Brazilian women working in a modern office, professional setting, bright natural light, realistic photography.",
+        "contexto": "das brasileiras já sofreram assédio ou violência",
+        "imagem_prompt": "brazilian women working office"
+      },
+      {
+        "noticia": 5,
+        "fala": "E no Congresso, comissão especial da Câmara aprovou a PEC que reduz a maioridade penal de dezoito para dezesseis anos para todos os crimes. O texto passou por vinte e dois votos a favor e sete contrários, e agora segue para o plenário.",
+        "tela": "Maioridade penal para 16 anos",
+        "editoria": "política",
+        "destaque": "16 anos",
+        "imagens": [
+          "brazilian congress building brasilia",
+          "politicians voting in congress"
+        ],
+        "imagem_ia": "The exterior of the National Congress building in Brasilia under a clear blue sky, architectural photography.",
+        "contexto": "nova idade limite aprovada em comissão",
+        "imagem_prompt": "brazilian congress building brasilia"
+      },
+      {
+        "noticia": 2,
+        "fala": "Atenção aposentados e pensionistas: o INSS divulgou o calendário de pagamentos para dois mil e vinte e sete. Quem recebe até um salário mínimo começa a sacar em vinte e cinco de janeiro.",
+        "tela": "Calendário INSS 2027",
+        "editoria": "economia",
+        "destaque": "25 de janeiro",
+        "imagens": [
+          "brazilian money banknotes real",
+          "elderly person looking at smartphone"
+        ],
+        "imagem_ia": "Brazilian real banknotes neatly stacked on a wooden desk, soft lighting, financial context.",
+        "contexto": "início dos pagamentos para quem recebe o piso",
+        "imagem_prompt": "brazilian money banknotes real"
+      },
+      {
+        "noticia": 4,
+        "fala": "E no mundo da tecnologia, o presidente da Microsoft, Brad Smith, alertou que a inteligência artificial está saindo do controle. Ele cobrou do Congresso dos Estados Unidos uma lei urgente de segurança no primeiro semestre.",
+        "tela": "Alerta sobre IA",
+        "editoria": "tecnologia",
+        "destaque": "Microsoft",
+        "imagens": [
+          "artificial intelligence server room",
+          "futuristic technology screen"
+        ],
+        "imagem_ia": "A modern server room with glowing blue lights and digital code on screens, high-tech atmosphere.",
+        "contexto": "pede regulação urgente para inteligência artificial",
+        "imagem_prompt": "artificial intelligence server room"
+      }
+    ],
+    "titulo": "Maioridade penal e assédio no trabalho | Giro 60",
+    "descricao": "Pesquisa revela índice de assédio no trabalho e comissão aprova redução da maioridade penal. Confira as principais notícias no Giro 60.",
+    "pergunta": "Qual dessas notícias mais mexe com você?",
+    "hashtags": [
+      "noticias",
+      "brasil",
+      "economia"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 71,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-09T08:37:14.115Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-09T08:40:16.204Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-09T08:40:31.854Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-09T08:40:36.611Z",
+      "acao": "revisor: texto seguro em pergunta"
+    },
+    {
+      "ts": "2026-12-09T08:40:45.759Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-09T08:40:45.762Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-09T08:40:45.762Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: abertura: Abertura incompleta e imprecisa, pois omitiu 'no trabalho' e o sujeito 'das brasileiras'."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: abertura: Abertura incompleta e imprecisa, pois omitiu 'no trabalho' e o sujeito 'das brasileiras'."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (1 problema)",
+      "ajustar (1 problema)",
+      "texto_seguro (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-09T08:40:45.759Z"
+  },
+  "versao": 3,
+  "texto_seguro": [
+    "pergunta"
+  ],
+  "aprovada_em": "2026-12-09T08:40:45.762Z",
+  "producao_pedida": "2026-12-09T08:40:45.762Z"
+}
