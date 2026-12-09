@@ -1,7 +1,7 @@
 {
   "id": "G261209-2",
   "criada_em": "2026-12-09T18:37:16.364Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -667,6 +667,18 @@
     {
       "ts": "2026-12-09T18:41:18.926Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-09T18:46:03.569Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-09T18:46:03.571Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-09T18:46:03.572Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -695,5 +707,61 @@
     "pergunta"
   ],
   "aprovada_em": "2026-12-09T18:41:18.926Z",
-  "producao_pedida": "2026-12-09T18:41:18.926Z"
+  "producao_pedida": "2026-12-09T18:41:18.926Z",
+  "video": {
+    "produzido_em": "2026-12-09T18:46:03.569Z",
+    "duracao": 49.25,
+    "tamanho_mb": 5.8,
+    "file_id": "BAACAgEAAxkDAAIBH2sZoeqo6mql8GCJo6MKQRjOmMGRAAKQDAACeD7IRJf0A6JdEGPVPQQ",
+    "telegram_msg": 287,
+    "prompts": [
+      "heavy rainstorm in a city street",
+      "fallen trees after storm damage"
+    ],
+    "minutos_producao": 3.3,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [],
+      [
+        {
+          "id": "pixabayv:28381",
+          "banco": "video",
+          "credito": "Pixabay / mike-media",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:c621001b-a164-4542-8349-711a1094b813",
+          "banco": "openverse",
+          "credito": "Damian Morys Photography / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / mike-media",
+      "Damian Morys Photography / CC BY 2.0"
+    ],
+    "aprovado_em": "2026-12-09T18:46:03.571Z"
+  },
+  "mensagens": [
+    287
+  ],
+  "revisor_agendar": "2026-12-09T18:46:03.572Z"
 }
