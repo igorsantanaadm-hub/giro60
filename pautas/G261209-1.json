@@ -1,7 +1,7 @@
 {
   "id": "G261209-1",
   "criada_em": "2026-12-09T08:37:14.115Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -801,6 +801,18 @@
     {
       "ts": "2026-12-09T08:40:45.762Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-09T08:48:28.108Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-09T08:48:28.111Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-09T08:48:28.113Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -828,5 +840,84 @@
     "pergunta"
   ],
   "aprovada_em": "2026-12-09T08:40:45.762Z",
-  "producao_pedida": "2026-12-09T08:40:45.762Z"
+  "producao_pedida": "2026-12-09T08:40:45.762Z",
+  "video": {
+    "produzido_em": "2026-12-09T08:48:28.108Z",
+    "duracao": 65,
+    "tamanho_mb": 9.2,
+    "file_id": "BAACAgEAAxkDAAIBHmsZFdovHMciICISCDKIeqS_gpxIAAI-FwACYwTIRETVDvXlloJOPQQ",
+    "telegram_msg": 286,
+    "prompts": [
+      "brazilian women working office",
+      "professional women corporate environment",
+      "brazilian women working office",
+      "artificial intelligence server room",
+      "futuristic technology screen",
+      "artificial intelligence server room"
+    ],
+    "minutos_producao": 6.6,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "agencia:https://imagens.ebc.com.br/9kopxocVkB2Ob1ZSOG5bibOfwcI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/09_07_2020_teletrabalho-5.jpg?itok=CZgq2M7Z",
+          "banco": "agencias",
+          "credito": "Foto: Marcelo Camargo/Agência Brasil",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "wikimedia:File:\"SIGNATURE OF PROFESSIONAL DEGREE\".jpg",
+          "banco": "wikimedia",
+          "credito": "Vanessa.SFlores / CC BY-SA 4.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [],
+      [],
+      [
+        {
+          "id": "pixabayv:43022",
+          "banco": "video",
+          "credito": "Pixabay / ChristianBodhi",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:e56c6f12-c424-411b-82a9-b3ccef9c0fec",
+          "banco": "openverse",
+          "credito": "Build Tier List / CC0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Foto: Marcelo Camargo/Agência Brasil",
+      "Vanessa.SFlores / CC BY-SA 4.0",
+      "Pixabay / ChristianBodhi",
+      "Build Tier List / CC0"
+    ],
+    "aprovado_em": "2026-12-09T08:48:28.111Z"
+  },
+  "mensagens": [
+    286
+  ],
+  "revisor_agendar": "2026-12-09T08:48:28.113Z"
 }
