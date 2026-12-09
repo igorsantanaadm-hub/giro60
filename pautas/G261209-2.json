@@ -1,0 +1,699 @@
+{
+  "id": "G261209-2",
+  "criada_em": "2026-12-09T18:37:16.364Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-12-09T21:30:00.000Z",
+    "largada": "2026-12-09T18:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-10T03:37:16.364Z",
+  "tema": "Projeção aponta salário mínimo de R$ 1.741 para 2027 com estimativas até 2030 · Senado deve votar PEC que prevê corte de emendas parlamentares e gastos públicos · Comerciários de São Paulo fecham acordo para escala 5x2 · Forte tempestade atinge o Paraguai e deixa pelo menos 11 mortos",
+  "noticias": [
+    {
+      "manchete": "Salário mínimo de 2027 deve ser de R$ 1.741; veja valores até 2030",
+      "veiculo": "Folha de S.Paulo",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQzMtZFZLcmJDbWdLQkpna1hnRGpac29xcTdaQUNEbXB2WG1JVnpzYnFLcGhDcU9pcDBnWEtQMTZjdkFhdzNRam1HSTZQTHk2WHpEWmFuempGaUpybEQtVEFuenVESk5kZ1gxWGhyaEhVVkw3Ymdmd0Yzb25xNlEzNzNaZUhrcGtKLWNKa0VNZi05SE5VYTFGR0hfNFRPSzZrN2tlRXdjQTdaSzd2NERkVlN1S3N3UQ?oc=5",
+      "assunto": "Projeção aponta salário mínimo de R$ 1.741 para 2027 com estimativas até 2030",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O salário mínimo de 2027 deve ser de R$ 1.741 a partir de 1º de janeiro, segundo projeções do governo federal.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "reporterpb.com.br",
+              "Folha",
+              "gazetasp.com.br",
+              "dm.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A quantia representa um reajuste de 7,4%.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "reporterpb.com.br",
+              "Folha",
+              "dm.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Análises de mercado apontam montante alternativo de R$ 1.744 para 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "em.com.br",
+              "gazetasp.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O salário mínimo de 2027 deverá ser de R$ 1.741 segundo projeções do governo federal, representando um reajuste de 7,4%.",
+        "ressalvas": "Trata-se de projeção e estimativa, sujeita a alterações conforme indicadores econômicos e inflação.",
+        "lados": "",
+        "data_do_fato": "09/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, baseada em fontes confiáveis e o fato central está devidamente confirmado pelas matérias.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Salário mínimo de 2027 deve ser de R$ 1.741; veja valores até 2030 - Folha Uol",
+          "url": "https://www.reporterpb.com.br/noticia-extra/2026/12/09/salario-minimo-de-2027-deve-ser-de-r-1-741-veja-valores-ate-2030/148864.html",
+          "dominio": "reporterpb.com.br",
+          "data": "Wed, 09 Dec 2026 16:00:00 GMT",
+          "trecho": "O salário mínimo de 2027 deve ser de R$ 1.741 a partir de 1º de janeiro, segundo projeções do governo federal. A quantia representa um reajuste de 7,4% em",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Salário mínimo de 2027 será R$ 1.741; veja valor até 2030 - 09/12/2026 - Economia - Folha",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/12/salario-minimo-de-2027-deve-ser-de-r-1741-veja-valores-ate-2030.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Wed, 09 Dec 2026 16:00:00 GMT",
+          "trecho": "O salário mínimo de 2027 deve ser de R$ 1.741 a partir de 1º de janeiro, segundo projeções do governo federal. A quantia representa um reajuste de 7,4% em",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Reajuste do salário mínimo: confira as projeções até 2030",
+          "url": "https://www.em.com.br/economia/2026/12/7551734-reajuste-do-salario-minimo-confira-as-projecoes-ate-2030.html",
+          "dominio": "em.com.br",
+          "data": "Wed, 09 Dec 2026 18:00:00 GMT",
+          "trecho": "2026: valor vigente de R$ 1.621. 2027: montante de R$ 1.741 segundo a estimativa de dezembro de 2026 ou de R$ 1.744 de acordo com análises de mercado",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Salário mínimo pode chegar a R$ 1.744 em 2027 após revisão do PIB, mas aposentados do INSS que ganham acima do piso terão reajuste diferente - Gazeta de São Paulo",
+          "url": "https://www.gazetasp.com.br/economia/salario-minimo-pode-chegar-a-r-1-744-em-2027-apos-revisao-do-pib-mas-aposentados-do-inss-que-ganham-acima-do-piso-terao-reajuste-diferente",
+          "dominio": "gazetasp.com.br",
+          "data": "Tue, 08 Dec 2026 19:08:00 GMT",
+          "trecho": "O indicador será divulgado em 11 de dezembro. Depois da consolidação dos dados, será possível calcular o valor final do salário mínimo, que deverá entrar em vigor em 1º de janeiro de 2027. No anúncio anterior, o valor do salário mínimo de 2027 estava previsto para chegar a R$ 1.741, segundo a previsão do governo federal no Projeto de Lei Orçamentária Anual (PLOA). [...] Como fica o salário mínimo de 2027 após a revisão do PIB A proposta de Orçamento encaminhada ao Congresso Nacional em agosto previa um salário mínimo de R$ 1.741 para 2027. A estimativa considerava inflação acumulada de 4,93% e crescimento real de 2,3%. Com a revisão do PIB de 2025, que passou a indicar expansão de 2,5%, a projeção do piso subiu para R$ 1.744, considerando a mesma hipótese de inflação. [...] Inflação de novembro ainda pode alterar o valor - INPC de 4,49%: salário mínimo de R$ 1.737; - INPC de 4,69%: piso ",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Salário mínimo pode chegar a R$ 1.741 em 2027, com reajuste de 7,4%",
+          "url": "https://www.dm.com.br/economia/salario-minimo-pode-chegar-a-r-1-741-em-2027-com-reajuste-de-74",
+          "dominio": "dm.com.br",
+          "data": "Wed, 09 Dec 2026 17:00:00 GMT",
+          "trecho": "O salário mínimo brasileiro poderá passar dos atuais R$ 1.621 para R$ 1.741 a partir de 1º de janeiro de 2027. A projeção do governo federal representa um",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Senado deve votar PEC que prevê corte de emendas parlamentares e redução de gastos públicos",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
+      "assunto": "Senado deve votar PEC que prevê corte de emendas parlamentares e gastos públicos",
+      "editoria": "política",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Senado deve votar nesta quarta-feira (9) uma Proposta de Emenda à Constituição (PEC) que prevê corte de gastos públicos e de emendas parlamentares como parte do pacote de ajuste fiscal do governo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Gazeta do Povo",
+              "g1",
+              "tvtnews.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O presidente do Senado, Davi Alcolumbre, afirmou que pretende colocar a PEC como primeiro item da pauta do plenário com início previsto para as 16h.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Gazeta do Povo"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "As negociações resultaram em um acordo para reduzir em R$ 10,8 bilhões as emendas de bancada estadual, valor inferior ao inicialmente proposto.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Gazeta do Povo"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Senado deve votar nesta quarta-feira (9) uma Proposta de Emenda à Constituição (PEC) do pacote de ajuste fiscal que prevê corte de gastos públicos e de emendas parlamentares, segundo o jornal Gazeta do Povo e o G1.",
+        "ressalvas": "O texto final ainda depende da conclusão das conversas e votação no Senado e na Câmara.",
+        "lados": "O governo articula a aprovação do pacote de ajuste fiscal para conter gastos e a dívida pública, enquanto parlamentares negociam e resistem a pontos específicos como o corte de emendas.",
+        "data_do_fato": "09/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas matérias recentes do dia 9 de dezembro de 2026.",
+        "ajustes": [
+          "rebaixei \"O presidente do Senado, Davi Alcolumbre, afirmou q…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"As negociações resultaram em um acordo para reduzi…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Senado e Câmara devem votar ajuste fiscal de Lula nesta quarta-feira",
+          "url": "https://www.gazetadopovo.com.br/republica/senado-camara-devem-votar-ajuste-fiscal-lula-nesta-quarta-feira",
+          "dominio": "gazetadopovo.com.br",
+          "data": "Wed, 09 Dec 2026 13:00:11 GMT",
+          "trecho": "O Senado e a Câmara dos Deputados devem votar nesta quarta-feira (9) as duas propostas do pacote de ajuste fiscal do governo do presidente Luiz Inácio Lula da Silva (PT) que preveem cortes de despesas públicas e aumento da arrecadação. No Senado, a expectativa é votar uma Proposta de Emenda à Constituição (PEC) que corta R$ 78 bilhões em gastos do governo e emendas parlamentares, enquanto a Câmara deve analisar um projeto de lei que prevê elevar impostos em R$ 22 bilhões em 2027. [...] Camilo Santana confirmou que mantém conversas com as bancadas para conseguir votos suficientes à aprovação da proposta. Assim como Alcolumbre, o senador não adiantou o conteúdo do relatório. Um dos principais pontos de atrito é o corte de 30% das emendas parlamentares caso a dívida pública cresça acima de 1,8%. “Tem vários pontos importantes na PEC, mas estamos negociando com cada \\[bancada] ali”, afirmou ",
+          "completo": "Senado Ouça este conteúdo O Senado e a Câmara dos Deputados devem votar nesta quarta-feira (9) as duas propostas do pacote de ajuste fiscal do governo do presidente Luiz Inácio Lula da Silva (PT) que preveem cortes de despesas públicas e aumento da arrecadação. No Senado, a expectativa é votar uma Proposta de Emenda à Constituição (PEC) que corta R$ 78 bilhões em gastos do governo e emendas parlamentares, enquanto a Câmara deve analisar um projeto de lei que prevê elevar impostos em R$ 22 bilhões em 2027. O presidente do Senado, Davi Alcolumbre (União Brasil-AP), afirmou que pretende colocar a PEC como primeiro item da pauta do plenário, com início previsto para às 16h. As negociações envolvem o ministro do Planejamento e Orçamento, Bruno Moretti, o relator da proposta, Camilo Santana (PT-CE), e o líder do governo no Congresso, Randolfe Rodrigues (PT-AP). “O desejo da presidência do Senado é iniciarmos às 16h com o relatório do senador”, declarou Alcolumbre a jornalistas, mas evitando antecipar o conteúdo do parecer. VEJA TAMBÉM: - Bancada do agro chama pacote fiscal de Lula de “tarifaço”; líder do governo rebateBancada do agro chama pacote fiscal de Lula de “tarifaço”; líder do governo rebate Camilo Santana confirmou que mantém conversas com as bancadas para conseguir votos suficientes à aprovação da proposta. Assim como Alcolumbre, o senador não adiantou o conteúdo do relatório. Um dos principais pontos de atrito é o corte de 30% das emendas parlamentares caso a dívida pública cresça acima de 1,8%. “Tem vários pontos importantes na PEC, mas estamos negociando com cada \\[bancada] ali”, afirmou o relator. As negociações das emendas, no entanto, resultaram em um acordo para reduzir em R$ 10,8 bilhões nas de bancada estadual. O valor é inferior ao corte inicialmente proposto pela equipe econômica, e o texto final ainda depende da conclusão das conversas no Senado. VEJA TAMBÉM: - Lula Senado“Dividir para conquistar”: a estratégia petista para o Senado Federal - Famílias brasileiras enfrentam ceia de Natal mais cara neste ano - Câmara aprova urgência de projeto de ajuste fiscal que taxa big techs e bancosCâmara aprova urgência de projeto de ajuste fiscal que taxa big techs e bancos Relator na Câmara fecha texto para votação Na Câmara, o presidente Hugo Motta (Republicanos-PB) também confirmou a intenção de votar nesta quarta-feira (9) o projeto de lei do ajuste fiscal que prevê aumento de impostos para elevar a arrecadação em R$ 22 bilhões em 2027. O parlamentar defendeu a aprovação das medidas apresentadas pela equipe econômica e afirmou que o Congresso deve dar prioridade à proposta. \"Já me debrucei, na noite de ontem, para estabelecer o esboço do relatório, no dia de hoje eu concluirei e iremos à votação, essa é a decisão do presidente Hugo Motta. Nós iremos, ano após ano no governo Lula 4, praticando permanentemente esse ajuste fiscal\", afirmou o deputado Cláudio Cajado (PP-BA), relator do projeto de lei na Câmara. Segundo Motta, o pacote elaborado pelos ministros Bruno Moretti, do Planejamento, e Dario Durigan, da Fazenda, é consistente, mas pode receber contribuições dos parlamentares. Apesar de defender a preservação das emendas, Motta reconheceu que o Congresso precisa participar do esforço de redução de despesas. O presidente da Câmara também cobrou maior participação de outros setores no esforço de ajuste das contas públicas. Sem especificar se se referia a estados, municípios ou outros Poderes, Motta defendeu que os demais entes estejam dispostos a “colaborar de maneira mais contundente” com as medidas de contenção de gastos.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "AO VIVO: Senado deve votar PEC que prevê corte de emendas parlamentares e redução de gastos públicos - G1",
+          "url": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Wed, 09 Dec 2026 12:00:00 GMT",
+          "trecho": "Senado deve votar PEC que prevê corte de emendas parlamentares e redução de gastos públicos. Proposta faz parte do novo pacote de ajuste fiscal do governo e",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Congresso vota hoje pacote de ajuste fiscal; Senado analisa PEC de contenção de despesas",
+          "url": "https://tvtnews.com.br/congresso-pacote-ajustes-senado-pec-contencao",
+          "dominio": "tvtnews.com.br",
+          "data": "Wed, 09 Dec 2026 15:00:00 GMT",
+          "trecho": "Pacote prevê limitar o crescimento dos gastos públicos e reduzir emendas parlamentares; governo estima economia de até R$ 100 bilhões com o conjunto de medidas.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Ajuste fiscal: Corte em emendas deve cair de R$ 17 bi para R$ 11 bi",
+          "url": "https://www.congressoemfoco.com.br/amp/noticia/132300/ajuste-fiscal-corte-em-emendas-deve-cair-de-r-17-bi-para-r-11-bi",
+          "dominio": "congressoemfoco.com.br",
+          "data": "Wed, 09 Dec 2026 11:00:00 GMT",
+          "trecho": "A proposta original do governo estabelece um corte de 30% no conjunto das emendas parlamentares sempre que houver aumento da dívida pública em relação ao Produto Interno Bruto (PIB). O mesmo mecanismo prevê redução dos recursos dos fundos Eleitoral e Partidário e das despesas administrativas do governo, com exceção das áreas de saúde e educação. O texto, porém, precisa ser aprovado antes pelo Senado antes da análise na Câmara. Emendas de bancada perderiam dois terços dos recursos [...] A saúde é a principal destinatária dessas emendas, seguida pelas áreas de urbanismo, educação e transporte, conforme levantamento do Congresso em Foco sobre os pedidos apresentados pelos parlamentares ao Orçamento de 2027. Limite de gastos e benefícios sociais Segundo Benevides Filho, a PEC também deverá reduzir de 2,5% para 1,8% o limite máximo de crescimento anual das despesas acima da inflação. A restri",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Corte de emendas no ajuste fiscal opõe Planalto e Congresso",
+          "url": "https://amadomundo.com/corte-emendas-ajuste-fiscal-opoe-planalto-congresso",
+          "dominio": "amadomundo.com",
+          "data": "Wed, 09 Dec 2026 08:30:00 GMT",
+          "trecho": "Corte de emendas no novo ajuste fiscal abre queda de braço entre Planalto e Congresso PEC prevê corte de 30% nas emendas caso a dívida pública cresça em relação ao PIB, mas relator na Câmara dos Deputados já negocia limitar redução Henrique Fregonasse O ministro da Fazenda, Dario Durigan, e o presidente do Senado, Davi Alcolumbre (Pedro Gontijo/Senado Federal) / emendas parlamentares / ajuste fiscal / Congresso / Planalto [...] Resistência no Congresso e busca por saída negociada Pouco depois do texto chegar ao Legislativo, a reação das bancadas expôs o tamanho do obstáculo para o Planalto. Por se tratar de uma PEC, a aprovação exige quórum qualificado: pelo menos 49 votos no Senado e 308 na Câmara, em dois turnos em cada Casa. [...] Projetada em um horizonte de dez anos, parâmetro usado pelo mercado financeiro para avaliar a trajetória da dívida, essa redução somaria R$ 110 bilhões, seg",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Comerciários de São Paulo fecham acordo com 10 setores para implantar escala 5x2 a partir de 16 de dezembro",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSlFMNGVyMnRZZ1JseEdrd3dmdTh2OUJNR1c5dkI3TVBSZVRuVDNwX1NTWV94Mm1CWVpoOW9NSHdGa2tDTmNuZWsydmhKTGtCWVJJWktmQ0RKR3F0Z3dkalBmWDBmbUdTN3dmNmJ0NERyVGdaek9Ca1FyRFZxZ2NaSVdSeUY3bzBmSDQzYzZiVGZtenNMSC1QMjMxQzgxTUFJNGZfTGIzNVI5U205ZkdkekZKNy1ST2dKX0Nid1dpblZ3bjFUcUxnQmg2OXh5WHo2ZE5CdUV3dUZMdEVkWEkxVVk3VVltVFMwV1daVTBtWmJhaDdLaDVobjdR0gGIAkFVX3lxTE53b05ZZlU1MDliSzZ3Q1VDYzloSTRuWUhORWNUQnBLdkREN2VEUV9iSjZvbEpMODJscFItbndhT0hlMDBHaXZ5c21iYkUtcFh5TFNoSndqTU56TG1FNExTaXRqWGJiOFFMSTdfdmt4ZmpYb00xd1RUeVNja29FS09XU09rNUJIQ1FRYTItZDRoRXIzWXJ1b1gta1J3ZFZ0dVRob1hCZHFIbFlxbHl0Ukw1SE16WFhkTURxUjA5dW9WbTlELWRtOUNxOEVvZHBGcXRiV0EtVGx2RzBlX3JpRHJsOUlsbml6T1VwVC1WNUJPTW92WUFLUDNLS3doQi1zRno2S2xIeU9NTA?oc=5",
+      "assunto": "Comerciários de São Paulo fecham acordo para escala 5x2",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Comerciários de São Paulo fecham acordo com 10 setores para implantar escala 5x2 a partir de 16 de dezembro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "comerciarios.org.br",
+              "g1",
+              "gazetaweb.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O acordo prevê redução da jornada semanal de 44 para 42 horas em 2026 e oito folgas mensais.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "comerciarios.org.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Comerciários de São Paulo fecham acordo com 10 setores para implantar escala 5x2 a partir de 16 de dezembro.",
+        "ressalvas": "Detalhes específicos da jornada constam apenas na fonte 1.",
+        "lados": "",
+        "data_do_fato": "09/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, o fato central está amplamente confirmado pelas matérias e as fontes são confiáveis.",
+        "ajustes": [
+          "rebaixei \"O acordo prevê redução da jornada semanal de 44 pa…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Comerciários de São Paulo fecham acordo com 10 setores para implantar escala 5x2 a partir de 16 de dezembro",
+          "url": "https://www.comerciarios.org.br/Noticias/563837-Comerciarios-de-Sao-Paulo-fecham-acordo-com-10-setores-para-implantar-escala-5x2-a-partir-de-16-de-dezembro",
+          "dominio": "comerciarios.org.br",
+          "data": "Wed, 09 Dec 2026 16:00:00 GMT",
+          "trecho": "Acordo prevê redução da jornada semanal de 44 para 42 horas em 2026 e oito folgas mensais; supermercados, atacadistas, lojas de calçados estão entre os",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Comerciários de São Paulo fecham acordo com 10 setores para implantar escala 5x2 a partir de 16 de dezembro | G1",
+          "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/comerciarios-de-sao-paulo-fecham-acordo-com-10-setores-para-implantar-escala-5x2-a-partir-de-16-de-dezembro.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Wed, 09 Dec 2026 13:00:00 GMT",
+          "trecho": "Comerciários de São Paulo fecham acordo com 10 setores para implantar escala 5x2 a partir de 16 de dezembro · Acordo prevê redução da jornada semanal de 44 para",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Comerciários fecham acordo para implementar 5x2 a partir deste mês",
+          "url": "https://www.gazetaweb.com/noticias/brasil/comerciarios-fecham-acordo-para-implementar-5x2-a-partir-deste-mes-954358",
+          "dominio": "gazetaweb.com",
+          "data": "Wed, 09 Dec 2026 18:00:00 GMT",
+          "trecho": "A medida abrange a redução da escala de 6x1 para 5x2, com jornada semanal de 44 para 42 horas, conforme previsto na PEC (proposta de emenda à Constituição)",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Forte tempestade atinge Paraguai e deixa ao menos 11 mortos",
+      "veiculo": "Valor Econômico",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSkg1ZXVCS3F3bzdGcUx4MFlVdDlpRXlwczZqc0hkc3plT2xSUnJOWG9kcHRobkwtaFRldWI2MGdjNGo4TXhjVVRRLW5mT09vaDVQSlpSLXhDQ2V5OHFEbUlRb3FqdU56U0djSGprRGJYX1F6cU1FVmtzMGRNS0xncFFMNUQwRUE0U0lWMHI1RFltc1FMd0t0cmNqS1MyLTk0OTBKMUEtU1J1eFlFMmxLYm5LQ0bSAcMBQVVfeXFMTmdTdGMyN2Zwb0FhUVNaWW9tYnpxRUVBc0ZMZ2hTcXpuOGRId3ZkY0RXa0dtZmlzRnpRY09xVlFRcXVpYzJ0WEFmWWRpWG9lYkoxVmI3R3RZMTlvSjRFeFNsbmV1WkJzdUstVFMwWHJqdFI1MXJqeE5HSlBWMUlreVBjMUhkT1N6a3U5cDl4Q1E2QTFiTUhZdkxYSXNjZGRWY2FsSEkwUkZIcXQ3RHA4M0tFUElyVm41dnc1MFpzZnNreE4w?oc=5",
+      "assunto": "Forte tempestade atinge o Paraguai e deixa pelo menos 11 mortos",
+      "editoria": "mundo",
+      "nota": 8,
+      "violencia": true,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Uma forte tempestade atingiu Assunção e a região central do Paraguai na madrugada de quarta-feira, 9 de dezembro de 2026, deixando pelo menos 11 mortos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "cartacapital.com.br",
+              "Terra",
+              "Valor",
+              "swissinfo.ch"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O temporal provocou ventos intensos, quedas de árvores, danos a residências e amplas interrupções no fornecimento de energia elétrica.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "cartacapital.com.br",
+              "Terra",
+              "Valor",
+              "swissinfo.ch"
+            ],
+            "reconhecidos": 3
+          }
+        ],
+        "fato_central": "Um forte temporal atingiu Assunção e a região central do Paraguai na madrugada desta quarta-feira (9), deixando pelo menos 11 mortos e causando ampla destruição e falta de energia, segundo autoridades locais e agências de notícias.",
+        "ressalvas": "O número de vítimas pode ser atualizado pelas autoridades conforme o andamento das operações de socorro e resgate.",
+        "lados": "",
+        "data_do_fato": "09/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas fontes com dados consistentes e recentes.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Temporal deixa 11 mortos e provoca destruição e apagões no Paraguai",
+          "url": "https://www.cartacapital.com.br/mundo/temporal-deixa-11-mortos-e-provoca-destruicao-e-apagoes-no-paraguai",
+          "dominio": "cartacapital.com.br",
+          "data": "Wed, 09 Dec 2026 14:49:57 GMT",
+          "trecho": "Temporal deixa 11 mortos e provoca destruição e apagões no Paraguai Pelo menos 11 pessoas morreram durante um forte temporal que atingiu Assunção e a região central do Paraguai na madrugada desta quarta-feira 9. A tempestade provocou destruição, derrubou árvores, arrancou telhados e deixou grande parte da população sem energia elétrica. [...] O balanço de vítimas subiu de oito para 11 ao longo da manhã, segundo Lorena Canan, diretora do Corpo de Bombeiros Voluntários do Paraguai. De acordo com o comandante da corporação, Marco Almada, as mortes ocorreram em diferentes circunstâncias, incluindo desabamentos de casas atingidas por árvores, acidentes com veículos, queda de janelas e choques elétricos provocados por fios soltos. [...] O temporal agravou ainda uma situação de emergência que já atingia a capital. Segundo a prefeita de Assunção, Soledad Núñez, cerca de 3 mil famílias haviam sid",
+          "completo": "Mundo Temporal deixa 11 mortos e provoca destruição e apagões no Paraguai Ventos de 120 km/h derrubaram árvores, danificaram casas e causaram corte de energia; milhares de famílias já estavam desalojadas após cheia do rio Paraguai 09.12.2026 11h49 Atualizado há 2 horas Radar CartaTemporal deixa 11 mortos e provoca destruição e apagões no Paraguai Temporal deixa 11 mortos e provoca destruição e apagões no Paraguai ApoieSiga-nos no Seguir no Google News Pelo menos 11 pessoas morreram durante um forte temporal que atingiu Assunção e a região central do Paraguai na madrugada desta quarta-feira 9. A tempestade provocou destruição, derrubou árvores, arrancou telhados e deixou grande parte da população sem energia elétrica. O balanço de vítimas subiu de oito para 11 ao longo da manhã, segundo Lorena Canan, diretora do Corpo de Bombeiros Voluntários do Paraguai. De acordo com o comandante da corporação, Marco Almada, as mortes ocorreram em diferentes circunstâncias, incluindo desabamentos de casas atingidas por árvores, acidentes com veículos, queda de janelas e choques elétricos provocados por fios soltos. Os ventos chegaram a 110 a 120 km/h, segundo o meteorologista Julián Báez, da Direção de Meteorologia e Hidrologia do Paraguai. Ele ressaltou que a intensidade e a duração dos ventos contribuíram para os estragos na capital. A tempestade se estendeu até aproximadamente as 3h da madrugada. Adicionar aos Favoritos no GoogleFavorito adicionado no Google Receba,Inscreva-se em primeira mão , as principais notícias da CartaCapital no seu WhatsApp! O impacto sobre o fornecimento de energia foi amplo. Segundo a Administração Nacional de Eletricidade, cerca de 80% dos consumidores de Assunção e da região metropolitana ficaram sem luz. No interior do país, a estimativa é de que entre 20% e 25% dos usuários tenham sido afetados. A empresa atribuiu 90% dos danos à queda de árvores e letreiros sobre instalações elétricas. Diante da situação, o presidente paraguaio, Pedro Alliana , convocou uma reunião de emergência com integrantes do governo para coordenar o atendimento às famílias, a desobstrução das vias e a recuperação do fornecimento de eletricidade. O presidente também cancelou uma viagem ao Vaticano, onde teria uma audiência com o papa Leão XIV. O temporal agravou ainda uma situação de emergência que já atingia a capital. Segundo a prefeita de Assunção, Soledad Núñez, cerca de 3 mil famílias haviam sido retiradas de suas casas antes da tempestade por causa da cheia do rio Paraguai. Ela alertou que crianças e mulheres grávidas estão entre as pessoas em situação mais vulnerável. \\ Com informações da AFP Apoie o jornalismo que chama as coisas pelo nome Muita gente esqueceu o que escreveu, disse ou defendeu. Nós não. O compromisso de CartaCapital com os princípios do bom jornalismo permanece o mesmo. O combate à desigualdade nos importa. A denúncia das injustiças importa. Importa uma democracia digna do nome. Importa o apego à verdade factual e a honestidade. Estamos aqui, há mais de 30 anos, porque nos importamos. Como nossos fiéis leitores, CartaCapital segue atenta. Se o bom jornalismo também importa para você, nos ajude a seguir lutando. Assine a edição semanal de CartaCapital ou contribua com o quanto puder.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Tempestade no Paraguai deixa pelo menos 11 mortos, destrói casas e ...",
+          "url": "https://www.terra.com.br/noticias/mundo/tempestade-no-paraguai-deixa-pelo-menos-11-mortos-destroi-casas-e-causa-grandes-apagoes,702dd259230df988b3ceb3bbaff36f0bwf442iia.html",
+          "dominio": "terra.com.br",
+          "data": "Wed, 09 Dec 2026 14:00:00 GMT",
+          "trecho": "Uma violenta tempestade com ventos de mais de 100 km/h deixou ao menos 11 mortos e causou ampla destruição no Paraguai, atingindo com força Assunção e cidades",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Forte tempestade atinge Paraguai e deixa ao menos 11 mortos | Mundo",
+          "url": "https://valor.globo.com/mundo/noticia/2026/12/09/forte-tempestade-atinge-paraguai-e-deixa-ao-menos-11-mortos.ghtml",
+          "dominio": "valor.globo.com",
+          "data": "Wed, 09 Dec 2026 15:00:00 GMT",
+          "trecho": "Com ventos de até 101 km/h, o temporal derrubou árvores, arrancou telhados, alagou vias e provocou interrupções generalizadas no fornecimento de energia",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Temporal deixa 11 mortos e estragos durante a madrugada no Paraguai",
+          "url": "https://www.swissinfo.ch/por/temporal-deixa-11-mortos-e-estragos-durante-a-madrugada-no-paraguai/92514185",
+          "dominio": "swissinfo.ch",
+          "data": "Wed, 09 Dec 2026 14:00:00 GMT",
+          "trecho": "Onze pessoas morreram durante um temporal que atingiu Assunção e a região central do Paraguai na madrugada desta quarta-feira (9), com ventos de até 100",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Forte temporal causa mortes e destruição no Paraguai",
+          "url": "https://www.cnnbrasil.com.br/internacional/forte-temporal-causa-mortes-e-destruicao-no-paraguai",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Wed, 09 Dec 2026 14:00:00 GMT",
+          "trecho": "Pelo menos nove pessoas morreram no Paraguai depois de uma forte tempestade durante a madrugada, atingindo com maior intensidade a capital, Assunção, e o",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Novo Nordisk pede à Anvisa aprovação de novo remédio contra obesidade",
+      "veiculo": "UOL Notícias",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQmgwbXdFSDh1bnhLVTluWXdUQ2owaTZEYjRLU0RtMFNfVmE3emdMYzBHclFWNDdaMFF0U2EzMWsxSmdBMFhpcmlBX1J4MXJLTE5sSXdEWG9aZGtpZkozczRhUmRHb1J2X0xPRzdrMzhxTktNdk1sZXFyTFdBdW05X0Uwd1lKRFlsSjdSQXoxbXZoRXNfV0U1S2h6enJIYkVNeVIzREp3d3Q0ZkNSQ0c5NVpxaWdWZVhickJjdmwtSU11ZnM1ZFAyOE9jYVJfVEhMTkNaYThfZGhsVlRf?oc=5",
+      "assunto": "Novo Nordisk pede à Anvisa aprovação de novo remédio contra obesidade",
+      "editoria": "saúde e ciência",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A farmacêutica Novo Nordisk submeteu à Anvisa um pedido de registro do CagriSema, um novo medicamento em investigação para o tratamento da obesidade.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Veja",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O medicamento injetável combina semaglutida e cagrilintida para aplicação semanal.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Veja"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Em testes clínicos de fase 3 com 4.600 participantes, o tratamento demonstrou potencial para perda média de 23% do peso corporal.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Veja"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A farmacêutica Novo Nordisk pediu à Anvisa o registro do CagriSema, um novo remédio injetável contra a obesidade.",
+        "ressalvas": "O medicamento ainda é investigacional e aguarda avaliação da Anvisa; não há garantia de aprovação ou comercialização.",
+        "lados": "",
+        "data_do_fato": "08/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está totalmente confirmado pelas fontes primárias e recentes, sem extrapolações.",
+        "ajustes": [
+          "rebaixei \"O medicamento injetável combina semaglutida e cagr…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"Em testes clínicos de fase 3 com 4.600 participant…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Novo Nordisk pede registro de caneta emagrecedora com potencial de reduzir 23% do peso | VEJA",
+          "url": "https://veja.abril.com.br/saude/novo-nordisk-pede-registro-de-caneta-contra-obesidade-com-potencial-de-reduzir-23-do-peso",
+          "dominio": "veja.abril.com.br",
+          "data": "Wed, 09 Dec 2026 11:00:53 GMT",
+          "trecho": "Novo Nordisk pede registro de caneta emagrecedora com potencial de reduzir 23% do peso - A Novo Nordisk submeteu à Anvisa o registro do CagriSema, nova aposta contra a obesidade. O medicamento injetável combina semaglutida e cagrilintida e reduziu até 23% do peso corporal em testes clínicos. Saiba como o composto funciona e os próximos passos para a liberação. - Este resumo foi útil? [...] Resumo gerado por ferramenta de IA treinada pela redação da Editora Abril. A farmacêutica dinamarquesa Novo Nordisk submeteu um pedido de registro do medicamento em investigação contra a obesidade CagriSema à Agência Nacional de Vigilância Sanitária (Anvisa) nesta terça-feira, 8. Ainda com solicitação em análise nos Estados Unidos, o candidato a tratamento une duas moléculas, a cagrilintida e semaglutida, e demonstrou ser capaz de reduzir o peso corporal em 23% em estudo de fase 3. [...] “No Brasil, a ",
+          "completo": "Novo Nordisk pede registro de caneta emagrecedora com potencial de reduzir 23% do peso Medicamento em investigação, CagriSema combina cagrilintida e semaglutida em injeção semanal; solicitação foi feita nos Estados Unidos e aguarda resposta caneta-obesidade - A Novo Nordisk submeteu à Anvisa o registro do CagriSema, nova aposta contra a obesidade. O medicamento injetável combina semaglutida e cagrilintida e reduziu até 23% do peso corporal em testes clínicos. Saiba como o composto funciona e os próximos passos para a liberação. - Este resumo foi útil? Resumo gerado por ferramenta de IA treinada pela redação da Editora Abril. A farmacêutica dinamarquesa Novo Nordisk submeteu um pedido de registro do medicamento em investigação contra a obesidade CagriSema à Agência Nacional de Vigilância Sanitária (Anvisa) nesta terça-feira, 8. Ainda com solicitação em análise nos Estados Unidos, o candidato a tratamento une duas moléculas, a cagrilintida e semaglutida, e demonstrou ser capaz de reduzir o peso corporal em 23% em estudo de fase 3. Assim como o Wegovy e o Mounjaro, a CagriSema tem a proposta de ser uma caneta de aplicação semanal e deve ser indicada para adultos com obesidade ou sobrepeso. Para submissão, a empresa apresentou os resultados de um ensaio clínico com 4 600 participantes que, em 68 semanas, demonstrou potencial para perda média de 23% do peso. Os resultados mostraram ainda que um em cada quatro voluntários atingiu redução de 30% do peso corporal . “A submissão de CagriSema à Anvisa representa mais um passo no compromisso de avançar a ciência da obesidade e ampliar, no futuro, as possibilidades de cuidado para as pessoas que vivem com essa doença crônica”, declarou, em comunicado, Priscilla Mattar, vice-presidente das áreas Médica e Regulatória da Novo no Brasil. “A obesidade é complexa e pode exigir diferentes abordagens ao longo da vida. Por isso, continuamos pesquisando novas alternativas que possam apoiar um cuidado mais individualizado e baseado em evidências.” A companhia informou que submeteu o pedido de registro da CagriSema à agência regulatória dos Estados Unidos, a Food and Drug Administration (FDA), em dezembro do ano passado, mas o tratamento em investigação ainda não foi aprovado. “No Brasil, a segurança e eficácia de CagriSema agora aguardam avaliação da Anvisa. Não há garantia de que o medicamento investigacional venha a ser disponibilizado comercialmente para a indicação submetida”, disse, em nota, a Novo. O que é CagriSema? Medicamento em teste da Novo Nordisk que combina uma dose fixa de cagrilintida , um análogo de amilina de longa ação, e semaglutida , agonista do receptor de GLP-1 que também está presente na caneta emagrecedora Wegovy. Como o medicamento em teste é usado? Se aprovada, será administrada por caneta injetável uma vez por semana. Quais foram os eventos adversos observados? Os eventos adversos foram predominantemente gastrointestinais, como náusea, constipação e vômito, em sua maioria transitórios e de intensidade leve a moderada, segundo a farmacêutica.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Novo Nordisk pede à Anvisa aprovação de novo remédio contra obesidade",
+          "url": "https://noticias.uol.com.br/saude/ultimas-noticias/redacao/2026/12/09/novo-nordisk-pede-a-anvisa-aprovacao-de-novo-remedio-contra-obesidade.ghtm",
+          "dominio": "noticias.uol.com.br",
+          "data": "Wed, 09 Dec 2026 14:00:00 GMT",
+          "trecho": "A Novo Nordisk pediu registro do CagriSema à Anvisa. Remédio injetável semanal mostrou perda de peso de até 30% em estudos clínicos.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Anvisa aprova primeiro medicamento contra obesidade produzido no Brasil — Agência Gov",
+          "url": "https://agenciagov.ebc.com.br/noticias/202612/anvisa-aprova-duas-novas-canetas-de-semaglutida",
+          "dominio": "agenciagov.ebc.com.br",
+          "data": "Mon, 07 Dec 2026 01:00:00 GMT",
+          "trecho": "Anvisa aprova primeiro medicamento contra obesidade produzido no Brasil Um dos medicamentos é o primeiro autorizado no Brasil para o controle de peso, enquanto o outro é indicado para o tratamento de diabetes Anvisa aprova primeiro medicamento contra obesidade produzido no Brasil A Agência Nacional de Vigilância Sanitária (Anvisa) aprovou nesta segunda-feira (7/12) o registro de dois novos medicamentos agonistas do receptor de GLP-1 que têm como princípio ativo a semaglutida. [...] Um deles é o primeiro medicamento fabricado no Brasil aprovado para o controle de peso. O produto, Ozivy, tem o mesmo nome de outro medicamento já aprovado no país para o tratamento de diabetes e foi desenvolvido por comparabilidade com o Wegovy O registro foi concedido ao laboratório EMS/SA (CNPJ: 57.507.378/0003-65). O produto será produzido no Brasil, com insumo farmacêutico ativo (IFA) fabricado na China. ",
+          "completo": "Anvisa aprova primeiro medicamento contra obesidade produzido no Brasil Um dos medicamentos é o primeiro autorizado no Brasil para o controle de peso, enquanto o outro é indicado para o tratamento de diabetes Anvisa aprova primeiro medicamento contra obesidade produzido no Brasil A Agência Nacional de Vigilância Sanitária (Anvisa) aprovou nesta segunda-feira (7/12) o registro de dois novos medicamentos agonistas do receptor de GLP-1 que têm como princípio ativo a semaglutida. Um deles é o primeiro medicamento fabricado no Brasil aprovado para o controle de peso. O produto, Ozivy, tem o mesmo nome de outro medicamento já aprovado no país para o tratamento de diabetes e foi desenvolvido por comparabilidade com o Wegovy O registro foi concedido ao laboratório EMS/SA (CNPJ: 57.507.378/0003-65). O produto será produzido no Brasil, com insumo farmacêutico ativo (IFA) fabricado na China. Já o Glinovy, da empresa Libbs Farmacêutica, é indicado para o tratamento de diabetes tipo 2. O medicamento será produzido pela Onesource Specialty Pharma Limite, na Índia, a partir de IFA fabricado na China. Antibióticos proibidos Também nesta segunda, a Anvisa suspendeu o lote DFF4088A do medicamento que reúne amoxicilina 500 mg + clavulanato de potássio 125 mg, fabricado pela Ranbaxy Farmacêutica Ltda. (CNPJ: 73.663.650/0001-90). O produto não pode ser comercializado nem distribuído. O lote está sendo recolhido voluntariamente pela empresa, após análises laboratoriais terem identificado problemas com os comprimidos: alteração da cor dos comprimidos, resultados analíticos fora de especificação para teor, dissolução e uniformidade do componente clavulanato, além de blísteres estufados. Outro antibiótico que teve a comercialização, a distribuição e o uso suspensos é o Hytamicina (sulfato de gentamicina 40mg/mL) injetável, fabricado pela Hypofarma - Instituto de Hypodermia e Farmácia Ltda. (CNPJ 17.174.657/0001-78). Foram observadas partículas estranhas em unidades do produto, que deve ser recolhido. A medida atinge os seguintes lotes do medicamento: 25091503; 25101513; 25111514 e 25111737. Fabricado pela mesma empresa, o lote 26081432 do cloridrato de dobutamina - 12,5 mg/mL, solução injetável, caixa com 10 ampolas de vidro âmbar de 20 mL, também deve ser recolhido. Houve a confirmação de desvio de qualidade no medicamento, com a identificação de partículas suspensas nas ampolas. Diluentes sem registro Por fim, a Anvisa determinou a apreensão de todos os lotes dos seguintes produtos da marca Bacwater: Kit Diluente Nasal, Água com Ácido Acético e Água Bacteriostática. Os itens, vendidos no site https://bacwater.com.br , não têm registro, notificação ou cadastro na Agência. A investigação identificou a oferta dos produtos para comercialização direta ao consumidor, inclusive em kits, com indicação de estoque disponível, preços e envio para todo o território nacional, sem a apresentação dos respectivos números de regularização sanitária ou da identificação do fabricante e do responsável pela fabricação. Também na segunda-feira, foram suspensas pela Anvisa a comercialização, a distribuição, a importação, a propaganda e o uso de diversos dispositivos médicos registrados no Brasil pela empresa Surgical Line -Comércio de Produtos Hospitalares Ltda - CNPJ: 07.330.175/0001-06. A suspensão ocorre após inspeção sanitária nas dependências da fabricante internacional, RF Medical Co., Ltd., que resultou no cancelamento da Certificação de Boas Práticas de Fabricação da empresa após ter sido detectado descumprimento das Boas Práticas de Fabricação aplicáveis a produtos para saúde. Os produtos suspensos são os seguintes: \\- Cateter Multipolar para Ablação Endovenosa por Radiofrequência VeinClear - (lotes a partir de 27/08/2026); \\- Cânulas para Biópsia - (lotes a partir de 27/08/2026); \\- Introdutores Canulados A para cânulas de biópsia - (lotes a partir de 27/08/2026); \\- Introdutores Canulados I para cânulas de biópsia - (lotes a partir de 27/08/2026); \\- Kit Cânulas VP - (lotes a partir de 27/08/2026); \\- Kit Cânulas VPT - (lotes a partir de 27/08/2026); \\- Sistema de Ablação por Rádiofrequência - (lotes a partir de 27/08/2026); \\- V-Guide - (lotes a partir de 27/08/2026); Link: https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-duas-novas-canetas-de-semaglutida A reprodução é gratuita desde que citada a fonte",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Anvisa aprova medicamento da EMS contra obesidade - Times Brasil | CNBC",
+          "url": "https://timesbrasil.com.br/empresas-e-negocios/ciencias-e-saude/anvisa-aprova-medicamento-da-ems-para-tratamento-da-obesidade",
+          "dominio": "timesbrasil.com.br",
+          "data": "Mon, 07 Dec 2026 19:42:23 GMT",
+          "trecho": "Siga o Times Brasil - Licenciado Exclusivo CNBC no Ciências e Saúde Anvisa aprova medicamento da EMS para tratamento da obesidade Publicado 07/12/2026 • 16:42 Atualizado há 17 horas BREAKING NEWS: Vendedores de chips da Nvidia priorizam negócios com data centers nos EUA diante das restrições às exportações para a China KEY POINTS Anvisa/Divulgação [...] A Agência Nacional de Vigilância Sanitária (Anvisa) concedeu o registro ao Ozivy, medicamento da farmacêutica EMS indicado para o tratamento da obesidade. A autorização foi divulgada em despacho publicado nesta segunda-feira (7) no Diário Oficial da União (DOU). Com a aprovação, a empresa poderá fabricar o medicamento nas dosagens de 1,7 mg e 2,4 mg. Leia mais: Anvisa afasta diretor do comando da fiscalização após denúncias envolvendo canetas emagrecedoras [...] Tudo sobre como vai funcionar a bolsa americana na madrugada e como o mercado",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Salário mínimo deve ir a mil setecentos e quarenta e um reais.",
+    "gancho_tela": "R$ 1.741 em 2027",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "O salário mínimo de dois mil e vinte e sete deverá ser de mil setecentos e quarenta e um reais, segundo projeção do governo federal. O valor representa um reajuste de sete vírgula quatro por cento a partir de primeiro de janeiro.",
+        "tela": "Salário mínimo de R$ 1.741 em 2027",
+        "editoria": "economia",
+        "destaque": "R$ 1.741",
+        "imagens": [
+          "brazilian real banknotes",
+          "shopping cart with groceries"
+        ],
+        "imagem_ia": "a brazilian banknote of one hundred reais on a wooden table, soft morning light",
+        "contexto": "de valor projetado para o salário mínimo",
+        "imagem_prompt": "brazilian real banknotes"
+      },
+      {
+        "noticia": 3,
+        "fala": "E tem mais: o Senado deve votar nesta quarta-feira a Proposta de Emenda à Constituição do ajuste fiscal. O texto prevê corte de gastos públicos e de emendas parlamentares.",
+        "tela": "Senado vota PEC do ajuste fiscal",
+        "editoria": "política",
+        "destaque": "PEC do ajuste",
+        "imagens": [
+          "brazilian congress building brasilia",
+          "senate building interior brasilia"
+        ],
+        "imagem_ia": "the national congress building in brasilia under a clear blue sky, architectural photography",
+        "contexto": "para corte de gastos públicos",
+        "imagem_prompt": "brazilian congress building brasilia"
+      },
+      {
+        "noticia": 2,
+        "fala": "No Brasil: comerciários de São Paulo fecharam acordo com dez setores para implantar a escala cinco por dois a partir de dezesseis de dezembro.",
+        "tela": "Comerciários adotam escala 5x2 em São Paulo",
+        "editoria": "Brasil",
+        "destaque": "Escala 5x2",
+        "imagens": [
+          "busy shopping street in Sao Paulo",
+          "retail store interior with customers"
+        ],
+        "imagem_ia": "a bustling commercial street in downtown sao paulo with pedestrians and storefronts, daytime",
+        "contexto": "",
+        "imagem_prompt": "busy shopping street in Sao Paulo"
+      },
+      {
+        "noticia": 4,
+        "fala": "No mundo: um forte temporal atingiu Assunção, no Paraguai, deixando pelo menos onze mortos, além de ampla destruição e falta de energia na região central.",
+        "tela": "Temporal no Paraguai deixa 11 mortos",
+        "editoria": "mundo",
+        "destaque": "11 mortos",
+        "imagens": [
+          "heavy rainstorm in a city street",
+          "fallen trees after storm damage"
+        ],
+        "imagem_ia": "a city street in asuncion flooded after a heavy storm, overcast sky, documentary style",
+        "contexto": "",
+        "imagem_prompt": "heavy rainstorm in a city street"
+      }
+    ],
+    "titulo": "Salário mínimo de R$ 1.741 em 2027 | Giro 60",
+    "descricao": "Governo projeta salário mínimo de mil setecentos e quarenta e um reais para dois mil e vinte e sete. Confira as principais notícias do dia no Giro 60.",
+    "pergunta": "Qual dessas notícias mais mexe com você?",
+    "hashtags": [
+      "salariominimo",
+      "economia",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 61,
+  "alertas": [
+    "abertura longa (12 palavras; o ideal é até 9)"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-09T18:37:16.364Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-09T18:40:35.528Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-09T18:40:56.889Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-09T18:41:01.625Z",
+      "acao": "revisor: texto seguro em pergunta"
+    },
+    {
+      "ts": "2026-12-09T18:41:18.923Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-09T18:41:18.926Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-09T18:41:18.926Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: abertura: Abertura: comece com o fato mais forte do giro, em vez de uma projeção salarial que já aparece logo na primeira cena."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): abertura longa (12 palavras; o ideal é até 9)",
+      "ficou assim (forma, não conteúdo): revisor: abertura: Abertura: comece com o fato mais forte do giro, em vez de uma projeção salarial que já aparece logo na primeira cena."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (2 problemas)",
+      "ajustar (2 problemas)",
+      "texto_seguro (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-09T18:41:18.923Z"
+  },
+  "versao": 3,
+  "texto_seguro": [
+    "pergunta"
+  ],
+  "aprovada_em": "2026-12-09T18:41:18.926Z",
+  "producao_pedida": "2026-12-09T18:41:18.926Z"
+}
