@@ -56,3 +56,6 @@
 - Dólar/Selic/IPCA na manchete de economia → gráfico da série do BC que se desenha com a fala (linha no número dito, bolha com valor e data). Notícia do Brasil com 1 estado citado → mapa do IBGE: Brasil → estado (no nome dito) → cidade em vermelho. Sem imagem nessas cenas; falhou a API, volta ao cartão/foto.
 - Faixa vermelha de transição em toda cena, logo que "bate" na abertura e botão "SEGUE O CANAL" pulsando no fim. Config: `dados_oficiais`, `graficos`, `mapas`.
 - Ficou de fora (precisa de decisão): crachá com nome e cargo de quem é citado (cargo errado na tela é erro factual; exige campo novo no roteiro checado por código).
+
+## 09/12/2026 — vídeo aprovado à mão agora se agenda sozinho [motor]
+- No E Você? uma história aprovada pelo Igor nunca saiu: o robô esperava um 2º clique em "agendar". Com `revisor: sozinho`, o ✅ Aprovar vídeo agora marca `revisor_agendar` e o agendamento automático põe no horário da edição; os botões continuam para mudar. Editor desligado: nada muda. +1 teste.
