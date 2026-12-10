@@ -1,0 +1,753 @@
+{
+  "id": "G261210-2",
+  "criada_em": "2026-12-10T18:37:13.878Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-12-10T21:30:00.000Z",
+    "largada": "2026-12-10T18:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-11T03:37:13.878Z",
+  "tema": "Abono salarial de 2027 começa a ser pago em fevereiro · Fim do prazo extra para CNH vencida exige renovação de condutores · INSS autoriza realização de perícia médica domiciliar para segurados com limitação · Projeções meteorológicas indicam que 2027 pode registrar recorde histórico de temperatura",
+  "noticias": [
+    {
+      "manchete": "Abono salarial 2027 começa a ser pago dia 15 de fevereiro",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/abono-salarial-2027-comeca-ser-pago-dia-15-de-fevereiro",
+      "assunto": "Abono salarial de 2027 começa a ser pago em fevereiro",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O abono salarial de 2027 começa a ser pago em 15 de fevereiro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "Poder360",
+              "bhaz.com.br",
+              "Agência Brasil",
+              "itcnet.com.br",
+              "legisweb.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O Ministério do Trabalho e Emprego divulgou o calendário em 9 de dezembro de 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Poder360",
+              "legisweb.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O governo estima pagar R$ 33,3 bilhões a 25,4 milhões de trabalhadores.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              4,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Poder360",
+              "itcnet.com.br",
+              "legisweb.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A consulta ao valor e à data de pagamento abre em 5 de fevereiro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Poder360",
+              "itcnet.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O abono salarial PIS/Pasep de 2027 começa a ser pago em 15 de fevereiro, segundo o Ministério do Trabalho e Emprego.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "09/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, amplamente confirmada por múltiplas fontes oficiais e jornalísticas, e sem divergências.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Abono salarial de 2027 começa a ser pago em 15 de fevereiro",
+          "url": "https://www.poder360.com.br/poder-economia/abono-salarial-de-2027-comeca-a-ser-pago-em-15-de-fevereiro",
+          "dominio": "poder360.com.br",
+          "data": "Wed, 09 Dec 2026 23:53:51 GMT",
+          "trecho": "Abono salarial de 2027 começa a ser pago em 15 de fevereiro Governo estima pagar R$ 33,3 bilhões a 25,4 milhões de trabalhadores; consulta do PIS/Pasep abre em 5 de fevereiro O abono salarial PIS/Pasep de 2027 começa a ser pago em 15 de fevereiro aos trabalhadores nascidos em janeiro. O MTE (Ministério do Trabalho e Emprego) divulgou o calendário nesta 4ª feira (9.dez.2026). Os pagamentos vão até 16 de agosto, quando recebe o último grupo, de nascidos em novembro e dezembro. [...] O ministério estima pagar R$ 33,3 bilhões a 25,4 milhões de trabalhadores. A consulta ao valor e à data de pagamento abre em 5 de fevereiro, no aplicativo Carteira de Trabalho Digital e no portal gov.br. O dinheiro pode ser sacado até 30 de dezembro de 2027. As datas seguem a regra fixa criada pela Resolução Codefat/MTE nº 1.032, de dezembro de 2025: os pagamentos começam no dia 15 de cada mês ou no dia útil se",
+          "completo": "Abono salarial de 2027 começa a ser pago em 15 de fevereiro Governo estima pagar R$ 33,3 bilhões a 25,4 milhões de trabalhadores; consulta do PIS/Pasep abre em 5 de fevereiro O abono salarial PIS/Pasep de 2027 começa a ser pago em 15 de fevereiro aos trabalhadores nascidos em janeiro. O MTE (Ministério do Trabalho e Emprego) divulgou o calendário nesta 4ª feira (9.dez.2026). Os pagamentos vão até 16 de agosto, quando recebe o último grupo, de nascidos em novembro e dezembro. O ministério estima pagar R$ 33,3 bilhões a 25,4 milhões de trabalhadores. A consulta ao valor e à data de pagamento abre em 5 de fevereiro, no aplicativo Carteira de Trabalho Digital e no portal gov.br. O dinheiro pode ser sacado até 30 de dezembro de 2027. As datas seguem a regra fixa criada pela Resolução Codefat/MTE nº 1.032, de dezembro de 2025: os pagamentos começam no dia 15 de cada mês ou no dia útil seguinte. Os nascidos em fevereiro recebem a partir de 15 de março. Depois, os pagamentos são feitos em duplas de meses: março e abril em 15 de abril; maio e junho em 17 de maio; julho e agosto em 15 de junho; setembro e outubro em 15 de julho; novembro e dezembro em 16 de agosto. Em maio e agosto, o depósito passa para a 2ª feira seguinte porque o dia 15 cai num sábado e num domingo. Quem tem direito O abono de 2027 se refere ao ano de 2025. Para receber, o trabalhador precisa: - estar inscrito no PIS/Pasep há pelo menos 5 anos, contados do primeiro emprego com empregador contribuinte; - ter trabalhado ao menos 30 dias em 2025, seguidos ou não; - ter recebido remuneração média mensal de até R$ 2.874 em 2025; - ter os dados informados corretamente pelo empregador no eSocial. O valor é proporcional aos meses trabalhados em 2025 e chega a 1 salário mínimo para quem trabalhou o ano inteiro. Teto de renda menor O limite de R$ 2.874 resulta da Emenda Constitucional 135, de 2024, aprovada no pacote de corte de gastos. Antes dela, tinha direito ao abono quem ganhava até 2 salários mínimos no ano-base. Desde 2026, o teto é corrigido só pela inflação medida pelo INPC (Índice Nacional de Preços ao Consumidor), enquanto o mínimo continua tendo aumento real. Pela regra antiga, o limite para 2025 seria de R$ 3.036, o dobro do mínimo daquele ano (R$ 1.518). Com a nova regra, fica R$ 162 abaixo disso. A diferença tende a crescer a cada ano. A emenda estabelece que o teto não pode ficar abaixo de 1,5 salário mínimo. O número de beneficiários estimado para 2027 é igual ao do ano anterior. Em 2026, 25,4 milhões de trabalhadores tinham direito ao abono quando a consulta foi aberta, em fevereiro. Até agora, o governo pagou R$ 33,1 bilhões referentes ao ano-base 2024. Segundo o MTE, 265.180 pessoas ainda não sacaram o benefício, o que soma R$ 291,1 milhões. O prazo termina em 30 de dezembro de 2026. Como receber A Caixa paga os trabalhadores vinculados ao PIS (iniciativa privada), de preferência por crédito em conta-corrente, poupança ou conta digital do banco. Quem não tem conta recebe por uma poupança social digital, movimentada pelo aplicativo Caixa Tem, ou saca em agências, lotéricas, terminais de autoatendimento e correspondentes Caixa Aqui. O Banco do Brasil paga os vinculados ao Pasep (servidores públicos), de preferência por crédito em conta. Quem não é correntista pode receber por TED ou Pix. Sem chave Pix, o saque é feito nas agências. Dúvidas podem ser tiradas pelo telefone 158, do MTE.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Abono salarial 2027 começa a ser pago em fevereiro; veja calendário",
+          "url": "https://bhaz.com.br/noticias/abono-salarial-2027-comeca-a-ser-pago-em-fevereiro",
+          "dominio": "bhaz.com.br",
+          "data": "Thu, 10 Dec 2026 14:00:00 GMT",
+          "trecho": "O pagamento do abono salarial de 2027, referente ao ano-base 2025, começa em 15 de fevereiro. O calendário vai até agosto.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Abono salarial 2027 começa a ser pago dia 15 de fevereiro - Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/abono-salarial-2027-comeca-ser-pago-dia-15-de-fevereiro",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Thu, 10 Dec 2026 12:00:00 GMT",
+          "trecho": "O calendário de pagamento do abono social 2027, referente ao ano-base 2025, começará no dia 15 de fevereiro. Segundo o Ministério do Trabalho e Emprego,",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "abono salarial 2027 começa a ser pago em 15 de fevereiro a 25,4 milhões de trabalhadores",
+          "url": "https://itcnet.com.br/lt/central_noticia.php?cod=57163&titulo=ABONO-SALARIAL-2027-COME%C3%87A-A-SER-PAGO-EM-15-DE-FEVEREIRO-A-25%2C4-MILH%C3%95ES-DE-TRABALHADORES",
+          "dominio": "itcnet.com.br",
+          "data": "Thu, 10 Dec 2026 15:00:00 GMT",
+          "trecho": "Consulta ao benefício estará disponível a partir de 5 de fevereiro.O Abono Salarial 2027 começa a ser pago em 15 de fevereiro aos trabalhadores nascidos em",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Abono Salarial 2027 começa a ser pago em 15 de fevereiro a 25,4 milhões de trabalhadores",
+          "url": "https://www.legisweb.com.br/noticia?id=35155",
+          "dominio": "legisweb.com.br",
+          "data": "Thu, 10 Dec 2026 13:00:00 GMT",
+          "trecho": "O Abono Salarial 2027 começa a ser pago em 15 de fevereiro aos trabalhadores nascidos em janeiro, conforme calendário divulgado nesta quarta-feira (9) pelo",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    },
+    {
+      "manchete": "Prazo extra para CNH vencida acabou; veja como renovar de graça",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/carros/noticia/2026/12/10/prazo-extra-cnh.ghtml",
+      "assunto": "Fim do prazo extra para CNH vencida exige renovação de condutores",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O prazo extra para a renovação de CNHs vencidas terminou nesta quarta-feira, 9 de dezembro de 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "em.com.br",
+              "UOL",
+              "Veja"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "Os condutores com CNHs alcançadas pela prorrogação excepcional têm até 8 de janeiro de 2027 para concluir a renovação.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "em.com.br",
+              "diariodocentrodomundo.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Após o encerramento do prazo extraordinário, os motoristas passam a contar com o período regular de 30 dias para concluir a renovação conforme as regras do Contran.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "ndmais.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O prazo extra para renovar CNHs vencidas terminou em 9 de dezembro de 2026, sendo que motoristas afetados ganharam prazo até 8 de janeiro de 2027 ou período regular de 30 dias para concluir o procedimento.",
+        "ressalvas": "A manchete menciona renovação de graça, mas as matérias fornecidas não detalham se o processo é gratuito.",
+        "lados": "",
+        "data_do_fato": "09/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias recentes de dezembro de 2026.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Prazo extra para renovar CNH vencida termina nesta quarta-feira (9/12)",
+          "url": "https://www.em.com.br/nacional/2026/12/7551576-prazo-extra-para-renovar-cnh-vencida-termina-nesta-quarta-feira-9-12.html",
+          "dominio": "em.com.br",
+          "data": "Wed, 09 Dec 2026 18:00:00 GMT",
+          "trecho": "os condutores têm até 8 de janeiro de 2027 para concluir a renovação e evitar penalidades nas fiscalizações.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Prazo extra para renovar CNH vencida termina nesta quarta (9)",
+          "url": "https://www.redetv.uol.com.br/prazo-extra-para-renovar-cnh-vencida-termina-nesta-quarta-9-veja-regras-para-gratuidade",
+          "dominio": "redetv.uol.com.br",
+          "data": "Wed, 09 Dec 2026 20:00:00 GMT",
+          "trecho": "A partir do encerramento do prazo extraordinário, os motoristas passam a contar com o período regular de 30 dias para concluir a renovação. Desde o início de",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Contran amplia validade de CNHs vencidas após nova lei e motoristas ...",
+          "url": "https://ndmais.com.br/transito/contran-amplia-validade-de-cnhs-vencidas-e-da-prazo-extra",
+          "dominio": "ndmais.com.br",
+          "data": "Tue, 08 Dec 2026 18:00:00 GMT",
+          "trecho": "Após o fim do prazo excepcional, o condutor terá 30 dias para renovar a habilitação, conforme as regras estabelecidas pelo Contran. Contran amplia validade de",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Prazo extra da CNH chega ao fim; veja quem ainda tem tempo para renovar",
+          "url": "https://www.diariodocentrodomundo.com.br/essencial/prazo-extra-da-cnh-chega-ao-fim-veja-quem-ainda-tem-tempo-para-renovar",
+          "dominio": "diariodocentrodomundo.com.br",
+          "data": "Thu, 10 Dec 2026 01:00:00 GMT",
+          "trecho": "Motoristas com CNH alcançada pela prorrogação excepcional têm até 8 de janeiro de 2027 para renovar o documento sem deixar de dirigir.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "O que muda para motoristas acima de 50 e 70 anos com a renovação ...",
+          "url": "https://quatrorodas.abril.com.br/auto-servico/o-que-muda-motoristas-acima-50-e-70-anos-renovacao-automatica-cnh",
+          "dominio": "quatrorodas.abril.com.br",
+          "data": "Mon, 07 Dec 2026 18:00:00 GMT",
+          "trecho": "Há prazo extra para quem tem a CNH vencendo em 2026? A Deliberação nº 279/2026 do Contran prorrogou até 9 de dezembro de 2026 a validade das CNHs e das ACCs",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Perícia médica poderá ser realizada em casa ou no hospital para segurados do INSS que tiverem dificuldade de locomoção",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/10/pericia-medica-podera-ser-realizada-em-casa-ou-no-hospital-para-segurados-do-inss-que-tiverem-dificuldade-de-locomocao.ghtml",
+      "assunto": "INSS autoriza realização de perícia médica domiciliar para segurados com limitação",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Ministério da Previdência Social e o INSS estabeleceram regras para a realização de perícia médica em domicílio ou no hospital para segurados com dificuldade de locomoção.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "canalmynews.com.br",
+              "gov.br",
+              "legisweb.com.br",
+              "coad.com.br",
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A medida foi oficializada por meio da Portaria nº 1.678 publicada no Diário Oficial da União.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": true,
+            "veiculos": [
+              "gov.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O pedido pode ser feito pelo próprio segurado ou por seu representante legal com apresentação de documentos comprobatórios.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "gov.br",
+              "legisweb.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O INSS e o Ministério da Previdência Social autorizaram a realização de perícia médica em casa ou no hospital para segurados que tiverem dificuldade de locomoção, conforme portaria publicada no Diário Oficial da União.",
+        "ressalvas": "A concessão do atendimento externo depende de avaliação dos critérios por um médico perito.",
+        "lados": "",
+        "data_do_fato": "09/12/2026",
+        "veredito": "PASSA",
+        "motivo": "Fato recente, confirmado por fontes oficiais e portaria publicada, sem extrapolações.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "INSS libera perícia médica em casa ou no hospital para segurados com dificuldade de locomoção",
+          "url": "https://canalmynews.com.br/mynews-previdencia/inss-libera-pericia-medica-em-casa-ou-no-hospital-para-segurados-com-dificuldade-de-locomocao",
+          "dominio": "canalmynews.com.br",
+          "data": "Wed, 09 Dec 2026 18:00:00 GMT",
+          "trecho": "INSS passa a permitir perícia médica em domicílio ou hospital para segurados com dificuldade de locomoção em todo o país. A medida foi oficializada nesta quarta",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Perícia médica poderá ser realizada em casa ou no hospital para segurados que tiverem dificuldade de locomoção — Ministério da Previdência Social",
+          "url": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/pericia-medica-podera-ser-realizada-em-casa-ou-no-hospital-para-segurados-que-tiverem-dificuldade-de-locomocao",
+          "dominio": "gov.br",
+          "data": "Wed, 09 Dec 2026 17:08:00 GMT",
+          "trecho": "Perícia médica poderá ser realizada em casa ou no hospital para segurados que tiverem dificuldade de locomoção A partir desta quarta-feira (9), o Ministério da Previdência Social estabelece regras para realizar atendimento pericial fora das Agências da Previdência Social (APS). A medida permite que a perícia seja feita em domicílios ou hospitais para segurados com dificuldade de locomoção ou que enfrentam problemas de acessibilidade na agência de referência. Os detalhes estão na Portaria nº 1.678, no Diário Oficial da União (DOU), que cria a Perícia Externa. [...] A concessão do atendimento externo considera quatro critérios, avaliados por um médico perito: a natureza e a intensidade das limitações de saúde; a dificuldade de locomoção; as condições de acessibilidade do trajeto até a APS; e outras circunstâncias que possam tornar o deslocamento difícil ou custoso. No caso de hospital, é p",
+          "completo": "Notícias Perícia médica poderá ser realizada em casa ou no hospital para segurados que tiverem dificuldade de locomoção Perícia Externa INSS - Atendimento domiciliar ou hospitalar A partir desta quarta-feira (9), o Ministério da Previdência Social estabelece regras para realizar atendimento pericial fora das Agências da Previdência Social (APS). A medida permite que a perícia seja feita em domicílios ou hospitais para segurados com dificuldade de locomoção ou que enfrentam problemas de acessibilidade na agência de referência. Os detalhes estão na Portaria nº 1.678, no Diário Oficial da União (DOU), que cria a Perícia Externa. A concessão do atendimento externo considera quatro critérios, avaliados por um médico perito: a natureza e a intensidade das limitações de saúde; a dificuldade de locomoção; as condições de acessibilidade do trajeto até a APS; e outras circunstâncias que possam tornar o deslocamento difícil ou custoso. No caso de hospital, é preciso indicar o endereço e a comprovação da internação. No entanto, não é necessário que o segurado esteja internado ou acamado para solicitar a nova modalidade. A análise considera o conjunto das provas. WhatsApp Seguir O pedido pode ser feito pelo próprio requerente do benefício ou por seu representante legal, mediante apresentação de documentos que comprovem as condições de saúde e as limitações funcionais que justificam a solicitação. Após a avaliação dos requisitos, os casos considerados elegíveis serão encaminhados à Divisão Regional de Perícia Médica Federal responsável pela região onde o segurado se encontra. A unidade ficará encarregada de organizar e realizar o atendimento externo. Se o pedido não for aprovado, a decisão deverá ser fundamentada e comunicada ao interessado, que poderá dar continuidade ao atendimento pelas modalidades convencionais de perícia médica.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "INSS poderá realizar perícia médica na residência ou no hospital do segurado",
+          "url": "https://www.legisweb.com.br/noticia?id=35136",
+          "dominio": "legisweb.com.br",
+          "data": "Wed, 09 Dec 2026 18:00:00 GMT",
+          "trecho": "Solicitação: poderá ser feita pelo próprio segurado ou por seu representante legal, mediante apresentação de documentos que comprovem as condições de saúde e as",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Perícia médica poderá ser realizada em casa ou no hospital para segurados que tiverem dificuldade de locomoção",
+          "url": "https://www.coad.com.br/home/noticias-detalhe/141034/pericia-medica-podera-ser-realizada-em-casa-ou-no-hospital-para-segurados-que-tiverem-dificuldade-de-locomocao",
+          "dominio": "coad.com.br",
+          "data": "Thu, 10 Dec 2026 12:00:00 GMT",
+          "trecho": "A medida permite que a perícia seja feita em domicílios ou hospitais para segurados com dificuldade de locomoção ou que enfrentam problemas de acessibilidade",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Perícia médica poderá ser realizada em casa ou no hospital para segurados do INSS que tiverem dificuldade de locomoção",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPbXpVRk9aMFNpVHBiM2JaMmc3ZDg2OWZKNDhFQmFaa3hqQlRZNXgyaTNFSFE5elI5aHNLU2k3dWZfeGd2Ym0tdHplV2J1WTJEUHhoU0tLWTFSTDF6ZXZKTGZCUVFBX1lMWHQzYVJ5Q1Z4WnlCeU1kbVQwYU1DN3licEpwN0JfTkxYeFlEblhtTzNkVzJMRERkYTNndHdRRm5QMkRkdFRDYkdXNjU2WnBDUFphdzlnSG5uTDY0ckRReHVfWWp1SzVXdmJybExKVS1rbWZjcjBORW1EbzhSS2pyQk1KdlRsOXhnVGJMd2hFSFUwWlc3Y1M5RWlrYTlXZHduODE00gGSAkFVX3lxTE1oLTFaRVFiNmVDNFk3QkNMdW9KVGZZSURyQm9VZnNQNVNVNWZlckZLOUVGb2haR0tucDEwVVl1NW1ycXhFOFZ6LUFFVlktN20za253b2FxRE5WUnJjYVhweXJjN21ueHBjM2VSMFYyTFlVeGNxbThKaHAyUUhEdV96SGM3dlo1MDN3Y3dPWTN1OGpVSTFPTTIydEU2MG9zYUVZbEZ4c2JLUmFFLTdZdEZQTms0VmRvU29uamI4T1pqMk1XNjFZMUpWMU5yRi1sbzZTWXN2a3l3bFN0bW1wdjFqU2VocGZSV2RXNkNVTUdQdVBGMFEySkxtMkZONzJYRHJSb0ttdk4yWnJQSk43dWJZMVE?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-10",
+          "trecho": "Perícia médica poderá ser realizada em casa ou no hospital para segurados do INSS que tiverem dificuldade de locomoção",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "A previsão que mostra 2027 como o ano 'mais quente' da história do planeta, segundo meteorologistas",
+      "veiculo": "BBC News Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c9j3kgegl58eo?at_medium=RSS&at_campaign=rss",
+      "assunto": "Projeções meteorológicas indicam que 2027 pode registrar recorde histórico de temperatura",
+      "editoria": "saúde e ciência",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O ano de 2027 será muito provavelmente o mais quente já registrado no mundo, segundo meteorologistas do Met Office.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "BBC",
+              "UOL",
+              "portalclubenews.com"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "As temperaturas globais médias em 2027 ficarão entre 1,58 e 1,82°C acima da média registrada entre 1850 e 1900, ultrapassando o recorde de 2024.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "BBC",
+              "UOL",
+              "portalclubenews.com"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A previsão aponta para uma temperatura média global estimada em 1,7°C acima dos níveis pré-industriais.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "BBC",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "Segundo meteorologistas do Met Office do Reino Unido, 2027 será muito provavelmente o ano mais quente da história do planeta, com temperaturas globais médias projetadas entre 1,58 e 1,82°C acima dos níveis pré-industriais.",
+        "ressalvas": "Trata-se de uma projeção meteorológica de longo prazo e sujeita a margens de incerteza.",
+        "lados": "",
+        "data_do_fato": "10/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, baseada em previsões oficiais do Met Office divulgadas na data atual, e está devidamente confirmada pelas fontes fornecidas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "A previsão que mostra 2027 como o ano 'mais quente' a ser registrado na história do planeta, segundo meteorologistas - BBC News Brasil",
+          "url": "https://www.bbc.com/portuguese/articles/c9j3kgegl58eo",
+          "dominio": "bbc.com",
+          "data": "Thu, 10 Dec 2026 08:44:09 GMT",
+          "trecho": "A previsão que mostra 2027 como o ano 'mais quente' a ser registrado na história do planeta, segundo meteorologistas O ano de 2027 será \"muito provavelmente\" o mais quente já registrado no mundo, segundo meteorologistas do Met Office — o serviço de previsão do tempo do Reino Unido. A previsão é que as temperaturas globais médias fiquem entre 1,58 e 1,82°C acima da média registrada entre 1850 e 1900, ultrapassando o recorde atual – estabelecido em 2024 – por uma margem significativa. [...] O que os números mostram? Eles estimam que o resultado mais provável para 2027 seja uma temperatura média global 1,7°C acima dos níveis pré-industriais. No entanto, existe uma margem de incerteza — como acontece com qualquer previsão de longo prazo. Cientistas acreditam que a temperatura média global ficará entre 1,58 e 1,82 °C. Mesmo o limite inferior dessa faixa significaria temperaturas superiores ao",
+          "completo": "A previsão que mostra 2027 como o ano 'mais quente' a ser registrado na história do planeta, segundo meteorologistas Uma mulher está em frente a um mosteiro em Belém, durante uma onda de calor em Lisboa, Portugal. Crédito, AFP via Getty Images Article Information - - Author, - Published - Tempo de leitura: 3 min O ano de 2027 será \"muito provavelmente\" o mais quente já registrado no mundo, segundo meteorologistas do Met Office — o serviço de previsão do tempo do Reino Unido. A previsão é que as temperaturas globais médias fiquem entre 1,58 e 1,82°C acima da média registrada entre 1850 e 1900, ultrapassando o recorde atual – estabelecido em 2024 – por uma margem significativa. - Novo app da BBC News Brasil: receba nossos alertas, vídeos e análises. Baixe aqui na Google Play Store (Android) e aqui na App Store (iOS). Isso se deve em parte aos efeitos de aquecimento do El Niño mais forte já registrado, um fenômeno climático natural que atualmente se aproxima de seu pico no Pacífico. No entanto, os especialistas afirmam que a mudança climática induzida pelo homem, impulsionada pela queima de combustíveis fósseis, é a causa mais significativa. O que os números mostram? Cientistas do Met Office têm analisado modelos climáticos de longo prazo. Eles estimam que o resultado mais provável para 2027 seja uma temperatura média global 1,7°C acima dos níveis pré-industriais. No entanto, existe uma margem de incerteza — como acontece com qualquer previsão de longo prazo. Cientistas acreditam que a temperatura média global ficará entre 1,58 e 1,82 °C. Mesmo o limite inferior dessa faixa significaria temperaturas superiores ao recorde de 2024, de 1,55°C acima da média de 1850-1900. Já se 2027 terminar no topo dessa faixa, isso quebrará o recorde em 0,25 °C. O professor Adam Scaife lidera a equipe do Met Office responsável pelas previsões anuais de temperatura. Segundo ele, \"esta previsão é excepcional.\" \"O aumento a partir de 2026 é superior a 0,2°C. Isso pode parecer um número pequeno, mas o planeta está aquecendo aproximadamente essa quantidade a cada década, então temos um grande salto em um ano - uma diferença enorme em termos meteorológicos.\" Scaife afirma que seus colegas estão \"realmente chocados\" com essa previsão. El Niño ou mudanças climáticas? Pule Promoção app e continue lendo Fim da Promoção app O calor liberado pelo Oceano Pacífico durante um ano de El Niño tende a aumentar as temperaturas em todo o mundo. Scaife afirma: \"Uma boa regra prática é que cada grau de El Niño contribui com 0,1°C para a temperatura global do ano seguinte.\" \"Isso significa que, mesmo se desconsiderássemos os efeitos do El Niño, 2027 ainda seria um dos anos mais quentes já registrados devido ao aumento da concentração de gases de efeito estufa na atmosfera, o que eleva as temperaturas globais.\" Outros especialistas concordam. Friederike Otto, professora de Ciências Climáticas no Imperial College London, afirma: \"Embora o El Niño esteja contribuindo para o aumento dessas temperaturas projetadas, a causa principal é nossa dependência de combustíveis fósseis.\" \"Enquanto continuarmos queimando petróleo, carvão e gás e acrescentando carbono à nossa atmosfera, o planeta ficará mais quente, os eventos climáticos extremos irão piorar e recordes como estes continuarão sendo quebrados.\" O mundo vai violar o Acordo de Paris em 2027? O Acordo de Paris, assinado por quase 200 países na capital francesa em 2015, tem como objetivo limitar o aumento da temperatura global a 1,5°C acima dos níveis pré-industriais. O mundo ultrapassou esse limite em 2024. Em 2026, isso está perto de acontecer. A mais recente previsão indica que o limite voltará a ser ultrapassado em 2027. Tecnicamente, anos individuais não violam o acordo, sendo que a meta geralmente se refere a uma média de longo prazo ao longo de 20 anos. No entanto, o professor Stephen Belcher, cientista-chefe do Met Office, afirma que, \"dada a trajetória atual, é quase certo que o mundo atingirá 1,5°C \\[acima dos níveis pré-industriais] até o final desta década.\" - Usamos inteligência artificial para traduzir esta reportagem, originalmente escrita em inglês. O texto foi revisado por um jornalista da BBC antes da publicação. Saiba mais aqui sobre como a BBC está usando a inteligência artificial (link para texto em inglês).",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "2027 pode ser o ano mais quente já registrado, com média de 1,7ºC, diz serviço do Reino Unido",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/10/2027-pode-ser-o-ano-mais-quente-ja-registrado-com-media-de-17c-diz-servico-do-reino-unido.htm",
+          "dominio": "noticias.uol.com.br",
+          "data": "Thu, 10 Dec 2026 13:00:00 GMT",
+          "trecho": "A projeção para 2027 dá continuidade a uma sequência que inclui o recorde de 1,55ºC registrado em 2024. com temperaturas de pelo menos 1,4ºC",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "2027 pode ser o ano mais quente da história, apontam meteorologistas",
+          "url": "https://portalclubenews.com/2026/12/10/2027-pode-ser-o-ano-mais-quente-da-historia-apontam-meteorologistas",
+          "dominio": "portalclubenews.com",
+          "data": "Thu, 10 Dec 2026 14:00:00 GMT",
+          "trecho": "2027 pode ser o ano mais quente da história, apontam meteorologistas. Previsão indica que temperatura global poderá atingir até 1,82°C acima dos níveis pré",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Trabalho temporário não implica perda do Bolsa Família, diz ministro",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabalho-temporario-nao-implica-perda-do-bolsa-familia-diz-ministro",
+      "assunto": "Ministério confirma que trabalho temporário não cancela pagamento do Bolsa Família",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O ministro Wellington Dias afirmou que o trabalho temporário não implica a exclusão do Bolsa Família.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "bntonline.com.br",
+              "informanahora.com.br",
+              "Agência Brasil"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A declaração foi dada em uma quinta-feira, 10 de dezembro de 2026.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "informanahora.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O ministro Wellington Dias afirmou que o trabalho temporário não implica a perda do Bolsa Família.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "10/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas fontes e é recente.",
+        "ajustes": [
+          "rebaixei \"A declaração foi dada em uma quinta-feira, 10 de d…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Trabalho temporário não tira Bolsa Família, diz ministro - BnT Online",
+          "url": "https://bntonline.com.br/trabalho-temporario-nao-tira-bolsa-familia-diz-ministro",
+          "dominio": "bntonline.com.br",
+          "data": "Thu, 10 Dec 2026 14:00:00 GMT",
+          "trecho": "O ministro Wellington Dias afirmou que o aumento temporário de renda, por trabalhos sazonais, não implica exclusão do Bolsa Família. A declaração foi dada em",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Governo envia ajuda emergencial por fumaça de queimadas no Pará",
+          "url": "https://informanahora.com.br/noticia/15714/governo-envia-ajuda-emergencial-por-fumaca-de-queimadas-no-para.html",
+          "dominio": "informanahora.com.br",
+          "data": "Thu, 10 Dec 2026 15:00:00 GMT",
+          "trecho": "Trabalho temporário não implica perda do Bolsa Família, diz ministro. O ministro do Desenvolvimento e Assistência Social, Wellington Dias, afirmou nesta quinta-",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Aline Rocha leva medalha inédita para o país no Mundial do parabiatlo - Ponta Porã, MS",
+          "url": "https://www.pontaporaemdia.com.br/noticia/86926/aline-rocha-leva-medalha-inedita-para-o-pais-no-mundial-do-parabiatlo",
+          "dominio": "pontaporaemdia.com.br",
+          "data": "Thu, 10 Dec 2026 03:00:00 GMT",
+          "trecho": "Economia Trabalho temporário não implica perda do Bolsa Família, diz ministro. Mato Grosso do Sul Prêmio de Inovação reconhece projetos que promovem",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Trabalho temporário não implica perda do Bolsa Família, diz ministro",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYjVtWHpHZkVyekFvTXhqSHZQMWdveEs4b2RZVWVfdjJ0TGhyQmUxd3BQMHhzTUZ5ZnA2dENHNDJvMUNJX2c3cFhyNkY4RjhpNWZlcXVHRlQ5MlhxUFpsSXJvTlBhakVnSnlkNGxNM19GWUMyU2QyenJGck1qV2VYVWU3UklVV0hhbndSVXZMVGZjSllBQUtfM2FqNE9rTVdKNTVFWmpONnVZeXN1aVRRUzQ1MXR5WC1xLXdkSzczZjNncHM?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2026-12-10",
+          "trecho": "Trabalho temporário não implica perda do Bolsa Família, diz ministro",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Trabalho temporário, mesmo com carteira assinada, não faz beneficiário perder o Bolsa Família",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMEU2TUxsMUo2SlNvSVNSYmluNkNsOVk2YWp4RVF6X2tUbUFUbWhyZFlUSjJWWHZPR2NRcUxIS1pVZFlRNEF6LTNRNDBYY1RLMUNDMTZaZVhQT0UyckRQR2Y1YWNCYjZHZlRWcmFrNUVBNnZwX2prYk05cnN6c3BwS1VVUDg5QWdnUFVQZ09jeW56YTJQWTI2Y2J4T3pONFFIanJIeVpEZ3ZFODhFXzJzMEFB?oc=5",
+          "dominio": "acritica.net",
+          "data": "2026-12-10",
+          "trecho": "Trabalho temporário, mesmo com carteira assinada, não faz beneficiário perder o Bolsa Família",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Aplicativo da caixa apresenta instabilidade em dia de pagamento do bolsa família e gás do povo",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWnRDTWN3VEt1elpCNkp4ZWpqV1FDZUFYN3pEZi05c3AxNktLbzgwQ1M3MEhQeVhpRnl0XzZpYy12YlhKX2dkRElZcU4zSDdiUGhhV2swYkFMdXZZX2lsVVg5UUxVTnQ0bHV6NUpfVDJRUzRoRWtQd1pVUjdwbFlNQlZLMkRYUm5zd1lJRkxSR2lkS0NISkVxa1VZTjBoUWoySHlpdEstclU2WHhGY0dLSVJLanJxeEJRRTdXTk96Q1o2dw?oc=5",
+          "dominio": "nn1.com.br",
+          "data": "2026-12-10",
+          "trecho": "Aplicativo da caixa apresenta instabilidade em dia de pagamento do bolsa família e gás do povo",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Caixa paga parcela do Bolsa Família de dezembro nesta quinta",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTlg1TWR0SHVUeVZVY3FyRWhGWFpMMHdLM1FBcExiQ0MzY3FTSUFOV0p4OXg5dDAzdHpBMFZEaEN4MUVVemp6LThNZHdwTWhHNU1qeEk5NlFyQ2lKQTU5N0luTGt2eklGWng3Ymt3bzB4UldGSkJ4RmNLX0ZUc2Z2ZE1VUzk4RnFiMW5DOTdSem1fMXpXNzYwdk80TWI1UFdG?oc=5",
+          "dominio": "alagonews.com.br",
+          "data": "2026-12-10",
+          "trecho": "Caixa paga parcela do Bolsa Família de dezembro nesta quinta",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Trinta e três bilhões de reais em PIS/Pasep.",
+    "gancho_tela": "R$ 33 bi no PIS/Pasep",
+    "cenas": [
+      {
+        "noticia": 4,
+        "fala": "O Ministério do Trabalho divulgou o calendário do abono salarial. O pagamento começa em quinze de fevereiro de dois mil e vinte e sete. O governo vai pagar trinta e três bilhões e trezentos milhões de reais para vinte e cinco milhões e quatrocentos mil trabalhadores. A consulta abre em cinco de fevereiro.",
+        "tela": "PIS/Pasep 2027",
+        "editoria": "economia",
+        "destaque": "R$ 33,3 bi",
+        "imagens": [
+          "brazilian money banknotes",
+          "worker looking at smartphone"
+        ],
+        "imagem_ia": "a modern banking office in Brazil with a smartphone showing financial charts, close up, warm lighting",
+        "contexto": "em pagamentos para mais de 25 milhões",
+        "imagem_prompt": "brazilian money banknotes"
+      },
+      {
+        "noticia": 1,
+        "fala": "Atenção motoristas: o prazo extra para renovar CNHs vencidas terminou. Quem foi afetado tem até oito de janeiro de dois mil e vinte e sete para concluir o procedimento.",
+        "tela": "CNH vencida: prazo até janeiro",
+        "editoria": "Brasil",
+        "destaque": "8 de jan",
+        "imagens": [
+          "driver license card Brazil",
+          "person holding a steering wheel"
+        ],
+        "imagem_ia": "a driver license card on a wooden table with car keys, soft daylight",
+        "contexto": "prazo limite para concluir a renovação",
+        "imagem_prompt": "driver license card Brazil"
+      },
+      {
+        "noticia": 2,
+        "fala": "Agora, na Previdência: o INSS autorizou perícia médica em casa ou no hospital para quem tem dificuldade de locomoção. O pedido pode ser feito pelo segurado ou representante legal.",
+        "tela": "Perícia do INSS em casa ou hospital",
+        "editoria": "Brasil",
+        "destaque": "Em domicílio",
+        "imagens": [
+          "medical examination in hospital",
+          "elderly person signing document"
+        ],
+        "imagem_ia": "a doctor holding a clipboard in a hospital room, bright window light",
+        "contexto": "para segurados com dificuldade de locomoção",
+        "imagem_prompt": "medical examination in hospital"
+      },
+      {
+        "noticia": 5,
+        "fala": "E no mundo: meteorologistas apontam que dois mil e vinte e sete será muito provavelmente o ano mais quente da história, com temperaturas acima dos níveis pré-industriais.",
+        "tela": "2027 deve ser o ano mais quente",
+        "editoria": "saúde e ciência",
+        "destaque": "1,7°C",
+        "imagens": [
+          "thermometer in heat wave",
+          "sunny dry landscape"
+        ],
+        "imagem_ia": "a vintage thermometer showing high temperature outdoors during a sunny day, dramatic sky",
+        "contexto": "acima da média dos níveis pré-industriais",
+        "imagem_prompt": "thermometer in heat wave"
+      }
+    ],
+    "titulo": "PIS/Pasep 2027 começa em 15 de fevereiro | Giro 60",
+    "descricao": "O Ministério do Trabalho divulgou o calendário do PIS/Pasep de 2027. Veja também as novas regras de perícia do INSS e prazos de CNH.",
+    "pergunta": "Você já consultou o seu abono salarial? 👇",
+    "hashtags": [
+      "pis",
+      "trabalho",
+      "inss",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 66,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-10T18:37:13.878Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-10T18:44:18.834Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-10T18:45:39.506Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-10T18:45:51.659Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-10T18:45:51.662Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-10T18:45:51.662Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: abertura: A abertura cita apenas um dado monetário e não traz o fato mais forte do giro ou um resumo claro."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: abertura: A abertura cita apenas um dado monetário e não traz o fato mais forte do giro ou um resumo claro."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (3 problemas)",
+      "ajustar (2 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-10T18:45:51.659Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-10T18:45:51.662Z",
+  "producao_pedida": "2026-12-10T18:45:51.662Z"
+}
