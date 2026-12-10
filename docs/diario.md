@@ -59,3 +59,8 @@
 
 ## 09/12/2026 — vídeo aprovado à mão agora se agenda sozinho [motor]
 - No E Você? uma história aprovada pelo Igor nunca saiu: o robô esperava um 2º clique em "agendar". Com `revisor: sozinho`, o ✅ Aprovar vídeo agora marca `revisor_agendar` e o agendamento automático põe no horário da edição; os botões continuam para mudar. Editor desligado: nada muda. +1 teste.
+
+## 10/12/2026 — vigia de riscos: o robô anota as próprias cotas em `dados/cotas.json` [motor]
+- A Central (só lê) passa a avisar antes de faltar vídeo. Novo `robo/cotas.js` (igual no Sabia, Giro 60, VARzeiro e E Você?): conta imagens da Cloudflare (58 neurons por imagem, 10 mil/dia), Gemini texto e voz, Groq, Tavily e Pixabay, e anota `esgotada_em` quando o serviço diz que a cota do dia/mês acabou.
+- `producao`: vídeo montado zera `falhas_seguidas`; cada produção que falha soma. Grava sozinho no fim de cada rodada; o `git add ... dados` que já existe leva o arquivo junto. Formato: `central/docs/formatos.md` → "Vigia de riscos".
+- "conta" é um apelido (serviço + 6 letras embaralhadas da chave, ex.: `gemini-3fa9c1`), nunca a chave: chave igual em robôs diferentes = mesmo apelido = a Central mostra a cota dividida. 100 testes.
