@@ -1,7 +1,7 @@
 {
   "id": "G261210-2",
   "criada_em": "2026-12-10T18:37:13.878Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -726,6 +726,18 @@
     {
       "ts": "2026-12-10T18:45:51.662Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-10T18:55:51.107Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-10T18:55:51.111Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-10T18:55:51.113Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -749,5 +761,103 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-10T18:45:51.662Z",
-  "producao_pedida": "2026-12-10T18:45:51.662Z"
+  "producao_pedida": "2026-12-10T18:45:51.662Z",
+  "video": {
+    "produzido_em": "2026-12-10T18:55:51.107Z",
+    "duracao": 62.583333,
+    "tamanho_mb": 8.9,
+    "file_id": "BAACAgEAAxkDAAIBIWsa9bZmuCT-1yoj96R29Lhb_PzqAAITCQACeD7YREQpLooeEwz7PQQ",
+    "telegram_msg": 289,
+    "prompts": [
+      "driver license card Brazil",
+      "person holding a steering wheel",
+      "medical examination in hospital",
+      "elderly person signing document",
+      "thermometer in heat wave",
+      "sunny dry landscape"
+    ],
+    "minutos_producao": 8.7,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [
+        {
+          "id": "pixabayv:133707",
+          "banco": "video",
+          "credito": "Pixabay / blackmarketmusic",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:34a6b94f-fe8e-469c-8c97-69ee9035dc0a",
+          "banco": "openverse",
+          "credito": "yonkershonda / CC BY-SA 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:40353",
+          "banco": "video",
+          "credito": "Pixabay / AlexKopeykin",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "wikimedia:File:The elderly society.jpg",
+          "banco": "wikimedia",
+          "credito": "志涛 张 / CC0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "openverse:3cf44fd6-9ece-4d97-9ba7-af001a9ae74b",
+          "banco": "openverse",
+          "credito": "mastermaq / CC BY-SA 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:9ae8fd4e-9d55-42ad-9dd1-bfb4e8421276",
+          "banco": "openverse",
+          "credito": "USFWS Pacific Southwest Region / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / blackmarketmusic",
+      "yonkershonda / CC BY-SA 2.0",
+      "Pixabay / AlexKopeykin",
+      "志涛 张 / CC0",
+      "mastermaq / CC BY-SA 2.0",
+      "USFWS Pacific Southwest Region / CC BY 2.0"
+    ],
+    "aprovado_em": "2026-12-10T18:55:51.111Z"
+  },
+  "mensagens": [
+    289
+  ],
+  "revisor_agendar": "2026-12-10T18:55:51.113Z"
 }
