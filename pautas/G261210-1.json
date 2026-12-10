@@ -1,0 +1,695 @@
+{
+  "id": "G261210-1",
+  "criada_em": "2026-12-10T08:36:26.896Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2026-12-10T10:30:00.000Z",
+    "largada": "2026-12-10T08:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-10T17:36:26.896Z",
+  "tema": "Câmara aprova texto-base que taxa big techs e eleva impostos de bancos · Governo inicia pagamentos de dezembro do programa Bolsa Família · Inmet emite alerta vermelho de perigo para onda de calor extremo em cinco estados · Novembro é o primeiro mês da história a superar 2°C de aquecimento",
+  "noticias": [
+    {
+      "manchete": "Câmara aprova projeto que taxa big techs e aumenta imposto sobre bancos",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+      "assunto": "Câmara aprova texto-base que taxa big techs e eleva impostos de bancos",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Câmara dos Deputados aprovou o projeto de lei do pacote de ajuste fiscal do governo que taxa big techs e eleva a tributação de bancos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "cartacapital.com.br",
+              "Gazeta do Povo",
+              "diariodocentrodomundo.com.br",
+              "ndmais.com.br",
+              "Valor"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "A votação registrou 361 votos favoráveis, 122 contrários e 2 abstenções.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "cartacapital.com.br",
+              "Gazeta do Povo",
+              "ndmais.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O projeto segue agora para análise do Senado.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "cartacapital.com.br",
+              "Gazeta do Povo"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O projeto eleva de 20% para 25% a alíquota da CSLL dos bancos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "cartacapital.com.br",
+              "Gazeta do Povo"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O texto aprovado previa regras para cigarros eletrônicos, mas os deputados decidiram pela rejeição da legalização dos vapes.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "cartacapital.com.br",
+              "Gazeta do Povo"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "A Câmara dos Deputados aprovou nesta quarta-feira (9) o projeto de lei do pacote de ajuste fiscal do governo, que prevê a taxação de big techs e o aumento da tributação sobre bancos, seguindo agora para análise do Senado.",
+        "ressalvas": "O texto ainda precisa passar pelo Senado.",
+        "lados": "",
+        "data_do_fato": "09/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Câmara aprova pacote fiscal que taxa big techs e aumenta tributação de bancos",
+          "url": "https://www.cartacapital.com.br/politica/camara-aprova-pacote-fiscal-tributacao-de-big-techs-e-legaliza-vapes",
+          "dominio": "cartacapital.com.br",
+          "data": "Thu, 10 Dec 2026 01:34:31 GMT",
+          "trecho": "Câmara aprova pacote fiscal que taxa big techs e aumenta tributação de bancos A Câmara dos Deputados aprovou nesta quarta-feira 9 o projeto de lei que reúne medidas de aumento da arrecadação do segundo pacote de ajuste fiscal do governo de Lula (PT). O texto, aprovado por 361 votos a 122 e 2 abstenções, prevê a criação de uma contribuição sobre grandes empresas de tecnologia e o aumento da tributação dos bancos. [...] Outras mudanças A proposta também eleva de 20% para 25% a alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos e dobra, de 3,5% para 7%, a parcela retida pela Receita Federal das contribuições destinadas a oito entidades do Sistema S. Juntas, as duas medidas devem render 6,5 bilhões de reais no próximo ano. [...] O projeto integra uma estratégia mais ampla do governo para reforçar as contas públicas. Diferentemente da PEC discutida paralelamente no Senado",
+          "completo": "Economia Câmara aprova pacote fiscal que taxa big techs e aumenta tributação de bancos A legalização dos chamados vapes foi derrubada pelos deputados; projeto segue agora para análise do Senado 09.12.2026 22h34 Atualizado há 1 hora Vinícius NuneseWendal CarmoCâmara aprova pacote fiscal que taxa big techs e aumenta tributação de bancos Câmara aprova pacote fiscal que taxa big techs e aumenta tributação de bancos ApoieSiga-nos no Seguir no Google News A Câmara dos Deputados aprovou nesta quarta-feira 9 o projeto de lei que reúne medidas de aumento da arrecadação do segundo pacote de ajuste fiscal do governo de Lula (PT). O texto, aprovado por 361 votos a 122 e 2 abstenções , prevê a criação de uma contribuição sobre grandes empresas de tecnologia e o aumento da tributação dos bancos. O texto-base contava com mudanças nas regras para cigarros eletrônicos no Brasil para reforçar a arrecadação — os deputados, entretanto, decidiram depois pela rejeição da legalização dos chamados vapes. O projeto agora será enviado para análise do Senado. Durante a tramitação da proposta, o relator, deputado Claudio Cajado (PP-BA), acatou uma das principais reivindicações da bancada ruralista e retirou do texto o aumento da tributação sobre as altas rendas provenientes da atividade agropecuária. Para compensar, Cajado afirma haverá um aumento de arrecadação em medidas como ampliação do repasse do Sistema S para o governo e a legalização de cigarros eletrônicos. Adicionar aos Favoritos no GoogleFavorito adicionado no Google Receba,Inscreva-se em primeira mão , as principais notícias da CartaCapital no seu WhatsApp! Uma das principais medidas é a criação da Contribuição de Intervenção no Domínio Econômico sobre Serviços Digitais (Cide-Digital), com alíquota de 5% sobre receitas obtidas no Brasil por grandes empresas de tecnologia em atividades como publicidade digital, intermediação de bens e serviços e exploração comercial de dados. A proposta também eleva de 20% para 25% a alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) das instituições financeiras. No agronegócio, a cobrança de 5% de Imposto de Renda sobre títulos que financiam os setores imobiliário e do agro ficou restrita às pessoas físicas — assim, não incidirá sobre as aplicações feitas por Fundos de Investimento Imobiliário (FII) e Fiagros. O Projeto de Lei 6.155/2026 foi apresentado pelo líder do governo na Câmara, Paulo Pimenta (PT-RS). A votação foi possível depois que os deputados aprovaram, na terça-feira 8, o regime de urgência da proposta, por 318 votos a 153. Com isso, o projeto deixou de depender da tramitação pelas comissões temáticas e pôde ser levado diretamente ao plenário. Outras mudanças A proposta também eleva de 20% para 25% a alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos e dobra, de 3,5% para 7%, a parcela retida pela Receita Federal das contribuições destinadas a oito entidades do Sistema S. Juntas, as duas medidas devem render 6,5 bilhões de reais no próximo ano. Cajado incorporou ainda ao projeto o conteúdo da medida provisória que estabelece as alíquotas do Imposto Seletivo, o chamado ‘imposto do pecado’, criado pela reforma tributária para incidir sobre produtos e serviços considerados prejudiciais à saúde ou ao meio ambiente. A cobrança está prevista para começar em 2 de fevereiro de 2027. O projeto integra uma estratégia mais ampla do governo para reforçar as contas públicas. Diferentemente da PEC discutida paralelamente no Senado, que concentra medidas de contenção de despesas, o texto aprovado pelos deputados tem como eixo principal a ampliação das receitas. A proposta agora segue para análise na Casa Alta. Apoie o jornalismo que chama as coisas pelo nome Muita gente esqueceu o que escreveu, disse ou defendeu. Nós não. O compromisso de CartaCapital com os princípios do bom jornalismo permanece o mesmo. O combate à desigualdade nos importa. A denúncia das injustiças importa. Importa uma democracia digna do nome. Importa o apego à verdade factual e a honestidade. Estamos aqui, há mais de 30 anos, porque nos importamos. Como nossos fiéis leitores, CartaCapital segue atenta. Se o bom jornalismo também importa para você, nos ajude a seguir lutando. Assine a edição semanal de CartaCapital ou contribua com o quanto puder. Leia também Justiça Sem Lula, Alckmin lê discurso no Planalto e pede responsabilização das big techs; Janja volta a defender mulher no STF Por Vinícius Nunes CartaExpressa Governo dividirá custos da festa de posse de Lula com GDF e patrocinadores Por CartaCapital Economia Câmara e Senado se preparam para votar pacotes fiscais de Lula nesta quarta-feira Por Vinícius Nunes",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Câmara aprova ajuste fiscal que eleva impostos sobre bancos, títulos do agro e big techs",
+          "url": "https://www.gazetadopovo.com.br/economia/camara-aprova-projeto-de-lula-que-eleva-impostos-sobre-bancos-titulos-do-agro-e-big-techs",
+          "dominio": "gazetadopovo.com.br",
+          "data": "Thu, 10 Dec 2026 01:21:29 GMT",
+          "trecho": "O PL 6155/2026 eleva de 20% para 25% a alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) cobrada dos bancos. O projeto permite que os bancos façam uma escolha irreversível (até 31 de dezembro de 2026) para transformar prejuízos com calotes em um crédito compensável, que poderá ser usado para abater outros tributos federais a partir de 2027. [...] Taxação das big techs O governo propôs a criação da Contribuição de Intervenção no Domínio Econômico sobre Serviços Digitais (Cide-Digital), com alíquota de 5% sobre a receita bruta mensal das big techs. Atualmente, empresas como Google, Meta, Amazon e TikTok estão sujeitas aos tributos aplicáveis às demais empresas do país, conforme a natureza de cada operação. [...] O relator manteve as isenções previstas no texto original para serviços financeiros e de pagamento regulados pelo Banco Central ou pela Comissão de Valores Mobiliários (",
+          "completo": "Câmara aprova ajuste fiscal que eleva impostos sobre bancos, títulos do agro e big techs Ouça este conteúdo A Câmara dos Deputados aprovou, na noite desta quarta-feira (9), o projeto de lei do novo ajuste fiscal do governo Lula (PT). Foram 361 votos favoráveis, 122 contrários e 2 abstenções. O texto segue para análise do Senado. O relator, deputado Cláudio Cajado (PP-BA), fez uma série de alterações no texto original para excluir os rendimentos rurais da tributação de alta renda, incluir a tributação de títulos imobiliários e do agronegócio e regras para o \"imposto do pecado\". Com os novos dispositivos, Cajado estima que a arrecadação passará de R$ 18 bilhões iniciais para até R$ 31 bilhões em 2027. Parlamentares da oposição tentaram barrar a votação, mas os pedidos foram rejeitados pelo presidente da Câmara, Hugo Motta (Republicanos-PB). O PL 6155/2026 eleva de 20% para 25% a alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) cobrada dos bancos. O projeto permite que os bancos façam uma escolha irreversível (até 31 de dezembro de 2026) para transformar prejuízos com calotes em um crédito compensável, que poderá ser usado para abater outros tributos federais a partir de 2027. O abate é limitado a no máximo 5% ao ano entre 2027 e 2030, e a no máximo 8% ao ano entre 2031 e 2040. O valor desse crédito não sofre correção por inflação ou juros ao longo dos anos. O banco não pode transferir nem vender esses créditos para outras empresas, salvo em casos de fusão ou incorporação. Se após 2040 ainda restar saldo não utilizado, o banco poderá pedir o ressarcimento em dinheiro ao governo, mas com um desconto obrigatório de 50% no valor. Isenção de rendimento rural Pelas regras atuais, contribuintes com rendimentos anuais superiores a R$ 600 mil estão sujeitos à tributação mínima do IRPF, com alíquota progressiva que vai de zero a 10%. A cobrança chega ao percentual máximo para quem recebe a partir de R$ 1,2 milhão por ano. O cálculo considera o conjunto dos rendimentos da pessoa física, incluindo o resultado da atividade rural, mas permite excluir uma parcela isenta relacionada à produção agropecuária. O projeto do governo pretendia acabar com essa exclusão, fazendo com que uma parcela maior da renda obtida com a atividade rural entre na base de cálculo do imposto mínimo. A equipe econômica estima arrecadar R$ 6 bilhões adicionais em 2027 com a medida. Entre 2027 e 2030, a receita extra projetada chega a R$ 25,4 bilhões. Contudo, o relator excluiu essa cobrança do texto. Dessa forma, contribuintes pessoas físicas com rendimentos superiores a R$ 600 mil anuais continuam podendo deduzir os ganhos isentos oriundos da atividade rural ao apurar o imposto mínimo. Títulos imobiliários e do agronegócio Uma das principais inovações foi a revisão da isenção de Imposto de Renda para pessoas físicas em papéis de financiamento imobiliário e do agronegócio. O governo havia anunciado um decreto para regular a cobrança do Imposto sobre Operações Financeiras (IOF) em rendimentos de Letras de Crédito Imobiliário (LCI) e Letras de Crédito do Agronegócio (LCA). O parecer fixa a incidência de 5% de Imposto de Renda Retido na Fonte (IRRF) sobre os rendimentos de LCA, LCI, Certificados de Recebíveis Imobiliários (CRI), Letra Imobiliária Garantida (LIG) e Certificados de Recebíveis do Agronegócio (CRA). O texto estabelece uma trava de proteção ao estoque: a alíquota de 5% incidirá exclusivamente sobre os papéis emitidos após a publicação da nova lei, mantendo a isenção integral para os títulos atualmente em circulação e para negociações no mercado secundário. Cigarros eletrônicos O relator também incluiu no parecer a autorização de fabricação, importação, comercialização e exportação de produtos à base de nicotina, abrangendo dispositivos eletrônicos para fumar (vapes) e bolsas de nicotina. Contudo, ao final da sessão, a Câmara acatou um destaque da deputada Tabata Amaral (PSB-SP) que retirou esse trecho do projeto. Pela proposta do relator, o Executivo terá 60 dias para regulamentar os requisitos de fiscalização e registro sanitário perante a Anvisa. Cajado também incluia no texto uma alíquota de 12% de Imposto de Exportação sobre esses itens e determina a equiparação a produtos fumígenos para fins de tributação interna, medida apontada como a responsável pelo ganho extra estimado entre R$ 7 bilhões e R$ 15 bilhões na receita federal. Imposto Seletivo O relator também incorporou a Medida Provisória 1.399/2026, referente ao regime de implementação gradual do Imposto Seletivo (IS), conhecido como “imposto do pecado” , para o exercício de 2027. O texto detalha alíquotas iniciais e fatores de conversão para veículos, bebidas alcoólicas e açucaradas, fumígenos e concursos de prognósticos (com taxa de 0,5%). São garantidas alíquotas zero para veículos adquiridos por PCDs, autistas e taxistas, além de automóveis, aeronaves e embarcações de matriz elétrica ou sustentável. Cajado fixou alíquotas ad valorem (pelo valor) calculadas pela mult",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Câmara aprova ajuste fiscal com taxa para big techs e alta de imposto sobre bancos",
+          "url": "https://www.diariodocentrodomundo.com.br/camara-aprova-ajuste-fiscal-taxa-big-techs-imposto-bancos",
+          "dominio": "diariodocentrodomundo.com.br",
+          "data": "Thu, 10 Dec 2026 01:00:00 GMT",
+          "trecho": "A proposta cria uma taxação para grandes empresas de tecnologia, eleva a cobrança sobre bancos e reúne regras do Imposto Seletivo.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Câmara aprova texto-base do pacote fiscal que taxa big techs, bancos e produtores rurais",
+          "url": "https://ndmais.com.br/politica/camara-aprova-texto-base-de-projeto-do-pacote-fiscal-que-taxa-big-techs-bancos-e-produtores-rurais",
+          "dominio": "ndmais.com.br",
+          "data": "Thu, 10 Dec 2026 02:00:00 GMT",
+          "trecho": "Votação ocorreu no Plenário da Casa e registrou 361 votos favoráveis, 122 contrários e duas abstenções. PL teve 18 deputados votando com base de Lula.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Câmara aprova PL que taxa big techs e títulos incentivados | Política | Valor Econômico",
+          "url": "https://valor.globo.com/politica/noticia/2026/12/10/camara-aprova-pl-que-taxa-big-techs-e-titulos-incentivados.ghtml",
+          "dominio": "valor.globo.com",
+          "data": "Thu, 10 Dec 2026 08:00:00 GMT",
+          "trecho": "O parecer também autoriza a redução da alíquota em até 50%, podendo chegar a 2,5%, para empresas que empreguem intensivamente mão de obra no Brasil, conforme",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Bolsa Família 2026: pagamentos de dezembro são realizados nesta quinta",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/10/bolsa-familia-2026-pagamentos-de-dezembro-sao-realizados-nesta-quinta.ghtml",
+      "assunto": "Governo inicia pagamentos de dezembro do programa Bolsa Família",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O governo federal realiza o pagamento unificado do Bolsa Família referente a dezembro de 2026 nesta quinta-feira (10), independentemente do final do NIS.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "g1"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O objetivo da antecipação e unificação é reduzir os efeitos associados ao fenômeno climático El Niño e evitar sobrecarga nos canais físicos de atendimento.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O piso do Bolsa Família é de R$ 691 por família, conforme reajuste anunciado anteriormente.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A Caixa Econômica Federal e o governo federal realizam nesta quinta-feira (10 de dezembro de 2026) o pagamento unificado do Bolsa Família para todos os beneficiários, independentemente do final do NIS.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "10/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias com fontes oficiais e data recente.",
+        "ajustes": [
+          "rebaixei \"O objetivo da antecipação e unificação é reduzir o…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"O piso do Bolsa Família é de R$ 691 por família, c…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Bolsa Família: governo antecipa e unifica parcelas para 10 de dezembro | Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bolsa-familia-governo-antecipa-e-unifica-parcelas-para-10-de-dezembro",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Thu, 03 Dec 2026 17:45:00 GMT",
+          "trecho": "Bolsa Família: governo antecipa e unifica parcelas para 10 de dezembro O governo federal vai antecipar e unificar os pagamentos do Bolsa Família no próximo dia 10. Em nota, a Secretaria de Comunicação Social (Secom) informou que o objetivo é reduzir os efeitos associados ao fenômeno climático El Niño entre a população em situação de maior vulnerabilidade social. [...] O calendário anterior previa o pagamento de dezembro escalonado em três dias: 10, 11 e 14. Pelas regras operacionais, entretanto, os benefícios de cerca de 15 milhões de famílias, com pagamento previsto para o dia 14, estariam disponíveis para movimentação no dia 12, um sábado, quando as agências bancárias estão fechadas e as unidades lotéricas funcionam em horário reduzido. [...] “Com a unificação dos pagamentos no dia 10, busca-se reduzir os riscos de sobrecarga dos canais físicos, garantir a disponibilidade de recursos p",
+          "completo": "Economia Bolsa Família: governo antecipa e unifica parcelas para 10 de dezembro Tupanciretã (RS), 20/11/2026 - Forte temporal que atingiu a cidade causando destruição. Foto: portoalegreoficial/Instagram O governo federal vai antecipar e unificar os pagamentos do Bolsa Família no próximo dia 10. Em nota, a Secretaria de Comunicação Social (Secom) informou que o objetivo é reduzir os efeitos associados ao fenômeno climático El Niño entre a população em situação de maior vulnerabilidade social. Com a medida, todas as famílias beneficiárias do programa poderão movimentar os valores referentes ao pagamento do mês a partir da próxima quinta-feira (10), independentemente do final do Número de Identificação Social (NIS). A mudança não altera os valores dos benefícios nem gera impacto orçamentário adicional. A alteração no calendário também visa a garantir maior segurança na operação de pagamento dos benefícios e preservar a capacidade de atendimento às famílias, tanto nos canais digitais quanto na rede bancária e lotérica neste final de ano. O calendário anterior previa o pagamento de dezembro escalonado em três dias: 10, 11 e 14. Pelas regras operacionais, entretanto, os benefícios de cerca de 15 milhões de famílias, com pagamento previsto para o dia 14, estariam disponíveis para movimentação no dia 12, um sábado, quando as agências bancárias estão fechadas e as unidades lotéricas funcionam em horário reduzido. “Com a unificação dos pagamentos no dia 10, busca-se reduzir os riscos de sobrecarga dos canais físicos, garantir a disponibilidade de recursos para saques e manter as mesmas condições de monitoramento e atendimento adotadas em outubro e novembro”, informou a Secom. Entenda Os valores serão creditados nas contas dos responsáveis familiares e poderão ser movimentados preferencialmente pelos aplicativos Caixa Tem e Caixa, sem necessidade de comparecer a uma agência ou outro ponto de atendimento. Pelos canais digitais, é possível consultar o saldo, pagar contas, fazer transferências, usar o Pix e acessar outros serviços disponíveis. O cartão do programa também pode ser usado para compras na função débito e para saques em unidades lotéricas, correspondentes Caixa Aqui, terminais de autoatendimento e agências bancárias. Nos terminais de autoatendimento, o saque poderá ser feito sem cartão, mediante identificação biométrica. OMM: Super El Niño segue em 2027 e prolonga risco de eventos extremos Barcos em leito seco do lago Puraquequara em Manaus 19 de novembro de 2026 REUTERS/Bruno Kelly Estudo da Firjan estima que El Niño pode reduzir PIB em 1,1% Bagé (RS), 23/02/2023 - Área de região afetada pela estiagem no Rio Grande do Sul. O governo federal deve oficializar medidas para enfrentamento da seca que atinge os municípios gaúchos. Defesa Civil do Rio tem plano de contingência para enfrentar El Niño Rio de Janeiro (RJ), 22/12/2025 - Retrospectiva 2025 - Foto feita em 30/07/2025 – Ressaca no mar traz ondas grandes à praia do Leme, provocadas pela passagem de um ciclone extratropical. Foto: Fernando Frazão/Agência Brasil Brasília (DF), 29/09/2025 – Posse do novo presidente do Supremo Tribunal Federal (STF), Edson Fachin, ele foi eleito para suceder o ministro Luís Roberto Barroso, cujo mandato terminou ontem (28). Também assume o cargo o novo vice-presidente, Alexandre de Moraes. Os dois ministros comandarão o Supremo pelos próximos dois anos (2025-2027). Foto: Valter Campanato/Agência Brasil Polícia do Rio participa de operação internacional contra pirataria. Foto: Polícia Civil/ Divulgação 03/12/;2026 - Brigadistas combate incêndios florestais em Alter do Chão, Santarém (PA). Foto: Brigada de Alter do Chão Brasília, DF 30/11/2026 O presidente Luiz Inácio Lula da Silva participa do Ato Brasil pela Igualdade Racial 2026. A cerimônia encerra o Mês da Consciência Negra, com anúncio de iniciativas para a garantia dos direitos quilombolas, ampliação do acesso a políticas públicas e promoção da igualdade racial. Foto: Fabio Rodrigues-Pozzebom/ Agência Brasil Internacional Lula embarca para Montevidéu nesta tarde para 69ª Cúpula do Mercosul Criança sendo alfabetizada 21/08/2026 - São Paulo - Cidade de São Paulo . Prédios , Aluguel , Imóvel , moradia . Foto: Rafa Neddermeyer/ Agência Brasil Ver mais",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Bolsa Família 2026: pagamentos de dezembro são realizados nesta quinta | G1",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/10/bolsa-familia-2026-pagamentos-de-dezembro-sao-realizados-nesta-quinta.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Thu, 10 Dec 2026 03:00:01 GMT",
+          "trecho": "O dinheiro costuma ser disponibilizado de forma escalonada nos últimos 10 dias úteis de cada mês, exceto em dezembro, quando os pagamentos são antecipados. Desta vez, porém, todos os beneficiários receberão o dinheiro no mesmo dia. A medida foi anunciada pelo governo federal no dia 2. [...] Este é o terceiro mês de pagamentos com os valores reajustados pelo governo. Anunciado em 17 de setembro, o aumento elevou o piso do Bolsa Família de R$ 600 para R$ 691 e também ampliou os benefícios complementares. (leia mais abaixo) Veja abaixo perguntas e respostas sobre o Bolsa Família. Bolsa Família — Foto: Luis Lima Jr/FotoArena/Estadão Conteúdo Quem pode receber o Bolsa Família? A principal regra para receber o benefício é ter renda mensal familiar de até R$ 218 por pessoa. [...] Quais são os valores do benefício? Com a mudança anunciada pelo governo, o Bolsa Família passou a prever o pagamento",
+          "completo": "Bolsa Família terá pagamento unificado para beneficiários em 10 de dezembro Bolsa Família terá pagamento unificado para beneficiários em 10 de dezembro Adicione o g1 como Fonte Preferida no Google Adicionar A Caixa Econômica Federal realiza todos os pagamentos do Bolsa Família referentes a dezembro de 2026 nesta quinta-feira (10), independentemente do final do Número de Identificação Social (NIS). O dinheiro costuma ser disponibilizado de forma escalonada nos últimos 10 dias úteis de cada mês, exceto em dezembro, quando os pagamentos são antecipados. Desta vez, porém, todos os beneficiários receberão o dinheiro no mesmo dia. A medida foi anunciada pelo governo federal no dia 2. Este é o terceiro mês de pagamentos com os valores reajustados pelo governo. Anunciado em 17 de setembro, o aumento elevou o piso do Bolsa Família de R$ 600 para R$ 691 e também ampliou os benefícios complementares. (leia mais abaixo) Veja abaixo perguntas e respostas sobre o Bolsa Família. Bolsa Família — Foto: Luis Lima Jr/FotoArena/Estadão Conteúdo Quem pode receber o Bolsa Família? A principal regra para receber o benefício é ter renda mensal familiar de até R$ 218 por pessoa. Para se enquadrar do programa, é preciso somar a renda total e dividir pelo número de pessoas. Caso o valor fique abaixo dos R$ 218 , a família está elegível ao Bolsa Família. Os beneficiários também precisam arcar com contrapartidas, como: - manter crianças e adolescentes na escola; - fazer o acompanhamento pré-natal (no caso de gestantes); - manter as carteiras de vacinação atualizadas. Quais são os valores do benefício? Com a mudança anunciada pelo governo, o Bolsa Família passou a prever o pagamento mínimo de R$ 691 por família. A medida também elevou de R$ 142 para R$ 164 o chamado Benefício de Renda de Cidadania . Esse é o valor pago por integrante da família pelo programa. O Bolsa Família funciona assim: - 🔎 Se uma família elegível tiver três pessoas , por exemplo, a soma será de R$ 492 (3 × R$ 164). Como o valor fica abaixo do piso, a família receberá o complemento necessário para chegar a R$ 691. - 🔎 Já uma família de cinco pessoas terá como base R$ 820 (5 × R$ 164). Além do piso, há benefícios complementares, que também foram reajustados: - R$ 173 por criança de até 6 anos (eram R$ 150); - R$ 58 por gestante (eram R$ 50); - R$ 58 por criança ou adolescente de 7 a 17 anos (eram R$ 50); - R$ 58 por bebê de até 6 meses (eram R$ 50). Na prática, portanto, o valor recebido por cada família varia conforme sua composição e pode aumentar com os benefícios adicionais para crianças, adolescentes e gestantes. Onde se cadastrar? Os beneficiários precisam se inscrever no Cadastro Único (CadÚnico) — principal instrumento do governo federal para a inclusão de famílias de baixa renda em programas sociais — e aguardar uma análise de enquadramento. Estar no Cadastro Único não significa a entrada automática nos programas sociais do governo, uma vez que cada um deles tem regras específicas. Mas o cadastro é pré-requisito para que a inscrição seja avaliada. Como sacar o Bolsa Família? Os beneficiários recebem e podem movimentar os valores pelo aplicativo Caixa TEM e internet banking. Assim, não é necessário ir até uma agência da Caixa Econômica Federal — que é responsável pelo pagamento do Bolsa Família — para realizar o saque. Segundo a Caixa, os beneficiários também podem utilizar o cartão do programa para realizar compras nos estabelecimentos comerciais, por meio da função de débito. Além disso, há a opção de realizar saques nos terminais de autoatendimento, casas lotéricas e correspondentes Caixa Aqui, além das agências da Caixa. Agora no g1 Agora no g1",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Quando cai o pagamento do Bolsa Família em dezembro? Veja valores e como consultar",
+          "url": "https://www.infomoney.com.br/minhas-financas/calendario-bolsa-familia-dezembro-2026",
+          "dominio": "infomoney.com.br",
+          "data": "Tue, 08 Dec 2026 08:00:00 GMT",
+          "trecho": "O calendário de dezembro do Bolsa Família começa no dia 10, com o pagamento aos beneficiários de Número de Identificação Social (NIS) final 1.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Inmet emite alerta vermelho para cinco estados por onda de calor",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-emite-alerta-vermelho-para-cinco-estados-por-onda-de-calor",
+      "assunto": "Inmet emite alerta vermelho de perigo para onda de calor extremo em cinco estados",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Instituto Nacional de Meteorologia (Inmet) emitiu um aviso vermelho de grande perigo para onda de calor em cinco estados.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "Metrópoles",
+              "g1",
+              "inmet.gov.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O aviso abrange áreas da Bahia, Minas Gerais, Goiás, Tocantins e Piauí.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "Metrópoles",
+              "g1",
+              "inmet.gov.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A previsão aponta temperaturas 5 °C acima da média por pelo menos cinco dias consecutivos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "Metrópoles",
+              "g1",
+              "inmet.gov.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O alerta afeta cerca de 3 milhões de pessoas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "Metrópoles",
+              "inmet.gov.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Instituto Nacional de Meteorologia (Inmet) emitiu um aviso vermelho de grande perigo para onda de calor extremo que atinge municípios de cinco estados.",
+        "ressalvas": "A validade e as regiões exatas variam conforme o município e o estado afetado.",
+        "lados": "",
+        "data_do_fato": "09/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por fontes oficiais e jornalísticas recentes, sem exageros ou dados contraditórios.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Alerta vermelho: Inmet emite alerta máximo para onda de calor em 5 estados",
+          "url": "https://www.metropoles.com/brasil/alerta-vermelho-inmet-emite-alerta-maximo-para-onda-de-calor-em-5-estados",
+          "dominio": "metropoles.com",
+          "data": "Wed, 09 Dec 2026 21:42:00 GMT",
+          "trecho": "Alerta vermelho: Inmet emite alerta máximo para onda de calor em 5 estados Onda de calor faz com que os termômetros ultrapassem a faixa dos 40ºC e deve durar pelo menos cinco dias O Instituto Nacional de Meteorologia (Inmet) emitiu alerta vermelho, nesta quarta-feira (9/12), para uma onda de calor que atingirá municípios em cinco estados brasileiros, com destaque para a Bahia. O aviso de grande perigo tem validade até as 23h59 da próxima terça-feira (14/12) e deve atingir cerca de 3 milhões de pessoas. - Estados atingidos: Bahia, Tocantins, Piauí, Minas Gerais e Goiás. [...] Segundo o Inmet, a temperatura prevista de até 5 ºC acima da média por período maior do que cinco dias representa risco à saúde. Na Bahia, os municípios mais afetados estão concentrados no centro e no oeste do estado, incluindo importantes polos de produção agrícola, como Formosa do Rio Preto, Luís Eduardo Magalhães,",
+          "completo": "Brasil Alerta vermelho: Inmet emite alerta máximo para onda de calor em 5 estados Onda de calor faz com que os termômetros ultrapassem a faixa dos 40ºC e deve durar pelo menos cinco dias Inmet emite alerta vermelho de onda de calor extremo para 5 estados O Instituto Nacional de Meteorologia (Inmet) emitiu alerta vermelho, nesta quarta-feira (9/12), para uma onda de calor que atingirá municípios em cinco estados brasileiros, com destaque para a Bahia. O aviso de grande perigo tem validade até as 23h59 da próxima terça-feira (14/12) e deve atingir cerca de 3 milhões de pessoas. - Estados atingidos: Bahia, Tocantins, Piauí, Minas Gerais e Goiás. Segundo o Inmet, a temperatura prevista de até 5 ºC acima da média por período maior do que cinco dias representa risco à saúde. Na Bahia, os municípios mais afetados estão concentrados no centro e no oeste do estado, incluindo importantes polos de produção agrícola, como Formosa do Rio Preto, Luís Eduardo Magalhães, São Desidério, Correntina e Cocos. A área de abrangência do aviso também se estende à região central do estado, alcançando municípios como Irecê, Bom Jesus da Lapa e Xique-Xique. Entre no canal de WhatsApp do Metrópoles Em Minas Gerais, o aviso contempla municípios do extremo noroeste do estado, entre eles Chapada Gaúcha, Itacarambi, São João das Missões e Montalvânia. As temperaturas máximas podem alcançar 41 ºC em Teresina (PI), 35 ºC em São Luís (MA), 34 ºC em Salvador (BA) e em Maceió (AL), 33 ºC em Aracaju (SE), Recife (PE), João Pessoa (PB) e Fortaleza (CE) e 32 ºC em Natal (RN). Receba no seu email as notícias de Boletim Metrópoles Frequência de envio: Diário Ver todas Ver todas as newsletters No Piauí, seis estações meteorológicas registraram altas temperaturas nesta quarta-feira. Até as 16h (horário de Brasília), 10 estações meteorológicas do Nordeste haviam registrado temperaturas nessa faixa, com destaque para São João do Piauí (PI), onde os termômetros alcançaram 41,5 ºC, Jaguaribe (CE) e Castelo do Piauí (PI), ambas com 41,0 ºC, e Barra (BA), com 40,9 ºC. O Inmet ainda alerta que nas capitais situadas na faixa litorânea da região, como Salvador, Recife e Fortaleza, além das temperaturas elevadas, a umidade do ar deve permanecer alta, o que pode intensificar ainda mais a sensação térmica, mesmo em localidades onde as temperaturas do ar sejam mais baixas, como em Natal.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Onda de calor: Inmet emite aviso vermelho para 5 estados | G1",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/09/onda-de-calor-inmet.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Wed, 09 Dec 2026 20:06:34 GMT",
+          "trecho": "Aviso vermelho de grande perigo do Inmet para onda de calor em 5 estados. — Foto: Inmet/Reprodução Adicione o g1 como Fonte Preferida no Google Adicionar O Instituto Nacional de Meteorologia (Inmet) emitiu um aviso vermelho de grande perigo para uma onda de calor que deve atingir áreas de cinco estados do Brasil. Esse é o grau mais alto na escala de severidade do Inmet. Veja: - 🟡 Amarelo: perigo potencial - 🟠 Laranja: perigo - 🔴 Vermelho: grande perigo [...] Agora no g1 Agora no g1 Segundo o Inmet, as temperaturas podem ficar pelo menos 5°C acima da média por mais de cinco dias, condição que caracteriza o aviso de grande perigo e representa risco à saúde da população. O calor intenso e prolongado pode provocar desidratação, tontura, cansaço e outros problemas de saúde. Crianças, idosos e pessoas que apresentam doenças crônicas estão entre os grupos mais vulneráveis aos efeitos das tem",
+          "completo": "Aviso vermelho de grande perigo do Inmet para onda de calor em 5 estados. — Foto: Inmet/Reprodução Adicione o g1 como Fonte Preferida no Google Adicionar O Instituto Nacional de Meteorologia ( Inmet ) emitiu um aviso vermelho de grande perigo para uma onda de calor que deve atingir áreas de cinco estados do Brasil. Esse é o grau mais alto na escala de severidade do Inmet. Veja: - 🟡 Amarelo: perigo potencial - 🟠 Laranja: perigo - 🔴 Vermelho: grande perigo O aviso teve início às 10h55 desta quarta-feira (9) e é válido até as 23h59 da próxima segunda-feira (14). Ele abrange principalmente o interior da Bahia, além de trechos de Minas Gerais, Goiás, Tocantins e Piauí (veja o MAPA acima). ➡️ Confira as regiões atingidas: - Bahia: áreas do Centro-Sul, Centro-Norte, Extremo Oeste e Vale São-Franciscano. - Minas Gerais: partes do Norte e Noroeste do estado. - Goiás: trechos das regiões Norte e Leste. - Tocantins: parte da região oriental. - Piauí: uma pequena área do Sudoeste do estado. Agora no g1 Agora no g1 Segundo o Inmet, as temperaturas podem ficar pelo menos 5°C acima da média por mais de cinco dias , condição que caracteriza o aviso de grande perigo e representa risco à saúde da população. O calor intenso e prolongado pode provocar desidratação, tontura, cansaço e outros problemas de saúde. Crianças, idosos e pessoas que apresentam doenças crônicas estão entre os grupos mais vulneráveis aos efeitos das temperaturas elevadas. 🌡️ ENTENDA: Uma onda de calor é um fenômeno meteorológico que acontece quando determinada região registra temperaturas muito acima da média por uma sequência de dias. Isso significa que a onda de calor não depende apenas de temperaturas elevadas, mas também da diferença em relação aos valores normalmente registrados naquela região e época do ano. Por isso, as máximas podem variar entre as cidades abrangidas pelo aviso. O que caracteriza o fenômeno é a persistência de temperaturas muito acima do padrão esperado para cada localidade. Durante períodos de calor extremo, especialistas recomendam aumentar a ingestão de água , evitar atividades físicas intensas nos horários mais quentes e reduzir a exposição prolongada ao sol . Também é importante procurar ambientes ventilados ou mais frescos e prestar atenção a sinais de desidratação e exaustão pelo calor . Em caso de emergência, o Inmet orienta a população a entrar em contato com a Defesa Civil pelo telefone 199 . LEIA TAMBÉM:",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Instituto Nacional de Meteorologia - INMET",
+          "url": "https://portal.inmet.gov.br/noticias/em-meio-%C3%A0-onda-de-calor-nordeste-registra-temperaturas-de-at%C3%A9-41-c-nos-pr%C3%B3ximos-dias",
+          "dominio": "portal.inmet.gov.br",
+          "data": "Wed, 09 Dec 2026 17:00:00 GMT",
+          "trecho": "Em meio à onda de calor, Nordeste registra temperaturas de até 41° C nos próximos dias [...] No decorrer dos próximos dias, as temperaturas máximas devem permanecer acima da média em áreas do Nordeste e do norte de Minas Gerais. Em algumas localidades, os valores poderão superar em mais de 5 °C a média climatológica por pelo menos cinco dias consecutivos, condição que levou o Instituto Nacional de Meteorologia (INMET) a emitir um aviso vermelho de grande perigo para onda de calor, válido, a princípio, entre 9 e 14 de dezembro. Meteorologistas seguem acompanhando a situação. [...] Esse cenário reforça a condição de desconforto térmico em grande parte do Nordeste, inclusive em áreas que não estão contempladas pelo aviso vermelho de grande perigo. Temperaturas acima de 40 °C também ocorrem fora da área do aviso Embora o aviso vermelho de grande perigo esteja restrito aos municípios entre o ",
+          "completo": "Em meio à onda de calor, Nordeste registra temperaturas de até 41° C nos próximos dias A previsão de temperaturas 5 °C acima da média climatológica, por pelo menos 5 dias consecutivos, levou o INMET a emitir aviso vermelho de grande perigo para onda de calor em municípios da Bahia No decorrer dos próximos dias, as temperaturas máximas devem permanecer acima da média em áreas do Nordeste e do norte de Minas Gerais. Em algumas localidades, os valores poderão superar em mais de 5 °C a média climatológica por pelo menos cinco dias consecutivos, condição que levou o Instituto Nacional de Meteorologia (INMET) a emitir um aviso vermelho de grande perigo para onda de calor, válido, a princípio, entre 9 e 14 de dezembro. Meteorologistas seguem acompanhando a situação. Na Bahia, os municípios mais afetados estão concentrados no centro e no oeste do estado, incluindo importantes polos de produção agrícola, como Formosa do Rio Preto, Luís Eduardo Magalhães, São Desidério, Correntina e Cocos. A área de abrangência do aviso também se estende à região central do estado, alcançando municípios como Irecê, Bom Jesus da Lapa e Xique-Xique. Em Minas Gerais, o aviso contempla municípios do extremo noroeste do estado, entre eles Chapada Gaúcha, Itacarambi, São João das Missões e Montalvânia. Ao todo, os municípios abrangidos pelo aviso reúnem uma população estimada de aproximadamente 3 milhões de habitantes , considerando as estimativas populacionais do IBGE para 2026. Além dos impactos sobre a população, as temperaturas elevadas exigem atenção aos possíveis efeitos sobre as atividades agropecuárias e as condições ambientais da região. Calor intenso também deve atingir as capitais do Nordeste O calor intenso também deverá predominar nas capitais do Nordeste até domingo (13). As temperaturas máximas estão em elevação e os valores previstos podem alcançar 41 °C em Teresina (PI), 35 °C em São Luís (MA), 34 °C em Salvador (BA) e em Maceió (AL), 33 °C em Aracaju (SE), Recife (PE), João Pessoa (PB) e Fortaleza (CE) e 32 °C em Natal (RN). Nas capitais situadas na faixa litorânea da região, como Salvador, Recife e Fortaleza, além das temperaturas elevadas, a umidade do ar deve permanecer alta. Essa combinação intensifica ainda mais a sensação de calor, com a sensação térmica que ultrapassa os 40 °C, mesmo em localidades onde as temperaturas do ar sejam mais baixas, como em Natal. Esse cenário reforça a condição de desconforto térmico em grande parte do Nordeste, inclusive em áreas que não estão contempladas pelo aviso vermelho de grande perigo. Temperaturas acima de 40 °C também ocorrem fora da área do aviso Embora o aviso vermelho de grande perigo esteja restrito aos municípios entre o oeste da Bahia e o norte de Minas Gerais, outras localidades podem registrar temperaturas muito elevadas ao longo dos próximos dias. No Piauí, por exemplo, 6 estações meteorológicas registraram temperaturas superiores a 40 °C na terça-feira (8), com destaque para Castelo do Piauí (41,2 °C), Oeiras (41,1 °C), Teresina (40,8 °C), Campo Maior (40,7 °C), Picos (40,5 °C) e São João do Piauí (40,3 °C). Nesta quarta-feira (9), o número de estações meteorológicas com temperaturas iguais ou superiores a 40 °C aumentou. Até as 16h (horário de Brasília), 10 estações meteorológicas do Nordeste haviam registrado temperaturas nessa faixa , com destaque para São João do Piauí (PI), onde os termômetros alcançaram 41,5 °C, Jaguaribe (CE) e Castelo do Piauí (PI), ambas com 41,0 °C, e Barra (BA), com 40,9 °C. Também foram registrados valores de 40,4 °C em Tauá (CE) e Itaporanga (PB), 40,3 °C em Crateús (CE) e Picos (PI), 40,2 °C em Nossa Senhora da Glória (SE) e 40,0 °C em Caicó (RN). A tendência é que o calor intenso persista em áreas do interior do Nordeste, mas não se descarta que novas localidades registrem temperaturas acima de 40 °C durante o período de validade do aviso. A combinação de temperaturas próximas dos 40 °C, baixa umidade relativa do ar e ventos poderá favorecer a propagação de focos de queimadas, especialmente nas áreas onde ainda há vegetação disponível para queimar. Esse cenário merece atenção, uma vez que a região Nordeste se encontra no final de sua estação seca e em transição para o período chuvoso. No setor norte da região, os meses de dezembro e janeiro correspondem à chamada pré-estação chuvosa, quando começam a ocorrer mudanças graduais nas condições atmosféricas que antecedem o estabelecimento da estação chuvosa. Esse cenário de atenção também é evidenciado pelo Índice de Inflamabilidade de Nesterov, que indica o potencial de ocorrência e propagação de incêndios na vegetação. Atualmente, cerca de 81% das estações meteorológicas do Nordeste apresentam valores classificados como muito altos de inflamabilidade (perigosíssimo), indicando condições atmosféricas bastante favoráveis à propagação do fogo. Consulte os avisos meteorológicos emitidos pelo INMET AQUI ! Veja mais: Em meio à onda de calor, Nordeste registra temperaturas de até 41° C nos próx",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Novembro foi o primeiro mês da história a superar em 2°C os níveis pré-industriais, confirma observatório europeu",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQcVZEM2RFTnNfd0U5RkgycU41c0FWc015cFp3cVMxMGt2WDRwUkIycE1uYl9GaGYtdmEtYzVTcXFzWUQ0eGJwemIzUjF2Qmh3ekVxWHMxWndsMmNfSG5lTmZ6dTc1ZHRwRGpUOXB3aFNMTjB3eHZIdFdDNjFMcjNFTW4wTjZnS3lyaER2VE5RZVpBS1pzWVkxdjl4dWhfUWU3V19OX05PTXZTVlNIemdFRW1yYURrRkJkcG1qbXlIaVlIT01uWW5RTE12dHZzOVhoRUQ4ZWNEVHB2a2wzSTQzY0Y3aDFMNjdWMGZkU2lldzlWRHEwT09kcGJmLUhDNmxC0gGPAkFVX3lxTFB4ZWZjSzBVc09Ob1pfS0JXTHhnUmY5UjdlUVMxME1LM0xBeEhyRC1rek1Pa1FGaVVpSjlrUlp0aXU5ZVYzV3FHVXpkSW1mYzVsTUtuX09QbE50dUxsOHY5czFxTXphSHpWeUZoNl9OOWIxaWhUUUN4Qk1qYUw1bmd1NUZkNjNia3hPTjI3ZE1haWdFTFFtYjlBLUJaaHhlVFFHcUZ2R0xVcDZUWHhIdEhuUk85TkZweFFYVTB2RlViMUh2ZDM5OVUyNTBteGQ2RjIzTklVelJCVVJQNHpYVUdoM1U1TWRXd2M0c3hqQXlSVVlCQmxSUGFpMXZtNGRaQmVqak9nbExpbnVneURvWFU?oc=5",
+      "assunto": "Novembro é o primeiro mês da história a superar 2°C de aquecimento",
+      "editoria": "saúde e ciência",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Novembro de 2026 tornou-se o primeiro mês da história a superar em 2°C os níveis pré-industriais, atingindo 2,05°C segundo o observatório europeu Copernicus.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Terra",
+              "g1",
+              "Exame"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "A marca excepcional e o recorde mensal não significam a quebra definitiva do limite estabelecido pelo Acordo de Paris, que considera médias de longo prazo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Terra",
+              "g1",
+              "Exame"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O aquecimento foi impulsionado por emissões de gases de efeito estufa e pela influência de um El Niño forte.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Terra",
+              "Exame"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "Novembro de 2026 foi o primeiro mês da história a superar em 2°C os níveis pré-industriais, atingindo 2,05°C segundo dados preliminares do programa europeu Copernicus.",
+        "ressalvas": "O recorde refere-se a um mês isolado e não configura o descumprimento formal das metas de longo prazo do Acordo de Paris.",
+        "lados": "",
+        "data_do_fato": "novembro de 2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias encontradas e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Mundo atravessa pela 1ª vez marca de 2 °C de aquecimento em um mês",
+          "url": "https://www.terra.com.br/byte/ciencia/mundo-atravessa-pela-1-vez-marca-de-2-c-de-aquecimento-em-um-mes,08a345a8b0fdff5bfe73b7f416a3b8d61xv3c4u8.html",
+          "dominio": "terra.com.br",
+          "data": "Thu, 03 Dec 2026 10:41:40 GMT",
+          "trecho": "Mundo atravessa pela 1ª vez marca de 2 °C de aquecimento em um mês Resumo Novembro de 2026 tornou-se o mês mais quente da história ao superar, pela primeira vez, a marca de 2 °C acima dos níveis pré-industriais, atingindo 2,05 °C. Impulsionado por emissões de gases de efeito estufa e um El Niño severo, o recorde superou temporariamente o teto do Acordo de Paris e surpreendeu cientistas pela rapidez do aquecimento. [...] Novembro de 2026 foi o mês mais quente já registrado, impulsionado por um El Niño excepcionalmente forte e pelo aquecimento causado pelas emissões de gases de efeito estufa.As temperaturas globais ficaram mais de 2 °C acima dos níveis pré-industriais em novembro de 2026, segundo dados do programa europeu de monitoramento climático Copernicus. Essa foi a primeira vez que essa marca foi ultrapassada desde o início dos registros. [...] Novembro registrou a maior anomalia de ",
+          "completo": "Mundo atravessa pela 1ª vez marca de 2 °C de aquecimento em um mês Resumo Novembro de 2026 tornou-se o mês mais quente da história ao superar, pela primeira vez, a marca de 2 °C acima dos níveis pré-industriais, atingindo 2,05 °C. Impulsionado por emissões de gases de efeito estufa e um El Niño severo, o recorde superou temporariamente o teto do Acordo de Paris e surpreendeu cientistas pela rapidez do aquecimento. O período registrou anomalias extremas no Ártico e acendeu o alerta de especialistas da ONU para um risco crescente de eventos climáticos letais e irreversíveis. Novembro de 2026 foi o mês mais quente já registrado, impulsionado por um El Niño excepcionalmente forte e pelo aquecimento causado pelas emissões de gases de efeito estufa.As temperaturas globais ficaram mais de 2 °C acima dos níveis pré-industriais em novembro de 2026, segundo dados do programa europeu de monitoramento climático Copernicus. Essa foi a primeira vez que essa marca foi ultrapassada desde o início dos registros. Novembro registrou a maior anomalia de temperatura já observada para qualquer mês, de acordo com dados preliminares: 2,05 °C acima da média de 1850-1900, ou 0,05 °C acima do limite superior estabelecido para o aquecimento global pelo Acordo de Paris de 2015. As metas de temperatura do acordo global, porém, se referem ao aquecimento medido ao longo de décadas, e não a meses ou anos isolados. Especialistas climáticos da ONU alertam que um aquecimento sustentado de 2 °C provocaria ondas de calor mais intensas e outros eventos climáticos extremos potencialmente mortais, além de levar ao desaparecimento de praticamente todos os recifes de coral de águas quentes do planeta. Nesse nível de aquecimento, projeta-se que o Oceano Ártico fique praticamente livre de gelo marinho durante o verão ao menos uma vez por década. As temperaturas de novembro foram impulsionadas por um episódio particularmente forte do fenômeno climático El Niño. Segundo Samantha Burgess, cientista-chefe do Copernicus, este episódio pode acrescentar ao aquecimento global até o dobro da elevação normalmente associada ao fenômeno. Na segunda metade do século 20, temperaturas tão elevadas normalmente eram registradas apenas no fim de setembro. Pior ainda pode vir O recorde anterior de anomalia de temperatura havia sido registrado em dezembro de 2023, quando as temperaturas ficaram 1,78 °C acima dos níveis pré-industriais. Esse recorde quase foi alcançado em outubro de 2026 (1,75 °C) antes de ser amplamente superado um mês depois, em um aumento excepcionalmente rápido para padrões climáticos globais. Os 12 dias entre 19 e 30 de novembro registraram as maiores anomalias diárias de temperatura de toda a base de dados ERA5 do Copernicus, que reúne temperaturas médias globais diárias desde janeiro de 1940. Apenas 20 dias em toda a série histórica ultrapassaram o limiar simbólico de 2 °C acima dos níveis pré-industriais: cinco durante o inverno de 2023-2024 no Hemisfério Norte e os outros 15 somente em novembro de 2026. O dia 28 de novembro registrou o maior desvio em relação às temperaturas pré-industriais já observado, com temperaturas 2,3 °C acima desses níveis. A temperatura naquele dia ficou 1,4 °C acima da média de 28 de novembro no período de 1991 a 2020, que por sua vez já era 0,9 °C mais quente do que a média para a mesma data na segunda metade do século 19, período de referência para as temperaturas pré-industriais. No Ártico, as temperaturas de outono chegaram a ficar entre 12 °C e 16 °C acima da média, um dos sinais mais extremos observados pelos cientistas durante o mês. O cientista climático Zeke Hausfather, especialista em El Niño do instituto americano Berkeley Earth, afirmou em nota publicada na quarta-feira que, \"infelizmente, talvez ainda não tenhamos visto o pior\", prevendo \"mais um ou dois meses acima de 2 °C antes que este episódio termine\". Níveis de aquecimento surpreenderam Em relatório publicado no início de setembro, o Programa das Nações Unidas para o Meio Ambiente (Pnuma) afirmou que o mundo precisa se preparar para a realidade de que \"a ação global para reduzir as emissões de gases de efeito estufa não foi rápida o suficiente para evitar que o aquecimento global ultrapasse 1,5 °C\". Kim Cobb, cientista climática da Universidade Brown, afirmou que os níveis de aquecimento registrados em novembro eram esperados por muitos modelos climáticos apenas daqui a vários anos, o que reforça a preocupação com uma possível aceleração do aquecimento global. O limiar de 1,5 °C, outro marco considerado crucial pelos cientistas do clima, poderá ser ultrapassado na média de um ano-calendário completo em 2026 pela segunda vez em três anos. Após 11 meses, a temperatura média global de 2026 estava 1,57 °C acima dos níveis pré-industriais, apenas 0,03 °C abaixo do recorde registrado em 2024. Hausfather advertiu que \"2027 quase certamente superará esse recorde e se tornará o ano mais quente já registrado, provavelmente com ampla margem\". md/cn (AFP, AP) Deu",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Novembro foi o 1º mês a ficar mais de 2°C acima da era pré-industrial - G1",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/10/novembro-foi-o-primeiro-mes-da-historia-a-superar-em-2c-os-niveis-pre-industriais-confirma-observatorio-europeu.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Thu, 10 Dec 2026 02:00:00 GMT",
+          "trecho": "As temperaturas ultrapassaram o patamar de 2°C em 15 dias do mês. A marca excepcional não significa a quebra do limite do Acordo de Paris. O recorde ocorreu sob",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Terra registra mês mais quente da história e supera 2 °C de aquecimento pela primeira vez | Exame",
+          "url": "https://exame.com/esg/terra-registra-mes-mais-quente-da-historia-e-supera-2-c-de-aquecimento-pela-primeira-vez",
+          "dominio": "exame.com",
+          "data": "Thu, 03 Dec 2026 19:00:00 GMT",
+          "trecho": "A Terra registrou pela primeira vez uma temperatura média global acima de 2°C em relação aos níveis pré-industriais durante novembro de 2026. Este recorde foi atribuído à combinação do aquecimento de longo prazo causado pelas emissões de gases de efeito estufa e a influência do fenômeno climático El Niño. Apesar de não violar formalmente as metas do Acordo de Paris, que considera tendências de décadas, o evento alerta para a aproximação perigosa dos limites de aquecimento global. [...] A temperatura média global atingiu em novembro de 2026 uma marca inédita desde o início dos registros climáticos. Pela primeira vez, o planeta registrou, ao longo de um mês, um aquecimento superior a 2 °C em relação aos níveis pré-industriais, segundo dados preliminares do Copernicus, programa europeu de monitoramento climático. [...] O resultado de novembro, no entanto, não significa que o mundo tenha des",
+          "completo": "Parceiro institucional: Terra mais quente: embora o resultado ainda não configure o descumprimento das metas do Acordo de Paris, ele sinaliza os riscos da elevação das temperaturas globais (Freepik) Repórter de ESG Publicado em 3 de dezembro de 2026 às 16h28. A Terra registrou pela primeira vez uma temperatura média global acima de 2°C em relação aos níveis pré-industriais durante novembro de 2026. Este recorde foi atribuído à combinação do aquecimento de longo prazo causado pelas emissões de gases de efeito estufa e a influência do fenômeno climático El Niño. Apesar de não violar formalmente as metas do Acordo de Paris, que considera tendências de décadas, o evento alerta para a aproximação perigosa dos limites de aquecimento global. A temperatura média global atingiu em novembro de 2026 uma marca inédita desde o início dos registros climáticos. Pela primeira vez, o planeta registrou, ao longo de um mês, um aquecimento superior a 2 °C em relação aos níveis pré-industriais, segundo dados preliminares do Copernicus, programa europeu de monitoramento climático. A anomalia térmica, diferença entre a temperatura observada e a média do período de referência, chegou a 2,05 °C, superando o recorde anterior de dezembro de 2023, quando o indicador atingiu 1,78 °C. A velocidade com que a marca foi ultrapassada também chama a atenção. Em outubro deste ano, a temperatura média global havia ficado 1,75 °C acima dos níveis pré-industriais. Em apenas um mês, a anomalia aumentou 0,3 °C. O resultado é atribuído à combinação de dois fatores: o aquecimento de longo prazo provocado pelo acúmulo de gases de efeito estufa na atmosfera e a atuação de um El Niño forte, fenômeno climático natural associado ao aquecimento das águas do Oceano Pacífico. Embora o registro mensal não represente uma violação das metas estabelecidas pelo Acordo de Paris, ele indica as condições climáticas às quais o planeta pode ficar exposto com o avanço das temperaturas. Para calcular o avanço do aquecimento global , os cientistas utilizam como referência as temperaturas registradas entre 1850 e 1900, período anterior à expansão do uso de combustíveis fósseis , como carvão, petróleo e gás natural. A elevação observada nas últimas décadas está associada às emissões de gases de efeito estufa. Sobre essa tendência de longo prazo, fenômenos naturais como o El Niño podem provocar aumentos temporários adicionais na temperatura global. Em condições normais, os ventos que atravessam o Pacífico equatorial deslocam as águas mais quentes da superfície do oceano em direção à Ásia. Durante o El Niño , esses ventos perdem intensidade, permitindo que as águas aquecidas se espalhem por uma área maior do Pacífico e transfiram calor para a atmosfera. O impacto sobre a temperatura média do planeta costuma ocorrer alguns meses após o pico do fenômeno no oceano, o que mantém a possibilidade de novos registros mensais acima de 2 °C. Com o El Niño ainda ativo e a sequência de temperaturas elevadas nos últimos meses, aumenta a probabilidade de que 2026 termine como o ano mais quente desde o início das medições modernas, em 1850. Firmado em 2015, o Acordo de Paris estabelece como objetivo manter o aquecimento global bem abaixo de 2 °C em relação aos níveis pré-industriais: o pacto entre países crias esforços para limitar esse aumento a 1,5 °C. O resultado de novembro, no entanto, não significa que o mundo tenha descumprido formalmente essas metas. Isso porque os parâmetros do tratado consideram a evolução das temperaturas em períodos prolongados, de cerca de duas décadas, e não registros mensais isolados. A metodologia permite distinguir as oscilações naturais do clima da tendência estrutural de aquecimento do planeta. A ocorrência de meses acima desses patamares, contudo, evidencia a aproximação dos limites estabelecidos pelo acordo e reforça a necessidade de redução das emissões associadas ao uso de combustíveis fósseis. Embora uma elevação de 2 °C possa parecer pequena, o indicador representa a média das temperaturas de toda a superfície terrestre, incluindo oceanos, regiões polares e desertos. Regionalmente, esse aumento pode se manifestar de maneira mais intensa, com ondas de calor, secas prolongadas, chuvas volumosas e incêndios florestais . O aquecimento dos oceanos intensifica a evaporação da água, enquanto temperaturas mais elevadas permitem que a atmosfera retenha mais umidade. Essa combinação cria condições para a ocorrência de precipitações mais intensas. O aumento duradouro das temperaturas acima de 1,5 °C também amplia os riscos associados a tempestades, furacões e outros eventos climáticos extremos. Os efeitos da elevação da temperatura média global não são homogêneos. Enquanto determinadas regiões enfrentam períodos de calor intenso e escassez de chuvas, outras registram volumes de precipitação acima da média. No Brasil, essa diferença aparece nas condições observadas no Norte e no Centro-Oeste , com episódios de calor intenso, e no Sul e no Sudeste, com período",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Mês de novembro mais quente da história afeta 1 bilhão de pessoas",
+          "url": "https://veja.abril.com.br/mundo/mes-de-novembro-mais-quente-da-historia-afeta-1-bilhao-de-pessoas",
+          "dominio": "veja.abril.com.br",
+          "data": "Wed, 09 Dec 2026 12:00:00 GMT",
+          "trecho": "Com El Niño recorde, aquecimento global superou 2ºC em novembro e atingiu populações de 62 países, em particular na América Latina e África.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 5
+    },
+    {
+      "manchete": "Estado de São Paulo registra enchentes e alagamentos com chuvas fortes",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sao-paulo-registra-enchentes-e-alagamentos-com-chuvas-fortes-hoje",
+      "assunto": "Chuvas fortes provocam enchentes, alagamentos e transtornos no estado de São Paulo",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O estado de São Paulo registrou chuvas intensas e enchentes nesta quarta-feira.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "rolimnoticias.com.br",
+              "Agência Brasil",
+              "portaltanosite.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A Defesa Civil emitiu 51 alertas e rios extravasaram em oito cidades.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "rolimnoticias.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O estado de São Paulo registrou chuvas intensas e enchentes nesta quarta-feira.",
+        "ressalvas": "Os dados detalhados de alertas e extravasamento de rios constam apenas em parte das fontes.",
+        "lados": "",
+        "data_do_fato": "09/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente e está confirmado pelas matérias fornecidas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Estado de São Paulo registra enchentes e alagamentos com ...",
+          "url": "https://rolimnoticias.com.br/noticia/01m9eqskmwsjha0rr8a5zmz71f/estado-de-sao-paulo-registra-enchentes-e-alagamentos-com-chuvas-fortes",
+          "dominio": "rolimnoticias.com.br",
+          "data": "Wed, 09 Dec 2026 19:00:00 GMT",
+          "trecho": "Chuvas intensas atingiram o estado de São Paulo na quarta-feira (9). A Defesa Civil emitiu 51 alertas, rios extravasaram em oito cidades e cerca de 70 mil",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "São Paulo registra enchentes e alagamentos com chuvas fortes hoje",
+          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sao-paulo-registra-enchentes-e-alagamentos-com-chuvas-fortes-hoje",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Wed, 09 Dec 2026 23:00:00 GMT",
+          "trecho": "O estado de São Paulo registrou chuvas intensas nesta quarta-feira (9), atingindo principalmente a região central do estado, desde Piracicaba até a região",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Estado de São Paulo registra enchentes e alagamentos com ...",
+          "url": "https://www.portaltanosite.com/noticia/237265/estado-de-sao-paulo-registra-enchentes-e-alagamentos-com-chuvas-fortes/amp",
+          "dominio": "portaltanosite.com",
+          "data": "Thu, 10 Dec 2026 00:00:00 GMT",
+          "trecho": "O estado de São Paulo registrou chuvas intensas nesta quarta-feira (9), atingindo principalmente a região central do estado, desde Piracicaba até a região",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Câmara aprova ajuste fiscal com taxação de big techs.",
+    "gancho_tela": "Ajuste fiscal aprovado",
+    "cenas": [
+      {
+        "noticia": 2,
+        "fala": "A Câmara dos Deputados aprovou o projeto do pacote de ajuste fiscal, com trezentos e sessenta e um votos a favor. O texto prevê a taxação de big techs e eleva de vinte para vinte e cinco por cento a alíquota da CSLL dos bancos, seguindo para o Senado.",
+        "tela": "Ajuste fiscal aprovado na Câmara",
+        "editoria": "economia",
+        "destaque": "361 votos",
+        "imagens": [
+          "brazilian congress building brasilia",
+          "federal deputies voting chamber"
+        ],
+        "imagem_ia": "a modern congress hall in brazil with empty seats and a large screen showing voting numbers, soft indoor lighting, architectural details",
+        "contexto": "a favor do pacote de ajuste fiscal",
+        "imagem_prompt": "brazilian congress building brasilia"
+      },
+      {
+        "noticia": 1,
+        "fala": "E tem mais: o governo realiza nesta quinta-feira o pagamento unificado do Bolsa Família para todos os beneficiários, independentemente do final do NIS.",
+        "tela": "Pagamento unificado do Bolsa Família",
+        "editoria": "economia",
+        "destaque": "Bolsa Família",
+        "imagens": [
+          "brazilian money banknotes",
+          "person using banking app smartphone"
+        ],
+        "imagem_ia": "a smartphone screen displaying a banking app balance in brazil, a wooden table in the background with soft natural light",
+        "contexto": "pago hoje para todos os beneficiários",
+        "imagem_prompt": "brazilian money banknotes"
+      },
+      {
+        "noticia": 3,
+        "fala": "No Brasil, o Inmet emitiu aviso vermelho de calor extremo para cinco estados, afetando cerca de três milhões de pessoas com temperaturas cinco graus acima da média.",
+        "tela": "Aviso vermelho de calor extremo",
+        "editoria": "Brasil",
+        "destaque": "5 °C acima",
+        "imagens": [
+          "sunny dry landscape brazil",
+          "thermometer high temperature heatwave"
+        ],
+        "imagem_ia": "a dry landscape under a harsh sun in central brazil with cracked earth and shimmering heat waves, bright daylight",
+        "contexto": "da média por cinco dias consecutivos",
+        "imagem_prompt": "sunny dry landscape brazil"
+      }
+    ],
+    "titulo": "Câmara aprova ajuste fiscal com taxação de big techs | Giro 60",
+    "descricao": "Câmara dos Deputados aprova pacote de ajuste fiscal com taxação de big techs e bancos. Veja as principais notícias desta manhã no Giro 60.",
+    "pergunta": "Você acha que a taxação de grandes empresas ajuda a economia? 👇",
+    "hashtags": [
+      "economia",
+      "camara",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 52,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-10T08:36:26.896Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-10T08:38:59.766Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-10T08:39:15.283Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-10T08:39:19.732Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-10T08:39:19.735Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-10T08:39:19.736Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: pergunta: Você acha que a taxação de grandes empresas ajuda a economia? 👇"
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: pergunta: Você acha que a taxação de grandes empresas ajuda a economia? 👇"
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (3 problemas)",
+      "ajustar (2 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-10T08:39:19.732Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-10T08:39:19.735Z",
+  "producao_pedida": "2026-12-10T08:39:19.735Z"
+}
