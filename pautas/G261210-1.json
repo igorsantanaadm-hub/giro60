@@ -1,7 +1,7 @@
 {
   "id": "G261210-1",
   "criada_em": "2026-12-10T08:36:26.896Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -671,6 +671,18 @@
     {
       "ts": "2026-12-10T08:42:46.658Z",
       "acao": "revisor: refazer vídeo (no vídeo: A imagem da cena 3 em 00:38 mostra uma fita métrica e um papel quadriculado, que não combina com uma notícia sobre aviso de calor extremo.)"
+    },
+    {
+      "ts": "2026-12-10T08:47:40.917Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-10T08:47:40.920Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-10T08:47:40.922Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -708,11 +720,63 @@
     ],
     "sem_imagem": []
   },
-  "imagens_refazer": [
-    3
-  ],
   "imagens_recusadas": [
     "agencia:https://imagens.ebc.com.br/_i15j7PANiECyWqg8VoFUDFqw_E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/26/_d6a4895_01.jpg?itok=Mq8WKdwF",
     "openverse:eaa4f14a-9600-4137-8d16-831dd24e3de9"
-  ]
+  ],
+  "video": {
+    "produzido_em": "2026-12-10T08:47:40.917Z",
+    "duracao": 44.958333,
+    "tamanho_mb": 6.2,
+    "file_id": "BAACAgEAAxkDAAIBIGsaZywiWHOxTC0O-TlBfhktofluAAKyCAACeD7QRMbrLjcbd6F8PQQ",
+    "telegram_msg": 288,
+    "prompts": [
+      "sunny dry cracked earth extreme heat desert",
+      "sunny dry cracked earth extreme heat desert"
+    ],
+    "minutos_producao": 3.9,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [
+        {
+          "id": "pixabayv:89835",
+          "banco": "video",
+          "credito": "Pixabay / Amirirani",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:02afe5b3-3cfb-4ddd-a946-43d7060fc63a",
+          "banco": "openverse",
+          "credito": "sonstroem / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / Amirirani",
+      "sonstroem / CC BY 2.0"
+    ],
+    "aprovado_em": "2026-12-10T08:47:40.920Z"
+  },
+  "mensagens": [
+    288
+  ],
+  "revisor_agendar": "2026-12-10T08:47:40.922Z"
 }
