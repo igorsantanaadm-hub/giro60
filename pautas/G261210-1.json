@@ -622,12 +622,11 @@
         "editoria": "Brasil",
         "destaque": "5 °C acima",
         "imagens": [
-          "sunny dry landscape brazil",
-          "thermometer high temperature heatwave"
+          "sunny dry cracked earth extreme heat desert"
         ],
-        "imagem_ia": "a dry landscape under a harsh sun in central brazil with cracked earth and shimmering heat waves, bright daylight",
+        "imagem_ia": "sunny dry cracked earth extreme heat desert",
         "contexto": "da média por cinco dias consecutivos",
-        "imagem_prompt": "sunny dry landscape brazil"
+        "imagem_prompt": "sunny dry cracked earth extreme heat desert"
       }
     ],
     "titulo": "Câmara aprova ajuste fiscal com taxação de big techs | Giro 60",
@@ -668,6 +667,10 @@
     {
       "ts": "2026-12-10T08:39:19.736Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-10T08:42:46.658Z",
+      "acao": "revisor: refazer vídeo (no vídeo: A imagem da cena 3 em 00:38 mostra uma fita métrica e um papel quadriculado, que não combina com uma notícia sobre aviso de calor extremo.)"
     }
   ],
   "descartes_edicao": 0,
@@ -691,5 +694,25 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-10T08:39:19.735Z",
-  "producao_pedida": "2026-12-10T08:39:19.735Z"
+  "producao_pedida": "2026-12-10T08:42:46.658Z",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: A imagem da cena 3 em 00:38 mostra uma fita métrica e um papel quadriculado, que não combina com uma notícia sobre aviso de calor extremo."
+    ],
+    "trocas": [
+      {
+        "cena": 3,
+        "termos": "sunny dry cracked earth extreme heat desert"
+      }
+    ],
+    "sem_imagem": []
+  },
+  "imagens_refazer": [
+    3
+  ],
+  "imagens_recusadas": [
+    "agencia:https://imagens.ebc.com.br/_i15j7PANiECyWqg8VoFUDFqw_E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/26/_d6a4895_01.jpg?itok=Mq8WKdwF",
+    "openverse:eaa4f14a-9600-4137-8d16-831dd24e3de9"
+  ]
 }
