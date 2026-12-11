@@ -1,7 +1,7 @@
 {
   "id": "G261211-2",
   "criada_em": "2026-12-11T18:37:12.004Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -787,6 +787,18 @@
     {
       "ts": "2026-12-11T18:47:15.116Z",
       "acao": "revisor: refazer vídeo (no vídeo: Abertura em 0s apresenta número diferente na tela em relação aos fatos checados.)"
+    },
+    {
+      "ts": "2026-12-11T18:51:44.122Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-11T18:51:44.125Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-11T18:51:44.127Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -819,6 +831,60 @@
     "trocas": [],
     "sem_imagem": []
   },
-  "imagens_refazer": [],
-  "imagens_recusadas": []
+  "imagens_recusadas": [],
+  "video": {
+    "produzido_em": "2026-12-11T18:51:44.122Z",
+    "duracao": 47.041667,
+    "tamanho_mb": 4.9,
+    "file_id": "BAACAgEAAxkDAAIBI2scRj9h0M8O2K2mvvNcxw7FGDC4AAIjCQACGhThRK8VoKEVx64iPQQ",
+    "telegram_msg": 291,
+    "prompts": [
+      "medical cannabis oil dropper bottle",
+      "pharmacy shelf with medicine bottles"
+    ],
+    "minutos_producao": 3.4,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [
+        {
+          "id": "pixabayv:26732",
+          "banco": "video",
+          "credito": "Pixabay / lUQZ707",
+          "ia": false,
+          "video": true,
+          "do_acervo": true
+        },
+        {
+          "id": "openverse:0f6aae2f-f206-4f6a-8aea-7a53c7898a2b",
+          "banco": "openverse",
+          "credito": "apdk / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / lUQZ707",
+      "apdk / CC BY 2.0"
+    ],
+    "aprovado_em": "2026-12-11T18:51:44.125Z"
+  },
+  "mensagens": [
+    291
+  ],
+  "revisor_agendar": "2026-12-11T18:51:44.127Z"
 }

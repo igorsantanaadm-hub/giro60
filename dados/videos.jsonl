@@ -133,3 +133,5 @@
 {"video_id":"G261211-1","data":"2026-12-11T08:56:40.472Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-11T10:30:00.000Z","titulo":"CNH aos 16 anos aprovada em comissão | Giro 60"}
 {"video_id":"G261211-1","data":"2026-12-11T10:30:56.775Z","status":"publicado","rede":"instagram","url":"https://www.instagram.com/reel/DgzhKoeO6Xl/","agendada":true,"titulo":"CNH aos 16 anos aprovada em comissão | Giro 60"}
 {"video_id":"G261211-1","data":"2026-12-11T10:31:04.731Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/29477544131856781/","agendada":true,"titulo":"CNH aos 16 anos aprovada em comissão | Giro 60"}
+{"video_id":"G261211-2","data":"2026-12-11T18:51:44.123Z","status":"aguardando_aprovacao","categoria":"giro","duracao":47.041667,"gancho":"Inflação sobe zero vírgula trinta e seis por cento.","titulo":"IPCA sobe 0,36% em novembro | Giro 60","cenas":3,"imagens":2,"minutos_producao":3.4,"trilha":"propria-documentario.mp3"}
+{"video_id":"G261211-2","data":"2026-12-11T18:51:44.125Z","status":"aprovado","titulo":"IPCA sobe 0,36% em novembro | Giro 60","duracao":47.041667,"edicao":"noite"}
