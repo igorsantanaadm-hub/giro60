@@ -721,6 +721,10 @@
     {
       "ts": "2026-12-11T08:41:08.038Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-11T08:50:16.110Z",
+      "acao": "revisor: refazer vídeo (no vídeo: A narração diz que o limite é meia-noite mas o texto da tela está com erro e a regra exata é 23h59 aos 00:17.)"
     }
   ],
   "descartes_edicao": 0,
@@ -744,5 +748,15 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-11T08:41:08.037Z",
-  "producao_pedida": "2026-12-11T08:41:08.037Z"
+  "producao_pedida": "2026-12-11T08:50:16.110Z",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: A narração diz que o limite é meia-noite mas o texto da tela está com erro e a regra exata é 23h59 aos 00:17."
+    ],
+    "trocas": [],
+    "sem_imagem": []
+  },
+  "imagens_refazer": [],
+  "imagens_recusadas": []
 }
