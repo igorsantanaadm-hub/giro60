@@ -1,0 +1,810 @@
+{
+  "id": "G261211-2",
+  "criada_em": "2026-12-11T18:37:12.004Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-12-11T21:30:00.000Z",
+    "largada": "2026-12-11T18:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-12T03:37:12.004Z",
+  "tema": "Inflacao oficial fica em 0,36% em novembro puxada por alimentos · Câmara aprova PEC do ajuste fiscal com corte de gastos · Nova portaria define regras para o fim da escala 6x1 · Nova lei nos Estados Unidos restringe teor de THC em produtos",
+  "noticias": [
+    {
+      "manchete": "Inflação oficial fica em 0,36% em novembro, puxada por alimentos",
+      "veiculo": "Agência Brasil",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM2hmUElVZG9idGdxeEpWRmZrTnhFX05IOG9EU0dILUZ6d1RnaV9JQ1FmOXJpek1XcHZ6bmxTNllja18wSHpIc20ydkpxNG5ZN3lHLUpkakY0Z1ZUd3ZzTmVfb1o4d0pFNUxGQ3VGZ2dpZTVnMDc3NDh1eUl5RDlua3UwOHBuVFJXMzlBWVZ5bGdxNjFWX191blJwUWEtSGZfbXg2cGpJTHlIUm5JX2EyaVNJTXp6NnhEdEdn?oc=5",
+      "assunto": "Inflacao oficial fica em 0,36% em novembro puxada por alimentos",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Índice Nacional de Preços ao Consumidor Amplo (IPCA), considerado a inflação oficial do país, subiu 0,36% em novembro, segundo dados divulgados pelo IBGE.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "cartacapital.com.br",
+              "Agência Brasil",
+              "imirante.com"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O grupo de alimentação e bebidas registrou a maior alta de preços em novembro, de 1,70%, sendo o que mais pressionou a inflação no mês.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "cartacapital.com.br",
+              "Agência Brasil",
+              "imirante.com"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "A inflação acumulada em 12 meses chegou a 4,82%, ficando acima do teto de 4,5% da meta estabelecida pelo Conselho Monetário Nacional.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "imirante.com"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O IPCA subiu 0,36% em novembro, impulsionado principalmente pela alta nos preços de alimentação e bebidas, segundo dados divulgados pelo IBGE nesta sexta-feira (11).",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "11/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas fontes confiáveis com dados oficiais recentes do IBGE.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "IPCA avança 0,36% em novembro com alta dos alimentos | G1",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/11/ipca-inflacao-novembro.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Fri, 11 Dec 2026 12:00:28 GMT",
+          "trecho": "IPCA: inflação acelera a 0,36% em novembro, pressionada pela alta dos alimentos IPCA: inflação acelera a 0,36% em novembro, pressionada pela alta dos alimentos Adicione o g1 como Fonte Preferida no Google Adicionar O Índice Nacional de Preços ao Consumidor Amplo (IPCA), considerado a inflação oficial do país, subiu 0,36% em novembro, segundo dados divulgados pelo Instituto Brasileiro de Geografia e Estatística (IBGE) nesta sexta-feira (11). [...] - 🔍 A meta central de inflação é de 3%, com margem de tolerância de 1,5 ponto percentual para cima ou para baixo. Pelo sistema de metas contínuas, ela só é considerada descumprida quando a inflação fica fora desse intervalo por seis meses consecutivos. [...] De acordo com o IBGE, para que a inflação encerre 2026 dentro do teto da meta, o IPCA de dezembro teria de ficar em, no máximo, cerca de 0,03%. Alimentação e bebidas registrou a maior alta ",
+          "completo": "IPCA: inflação acelera a 0,36% em novembro, pressionada pela alta dos alimentos IPCA: inflação acelera a 0,36% em novembro, pressionada pela alta dos alimentos Adicione o g1 como Fonte Preferida no Google Adicionar O Índice Nacional de Preços ao Consumidor Amplo (IPCA), considerado a inflação oficial do país, subiu 0,36% em novembro, segundo dados divulgados pelo Instituto Brasileiro de Geografia e Estatística (IBGE) nesta sexta-feira (11). O resultado mostra uma aceleração em relação a outubro, quando os preços subiram 0,12% . A inflação acumulada em 12 meses chegou a 4,82% , acima do teto de 4,5% da meta estabelecida pelo Conselho Monetário Nacional (CMN). No ano, a alta dos preços atingiu 4,47% . Em novembro de 2025, o IPCA havia subido 0,18% . - 🔍 A meta central de inflação é de 3%, com margem de tolerância de 1,5 ponto percentual para cima ou para baixo. Pelo sistema de metas contínuas, ela só é considerada descumprida quando a inflação fica fora desse intervalo por seis meses consecutivos. De acordo com o IBGE, para que a inflação encerre 2026 dentro do teto da meta, o IPCA de dezembro teria de ficar em, no máximo, cerca de 0,03% . Alimentação e bebidas registrou a maior alta de preços em novembro, de 1,70%, e foi o grupo que mais pressionou a inflação, com impacto de 0,36 ponto percentual (p.p.). O resultado foi o maior desde abril de 2022, quando os preços do grupo subiram 2,06%. Despesas pessoais registrou alta de 0,63%, puxada pelo aumento dos preços dos pacotes turísticos (3,79%) e dos serviços de empregados domésticos (0,62%). Habitação subiu 0,31%, influenciada pelo aumento das tarifas de energia elétrica residencial (0,49%) e de gás encanado (0,65%). Entre os combustíveis, destacaram-se as altas do gás veicular (4,05%) e do etanol (3,34%). Preços subiram 0,36% em novembro — Foto: Arte/g1 Veja a variação dos grupos pesquisados pelo IPCA - Alimentação e bebidas: 1,70%; - Habitação: 0,31%; - Artigos de residência: -0,61%; - Vestuário: -0,09%; - Transportes: -0,37%; - Saúde e cuidados pessoais: -0,31%; - Despesas pessoais: 0,63%; - Educação: 0,00%; - Comunicação: 0,53%. Inflação acumulada em 12 meses chegou a 4,82%, acima do teto de 4,5% da meta estabelecida pelo Conselho Monetário Nacional (CMN) — Foto: Arte/g1 Inflação dos alimentos acelera com disparada nos preços do tomate Preços de alimentos e bebidas subiram 1,70% no mês, na maior alta desde abril de 2022 — Foto: ALOISIO MAURICIO/FOTOARENA/FOTOARENA/ESTADÃO CONTEÚDO A inflação de Alimentação e bebidas acelerou de 1,04% em outubro para 1,70% em novembro. Foi a maior alta do grupo desde abril de 2022, quando os preços subiram 2,06%. ( Veja a lista dos alimentos que mais caíram ou subiram de preço em novembro ) O principal destaque foi o tomate , que ficou 43,36% mais caro em novembro e acumula alta de 172,04% em 2026. A cebola (18,40%) e as carnes (3,54%) também ficaram mais caras. Na contramão, o leite longa vida (-2,81%) e o café moído (-1,82%) ficaram mais baratos. Os preços dos alimentos consumidos em casa subiram 2,01% em novembro, após alta de 1,31% em outubro. Comer fora de casa também ficou mais caro. A alta dos preços passou de 0,36% em outubro para 0,91% em novembro, puxada pelos aumentos dos lanches (1,15%) e das refeições (0,83%). Passagens aéreas, gasolina e eletrodomésticos ficam mais baratos Entre os demais grupos, Despesas pessoais subiu 0,63%, puxado pelo aumento dos preços dos pacotes turísticos (3,79%) e dos serviços de empregados domésticos (0,62%). Habitação registrou alta de 0,31%, após queda de 0,51% em outubro. O resultado foi influenciado pelo aumento das tarifas de energia elétrica residencial (0,49%) e de gás encanado (0,65%). Na contramão, três grupos registraram queda de preços: - Artigos de residência (-0,61%): puxado pelo barateamento dos eletrodomésticos e equipamentos (-1,61%) e dos aparelhos de TV, som e informática (-1,04%). - Transportes (-0,37%): influenciado pela redução nos preços das passagens aéreas (-9,57%) e da gasolina (-0,65%). Por outro lado, o gás veicular (4,05%), o etanol (3,34%) e o diesel (0,21%) ficaram mais caros. - Saúde e cuidados pessoais (-0,31%): reflexo da queda nos preços dos artigos de higiene pessoal, principalmente maquiagem (-6,33%), produtos para a pele (-3,81%) e perfumes (-2,47%). Entre as regiões pesquisadas pelo IBGE, Goiânia teve a maior inflação do mês (0,97%), puxada pela alta dos preços do tomate e da energia elétrica. Recife registrou a menor alta (0,02%), influenciada pela queda nos preços da gasolina e dos produtos de higiene pessoal.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Inflação fica em 0,36% em novembro, puxada por alimentos",
+          "url": "https://www.cartacapital.com.br/economia/inflacao-fica-em-036-em-novembro-puxada-por-alimentos",
+          "dominio": "cartacapital.com.br",
+          "data": "Fri, 11 Dec 2026 13:00:00 GMT",
+          "trecho": "Impulsionada pela maior alta dos alimentos desde abril de 2022, a inflação oficial (IPCA) acelerou para 0,36% em novembro, resultado alinhado à projeção do",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Inflação oficial fica em 0,36% em novembro, puxada por alimentos",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inflacao-oficial-fica-em-036-em-novembro-puxada-por-alimentos",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Fri, 11 Dec 2026 13:00:00 GMT",
+          "trecho": "Os preços dos alimentos tiveram a maior alta em mais de quatro anos e levaram a inflação oficial de novembro a ficar em 0,36%. O resultado faz com que o",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Inflação oficial fica em 0,36% em novembro, puxada por alimentos",
+          "url": "https://imirante.com/noticias/brasil/2026/12/11/inflacao-oficial-fica-036-novembro-puxada-alimentos",
+          "dominio": "imirante.com",
+          "data": "Fri, 11 Dec 2026 13:00:00 GMT",
+          "trecho": "Inflação oficial fica em 0,36% em novembro, puxada por alimentos. Com IPCA acumulado em 4,82%, inflação de novembro é impulsionada pela alta de 1,70% em",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Câmara aprova PEC do ajuste fiscal com corte de R$ 70 bilhões em despesas",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYVVZamlnblBQdFpfaE1JYnFGMDdfb2pfdERRM0FJMGY3YVFGSjl3YWV6aW9fWXVIdHo2UDN6Uk5OZnNfbmVVQXhDTGZlNHpNR0xTS0pNSE1WUlV2ZkEtY0NaZDlEbk5JaDhRUFU4c2J2ZjlBc1hxS2JxbEtTd1RPUHlOTXF2bThDT1owMGNuQ211Y2YtYVI5dtIBpwFBVV95cUxPbVVsbTcyQl9Zejh6SlU2c1B6YWtsZ2VhZkNUNU03UTlZZVluaTRsV0Yza2dJRUlHczY1djc1alppM0RfblRmUmc5RG93SmlZRnhnTFpzMzd5X2lxZUlmZi1yS0xxZjh2Mm9xT0hqT0VVc1lxQWc4T0pXSFJlYnB4NXZvaHYyTlpVb1BvU2FUbUVDWlhUM3BnSGFSMEJIUnFJa1lUaE9TRQ?oc=5",
+      "assunto": "Câmara aprova PEC do ajuste fiscal com corte de gastos",
+      "editoria": "política",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Câmara dos Deputados aprovou em primeiro turno o texto-base da PEC do ajuste fiscal, com 356 votos a favor e 116 contra.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "Câmara",
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A PEC estabelece medidas de contenção de despesas e cria travas para os gastos públicos quando a dívida bruta subir em relação ao PIB.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "Câmara",
+              "g1",
+              "Senado"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O texto prevê cortes como 30% no custeio administrativo e limita o aumento real das despesas a 1,8% ao ano.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "Câmara",
+              "g1",
+              "Senado"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Os destaques e o segundo turno da votação na Câmara foram marcados para o dia seguinte.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "Câmara",
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A Câmara dos Deputados aprovou nesta quinta-feira (10) o texto-base da PEC do ajuste fiscal em primeiro turno, por 356 votos a favor e 116 contra, segundo o G1 e a Câmara dos Deputados.",
+        "ressalvas": "A votação em segundo turno e a análise dos destaques ainda dependem de sessões subsequentes.",
+        "lados": "Parlamentares da base defenderam a medida como essencial para o equilíbrio fiscal, enquanto a oposição criticou pontos como o retorno do teto de gastos e o impacto sobre investimentos sociais.",
+        "data_do_fato": "10/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente, amplamente confirmado por fontes oficiais e jornalísticas nas matérias fornecidas, cumprindo todos os critérios de checagem.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Câmara aprova em 1º turno o texto-base da PEC do ajuste fiscal - Portal da Câmara dos Deputados",
+          "url": "https://www.camara.leg.br/noticias/1328507-camara-aprova-em-1o-turno-o-texto-base-da-pec-do-ajuste-fiscal",
+          "dominio": "camara.leg.br",
+          "data": "Fri, 11 Dec 2026 00:00:00 GMT",
+          "trecho": "Câmara aprova em 1º turno o texto-base da PEC do ajuste fiscal Corte de gastos O texto cria travas para os gastos públicos nos anos em que a dívida pública subir em relação ao Produto Interno Bruto (PIB). Nessas ocasiões, a proposta limita a 1,8% o aumento real das despesas e corrige os gastos com pessoal apenas pela inflação. O texto também corta 30% do custeio administrativo em relação a 2026, mas poupa saúde e educação. Além disso, reduz gastos com emendas parlamentares e recursos do Fundo Eleitoral e permite que empresas doem para campanhas até o limite desse corte. [...] De forma permanente, a proposta cria um fundo de investimentos e muda regras de precatórios e de ações judiciais sobre benefícios como o BPC. Programas sociais O relator da proposta, deputado Mauro Benevides Filho, afirmou que o texto não afeta nenhuma das ações sociais do governo. \"Dizer que as ações sociais estão ",
+          "completo": "Câmara aprova em 1º turno o texto-base da PEC do ajuste fiscal Discussão e votação de propostas legislativas. A Câmara dos Deputados aprovou o texto-base da PEC do ajuste fiscal (PEC 26/26) do Senado. Foram 356 votos a favor, 116 contra e 3 abstenções. A partir de amanhã, serão analisados os destaques apresentados pelos partidos na tentativa de mudar trechos do texto. A PEC faz parte da segunda fase do ajuste fiscal pretendido pelo governo para economizar cerca de R$ 78 bilhões ao ano a partir de 2027 e aumentar a arrecadação. A proposta limita o crescimento das despesas públicas e corta custeio e emendas. Acordo O presidente da Câmara, Hugo Motta, afirmou que a maior parte dos partidos concordou em retirar a limitação dos repasses da União para o Fundeb e para os fundos de participação de estados (FPE) e de municípios (FPM) à dotação orçamentária de cada ano. Corte de gastos O relator da PEC do ajuste fiscal, deputado Mauro Benevides Filho (União-CE), e líderes da base do governo defenderam o corte de gastos previsto na proposta. Já a oposição manifestou-se contra o aumento de impostos, e parte da base governista criticou a volta de um teto de gastos à Constituição. O texto cria travas para os gastos públicos nos anos em que a dívida pública subir em relação ao Produto Interno Bruto (PIB). Nessas ocasiões, a proposta limita a 1,8% o aumento real das despesas e corrige os gastos com pessoal apenas pela inflação. O texto também corta 30% do custeio administrativo em relação a 2026, mas poupa saúde e educação. Além disso, reduz gastos com emendas parlamentares e recursos do Fundo Eleitoral e permite que empresas doem para campanhas até o limite desse corte. De forma permanente, a proposta cria um fundo de investimentos e muda regras de precatórios e de ações judiciais sobre benefícios como o BPC. Programas sociais O relator da proposta, deputado Mauro Benevides Filho, afirmou que o texto não afeta nenhuma das ações sociais do governo. \"Dizer que as ações sociais estão sendo afetadas? Absolutamente não estão, não é o ponto dessa matéria\", disse. Segundo ele, o novo limite de crescimento das despesas representa corte de R$ 170 bilhões em dez anos, e a redução das emendas, cerca de R$ 60 bilhões no mesmo período. Mauro Benevides Filho defendeu a restrição do custeio. \"Há tanta coisa que o governo faz perdulariamente, que chegou a hora de ele otimizar 30%\", afirmou, ao citar gastos com água, luz, telefone e aluguel de carros. Discussão e votação de propostas legislativas. Dep. Mauro Benevides Filho (UNIÃO - CE) Para o deputado Carlos Jordy (PL-RJ), vice-líder da oposição, a proposta não vai melhorar a situação fiscal do país. \"Os juros estão altos por conta da inflação, mas não de demanda ou consumo. É por conta da gastança do governo, que gasta mais do que arrecada\", criticou. Para o deputado Hildo Rocha (MDB-MA), é preciso conter despesas para pagar os juros da dívida pública. \"Os juros são altos porque não estão pagando a dívida, estão só rolando a dívida\", afirmou. Ele destacou que o corte atinge os três Poderes e os próprios parlamentares. \"Nós estamos cortando na carne\", declarou. Já a deputada Fernanda Melchionna (Psol-RS) classificou a proposta como uma \"camisa de força\" que vai impedir o Executivo federal de ter condições econômicas de avançar em projetos sociais. Divergências na base governista O deputado Lindbergh Farias (PT-RJ), vice-líder do governo, disse que é contra a proposta por ela buscar impor uma visão neoliberal da economia ao constitucionalizar um novo teto de gastos. \"Isso é uma ameaça ao voto popular, à soberania.\" Ele criticou o discurso de que a medida é para evitar o aumento da dívida bruta. \"A dívida bruta vai subir todos os anos. Por um motivo claro. Ela vai subir por causa dos juros\", disse. Já outro vice-líder do governo defendeu o texto. Para o deputado Alencar Santana (PT-SP), a PEC permite equilibrar as contas sem comprometer \"de maneira significativa\" o investimento. \"Não tenho dúvida que o Brasil terá ainda capacidade de investimento, de ampliar suas políticas públicas e assegurar seus direitos sociais.\" O líder da Maioria, deputado Silvio Costa Filho (Republicanos-PE), afirmou que muitos não acreditaram na possibilidade de corte de emendas parlamentares. \"Em menos de 15 dias, a Câmara está aprovando o equivalente a mais de R$ 130 bilhões de ajuste fiscal: R$ 50 bilhões no primeiro pacote e, agora, R$ 80 bilhões.\" Para o líder do Republicanos, deputado Augusto Coutinho (PE), a necessidade de um ajuste fiscal tem sido demandada pela população, e a Câmara teve coragem de enfrentar o tema. \"É um momento histórico, queremos um Brasil melhor com juros razoáveis para termos a economia crescendo.\" Porém, a deputada Jandira Feghali (PCdoB-RJ), vice-líder da federação PT-PCdoB-PV, lamentou o retorno de um teto de gastos para a Constituição. \"A constitucionalização do teto é um limite muito complicado que obstaculiza o processo de investimento que a economia e o desenvolvimento precisam",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Ajuste fiscal: Câmara dos Deputados aprova texto-base da PEC do corte de gastos em primeiro turno | G1",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/10/ajuste-fiscal-camara-dos-deputados-aprova-pec-do-corte-de-gastos.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Fri, 11 Dec 2026 02:28:54 GMT",
+          "trecho": "Senado aprova PEC do Ajuste Fiscal em 2º turno Senado aprova PEC do Ajuste Fiscal em 2º turno Adicione o g1 como Fonte Preferida no Google Adicionar A Câmara dos Deputados aprovou nesta quinta-feira (10) o texto-base da Proposta de Emenda à Constituição (PEC) que corta gastos e promove ajuste fiscal em primeiro turno, placar foi 356 a 116. O presidente da Casa, Hugo Motta (Republicanos-PB), afirmou que os destaques e o segundo turno serão votados na sexta-feira (11). [...] Quando isso acontecer, os gastos previstos para uma série de despesas deverão ser cortados em relação aos seus valores de referência previsto no orçamento: - custeio da administração: 30% de corte; - emendas parlamentares: 10% de corte; - gastos tributários: 20% de corte; - Fundo Eleitoral: 30% de corte em relação ao fundo do ano anterior, corrigido pela inflação oficial; - limita o aumento do gasto com pessoal apenas ",
+          "completo": "Senado aprova PEC do Ajuste Fiscal em 2º turno Senado aprova PEC do Ajuste Fiscal em 2º turno Adicione o g1 como Fonte Preferida no Google Adicionar A Câmara dos Deputados aprovou nesta quinta-feira (10) o texto-base da Proposta de Emenda à Constituição (PEC) que corta gastos e promove ajuste fiscal em primeiro turno, placar foi 356 a 116. O presidente da Casa, Hugo Motta (Republicanos-PB), afirmou que os destaques e o segundo turno serão votados na sexta-feira (11). A PEC é um dos pilares da segunda etapa ajuste fiscal promovido pelo governo do presidente Luiz Inácio Lula da Silva (PT). O objetivo do relator na Câmara, deputado Mauro Benevides Filho (União-CE), é manter integralmente o texto aprovado pelo Senado Federal para evitar que o texto precise retornar para análise dos senadores. O ministro Bruno Moretti, do Planejamento e Orçamento, estima que a totalidade do pacote fiscal, somando as medidas da PEC e do projeto de lei que taxa as big techs, chegue a R$ 92 bilhões em 2027. A proposta cria restrições fiscais e orçamentárias que passarão a ser acionadas sempre que houver crescimento da dívida bruta do governo geral em relação ao Produto Interno Bruto (PIB). Quando isso acontecer, os gastos previstos para uma série de despesas deverão ser cortados em relação aos seus valores de referência previsto no orçamento: - custeio da administração: 30% de corte; - emendas parlamentares: 10% de corte; - gastos tributários: 20% de corte; - Fundo Eleitoral: 30% de corte em relação ao fundo do ano anterior, corrigido pela inflação oficial; - limita o aumento do gasto com pessoal apenas à correção da inflação. Plenário da Câmara dos Deputados — Foto: Bruno Spada / Câmara dos Deputados O corte proposto pelo governo para as emendas era de 30%, mas o valor foi reduzido pelo Senado. Outra medida de contenção de gastos é a redução do limite de crescimento das despesas públicas para 1,8% ao ano, além da inflação, caso a dívida continue subindo em relação ao PIB. Atualmente, o arcabouço fiscal permite que os gastos cresçam até 2,5% ao ano acima da inflação em anos sem contingenciamento. A PEC ainda proíbe, até 2030, a aprovação de novas leis que criem ou aumentem receitas obrigatórias dentro do orçamento. Outros pontos estabelecidos pela PEC: Campanhas eleitorais A proposta retoma a permissão do financiamento privado de campanhas. O relator da proposta no Senado, Camilo Santana (PT-CE), incluiu a possibilidade de financiamento privado quando houver aumento da dívida pública. A medida foi uma demanda de partidos para compensar a redução do tamanho do fundo eleitoral, em 30%, também previsto na PEC. Investimentos estruturantes A PEC também cria o \"Orçamento de Capital\" que consiste, na prática, em um fundo de investimentos para obras estruturantes. Esse fundo terá capital próprio, natureza privada e visará ampliar a capacidade de investimento do estado brasileiro. Os recursos virão de aportes do orçamento da União e de seus rendimentos. O objetivo é ampliar os investimentos em desenvolvimento industrial, agricultura sustentável, segurança alimentar, e transição climática e energética, por exemplo. As bancadas estaduais e as comissões permanentes da Câmara e do Senado encaminharão ao governo federal as propostas de investimentos prioritários. Pagamento de precatórios A medida também estabelece que os precatórios de alto valor da União devem ser analisados por uma câmara de conciliação antes de serem incluídos no orçamento da União para serem pagos. O governo ainda precisa definir o que será considerado um precatório de alto valor. 🔎 Precatórios são dívidas com pessoas físicas, jurídicas, estados e municípios reconhecidas em decisões judiciais definitivas, ou seja, que não são mais passíveis de recursos e que devem ser pagas pelo governo. As propostas de acordo sobre os valores devidos devem ser publicadas até o dia 1º de março de cada ano. Para isso, as audiências de conciliação devem ser concluídas até 30 de junho do ano da apresentação do precatório. Cada precatório poderá passar apenas uma vez pela câmara de negociação em busca de um acordo.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Senado aprova PEC do ajuste fiscal; texto vai à Câmara — Senado Notícias",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-texto-vai-a-camara",
+          "dominio": "senado.leg.br",
+          "data": "Thu, 10 Dec 2026 16:09:41 GMT",
+          "trecho": "Senado aprova PEC do ajuste fiscal; texto vai à Câmara Crescimento limitado - 30% nas despesas de custeio administrativo, tomando como referência os valores previstos no Orçamento de 2026, corrigidos pela inflação. Para fins de comparação, em 2026 foram autorizados R$ 38,7 bilhões na função administrativa; - 30% dos recursos do Fundo Eleitoral, em relação aos valores previstos no Orçamento de 2026 (R$ 4,9 bilhões), atualizados pela inflação; [...] - 20% em incentivos fiscais, mecanismos que permitem pessoas e empresas a pagarem menos impostos. Para 2027, serão R$ 648,1 bilhões subsídios do tipo, projetou a Instituição Fiscal Independente do Senado em 2025; - 10% das emendas parlamentares, com poucas exceções. Em 2026, foram autorizados R$ 49,9 bilhões. [...] Responsabilidade fiscal O texto inclui na Constituição algumas regras fiscais já previstas na Lei de Responsabilidade Fiscal, como ",
+          "completo": "Senado aprova PEC do ajuste fiscal; texto vai à Câmara Da Agência Senado 10/12/2026, 13h09 O Senado aprovou, nesta quinta-feira (10), a proposta de emenda à Constituição que estabelece medidas de contenção de despesas quando a dívida pública aumenta em relação ao Produto Interno Bruto (PIB). O texto segue para análise da Câmara dos Deputados. A votação foi concluída nesta quinta, após o Plenário aprovar, na noite de quarta-feira (9), calendário especial para a tramitação da proposta. A PEC 26/2026 foi aprovada com 68 votos favoráveis e 7 contrários, em primeiro turno, e 66 favoráveis e 8 contrários, em segundo. Na sessão, o relator, senador Camilo Santana (PT-CE), retirou do texto as alterações sobre a remuneração do descanso semanal da escala 5x2 e a obrigação de usar metade da economia com custeio administrativo e emendas parlamentares para equilibrar as contas públicas. Também passou a permitir a contratação de servidores públicos, mesmo diante da redução de 30% do custeio administrativo em caso de aumento da dívida pública. Atualmente, o total da dívida corresponde a 83,7% do PIB — o ápice, considerando os últimos dez anos, foi 87,66%, em 2020, durante a pandemia de covid-19. Os dados são da Dívida Bruta do Governo Geral (DBGG), divulgados pelo Banco Central. Camilo Santana afirmou que procurou dialogar com todos os senadores e atendeu a pedidos de parlamentares da oposição, que retiraram seus requerimentos para votar separadamente trechos da PEC, o que poderia atrasar a análise do texto. O relatório é um substitutivo (versão alternativa) ao texto original do senador Jaques Wagner (PT-BA). Segundo o governo, as novas medidas devem gerar uma economia de cerca de R$ 78 bilhões por ano. A esse valor se soma a economia estimada em R$ 56 bilhões para o próximo ano com as primeiras medidas de ajuste, aprovadas pelo Senado em novembro e já sancionadas (Lei Complementar 239, de 2026). Com as medidas de aumento de arrecadação previstas em um projeto aprovado pela Câmara dos Deputados, o governo estima um impacto fiscal de mais de R$ 640 bilhões entre 2027 e 2030. A pedido do senador Rogério Marinho, o relator excluiu a possibilidade de a União vender parte dos direitos que tem sobre os lucros do petróleo, uma forma de antecipar receitas, para um novo fundo que custeará obras e outros investimentos. — Eu não poderia votar em um projeto que continha despesas, mas, ao mesmo tempo, apresentava a necessidade de aumentar o investimento na mesma proporção. Era literalmente zero a zero. Era um empate. Então, nós acordamos com o relator que iríamos retirar os nossos destaques — afirmou Marinho. A líder do governo no Senado, Teresa Leitão (PT-PE), elogiou o entendimento com a oposição. Ela afirmou vislumbrar um maior equilíbrio das contas públicas. — Nos pontos principais, a PEC dá conta. Eu não sou pessimista, eu não faço um cenário com mau agouro, pelo contrário, eu faço um cenário com condições de restabelecimento do equilíbrio. Crescimento limitado Caso o Banco Central constate aumento da dívida pública em relação ao PIB no ano anterior ao da elaboração do Orçamento, o crescimento real das despesas primárias do Executivo federal deverá ficar abaixo de 1,8% ao ano. Isso significa que os gastos não relacionados a pagamento de dívida poderão aumentar acima da inflação, mas abaixo desse percentual. Entre outras medidas, haverá cortes de: - 30% nas despesas de custeio administrativo, tomando como referência os valores previstos no Orçamento de 2026, corrigidos pela inflação. Para fins de comparação, em 2026 foram autorizados R$ 38,7 bilhões na função administrativa; - 30% dos recursos do Fundo Eleitoral, em relação aos valores previstos no Orçamento de 2026 (R$ 4,9 bilhões), atualizados pela inflação; - 20% em incentivos fiscais, mecanismos que permitem pessoas e empresas a pagarem menos impostos. Para 2027, serão R$ 648,1 bilhões subsídios do tipo, projetou a Instituição Fiscal Independente do Senado em 2025; - 10% das emendas parlamentares, com poucas exceções. Em 2026, foram autorizados R$ 49,9 bilhões. A proposta proíbe, até 2030, novas vinculações de receitas ou pisos de despesas. Precatórios O texto cria mecanismos para verificar os precatórios — valores que o poder público deve em razão de decisões judiciais — antes de sua inclusão no Orçamento da União. O Executivo estabelecerá critérios sobre as situações em que os valores podem ser reanalisados nos tribunais para identificar inadequações. Nos precatórios de alto valor, o poder público e o credor deverão tentar negociar um desconto por meio de uma câmara de conciliação. Se o credor for estado ou município com dívida vencida com a União, o valor do precatório deverá ser usado para abater o débito, em vez de ser pago integralmente. Atualmente, há 1,2 milhão de precatórios pendentes de pagamento. Segundo o Conselho Nacional de Justiça (CNJ), em 2026 foram expedidos 133 mil títulos, no valor total de R$ 83 bilhões. Campanhas Eleitorais A pedido do presidente do Senado",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Senado aprova PEC do ajuste fiscal com economia quase R$ 20 bi menor que a prevista",
+          "url": "https://www.jota.info/legislativo/senado-aprova-pec-do-ajuste-fiscal-e-texto-sera-votado-ainda-nesta-quinta-na-camara",
+          "dominio": "jota.info",
+          "data": "Thu, 10 Dec 2026 16:13:42 GMT",
+          "trecho": "PEC do ajuste fiscal Senado aprova PEC do ajuste fiscal com economia quase R$ 20 bi menor que a prevista Texto reduz corte nas emendas parlamentares, poupa Fundeb e Fundo Partidário e prevê volta do financiamento empresarial de campanhas eleitorais após 11 anos ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Balas de goma, vapes e bebidas de maconha: o que muda com nova lei nos EUA que limita o THC em produtos",
+      "veiculo": "BBC News Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c6vg2d205ex7o?at_medium=RSS&at_campaign=rss",
+      "assunto": "Nova lei nos Estados Unidos restringe teor de THC em produtos",
+      "editoria": "mundo",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Uma nova regra dos Estados Unidos prevista para entrar em vigor em 11 de dezembro de 2026 fixa um teto de 0,4 miligrama de THC e outros canabinoides por embalagem de produtos derivados do cânhamo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "Agência Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Especialistas e representantes do setor alertam que a medida pode comprometer o fornecimento e a exportação de óleos de cannabis medicinal do tipo full spectrum para pacientes brasileiros.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "Agência Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A Anvisa afirmou que a nova regra dos EUA não alcança a oferta regularizada de produtos no Brasil, pois nenhum dos 55 produtos autorizados no país é fabricado nos Estados Unidos, embora a importação individual via RDC 660/2022 seja afetada por ter grande parte dos itens vindos dos EUA.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "sechat.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Uma nova regra nos Estados Unidos que entra em vigor em 11 de dezembro de 2026 restringe o limite de THC em produtos derivados de cânhamo para 0,4 miligrama por embalagem, o que pode afetar a exportação de óleos de cannabis medicinal para o Brasil, segundo especialistas e autoridades.",
+        "ressalvas": "A restrição americana afeta principalmente as importações individuais (como via RDC 660), enquanto os produtos regularizados vendidos em farmácias no Brasil não são fabricados nos EUA, segundo a Anvisa.",
+        "lados": "",
+        "data_do_fato": "11/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas fontes e trata de um evento com vigência exata na data atual (11/12/2026).",
+        "ajustes": [
+          "rebaixei \"A Anvisa afirmou que a nova regra dos EUA não alca…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Nova regra dos EUA pode afetar tratamento de brasileiros que usam cannabis medicinal, alertam especialistas | G1",
+          "url": "https://g1.globo.com/saude/noticia/2026/12/10/nova-regra-dos-eua-pode-afetar-tratamento-de-brasileiros-que-usam-cannabis-medicinal-alertam-especialistas.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Thu, 10 Dec 2026 06:00:00 GMT",
+          "trecho": "Adicionar Uma regra federal dos Estados Unidos prevista para entrar em vigor em 11 de dezembro pode comprometer o fornecimento de determinados óleos de cannabis medicinal usados por brasileiros. A norma fixa um teto de 0,4 miligrama de THC e outros canabinoides de efeito semelhante por embalagem de produtos derivados do cânhamo. Especialistas ouvidos pelo g1 alertam para possíveis dificuldades de reposição e para a necessidade de adaptar tratamentos. [...] O que muda com a nova regra dos Estados Unidos? Este novo limite percentual, entretanto, deu margem para a fabricação de produtos que, em embalagens grandes, contivessem uma quantidade total considerável de THC, mesmo com concentração relativamente baixa na unidade de cada produto, como em gomas e em bebidas. Com a nova regra, o limite de 0,4 miligrama passa a considerar a quantidade total da substância presente na embalagem, e não ape",
+          "completo": "Cannabis medicinal: Brasil tem mais de 400 mil pacientes que importam produtos em meio a restrições nos EUA — Foto: Adobe Stock Adicione o g1 como Fonte Preferida no Google Adicionar Uma regra federal dos Estados Unidos prevista para entrar em vigor em 11 de dezembro pode comprometer o fornecimento de determinados óleos de cannabis medicinal usados por brasileiros. A norma fixa um teto de 0,4 miligrama de THC e outros canabinoides de efeito semelhante por embalagem de produtos derivados do cânhamo. Especialistas ouvidos pelo g1 alertam para possíveis dificuldades de reposição e para a necessidade de adaptar tratamentos. Embora tenha como alvo restringir a comercialização de produtos destinados ao uso recreativo no mercado americano , a medida também pode alcançar formulações medicinais usadas em casos como epilepsia resistente ao tratamento, dor crônica e espasticidade associada à esclerose múltipla. A preocupação se concentra nos óleos chamados full spectrum (espectro completo), que contêm CBD e outros componentes da planta, inclusive pequenas quantidades de THC. A presença de THC, porém, não significa que o produto seja usado para fins recreativos. Cannabis: veja como a planta tem ajudado no uso medicinal em Petrolina Cannabis: veja como a planta tem ajudado no uso medicinal em Petrolina O Brasil tinha, em 2026, cerca de 1,11 milhão de pacientes que utilizavam produtos de cannabis medicinal, segundo estimativa da consultoria Kaya Mind. O mercado movimentou R$ 1,14 bilhão no ano. Desse total, aproximadamente 457 mil recorriam à importação individual, a maior modalidade de acesso no levantamento. Esse número não representa a quantidade de pacientes que serão atingidos pela regra: o impacto depende da origem e da composição dos produtos e da continuidade das exportações. Segundo os representantes do setor, os Estados Unidos concentram a maior parte das novas autorizações de importação. Embora existam alternativas, como a importação de outros países e o fornecimento por farmácias e associações de pacientes, especialistas alertam que a substituição de produtos pode exigir novas consultas, prescrições, autorizações de importação e ajustes de dosagem. O principal risco clínico é a interrupção de um tratamento que vinha controlando os sintomas, afirmam os especialistas. O que muda com a nova regra dos Estados Unidos? Em 2018, os Estados Unidos aprovaram uma legislação conhecida como Farm Bill, que legalizou o cânhamo com concentração de THC de até 0,3%. A medida impulsionou a indústria de derivados da cannabis, incluindo produtos à base de canabidiol. Este novo limite percentual, entretanto, deu margem para a fabricação de produtos que, em embalagens grandes, contivessem uma quantidade total considerável de THC, mesmo com concentração relativamente baixa na unidade de cada produto, como em gomas e em bebidas. Com a nova regra, o limite de 0,4 miligrama passa a considerar a quantidade total da substância presente na embalagem, e não apenas sua concentração percentual. ➡️ Na prática, um frasco de óleo de cannabis medicinal pode ter uma concentração muito baixa de THC e, ainda assim, ultrapassar o novo limite quando considerado todo o seu conteúdo. Exemplo hipotético: um frasco de 30 mL com 0,05% de THC contém cerca de 15 mg da substância, considerando densidade aproximada de 1 g/mL. É mais de 37 vezes o teto de 0,4 mg por embalagem. Isso não quer dizer que a dose habitual do paciente tenha efeito intoxicante: quantidade por frasco e quantidade ingerida são medidas diferentes. Segundo Henrique Bombana, biomédico toxicologista e pesquisador da Faculdade de Medicina da Universidade de São Paulo (USP), a restrição também considera diferentes formas de THC, como os isômeros delta-8, delta-9 e delta-10. Por isso, mesmo óleos full spectrum com pouco THC por dose podem ultrapassar o teto por embalagem. A regra não afeta apenas produtos formulados para provocar efeitos psicoativos. Francisco Netto, secretário executivo do Programa Institucional sobre Política de Drogas, Direitos Humanos e Saúde Mental da Fiocruz, explica que a nova legislação pode inviabilizar a exportação de formulações atualmente utilizadas por pacientes brasileiros. “Um frasco de óleo full spectrum tem dezenas de miligramas. Esses produtos deixam de ser cânhamo pela lei americana. E a exportação deve travar, pois a Anvisa só aceita importar produto regularizado na origem”, afirma. Os produtos à base de CBD isolado, por sua vez, não devem ser diretamente afetados pela restrição ao THC. Como os brasileiros têm acesso à cannabis medicinal O impacto da nova legislação está diretamente relacionado à maneira como o mercado brasileiro de cannabis medicinal se estruturou nos últimos anos. Distribuição estimada de pacientes em 2026, segundo o Anuário da Cannabis Medicinal 2026 — Kaya Mind: - Importação: 456.694 pacientes (41%) - Farmácias e drogarias: 405.791 pacientes (37%) - Associações: 248.056 pacientes (22%) - ⚠️ Pode haver sobreposição de pacientes entre as",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Nova lei nos EUA pode afetar acesso à cannabis medicinal no Brasil | Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/nova-lei-nos-eua-pode-afetar-acesso-cannabis-medicinal-no-brasil",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Thu, 10 Dec 2026 20:08:00 GMT",
+          "trecho": "Nova lei nos EUA pode afetar acesso à cannabis medicinal no Brasil Trata-se da Lei Pública 119-37 que, em sua Seção 781, altera a definição legal de hemp (cânhamo) ao excluir dessa categoria produtos derivados da planta com concentração total de tetra-hidrocanabinol (THC) superior a 0,3%. Com a entrada em vigor da norma, formulações que ultrapassarem esse teto passarão a ser classificadas como marijuana (maconha), tornando-se ilegais sob a legislação federal norte-americana. [...] Defensores da mudança, incluindo a Administração de Alimentos e Medicamentos (FDA) dos EUA , argumentam que a medida fecha brechas regulatórias que permitiam a venda de outros canabinoides com efeito psicoativo, como os compostos delta-8 e delta-10 THC, em concentrações elevadas. [...] Mercado brasileiro “Agora, o teto passa a ser de 0,4 miligramas (mg) por embalagem. Na prática, isso equivale a zero THC, porqu",
+          "completo": "Saúde Nova lei nos EUA pode afetar acesso à cannabis medicinal no Brasil 23/06/2023 - óleo de canabis, canabidiol, cbd, thc. Foto: Pfüderi/ Pixabay Uma legislação programada para entrar em vigor nesta sexta-feira (11) nos Estados Unidos (EUA) tem provocado apreensão entre importadoras, clínicas e farmacêuticas brasileiras que atuam no setor de cannabis medicinal. Trata-se da Lei Pública 119-37 que, em sua Seção 781, altera a definição legal de hemp (cânhamo) ao excluir dessa categoria produtos derivados da planta com concentração total de tetra-hidrocanabinol (THC) superior a 0,3%. Com a entrada em vigor da norma, formulações que ultrapassarem esse teto passarão a ser classificadas como marijuana (maconha), tornando-se ilegais sob a legislação federal norte-americana. Embora ambas as denominações se refiram à mesma espécie — a Cannabis sativa —, a distinção regulatória nos Estados Unidos baseia-se no teor de THC permitido e define o que pode ou não ser comercializado legalmente no país. Defensores da mudança, incluindo a Administração de Alimentos e Medicamentos (FDA) dos EUA , argumentam que a medida fecha brechas regulatórias que permitiam a venda de outros canabinoides com efeito psicoativo, como os compostos delta-8 e delta-10 THC, em concentrações elevadas. Na prática, porém, a regra também inviabiliza a fabricação de óleos e extratos do tipo full spectrum (espectro completo), que preservam o conjunto de compostos naturais da planta, entre eles o canabidiol (CBD), o THC e outros canabinoides, para potencializar o efeito terapêutico. Esses medicamentos são amplamente prescritos para quadros de ansiedade, depressão e dor crônica. &gt;&gt; Siga o canal da Agência Brasil no WhatsApp Mercado brasileiro A mudança afeta diretamente o mercado brasileiro, já que a maior parte dos produtos à base de cannabis importados para o país tem origem norte-americana. Segundo levantamento do portal Algoritmo, que mapeou os itens autorizados pela Agência Nacional de Vigilância Sanitária (Anvisa), dois terços das formulações importadas pelo Brasil vêm dos Estados Unidos. O cenário representa um entrave relevante para os pacientes. Embora a compra direta em farmácias nacionais esteja em expansão, a importação individual segue como a principal via de acesso. De acordo com o Anuário da Cannabis Medicinal 2026, elaborado pela Kaya Mind, 41% dos pacientes brasileiros obtiveram seus tratamentos via importação, frente a 37% em farmácias e 22% por meio de associações. Em 2023, as importações respondiam por 51% do total. Segundo o psiquiatra Pietro Vanni, formado pela Universidade Federal do Rio de Janeiro (UFRJ) e diretor da clínica Gravital, a manutenção de formulações full spectrum nos moldes atuais se tornará inviável nos EUA. “Agora, o teto passa a ser de 0,4 miligramas (mg) por embalagem. Na prática, isso equivale a zero THC, porque 0,4 mg diluído em um frasco inteiro resulta em uma baixa concentração. Com isso, esses medicamentos deixam de ser full spectrum e passam a atuar como broad spectrum ”, explicou o médico em conversa com a Agência Brasil . Os produtos chamados de broad spectrum (amplo espectro) mantêm outros canabinoides e terpenos da planta, mas são livres de THC e, portanto, não produzem efeitos psicoativos. A escolha entre as composições cabe ao médico prescritor conforme o quadro clínico, mas há indicações específicas em que cada perfil apresenta melhor resposta. De acordo com Leandro Beltrão, CEO da farmacêutica FarmaUSA, o canabidiol isolado costuma ser mais indicado para casos de epilepsia infantil, síndrome de Dravet e esclerose tuberosa, enquanto formulações que combinam THC demonstram maior eficácia no controle da ansiedade e no suporte a pacientes com Transtorno do Espectro Autista (TEA). Alternativas e impacto Para operadores logísticos do setor, a dependência do mercado norte-americano é ainda mais acentuada. É o caso da TriStar Express, empresa especializada em transporte aéreo internacional que atende 45 empresas do ramo de cannabis medicinal. Dentre essas empresas, 90% do volume tem origem nos Estados Unidos. Para evitar que mais de 400 mil unidades ficassem retidas ou fossem apreendidas pelas autoridades norte-americanas, a operadora orientou seus clientes, ainda em outubro, a retirarem os estoques do território dos EUA. “Tivemos que tirar tudo dos Estados Unidos por causa da nova lei”, afirma Ricardo Teixeira, diretor-executivo da TriStar. Segundo Leandro Beltrão, o setor trabalha com o cenário de aplicação imediata da restrição a partir de 11 de dezembro, o que levaria à perda de cargas que não tenham sido transferidas para outros países. Desde outubro, empresas do segmento vêm reestruturando suas cadeias produtivas e logísticas no Panamá, no Uruguai e na Colômbia . O Panamá, em especial, desponta como um dos principais polos alternativos para a manufatura e distribuição de derivados de cannabis. No país centro-americano, formulações com até 1% de THC não se enquadram nas restrições aplicadas a sub",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Anvisa afirma que a nova regra de cânhamo dos EUA não alcança a oferta regularizada no Brasil",
+          "url": "https://sechat.com.br/coluna/anvisa-afirma-que-a-nova-regra-de-canhamo-dos-eua-nao-alcanca-a-oferta-regularizada-no-brasil",
+          "dominio": "sechat.com.br",
+          "data": "Sun, 06 Dec 2026 09:00:00 GMT",
+          "trecho": "Anvisa afirma que a nova regra de cânhamo dos EUA não alcança a oferta regularizada no Brasil Anvisa diz que nova regra de cânhamo dos EUA não afeta produtos regularizados cânhamona lei federal americana. O cálculo soma todas as formas da substância, incluída a forma ácida presente na planta, e os demais canabinoides de efeito semelhante. Em um frasco de 30 mililitros de óleo de espectro completo a 0,3%, a conta chega a cerca de 90 miligramas. Produto que sai da [...] As perguntas e as respostas na íntegra 5. A decisão americana de limitar o THC e fechar linhas de produção obrigará a substituição de formulações e a reavaliação de receitas médicas no Brasil. A agência pretende criar um painel de monitoramento de risco ou um canal de alerta rápido para notificar prescritores e associações de pacientes sobre as marcas estrangeiras que encerrarem o fornecimento? [...] 6. A Anvisa já iniciou ",
+          "completo": "Anvisa afirma que a nova regra de cânhamo dos EUA não alcança a oferta regularizada no Brasil Entenda a nova regra de cânhamo dos EUA e o impacto na cannabis medicinal no Brasil: 55 itens na Anvisa e risco na RDC 660/2022. Leia e acompanhe! Julino Rodrigues Julino RodriguesAnvisa afirma que a nova regra de cânhamo dos EUA não alcança a oferta regularizada no Brasil Anvisa diz que nova regra de cânhamo dos EUA não afeta produtos regularizados - Agência informa que nenhum dos 55 produtos autorizados no Brasil é fabricado nos Estados Unidos e que o novo marco nacional já permite produzir insumo no país. Já na importação individual (RDC 660/2022), 65% dos itens listados vêm de empresas sediadas nos EUA. Nova regra de cânhamo dos eua impacto na cannabis medicinal : entenda o cenário no Brasil, com 55 produtos regularizados na Anvisa e risco na importação via RDC 660/2022 antes da restrição americana de dezembro. cânhamona lei federal americana. O cálculo soma todas as formas da substância, incluída a forma ácida presente na planta, e os demais canabinoides de efeito semelhante. Em um frasco de 30 mililitros de óleo de espectro completo a 0,3%, a conta chega a cerca de 90 miligramas. Produto que sai da definição de cânhamopassa a ser controlado como maconha pela lei federal de substâncias controladas, o que impede sua fabricação e sua venda por empresas do setor. Desde 12 de novembro de 2026 já valem as exclusões para canabinoides que a planta não é capaz de produzir naturalmente e para os sintetizados fora dela, segundo levantamento do Congressional Research Service de 28 de outubro de 2026. Ablindagem da oferta regularizada no Brasil Exposição na lista de importação individual Controle de lotes, prioridade de análise e limites de THC O caminho regulatório aberto desde janeiro de 2026 As perguntas e as respostas na íntegra 1. A revisão da norma de importação individual (RDC 660/2022) foi aberta pela Diretoria Colegiada em 28 de janeiro de 2026 e segue sem data para consulta pública. Como a agência planeja acelerar esse cronograma para garantir previsibilidade técnica e segurança sanitária aos pacientes antes da vigência da restrição americana em dezembro? A regulamentação vigente sobre o tema, a RDC 660/2026 \\[sic], não abrange a avaliação técnica dos produtos importados e, portanto, sua segurança, qualidade e eficácia. Ela exige apenas a regularidade em seus países de origem, uma prerrogativa do país estrangeiro em relação aos produtos por eles produzidos. Nesse sentido, a importação em caráter excepcional \\[e] a utilização do produto ocorrem sob a responsabilidade exclusiva do prescritor e do paciente. O Brasil hoje \\[...] possui produtos de cannabis regularizados e vendidos, sob prescrição, em farmácias e drogarias de todo o país. São 55 produtos regularizados, com requisitos de qualidade rígidos, à semelhança dos controles estalecidos \\[estabelecidos] para medicamentos. A RDC que permitiu a regularização e a venda desses produtos, a RDC 327/19, hoje, por atualização, RDC 1.015/26, foi o primeiro passo, que somado à publicação das Resoluções de Diretoria Colegiada RDCs nº 1.011, 1.012, 1.013, 1.014, de 30 de janeiro de 2026, as quais, em termos gerais, permitem a produção do insumo à base da planta Cannabis sativa em território nacional, exclusivamente por pessoas jurídicas, para a fabricação e entrega ao consumo de produtos/medicamentos que a contenham para o tratamento de pacientes, bem como realização de atividades de pesquisa, sob os estreitos parâmetros de fiscalização e monitoramento, a compor esse conjunto normativo que integralização \\[integraliza] o ciclo normativo-regulatório para a cannabis medicinal no país. Do IFA \\[insumo farmacêutico ativo] até a venda em farmácias e drogarias. Com oferta qualificada, e sob os parâmetros aderentes às normas sanitárias. 2. A RDC 1.015/2026 passou a exigir a realização de controle de qualidade em território nacional para cada lote de insumo importado destinado à fabricação. A Rede Brasileira de Laboratórios Analíticos em Saúde (Reblas) possui capacidade instalada e métodos analíticos validados suficientes para absorver essa nova demanda sem criar um gargalo no abastecimento das farmácias? A análise de cada lote de IFA ou IFAV \\[insumo farmacêutico ativo vegetal] importados já era uma exigência feita na vigência da RDC 327/2019 com base nas normas de registro de medicamentos específicos e fitoterápicos (base para o controle da qualidade dos produtos de Cannabis) e de Boas Práticas de Fabricação. Com a revisão da norma e a publicação da RDC 1.015/2026 o texto normativo foi aprimorado, deixando a exigência mais clara. Assim, além das empresas com CBPF \\[Certificado de Boas Práticas de Fabricação] válido, há uma série de laboratórios credenciados que hoje realizam essas análises em matérias-primas e produto acabado. Os laboratórios atualmente credenciados podem ser consultados no painel público da agência. 3. A RDC 1.013/2026 liberou o cultivo nacional de cannabis co",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Nova lei nos EUA pode afetar acesso à cannabis medicinal no Brasil",
+          "url": "https://nossoshowam.com/noticia/23835/nova-lei-nos-eua-pode-afetar-acesso-a-cannabis-medicinal-no-brasil.html",
+          "dominio": "nossoshowam.com",
+          "data": "Thu, 10 Dec 2026 18:00:00 GMT",
+          "trecho": "Trata-se da Lei Pública 119-37 que, em sua Seção 781, altera a definição legal de hemp (cânhamo) ao excluir dessa categoria produtos derivados da planta com",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Fim da escala 6x1: portaria define regras para manter salários e compensar folgas",
+      "veiculo": "g1 Política",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/11/fim-da-escala-6x1-portaria-detalha-regras-para-manter-salario-e-compensar-folgas.ghtml",
+      "assunto": "Nova portaria define regras para o fim da escala 6x1",
+      "editoria": "política",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Ministério do Trabalho e Emprego publicou portaria que estabelece regras para a adequação da jornada de trabalho e do descanso semanal de profissionais submetidos a regimes especiais, no contexto da regulamentação do fim da escala 6x1.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              5,
+              6
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "migalhas.com.br",
+              "coperama.com.br",
+              "g1",
+              "mundoba.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A portaria MTE 2.141/26 alcança categorias regidas por legislação específica, como jornalistas, radialistas, telefonistas, operadores de telemarketing, trabalhadores de minas subterrâneas, artistas, técnicos em espetáculos e profissionais de serviços auxiliares de transporte aéreo.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "migalhas.com.br",
+              "coperama.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "A norma prevê regras de transição para operadores de teleatendimento e telemarketing, com redução gradual da carga horária até o limite de 30 horas semanais em dezembro de 2028, sem redução salarial.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "migalhas.com.br",
+              "coperama.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "A portaria também disciplina a acumulação de repousos semanais para categorias que exigem afastamento prolongado do domicílio, como motoristas profissionais, petroleiros, aquaviários, aeronautas e trabalhadores de mineração em localidades remotas.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "migalhas.com.br",
+              "coperama.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Ministério do Trabalho e Emprego publicou uma portaria definindo regras de compensação de jornadas, folgas e transição para categorias com jornada especial diante do fim da escala 6x1, segundo o governo federal.",
+        "ressalvas": "A eficácia e a aplicação de algumas regras setoriais e de compensação ainda são objeto de discussões jurídicas ou negociações coletivas.",
+        "lados": "",
+        "data_do_fato": "03/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, oficial, perfeitamente respaldada pelas matérias fornecidas e sem extrapolações.",
+        "ajustes": [
+          "rebaixei \"A portaria MTE 2.141/26 alcança categorias regidas…\" (só 0 veículo reconhecido entre migalhas.com.br, coperama.com.br)",
+          "rebaixei \"A norma prevê regras de transição para operadores …\" (só 0 veículo reconhecido entre migalhas.com.br, coperama.com.br)",
+          "rebaixei \"A portaria também disciplina a acumulação de repou…\" (só 0 veículo reconhecido entre migalhas.com.br, coperama.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Fim da 6x1: Governo define regras para categorias com jornada especial - Migalhas",
+          "url": "https://www.migalhas.com.br/quentes/469907/fim-da-6x1-governo-define-regras-para-categorias-com-jornada-especial",
+          "dominio": "migalhas.com.br",
+          "data": "Fri, 04 Dec 2026 19:33:48 GMT",
+          "trecho": "Fim da 6x1: Governo define regras para categorias com jornada especial Em meio à regulamentação do fim da escala 6x1, o ministério do Trabalho e Emprego publicou, nesta quinta-feira, 3, portaria que estabelece regras para a adequação da jornada de trabalho e do descanso semanal de profissionais submetidos a regimes especiais. [...] A portaria MTE 2.141/26 alcança categorias regidas por legislação específica, como jornalistas, radialistas, telefonistas, operadores de telemarketing, trabalhadores de minas subterrâneas, artistas, técnicos em espetáculos e profissionais de serviços auxiliares de transporte aéreo. A norma também disciplina a compensação de jornadas e a concessão de folgas a trabalhadores que permanecem por períodos prolongados fora do domicílio ou da base contratual. [...] Telemarketing A portaria altera, ainda, a NR-17, que trata de ergonomia no ambiente de trabalho, para es",
+          "completo": "Fim da 6x1: Governo define regras para categorias com jornada especial Portaria do ministério do Trabalho estabelece regras para compensação de jornadas e repousos e prevê redução gradual da carga horária de operadores de telemarketing. Da Redação sexta-feira, 4 de dezembro de 2026 Atualizado às 16:33 Em meio à regulamentação do fim da escala 6x1, o ministério do Trabalho e Emprego publicou, nesta quinta-feira, 3, portaria que estabelece regras para a adequação da jornada de trabalho e do descanso semanal de profissionais submetidos a regimes especiais. A portaria MTE 2.141/26 alcança categorias regidas por legislação específica, como jornalistas, radialistas, telefonistas, operadores de telemarketing, trabalhadores de minas subterrâneas, artistas, técnicos em espetáculos e profissionais de serviços auxiliares de transporte aéreo. A norma também disciplina a compensação de jornadas e a concessão de folgas a trabalhadores que permanecem por períodos prolongados fora do domicílio ou da base contratual. O texto complementa o decreto 13.173/26 e a portaria MTE 2.041/26, editados para regulamentar as mudanças promovidas pela EC 141/26, que estabeleceu a redução da jornada de trabalho e a garantia de dois dias de repouso semanal. (Imagem: Marcelo Camargo/Agência Brasil) Compensação de jornada O texto admite a prorrogação da jornada diária mesmo em atividades submetidas a normas regulamentadoras que estabeleçam limites próprios de duração do trabalho, desde que sejam observadas as exigências do ministério do Trabalho e assegurado o controle dos riscos operacionais. A compensação da jornada normal dessas categorias poderá ocorrer, excepcionalmente, mediante acordo ou convenção coletiva de trabalho, desde que respeitados, dentro do mês-calendário, a média de horas correspondente ao limite semanal constitucional e o direito a dois dias de repouso por semana. Folgas acumuladas A portaria também prevê a possibilidade de acumulação de repousos semanais para profissionais cuja atividade exija permanência fora do domicílio ou da base contratual por mais de sete dias consecutivos. Mediante negociação coletiva, esses trabalhadores poderão usufruir das folgas em mês posterior ao da prestação dos serviços. A medida é restrita às seguintes categorias: - Motoristas profissionais do transporte rodoviário de cargas ou passageiros em viagens de longa distância; - Petroleiros que atuam em plataformas marítimas ou locais de difícil acesso; - Aquaviários embarcados; - Aeronautas cujas atividades exijam afastamento contínuo da base contratual; - Trabalhadores da mineração em localidades remotas, com alojamento fornecido pelo empregador. A contabilização dos descansos será feita por ciclo de trabalho, considerado o período entre a apresentação do profissional para início do deslocamento ou da escala e seu efetivo retorno. As folgas acumuladas deverão ser usufruídas imediatamente após o encerramento desse ciclo, sendo proibida a transferência de saldos para períodos posteriores de trabalho. Os instrumentos coletivos deverão estabelecer, entre outros pontos, o tempo máximo de afastamento, a periodicidade dos descansos durante esse período, o número de folgas que poderão ser acumuladas e a forma de registro dos repousos concedidos e pendentes. A possibilidade de postergar as folgas semanais não afasta a obrigatoriedade dos intervalos, pausas e demais descansos assegurados pela legislação específica de cada categoria. Telemarketing A portaria altera, ainda, a NR-17, que trata de ergonomia no ambiente de trabalho, para estabelecer regras de transição aplicáveis aos profissionais de teleatendimento e telemarketing. A redução da jornada ocorrerá de forma gradual, observados os seguintes limites: Nos dois primeiros períodos, a adoção do regime de compensação dependerá de acordo ou convenção coletiva, com garantia de dois dias de descanso semanal. As empresas que adotarem esse modelo também deverão revisar, quando aplicável, suas avaliações ergonômicas, adequando as pausas e a organização das atividades e incorporando as medidas necessárias ao Programa de Gerenciamento de Riscos. A partir de 16/12/28, o limite de 30 horas semanais de efetiva atividade de teleatendimento e telemarketing, incluídas as pausas, deverá ser observado sem redução salarial.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Fim da escala 6x1: governo define regras para sete categorias; entenda os impactos no agronegócio - Coperama",
+          "url": "https://www.coperama.com.br/artigo/fim-da-escala-6x1-governo-define-regras-para-sete-categorias-entenda-os-impactos-no-agronegocio",
+          "dominio": "coperama.com.br",
+          "data": "Sat, 05 Dec 2026 23:00:00 GMT",
+          "trecho": "Fim da escala 6x1: governo define regras para sete categorias; entenda os impactos no agronegócio Público › Serviço Nova portaria regulamenta jornadas especiais e compensação de folgas; no campo, produtores poderão negociar descansos após a colheita, mas regras ainda são discutidas no Supremo Tribunal Federal. Ana Zimermann · · 7 min de leitura Ouça esta matéria — narrado por IA [...] A partir de 16 de dezembro de 2028, o limite será de seis horas diárias e 30 horas semanais de efetiva atividade, incluindo as pausas, sem redução salarial. Caminhoneiros e trabalhadores embarcados poderão acumular folgas A regulamentação do Ministério do Trabalho também prevê condições diferenciadas para cinco grupos de profissionais cujas atividades exigem afastamento do domicílio ou da base contratual por mais de sete dias consecutivos. [...] A decisão do STF também autoriza o governo federal a editar um",
+          "completo": "Fim da escala 6x1: governo define regras para sete categorias; entenda os impactos no agronegócio Público › Serviço Nova portaria regulamenta jornadas especiais e compensação de folgas; no campo, produtores poderão negociar descansos após a colheita, mas regras ainda são discutidas no Supremo Tribunal Federal. Ana Zimermann · · 7 min de leitura Ouça esta matéria — narrado por IA A menos de duas semanas do início da implementação do fim da escala 6x1, o governo federal definiu regras específicas para sete categorias profissionais submetidas a jornadas especiais de trabalho. A regulamentação permite a compensação de horários mediante negociação coletiva, desde que sejam preservados os direitos ao descanso e as normas de saúde e segurança dos trabalhadores. A Portaria nº 2.141/2026 do Ministério do Trabalho e Emprego (MTE), publicada na quinta-feira (3), também estabelece condições diferenciadas para profissionais que permanecem longos períodos afastados de casa, como caminhoneiros, aeronautas e trabalhadores embarcados. As medidas complementam a regulamentação da Emenda Constitucional nº 141/2026, promulgada em outubro, que estabelece dois dias de descanso semanal remunerado e a redução gradual da jornada máxima de 44 para 40 horas semanais, sem diminuição salarial. Segundo levantamento do governo federal, aproximadamente 14,9 milhões de trabalhadores brasileiros estavam submetidos à escala 6x1, dos quais 1,03 milhão no Paraná, quinto estado com o maior número de profissionais nessa condição. Quando começam as mudanças? A partir de 16 de dezembro de 2026, a jornada máxima será reduzida de 44 para 42 horas semanais, com garantia de dois dias de descanso semanal remunerado. Em 16 de dezembro de 2027, o limite passará para 40 horas semanais, mantidos os dois dias de descanso e sem redução salarial. A mudança não obriga empresas a fechar aos sábados, domingos ou feriados. Os estabelecimentos poderão continuar funcionando todos os dias, desde que organizem suas equipes para assegurar os períodos de descanso dos empregados. O que muda para as sete categorias profissionais? A nova portaria autoriza a reorganização das jornadas especiais mediante acordos ou convenções coletivas, respeitando os limites constitucionais e as normas de proteção à saúde e à segurança. A flexibilização não revoga automaticamente as jornadas reduzidas previstas na legislação de cada profissão. Telefonistas: empresas poderão negociar uma distribuição diferenciada dos horários, reorganizando as escalas de atendimento sem eliminar as proteções específicas previstas no artigo 227 da Consolidação das Leis do Trabalho (CLT). Operadores de teleatendimento e telemarketing: terão um calendário próprio de transição, com possibilidade de ampliação temporária da jornada diária mediante negociação coletiva e posterior redução da carga horária semanal. Trabalhadores em minas de subsolo: mineradoras poderão negociar a reorganização das escalas, preservando os intervalos obrigatórios e as normas de proteção contra riscos ocupacionais. Artistas e técnicos em espetáculos: produtoras, teatros e empresas de eventos poderão negociar jornadas compatíveis com apresentações, ensaios e atividades realizadas à noite ou nos fins de semana. Radialistas: emissoras poderão reorganizar os horários de produção, transmissão e operação técnica, observando as jornadas específicas previstas na legislação da categoria. Trabalhadores em serviços auxiliares de transporte aéreo: empresas poderão negociar a distribuição dos horários para garantir a continuidade das operações aeroportuárias, inclusive durante madrugadas, feriados e fins de semana. Jornalistas: empresas jornalísticas poderão reorganizar escalas de plantão e cobertura de acontecimentos mediante negociação coletiva. A regulamentação não transforma, automaticamente, os contratos de jornada reduzida em contratos de 42 horas semanais. Telemarketing terá transição até 2028 Os operadores de teleatendimento e telemarketing terão um calendário diferenciado. A partir de 16 de dezembro deste ano, a jornada poderá chegar a 7 horas e 12 minutos diários, respeitado o limite de 36 horas semanais. Na mesma data de 2027, os limites passarão para 6 horas e 48 minutos diários e 34 horas semanais. Nas duas etapas, a ampliação da jornada diária dependerá de acordo ou convenção coletiva. As empresas também deverão revisar as avaliações ergonômicas e incorporar as medidas necessárias ao Programa de Gerenciamento de Riscos (PGR). A partir de 16 de dezembro de 2028, o limite será de seis horas diárias e 30 horas semanais de efetiva atividade, incluindo as pausas, sem redução salarial. Caminhoneiros e trabalhadores embarcados poderão acumular folgas A regulamentação do Ministério do Trabalho também prevê condições diferenciadas para cinco grupos de profissionais cujas atividades exigem afastamento do domicílio ou da base contratual por mais de sete dias consecutivos. A medida contempla motoristas profissionais empregados em viagens de longa ",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Fim da Escala 6x1 – Resumo",
+          "url": "https://suporte.dominioatendimento.com/ctsfiles/fim_da_escala_6x1_08_12.pdf?id=9437443&ds=centralSolucao",
+          "dominio": "suporte.dominioatendimento.com",
+          "data": "Tue, 08 Dec 2026 18:00:00 GMT",
+          "trecho": "44h 42h 40h Quinzenal Em dobro Para as empregadas, a escala de domingos deve ser Trabalho em dia de repouso sem folga compensatória quinzenal. na mesma semana. Pagar em dobro não isenta a empresa de autuação em fiscalização do Ministério do Trabalho. Portaria 2.041, art. 5º 06 · FOLHA Divisor definido: 210 e 200 Exemplo com salário de R$ 2.200,00. O salário mensal não muda; muda o valor da hora. [...] 1 DSR Seg–dom 0 DSR Pode manter? Sim. Continua no art. 59-A da CLT, por acordo individual escrito, ACT ou CCT. Precisa de norma coletiva? Só quando a média semanal passar de 42h : aí a compensação ou o pagamento do excedente segue a ACT/CCT. --- --- E os dois repousos? A escala já dá mais de dois dias sem trabalho por semana. O controle é pela média das semanas. Domingos e feriados? A remuneração mensal já abrange DSR e feriados, que ficam compensados (art. 59-A, parágrafo único). [...] 36h",
+          "completo": "Fim da Escala 6x1 Cadastros e cálculos de Folha Ministrantes: Guilherme Santos e Alline Dagostim 08/12/2026 01 · BASE LEGAL As regras em ordem 16/10 EC nº 141/2026 Limite de 42h e depois 40h, com dois repousos semanais 12/11 Liminar STF · ADIs 8.041/8.042 Calendário mantido, 8h24 sem norma coletiva, 90 dias para renegociar 19/11 Decreto nº 13.173/2026 Divisores 210 e 200; regras gerais de repouso 23/11 Portaria MTE nº 2.041/2026 Repouso, DSR, domingos, 12x36, divisor e fiscalização 24/11 Nota Técnica do eSocial Novos tipos de jornada (códigos 13 a 19) 25/11 FAQs do eSocial e do MTE Respostas oficiais às dúvidas práticas 03/12 Portaria MTE nº 2.141/2026 Categorias com jornada especial Em breve Novas portarias Outros setores e regimes especiais Datas de 2026 02 · CALENDÁRIO O que muda e quando Até 15/12/2026 16/12/2026 a 15/12/2027 A partir de 16/12/2027 44h 42h 40h Regra atual: divisor 220 e um dia Dois dias de repouso por Dois dias de repouso por de repouso. semana. Divisor 210. semana. Divisor 200. Comece em 14/12. O dia 16/12 é uma Antecipar pode. Começar em 01/12 Direto para 40h pode, mas não tem volta: --- --- --- quarta; mudar na segunda evita semana simplifica a folha de dezembro. Admissões a subir depois para 42h é alteração lesiva (art. mista (a semana vai de segunda a partir de 16/12 já nascem em 42h. 468). domingo). EC 141/2026 · Decreto 13.173/2026 · Portaria MTE 2.041/2026 Preciso de sindicato para fazer 8h24? 03 · NORMAS COLETIVAS Sem ACT/CCT Distribuição desigual Sem sindicato Taxa do sindicato CCT antiga (8h48) Atenção: ! A liminar permite 5 dias de até 8h24 , sem hora extra nos 24 minutos, até 15/12/2027. Pode ser feita por acordo individual de compensação (art. 59 da CLT, em vigor), até 42h na semana e 10h no dia. Ex.: 9h de seg. a qui. e 6h na sexta. Segue a regra da falta de acordo. Antes, confira: a CCT segue a atividade preponderante. O acordo não é obrigatório. Ele só é necessário para acumular folgas fora da semana ou adotar regime diferente do 5x2. A EC vale a partir de 16/12 : cláusula incompatível perde efeito nessa data. Os 90 dias servem só para renegociar as cláusulas , não adiam a regra. o FAQ do MTE (25/11) orienta 8h por dia sem acordo coletivo. Nossa posição: a liminar e o art. 59 da CLT, que segue vigente, permitem 8h24 e a distribuição desigual por acordo individual. Formalize por escrito. Liminar STF de 12/11/2026 · FAQ MTE de 25/11/2026 04 · JORNADA Como distribuir as 42h Para quem trabalha 8h de segunda a sexta e 4h no sábado, há três caminhos: 5x2 clássico Sábado trabalhado Sábado de 4h 8h24 de segunda a sexta; sábado e Domingo + um dia útil de folga; os Domingo + um dia útil de folga: 4 dias domingo de folga. outros 5 dias com até 8h24, incluindo o de 9h30 + sábado de 4h = 42h , por sábado. acordo de compensação (art. 59 da CLT). O intervalo não conta nas 8h24, e pausa de café dada pela empresa Cada repouso tem 24h seguidas : dois meios períodos não formam uma conta como jornada (Súmula 118). folga. Passar de 8h para 8h24 por dia exige anuência do empregado (art. 468). Aumentar o almoço para manter o horário: até 2h, com anuência escrita. Risco de ser visto como fraude. FAQ E agora, DP? · CLT, arts. 67, 71 e 468 05 · REPOUSO REGIME COMPENSATÓRIO · SÓ POR ACT/CCT Dois repousos por semana Média de dois repousos no mês, com pelo menos um a cada seis dias de trabalho. 2 repousos de 24h em cada semana, um deles preferencialmente no domingo. Não precisam ser seguidos e podem variar de semana para 9 8 semana, com escala organizada. Não substituem o intervalo entre repousos em meses de repousos em fevereiro jornadas. 30 ou 31 dias Trabalho em qualquer dia de repouso sem folga compensatória na mesma semana: pagamento em dobro . Folga que cai em feriado não é paga em dobro, e DSR e feriado não se somam no mesmo dia. Atenção: a liminar do STF de 12/11 afastou limites de prazo para Pagar em dobro não isenta a empresa de autuação em fiscalização do Ministério do compensar folgas. A AGU pediu reexame em 23/11. Trabalho. Portaria 2.041, arts. 4º, 5º e 12 · Decreto 13.173/2026 05 · REPOUSO Domingos e feriados Escala mensal 1 a cada 3 semanas Quem trabalha aos domingos precisa de escala de No comércio, o repouso coincide com o domingo. Nas revezamento organizada mês a mês. demais atividades, a cada 4 semanas. Quinzenal Em dobro Para as empregadas, a escala de domingos deve ser Trabalho em dia de repouso sem folga compensatória quinzenal. na mesma semana. Pagar em dobro não isenta a empresa de autuação em fiscalização do Ministério do Trabalho. Portaria 2.041, art. 5º 06 · FOLHA Divisor definido: 210 e 200 Exemplo com salário de R$ 2.200,00. O salário mensal não muda; muda o valor da hora. Item 44h · divisor 220 42h · divisor 210 40h · divisor 200 Valor-hora R$ 10,00 R$ 10,48 R$ 11,00 --- --- --- --- HE 50% R$ 15,00 R$ 15,71 R$ 16,50 HE 100% R$ 20,00 R$ 20,95 R$ 22,00 Dezembro: o ideal é usar o divisor 210 no Outras cargas: jornada semanal × 5 (ex.: Divisor mais favorável previsto em m",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Escala 5x2 — Ministério do Trabalho e Emprego",
+          "url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/escala-5x2",
+          "dominio": "gov.br",
+          "data": "Wed, 09 Dec 2026 20:00:00 GMT",
+          "trecho": "Escala 5x2 Escala 5x2: o que muda com a redução da jornada de trabalho - Perguntas e Respostas sobre a escala 5x2 - O que é a escala 6x1 e por que ela acabou? A escala 6 x 1 é trabalhar 6 dias e folgar só 1 por semana. A Emenda 141 mudou a Constituição para garantir 2 dias de descanso remunerado por semana. Com isso, a escala 6x1 deixa de ser permitida como regra geral. - Qual o marco normativo que fundamenta a redução de jornada de trabalho? [...] - A empresa pode me fazer trabalhar 7 dias seguidos? Não. Isso já era proibido e continua proibido. Mesmo quando há acordo coletivo para compensar folgas (veja a pergunta “Existe alguma escala em que uma semana tem só 1 folga?”), ninguém pode trabalhar mais de 6 dias seguidos sem folga. Se isso acontecer, o descanso não concedido deve ser pago em dobro. - Existe alguma escala em que uma semana tem só 1 folga? [...] Sim. As regras principais es",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Fim da escala 6x1: portaria define regras para manter salários e compensar folgas",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYUo2UlBnTDRud2FId3NJakF6V1lKcnFhTlQzc2IyeWJDc1pIbjd5bFBkMXRtdk9hX05nM0g3QTd0QTRmMXhubWFRMS1OdUhKTjVtSS1fQllVTUZqMmI3ZVpGZktkcDJtdU5FVVMzRTMwelU0dFU0OHRRM1Z0Y0dWX0E3cWtxcksyR2k4S1UtQlBqdDZYbVhEa0t1TDNEb01uS29fTjRuNVJ4eEJ2X3NPZFFURHNuR3pieERHdTUteGdEaVJsWXRJdzV3OFhoenk2MnRKODNsQm1IdmtUSG1R0gHuAUFVX3lxTE43QmdtOERIc2lZNjN1M19EQlItdzljTHFJR2NGTVFocjc1dFRXcXF0RVFWUnIwcWR6Z3QxNG5UZlA4Z0VmRnU1bDNaT1dScnMtYTgteVY4a3FkSmFwRmxsWE9BVDBLRlBhSEl4Z1RzMnd5NkVnWjhLVklveElqSEhHSlRpQWFOZ2tySVE2MVBhN1I3LWctMldEZ3VIMEhObXNQODk5VHBGaUk3VnFUbmFBMEdocWxmVTZjWHhoTTVoR00wRGdkbHVZZW4wZGhGSUpxbmZwR1k2c2c5WlJWcGxpUllfT29aSEcwY0dIYVE?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-11",
+          "trecho": "Fim da escala 6x1: portaria define regras para manter salários e compensar folgas",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Com fim da 6×1, portaria define regras para manter salários e compensar folgas",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTkhTNkZXZTZwdWhuU2NidDNmSmNXQnhJWUZHRU5ud3ZiN1hYU0Y3TEJyYmpsSm5PRFlIb0l2UGNEUnZ3em0yZ2Fvc1luYnNHYzJpSkQzTzAxRVlpSVdybi02QUxUeFNNRFBzRnlaUGhjX3JWQUsycmd5cEhieWhTWkdEbHBPV0V5cDNKWEVSbmgxaFF3bnNobXB2UHJXY0RDOEJaQTFlWjlRTGlRMGg4?oc=5",
+          "dominio": "mundoba.com.br",
+          "data": "2026-12-11",
+          "trecho": "Com fim da 6×1, portaria define regras para manter salários e compensar folgas",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Tomate, cebola e carnes puxam maior alta no preço dos alimentos desde 2022; veja o que subiu e caiu",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/11/alimentos-preco-carne.ghtml",
+      "assunto": "Preço de alimentos registra maior alta desde 2022 com tomate e carnes",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O preço dos alimentos e bebidas registrou a maior alta desde abril de 2022, com avanço de 1,70% em novembro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4,
+              6,
+              7
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "tvbetim.com.br",
+              "portalterradaluz.com.br",
+              "sentidohorario.com.br",
+              "g1",
+              "expressaorondonia.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O IPCA de novembro foi de 0,36%, impulsionado pelo grupo de alimentação e bebidas.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "portalterradaluz.com.br",
+              "sentidohorario.com.br",
+              "acritica.net"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O tomate registrou alta de 43,36% no mês de novembro.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "itatiaia.com.br",
+              "sentidohorario.com.br",
+              "acritica.net"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O grupo das carnes ficou 3,54% mais caro.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "tvbetim.com.br",
+              "portalterradaluz.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "A cebola registrou reajuste de 18,40% no mês.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "itatiaia.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O preço dos alimentos registrou a maior alta desde abril de 2022, avançando 1,70% em novembro, puxado por itens como tomate, cebola e carnes.",
+        "ressalvas": "Dados referentes ao IPCA de novembro de 2026 divulgados pelo IBGE.",
+        "lados": "",
+        "data_do_fato": "11/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas fontes e matérias recentes com dados oficiais do IBGE.",
+        "ajustes": [
+          "rebaixei \"O IPCA de novembro foi de 0,36%, impulsionado pelo…\" (só 0 veículo reconhecido entre portalterradaluz.com.br, sentidohorario.com.br, acritica.net)",
+          "rebaixei \"O tomate registrou alta de 43,36% no mês de novemb…\" (só 0 veículo reconhecido entre itatiaia.com.br, sentidohorario.com.br, acritica.net)",
+          "rebaixei \"O grupo das carnes ficou 3,54% mais caro.…\" (só 0 veículo reconhecido entre tvbetim.com.br, portalterradaluz.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Tomate, cebola e carnes puxam maior alta no preço dos",
+          "url": "https://tvbetim.com.br/tomate-cebola-carnes-puxam-e",
+          "dominio": "tvbetim.com.br",
+          "data": "Fri, 11 Dec 2026 12:00:00 GMT",
+          "trecho": "e carnes puxam maior alta no preço dos alimentos desde 2022; avançou 1,70%, a maior alta desde abril de 2022, e do grupo das carnes (3,54%). Enquanto os",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Alimentos têm maior alta em quatro anos e elevam inflação em novembro",
+          "url": "https://www.itatiaia.com.br/economia/alimentos-tem-maior-alta-em-quatro-anos-e-elevam-inflacao-em-novembro",
+          "dominio": "itatiaia.com.br",
+          "data": "Fri, 11 Dec 2026 13:00:00 GMT",
+          "trecho": "Alta é a maior desde abril de 2022; tomate e cebola são os principais vilões, com reajustes de 43,36% e 18,40% respectivamente no mês.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "IPCA sobe 0,36% em novembro com alta dos alimentos",
+          "url": "https://portalterradaluz.com.br/principal/economia-ipca-sobe-036-em-novembro-com-pressao-dos-alimentos",
+          "dominio": "portalterradaluz.com.br",
+          "data": "Fri, 11 Dec 2026 13:00:00 GMT",
+          "trecho": "Essa foi a maior alta dos alimentos e bebidas desde abril de 2022, quando o grupo registrou aumento de 2,06%. carnes ficaram 3,54% mais caras.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Alimentos sobem 1,70% em novembro e puxam o IPCA, com ...",
+          "url": "https://sentidohorario.com.br/alimentos-sobem-170-em-novembro-e-puxam-o-ipca-com-tomate-em-alta-de-4336",
+          "dominio": "sentidohorario.com.br",
+          "data": "Fri, 11 Dec 2026 14:00:00 GMT",
+          "trecho": "Alimentação e bebidas subiu 1,70% em novembro, maior alta desde abril de 2022 · O grupo teve impacto de 0,36 ponto percentual no IPCA · Tomate subiu 43,36% e",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Inflação de novembro é de 0,36% com alta dos alimentos",
+          "url": "https://acritica.net/noticias/el-nino-e-ciclo-da-pecuaria-pressionam-precos-dos-alimentos-e-elevam-inflacao-de-novembro",
+          "dominio": "acritica.net",
+          "data": "Fri, 11 Dec 2026 16:00:00 GMT",
+          "trecho": "Inflação de 0,36% em novembro é puxada pelos alimentos, com tomate em alta de 43,36% e carnes mais caras, segundo o IBGE.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Tomate, cebola e carnes puxam maior alta no preço dos alimentos desde 2022; veja o que subiu e caiu",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPckdWWko0bnlDNUtYaFM1eE1ZaEhnU1hCeEd0U0hvRGFkX1hUNWtNSnFkVWZybDRiLUtsVGlrTGFJWnVHdmZqYlNoSmJsTndFdmJTbHh6VEU3azBiZmRYNkF2YURKclVYc2lOakFFS19WYXdpb2lDc2dTeDQwN3hPTVFpcGdLbGlDZGJYZGhNTXlWQjDSAaIBQVVfeXFMTVBsY2MxQUd2aEhzTHF1TV84LTN5YlB2a3BrazA5c19wMTRKbWM3bm1HdERZR3NWMXlyWGJncmNvSGYzendNeHBsVTdCeW5uOGhuSEt6OGRPVUhpS1VzcUlvZ2J4bHR5VjV1dlp3MmJWYTMxd0gwWENPWV95WHRSNFJrX2cwNndjUmhPSmtwcVZONG5LdkFYQXdxOVl6TlBtUHln?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-11",
+          "trecho": "Tomate, cebola e carnes puxam maior alta no preço dos alimentos desde 2022; veja o que subiu e caiu",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Tomate, cebola e carnes puxam maior alta no preço dos alimentos desde 2022; veja o que subiu e caiu",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbjMycGF1dEpiZkREMlhJd1ViX3FveGNzX2ptaGtfWEU0S1VLSVA1R3hzSFZ5QTRBeHdoaDZNVzhPdllscmZ1S3F1bVBoSXk2UjE4dDJ0RjVrek1GTlNKTjdmX2FTZTBBcTVIcldVUXVoMXJXZUFrc3U2RGJYbkpTRUhwSXZDVmp2dFROQjhYb3h2SlpZT0xhYnBPZ2xXc0NLcE5lQlhVM3h5bm5pdVRBWFFJOVRPNk1FZHdfUU5sSWU3b1F0Z3pJTkNQSQ?oc=5",
+          "dominio": "expressaorondonia.com.br",
+          "data": "2026-12-11",
+          "trecho": "Tomate, cebola e carnes puxam maior alta no preço dos alimentos desde 2022; veja o que subiu e caiu",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Inflação sobe zero vírgula trinta e seis por cento.",
+    "gancho_tela": "Inflação sobe em novembro",
+    "cenas": [
+      {
+        "noticia": 3,
+        "fala": "O IPCA subiu zero vírgula trinta e seis por cento em novembro, segundo o IBGE. A alta acumulada em doze meses chegou a quatro vírgula oitenta e dois por cento, acima da meta. E a maior pressão veio de alimentação.",
+        "tela": "IPCA sobe 0,36% em novembro",
+        "editoria": "economia",
+        "destaque": "4,82%",
+        "imagens": [
+          "brazilian real banknotes",
+          "supermarket price tags"
+        ],
+        "imagem_ia": "a supermarket price tag on a shelf of food items in brazil, soft warm lighting, realistic interior",
+        "contexto": "de alta acumulada em doze meses",
+        "imagem_prompt": "brazilian real banknotes"
+      },
+      {
+        "noticia": 2,
+        "fala": "E tem mais: a Câmara dos Deputados aprovou em primeiro turno a PEC do ajuste fiscal, com trezentos e cinquenta e seis votos a favor. O texto cria travas para os gastos públicos.",
+        "tela": "Câmara aprova PEC fiscal",
+        "editoria": "politica",
+        "destaque": "356 a 116",
+        "imagens": [
+          "brazilian congress building brasilia",
+          "politicians voting in congress"
+        ],
+        "imagem_ia": "a grand legislative hall in brasilia with rows of wooden desks and microphones, afternoon light through tall windows",
+        "contexto": "votos na aprovação em primeiro turno",
+        "imagem_prompt": "brazilian congress building brasilia"
+      },
+      {
+        "noticia": 5,
+        "fala": "No mundo: nova regra nos Estados Unidos restringe o limite de THC em produtos de cânhamo. A mudança pode afetar a exportação de óleos medicinais para o Brasil.",
+        "tela": "Nova regra de THC nos EUA",
+        "editoria": "mundo",
+        "destaque": "0,4 mg",
+        "imagens": [
+          "medical cannabis oil dropper bottle",
+          "pharmacy shelf with medicine bottles"
+        ],
+        "imagem_ia": "a dropper bottle with medical cannabis oil on a clean laboratory table, soft natural light",
+        "contexto": "limite de THC por embalagem",
+        "imagem_prompt": "medical cannabis oil dropper bottle"
+      }
+    ],
+    "titulo": "IPCA sobe 0,36% em novembro | Giro 60",
+    "descricao": "Inflação oficial sobe em novembro com pressão de alimentos, Câmara aprova PEC do ajuste fiscal e novas regras nos EUA afetam cannabis medicinal.",
+    "pergunta": "Você sentiu os preços subirem no supermercado este mês? 👇",
+    "hashtags": [
+      "inflacao",
+      "economia",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 52,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-11T18:37:12.004Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-11T18:41:55.372Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-11T18:42:11.153Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-11T18:42:16.041Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-11T18:42:16.044Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-11T18:42:16.044Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: abertura: Abertura nao traz o fato mais forte do giro, sendo apenas a leitura isolada da primeira noticia."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: abertura: Abertura nao traz o fato mais forte do giro, sendo apenas a leitura isolada da primeira noticia."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (2 problemas)",
+      "ajustar (2 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-11T18:42:16.041Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-11T18:42:16.044Z",
+  "producao_pedida": "2026-12-11T18:42:16.044Z"
+}
