@@ -1,0 +1,748 @@
+{
+  "id": "G261211-1",
+  "criada_em": "2026-12-11T08:37:12.446Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2026-12-11T10:30:00.000Z",
+    "largada": "2026-12-11T08:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-11T17:37:12.446Z",
+  "tema": "Discussao sobre CNH para dirigir aos 16 anos · Dolar sobe e Bolsa cai com duvidas sobre ajuste fiscal · Mega-Sena acumula para doze milhoes de reais · GTA VI vence como Jogo do Ano no Game Awards 2026",
+  "noticias": [
+    {
+      "manchete": "CNH para dirigir aos 16 anos? Entenda como seria a permissão e o que falta para virar lei",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/carros/noticia/2026/12/11/cnh-para-dirigir-aos-16-anos-entenda-como-seria-a-permissao-e-o-que-falta-para-virar-lei.ghtml",
+      "assunto": "Discussao sobre CNH para dirigir aos 16 anos",
+      "editoria": "Brasil",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Uma comissão especial da Câmara dos Deputados aprovou um projeto que permite a jovens de 16 e 17 anos dirigirem automóveis com acompanhante, segundo o relator deputado Aureo Ribeiro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": true,
+            "veiculos": [
+              "Câmara",
+              "CNN Brasil",
+              "g1",
+              "Estadão",
+              "expressaorondonia.com.br"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O texto aprovado consolida 271 projetos de lei e ainda precisa ser votado pelo Plenário da Câmara e retornar ao Senado.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "Câmara",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Os jovens de 16 e 17 anos só poderão dirigir em vias urbanas, das 5h às 23h59, com um acompanhante maior de 18 anos habilitado há pelo menos dois anos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "Câmara",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Ao completar 18 anos, o condutor receberá a CNH definitiva automaticamente e sem custo, desde que não tenha cometido infração grave ou gravíssima nem reincidido em infração média.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "Câmara",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Uma comissão especial da Câmara dos Deputados aprovou um projeto de lei que permite a jovens de 16 e 17 anos obterem permissão para dirigir automóveis na categoria B, exigindo acompanhante e regras específicas de circulação.",
+        "ressalvas": "A proposta ainda precisa ser votada pelo Plenário da Câmara, retornar ao Senado e passar por sanção presidencial para virar lei.",
+        "lados": "Parlamentares divergiram na votação: defensores apontam segurança e supervisão responsável, enquanto críticos questionam a maturidade e a suficiência de aulas práticas para menores de idade.",
+        "data_do_fato": "09/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por fontes oficiais e jornalísticas recentes, com regras claras e sem extrapolações.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Comissão aprova mudanças no Código de Trânsito; texto permite a jovens de 16 e 17 anos dirigir com acompanhante - Portal da Câmara dos Deputados",
+          "url": "https://www.camara.leg.br/noticias/1327905-comissao-aprova-mudancas-no-codigo-de-transito-texto-permite-a-jovens-de-16-e-17-anos-dirigir-com-acompanhante",
+          "dominio": "camara.leg.br",
+          "data": "Thu, 10 Dec 2026 08:00:00 GMT",
+          "trecho": "Comissão aprova mudanças no Código de Trânsito; texto permite a jovens de 16 e 17 anos dirigir com acompanhante Além de mudar as regras de habilitação de motoristas, o texto trata da circulação de patinetes e bicicletas elétricas, da fiscalização eletrônica de velocidade e de programas sociais. Para diversos parlamentares, a aprovação é uma resposta à Resolução 1.020/25 do Conselho Nacional de Trânsito (Contran), que retirou a obrigatoriedade de aulas em autoescolas para obter a Carteira Nacional de Habilitação (CNH). [...] Habilitação O texto aprovado permite que jovens de 16 e 17 anos obtenham a permissão para dirigir na categoria B (automóveis). Eles só poderão dirigir em vias urbanas, das 5h às 23h59, com um acompanhante maior de 18 anos habilitado há pelo menos dois anos. Ao completar 18 anos, o condutor receberá a CNH definitiva automaticamente e sem custo, desde que não tenha come",
+          "completo": "Comissão aprova mudanças no Código de Trânsito; texto permite a jovens de 16 e 17 anos dirigir com acompanhante Discussão e votação do Parecer do Relator. A comissão especial da Câmara dos Deputados que analisa mudanças no Código de Trânsito Brasileiro aprovou nesta quarta-feira (9) o parecer do relator, deputado Aureo Ribeiro (Solidariedade-RJ), ao Projeto de Lei 8085/14. O texto permite que jovens de 16 e 17 anos dirijam automóveis com acompanhante. O deputado Coronel Meira (PL-PE) preside a comissão. A proposta aprovada consolida 271 projetos de lei e ainda precisa ser votada pelo Plenário da Câmara antes de retornar ao Senado. Além de mudar as regras de habilitação de motoristas, o texto trata da circulação de patinetes e bicicletas elétricas, da fiscalização eletrônica de velocidade e de programas sociais. Para diversos parlamentares, a aprovação é uma resposta à Resolução 1.020/25 do Conselho Nacional de Trânsito (Contran), que retirou a obrigatoriedade de aulas em autoescolas para obter a Carteira Nacional de Habilitação (CNH). Aureo Ribeiro destacou que o texto é resultado de um trabalho coletivo em defesa das escolas de trânsito e da segurança no trânsito. “Significa reafirmar o compromisso com instrutores, trabalhadores que merecem nossa atenção para levar renda e sustento para suas casas”, afirmou. “As escolas de trânsito vão ter um papel importante, para que a gente possa ter um trânsito mais seguro no Brasil.” Discussão e votação do Parecer do Relator. Dep. Aureo Ribeiro (SOLIDARIEDADE - RJ) Habilitação O texto aprovado permite que jovens de 16 e 17 anos obtenham a permissão para dirigir na categoria B (automóveis). Eles só poderão dirigir em vias urbanas, das 5h às 23h59, com um acompanhante maior de 18 anos habilitado há pelo menos dois anos. Ao completar 18 anos, o condutor receberá a CNH definitiva automaticamente e sem custo, desde que não tenha cometido infração grave ou gravíssima nem reincidido em infração média. A redução da idade para dirigir foi votada em separado porque não houve consenso entre os deputados. Na avaliação da deputada Erika Kokay (PT-DF), o adolescente de 16 anos não deveria dirigir. “Até porque ele vai ter que estar acompanhado por um adulto habilitado. Por que, então, ele vai ter que dirigir, e o adulto não dirige? Ganhar experiência é manter a autoescola”, ponderou Erika Kokay. A deputada Laura Carneiro (PSD-RJ) considerou insuficiente o número de horas de aula previsto para esses jovens. Segundo ela, “esse menino de 16 anos terá cinco horas de aula e um instrutor autônomo poderá dar essas aulas”. Já o deputado Jorge Goetten (Republicanos-SC) defendeu a redução da idade e destacou que o jovem só poderá dirigir com supervisão. “Se o responsável entender que o menor não tem condições e aptidão para ter habilitação, ele nem vai levar esse menor para a autoescola, ele não vai autorizar.” Discussão e votação do Parecer do Relator. Dep. Laura Carneiro (PSD - RJ) Escolas de trânsito Pelo texto, as autoescolas passarão a se chamar escolas de trânsito. A carga horária mínima de aulas práticas será fixada em lei. O mínimo passará das atuais 2 horas-aula para 5 horas-aula nas categorias A e B e para 10 horas-aula nas categorias C, D e E (ônibus e caminhões). A idade mínima para obter a CNH nas categorias profissionais D e E cairá de 21 para 20 anos. Instrutores autônomos O relator propôs permitir que instrutores de trânsito autônomos se registrassem como pessoa jurídica para dar aulas teóricas e práticas nas categorias A e B. A comissão retirou essa autorização do texto. Laura Carneiro defendeu a retirada da medida. “Nós retiramos um parágrafo que permite que o autônomo tenha uma autoescola disfarçada. Se ele pode virar PJ, ele já é autoescola. Ou ele é autônomo ou é pessoa jurídica.” Outros deputados apoiaram a retirada. “Se a gente está colocando autônomo para fazer PJ, estamos fazendo uma autoescola. Aquilo que é para proteger vai concorrer”, disse o deputado Fausto Pinato (União-SP). Avaliação psicológica Pelo projeto, a avaliação psicológica será obrigatória em todas as renovações da CNH, e não apenas na primeira habilitação. O projeto também cria um prontuário nacional de perícias médicas e psicológicas, permanente e unificado entre os estados, para evitar divergências nos dados. Discussão e votação do Parecer do Relator. Dep. Fausto Pinato (UNIÃO - SP) Patinetes e bicicletas elétricas O texto aprovado inclui no Código de Trânsito Brasileiro definições para bicicletas elétricas, patinetes elétricos e equipamentos de mobilidade autopropelidos, hoje regulados de forma fragmentada por normas infralegais e leis municipais. Pelo texto, patinetes e bicicletas elétricas seguem as mesmas regras das bicicletas convencionais, salvo quando houver regra específica. Os condutores e passageiros de equipamentos autopropelidos terão de usar capacete. A exigência não se aplica a patinetes e bicicletas nem a triciclos e quadriciclos autopropelidos com cabine fechada. A circulação dos equ",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Comissão da Câmara aprova permissão para que maiores de 16 anos dirijam | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/comissao-da-camara-aprova-permissao-para-que-maiores-de-16-anos-dirijam",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Wed, 09 Dec 2026 22:40:32 GMT",
+          "trecho": "Comissão da Câmara aprova permissão para que maiores de 16 anos dirijam A comissão especial da Câmara do Deputados que debate mudanças no CTB (Código de Trânsito Brasileiro) aprovou, nesta quarta-feira (9), o projeto de lei que permite adolescentes maiores de 16 anos a dirigirem veículos automotores da categoria B, ou seja, carros com capacidade para até oito passageiros. O colegiado analisou mais de 270 propostas de mudanças na legislação de trânsito e que tramitavam em conjunto. [...] O que muda O substitutivo aprovado, sob relatoria do deputado Áureo Ribeiro (Solidariedade-RJ), estabelece a autorização para que jovens de 16 a 17 anos obtenham uma Permissão para Dirigir na categoria B. O parecer prevê que os adolescentes terão circulação restrita ao perímetro urbano no intervalo entre 05h e 23h59 e exige o acompanhamento de um supervisor maior de 18 anos, habilitado há pelo menos dois ",
+          "completo": "Comissão da Câmara aprova permissão para que maiores de 16 anos dirijam Projeto seguirá para análise do plenário da Casa; proposta aprovada promove uma série de alterações no Código de Trânsito Brasileiro e cria regras para mobilidade elétrica Letícia Corrêa, da CNN Brasil\\ , Brasília A comissão especial da Câmara do Deputados que debate mudanças no CTB (Código de Trânsito Brasileiro) aprovou, nesta quarta-feira (9), o projeto de lei que permite adolescentes maiores de 16 anos a dirigirem veículos automotores da categoria B, ou seja, carros com capacidade para até oito passageiros. O colegiado analisou mais de 270 propostas de mudanças na legislação de trânsito e que tramitavam em conjunto. O texto seguirá para a análise do plenário da Câmara, e, se aprovado, deve voltar ao Senado, onde a pauta foi originada, para que os parlamentares decidam sobre as mudanças apresentadas pelos deputados. Caso a proposta receba o aval das duas Casas do Congresso Nacional, ela seguirá para sanção presidencial. O que muda O substitutivo aprovado, sob relatoria do deputado Áureo Ribeiro (Solidariedade-RJ), estabelece a autorização para que jovens de 16 a 17 anos obtenham uma Permissão para Dirigir na categoria B. O parecer prevê que os adolescentes terão circulação restrita ao perímetro urbano no intervalo entre 05h e 23h59 e exige o acompanhamento de um supervisor maior de 18 anos , habilitado há pelo menos dois anos e sujeito à realização do teste do bafômetro. Se o condutor completar a maioridade sem registrar infrações graves, gravíssimas ou reincidência em médias, a CNH (Carteira Nacional de Habilitação) definitiva será concedida de forma automática e gratuita . Caso o menor cometa infrações durante o período de permissão, ele perde o documento temporário e poderá recomeçar o processo de emissão da CNH a partir dos 18 anos. O projeto também reduz de 21 para 20 anos a idade mínima exigida para obter a habilitação nas categorias profissionais D e E (caminhões e ônibus). No processo pedagógico de formação, o documento fixa na legislação a exigência mínima de cinco aulas práticas para carros e motos (categoria A e B) e dez aulas práticas para veículos pesados. Regras para mobilidade elétrica A pauta também estabelece regras para bicicletas elétricas, patinetes e veículos autopropelidos. O capacete é obrigatório para condutores e passageiros para esses tipos de equipamento de mobilidade que tenham cabines abertas. A exigência do acessório não valerá para patinetes, bicicletas e triciclos e quadriciclos autopropelidos com cabine fechada. Esses veículos elétricos de mobilidade individual deverão trafegar preferencialmente em ciclovias, ciclofaixas e ciclorrotas, respeitando o limite de velocidade estabelecido pelo órgão de trânsito local. Nas localidades onde não houver infraestrutura própria para ciclistas, a legislação autoriza a circulação dos autopropelidos em áreas de circulação de pedestres, como calçadas e passeios públicos. Nesses espaços, a velocidade máxima do equipamento fica limitada a 6 km/h. Em último caso, na ausência de vias exclusivas ou espaços de pedestres, os equipamentos autopropelidos poderão utilizar vias urbanas comuns que tenham limite de velocidade regulamentado de até 60 km/h. Nessas ruas e avenidas, o condutor deve trafegar obrigatoriamente pela direita da pista de rolamento, com preferência ao bordo direito da via. O PL proíbe a circulação desses veículos em vias de trânsito rápido e em rodovias. O tráfego em trechos de alta velocidade é liberado apenas quando houver acostamento ou faixa própria de rolamento. Para garantir a aprovação, ficaram de fora do substitutivo as propostas de autorização para habilitação na categoria A aos 16 anos, a regulamentação de veículos autônomos e a isenção de infração para o avanço de sinal vermelho durante o período noturno. \\ Sob supervisão de Emilly Behnke",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "CNH para dirigir aos 16 anos? Entenda como seria a permissão e o que falta para virar lei",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSFlMQktJYjNKdnFlVk1HQ29iMWFVbTI0RlNvdnpMVWFONENlRkcycWJUY2paQ0dmUE1yS3poLTJnWkFHSDY3T1VENEFKV2ZIdkx5bmpId2FCU2t3ZjRUMzFzZy1TUEhLdzJLM0F5VHcwQ255NzdrY0pDMzNQYmRuMlp4c29hbHBHTkFoZnQ4TTFGR1kzczFGeEVRSUtzMG9PUjlxbEdFd0plSmV4Zk1xZ29pZndqaFZhQTJkX1g2eU9wc3BYcERDSXVfLVQ3U1dQYWVUVlpubGPSAecBQVVfeXFMTzc4U1VXQ1duZDk0RzRScmZDV1Blc19yV0ZuVmQ0Y3dPZ2I4UzdSdFQ3eGViU1ppVDFIZ09OT2dDMkJhLWs0YTNTdEhVQjhJYVpORm5DWkQ0RXNzOVpYck1wSGh4WFJZdUZoeklMU0xkTDdEOGh0RS1LM0FIbHFwY1VaMGprTkU5cm5BQXN2U1pyNXBienpJMkxjdWNVRi1FV05RLUJNTWZVekpWWXN2dS1pVXpjQ1NLT0daeE1fT2N1azVySDNnZ1FlWG54Q0M2Qml4bG5zVlV1S09HUHlLOTdjSTQtTFVR?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-11",
+          "trecho": "CNH para dirigir aos 16 anos? Entenda como seria a permissão e o que falta para virar lei",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Seu filho de 16 anos poderá dirigir com você ao lado; veja as regras do projeto que muda a CNH",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYi1hTFBEREVsMDlKaTN4M09RRlBFUTItZUZqMlVHN3BKcV94aUFpWHFtUVRaSmx2bFk1SkczVXJSUzN0ak1HTWZ2akJPUnpydWxFVzVwaUFjcDdHczh1c25vMG9vR0VlX2ZzaGpOcXZ2T3Z4a0NpTE1KVVBZc1JWaV94a1FJQ2VlcVMtRXdDTXJHNE5wM2RUNlBnMTRrMHVMeUY0dHlwTUZqVm9YUzhoUnVPMERfellIMlRPTGhLcGMwQ2N5QmpNS0RkQVlBcUw3V0ZjN05LZGplOS1QRXRGZGR3UkpSV3ZyWUFQS2JEY9IB9AFBVV95cUxNMnZxQWl2S01obktTcEd2M1FzMVBQb251UUZLWG4zMmNBZXZmdEZoRHBoRzlyR3kwMF9iUFlMRnoyQ2pnSWNJMkw3aXFCYUVKREZiUVFCR29YNFJMeDZrQ3l6UmZhSzVrZXEtVTBXYnFwSWQ5TEQ3VzZsTzJnWHpkZm04bEhlemlUUzlvZHVPbEM2eUEtSG5iaFR5TUVUZmJHRUMwN2QwZS1RX3ZZNloxQW8yWE44eklUZ2xxRlp1VWxYUkxGd3NiV082S21VRWdRS21hYWpTSV9QQVU1WGktU2JoTGJsa294NjNhajJ2Si1MdDE3?oc=5",
+          "dominio": "estadao.com.br",
+          "data": "2026-12-10",
+          "trecho": "Seu filho de 16 anos poderá dirigir com você ao lado; veja as regras do projeto que muda a CNH",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "CNH para dirigir aos 16 anos? Entenda como seria a permissão e o que falta para virar lei",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWRnOTRPZG9lOUp2TWtQYnB4UUk2TG1LLUV6YTQzLV9MME01eHJvRHR5QkZmcUx5djFLanM5SVBLYXc1Tk44NHpaSkdLOFo3M09ZUFVva24wOHo5OHN5YTFsU2Q5bEdqLWpHRXBscUxPSFd4cExBTHhhbm9NYnowOHpMVjJlT1VXRjV6ajZDZ1IzVWxNZVlWdzdxVkVCM285MTJlRTRydTgtZXV5SUhLV0lBaFd4TFAtXzBxTzcySQ?oc=5",
+          "dominio": "expressaorondonia.com.br",
+          "data": "2026-12-11",
+          "trecho": "CNH para dirigir aos 16 anos? Entenda como seria a permissão e o que falta para virar lei",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Dólar sobe 1,67% e Bolsa cai com dúvidas sobre ajuste fiscal e juros",
+      "veiculo": "UOL Economia",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOGZUTm5GWjE0ZE90THhGV2VGNmthbmdMVDJzUDNNSHNESW9DLVZualJXWUE0aENyaTNfY0hCWTZwS1R0Zi1nY3hLc3JrWWZwdjBBekVOa01VNHBVUGtYMVdCX0k3ZWw2VXU2QXJiZDBLd1Vja3g5MUVIaUQ3am10MVhNRDUxTzNPWjJVZjNFZUxOdUZlUXZPY1ZvNE9OTzVoV3N3bkNSZ0JoUkRxcnpITlB0VEo0amxDQWc?oc=5",
+      "assunto": "Dolar sobe e Bolsa cai com duvidas sobre ajuste fiscal",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O dólar comercial fechou em alta e a Bolsa brasileira recuou em meio a dúvidas sobre o ajuste fiscal, juros e cenário externo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "genialinvestimentos.com.br",
+              "campograndenews.com.br",
+              "InfoMoney"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Segundo o UOL Economia, o dólar comercial fechou em alta de 1,69%, cotado a R$ 5,782, e o Ibovespa recuou 1,51%, aos 165.566,43 pontos.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "UOL"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Segundo o Campo Grande News, o dólar fechou em alta de 1,71%, a R$ 5,7816, e o Ibovespa recuou 1,51%.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "campograndenews.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O Senado concluiu a votação do projeto de lei do ajuste fiscal e aprovou a proposta de emenda à Constituição (PEC) do ajuste fiscal.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "UOL"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O dólar fechou em alta e o Ibovespa recuou, impulsionados por dúvidas sobre o ajuste fiscal e os juros no Brasil e nos Estados Unidos, conforme relataram veículos de imprensa em 10 de dezembro de 2026.",
+        "ressalvas": "Há divergências pontuais nos percentuais exatos de fechamento do dólar entre as matérias analisadas (1,69% a R$ 5,782 em [1] e 1,71% a R$ 5,7816 em [3]).",
+        "lados": "",
+        "data_do_fato": "10/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias recentes de economia para a data de 10 de dezembro de 2026.",
+        "ajustes": [
+          "rebaixei \"Segundo o UOL Economia, o dólar comercial fechou e…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"Segundo o Campo Grande News, o dólar fechou em alt…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"O Senado concluiu a votação do projeto de lei do a…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Dólar sobe 1,67% e Bolsa cai com dúvidas sobre ajuste fiscal e juros",
+          "url": "https://economia.uol.com.br/cotacoes/noticias/redacao/2026/12/10/dolar-bolsa-ibovespa-fechamento-10-dezembro-2026.ghtm",
+          "dominio": "economia.uol.com.br",
+          "data": "Thu, 10 Dec 2026 20:08:35 GMT",
+          "trecho": "Painéis eletrônicos mostram cotações na B3, em São Paulo10 de julho de 2025 REUTERS/Alexandre Meneghini O dólar comercial fechou em alta de 1,69%, cotado a R$ 5,782 nesta quinta-feira (10). O Ibovespa, principal índice da Bolsa brasileira, recuou 1,51%, aos 165.566,43 pontos. As dúvidas sobre o ajuste das contas públicas, a perspectiva de juros elevados no Brasil e nos Estados Unidos e as fortes perdas nas bolsas americanas pressionaram o mercado brasileiro. [...] Na quarta-feira (9), o dólar havia fechado em queda de 0,66%, a R$ 5,6867, enquanto o Ibovespa subiu 0,23%, aos 168.112,33 pontos. O que aconteceu O Senado concluiu a votação do projeto de lei do ajuste fiscal. O texto, que inclui medidas para elevar a arrecadação em 2027 e uma contribuição sobre serviços digitais de grandes empresas de tecnologia, sofreu alterações e voltará à Câmara dos Deputados. As mudanças mantêm as incert",
+          "completo": "Painéis eletrônicos mostram cotações na B3, em São Paulo10 de julho de 2025 REUTERS/Alexandre Meneghini O dólar comercial fechou em alta de 1,69%, cotado a R$ 5,782 nesta quinta-feira (10). O Ibovespa, principal índice da Bolsa brasileira, recuou 1,51%, aos 165.566,43 pontos. As dúvidas sobre o ajuste das contas públicas, a perspectiva de juros elevados no Brasil e nos Estados Unidos e as fortes perdas nas bolsas americanas pressionaram o mercado brasileiro. Na quarta-feira (9), o dólar havia fechado em queda de 0,66%, a R$ 5,6867, enquanto o Ibovespa subiu 0,23%, aos 168.112,33 pontos. O que aconteceu O Senado concluiu a votação do projeto de lei do ajuste fiscal. O texto, que inclui medidas para elevar a arrecadação em 2027 e uma contribuição sobre serviços digitais de grandes empresas de tecnologia, sofreu alterações e voltará à Câmara dos Deputados. As mudanças mantêm as incertezas sobre o alcance do pacote. Os senadores também aprovaram a proposta de emenda à Constituição (PEC) do ajuste fiscal, que prevê uma economia de R$ 59 bilhões em 2027. Durante a tramitação, porém, o corte previsto nas emendas parlamentares foi reduzido de 30% para 10%. A queda das bolsas americanas agravou a cautela dos investidores no Brasil , segundo Marcos Bassani, estrategista de investimentos e sócio-fundador da Boa Brasil Capital. Para o especialista, as dúvidas sobre as contas públicas brasileiras tiveram um peso maior no desempenho do mercado doméstico. Hoje pesa mais o fator doméstico. O exterior dá o empurrão, mas quem decide se a nossa bolsa cai muito ou pouco é a confiança nas contas do governo. Marcos Bassani, da Boa Brasil Capital Os dados do setor de serviços reforçaram os sinais de desaceleração da economia brasileira. O volume de serviços recuou 0,3% em outubro ante setembro, enquanto a média das projeções do mercado apontava para uma alta de 0,2%. A perspectiva é de que os juros permaneçam elevados mesmo diante da perda de força da economia. O Copom (Comitê de Política Monetária do Banco Central) manteve a Selic em 13,75% ao ano na quarta-feira. Após a divulgação do comunicado da decisão, 33 das 37 instituições consultadas pelo Broadcast passaram a projetar a manutenção da taxa nesse patamar pelo menos até abril. Os juros futuros, porém, encerraram o dia em queda. As taxas dos contratos com vencimento em janeiro de 2028, 2029 e 2031 fecharam em 13,740%, 13,820% e 14,145% ao ano, respectivamente. Esses contratos refletem as expectativas dos investidores para os juros nos próximos anos, além dos riscos associados à economia brasileira. A valorização do dólar e as dúvidas sobre as contas públicas reduzem o espaço para o Banco Central voltar a cortar os juros , segundo Bassani. A alta da moeda americana pode pressionar a inflação ao encarecer produtos importados e insumos utilizados pela indústria brasileira. Altas e baixas do Ibovespa As ações da MBRF (MBRF3) lideraram as altas do Ibovespa , com avanço de 4,99%, a R$ 17,89. As da construtora Tenda (TEND3) subiram 1,11%, a R$ 14,55, enquanto as ações ordinárias da Petrobras (PETR3) avançaram 0,77%, a R$ 46,92. A valorização do dólar favorece as empresas exportadoras, na avaliação de Bassani. Essas companhias se beneficiam da alta da moeda americana porque parte de suas receitas é obtida em dólar, o que aumenta o valor desses recursos quando convertidos em reais. As ações da CSN (CSNA3) registraram a maior queda do Ibovespa , com recuo de 8,54%, a R$ 2,89. Na sequência, ficaram as ações da Cosan (CSAN3), que caíram 8,16%, a R$ 3,15, e da Brava Energia (BRAV3), que perderam 7,37%, a R$ 11,18. A perspectiva de juros elevados prejudica as empresas mais dependentes da economia brasileira , segundo Bassani. O especialista também destacou as preocupações dos investidores com as perspectivas da Cosan. Exterior As principais bolsas americanas encerraram o dia com fortes perdas. O Dow Jones caiu 3,13%, aos 49.148,59 pontos, enquanto o S&P 500 recuou 2,91%, aos 7.046,57 pontos, e o Nasdaq perdeu 3,03%, aos 23.334,34 pontos. A perspectiva de juros mais elevados nos Estados Unidos pressionou as ações de tecnologia. Na quarta-feira, o Federal Reserve (Fed, banco central americano) elevou a taxa básica de juros em 0,25 ponto percentual, para a faixa de 4% a 4,25% ao ano. As projeções dos dirigentes do Fed levaram os investidores a rever suas expectativas para os juros nos próximos anos , segundo Rebecca Nossig, estrategista de ações da Nomad. Juros mais elevados reduzem o valor presente dos lucros que os investidores esperam obter das empresas no futuro, o que afeta especialmente as companhias de tecnologia. O financiamento dos investimentos em inteligência artificial também preocupa os investidores. Segundo Marcos Praça, diretor de análise da ZERO Markets Brasil, a pausa em um projeto de data center da Nscale ampliou as dúvidas sobre o financiamento da expansão da infraestrutura necessária para o desenvolvimento da tecnologia.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Expresso Bolsa Semanal: Ajuste Fiscal em Dúvida, Dólar e Juros Sobem",
+          "url": "https://analisa.genialinvestimentos.com.br/macro-strategy/analises/expresso-bolsa-semanal-ajuste-fiscal-duvida-dolar-juros",
+          "dominio": "analisa.genialinvestimentos.com.br",
+          "data": "Sat, 05 Dec 2026 03:00:00 GMT",
+          "trecho": "O alívio com a nomeação de Trabuco durou um pregão: a resistência do governo a mexer nos gastos obrigatórios levou o dólar para perto de R$ 5,71, abriu a ponta longa da curva e derrubou o Ibovespa. Lá fora, a dúvida sobre o retorno da inteligência artificial e o payroll fraco marcaram a sexta. A semana que vem, com pacote fiscal, Copom e Fed, decide se o ajuste é crível. [...] O mercado cobra o texto do ajuste fiscal No Brasil, o Ibovespa teve queda forte na semana, puxada pelas empresas que dependem de juro baixo e de consumo. O dólar voltou para perto de R$ 5,71, e o real teve a pior semana entre as principais moedas. Além do fiscal, a atividade pesou, já que o emprego formal, a indústria e o PIB do terceiro trimestre vieram abaixo do esperado. A leitura da casa é que o ajuste fiscal virou o único preço do ativo local, e a semana que vem, com o pacote, o Copom e o Fed, decide se ele é ",
+          "completo": "O alívio com a nomeação de Trabuco durou um pregão: a resistência do governo a mexer nos gastos obrigatórios levou o dólar para perto de R$ 5,71, abriu a ponta longa da curva e derrubou o Ibovespa. Lá fora, a dúvida sobre o retorno da inteligência artificial e o payroll fraco marcaram a sexta. A semana que vem, com pacote fiscal, Copom e Fed, decide se o ajuste é crível. O mercado cobra o texto do ajuste fiscal A semana mostrou que o nome de Trabuco não basta e que o mercado agora cobra o texto do ajuste fiscal . No entanto, nesta semana o alívio da nomeação durou só a segunda. A partir de terça, a fala protocolar do futuro ministro e a resistência do próprio governo a mexer nos gastos obrigatórios devolveram o prêmio de risco ao câmbio e aos juros. Lá fora, o fio foi outro: as dúvidas sobre o retorno dos investimentos em inteligência artificial voltaram a derrubar a tecnologia americana na sexta, num dia em que o emprego nos Estados Unidos surpreendeu para baixo. No Brasil, o Ibovespa teve queda forte na semana , puxada pelas empresas que dependem de juro baixo e de consumo. O dólar voltou para perto de R$ 5,71 , e o real teve a pior semana entre as principais moedas . Além do fiscal, a atividade pesou, já que o emprego formal, a indústria e o PIB do terceiro trimestre vieram abaixo do esperado. A leitura da casa é que o ajuste fiscal virou o único preço do ativo local , e a semana que vem, com o pacote, o Copom e o Fed, decide se ele é crível. sex 27/11 seg 30/11 ter 01/12 qua 02/12 qui 03/12 sex 04/12 ▶ Fechamento 30/11 ▶ Fechamento 01/12 ▶ Fechamento 02/12 ▶ Fechamento 03/12 ▶ Fechamento 04/12 A queda da semana veio principalmente do fiscal: o pacote não superou as expectativas e o mercado ainda não está convencido da autonomia do futuro ministro da Fazenda. ▶ Fechamento 04/12 Exportadoras resistem; consumo e juros lideram as perdas Na ponta positiva ficaram as exportadoras e as defensivas , sobretudo as que resistem melhor com dólar alto e juro em alta. A Embraer liderou, com a certificação da Anac para o sistema de decolagem automática e o mercado digerindo o impacto das tarifas americanas. A Hapvida subiu sem notícia própria, numa recuperação das ações de saúde na sexta. Assim como a Hapvida, a Copasa avançou com a busca por ativos defensivos de saneamento. A Vale subiu mesmo depois de um Vale Day lido como negativo e ganhou força na sexta, quando a Genial elevou a recomendação para compra . Do outro lado, o consumo e as empresas sensíveis a juros lideraram as perdas . A Localiza teve a maior queda, com o alerta de depreciação da frota ligado a dados fracos de preços de seminovos. A Natura veio logo atrás, depois de rebaixamentos de casas de análise que preveem recuperação mais lenta e cortaram o preço-alvo. Por sua vez, a Marcopolo caiu sem manchete própria, num movimento de realização ligado a juros. A Tenda sofreu com as construtoras de baixa renda: inadimplência, crédito mais restrito e custo de obra sem repasse pesam sobre o setor. Embraer EMBJ3+9,39% Hapvida HAPV3+2,94% Localiza RENT3−17,63% Natura NATU3−17,49% Marcopolo POMO4−16,40% EMBJ3 Embraer+9,39% HAPV3 Hapvida+2,94% CSMG3 Copasa+2,53% VALE3 Vale+2,12% SUZB3 Suzano+0,88% RENT3 Localiza−17,63% NATU3 Natura−17,49% POMO4 Marcopolo−16,40% TEND3 Tenda−15,65% DIRR3 Direcional−14,60% CSMG3 +2,5% SBSP3 −4,0% VIVT3 −1,3% TIMS3 −2,3% HAPV3 +2,9% RDOR3 −2,4% HYPE3 −2,5% RADL3 −2,6% FLRY3 −4,5% EMBJ3 +9,4% WEGE3 −0,6% POMO4 −16,4% VALE3 +2,1% BRAP4 −3,3% CMIN3 −6,9% SUZB3 +0,9% KLBN11 −7,1% BEEF3 −3,1% MBRF3 −5,4% CMIG4 −1,2% ISAE4 −1,6% EGIE3 −2,5% ENEV3 −3,9% CPLE3 −4,0% CPFE3 −4,1% EQTL3 −5,0% AXIA3 −5,0% TAEE11 −5,2% ENGI11 −5,9% AURE3 −9,7% GGBR4 −0,8% GOAU4 −2,1% USIM5 −2,2% CSNA3 −13,4% MULT3 −4,4% ALOS3 −4,6% IGTI11 −5,3% PETR4 −0,8% PETR3 −1,0% PRIO3 −3,1% CSAN3 −3,4% UGPA3 −5,5% VBBR3 −7,3% BRAV3 −12,6% PSSA3 −3,0% BBSE3 −4,7% CXSE3 −8,6% SANB11 −1,3% ITUB4 −4,5% ITSA4 −5,0% BPAC11 −5,5% BBAS3 −9,3% BBDC3 −9,8% BBDC4 −10,8% RAIL3 −6,3% MOTV3 −7,0% ABEV3 −0,1% SMFT3 −2,9% NATU3 −17,5% COGN3 −8,7% YDUQ3 −10,5% TOTS3 −10,5% ASAI3 −5,4% MGLU3 −6,3% AZZA3 −12,3% CEAB3 −12,9% LREN3 −13,9% VIVA3 −14,1% MRVE3 −7,9% CYRE3 −9,7% CURY3 −12,6% DIRR3 −14,6% TEND3 −15,7% VAMO3 −11,4% RENT3 −17,6% O varejo segue pressionado por juros e pelo endividamento das famílias, e as empresas encaram 2027 com cautela; o que resiste são as exportadoras de receita em dólar. ▶ Fechamento 04/12 Inteligência artificial em xeque e um payroll que perde vagas O fio externo foi a monetização da inteligência artificial em xeque . A semana começou com a tecnologia americana em alta e uma onda de compras na Ásia, mas a notícia de que a receita da OpenAI está abaixo da meta derrubou a Nasdaq na sexta. O Bitcoin desabou ao menor nível desde fevereiro de 2024 , com o temor de que a computação quântica ameace a criptografia. Em contrapartida, o ouro atraiu proteção. Nos dados, a força dominou até quinta: vagas abertas em alta, serviços com novas encomendas no maior nível em anos e ",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Dólar sobe a R$ 5,78 com juros nos EUA e incertezas sobre ajuste fiscal",
+          "url": "https://www.campograndenews.com.br/economia/dolar-sobe-a-r-5-78-com-juros-nos-eua-e-incertezas-sobre-ajuste-fiscal",
+          "dominio": "campograndenews.com.br",
+          "data": "Thu, 10 Dec 2026 22:00:00 GMT",
+          "trecho": "Dólar fecha em alta de 1,71%, a R$ 5,7816, e Ibovespa recua 1,51%, com juros no Brasil e nos EUA e ajuste fiscal no Congresso no radar dos investidores.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Ibovespa hoje: acompanhe em tempo real a Bolsa de Valores",
+          "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-10122026",
+          "dominio": "infomoney.com.br",
+          "data": "Thu, 10 Dec 2026 12:48:58 GMT",
+          "trecho": "Ibovespa hoje - Ibovespa futuro cai aos 166,8 mil pontos, dólar comercial sobe a R$ 5,71 e juros futuros avançam. - Serviços no Brasil têm queda inesperada em outubro sob efeito de proibição das bets, avalia IBGE. - Câmara aprova projeto de ajuste fiscal que tributa bancos e big techs e cobra IR de LCI e LCA. Senado adia para hoje votação da PEC do ajuste fiscal. - Day trade hoje: confira o que esperar de mini dólar e mini-índice. [...] Decisão do Copom: risco de estagflação permanece, diz economista O risco de estagflação permanece, segundo o economista, “mas a dimensão da desaceleração da atividade irá ter peso determinante na estratégia de politica monetária, já que há esforços, decepcionantes ou não, de ajustes fiscais. Nesse contexto, de cenário preocupante inclusive global, onde já se observam PIBs em retração em maior escala, largamos com 0,34% de PIB, 4,80% de IPCA e 12,50% de ta",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Mega-Sena acumula para R$ 12 milhões; confira os números sorteados",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-12-milhoes-confira-os-numeros-sorteados",
+      "assunto": "Mega-Sena acumula para doze milhoes de reais",
+      "editoria": "Brasil",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Mega-Sena acumulou e o prêmio estimado foi a R$ 12 milhões.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "g1",
+              "UOL",
+              "Metrópoles"
+            ],
+            "reconhecidos": 4
+          }
+        ],
+        "fato_central": "A Mega-Sena acumulou e o prêmio vai a R$ 12 milhões, segundo as manchetes recentes de veículos de imprensa.",
+        "ressalvas": "A matéria completa detalhando o sorteio não foi fornecida, apenas manchetes.",
+        "lados": "",
+        "data_do_fato": "11/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas manchetes recentes do dia 11/12/2026.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Mega-Sena 3097: prêmio supera R$ 6,5 milhões; confira as dezenas",
+          "url": "https://timesbrasil.com.br/brasil/mega-sena-3097-premio-supera-r-65-milhoes-confira-as-dezenas",
+          "dominio": "timesbrasil.com.br",
+          "data": "Thu, 10 Dec 2026 23:00:00 GMT",
+          "trecho": "A Mega-Sena tem prêmio estimado em mais de R$ 6,5 milhões no concurso 3.097. O valor será destinado ao apostador que acertar as seis dezenas sorteadas.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Mega-Sena acumula para R$ 12 milhões; confira os números sorteados",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQazNJdlYxMEF2VlNOSWNvNVBZYTRndXdFS0JhNkpfQmlRLTJzWEZPOWJtdmhkamx4OU16Q2NwelBtclRuYkhaTG1LMEw5UmQwb0d3VzI2VHJZanVUeG1ISEtpdm1mT0JwbWU2LVBCRU1vLWVZMEdXZXl1Vl9iNGxFeVVod0lwWENObHZQY04tXzluSUlVVUQtVzZTZXhjMXNDMjUxNHY4RU9YUS1TdlRCQTlUekZmUHZ3cDBN?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2026-12-11",
+          "trecho": "Mega-Sena acumula para R$ 12 milhões; confira os números sorteados",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Mega-Sena 3.097 acumula e prêmio vai a R$ 12 milhões; veja os números sorteados",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSGxXYXl5YUlYUzdOcG1nN200eExUSEVfcWxzYWpDa29ZNG13ejEyWWxqdk9DSk9PNzl4aHE3blJqdWZlRnp1dHBQQWJQdTNZdnZHU091bTdLMmJwRWZNNXgtcnJQVThLbnB6T3NCc1pnaXgwS1BnRXpOSVpZcFNoZjJabTFjd0pQY2pzaHRlbXVlWHJJMjhjVHh2aDdzSjFQcjJKVEZvYTVydkdiUTQ0MWlyaFDSAcMBQVVfeXFMUEw1RWpKQjBDX1JFeUUzWGF0ZlQ5UE5kZ2pId1BQWUV5dmVFdzEzY0pNTmZhNHRPb09pZ2VIVm5JV212Q1dzSjVRcE1DaEF1MlpZNTF0aDlIY09PMm14R3lmQmlPN0RIdnJ6czNsQk5kMEZTbkNKaklYWDdnWFJxTFNGYlRuSFNpX3IxSTF1R2VjeURZNktGRGh6YnBuY19UdVI0bGt3cnJOWVdPSHltUUxPQzQ1elBWYVZud3N2dVk5eTdR?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-11",
+          "trecho": "Mega-Sena 3.097 acumula e prêmio vai a R$ 12 milhões; veja os números sorteados",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Mega-Sena acumula, e prêmio vai a R$ 12 milhões; confira dezenas sorteadas",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ2FiNF9zTHJKY3RGcVpmYm5ESGNxWTZURWpCcmNwUlVNWUJ0cWQwaWZlZDNLVktob0VnYTNoTXFGOVp2ZnQyYklXbFpXdFZNSUZyQlNiQ3E3VEVfREhxNG9lMkQ0TnRiNnZ3eFZFZVZ6WWtYd3lxcmpZeVJYNU9lZ3E1MDZBN0ZtNm5XSTRMaG4tYW1wRFd2NWhkLW4tc05XbTVZN2doQWR4dXllWGdnVzA3UUc?oc=5",
+          "dominio": "noticias.uol.com.br",
+          "data": "2026-12-11",
+          "trecho": "Mega-Sena acumula, e prêmio vai a R$ 12 milhões; confira dezenas sorteadas",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Mega-Sena 3097 acumula, e prêmio vai a R$ 12 milhões; confira resultado",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQW9jemd2QWE0WkJVbUp2Y1hMWDIxeWtzdERpZHJqU2tWNjdyTHRJZGdoSVhmR3BnTWZxNVVDb3RJNXY2R2d6T0FoNE1yMkNqUmYxbG5xZExERmZqajFwREVfT2tEV0RpOW9iNVdxTU9UV1R6N0l1cUt5UktHcXV6TmIwcHQwWjNFWmlHLTRYSVdrdWV6a0dZZ1o1VlZXNEpBU3d1MQ?oc=5",
+          "dominio": "metropoles.com",
+          "data": "2026-12-11",
+          "trecho": "Mega-Sena 3097 acumula, e prêmio vai a R$ 12 milhões; confira resultado",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    },
+    {
+      "manchete": "Game Awards 2026: 'GTA VI' é grande destaque e vence Jogo do Ano; veja lista completa",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNzVIVVV4MnJoOWlKME1KQ1g3QXUyQXpqRXNEOG4zTVZHTHEya2NxRW5ZcmpobllBc2VxX0RUMmlmY1Mtd1FMMUJnZjNOWWVsWXVGOGFTdTJiRHlPbXBkSUdDTjVuczlhbU8zZDdJWkJyZ1NHTFk1RG5oT3NsLXJHSUs2TW5aR3ZDQ2cybzc3aXNtbmRkbmN4U2N6QVVDUENOdjluc9IBswFBVV95cUxQVVB6OUQwQVlWLVR0WFdFRFBNSnJjMmNkbFYzNHFneU1yZmxJdFY4ZXhxMzAtckZ5RGI3cXNIWm5icl9aZGI2VHNHb05oMjJVWHlxSXNrV3dfcFhQcVc1a1pHV1pNdE9GekpnMUpQNFJXcUpONFVZeDNRYmd1LWFZZkN4ckViMmFrZmlNTzVZUU1HYUhjc3EwVUl1RmpLbUZXaTFlbWVlb2dhWVpXWXFJYjlHNA?oc=5",
+      "assunto": "GTA VI vence como Jogo do Ano no Game Awards 2026",
+      "editoria": "tecnologia",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Grand Theft Auto VI foi eleito como Jogo do Ano no The Game Awards 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7
+            ],
+            "independentes": 6,
+            "oficial": false,
+            "veiculos": [
+              "ovicio.com.br",
+              "g1",
+              "correioonline.com",
+              "UOL",
+              "Veja",
+              "Metrópoles"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "O jogo da Rockstar Games venceu sete das suas oito indicações na premiação.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "correioonline.com",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "Grand Theft Auto VI venceu o prêmio de Jogo do Ano no The Game Awards 2026.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "10/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas fontes e matérias recentes.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "GTA VI é eleito como Jogo do Ano no The Game Awards 2026",
+          "url": "https://ovicio.com.br/gta-vi-e-eleito-como-jogo-do-ano-no-the-game-awards-2026",
+          "dominio": "ovicio.com.br",
+          "data": "Fri, 11 Dec 2026 04:00:00 GMT",
+          "trecho": "GTA VI, desenvolvido pela Rockstar Games, acaba de ser eleito Jogo do Ano pela organização do The Game Awards.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Game Awards 2026: Veja a lista de vencedores | G1",
+          "url": "https://g1.globo.com/pop-arte/games/noticia/2026/12/10/game-awards-2026-veja-lista-de-vencedores.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Fri, 11 Dec 2026 00:34:07 GMT",
+          "trecho": "Propaganda do jogo 'GTA VI' pelas ruas dos EUA — Foto: Reuters Adicione o g1 como Fonte Preferida no Google Adicionar O Game Awards 2026 anuncia nesta quinta-feira (10) sua lista de vencedores. O grande destaque da noite foi \"Grand Theft Auto VI\" (\"GTA 6\"). O jogo da Rockstar Games venceu sete das suas oito indicações, incluindo a principal da noite: Jogo do Ano. A única derrota foi na categoria de Direção de arte, vencida por The Legend of Zelda: Ocarina of Time. [...] Jogo do Ano - 007 First Light (IO Interactive) - Control Resonant (Remedy/Annapurna) - Grand Theft Auto VI (Rockstar Games) - VENCEDOR - Phantom Blade Zero (S-GAME) - Resident Evil Requiem (Capcom) - The Legend of Zelda: Ocarina of Time (Nintendo) [...] Melhor Jogo de Ação/Aventura - 007 First Light (IO Interactive) - Control Resonant (Remedy/Annapurna) - Grand Theft Auto VI (Rockstar Games) - VENCEDOR - Pragmata (Capcom)",
+          "completo": "Propaganda do jogo 'GTA VI' pelas ruas dos EUA — Foto: Reuters Adicione o g1 como Fonte Preferida no Google Adicionar O Game Awards 2026 anuncia nesta quinta-feira (10) sua lista de vencedores. O grande destaque da noite foi \"Grand Theft Auto VI\" (\"GTA 6\"). O jogo da Rockstar Games venceu sete das suas oito indicações, incluindo a principal da noite: Jogo do Ano. A única derrota foi na categoria de Direção de arte, vencida por The Legend of Zelda: Ocarina of Time. Na edição anterior, o vencedor da categoria principal foi \"Clair Obscur: Expedition 33\", que bateu o recorde da premiação com nove conquistas. 'GTA 6' ganha novo trailer com 'olhar estendido' de 25 minutos; ASSISTA 'GTA 6' ganha novo trailer com 'olhar estendido' de 25 minutos; ASSISTA Veja a lista completa de vencedores ao Game Awards 2026: Jogo do Ano - 007 First Light (IO Interactive) - Control Resonant (Remedy/Annapurna) - Grand Theft Auto VI (Rockstar Games) - VENCEDOR - Phantom Blade Zero (S-GAME) - Resident Evil Requiem (Capcom) - The Legend of Zelda: Ocarina of Time (Nintendo) Melhor Jogo de Ação/Aventura - 007 First Light (IO Interactive) - Control Resonant (Remedy/Annapurna) - Grand Theft Auto VI (Rockstar Games) - VENCEDOR - Pragmata (Capcom) - Resident Evil Requiem (Capcom) - The Legend of Zelda: Ocarina of Time (Nintendo) Melhor Direção de Jogo - Control Resonant (Remedy/Annapurna) - Grand Theft Auto VI (Rockstar Games) - VENCEDOR - Phantom Blade Zero (S-GAME) - Pragmata (Capcom) - Resident Evil Requiem (Capcom) Jogo Mais Aguardado - Fable (Playground Games/Xbox Game Studios) - Final Fantasy VII Revelation (Square Enix) - God of War Laufey (Sony Santa Monica/Sony Interactive) - Resident Evil Veronica (Capcom) - The Witcher 4 (CD Projekt Red) - VENCEDOR Melhor RPG - Final Fantasy Resonance (Lancarse/Square Enix) - Fire Emblem Fortune's Weave (Intelligent Systems/Nintendo) - Monster Hunter Stories 3: Twisted Reflection (Capcom) - The Blood of Dawnwalker (Rebel Wolves/Bandai Namco) - VENCEDOR - Trails in the Sky 2nd Chapter (Nihon Falcom/GungHo) Melhor Jogo Mobile - Arknights: Endfield (Hypergryph/GRYPHLINE) - Monster Hunter Outlanders (TiMi Studio Group/Level Infinite) - Neverness to Everness (Hotta Studio/Perfect World Games) - Pokémon Champions (The Pokémon Works/The Pokémon Company) - Where Winds Meet (Everstone Studio/NetEase Games) - VENCEDOR Melhor Adaptação - Cyberpunk: Edgerunners 2 (Studio Trigger/CD Projekt Red/Netflix) - Fallout (Season 2) (Kilter Films/Bethesda/Amazon MGM Studios) - Mortal Kombat II (New Line Cinema/Atomic Monster/Warner Bros. Pictures) - The Super Mario Galaxy Movie (Illumination/Nintendo/Universal Pictures) - Resident Evil (Constantin/PlayStation Productions/Columbia Pictures) - VENCEDOR Melhor Narrativa - 007 First Light (IO Interactive) - Control Resonant (Remedy Entertainment/Annapurna) - Grand Theft Auto VI (Rockstar Games) - VENCEDOR - Resident Evil Requiem (Capcom) - The Blood of Dawnwalker (Rebel Wolves/Bandai Namco) Melhor Simulador/Estratégia - Mewgenics (Edmund McMillen and Tyler Glaiel) - Planet Zoo 2 (Frontier Developments) - Slay the Spire 2 (Mega Crit) - Star Wars Zero Company (Bit Reactor/Electronic Arts) Melhor Jogo de Luta - 2XKO (Riot Games) - Avatar Legends: The Fighting Game (Gameplay Group/Paramount Games) - Invincible VS (Quarter Up/Skybound Games) - Marvel Tōkon: Fighting Souls (ARC System Works/Sony Interactive) - VENCEDOR - My Hero Academia: All's Justice (Byking/Bandai Namco) Melhor Jogo Independente - Big Walk (House House/Panic) - Cairn (The Game Bakers) - Denshattack! (Undercoders/Fireshine Games) - Mewgenics (Edmund McMillen and Tyler Glaiel) - Mina the Hollower (Yacht Club Games) - VENCEDOR Jogos de Impacto - Big Walk (House House/Panic) - VENCEDOR - Forever Ago (Third Shift/Annapurna) - Life is Strange: Reunion (Deck Nine/Square Enix) - lily's world XD (SonderingEmily/Kwalee) - Mixtape (Beethoven & Dinosaur/Annapurna) Melhor Design de Áudio - Ace Combat 8: Wings of Theve (Bandai Namco Aces/Bandai Namco) - Control Resonant (Remedy/Annapurna) - Grand Theft Auto VI (Rockstar Games) - VENCEDOR - Resident Evil Requiem (Capcom) - Star Wars: Galactic Racer (Fuse Games/Secret Mode) Melhor Trilha Sonora e Música - Ace Combat 8: Wings of Theve (Bandai Namco Aces/Bandai Namco) - Grand Theft Auto VI (Rockstar Games) - VENCEDOR - Mixtape (Beethoven & Dinosaur/Annapurna) - Phantom Blade Zero (S-GAME) - The Legend of Zelda: Ocarina of Time (Nintendo) Melhor Jogo de Ação - Ace Combat 8: Wings of Theve (Bandai Namco Aces/Bandai Namco) - Gears of War: E-Day (The Coalition / Xbox Game Studios) - Onimusha: Way of the Sword (Capcom) - Phantom Blade Zero (S-Game) - VENCEDOR - Saros (Housemarque / Sony Interactive) Melhor Performance - Angela Sant'Albano - Resident Evil Requiem - Liam McIntyre - Marvel's Wolverine - Manni L. Perez - Grand Theft Auto VI - VENCEDORA - Patrick Gibson - 007 First Light - Rahul Kohli - Saros Criador de Conteúdo do Ano - CDawg - Cellbit - iShowSpeed - VENCEDOR - LilSims",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Game Awards 2026: 'GTA VI' é grande destaque e vence Jogo do Ano",
+          "url": "https://correioonline.com/game-awards-2026-gta-vi-e-grande-destaque-e-vence-jogo-do-ano-veja-lista-completa",
+          "dominio": "correioonline.com",
+          "data": "Fri, 11 Dec 2026 06:00:00 GMT",
+          "trecho": "O jogo da Rockstar Games venceu sete das suas oito indicações, incluindo a principal da noite: Jogo do Ano. A única derrota foi na categoria de Direção de arte,",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "The Game Awards: 10 jogos indicados mais bem avaliados no Metacritic",
+          "url": "https://www.techtudo.com.br/listas/2026/12/the-game-awards-10-jogos-indicados-mais-bem-avaliados-no-metacritic-edjogos.ghtml",
+          "dominio": "techtudo.com.br",
+          "data": "Thu, 10 Dec 2026 08:00:00 GMT",
+          "trecho": "Para destacar os melhores games preparamos uma lista com os 10 títulos indicados ao TGA 2026 que têm as maiores notas segundo o site agregador de análises",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "GTA 6 é o grande vencedor do The Game Awards 2026 com sete prêmios",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcVM0aW9nTDhDZzRGcjBtVkplVVZVY29iRWtIeWdQZ0JWdEFEdlNDVWZ1VFVMSDBPU0F2M2xwNW5qOWV5MHZPQkJaTkpONXVTLU1yRlk0WUlVLXBhRDQ5SzE1WElSRFJwaXNMMVlON0pNbVJWMEhwSVdFcGNqc0lIeXlWRTRkUlgxZTZnV0l1eDNPak9SZ0lpZ1doTlVKZUpDUkhBT3FaOGh5Ums1YVR2c1pJR05Ub1F2VGlGUWpMRXVSQ2R0Mm5zUQ?oc=5",
+          "dominio": "uol.com.br",
+          "data": "2026-12-11",
+          "trecho": "GTA 6 é o grande vencedor do The Game Awards 2026 com sete prêmios",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Com Jogo do Ano, ‘Grand Theft Auto VI’ domina The Game Awards 2026",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdmFTLXE0Tm5vQVl2REdqVEs0TWJ0TjZiSW9aTTBQWmRlNjJRcnZrSm1oTjhQT3cyMUdyZlFzSU82WV9LaU4yY3FYT1hUbVVoWTAxeS1BSGlBX3l1WVZFWEx0UUc4aXZpOEFXUzRNU2Q5RnlGdV9EZ2hQaENHUG91ODJ1YnE5YmE2M0Y0NTlOX3A5STRvbTNST2Q5emVQdHRVa3FF?oc=5",
+          "dominio": "veja.abril.com.br",
+          "data": "2026-12-11",
+          "trecho": "Com Jogo do Ano, ‘Grand Theft Auto VI’ domina The Game Awards 2026",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "The Game Awards 2026: GTA 6 vence jogo do ano. Confira lista",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ0Z6eGc2SEROZ0JydkUtVXlsc1V1MWMwUm1fRmRRbHd1UHo4d080d3p5d1JvSHlGYVdZVnJDeWxNUUtLemhhYlB1M21KSmxTOFM0QkZGU3B0a0NYdXB4Q3hkVWwtN05GQ3FjX2s5TmJNQzVsamZGTG1iNFZobkszUzl2bVoxNzdXVnpHMGtObmlNX2N3SHlj?oc=5",
+          "dominio": "metropoles.com",
+          "data": "2026-12-11",
+          "trecho": "The Game Awards 2026: GTA 6 vence jogo do ano. Confira lista",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "The Game Awards 2026: veja os vencedores da premiação",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRVE1RFI3WUFrelExVl9GYTJ2eENkQnI1V19IcW9ubVNneTlrZHlzMUs5aXFqYktJM0N4MGlJQkE5S0FodDRjMUJidzloTUdHUnk3Qlo5ZnJ0MFRndnQ2MVlHNWJkblVyVFdRSEVvWHlaQkNuckN3M0RXazkyUzFGQy00ay12UzlwZF9tTm5lYmU?oc=5",
+          "dominio": "games.gg",
+          "data": "2026-12-11",
+          "trecho": "The Game Awards 2026: veja os vencedores da premiação",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
+      "assunto": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox",
+      "editoria": "saúde e ciência",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Ministério da Saúde recebeu 25 mil doses de vacina contra a mpox para o Sistema Único de Saúde (SUS).",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "Agência Brasil",
+              "CNN Brasil",
+              "Metrópoles",
+              "istoe.com.br",
+              "gov.br"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "Cada frasco da vacina permitirá até cinco aplicações, representando potencial para vacinar.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Ministério da Saúde recebeu 25 mil doses de vacina contra a mpox para reforçar o estoque do SUS.",
+        "ressalvas": "Detalhes sobre quem pode tomar a vacina não foram especificados no texto completo das fontes fornecidas.",
+        "lados": "",
+        "data_do_fato": "10/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por várias fontes oficiais e jornalísticas, sendo recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox",
+          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Thu, 10 Dec 2026 22:00:00 GMT",
+          "trecho": "25 mil doses da vacina contra a mpox para o Sistema Único de Saúde (SUS). Cada frasco permitirá até cinco aplicações, o que representa potencial para vacinar",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra Mpox",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdklORkNLOUdJWU9QQ2tENjFKQW9seElBTmRHSS05VXNkcnBTbHF2dXpGakVQNkxybU5EalQ5WDRrRWdNdlBFbl9RWFdXY1VBMTRFUnJ2YTdac2pfcmZWUkxiLVVyTnFZSXdPOHJaMmRpeHlCcHp5SnU3c2JWRDlKOENROXFCazFtNTFuZE9PNXhxOXNlbzZiM0FoMTViZw?oc=5",
+          "dominio": "cnnbrasil.com.br",
+          "data": "2026-12-10",
+          "trecho": "Ministério da Saúde recebe 25 mil doses de vacina contra Mpox",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcUFjNUpNUUVtYnpVTlJsVHlidHIzTDJVMl9ydjdMeU1mWS01TkZld3ZJcTh3NUo1RTVkN0Njd21xaFRnajQyMmVxb0FyOFlnbGNORGoyZVVZTGZ6bUQwVlMwZ1lQTS1UazB6SjlNNkxwN2t1c3RfVXZial9feXBtTG5KbG5tOGNPaVJiZDJidXlwTkJtdGpHSlV3OA?oc=5",
+          "dominio": "metropoles.com",
+          "data": "2026-12-10",
+          "trecho": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Brasil recebe 25 mil doses de vacina contra mpox; veja quem pode tomar",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbkJwa2dsZW5hVy1ONndXTFo1b0VMWl9LZ3ptdmxLTVZvNzlLRTVIR1M5WVlNaHQzSkxtS2cwcmpGNzR3RWRpSEZubEpNSnQyTmtRTE5hd1d0Vm0yZWxaT1g3SzloUzdnUXZGUE5KWndNWHJvRDdVdzEwRWpuMzFZMg?oc=5",
+          "dominio": "istoe.com.br",
+          "data": "2026-12-11",
+          "trecho": "Brasil recebe 25 mil doses de vacina contra mpox; veja quem pode tomar",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Ministério da Saúde recebe 25 mil doses da vacina contra a mpox para reforçar estoque do SUS",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPX2tNUmtkdmg1NkNSajRRc09ySzZCYmJNekRLQ05wX2pEal93UXNtV0pvNzlIbi05SnZsY2pSUi1UalZOQTFBb1gzZGsxQ25wQVI1RmpfUy1fUTJNbWxHbTJoVWVVMGdyb0EyT1BIdS1IMFc0NFJnM0tSVWs3SlhnMWdWMXBsQ0hzMVQyVFhyYlJRRDh6ZkpYT1BkU3A4RWxaRjVVZk1NSS1Mb1dPRkZiQXdodGk4MllzYkxkVFNQWHozbjJwTVQ1Ul85WmZpWXJ6N2YxdEtNMHhzeEY3bGdBTEFHRHZTX1p0Y2NV?oc=5",
+          "dominio": "gov.br",
+          "data": "2026-12-10",
+          "trecho": "Ministério da Saúde recebe 25 mil doses da vacina contra a mpox para reforçar estoque do SUS",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Jovens de dezesseis anos podem ganhar o direito de dirigir.",
+    "gancho_tela": "CNH aos 16 anos",
+    "cenas": [
+      {
+        "noticia": 2,
+        "fala": "Uma comissão especial da Câmara aprovou um projeto que permite a jovens de dezesseis e dezessete anos dirigirem carros. Mas atenção às regras: só em vias urbanas, com acompanhante habilitado e entre cinco da manhã e meia-noite. O texto ainda precisa passar pelo plenário e pelo Senado.",
+        "tela": "CNH para menores de idade",
+        "editoria": "Brasil",
+        "destaque": "16 anos",
+        "imagens": [
+          "teenager driving a car",
+          "steering wheel in a car"
+        ],
+        "imagem_ia": "a teenager driving a car in a city street during the day with hands on the steering wheel, bright daylight and blurred background",
+        "contexto": "idade mínima aprovada em comissão",
+        "imagem_prompt": "teenager driving a car"
+      },
+      {
+        "noticia": 1,
+        "fala": "E tem mais: o dólar fechou em alta e a bolsa brasileira recuou. O movimento foi impulsionado por dúvidas sobre o ajuste fiscal e os juros no Brasil e nos Estados Unidos.",
+        "tela": "Dólar em alta",
+        "editoria": "economia",
+        "destaque": "R$ 5,78",
+        "imagens": [
+          "brazilian real banknotes",
+          "stock market graph"
+        ],
+        "imagem_ia": "a stock market graph showing downward trends on a glowing digital screen with blurred financial district buildings in the background",
+        "contexto": "cotação do dólar comercial no fechamento",
+        "imagem_prompt": "brazilian real banknotes"
+      },
+      {
+        "noticia": 4,
+        "fala": "A Mega-Sena acumulou e o próximo prêmio estimado vai a doze milhões de reais.",
+        "tela": "Mega-Sena acumulada",
+        "editoria": "Brasil",
+        "destaque": "R$ 12 mi",
+        "imagens": [
+          "lottery balls brazil",
+          "money prize concept"
+        ],
+        "imagem_ia": "lottery balls with numbers inside a transparent machine on a bright studio stage with colorful lights",
+        "contexto": "prêmio estimado para o próximo sorteio",
+        "imagem_prompt": "lottery balls brazil"
+      },
+      {
+        "noticia": 3,
+        "fala": "No mundo dos games, Grand Theft Auto VI venceu o prêmio de Jogo do Ano no The Game Awards dois mil e vinte e seis. O título da Rockstar levou sete troféus.",
+        "tela": "GTA 6 ganha Jogo do Ano",
+        "editoria": "tecnologia",
+        "destaque": "7 prêmios",
+        "imagens": [
+          "video game controller",
+          "gaming setup neon lights"
+        ],
+        "imagem_ia": "a modern video game controller on a dark desk with glowing blue and purple neon lights in the background",
+        "contexto": "troféus conquistados no The Game Awards",
+        "imagem_prompt": "video game controller"
+      }
+    ],
+    "titulo": "CNH aos 16 anos aprovada em comissão | Giro 60",
+    "descricao": "Comissão da Câmara aprova projeto que permite jovens de dezesseis e dezessete anos dirigirem com acompanhante. Saiba os detalhes.",
+    "pergunta": "O que você achou da nova regra para motoristas? 👇",
+    "hashtags": [
+      "cnh",
+      "transito",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 62,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-11T08:37:12.446Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-11T08:40:46.964Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-11T08:41:03.337Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-11T08:41:08.035Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-11T08:41:08.037Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-11T08:41:08.038Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: abertura: Troque a abertura para o fato mais forte da editoria principal, em vez de começar direto pelo assunto da primeira notícia."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: abertura: Troque a abertura para o fato mais forte da editoria principal, em vez de começar direto pelo assunto da primeira notícia."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (1 problema)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-11T08:41:08.035Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-11T08:41:08.037Z",
+  "producao_pedida": "2026-12-11T08:41:08.037Z"
+}
