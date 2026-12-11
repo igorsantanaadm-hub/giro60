@@ -1,7 +1,7 @@
 {
   "id": "G261211-1",
   "criada_em": "2026-12-11T08:37:12.446Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -725,6 +725,18 @@
     {
       "ts": "2026-12-11T08:50:16.110Z",
       "acao": "revisor: refazer vídeo (no vídeo: A narração diz que o limite é meia-noite mas o texto da tela está com erro e a regra exata é 23h59 aos 00:17.)"
+    },
+    {
+      "ts": "2026-12-11T08:56:12.247Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-11T08:56:12.250Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-11T08:56:12.251Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -757,6 +769,103 @@
     "trocas": [],
     "sem_imagem": []
   },
-  "imagens_refazer": [],
-  "imagens_recusadas": []
+  "imagens_recusadas": [],
+  "video": {
+    "produzido_em": "2026-12-11T08:56:12.247Z",
+    "duracao": 54.541667,
+    "tamanho_mb": 10.1,
+    "file_id": "BAACAgEAAxkDAAIBImsbuqsQNObN-Y8lIcIP-PG4z9e3AAJ_CAACGhThRHVlOgABsmjazz0E",
+    "telegram_msg": 290,
+    "prompts": [
+      "teenager driving a car",
+      "steering wheel in a car",
+      "teenager driving a car",
+      "lottery balls brazil",
+      "video game controller",
+      "gaming setup neon lights"
+    ],
+    "minutos_producao": 4.7,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "pixabayv:184734",
+          "banco": "video",
+          "credito": "Pixabay / santosjesus90",
+          "ia": false,
+          "video": true,
+          "do_acervo": true
+        },
+        {
+          "id": "openverse:38806cdd-99b7-42c6-998c-df4f8a945479",
+          "banco": "openverse",
+          "credito": "simpleinsomnia / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        },
+        {
+          "id": "openverse:6a58d72c-c74c-4f4f-bb6c-fe672c509ff3",
+          "banco": "openverse",
+          "credito": "evoo73 / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        }
+      ],
+      [],
+      [
+        {
+          "id": "agencia:https://imagens.ebc.com.br/NI0hmU2ObG3i_RPjHekxclU6KSE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mega_sena-111220202168.jpg?itok=h3fJuH0H",
+          "banco": "agencias",
+          "credito": "Foto: Marcello Casal Jr/Agência Brasil/Arquivo",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:64597",
+          "banco": "video",
+          "credito": "Pixabay / Josh_Malic",
+          "ia": false,
+          "video": true,
+          "do_acervo": true
+        },
+        {
+          "id": "openverse:5e272512-cb81-4a6f-afb4-36a6b7c75df9",
+          "banco": "openverse",
+          "credito": "Salm3n / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / santosjesus90",
+      "simpleinsomnia / CC BY 2.0",
+      "evoo73 / CC BY 2.0",
+      "Foto: Marcello Casal Jr/Agência Brasil/Arquivo",
+      "Pixabay / Josh_Malic",
+      "Salm3n / CC BY 2.0"
+    ],
+    "aprovado_em": "2026-12-11T08:56:12.250Z"
+  },
+  "mensagens": [
+    290
+  ],
+  "revisor_agendar": "2026-12-11T08:56:12.251Z"
 }
