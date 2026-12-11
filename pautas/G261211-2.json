@@ -783,6 +783,10 @@
     {
       "ts": "2026-12-11T18:42:16.044Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-11T18:47:15.116Z",
+      "acao": "revisor: refazer vídeo (no vídeo: Abertura em 0s apresenta número diferente na tela em relação aos fatos checados.)"
     }
   ],
   "descartes_edicao": 0,
@@ -806,5 +810,15 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-11T18:42:16.044Z",
-  "producao_pedida": "2026-12-11T18:42:16.044Z"
+  "producao_pedida": "2026-12-11T18:47:15.116Z",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: Abertura em 0s apresenta número diferente na tela em relação aos fatos checados."
+    ],
+    "trocas": [],
+    "sem_imagem": []
+  },
+  "imagens_refazer": [],
+  "imagens_recusadas": []
 }
