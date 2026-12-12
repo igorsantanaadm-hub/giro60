@@ -69,3 +69,8 @@
 - O quadro 0 (capa padrão e 1ª imagem no feed) saía preto: fade de entrada na montagem final (`video.js`) + abertura que começava vazia (título, selo e número entravam aos poucos; o número contava e mostrava valores falsos, ex.: "R$ 1.442" para R$ 1.741).
 - Agora: sem fade de entrada (`filtroImagem`, o de saída fica para o item 5) e a abertura (`gancho`) já nasce pronta: selo, título e número real no quadro 0; o movimento é a faixa vermelha e uma batida do número. Gráfico da abertura já desenhado. As notícias não mudaram.
 - Para copiar: `robo/visual.js` (setT: `pronta`/`ABERTURA_ADIANTA`; `extras.grafico` com t0 −1 na abertura) e `robo/video.js` (`filtroImagem`). Teste novo abre a página no Chrome e confere o 1º segundo quadro a quadro (sem Chrome, pula). 105 testes.
+
+## 12/12/2026 — [motor] número sempre real na animação (auditoria de 12/12, item 2)
+- Nas notícias, o número grande contava do zero ("R$ 1 bi", "R$ 5 bi" para R$ 7 bi). Agora entra já com o valor real; só o "pulo" anima. A função `contagem` saiu de `animacao.js` (e da página).
+- A bolha do gráfico do BC mostrava contas intermediárias entre dois meses com a data de um mês real ("R$ 5,17 em 01/10" quando o dado era 5,12). Agora mostra só o ponto real da série mais perto da ponta da linha, com a data dele.
+- Para copiar: `robo/visual.js` (setT → destaque com `C.destaque`; `grafico()` → bolha em `P[k]`/`vs[k]`) e `robo/animacao.js`. Teste no Chrome confere quadro a quadro número e bolha. 105 testes.

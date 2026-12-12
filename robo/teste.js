@@ -682,15 +682,6 @@ t('animação: segmentos viram cenas com tempo local, legendas e janelas de foto
   assert.strictEqual(q[1].primeiro, 48);
 });
 
-t('animação: o número do destaque conta até o valor; nome com número, ano e palavra ficam parados', () => {
-  assert.strictEqual(an.contagem('17 mil', 1), '17 mil');
-  assert.strictEqual(an.contagem('17 mil', 0), '0 mil');
-  assert.strictEqual(an.contagem('4,64%', 1), '4,64%');
-  assert.strictEqual(an.contagem('R$ 56 bi', 0.5), 'R$ 49 bi');
-  assert.strictEqual(an.contagem('1.200 mortos', 1), '1.200 mortos');
-  for (const fixo of ['Fim da 6x1', '3ª alta', '2026', 'Golpes com IA']) assert.strictEqual(an.contagem(fixo, 0.3), fixo, fixo);
-});
-
 t('animação: a página da cena tem a manchete palavra por palavra, os dados da legenda e texto sempre neutralizado', () => {
   assert.deepStrictEqual(v.palavrasDaManchete('Inflação sobe *0,22%* no Giro 60').map(w => w.p + (w.am ? '*' : '')), ['Inflação', 'sobe', '0,22%*', 'no', 'Giro', '60']);
   const cena = { tipo: 'cena', duracao: 4, legendas: [{ inicio: 0, fim: 4, palavras: an.palavrasComTempo('O <b>dólar</b> cai', 0, 4) }],
@@ -1460,7 +1451,7 @@ async function testesBancos(ta) {
   }
 }
 
-// Quadro 0 e contador (12/12/2026, [motor]): abre a abertura de verdade no Chrome e confere o 1º segundo.
+// Quadro 0 e contador (12/12/2026, [motor]): abre as cenas de verdade no Chrome e confere quadro a quadro.
 // Sem internet; precisa do Chrome do servidor (o GitHub já tem). Sem Chrome, avisa e pula.
 async function testesQuadroZero() {
   let nav;
@@ -1495,8 +1486,23 @@ async function testesQuadroZero() {
     assert.strictEqual((await ler(0)).bolha, 'R$ 5,60', 'gráfico da abertura já mostra o último valor no quadro 0');
     console.log('✅ quadro 0: o gráfico da abertura já nasce desenhado, com o último valor');
     n++;
-    await abrir({ tipo: 'cena', duracao: 4, legendas: leg, fotos: [], dados: { tela: 'Juros sobem', destaque: 'R$ 1.741', editoria: 'economia', indice: 1, total: 3 } }, 'cena');
+    await abrir({ tipo: 'cena', duracao: 4, legendas: leg, fotos: [], dados: { tela: 'Juros sobem', destaque: 'R$ 7 bi', editoria: 'economia', indice: 1, total: 3 } }, 'cena');
     assert.strictEqual((await ler(0)).opDestaque, 0, 'as notícias continuam com a entrada animada');
-    console.log('✅ quadro 0: as cenas das notícias continuam com a entrada animada');
+    for (let t = 0; t <= 4; t += 1 / 24) {
+      const q = await ler(t);
+      if (q.opDestaque > 0) assert.strictEqual(q.destaque, 'R$ 7 bi', 'número diferente do real em ' + t.toFixed(2) + ' s');
+    }
+    console.log('✅ contador [motor]: nas notícias o número entra animado, mas sempre com o valor real (sem contagem)');
+    n++;
+    const serie = [5.71, 5.55, 5.43, 5.38, 5.12, 5.6], reais = new Set();
+    await abrir({ tipo: 'cena', duracao: 6, legendas: leg, fotos: [], dados: { tela: 'Dólar sobe', editoria: 'economia', destaque: 'R$ 5,60', indice: 2, total: 3,
+      grafico: { rotulo: 'Dólar', prefixo: 'R$ ', casas: 2, pontos: serie.map((x, i) => ({ data: '01/0' + (i + 4) + '/2026', v: x })) } } }, 'graf2');
+    const valido = new Set(serie.map(x => 'R$ ' + x.toFixed(2).replace('.', ',')));
+    for (let t = 0; t <= 6; t += 1 / 24) {
+      const b = (await ler(t)).bolha;
+      if (b) { assert.ok(valido.has(b), 'bolha do gráfico com valor que não está na série: ' + b + ' em ' + t.toFixed(2) + ' s'); reais.add(b); }
+    }
+    assert.ok(reais.size >= 3 && reais.has('R$ 5,60'), 'a bolha percorre a série e termina no último valor');
+    console.log('✅ contador [motor]: a bolha do gráfico só mostra valores reais da série, e termina no último');
   } finally { await nav.close(); fs.rmSync(pasta, { recursive: true, force: true }); }
 }

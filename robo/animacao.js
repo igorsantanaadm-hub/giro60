@@ -2,7 +2,7 @@
 // Cada cena (abertura, cada notícia, fechamento) vira UMA página HTML com uma função setT(t) que desenha o quadro
 // do instante t. O Chrome tira um retrato por quadro (24 por segundo) e o FFmpeg junta tudo num MP4 sem som;
 // o áudio (voz + trilha) é misturado depois, igual ao caminho antigo (robo/video.js → misturarAudio).
-// Sem biblioteca nova: as animações (entrada, contagem do número, troca de foto, zoom) são feitas aqui mesmo.
+// Sem biblioteca nova: as animações (entrada, pulo do número, troca de foto, zoom) são feitas aqui mesmo.
 const fs = require('fs');
 const os = require('os');
 const path = require('path');
@@ -54,24 +54,7 @@ function linhaDoTempo(segs, fotoDe, dadosDe) {
 }
 const r3 = x => Math.round(x * 1000) / 1000;
 
-// Contagem do número do destaque: "17 mil" em p = 0,5 → "9 mil"; "4,64%" → "2,32%"; "R$ 56 bi" → "R$ 28 bi".
-// Sem número, devolve o texto como está. p vai de 0 a 1 (o começo é mais rápido: parece um placar).
-// Só conta quando o destaque É uma quantidade: número no começo (pode ter "R$", "US$", "+" ou "−" antes) e não colado
-// em "x", "ª", "º" ou "/" (senão "Fim da 6x1" virava "Fim da 4x1" e "3ª alta" contava de 1ª a 3ª).
-function contagem(destaque, p) {
-  const texto = String(destaque || '');
-  if (!/^(?:R\$|US\$|€|\+|−|-)?\s?\d/.test(texto)) return texto;
-  const m = texto.match(/(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d+))?(?![\dxXªº°\/])/);
-  if (!m) return texto;
-  const valor = Number(m[1].replace(/\./g, '') + (m[2] ? '.' + m[2] : ''));
-  if (/^\d{4}$/.test(m[0]) && valor >= 1900 && valor <= 2100) return texto;   // ano não é placar
-  const casas = m[2] ? m[2].length : 0;
-  const q = Math.min(1, Math.max(0, p));
-  const atual = valor * (1 - Math.pow(1 - q, 3));
-  let [int, dec] = atual.toFixed(casas).split('.');
-  if (m[1].includes('.')) int = int.replace(/\B(?=(\d{3})+(?!\d))/g, '.');
-  return texto.replace(m[0], int + (dec ? ',' + dec : ''));
-}
+// (12/12/2026 [motor]: a contagem do número saiu; mostrava valores falsos no meio da animação.)
 
 // Quantos quadros cada cena ocupa (acumulando, para o vídeo não escorregar do áudio)
 function quadrosDasCenas(cenas, fps) {
@@ -122,4 +105,4 @@ async function filmar(cenas, destino, fps = 24) {
   return destino;
 }
 
-module.exports = { palavrasComTempo, linhaDoTempo, contagem, quadrosDasCenas, filmar };
+module.exports = { palavrasComTempo, linhaDoTempo, quadrosDasCenas, filmar };

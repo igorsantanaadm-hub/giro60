@@ -285,14 +285,13 @@ function desenhoDoGrafico(g, destaque) {
     ref: temRef ? { y: +py(ref).toFixed(1), texto: String(destaque) } : null };
 }
 
-// O roteiro da animação que roda dentro da página (as funções de robo/animacao.js são coladas aqui)
-const SCRIPT_ANIM = (contagemFn) => `
+// O roteiro da animação que roda dentro da página
+const SCRIPT_ANIM = () => `
 const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
 const easeOut=x=>1-Math.pow(1-clamp(x),3);
 const easeBack=x=>{x=clamp(x);const c1=1.7,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2);};
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const escH=s=>String(s).replace(/[&<>"]/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[x]));
-const contagem=${contagemFn};
 const ABERTURA_ADIANTA=5;   // segundos: na abertura, todas as entradas já terminaram no quadro 0
 function entra(el,t0,t,dy=40,dur=.35,dx=0){ if(!el)return; const p=easeOut((t-t0)/dur); el.style.opacity=p;
   el.style.transform='translate('+((1-p)*dx)+'px,'+((1-p)*dy)+'px)'; }
@@ -329,8 +328,11 @@ function grafico(t){
   const x=P[i][0]+(P[i+1][0]-P[i][0])*r, y=P[i][1]+(P[i+1][1]-P[i][1])*r, k=Math.round(f);
   $('#gfclip').setAttribute('width',(x-g.X0+12).toFixed(1));
   const pt=$('#gfpt'); pt.setAttribute('cx',x.toFixed(1)); pt.setAttribute('cy',y.toFixed(1));
-  const b=$('#gfb'); b.style.left=Math.max(330,x)+'px'; b.style.top=y+'px'; b.style.opacity=clamp((t-g.t0)/.3);
-  $('#gfv').textContent=g.fmt[0]+(g.vs[i]+(g.vs[i+1]-g.vs[i])*r).toFixed(g.casas).replace('.',',')+g.fmt[1]; $('#gfd').textContent='em '+g.datas[k];
+  // 12/12/2026 [motor]: a bolha mostra só DADO REAL: o ponto da série mais perto da ponta da linha, com a data dele.
+  // Antes ela mostrava a conta intermediária entre dois meses ("R$ 5,17 em 01/10" quando o dado era 5,12).
+  const j=k;
+  const b=$('#gfb'); b.style.left=Math.max(330,P[j][0])+'px'; b.style.top=P[j][1]+'px'; b.style.opacity=clamp((t-g.t0)/.3);
+  $('#gfv').textContent=g.fmt[0]+g.vs[j].toFixed(g.casas).replace('.',',')+g.fmt[1]; $('#gfd').textContent='em '+g.datas[j];
   const q=(Math.max(0,t-g.t1)%1.2)/1.2, pu=$('#gfpu'); pu.setAttribute('cx',x.toFixed(1)); pu.setAttribute('cy',y.toFixed(1));
   pu.setAttribute('r',(16+40*q).toFixed(1)); pu.setAttribute('opacity',t<g.t1?0:(1-q).toFixed(2));
   const rf=$('#gfref'); if(rf) rf.setAttribute('opacity',clamp((t-g.tref)/.4));
@@ -370,9 +372,11 @@ window.setT=function(t){
   fotos(t);
   const dt=$('.destaque'); if(dt&&C.destaque&&!C.grafico){
     if(pronta){ const bate=Math.sin(Math.PI*clamp(t/.45)); dt.style.opacity=1; dt.style.transform='scale('+(1+.1*bate).toFixed(3)+')'; dt.textContent=C.destaque; }
+    // 12/12/2026 [motor]: sem contagem. O número já entra com o valor real (só o "pulo" anima); a contagem mostrava
+    // valores falsos ("R$ 1 bi" para R$ 7 bi) em quem pausava, tirava print ou recebia o quadro como capa.
     else { const t0=.45; const p=easeBack((t-t0)/.35);
     dt.style.opacity=clamp((t-t0)/.12); dt.style.transform='scale('+(.6+.4*p)+') rotate('+((1-clamp((t-t0)/.35))*-4)+'deg)';
-    dt.textContent=contagem(C.destaque,(t-t0)/.9); } }
+    dt.textContent=C.destaque; } }
   const fo=$('#fonte'); if(fo) fo.style.opacity=clamp((te-.6)/.3);
   grafico(t); mapa(t);
   if(pronta){ const lg=$('.logo'); if(lg){ const p=easeBack(t/.45); lg.style.transformOrigin='0 0'; lg.style.transform='scale('+(1.7-.7*p).toFixed(3)+')'; } }
@@ -480,8 +484,7 @@ function htmlAnimado(cena) {
     legendas: (cena.legendas || []).map(l => ({ inicio: l.inicio, fim: l.fim, palavras: l.palavras.map(w => [w.p, w.inicio, w.fim]) })),
     fotos: (cena.fotos || []).map(f => ({ inicio: f.inicio, fim: f.fim, credito: f.credito || '', ia: !!f.ia, video: !!f.video })) };
   Object.assign(dados, extras);
-  const { contagem } = require('./animacao');
-  return h + '<script>window.C=' + JSON.stringify(dados).replace(/</g, '\\u003c') + ';' + SCRIPT_ANIM(contagem.toString()) + '</script></body></html>';
+  return h + '<script>window.C=' + JSON.stringify(dados).replace(/</g, '\\u003c') + ';' + SCRIPT_ANIM() + '</script></body></html>';
 }
 
 // ------------------------------------------------------------------ renderização
