@@ -74,3 +74,8 @@
 - Nas notícias, o número grande contava do zero ("R$ 1 bi", "R$ 5 bi" para R$ 7 bi). Agora entra já com o valor real; só o "pulo" anima. A função `contagem` saiu de `animacao.js` (e da página).
 - A bolha do gráfico do BC mostrava contas intermediárias entre dois meses com a data de um mês real ("R$ 5,17 em 01/10" quando o dado era 5,12). Agora mostra só o ponto real da série mais perto da ponta da linha, com a data dele.
 - Para copiar: `robo/visual.js` (setT → destaque com `C.destaque`; `grafico()` → bolha em `P[k]`/`vs[k]`) e `robo/animacao.js`. Teste no Chrome confere quadro a quadro número e bolha. 105 testes.
+
+## 12/12/2026 — [motor] texto dentro da área segura das redes (auditoria de 12/12, item 3)
+- Título, legenda falada e fonte ficavam entre 62% e 84% da altura, embaixo da descrição e dos botões do Reels/TikTok/Shorts; gráfico e bolha iam até a coluna de botões.
+- Nova `AREA_SEGURA` em `robo/visual.js` (topo 288, base 1248, esquerda 72, direita 880, em 1080×1920; pela rede mais rígida: Meta 14/35/6%, Shorts 288/672/192, TikTok ~240/660/180). Todas as telas (foto, cartão, gráfico, mapa, abertura, fechamento e o plano B parado) foram reposicionadas; caixa do mapa em `dados_oficiais.js`; nomes do mapa diminuem para caber.
+- Teste novo no Chrome confere, a cada 0,5 s, que todo texto visível está dentro da área. Marca, data e crédito continuam no topo (itens 4 e 6). 115 testes.

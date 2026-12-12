@@ -1,12 +1,23 @@
 // 🎨 Visual do Giro 60: telas 1080×1920 em HTML, fotografadas com o Chrome (Playwright).
 // Estilo de telejornal: fundo azul-noite, marca vermelha, etiqueta colorida da editoria, manchete grande,
-// foto ilustrativa com crédito e legenda da narração embaixo (acima da área que os botões do Reels/TikTok cobrem).
+// foto ilustrativa com crédito e legenda da narração, todo texto importante dentro da AREA_SEGURA (fora da interface das redes).
 // Fonte: Archivo (Google Fonts, licença OFL), carregada na hora; sem internet, cai para Arial.
 const fs = require('fs');
 const os = require('os');
 const path = require('path');
 
 const LARGURA = 1080, ALTURA = 1920;
+// ÁREA SEGURA (12/12/2026, [motor]): o pedaço da tela que NENHUMA rede cobre com a interface (nome do perfil,
+// descrição, botões de curtir/comentar/compartilhar). Todo texto importante (editoria, número, título, fonte,
+// legenda falada) fica aqui dentro; o teste "área segura" confere no Chrome. Medidas em 1080×1920, pela rede mais rígida:
+//  - topo 288 px: YouTube Shorts (Reels ~270 = 14%; TikTok ~240)
+//  - base 672 px livres (até 1248): Reels 35% e Shorts 672 (TikTok ~660)
+//  - esquerda 72 px: TikTok ~120 nos anúncios, Reels 6% (~65), Shorts 48 — 72 é o mais apertado que não esmaga o texto
+//  - direita 200 px livres (até 880): coluna de botões do Shorts (192) e do TikTok (~180)
+// Referências: guia de anúncios da Meta (Reels 14/35/6%), modelos de "safe zone" do TikTok e do Google Ads (vertical).
+// Medidas não oficiais em texto; se uma rede mudar, troque só aqui e rode npm test.
+const AREA_SEGURA = { topo: 288, base: 1248, esquerda: 72, direita: 880 };
+const SEG = AREA_SEGURA, MARGEM_DIR = LARGURA - SEG.direita;   // 200 px livres à direita
 const COR = { noite: '#0B1F3A', noite2: '#13315C', vermelho: '#E63946', amarelo: '#FFD166', branco: '#FFFFFF', cinza: '#AFC3DA' };
 // cor da etiqueta de cada editoria (a que não estiver aqui usa o vermelho da marca)
 const COR_EDITORIA = { 'brasil': '#2A9D8F', 'politica': '#7B61FF', 'economia': '#1F9D55', 'mundo': '#3A86FF',
@@ -47,16 +58,16 @@ function cartaoDaCena(cfg, cena) {
   return { icone: iconeDoCartao(mapa[ed], [cena.destaque, cena.contexto, cena.tela].join(' ')) };
 }
 // tamanho do número grande do cartão: quanto mais longo o texto, menor (nunca estoura a largura)
-const tamCartao = d => { const n = String(d || '').length; return n <= 8 ? 190 : n <= 12 ? 150 : n <= 18 ? 112 : 88; };
+const tamCartao = d => { const n = String(d || '').length; return n <= 8 ? 150 : n <= 12 ? 120 : n <= 18 ? 90 : 72; };
 const CSS_CARTAO = `
 body.cartao{background:radial-gradient(circle at 50% 28%, var(--cor) 0%, rgba(0,0,0,0) 62%), linear-gradient(160deg, ${COR.noite2} 0%, ${COR.noite} 55%, #071428 100%)}
-.icone{position:absolute;left:50%;top:330px;width:240px;height:240px;margin-left:-120px;color:#fff;z-index:1}
+.icone{position:absolute;left:${(SEG.esquerda + SEG.direita) / 2 - 65}px;top:300px;width:130px;height:130px;color:#fff;z-index:1}
 .icone svg{width:100%;height:100%;display:block}
-body.cartao .destaque{left:60px;right:60px;top:610px;max-width:none;text-align:center;background:none;color:${COR.amarelo};box-shadow:none;
+body.cartao .destaque{left:${SEG.esquerda}px;right:${MARGEM_DIR}px;top:445px;max-width:none;text-align:center;background:none;color:${COR.amarelo};box-shadow:none;
   padding:0;line-height:1;transform-origin:center center;text-shadow:0 10px 40px rgba(0,0,0,.45)}
-.contexto{position:absolute;left:80px;right:80px;top:840px;height:130px;display:flex;align-items:flex-start;justify-content:center;
+.contexto{position:absolute;left:${SEG.esquerda + 20}px;right:${MARGEM_DIR + 20}px;top:615px;height:100px;display:flex;align-items:flex-start;justify-content:center;
   text-align:center;font-size:48px;font-weight:700;line-height:1.15;color:${COR.cinza};z-index:2}
-body.cartao .manchete{top:990px;height:320px}
+body.cartao .manchete{top:715px;height:185px}
 `;
 
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, x => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[x]));
@@ -81,11 +92,11 @@ body{font-family:Archivo,'Liberation Sans',Arial,sans-serif;color:${COR.branco};
 .pontos i{display:block;width:70px;height:10px;border-radius:5px;background:rgba(255,255,255,.18)}
 .pontos i.feito{background:rgba(255,255,255,.55)}
 .pontos i.agora{background:${COR.vermelho}}
-.etiqueta{position:absolute;left:60px;top:240px;font-size:38px;font-weight:800;text-transform:uppercase;letter-spacing:2px;
+.etiqueta{position:absolute;left:${SEG.esquerda}px;top:${SEG.topo + 12}px;font-size:38px;font-weight:800;text-transform:uppercase;letter-spacing:2px;
   padding:10px 26px;border-radius:10px}
-.manchete{position:absolute;left:60px;right:60px;top:320px;height:300px;display:flex;align-items:center}
+.manchete{position:absolute;left:${SEG.esquerda}px;right:${MARGEM_DIR}px;top:380px;height:260px;display:flex;align-items:center}
 .manchete div{font-size:92px;font-weight:900;line-height:1.04;letter-spacing:-1px}
-.foto{position:absolute;left:60px;right:60px;top:650px;height:700px;border-radius:28px;overflow:hidden;background:${COR.noite2};
+.foto{position:absolute;left:${SEG.esquerda}px;right:${MARGEM_DIR}px;top:656px;height:340px;border-radius:28px;overflow:hidden;background:${COR.noite2};
   box-shadow:0 24px 60px rgba(0,0,0,.45)}
 .foto img{width:100%;height:100%;object-fit:cover;display:block}
 .foto .credito{position:absolute;left:0;right:0;bottom:0;padding:14px 22px;font-size:26px;font-weight:500;color:#fff;
@@ -95,7 +106,7 @@ body{font-family:Archivo,'Liberation Sans',Arial,sans-serif;color:${COR.branco};
 .destaque{position:absolute;left:34px;top:34px;max-width:880px;background:${COR.amarelo};color:${COR.noite};font-size:92px;font-weight:900;
   line-height:1;padding:16px 30px;border-radius:18px;box-shadow:0 14px 40px rgba(0,0,0,.45);letter-spacing:-1px}
 .semfoto{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:230px;font-weight:900;opacity:.25}
-.legenda{position:absolute;left:60px;right:60px;top:1385px;height:220px;display:flex;align-items:center;justify-content:center}
+.legenda{position:absolute;left:${SEG.esquerda}px;right:${MARGEM_DIR}px;top:1010px;height:230px;display:flex;align-items:center;justify-content:center}
 .legenda div{font-size:64px;font-weight:800;line-height:1.12;text-align:center;background:rgba(7,20,40,.82);
   border-left:10px solid ${COR.vermelho};padding:18px 30px;border-radius:12px}
 </style></head><body><div class="faixa"></div>`;
@@ -120,11 +131,11 @@ window.addEventListener('load', () => {
 function htmlTela(tipo, dados) {
   let h = cabeca();
   if (tipo === 'fechamento') {
-    h += logo(190, 560, 150);
-    h += `<div class="manchete" data-caber style="top:860px;height:260px;justify-content:center;text-align:center"><div style="font-size:96px">${destacar(dados.tela || 'Siga o *Giro 60*')}</div></div>`;
-    h += `<div style="position:absolute;left:80px;right:80px;top:1170px;text-align:center;font-size:44px;font-weight:600;color:${COR.cinza};line-height:1.3">` +
+    h += logo(200, 310, 110);
+    h += `<div class="manchete" data-caber style="top:480px;height:220px;justify-content:center;text-align:center"><div style="font-size:96px">${destacar(dados.tela || 'Siga o *Giro 60*')}</div></div>`;
+    h += `<div style="position:absolute;left:${SEG.esquerda}px;right:${MARGEM_DIR}px;top:715px;text-align:center;font-size:44px;font-weight:600;color:${COR.cinza};line-height:1.3">` +
       `As notícias que importam, rápido.<br>Checadas em 2 veículos, ${esc(dados.rotulo || 'duas vezes por dia')}.</div>`;
-    if (dados.legenda) h += `<div class="legenda" data-caber style="top:1420px"><div>${destacar(dados.legenda)}</div></div>`;
+    if (dados.legenda) h += `<div class="legenda" data-caber><div>${destacar(dados.legenda)}</div></div>`;
     return h + AJUSTE;
   }
   h += logo(60, 60, 64);
@@ -186,12 +197,12 @@ const CSS_CHEIA = `
 .foto{left:0;right:0;top:0;height:${ALTURA}px;border-radius:0;box-shadow:none;z-index:0}
 .sombra{position:absolute;left:0;right:0;z-index:1;pointer-events:none}
 .sombra.cima{top:0;height:560px;background:linear-gradient(rgba(7,20,40,.88),rgba(7,20,40,0))}
-.sombra.baixo{top:760px;bottom:0;background:linear-gradient(rgba(7,20,40,0),rgba(7,20,40,.78) 30%,rgba(7,20,40,.94))}
+.sombra.baixo{top:420px;bottom:0;background:linear-gradient(rgba(7,20,40,0),rgba(7,20,40,.72) 25%,rgba(7,20,40,.9))}
 .logo,.data,.pontos,.etiqueta,.manchete,.legenda,.destaque,.fonte,.credito-ia{z-index:2}
-.manchete{top:960px;height:340px;align-items:flex-end}
+.manchete{top:520px;height:380px;align-items:flex-end}
 .manchete div{text-shadow:0 6px 30px rgba(0,0,0,.55)}
-.destaque{position:absolute;left:60px;top:700px}
-.fonte{position:absolute;left:60px;top:1318px;font-size:30px;font-weight:800;color:${COR.amarelo};opacity:0;letter-spacing:.5px}
+.destaque{position:absolute;left:${SEG.esquerda}px;top:384px;max-width:${SEG.direita - SEG.esquerda}px}
+.fonte{position:absolute;left:${SEG.esquerda}px;right:${MARGEM_DIR}px;top:912px;font-size:30px;font-weight:800;color:${COR.amarelo};opacity:0;letter-spacing:.5px}
 .credito-ia{position:absolute;right:60px;top:130px;font-size:24px;font-weight:600;color:rgba(255,255,255,.8);text-align:right}
 .data{z-index:2}
 `;
@@ -217,7 +228,7 @@ const CSS_ANIM = `
 const CSS_EXTRAS = `
 #wipe{position:absolute;top:-10%;left:0;width:1300px;height:120%;z-index:9;pointer-events:none;
   background:linear-gradient(90deg,transparent,${COR.vermelho} 18%,${COR.vermelho} 82%,transparent);transform:skewX(-14deg) translateX(-1700px)}
-.gf-rot{position:absolute;left:60px;top:330px;font-size:30px;font-weight:800;color:${COR.cinza};letter-spacing:2px;text-transform:uppercase;z-index:2}
+.gf-rot{position:absolute;left:${SEG.esquerda}px;top:376px;font-size:30px;font-weight:800;color:${COR.cinza};letter-spacing:2px;text-transform:uppercase;z-index:2}
 .gf{position:absolute;left:0;top:0;z-index:1}
 .gf .gr{stroke:rgba(255,255,255,.12);stroke-width:2}.gf .gr.v{stroke-dasharray:6 8}
 .gf .grt{fill:${COR.cinza};font-size:26px;font-weight:700;text-anchor:end;font-family:Archivo,Arial}
@@ -237,8 +248,8 @@ const CSS_EXTRAS = `
   text-shadow:0 4px 20px rgba(0,0,0,.8);opacity:0;white-space:nowrap;text-transform:uppercase}
 .mp-cid{position:absolute;font-size:52px;font-weight:900;color:#fff;background:${COR.vermelho};padding:6px 20px;border-radius:8px;white-space:nowrap;
   transform-origin:50% 0;box-shadow:0 14px 40px rgba(0,0,0,.5);opacity:0}
-body.mapa .destaque{top:830px}
-#segue{position:absolute;left:50%;top:1318px;width:640px;margin-left:-320px;text-align:center;font-size:52px;font-weight:900;letter-spacing:2px;
+body.grafico .manchete,body.mapa .manchete{top:760px;height:140px}
+#segue{position:absolute;left:${(SEG.esquerda + SEG.direita) / 2 - 300}px;top:912px;width:600px;text-align:center;font-size:52px;font-weight:900;letter-spacing:2px;
   color:#fff;background:${COR.vermelho};padding:14px 0;border-radius:80px;box-shadow:0 20px 60px rgba(230,57,70,.45);opacity:0}
 `;
 
@@ -263,7 +274,7 @@ function desenhoDoGrafico(g, destaque) {
   let lo = Math.min(...vs), hi = Math.max(...vs);
   const passo = [0.05, 0.1, 0.25, 0.5, 1, 2, 2.5, 5, 10, 25, 50, 100].find(x => (hi - lo) / x <= 6) || 100;
   lo = Math.floor(lo / passo) * passo; hi = Math.ceil(hi / passo) * passo; if (hi === lo) hi = lo + passo;
-  const X0 = 150, X1 = 990, Y0 = 430, Y1 = 860;
+  const X0 = 150, X1 = SEG.direita - 72, Y0 = 440, Y1 = 690;   // 12/12: dentro da área segura (rótulo do último mês até 880)
   const px = i => X0 + (X1 - X0) * i / Math.max(1, g.pontos.length - 1), py = v => Y1 - (Y1 - Y0) * (v - lo) / (hi - lo);
   const casasGrade = passo === 0.05 || passo === 0.25 ? 2 : passo < 1 || passo === 2.5 ? 1 : 0;
   let grade = '';
@@ -337,8 +348,13 @@ function grafico(t){
   pu.setAttribute('r',(16+40*q).toFixed(1)); pu.setAttribute('opacity',t<g.t1?0:(1-q).toFixed(2));
   const rf=$('#gfref'); if(rf) rf.setAttribute('opacity',clamp((t-g.tref)/.4));
 }
+// rótulo centrado (estado, cidade) não sai da área segura pelos lados (12/12/2026)
+function dentro(el){ if(!el||el.dataset.x) return; const larg=C.seg.direita-C.seg.esquerda-8;
+  let tam=parseFloat(getComputedStyle(el).fontSize); while(el.offsetWidth>larg&&tam>28){tam-=2;el.style.fontSize=tam+'px';}
+  const w=el.offsetWidth, x=parseFloat(el.style.left);
+  el.dataset.x=1; el.style.left=Math.min(C.seg.direita-w/2,Math.max(C.seg.esquerda+w/2,x))+'px'; }
 function mapa(t){
-  const m=C.mapa; if(!m) return;
+  const m=C.mapa; if(!m) return; dentro($('#mplu'));
   const z1=suave((t-m.tUF)/1.3), z2=m.cam2?suave((t-m.tZ)/1.4):0;
   const A=z2>0?m.cam1:m.cam0, B=z2>0?m.cam2:m.cam1, p=z2>0?z2:z1;
   const k=Math.exp(Math.log(A.k)+(Math.log(B.k)-Math.log(A.k))*p), fa=B.k===A.k?p:(k-A.k)/(B.k-A.k);
@@ -349,6 +365,7 @@ function mapa(t){
   if(!m.cam2) return;
   $('#mpcid').style.fill='rgba(230,57,70,'+(0.15+0.75*clamp((t-m.tZ-.6)/.8)).toFixed(3)+')';
   const a=clamp((t-m.tCid)/.4); $('#mpalvo').setAttribute('opacity',a.toFixed(2));
+  dentro($('#mplc'));
   const lc=$('#mplc'); lc.style.opacity=a.toFixed(2); lc.style.transform='translate(-50%,0) scale('+(.6+.4*easeBack(a)).toFixed(3)+')';
   const dq=Math.max(0,t-m.tCid), q1=(dq/1.1)%1, q2=((dq+.55)/1.1)%1;
   $('#mpp1').setAttribute('r',(26+80*q1).toFixed(1)); $('#mpp1').setAttribute('opacity',(1-q1).toFixed(2));
@@ -405,9 +422,9 @@ function htmlAnimado(cena) {
   const manchete = palavrasDaManchete(d.tela || (tipo === 'fechamento' ? 'Siga o *Giro 60*' : ''))
     .map(w => `<span class="w${w.am ? ' am' : ''}">${esc(w.p)}</span>`).join(' ');
   if (tipo === 'fechamento') {
-    h += logo(190, 560, 150);
-    h += `<div class="manchete" data-caber style="top:860px;height:260px;justify-content:center;text-align:center"><div style="font-size:96px">${manchete}</div></div>`;
-    h += `<div id="sub" style="position:absolute;left:80px;right:80px;top:1170px;text-align:center;font-size:44px;font-weight:600;color:${COR.cinza};line-height:1.3;opacity:0">` +
+    h += logo(200, 310, 110);
+    h += `<div class="manchete" data-caber style="top:480px;height:220px;justify-content:center;text-align:center"><div style="font-size:96px">${manchete}</div></div>`;
+    h += `<div id="sub" style="position:absolute;left:${SEG.esquerda}px;right:${MARGEM_DIR}px;top:715px;text-align:center;font-size:44px;font-weight:600;color:${COR.cinza};line-height:1.3;opacity:0">` +
       `As notícias que importam, rápido.<br>Checadas em 2 veículos, ${esc(d.rotulo || 'duas vezes por dia')}.</div>`;
   } else {
     h += logo(60, 60, 64);
@@ -427,7 +444,7 @@ function htmlAnimado(cena) {
         <clipPath id="gfc"><rect id="gfclip" x="${g.X0 - 12}" y="0" width="0" height="${ALTURA}"/></clipPath></defs>
         ${g.grade}
         <g clip-path="url(#gfc)"><path d="${linha}L${g.pts[g.pts.length - 1][0]},${g.Y1}L${g.X0},${g.Y1}Z" fill="url(#gfa)"/><path class="linha" d="${linha}"/></g>
-        ${g.ref ? `<g id="gfref" opacity="0"><line x1="${g.X0}" x2="990" y1="${g.ref.y}" y2="${g.ref.y}" class="ref"/><text x="${g.X0 + 10}" y="${g.ref.y + 40}" class="reft">${esc(g.ref.texto)}</text></g>` : ''}
+        ${g.ref ? `<g id="gfref" opacity="0"><line x1="${g.X0}" x2="${SEG.direita - 72}" y1="${g.ref.y}" y2="${g.ref.y}" class="ref"/><text x="${g.X0 + 10}" y="${g.ref.y + 40}" class="reft">${esc(g.ref.texto)}</text></g>` : ''}
         <circle id="gfpu" r="16" fill="none" stroke="${COR.amarelo}" stroke-width="4" opacity="0"/>
         <circle id="gfpt" r="13" fill="${COR.amarelo}" stroke="${COR.noite}" stroke-width="5" cx="${g.pts[0][0]}" cy="${g.pts[0][1]}"/></svg>
         <div class="gf-bolha" id="gfb" style="opacity:0"><span id="gfv"></span><small id="gfd"></small></div>` +
@@ -479,8 +496,8 @@ function htmlAnimado(cena) {
     }
   }
   if (tipo === 'fechamento') h += '<div id="segue">SEGUE O CANAL</div>';
-  h += `<div class="legenda" id="leg"${tipo === 'fechamento' ? ' style="top:1420px"' : ''}><div id="legt"></div></div><div id="wipe"></div>`;
-  const dados = { tipo, duracao: cena.duracao, destaque: d.destaque || '',
+  h += `<div class="legenda" id="leg"><div id="legt"></div></div><div id="wipe"></div>`;
+  const dados = { tipo, duracao: cena.duracao, destaque: d.destaque || '', seg: AREA_SEGURA,
     legendas: (cena.legendas || []).map(l => ({ inicio: l.inicio, fim: l.fim, palavras: l.palavras.map(w => [w.p, w.inicio, w.fim]) })),
     fotos: (cena.fotos || []).map(f => ({ inicio: f.inicio, fim: f.fim, credito: f.credito || '', ia: !!f.ia, video: !!f.video })) };
   Object.assign(dados, extras);
@@ -514,5 +531,5 @@ async function renderizar(telas) {
   return telas.map(t => t.destino);
 }
 
-module.exports = { LARGURA, ALTURA, COR, htmlTela, htmlAnimado, palavrasDaManchete, renderizar, abrirNavegador, destacar, corEditoria,
+module.exports = { LARGURA, ALTURA, AREA_SEGURA, COR, htmlTela, htmlAnimado, palavrasDaManchete, renderizar, abrirNavegador, destacar, corEditoria,
   cartaoDaCena, iconeDoCartao, ICONES, momentoDoNome, numeroDoDestaque, desenhoDoGrafico };

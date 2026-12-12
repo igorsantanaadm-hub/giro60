@@ -1172,7 +1172,7 @@ t('dados oficiais: geometria do mapa cabe na caixa e dá zoom no estado e na cid
   const g = of.geometriaDoMapa(ufs, muns, 41, 4102604);
   assert.ok(g.estados.length === 2 && g.estados[1].alvo && g.estados[1].d.startsWith('M'));
   assert.ok(g.cam1.k > 1 && g.cam2.k > g.cam1.k, 'zoom cresce: Brasil → estado → cidade');
-  assert.ok(g.pCid[0] > 40 && g.pCid[0] < 1040 && g.pCid[1] > 300 && g.pCid[1] < 810, 'a cidade fica no meio da área do mapa');
+  assert.ok(g.pCid[0] > 72 && g.pCid[0] < 880 && g.pCid[1] > 380 && g.pCid[1] < 740, 'a cidade fica no meio da área do mapa (dentro da área segura)');
   assert.strictEqual(of.geometriaDoMapa(ufs, muns, 99, null), null);
 });
 
@@ -1318,7 +1318,7 @@ import('../cloudflare/largada.mjs').then(L => {
     assert.strictEqual(L.largadaVencida('05:37', ms('2026-12-02T08:40:00Z'), v), null);
     assert.strictEqual(L.largadaVencida('05:37', ms('2026-12-02T09:17:00Z')), null);
   });
-  return testesConferencia().then(testesQuadroZero);
+  return testesConferencia().then(testesQuadroZero).then(testesAreaSegura);
 }).then(() => {
   console.log('\n' + n + ' testes passaram.');
 }).catch(e => { console.error(e); process.exit(1); });
@@ -1504,5 +1504,72 @@ async function testesQuadroZero() {
     }
     assert.ok(reais.size >= 3 && reais.has('R$ 5,60'), 'a bolha percorre a série e termina no último valor');
     console.log('✅ contador [motor]: a bolha do gráfico só mostra valores reais da série, e termina no último');
+  } finally { await nav.close(); fs.rmSync(pasta, { recursive: true, force: true }); }
+}
+
+// Área segura (12/12/2026, [motor]): abre cada tipo de tela no Chrome, com textos compridos, e confere a cada meio
+// segundo que todo texto importante visível fica dentro de visual.AREA_SEGURA (fora da interface das redes).
+async function testesAreaSegura() {
+  let nav;
+  try { nav = await v.abrirNavegador(); } catch (e) { console.log('⏭️  área segura: pulado (' + e.message + ')'); return; }
+  const pasta = fs.mkdtempSync(path.join(os.tmpdir(), 'giro-seg-'));
+  const S = v.AREA_SEGURA;
+  const TEXTOS = ['.etiqueta', '.destaque', '.manchete > div', '.fonte', '#legt', '.legenda > div', '.contexto', '.icone', '.gf-rot', '.gf-bolha',
+    '.gf .grm', '#segue', '#sub', '.mp-uf', '.mp-cid', '.foto .credito b'];
+  try {
+    const pag = await nav.newPage({ viewport: { width: v.LARGURA, height: v.ALTURA } });
+    const foraDaArea = () => pag.evaluate(({ TEXTOS, S }) => {
+      const ruins = [];
+      for (const sel of TEXTOS) for (const el of document.querySelectorAll(sel)) {
+        let op = 1; for (let e = el; e && e.nodeType === 1; e = e.parentElement) { const a = e.getAttribute('opacity'); op *= +getComputedStyle(e).opacity * (a != null ? +a : 1); }
+        const r = el.getBoundingClientRect();
+        if (op < .05 || r.width < 1 || r.height < 1) continue;
+        if (r.top < S.topo - 1 || r.bottom > S.base + 1 || r.left < S.esquerda - 1 || r.right > S.direita + 1)
+          ruins.push(sel + ' [' + [r.left, r.top, r.right, r.bottom].map(Math.round).join(', ') + ']');
+      }
+      return ruins;
+    }, { TEXTOS, S });
+    const abrir = async (html, nome) => {
+      const arq = path.join(pasta, nome + '.html'); fs.writeFileSync(arq, html);
+      await pag.goto('file://' + arq);
+      await pag.waitForFunction(() => document.body.dataset.pronto === '1', null, { timeout: 20000 });
+    };
+    const an = require('./animacao'), of = require('./dados_oficiais');
+    const fala = 'Segundo o governo, a medida começa a valer na semana que vem em Mato Grosso do Sul e em São José dos Pinhais para todos os trabalhadores';
+    const leg = [{ inicio: 0, fim: 6, palavras: an.palavrasComTempo(fala, 0, 6) }];
+    const tela = 'Governo anuncia corte de *R$ 1,2 trilhão* no orçamento de 2027 e reação imediata do mercado';
+    const base = { tela, editoria: 'economia', destaque: 'R$ 1,2 trilhão', fonte: 'g1 · Folha de S.Paulo · Agência Brasil', indice: 2, total: 5, rotulo: 'sex., 12/12 · manhã', serie: 'Resumo do dia' };
+    const foto = path.join(pasta, 'f.jpg');
+    require('child_process').execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'lavfi', '-i', 'color=c=gray:s=1080x1920', '-frames:v', '1', foto]);
+    const q = (x0, y0, x1, y1, cod) => ({ properties: { codarea: cod }, geometry: { type: 'Polygon', coordinates: [[[x0, y0], [x1, y0], [x1, y1], [x0, y1], [x0, y0]]] } });
+    const geo = of.geometriaDoMapa({ features: [q(-74, -34, -50, 5, '11'), q(-58, -24, -51, -17, '50')] }, { features: [q(-52, -21, -51.6, -20.6, '5003702')] }, 50, 5003702);
+    const pontos = Array.from({ length: 30 }, (_, i) => ({ data: String(i % 28 + 1).padStart(2, '0') + '/' + String(i % 12 + 1).padStart(2, '0') + '/2026', v: 5 + Math.sin(i) / 3 }));
+    const casos = [
+      ['abertura com foto', 'gancho', base, [{ arquivo: foto, credito: 'Pixabay/usuario', inicio: 0, fim: 6 }]],
+      ['notícia com foto', 'cena', base, [{ arquivo: foto, credito: 'Pixabay/usuario', inicio: 0, fim: 6 }]],
+      ['notícia em cartão', 'cena', { ...base, contexto: 'o maior bloqueio desde que a regra fiscal começou a valer', cartao: { icone: 'moeda' } }, []],
+      ['abertura em cartão', 'gancho', { ...base, contexto: 'o maior bloqueio desde 2016', cartao: { icone: 'moeda' } }, []],
+      ['notícia com gráfico', 'cena', { ...base, destaque: 'R$ 5,20', grafico: { rotulo: 'Dólar · PTAX de venda', prefixo: 'R$ ', casas: 2, pontos } }, []],
+      ['notícia com mapa', 'cena', { ...base, mapa: { geo, nome_uf: 'Mato Grosso do Sul', nome_cidade: 'Três Lagoas', sigla: 'MS' } }, []],
+      ['fechamento', 'fechamento', { tela: 'Siga o *Giro 60*', rotulo: 'às 07h30 e às 18h30' }, []],
+    ];
+    for (const [nome, tipo, dados, fotos] of casos) {
+      n++;
+      await abrir(v.htmlAnimado({ tipo, duracao: 6, legendas: leg, fotos, dados }), 'a' + n);
+      for (let t = 0; t <= 6; t += 0.5) {
+        await pag.evaluate(t => window.setT(t), t);
+        const ruins = await foraDaArea();
+        assert.deepStrictEqual(ruins, [], nome + ' em ' + t + ' s: texto fora da área segura: ' + ruins.join('; '));
+      }
+      console.log('✅ área segura [motor]: ' + nome + ' (vídeo animado) — todo texto dentro, quadro a quadro');
+    }
+    for (const [nome, tipo, dados] of [['tela parada com foto', 'cena', { ...base, imagem: foto, credito: 'Pixabay', legenda: fala }],
+      ['tela parada em cartão', 'cena', { ...base, contexto: 'o maior bloqueio', cartao: { icone: 'moeda' }, legenda: fala }],
+      ['tela parada do fechamento', 'fechamento', { legenda: fala, rotulo: 'às 07h30' }]]) {
+      n++;
+      await abrir(v.htmlTela(tipo, dados), 'p' + n);
+      { const r = await foraDaArea(); assert.deepStrictEqual(r, [], nome + ': texto fora da área segura: ' + r.join('; ')); }
+      console.log('✅ área segura [motor]: ' + nome + ' (plano B) — todo texto dentro');
+    }
   } finally { await nav.close(); fs.rmSync(pasta, { recursive: true, force: true }); }
 }
