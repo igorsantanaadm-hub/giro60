@@ -64,3 +64,8 @@
 - A Central (só lê) passa a avisar antes de faltar vídeo. Novo `robo/cotas.js` (igual no Sabia, Giro 60, VARzeiro e E Você?): conta imagens da Cloudflare (58 neurons por imagem, 10 mil/dia), Gemini texto e voz, Groq, Tavily e Pixabay, e anota `esgotada_em` quando o serviço diz que a cota do dia/mês acabou.
 - `producao`: vídeo montado zera `falhas_seguidas`; cada produção que falha soma. Grava sozinho no fim de cada rodada; o `git add ... dados` que já existe leva o arquivo junto. Formato: `central/docs/formatos.md` → "Vigia de riscos".
 - "conta" é um apelido (serviço + 6 letras embaralhadas da chave, ex.: `gemini-3fa9c1`), nunca a chave: chave igual em robôs diferentes = mesmo apelido = a Central mostra a cota dividida. 100 testes.
+
+## 12/12/2026 — [motor] quadro 0 com o gancho (auditoria de 12/12, item 1)
+- O quadro 0 (capa padrão e 1ª imagem no feed) saía preto: fade de entrada na montagem final (`video.js`) + abertura que começava vazia (título, selo e número entravam aos poucos; o número contava e mostrava valores falsos, ex.: "R$ 1.442" para R$ 1.741).
+- Agora: sem fade de entrada (`filtroImagem`, o de saída fica para o item 5) e a abertura (`gancho`) já nasce pronta: selo, título e número real no quadro 0; o movimento é a faixa vermelha e uma batida do número. Gráfico da abertura já desenhado. As notícias não mudaram.
+- Para copiar: `robo/visual.js` (setT: `pronta`/`ABERTURA_ADIANTA`; `extras.grafico` com t0 −1 na abertura) e `robo/video.js` (`filtroImagem`). Teste novo abre a página no Chrome e confere o 1º segundo quadro a quadro (sem Chrome, pula). 105 testes.

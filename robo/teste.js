@@ -1200,6 +1200,16 @@ t('gráfico e mapa nas telas animadas: linha de referência no número da fala, 
   const html = v.htmlAnimado({ tipo: 'cena', duracao: 10, legendas: cena.legendas.map(l => ({ inicio: 0, fim: 10, palavras: l.palavras.map(w => ({ ...w, fim: w.inicio + .3 })) })), fotos: [],
     dados: { tela: 'Dólar sobe', editoria: 'economia', destaque: 'R$ 5,60', grafico: { rotulo: 'Dólar · PTAX de venda', prefixo: 'R$ ', casas: 4, pontos } } });
   assert.ok(html.includes('class="grafico"') && html.includes('Banco Central') && html.includes('"grafico":{'));
+  // na abertura o gráfico já nasce desenhado (o quadro 0 é a capa); nas notícias ele se desenha com a fala
+  const abre = v.htmlAnimado({ tipo: 'gancho', duracao: 4, legendas: [], fotos: [],
+    dados: { tela: 'Dólar sobe', editoria: 'economia', destaque: 'R$ 5,60', grafico: { rotulo: 'Dólar', prefixo: 'R$ ', casas: 4, pontos } } });
+  assert.ok(abre.includes('"t0":-1,"t1":0') && html.includes('"t0":0.5'));
+});
+
+t('quadro 0 [motor]: a montagem final não escurece o começo (o 1º quadro é a capa), só o fim', () => {
+  const f = require('./video').filtroImagem(42.5);
+  assert.ok(!/fade=t=in/.test(f), 'sem fade de entrada');
+  assert.ok(f.includes('fade=t=out:st=42.25'), 'fade de saída continua');
 });
 
 // ================================================================== largada (Cloudflare, 02/12/2026)
@@ -1317,7 +1327,7 @@ import('../cloudflare/largada.mjs').then(L => {
     assert.strictEqual(L.largadaVencida('05:37', ms('2026-12-02T08:40:00Z'), v), null);
     assert.strictEqual(L.largadaVencida('05:37', ms('2026-12-02T09:17:00Z')), null);
   });
-  return testesConferencia();
+  return testesConferencia().then(testesQuadroZero);
 }).then(() => {
   console.log('\n' + n + ' testes passaram.');
 }).catch(e => { console.error(e); process.exit(1); });
@@ -1448,4 +1458,45 @@ async function testesBancos(ta) {
     c.buscar = buscarDeVerdade; ft.BANCOS.openverse = openverseDeVerdade; ft.BANCOS.wikimedia = wikiDeVerdade;
     fs.rmSync(pasta, { recursive: true, force: true });
   }
+}
+
+// Quadro 0 e contador (12/12/2026, [motor]): abre a abertura de verdade no Chrome e confere o 1º segundo.
+// Sem internet; precisa do Chrome do servidor (o GitHub já tem). Sem Chrome, avisa e pula.
+async function testesQuadroZero() {
+  let nav;
+  try { nav = await v.abrirNavegador(); } catch (e) { console.log('⏭️  quadro 0: pulado (' + e.message + ')'); return; }
+  const pasta = fs.mkdtempSync(path.join(os.tmpdir(), 'giro-q0-'));
+  try {
+    const pag = await nav.newPage({ viewport: { width: v.LARGURA, height: v.ALTURA } });
+    const abrir = async (cena, nome) => {
+      const arq = path.join(pasta, nome + '.html');
+      fs.writeFileSync(arq, v.htmlAnimado(cena));
+      await pag.goto('file://' + arq);
+      await pag.waitForFunction(() => document.body.dataset.pronto === '1', null, { timeout: 20000 });
+    };
+    const ler = t => pag.evaluate(t => { window.setT(t); const op = el => el ? +getComputedStyle(el).opacity : null;
+      const d = document.querySelector('.destaque');
+      return { destaque: d ? d.textContent : null, opDestaque: op(d), opEtiqueta: op(document.querySelector('.etiqueta')),
+        opPalavras: [...document.querySelectorAll('.manchete .w')].map(op), bolha: (document.querySelector('#gfv') || {}).textContent }; }, t);
+    const leg = [{ inicio: 0, fim: 4, palavras: [{ p: 'Juros', inicio: 0, fim: 1 }, { p: 'sobem', inicio: 1, fim: 4 }] }];
+    for (const cartao of [null, { icone: 'moeda' }]) {
+      n++;
+      await abrir({ tipo: 'gancho', duracao: 4, legendas: leg, fotos: [],
+        dados: { tela: 'Gasto com juros chega a *R$ 1.741*', destaque: 'R$ 1.741', serie: 'Giro da manhã', editoria: 'economia', cartao } }, 'abre');
+      const q0 = await ler(0);
+      assert.ok(q0.opEtiqueta === 1 && q0.opDestaque === 1 && q0.opPalavras.length && q0.opPalavras.every(o => o === 1), 'quadro 0 com selo, título e número: ' + JSON.stringify(q0));
+      for (let t = 0; t <= 1.0001; t += 1 / 24) assert.strictEqual((await ler(t)).destaque, 'R$ 1.741', 'número diferente do real em ' + t.toFixed(2) + ' s');
+      console.log('✅ quadro 0: a abertura' + (cartao ? ' em cartão' : ' com foto') + ' já mostra selo, título e o número real em todo o 1º segundo');
+    }
+    n++;
+    const pontos = [{ data: '01/09/2026', v: 5.1 }, { data: '01/10/2026', v: 5.3 }, { data: '01/11/2026', v: 5.6 }];
+    await abrir({ tipo: 'gancho', duracao: 4, legendas: leg, fotos: [],
+      dados: { tela: 'Dólar sobe', editoria: 'economia', destaque: 'R$ 5,60', grafico: { rotulo: 'Dólar', prefixo: 'R$ ', casas: 2, pontos } } }, 'graf');
+    assert.strictEqual((await ler(0)).bolha, 'R$ 5,60', 'gráfico da abertura já mostra o último valor no quadro 0');
+    console.log('✅ quadro 0: o gráfico da abertura já nasce desenhado, com o último valor');
+    n++;
+    await abrir({ tipo: 'cena', duracao: 4, legendas: leg, fotos: [], dados: { tela: 'Juros sobem', destaque: 'R$ 1.741', editoria: 'economia', indice: 1, total: 3 } }, 'cena');
+    assert.strictEqual((await ler(0)).opDestaque, 0, 'as notícias continuam com a entrada animada');
+    console.log('✅ quadro 0: as cenas das notícias continuam com a entrada animada');
+  } finally { await nav.close(); fs.rmSync(pasta, { recursive: true, force: true }); }
 }

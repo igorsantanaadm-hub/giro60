@@ -293,6 +293,7 @@ const easeBack=x=>{x=clamp(x);const c1=1.7,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const escH=s=>String(s).replace(/[&<>"]/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[x]));
 const contagem=${contagemFn};
+const ABERTURA_ADIANTA=5;   // segundos: na abertura, todas as entradas já terminaram no quadro 0
 function entra(el,t0,t,dy=40,dur=.35,dx=0){ if(!el)return; const p=easeOut((t-t0)/dur); el.style.opacity=p;
   el.style.transform='translate('+((1-p)*dx)+'px,'+((1-p)*dy)+'px)'; }
 let legAtual=-1;
@@ -359,18 +360,24 @@ window.setT=function(t){
     const lg=$('.logo'); if(lg){const p=easeBack(t/.5); lg.style.transform='scale('+(.7+.3*p)+')'; lg.style.opacity=clamp(t/.25);}
     $$('.w').forEach((w,i)=>entra(w,.25+i*.06,t,36)); entra($('#sub'),.6,t,30); legenda(t); return;
   }
-  entra($('.etiqueta'),0,t,0,.3,-60);
-  $$('.w').forEach((w,i)=>entra(w,.08+i*.045,t,36,.32));
-  const ft=$('.foto'); if(ft){ft.style.opacity=easeOut((t+.15)/.3);}
+  // ABERTURA PRONTA NO QUADRO 0 (12/12/2026, [motor]): o 1º quadro vira a capa e a 1ª imagem no feed, então a abertura
+  // já nasce com selo, título e número (valor real, sem contagem). As entradas usam o relógio adiantado (te);
+  // o movimento da abertura é a faixa vermelha passando e o número dando uma batida. As outras cenas não mudam.
+  const pronta=C.tipo==='gancho', te=pronta?t+ABERTURA_ADIANTA:t;
+  entra($('.etiqueta'),0,te,0,.3,-60);
+  $$('.w').forEach((w,i)=>entra(w,.08+i*.045,te,36,.32));
+  const ft=$('.foto'); if(ft){ft.style.opacity=easeOut((te+.15)/.3);}
   fotos(t);
-  const dt=$('.destaque'); if(dt&&C.destaque&&!C.grafico){ const t0=C.tipo==='gancho'?.6:.45; const p=easeBack((t-t0)/.35);
+  const dt=$('.destaque'); if(dt&&C.destaque&&!C.grafico){
+    if(pronta){ const bate=Math.sin(Math.PI*clamp(t/.45)); dt.style.opacity=1; dt.style.transform='scale('+(1+.1*bate).toFixed(3)+')'; dt.textContent=C.destaque; }
+    else { const t0=.45; const p=easeBack((t-t0)/.35);
     dt.style.opacity=clamp((t-t0)/.12); dt.style.transform='scale('+(.6+.4*p)+') rotate('+((1-clamp((t-t0)/.35))*-4)+'deg)';
-    dt.textContent=contagem(C.destaque,(t-t0)/.9); }
-  const fo=$('#fonte'); if(fo) fo.style.opacity=clamp((t-.6)/.3);
+    dt.textContent=contagem(C.destaque,(t-t0)/.9); } }
+  const fo=$('#fonte'); if(fo) fo.style.opacity=clamp((te-.6)/.3);
   grafico(t); mapa(t);
-  if(C.tipo==='gancho'){ const lg=$('.logo'); if(lg){ const p=easeBack(t/.45); lg.style.transformOrigin='0 0'; lg.style.transform='scale('+(1.7-.7*p).toFixed(3)+')'; } }
-  const ic=$('.icone'); if(ic){ const p=easeBack((t-.1)/.4); ic.style.opacity=clamp((t-.1)/.2)*.92; ic.style.transform='scale('+(.5+.5*p)+')'; }
-  entra($('#ctx'),.9,t,30);
+  if(pronta){ const lg=$('.logo'); if(lg){ const p=easeBack(t/.45); lg.style.transformOrigin='0 0'; lg.style.transform='scale('+(1.7-.7*p).toFixed(3)+')'; } }
+  const ic=$('.icone'); if(ic){ const p=easeBack((te-.1)/.4); ic.style.opacity=clamp((te-.1)/.2)*.92; ic.style.transform='scale('+(.5+.5*p)+')'; }
+  entra($('#ctx'),.9,te,30);
   const bar=$('.pontos i.agora b'); if(bar) bar.style.width=(clamp(t/C.duracao)*100)+'%';
   legenda(t);
   return videos(t);
@@ -422,8 +429,10 @@ function htmlAnimado(cena) {
         <div class="gf-bolha" id="gfb" style="opacity:0"><span id="gfv"></span><small id="gfd"></small></div>` +
         (d.fonte ? `<div class="fonte" id="fonte">Fonte: ${esc(d.fonte)}</div>` : '');
       const t1 = Math.max(2.5, Math.min(cena.duracao * 0.6, momentoDoNome(cena, String(d.destaque || '').split(/\s+/).pop(), cena.duracao * 0.45) + 0.4));
-      extras.grafico = { pts: g.pts, X0: g.X0, t0: 0.5, t1,
-        tref: g.ref ? Math.min(t1 - 0.6, momentoDoNome(cena, String(d.destaque).split(/\s+/).slice(-1)[0], t1 - 1)) : 0,
+      // na abertura o gráfico já nasce desenhado (quadro 0 = capa), com a bolha no último valor
+      const pronto = tipo === 'gancho';
+      extras.grafico = { pts: g.pts, X0: g.X0, t0: pronto ? -1 : 0.5, t1: pronto ? 0 : t1,
+        tref: pronto ? -1 : g.ref ? Math.min(t1 - 0.6, momentoDoNome(cena, String(d.destaque).split(/\s+/).slice(-1)[0], t1 - 1)) : 0,
         vs: d.grafico.pontos.map(p => p.v), datas: d.grafico.pontos.map(p => p.data.slice(0, 5)), casas: d.grafico.casas,
         fmt: [d.grafico.prefixo || '', d.grafico.sufixo || ''] };
     } else if (d.mapa && d.mapa.geo) {
