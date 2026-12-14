@@ -137,3 +137,5 @@
 {"video_id":"G261211-2","data":"2026-12-11T18:51:44.125Z","status":"aprovado","titulo":"IPCA sobe 0,36% em novembro | Giro 60","duracao":47.041667,"edicao":"noite"}
 {"video_id":"G261211-2","data":"2026-12-11T18:52:12.050Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-11T21:30:00.000Z","titulo":"IPCA sobe 0,36% em novembro | Giro 60"}
 {"video_id":"G261211-2","data":"2026-12-11T18:52:13.930Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-11T21:30:00.000Z","titulo":"IPCA sobe 0,36% em novembro | Giro 60"}
+{"video_id":"G261214-1","data":"2026-12-14T14:29:56.457Z","status":"aguardando_aprovacao","categoria":"giro","duracao":60.083333,"gancho":"Rio Grande do Sul tem alerta vermelho para tempestade.","titulo":"Alerta vermelho de tempestade no Rio Grande do Sul | Giro 60","cenas":4,"imagens":2,"minutos_producao":7.5,"trilha":"propria-pulso.mp3"}
+{"video_id":"G261214-1","data":"2026-12-14T14:29:56.459Z","status":"aprovado","titulo":"Alerta vermelho de tempestade no Rio Grande do Sul | Giro 60","duracao":60.083333,"edicao":"noite"}

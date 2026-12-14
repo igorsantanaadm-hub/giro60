@@ -1,7 +1,7 @@
 {
   "id": "G261214-1",
   "criada_em": "2026-12-14T13:57:46.097Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -664,6 +664,18 @@
     {
       "ts": "2026-12-14T14:20:10.407Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-14T14:29:56.455Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-14T14:29:56.459Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-14T14:29:56.460Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -687,5 +699,61 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-14T14:20:10.407Z",
-  "producao_pedida": "2026-12-14T14:20:10.407Z"
+  "producao_pedida": "2026-12-14T14:20:10.407Z",
+  "video": {
+    "produzido_em": "2026-12-14T14:29:56.455Z",
+    "duracao": 60.083333,
+    "tamanho_mb": 6.7,
+    "file_id": "BAACAgEAAxkDAAIBJGsf_WM8v1QTiIfwWsZrgpcGV9YiAALIBwACQxYAAUVg_nEB3w_izD0E",
+    "telegram_msg": 292,
+    "prompts": [
+      "blue passport on wooden table",
+      "smartphone with government website"
+    ],
+    "minutos_producao": 7.5,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [
+        {
+          "id": "openverse:e0366063-3ada-4561-9c77-2d668719a459",
+          "banco": "openverse",
+          "credito": "rawpixel / CC0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "wikimedia:File:Smartphone Photos From Orbit.jpg",
+          "banco": "wikimedia",
+          "credito": "NASA Ames / domínio público",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      []
+    ],
+    "creditos": [
+      "rawpixel / CC0",
+      "NASA Ames / domínio público"
+    ],
+    "aprovado_em": "2026-12-14T14:29:56.459Z"
+  },
+  "mensagens": [
+    292
+  ],
+  "revisor_agendar": "2026-12-14T14:29:56.460Z"
 }
