@@ -1,7 +1,7 @@
 {
   "id": "G261215-1",
   "criada_em": "2026-12-15T08:37:11.459Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -423,6 +423,18 @@
     {
       "ts": "2026-12-15T08:40:32.202Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-15T08:47:17.901Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-15T08:47:17.903Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-15T08:47:17.905Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -462,5 +474,83 @@
   ],
   "cortes": 1,
   "aprovada_em": "2026-12-15T08:40:32.202Z",
-  "producao_pedida": "2026-12-15T08:40:32.202Z"
+  "producao_pedida": "2026-12-15T08:40:32.202Z",
+  "video": {
+    "produzido_em": "2026-12-15T08:47:17.900Z",
+    "duracao": 53.375,
+    "tamanho_mb": 7.6,
+    "file_id": "BAACAgEAAxkDAAIBJmsg_pSqJwatDJPV8z5LZ7-ZSzhcAAJ8BwACQxYIRbtKHonsTCsSPQQ",
+    "telegram_msg": 294,
+    "prompts": [
+      "indigenous leader raoni portrait",
+      "brazilian flag at half mast",
+      "indigenous leader raoni portrait",
+      "hospital building exterior sao paulo",
+      "medical research laboratory equipment",
+      "hospital building exterior sao paulo"
+    ],
+    "minutos_producao": 5.8,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "pixabay:1368797",
+          "banco": "pixabay",
+          "credito": "Pixabay / Boboshow",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:25624",
+          "banco": "video",
+          "credito": "Pixabay / ReginaFerreiraVlogs",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:902796af-bd45-4000-967f-f1490333619c",
+          "banco": "openverse",
+          "credito": "DFID - UK Department for… / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:dd655a93-7916-4472-9ddb-89dbcb6dd1af",
+          "banco": "openverse",
+          "credito": "jontintinjordan / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      []
+    ],
+    "creditos": [
+      "Pixabay / Boboshow",
+      "Pixabay / ReginaFerreiraVlogs",
+      "DFID - UK Department for… / CC BY 2.0",
+      "jontintinjordan / CC BY 2.0"
+    ],
+    "aprovado_em": "2026-12-15T08:47:17.903Z"
+  },
+  "mensagens": [
+    294
+  ],
+  "revisor_agendar": "2026-12-15T08:47:17.905Z"
 }
