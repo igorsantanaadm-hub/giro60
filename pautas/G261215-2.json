@@ -1,0 +1,645 @@
+{
+  "id": "G261215-2",
+  "criada_em": "2026-12-15T18:37:13.582Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-12-15T21:30:00.000Z",
+    "largada": "2026-12-15T18:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-16T03:37:13.582Z",
+  "tema": "STF tem maioria para manter início da transição da escala 6x1 · Mercado ve manutencao da taxa Selic no curto prazo · Lula e o unico lider do G20 ausente em jantar de Trump · Previsão indica cinco frentes frias no Brasil até o Natal",
+  "noticias": [
+    {
+      "manchete": "Fim da escala 6x1: STF tem 5 votos para manter início da transição amanhã",
+      "veiculo": "Migalhas",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWFJSRFpGdUVlTHBJYjBGSzJjYW11TVdKNFROb2Q5T2p2NE9FbEQ3UkdWdnRwUEFLT0w4YVE3REdfUW9fNUVxTVNFRVBtUkZOVllmdjl3UUMxY2FMMm9WMTVrM3ItdVluWjI3TC1MMVQtbmNXenVLMS14NFRGdkNUaGhuekIwX1RMZE9xZnUwRmpOT1dKUkJsdldBSkZ0ZktOLXNfYXhXNUJMYVl6?oc=5",
+      "assunto": "STF tem maioria para manter início da transição da escala 6x1",
+      "editoria": "Brasil",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Supremo Tribunal Federal (STF) atingiu cinco votos a zero para manter o início da transição da escala 6x1 (escala 5x2) para o dia 16 de dezembro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              7
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "migalhas.com.br",
+              "tvtnews.com.br",
+              "Folha",
+              "g1"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Os ministros que votaram pela manutenção do calendário foram Flávio Dino (relator), Alexandre de Moraes, Cármen Lúcia, Gilmar Mendes e Cristiano Zanin.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              7
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "tvtnews.com.br",
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O julgamento analisa quatro ações apresentadas por entidades empresariais que questionam o prazo para adaptação das empresas e pedem o adiamento.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "tvtnews.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Segundo o STF e matérias divulgadas, o julgamento no Supremo Tribunal Federal chegou a 5 votos a 0 para manter o início da transição da escala 6x1 (escala 5x2) previsto para esta quarta-feira, 16 de dezembro.",
+        "ressalvas": "O placar é parcial e o julgamento ocorre no plenário virtual, ainda com ministros pendentes de votação.",
+        "lados": "",
+        "data_do_fato": "15/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, o fato central está amplamente confirmado por múltiplas fontes e matérias oficiais.",
+        "ajustes": [
+          "rebaixei \"O julgamento analisa quatro ações apresentadas por…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Fim da escala 6x1: STF tem 5 votos para manter início da transição amanhã",
+          "url": "https://www.migalhas.com.br/quentes/470567/escala-6x1-stf-tem-5-votos-para-manter-inicio-da-transicao-amanha",
+          "dominio": "migalhas.com.br",
+          "data": "Tue, 15 Dec 2026 13:00:00 GMT",
+          "trecho": "Fim da escala 6x1: STF tem 5 votos para manter início da transição amanhã. Supremo está a um voto de formar maioria pela manutenção do cronograma de redução da",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Julgamento da 5x2 no STF chega a 5 votos a 0 para início no dia 16",
+          "url": "https://tvtnews.com.br/stf-julga-escala-5x2-dois-votos-contra-adiamento",
+          "dominio": "tvtnews.com.br",
+          "data": "Tue, 15 Dec 2026 02:35:42 GMT",
+          "trecho": "Julgamento da escala 5×2 no STF tem 5 a 0 para confirmar início no dia 16 STF tem quatro votos contra adiamento do fim da escala 6×1 O Supremo Tribunal Federal (STF) chegou a quatro votos a zero pela manutenção do calendário de transição da escala 6×1 para a 5×2, com início previsto para quarta-feira (16). O ministro Gilmar Mendes acompanhou o entendimento do relator, Flávio Dino, e dos ministros Alexandre de Moraes e Cármen Lúcia. [...] Em seu voto, Flávio Dino defendeu a manutenção do calendário e estabeleceu parâmetros para a organização da jornada durante a transição. Caso não exista acordo ou convenção coletiva definindo outra distribuição, as 42 horas semanais poderão ser divididas em cinco dias de até 8 horas e 24 minutos, sem pagamento de hora extra pelos 24 minutos excedentes à oitava hora diária. [...] A votação acontece no plenário virtual do STF e está prevista para terminar ",
+          "completo": "Ir para o conteúdo ![Image 1: tvt newslogo](https://tvtnews.com.br/) Editorias Cidadania Cultura Economia Educação Esportes Campeonato Brasileiro 2026 – Série A Geral Mundo Política Sociedade Programas TV Conversa Sem Curva Jornal TVT News Juca Kfouri Entrevista Papo de Preta Progressista Transição Programação TVT Eleições 2026 Últimas Notícias Editorias Cidadania Cultura Economia Educação Esportes Campeonato Brasileiro 2026 – Série A Geral Mundo Política Sociedade Programas TV Conversa Sem Curva Jornal TVT News Juca Kfouri Entrevista Papo de Preta Progressista Transição Programação TVT Eleições 2026 Últimas Notícias Search ![Image 2: tvt newslogo](https://tvtnews.com.br/) Editorias Cidadania Cultura Economia Educação Esportes Campeonato Brasileiro 2026 – Série A Geral Mundo Política Sociedade Programas TV Conversa Sem Curva Jornal TVT News Juca Kfouri Entrevista Papo de Preta Progressista Transição Programação TVT Eleições 2026 Últimas Notícias Editorias Cidadania Cultura Economia Educação Esportes Campeonato Brasileiro 2026 – Série A Geral Mundo Política Sociedade Programas TV Conversa Sem Curva Jornal TVT News Juca Kfouri Entrevista Papo de Preta Progressista Transição Programação TVT Eleições 2026 Últimas Notícias Search ![Image 3: Banner Programa do Juca Kfouri](https://tvtnews.com.br/juca-kfouri-entrevista/ \"Ir para página do programaJuca Kfouri\") Julgamento da escala 5×2 no STF tem 5 a 0 para confirmar início no dia 16 Placar de 5 a 0 confirma a manutenção do início da nova jornada para esta quarta-feira, 16 de dezembro Redação TVT • 14 de dezembro de 2026 • 23:35 Seguir no Image 4: audiencia-stf-implementacao-fim-escala-6x1-inicio-escala-5x2 Escala 6x1 tem data para acabar: 16 de dezembro Foto: CUT/RS O Supremo Tribunal Federal (STF) chegou a cinco votos a zero pela manutenção do início da escala 5×2 nesta quarta-feira (16) . O ministro Cristiano Zanin acompanhou o voto do relator, Flávio Dino, contrário ao adiamento da primeira etapa da transição para o novo regime de trabalho. Leia em TVT News. O Supremo Tribunal Federal (STF) retomou na segunda-feira (14) o julgamento de quatro ações que contestam as regras de implementação da escala de trabalho 5×2, que prevê cinco dias de trabalho e dois de descanso remunerado. Além de Zanin, já votaram pela manutenção do calendário os ministros Alexandre de Moraes, Cármen Lúcia e Gilmar Mendes. Com isso, o placar parcial passou a ser de 5 a 0 pela aplicação das regras previstas para 16 de dezembro. O julgamento analisa quatro ações apresentadas por entidades empresariais que questionam o prazo para adaptação das empresas. Os pedidos envolvem o adiamento da implementação das novas regras da jornada de trabalho. Na primeira etapa, o limite semanal passa de 44 para 42 horas, com garantia de dois dias de descanso remunerado e sem redução salarial. A segunda etapa está prevista para 16 de dezembro de 2027, quando a jornada máxima será reduzida para 40 horas semanais. O voto de Flávio Dino também estabelece parâmetros para a distribuição das 42 horas em cinco dias de trabalho, com jornadas de até 8 horas e 24 minutos, na ausência de acordo ou convenção coletiva que determine outra organização. A votação ocorre no plenário virtual do STF e tem prazo para terminar às 23h59 desta terça-feira (15). Ainda faltam cinco ministros registrar seus votos. Até o momento, o placar indica maioria favorável à manutenção do calendário de implementação da escala 5×2. Os ministros Flávio Dino, relator dos processos, Alexandre de Moraes, Cármen Lúcia, Gilmar Mendes e Cristiano Zanin votaram pela manutenção do calendário de transição, com início previsto para quarta-feira (16). Até o momento, o placar é de três votos a zero contra o adiamento. O placar atual e os votos já registrados Até o momento, cinco ministros já se posicionaram de forma favorável ao cronograma aprovado pelo Congresso: Flávio Dino (relator): Votou pela manutenção do início da transição em 16 de dezembro. Alexandre de Moraes : Acompanhou o relator. Gilmar Mendes : Acompanhou o relator, embora tenha feito ressalvas sobre categorias com regimes diferenciados. Cármen Lúcia : Acompanhou o relator. Cristiano Zanin : Foi o voto mais recente, acompanhando os colegas e consolidando o placar de 5 a 0. Os demais ministros ainda podem registrar seus votos no sistema eletrônico até as 23h59 desta terça-feira (15) . STF chega a 5 votos a 0 contra adiamento do fim da escala 6×1 O Supremo Tribunal Federal (STF) chegou a cinco votos a zero pela manutenção do início da escala 5×2 nesta quarta-feira (16) . O ministro Cristiano Zanin acompanhou o voto do relator, Flávio Dino, contrário ao adiamento da primeira etapa da transição para o novo regime de trabalho. Além de Zanin, já votaram pela manutenção do calendário os ministros Alexandre de Moraes, Cármen Lúcia e Gilmar Mendes. Com isso, o placar parcial passou a ser de 5 a 0 pela aplicação das regras previstas para 16 de dezembro. O julgamento analisa quatro ações apresentadas por en",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "STF tem 4 x 0 para manter calendário do fim da 6x1",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/julgamento-stf-calendario-fim-da-6x1",
+          "dominio": "sbtnews.sbt.com.br",
+          "data": "Mon, 14 Dec 2026 18:00:00 GMT",
+          "trecho": "o fim da 6x1 terá início na quarta-feira (16), com as jornadas limitadas a cinco dias e 42 horas semanais. São necessários seis votos para formar maioria. às",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "STF tem cinco votos contra adiamento da nova escala 5x2; Zanin acompanha relator",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOT2J6QndaMUJYM1pXTWJfMVJaTWotb2Nfd0N1UW9OSi1xZWhKRWR2eWhQN0MtRWZVMUlHVHA4ZWU4YzF1dV9fbktkbXUwZ0xiSFJrdFNseW9OcU51SWRhSHRmTFU0WkhUTjdzSzZLUE5Iek4wdERCVE0wOXM2SGc5MzVXZkowc2tESXh2RzlfdllkcmtIRVZSX2hDR215OUVKemhaNUVKeGxUOVB3UWp6MmZRT0dXVVFDdzB5ZGJvelpYQUF5TTd6Q240RQ?oc=5",
+          "dominio": "folha.uol.com.br",
+          "data": "2026-12-15",
+          "trecho": "STF tem cinco votos contra adiamento da nova escala 5x2; Zanin acompanha relator",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "STF tem três votos contra adiamento do fim da escala 6x1",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPS1g2bnRmR2RySEx1VXZSc2xvMTVtWFBqQUVNNXFqbk5NUHd2Ym9YYnEwLTd0ZmZYTmZ1YnM1dFlfQVhscndXYlpFUmVOcTdsSFQ2UU5BTlpMel92ZFJxTEI2dEF3YVR2eXV3X1NtV01CNTVpRjFHMWh0eTdMUENKU2VTbDlYYndyd3VveFVpb0pEVFU0cV9aUGJXZC1CZWtrZ0RENUR6VE1HbFVaRzRjUENGbkphaWZfRWo2Q0FPM1UwVmdtSmpoSGJJSWxCUQ?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2026-12-14",
+          "trecho": "STF tem três votos contra adiamento do fim da escala 6x1",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Quanto está o julgamento da 6x1 no STF? Cinco ministros ainda vão votar",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObEUxZHhiOV9jdFRxTWhZR1VYSnZKb05OS2JRbEtSN1VTdk4xNkI1YzZob0gwSmlfWll3ZVlZdk9DQTFvNHRDdHFvMDhyZ1JGZm55LXBPV2dKeGNHY0t6cFctLU5JaE5CaEJnWC10ang4OHFtS0RwT3dSckNKaXJuN1FrNVdHQlBYYlZoV0JPU2J6aFAwSDhfcENjSQ?oc=5",
+          "dominio": "exame.com",
+          "data": "2026-12-15",
+          "trecho": "Quanto está o julgamento da 6x1 no STF? Cinco ministros ainda vão votar",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Zanin, Gilmar, Moraes e Cármen acompanham Dino para manter prazo de implementação da escala 5x2; placar é 5x0",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CUUpFXzVjSFFLNDlyZmx4SlFiNjlUQW9Ld2FPM0RiUlJjenNoUXlmUW1ZSUJ4cExReHRJc2lob2hacGszOGlYTHNYclVpUjJBUVBPMlRCRnFJNUhpSWVvaUVTOWJGb1VwQTVFVmxUNzJMVHhxNlA5QzVDQTAzZ9IBjAFBVV95cUxQOVRmd1hfRzBodXNCRWhGS2IycjF1cWhlM19CX01TeWQzM3JUZ0EzYTVEZzhfUTRDaUN4ZjY0Q3pINDRDeFhrRkVCMnloTWpCalo5eHNybFZsUU44RE0zcWphTTdlLU1PQU5RQXFnOFJPd280M3h6Q1pVcVU0SzlrNVdON0JDcGlaeWtWQg?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-14",
+          "trecho": "Zanin, Gilmar, Moraes e Cármen acompanham Dino para manter prazo de implementação da escala 5x2; placar é 5x0",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Ata do Copom fecha porta para corte no curto prazo e adia alívio na Selic, vê mercado",
+      "veiculo": "InfoMoney",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUGMyZWlyQXRqMmV0UzlDN2dhZlBpWWM5WVpvNnVzYmdubjR3SV9sR1BZcU54VnFubmVfNlRrSjVnNFRzOFZqaURwejlnbl9OTmdhb3dGbk1RX2lUQmNfWmVtMGRJdFpiMGFtM0dpbmR5dzR1UkdhU1dVc0QwQm5DNnBQcExaVGdzUEZBdDZXOVpwZjZSRFdiWXc1UU1mUdIBowFBVV95cUxQOHpfc1F5MEJwZTNFdVBtZHRfMUpQZk1ZVmZPLVY2UGpjNkNaQmRVQ0JSRklfcy11Y0RXcmo4WDRZRmhwMjFBczlLM3dCSy1PVUp0WW1UeGpfYjY5NWdCZEt1TjRFd0RfMkg1c2pvQWVSSWVFVS1pWjFXN1lqaXdkZUZsWTVJOXo5cUppVEh1dnF2STJWS3FNSVVDaHlScU5DMGRR?oc=5",
+      "assunto": "Mercado ve manutencao da taxa Selic no curto prazo",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Segundo a ata divulgada pelo Copom nesta terça-feira, o mercado avalia que a porta está fechada para cortes na taxa Selic no curto prazo, adiando o alívio monetário.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "InfoMoney",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O comitê reconheceu que a economia está esfriando, mas aponta que expectativas de inflação desancoradas, alta nos salários e pressões fiscais impedem reduções imediatas dos juros.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "InfoMoney"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Segundo a avaliação do mercado registrada após a divulgação da ata do Copom nesta terça-feira (15), o Banco Central fechou a porta para cortes na taxa Selic no curto prazo devido a expectativas de inflação desancoradas e pressões fiscais.",
+        "ressalvas": "As projeções sobre o início exato da retomada dos cortes variam entre meados e o segundo semestre de 2027 dependendo da instituição financeira.",
+        "lados": "",
+        "data_do_fato": "15/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, baseada na ata divulgada nesta terça-feira e confirmada pelas fontes do setor financeiro.",
+        "ajustes": [
+          "rebaixei \"O comitê reconheceu que a economia está esfriando,…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Ata do Copom fecha porta para corte no curto prazo e adia alívio na Selic, vê mercado",
+          "url": "https://www.infomoney.com.br/economia/ata-do-copom-mercado-adia-corte-da-selic-para-meio-de-2027",
+          "dominio": "infomoney.com.br",
+          "data": "Tue, 15 Dec 2026 14:21:23 GMT",
+          "trecho": "Ata do Copom fecha porta para corte no curto prazo e adia alívio na Selic, vê mercado Publicidade A perda de ritmo da atividade econômica ainda não abre espaço para a queda da taxa de juros (Selic), mantida em 13,75% ao ano na semana passada. Na ata divulgada nesta terça-feira (15), o Comitê de Política Monetária (Copom) reconheceu que a economia está esfriando mais rápido do que o previsto mas, ainda assim, a alta dos salários, as pressões fiscais e as projeções de inflação acima da meta impedem o início de um ciclo de cortes no curto prazo. [...] Cortes ficam para o meio de 2027 A estrategista-chefe da Nomad, Paula Zogbi, observa que o boletim Focus já projeta o início dos cortes no meio do próximo ano, levando a taxa a 13% no fim de 2027. A economista-chefe da Mirae Asset Brasil, Marianna Costa, também mantém o cenário-base de Selic estável em 13,75% por período prolongado e ressalta ",
+          "completo": "Menu Buscar notícias, ativos e outros Planner Grátis Planner Grátis Fazer login CURSO DE IA GRÁTIS Ebook O Mapa do Tesouro Guia das milhas Últimas Notícias Newsletters Mercados Onde Investir Política Economia Mundo Business Trader Advisor Minhas Finanças Consumo Esportes Carreira Global Brasil Saúde Cotações e indicadores Ibovespa Altas e Baixas Dólar e Moedas Criptos BDRs ETFs FIIs Nasdaq Nyse Juros Futuros Indicadores de Inflação Ferramentas Simulador de Investimentos Comparador de FIIs Comparador de Renda Fixa Comparador de Fundos Carteira de Acompanhamento Empresas B3 Aprenda Conteúdos Cursos Ebooks Planilhas Guias Podcast Perfis Vídeos Canais especiais Carro por assinatura Simule agora Início Últimas Notícias Mercados Onde Investir Economia Política Mundo Minhas Finanças Business Meu InfoMoney Advisor Trader Newsletter Economia Análise da Ata do Copom Ata do Copom fecha porta para corte no curto prazo e adia alívio na Selic, vê mercado Economistas avaliam que a desaceleração do PIB e do consumo não bastam para derrubar os juros diante de expectativas desancoradas, alta nos salários e risco fiscal Élida Oliveira 15/12/2026 11h21 • Atualizado 3 horas atrás Publicidade A perda de ritmo da atividade econômica ainda não abre espaço para a queda da taxa de juros (Selic), mantida em 13,75% ao ano na semana passada. Na ata divulgada nesta terça-feira (15), o Comitê de Política Monetária (Copom) reconheceu que a economia está esfriando mais rápido do que o previsto mas, ainda assim, a alta dos salários, as pressões fiscais e as projeções de inflação acima da meta impedem o início de um ciclo de cortes no curto prazo. Com esse cenário, o mercado adia as apostas de alívio monetário para meados de 2027. Leia também: BC aponta atividade em desaceleração, mas defende firmeza na condução dos juros Image 1 Se inscreva agora! Cortes ficam para o meio de 2027 Na avaliação do mercado, o trecho central do documento é a conclusão unânime do comitê de que as expectativas de inflação desancoradas, acima da meta de 3%, exigem que os juros fiquem altos por mais tempo. Segundo Pablo Spyer, conselheiro da Associação Nacional das Corretoras e Distribuidoras de Títulos e Valores Mobiliários, Câmbio e Mercadorias (Ancord), a ata veio mais dura que o comunicado da semana passada e elimina a possibilidade de corte na reunião de janeiro. “O Banco Central reconhece que o remédio dos juros está fazendo efeito, mas ainda não considera que o paciente esteja curado”, afirmou Spyer. A estrategista-chefe da Nomad, Paula Zogbi, observa que o boletim Focus já projeta o início dos cortes no meio do próximo ano, levando a taxa a 13% no fim de 2027. A economista-chefe da Mirae Asset Brasil, Marianna Costa, também mantém o cenário-base de Selic estável em 13,75% por período prolongado e ressalta que a retomada de cortes dependerá da reancoragem das expectativas, do comportamento do câmbio e da redução do prêmio de risco fiscal. Continua depois da publicidade A XP Investimentos projeta a manutenção da taxa em 13,75% nas próximas reuniões, com retomada gradual dos cortes a partir de junho, para encerrar 2027 em 12,50% e chegar a 11,00% em 2028. O JPMorgan é mais pessimista e vê uma postura de “esperar para ver” e estima a Selic parada em 13,75% durante todo o ano de 2027, alertando para riscos nas duas direções: uma piora mais acentuada do crescimento pode antecipar cortes, enquanto uma desvalorização adicional do real em meio a incertezas fiscais pode forçar novas altas. O coordenador do Centro de Estudos Fipe do Endividamento das Empresas Brasileiras (Cefeb/Fipe), Roberto Luis Troster, projeta estabilidade em 13,75% nas próximas duas ou três reuniões. Continua depois da publicidade Economia fraca divide leituras sobre Copom O principal avanço da ata em relação ao encontro de novembro, segundo as análises, foi o aprofundamento do diagnóstico sobre a perda de fôlego da economia. O Copom destacou que aumentou a percepção dos agentes sobre uma desaceleração mais rápida da atividade, citando o resultado do Produto Interno Bruto (PIB) e indicadores de serviços e comércio abaixo das expectativas, reflexo das taxas elevadas no crédito livre para famílias e empresas. Leia mais: PIB de 2027 deve ser o mais fraco de Lula desde a crise financeira internacional Continua depois da publicidade Esse diagnóstico gerou leituras diferentes sobre o grau de rigidez do comitê. Para o economista do ASA, Leandro Padulla, o tom da ata passou de neutro para dovish (brando), inclinado a juros menores. Padulla destaca a ênfase na fraqueza da atividade e a retirada da menção ao “hiato do produto positivo”, termo que indica quando a economia opera acima de sua capacidade potencial e pressiona os preços. O ASA mantém a previsão de dois cortes de 0,25 ponto percentual (25 pontos-base) nas últimas reuniões de 2027, levando a Selic a 13,25%. O economista da Genial, Yihao Lin, mantém a projeção de Selic em 13,75% no primeiro semestre do ano que vem e em 13% no fim de 2027. No entan",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Copom mantém Selic e não dá sinais claros sobre próximos passos",
+          "url": "https://www.itau.com.br/investimentos/noticias/copom-mantem-selic-1375-dez-26",
+          "dominio": "itau.com.br",
+          "data": "Wed, 09 Dec 2026 21:00:00 GMT",
+          "trecho": "O Comitê de Política Monetária (Copom) do Banco Central manteve a taxa Selic em 13,75% ao ano. A decisão divulgada nesta quarta-feira (9) veio em linha com as expectativas do mercado, acompanhada de um comunicado neutro que preservou o essencial da mensagem anterior e buscou flexibilidade, sem indicar a direção do próximo movimento. Imagem do artigo Fonte: Banco Central [...] O que isso significa para os investimentos? Já em relação à renda variável, a manutenção da Selic já estava amplamente precificada e não deve gerar efeito relevante no curto prazo. Em vista disso, seguiremos com recomendação neutra para a classe. O patamar ainda restritivo dos juros continua pesando sobre o custo de capital das empresas, os valuations e a atratividade relativa dos ativos de risco em geral. [...] Uma melhora mais consistente da bolsa dependerá de sinais mais claros sobre a retomada do afrouxamento mo",
+          "completo": "O Comitê de Política Monetária (Copom) do Banco Central manteve a taxa Selic em 13,75% ao ano. A decisão divulgada nesta quarta-feira (9) veio em linha com as expectativas do mercado, acompanhada de um comunicado neutro que preservou o essencial da mensagem anterior e buscou flexibilidade, sem indicar a direção do próximo movimento. Imagem do artigo Fonte: Banco Central No cenário externo, o Comitê manteve a leitura de ambiente adverso, marcado pelo prolongamento dos conflitos no Oriente Médio e altas de juros nas economias desenvolvidas. No doméstico, a principal mudança veio no diagnóstico de atividade, que reflete um cenário de desaceleração, sinalizando maior convicção de que a economia perde ritmo, embora tenha mantido a leitura de mercado de trabalho ainda resiliente. Em relação à inflação, o Comitê observou aceleração no índice cheio, enquanto as medidas de núcleo, que filtram oscilações temporárias dos preços, desaceleraram. A projeção do IPCA no modelo da autoridade monetária para o horizonte relevante de sua política de juros passou de 3,5% para 3,6%. Já no balanço de riscos (avaliação dos fatores que podem levar a inflação a ficar acima ou abaixo do projetado), houve ajustes pontuais, com tratamento dos choques de oferta de forma mais ampla, mas ainda mantendo a assimetria altista. O Comitê também reafirmou necessidade de serenidade e cautela e deixou o guidance, ou seja, a indicação sobre os próximos passos da política monetária, praticamente inalterado, mantendo uma barra alta tanto para novos cortes quanto para uma eventual alta nos juros. Na nossa leitura, a mudança no diagnóstico de atividade apenas aproxima o comunicado da realidade já observada, sem configurar sinal adicional de flexibilização. O cenário segue dependente da evolução dos dados. Na próxima semana, teremos mais informações com a divulgação da Ata e do Relatório de Política Monetária, que devem detalhar o diagnóstico de atividade e a atualização do hiato do produto (a diferença entre o PIB efetivo e o PIB potencial de uma economia), além das projeções de inflação à frente. O que isso significa para os investimentos? Em relação à nossa alocação tática, mantemos a sobrealocação em juros reais. A desaceleração da atividade tende a limitar a necessidade de um aperto monetário ainda mais intenso, mas a perspectiva de inflação mais elevada reforça a importância da proteção por meio de títulos atrelados ao IPCA. Nesse cenário, seguimos privilegiando os papéis de curta e média duração, que oferecem proteção contra a inflação e estão menos sujeitos às fortes oscilações de prêmio de risco que temos observado nos últimos meses. Já em relação à renda variável, a manutenção da Selic já estava amplamente precificada e não deve gerar efeito relevante no curto prazo. Em vista disso, seguiremos com recomendação neutra para a classe. O patamar ainda restritivo dos juros continua pesando sobre o custo de capital das empresas, os valuations e a atratividade relativa dos ativos de risco em geral. Uma melhora mais consistente da bolsa dependerá de sinais mais claros sobre a retomada do afrouxamento monetário em 2027 e de avanços críveis no equacionamento fiscal. Até lá, o fluxo de capital estrangeiro deve seguir como um dos principais vetores da bolsa local, dada sua relevância na formação de preços e sua sensibilidade às condições globais de liquidez e de percepção de risco. À frente, os preços de ativos devem refletir as discussões sobre as contas públicas. Uma política fiscal que diminua as preocupações com a trajetória da dívida, ajudando a estabilizar o câmbio em um nível mais baixo, terá papel essencial para criar as condições necessárias para uma eventual retomada do ciclo de corte de juros .",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Ata do Copom cita desaceleração econômica insuficiente para corte ...",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/12/15/ata-283-reuniao-do-copom.ghtm",
+          "dominio": "economia.uol.com.br",
+          "data": "Tue, 15 Dec 2026 11:00:00 GMT",
+          "trecho": "Mercado financeiro prevê novo corte da taxa Selic apenas no segundo semestre de 2027. A mediana mais recente das projeções aponta a estabilidade dos juros no",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Lula é o único líder do G20 a não comparecer ao jantar de Trump",
+      "veiculo": "CNN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaHllNS11ZDNDSEVQQ2lucFJkS3pCZ0NEVEZsTWItYkRrMmI4TGg3LWJodkEyREhYSklETkRsQ3k4eEFQclM2YWNXRkpWT010WkhMWFZ2MjFFbjhuei1jN1JRYk4tYzhhX3M3SGFpVnJ2UWFUa0FSZFRYREZlbnl1MkJUZ2ZEQXRwUXJrakJ5ZndITndGY0U3WENmQTNOaVF1RTRmeExqdG9CUDA?oc=5",
+      "assunto": "Lula e o unico lider do G20 ausente em jantar de Trump",
+      "editoria": "política",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O presidente Lula foi o único líder de um país-membro do G20 presente nos Estados Unidos que não compareceu ao jantar oferecido por Donald Trump.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Folha",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Jornalistas estrangeiros buscaram informações sobre os motivos da ausência de Lula.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O presidente Lula foi o único líder do G20 presente nos EUA que não compareceu ao jantar oferecido por Donald Trump em Mar-a-Lago.",
+        "ressalvas": "Os motivos específicos da ausência não foram detalhados nas matérias fornecidas.",
+        "lados": "",
+        "data_do_fato": "15/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Lula foi o único líder do G20 que não foi a em Mar-a-Lago - 15/12/2026",
+          "url": "https://www1.folha.uol.com.br/mundo/2026/12/lula-foi-o-unico-lider-de-pais-do-g20-a-nao-comparecer-ao-jantar-de-trump-em-mar-a-lago.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Tue, 15 Dec 2026 17:00:00 GMT",
+          "trecho": "O presidente Lula (PT) foi o único líder de um país-membro do G20, presente nos Estados Unidos para o evento, que não compareceu ao jantar oferecido por Donald",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Lula é o único líder do G20 a não comparecer ao jantar de Trump",
+          "url": "https://www.cnnbrasil.com.br/internacional/lula-e-o-unico-lider-do-g20-a-nao-comparecer-ao-jantar-de-trump",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Tue, 15 Dec 2026 17:00:00 GMT",
+          "trecho": "Lula é o único líder do G20 a não comparecer ao jantar de Trump. Jornalistas estrangeiros buscaram informações sobre os motivos do não comparecimento do",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Brasil deve ter cinco frentes frias até o Natal; calor e chuva se mantém",
+      "veiculo": "CNN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQekQ1dFRseFIxUFBBVzNiTXRkV2RrN0l5X2JCYUljcDJwNmxPWWtod2tFOEJvcDVNYkJVR3dLN2V4Rk5jLTZRUWloenpzQUE2ZllvaUhmMVV0Zjc5SF81bzlsNDUtT1htTWZRTGZzUUJtcjFyT2J4enVVNC02MTN6NEdjUWhHT0hzbXk2bV9iNTZCcmNwaTNfSi12V1NCbUVYQTdkdmhvU3hkSktqZVNieURrendWM3A0?oc=5",
+      "assunto": "Previsão indica cinco frentes frias no Brasil até o Natal",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Segundo a Climatempo, o Brasil deve ter cinco frentes frias até o Natal.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "ig.com.br",
+              "nsctotal.com.br",
+              "CNN Brasil",
+              "Terra"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "Apesar da passagem das frentes frias, o calor e a umidade devem continuar predominando no país.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "ig.com.br",
+              "nsctotal.com.br",
+              "CNN Brasil",
+              "Terra"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "Os sistemas devem favorecer a ocorrência de temporais em áreas das regiões Sul, Sudeste, Centro-Oeste e Norte.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "ig.com.br",
+              "nsctotal.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Segundo a Climatempo, o Brasil deve ter a passagem de cinco frentes frias até o Natal de 2026, com a manutenção do calor e da umidade.",
+        "ressalvas": "Nem todos os sistemas devem alcançar o Sudeste, e a intensidade e o deslocamento de cada fenômeno variam.",
+        "lados": "",
+        "data_do_fato": "15/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia está recente, amplamente confirmada por múltiplas fontes confiáveis com base em previsões da Climatempo, sem exageros ou dados contraditórios.",
+        "ajustes": [
+          "rebaixei \"Os sistemas devem favorecer a ocorrência de tempor…\" (só 0 veículo reconhecido entre ig.com.br, nsctotal.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Se prepare: Brasil deve enfrentar passagem de 5 frentes frias até o Natal",
+          "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/11/se-prepare-brasil-deve-enfrentar-cinco-frentes-frias-ate-o-natal.ghtm",
+          "dominio": "noticias.uol.com.br",
+          "data": "Fri, 11 Dec 2026 18:00:00 GMT",
+          "trecho": "Calor e frentes frias devem provocar temporais no Brasil. A previsão da Climatempo indica a passagem de cinco frentes frias pelo país até o dia 25 de dezembro.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Calor e chuva: Brasil terá 5 frentes frias até o Natal",
+          "url": "https://ultimosegundo.ig.com.br/brasil/2026-12-13/calor-e-chuva--brasil-tera-5-frentes-frias-ate-o-natal.html",
+          "dominio": "ultimosegundo.ig.com.br",
+          "data": "Sun, 13 Dec 2026 18:00:00 GMT",
+          "trecho": "Até 25 de dezembro, cinco frentes frias devem passar pelo Brasil, favorecendo a ocorrência de temporais em áreas das regiões Sul, Sudeste, Centro-Oeste e Norte.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Cinco frentes frias devem atingir o Brasil até o Natal e colocar quatro regiões em rota de chuvas severas",
+          "url": "https://www.nsctotal.com.br/tempo/cinco-frentes-frias-devem-atingir-o-brasil-ate-o-natal-e-colocar-quatro-regioes-em-rota-de-chuvas-severas",
+          "dominio": "nsctotal.com.br",
+          "data": "Fri, 11 Dec 2026 23:04:20 GMT",
+          "trecho": "Cinco frentes frias devem avançar pelo Brasil até o Natal, no dia 25, e aumentar o risco de temporais em quatro regiões do país. Mesmo com a chegada de sistemas associados ao ar polar, o calor e a umidade devem predominar durante o período, mantendo a previsão de pancadas de chuva fortes, principalmente à tarde e à noite. [...] Cinco frentes frias avançam pelo Brasil até 25 de dezembro Confira a previsão de passagem dos sistemas: 3. Terceira frente fria: prevista para se formar em 18 de dezembro, entre Uruguai e norte da Argentina, deve avançar pelo Rio Grande do Sul no dia 19, mas rapidamente se deslocar para alto-mar. 4. Quarta frente fria: entre 21 e 22 de dezembro, os modelos meteorológicos indicam a chegada de um novo sistema à costa paulista. No dia 23, a frente fria avança em direção ao Rio de Janeiro, afastando-se pelo oceano sem atingir o Espírito Santo. [...] Calor e temporais ",
+          "completo": "Cinco frentes frias devem avançar pelo Brasil até o Natal, no dia 25, e aumentar o risco de temporais em quatro regiões do país. Mesmo com a chegada de sistemas associados ao ar polar, o calor e a umidade devem predominar durante o período, mantendo a previsão de pancadas de chuva fortes, principalmente à tarde e à noite. A sequência dos fenômenos deve ocorrer justamente na transição entre a primavera e o verão , que começa oficialmente no dia 21 de dezembro, às 17h50, pelo horário de Brasília. Segundo o Climatempo, a expectativa é de dias abafados , com períodos de sol intercalados por instabilidades e possibilidade de episódios de tempo severo. Cinco frentes frias avançam pelo Brasil até 25 de dezembro A previsão indica a formação de cinco sistemas frontais até o Natal. Entretanto, nem todos devem alcançar o Sudeste, e a intensidade e o deslocamento de cada fenômeno apresentam diferenças. Confira a previsão de passagem dos sistemas: 1. Primeira frente fria: formada em 10 de dezembro, após a organização de um ciclone extratropical, avançou por São Paulo e Rio de Janeiro no dia 11. O sistema deve se afastar pelo oceano sem alcançar o Espírito Santo. 2. Segunda frente fria: começa a se organizar em 14 de dezembro, entre Uruguai, Rio Grande do Sul, norte da Argentina e Paraguai. Avança pelo Sul no dia 15, chega a São Paulo e ao Rio de Janeiro em 16 de dezembro e alcança o norte do Espírito Santo no dia 17, próximo ao extremo sul da Bahia. 3. Terceira frente fria: prevista para se formar em 18 de dezembro, entre Uruguai e norte da Argentina, deve avançar pelo Rio Grande do Sul no dia 19, mas rapidamente se deslocar para alto-mar. 4. Quarta frente fria: entre 21 e 22 de dezembro, os modelos meteorológicos indicam a chegada de um novo sistema à costa paulista. No dia 23, a frente fria avança em direção ao Rio de Janeiro, afastando-se pelo oceano sem atingir o Espírito Santo. 5. Quinta frente fria: a formação de novas áreas de baixa pressão deve continuar em 24 de dezembro. A expectativa é de desenvolvimento de outro sistema frontal no dia 25, com influência principalmente sobre o Rio Grande do Sul. Segundo a Climatempo, na segunda passagem da Frente Fria está previsto a atuação de um ciclone que chama a atenção pela intensidade cuja pressão central poderá atingir 992 hectopascais (hPa), enquanto as áreas de baixa pressão responsáveis pela formação de outros sistemas devem apresentar valores inferiores a 1.000 hPa. Cuidados durante tempestades Oscilação Antártica favorece formação de frente fria e ciclones extratropicais A sequência de sistemas meteorológicos está relacionada também à fase negativa da Oscilação Antártica (AO), índice que acompanha alterações na circulação atmosférica entre a Antártida e as latitudes médias. Durante essa fase, massas de ar frio conseguem se desprender com maior facilidade da região polar e avançar em direção à América do Sul. A previsão é de que essas incursões alcancem o Uruguai e o leste da Argentina, provocando um contraste entre as temperaturas mais baixas nessas áreas e o calor persistente sobre o Brasil. Essa diferença térmica favorece a formação de ciclones extratropicais, processo conhecido como ciclogênese. O fenômeno contribui para a organização de novas frentes frias e para a manutenção das instabilidades atmosféricas no centro-sul do continente. Calor e temporais devem marcar o Natal em quatro regiões Apesar da previsão de cinco frentes frias, a chegada desses sistemas não significa que o Brasil terá um Natal com temperaturas baixas, uma vez que o ar polar não consegue avançar pelo interior do país, enquanto as massas frias que passarão pelo litoral do Sul e de parte do Sudeste terão pouca intensidade. Até 25 de dezembro, o calor e a umidade devem continuar predominando e as pancadas de chuva podem atingir principalmente: - Sul: maior frequência de chuva e risco elevado de temporais devido à formação de ciclones extratropicais e frentes frias. - Sudeste: instabilidades na maior parte dos estados, com períodos de chuva forte. - Centro-Oeste: pancadas de chuva acompanhadas de raios, especialmente entre a tarde e a noite. - Norte: ocorrência de instabilidades em diversas áreas, embora algumas localidades tenham períodos prolongados de sol. No Nordeste, norte de Minas Gerais, centro-norte do Espírito Santo, norte do Pará, Amapá, Roraima e norte do Amazonas, a previsão aponta menor volume de chuva e mais horas de sol forte. Nas demais localidades, a tendência é de alternância entre períodos de sol, mormaço e aumento da nebulosidade. O que é uma frente fria? A frente fria é uma zona de transição entre duas massas de ar com características diferentes — geralmente uma massa de ar frio avançando sobre uma massa de ar quente. Quando esse encontro acontece, o ar frio, que é mais denso, empurra o ar quente para cima. Esse movimento pode causar: - aumento da nebulosidade; - chuvas; - temporais; - rajadas de vento; - mudanças rápidas na temperatura. Segundo o Inmet, a frente fria fu",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Brasil deve ter cinco frentes frias até o Natal; calor e chuva se mantém",
+          "url": "https://www.cnnbrasil.com.br/nacional/brasil/brasil-deve-ter-cinco-frentes-frias-ate-o-natal-calor-e-chuva-se-mantem",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Tue, 15 Dec 2026 14:00:00 GMT",
+          "trecho": "A Climatempo prevê a atuação de cinco frentes frias no país até 25 de dezembro. Os sistemas devem favorecer a formação de ciclones extratropicais e contribuir",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Brasil tem previsão de cinco frentes frias até o Natal de 2026, mas calor ...",
+          "url": "https://www.terra.com.br/noticias/brasil/brasil-tem-previsao-de-cinco-frentes-frias-ate-o-natal-de-2026-mas-calor-persiste,d9b04f2485f87713ab152bbe460df4561sv3y7bj.html",
+          "dominio": "terra.com.br",
+          "data": "Fri, 11 Dec 2026 18:00:00 GMT",
+          "trecho": "Cinco frentes frias costeiras passarão pelo Brasil até o Natal de 2026, mas sem aliviar o calor abafado, que continuará predominando devido a um bloqueio de ar",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "IAgora?: IA prevê infarto 8 anos antes e acha 100% dos cânceres de rim em teste",
+      "veiculo": "UOL",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZm1SU0R2TEFEV3g1aGNNX3V2Q3dIcER2RnE0NFVpT0JrNUwwT2NyUWYxOWJXSmpaNl85eHhUSFNYMGVSOHJkbk91aE9HR1NQeGNPVG9GWnJ2aFFoSkpKTDBzbjNhRkFLUmRGUFA4WUp3THp6UXZmanphaUJTVURVZ0ttQ3pCSEZQVlp5UC1jR0gwQlpBUl85SUVJZTNMZXZ0NC1vR0U0NW5lYXJOUlJ4WGQtNVFYZjNMMzQ5a0hHd2xkcXBSaktn?oc=5",
+      "assunto": "Inteligencia artificial preve infarto e cancer em testes",
+      "editoria": "tecnologia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Uma ferramenta de inteligência artificial desenvolvida a partir de pesquisas de Oxford foi recomendada para uso no sistema público de saúde da Inglaterra para estimar o risco cardiovascular e prever infartos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "g1"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A tecnologia, batizada de CaRi-Heart, foi projetada para estimar o risco individual de morte cardíaca em um horizonte de oito anos.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Uma inteligência artificial desenvolvida a partir de pesquisas da Universidade de Oxford foi recomendada na Inglaterra para estimar o risco de infarto e morte cardíaca com anos de antecedência.",
+        "ressalvas": "Os benefícios projetados de vidas salvas são estimativas matemáticas e ainda precisam ser confirmados em estudos clínicos.",
+        "lados": "",
+        "data_do_fato": "09/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre a tecnologia de IA para previsão de infarto adotada na saúde pública da Inglaterra está amplamente confirmado pelas fontes 1 e 2.",
+        "ajustes": [
+          "rebaixei \"A tecnologia, batizada de CaRi-Heart, foi projetad…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "IA prevê infarto 8 anos antes e acha 100% dos cânceres de rim em teste",
+          "url": "https://www.uol.com.br/tilt/colunas/iagora/2026/12/15/ia-preve-infarto-8-anos-antes-e-acha-100-dos-canceres-de-rim-em-teste.ghtm",
+          "dominio": "uol.com.br",
+          "data": "Tue, 15 Dec 2026 12:00:00 GMT",
+          "trecho": "Uma ferramenta que estima o risco de infarto anos antes vai ser usada na rede pública do país, e outra encontrou todos os casos confirmados de câncer de rim num",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "IA identifica risco de infarto com até 10 anos de antecedência; Inglaterra vai adotar tecnologia na rede pública de saúde | G1",
+          "url": "https://g1.globo.com/saude/noticia/2026/12/09/ia-identifica-risco-de-infarto-com-ate-10-anos-de-antecedencia-inglaterra-vai-adotar-tecnologia-na-rede-publica-de-saude.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Wed, 09 Dec 2026 05:01:06 GMT",
+          "trecho": "O diferencial está na possibilidade de estimar o risco cardiovascular com anos de antecedência e intensificar tratamentos preventivos sem a necessidade de realizar um novo exame, desde que as imagens disponíveis sejam adequadas. Na Inglaterra, cerca de 300 mil tomografias cardíacas são realizadas por ano. Em aproximadamente 80% dos casos, os exames não revelam obstruções significativas nas artérias. Ainda assim, parte desses pacientes sofrerá um infarto. [...] O que a IA consegue enxergar A descoberta que deu origem à tecnologia está na relação entre a inflamação das artérias e a gordura que envolve esses vasos, chamada gordura pericoronária. Substâncias liberadas durante o processo inflamatório alteram a composição desse tecido e, consequentemente, a forma como ele aparece nas imagens da tomografia. A inteligência artificial consegue quantificar essas mudanças. Para estimar o risco indi",
+          "completo": "— Foto: Magnific Adicione o g1 como Fonte Preferida no Google Adicionar Mesmo pacientes sem obstruções significativas nas artérias do coração podem sofrer um infarto anos depois. Identificar quem está sob esse risco é um dos desafios da cardiologia que uma nova ferramenta de inteligência artificial (IA) busca resolver. Batizada de CaRi-Heart, a tecnologia desenvolvida a partir de pesquisas da Universidade de Oxford analisa imagens da angiotomografia coronariana , exame já utilizado no Brasil, para detectar sinais de inflamação nas artérias que podem passar despercebidos na avaliação convencional. Na última semana, a ferramenta recebeu a recomendação do Instituto Nacional de Excelência em Saúde e Cuidados (NICE, na sigla em inglês) para uso no sistema público de saúde da Inglaterra . O diferencial está na possibilidade de estimar o risco cardiovascular com anos de antecedência e intensificar tratamentos preventivos sem a necessidade de realizar um novo exame, desde que as imagens disponíveis sejam adequadas. Na Inglaterra, cerca de 300 mil tomografias cardíacas são realizadas por ano. Em aproximadamente 80% dos casos, os exames não revelam obstruções significativas nas artérias. Ainda assim, parte desses pacientes sofrerá um infarto. Projeções dos pesquisadores de Oxford indicam que, a cada 5 mil pacientes avaliados com a tecnologia, seria possível evitar: - 129 mortes cardíacas; - 96 infartos; - 22 acidentes vasculares cerebrais (AVCs); - 68 casos de insuficiência cardíaca. Esses benefícios, no entanto, são estimativas matemáticas e ainda precisam ser confirmados em estudos clínicos. Agora no g1 Agora no g1 O que a IA consegue enxergar Uma das principais causas de infarto é a aterosclerose, doença caracterizada pelo acúmulo de colesterol, cálcio e outras substâncias nas paredes das artérias, formando as chamadas placas de ateroma. O tamanho dessas placas, entretanto, não é o único fator que determina sua periculosidade. O grau de inflamação também influencia o risco de ruptura. Quando uma placa se rompe, pode desencadear a formação de um coágulo que interrompe o fluxo sanguíneo e impede que o músculo cardíaco receba oxigênio, provocando um infarto. “A questão é saber qual placa está mais vulnerável à ruptura. A placa instável é aquela que apresenta alta atividade inflamatória”, explica Elzo Mattar, cardiologista, diretor do Departamento de Hipertensão Arterial da Sociedade Brasileira de Cardiologia (SBC) e professor da Faculdade Estadual de Medicina de São José do Rio Preto (Famerp). A descoberta que deu origem à tecnologia está na relação entre a inflamação das artérias e a gordura que envolve esses vasos, chamada gordura pericoronária. Substâncias liberadas durante o processo inflamatório alteram a composição desse tecido e, consequentemente, a forma como ele aparece nas imagens da tomografia. A inteligência artificial consegue quantificar essas mudanças. Para estimar o risco individual do paciente, o software combina três conjuntos de informações: - inflamação coronariana : estimada pelas alterações na gordura ao redor das artérias; - carga aterosclerótica : extensão das placas acumuladas nos vasos; - fatores de risco individuais : características clínicas, como a presença de diabetes. É possível prever um infarto anos antes? Os cardiologistas já utilizam ferramentas para estimar o risco cardiovascular nos próximos dez anos, considerando informações como idade, pressão arterial, colesterol e tabagismo. O avanço está na possibilidade de incorporar a esses dados uma medida da atividade inflamatória das próprias artérias do paciente. O CaRi-Heart foi desenvolvido para estimar o risco individual de morte cardíaca em um horizonte de oito anos. Outras pesquisas reforçam o valor das imagens das coronárias para a prevenção. Uma análise do estudo escocês SCOT-HEART, publicada em novembro na revista científica JAMA Cardiology, mostrou que determinadas características das placas identificadas nas tomografias permaneciam associadas ao risco de infarto e morte por doença coronariana dez anos depois. Isso não significa que seja possível determinar quando uma pessoa sofrerá um infarto. A estimativa pode mudar conforme os hábitos e os tratamentos adotados pelo paciente. “Saber o risco que tenho hoje não significa receber uma sentença. É uma forma de conscientizar o paciente e a equipe médica de que é preciso mudar essa rota”, afirma Mattar. Como a tecnologia pode mudar o tratamento A identificação precoce da inflamação pode levar os médicos a iniciar ou intensificar tratamentos com medicamentos que já estão disponíveis, como as estatinas. Além de reduzir os níveis de LDL, conhecido como colesterol ruim, esses medicamentos ajudam a diminuir a atividade inflamatória e a estabilizar as placas de ateroma, tornando-as menos vulneráveis à ruptura. Em uma avaliação realizada pelo sistema público de saúde inglês com cerca de 1,6 mil pacientes, aproximadamente metade passou a receber estatinas ou teve a dose do medicamento aumen",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Falsas consultas médicas viram estratégia de venda de suplementos • Lupa",
+          "url": "https://www.agencialupa.org/noticias/2026/12/09/falsas-consultas-medicas-viram-estrategia-de-venda-de-suplementos",
+          "dominio": "agencialupa.org",
+          "data": "Wed, 09 Dec 2026 15:47:31 GMT",
+          "trecho": "Veja o resumo da notícia - Vendedores de suplementos se passam por médicos e simulam consultas pelo WhatsApp para vender falsos tratamentos de saúde. - A prática foi identificada na venda de ao menos sete suplementos, três deles com roteiros fornecidos por duas empresas. Seis deles sem aprovação da Anvisa. - Os roteiros orientam revendedores a usar inteligência artificial, áudios pré-gravados e termos como pacientes e acompanhamento profissional. [...] Jeancarlo Cavalcante, 3º vice-presidente do Conselho Federal de Medicina, explica que a simulação de consultas médicas com o uso de inteligência artificial é “grave” e com “consequências catastróficas para a saúde dos pacientes”, podendo configurar exercício ilegal da medicina. Previsto no artigo 282 do Código Penal, o exercício ilegal da medicina tem pena de detenção de seis meses a dois anos, além de multa quando praticado com finalidade",
+          "completo": "Siga a Lupa no Google Veja nossas checagens e verificações em destaque sempre que fizer uma busca. Adicionar Siga a Lupa no Google Veja nossas checagens e verificações em destaque sempre que fizer uma busca. Adicionar Veja o resumo da notícia - Vendedores de suplementos se passam por médicos e simulam consultas pelo WhatsApp para vender falsos tratamentos de saúde. - A prática foi identificada na venda de ao menos sete suplementos, três deles com roteiros fornecidos por duas empresas. Seis deles sem aprovação da Anvisa. - Os roteiros orientam revendedores a usar inteligência artificial, áudios pré-gravados e termos como pacientes e acompanhamento profissional. - Anúncios no Facebook facilitam o esquema. - Vendedores usavam medo, supostos diagnósticos e teorias da conspiração para desestimular o uso de medicamentos convencionais. - Simular consultas pode configurar exercício ilegal da medicina, e a Anvisa proíbe suplementos com promessas de tratamento ou cura. Falsas consultas médicas viram estratégia de venda de suplementos Bastaram algumas mensagens pelo WhatsApp e nenhum exame enviado para que um vendedor, que se apresenta como “Doutor Murilo Bennett”, recomendasse um suposto tratamento de cinco meses para próstata no valor de R$ 389,90. No atendimento, realizado com uma repórter da Lupa que se passou por um homem de 52 anos, o interlocutor ainda prometeu acompanhamento individualizado pelo WhatsApp a cada seis dias. A “consulta”, no entanto, era falsa. Já o tratamento, feito com o suplemento alimentar de nome Alphasin, não tem eficácia científica ou segurança comprovada. O caso não é isolado . Uma investigação da Lupa identificou vendedores de suplementos alimentares que se passam por médicos ou “especialistas em saúde” e simulam consultas pelo WhatsApp para enganar consumidores. A estratégia busca conferir credibilidade a falsos tratamentos para doenças como esteatose hepática, artrose e neuropatia periférica. A prática foi identificada na comercialização de ao menos sete suplementos. Em três dos casos, os roteiros usados para simular as consultas são fornecidos por duas empresas de treinamento e distribuição de suplementos. Jeancarlo Cavalcante, 3º vice-presidente do Conselho Federal de Medicina, explica que a simulação de consultas médicas com o uso de inteligência artificial é “grave” e com “consequências catastróficas para a saúde dos pacientes”, podendo configurar exercício ilegal da medicina. Previsto no artigo 282 do Código Penal, o exercício ilegal da medicina tem pena de detenção de seis meses a dois anos, além de multa quando praticado com finalidade de lucro. A Agência Nacional de Vigilância Sanitária (Anvisa) também proíbe a comercialização de suplementos alimentares com promessas de prevenção, tratamento ou cura de doenças, uma vez que, ao contrário de medicamentos, essas substâncias não passam por testes clínicos de segurança e eficácia. Em nota, a Anvisa informou que não localizou em seu banco de dados suplementos alimentares ou medicamentos regularizados com os nomes de seis dos sete produtos identificados nesse esquema: Alphasin, NervoCureMax, Black Cure, Versa Pharma H7, Fig Black e Taurina Max. Desde 1º de setembro deste ano, quando terminou o prazo de adequação às novas regras de regularização de alimentos, todos os suplementos alimentares comercializados no país precisam estar regularizados junto à agência. Especialistas alertam que as práticas identificadas na investigação podem atrasar o diagnóstico de doenças graves, incentivar o abandono de tratamentos médicos e expor os consumidores aos riscos do uso indiscriminado de suplementos. Desconfia que uma consulta é falsa? Denúncias podem ser encaminhadas pela plataforma Fala.BR ou presencialmente ao Conselho Regional de Medicina (CRM) mais próximo. Guarde prints das conversas, áudios, anúncios e comprovantes de pagamento para auxiliar na investigação. Suspeitas de exercício ilegal da medicina também podem ser denunciadas à Polícia Civil e ao Ministério Público. Empresas orientam revendedores com roteiros de vendas e simulação de consultas especializadas A Lupa identificou duas empresas associadas a dois dos sete suplementos identificados. Elas disponibilizam a vendedores afiliados — pessoas que recebem comissões pelas vendas —, materiais com orientações para simular atendimentos de saúde. Os roteiros, armazenados em pastas do Google Drive, são distribuídos por diferentes canais. São elas: a Maker Digital, empresa de comércio varejista e marketing, que utiliza um site próprio, um grupo no Telegram e as plataformas de marketing de afiliados Monetizze, Braip e Logzz; e a Gabriel Luiz Investiment Holding, empresa de treinamento e promoção de vendas, recorre à Braip e a um grupo de WhatsApp voltado aos afiliados. Em um dos áudios disponibilizados pela Maker Digital para a comercialização do Alphasin, uma voz masculina se apresenta como “Dr. Gabriel Molina”, representante do laboratório Alphazenta, e atribui ao suplemento a capacidade de a",
+          "manchete": false
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Escala seis por um: STF atinge cinco a zero.",
+    "gancho_tela": "5 a 0 no STF",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Atenção: o Supremo Tribunal Federal chegou a cinco votos a zero para manter o início da transição da escala seis por um para esta quarta-feira, dezesseis de dezembro. O placar parcial no plenário virtual teve votos de Flávio Dino, Alexandre de Moraes, Cármen Lúcia, Gilmar Mendes e Cristiano Zanin.",
+        "tela": "STF mantém início da escala 6x1",
+        "editoria": "Brasil",
+        "destaque": "5 a 0",
+        "imagens": [
+          "brazilian supreme court building",
+          "working office desk in brazil"
+        ],
+        "imagem_ia": "modern corporate office in Brazil with a desk and calendar, soft natural lighting",
+        "contexto": "",
+        "imagem_prompt": "brazilian supreme court building"
+      },
+      {
+        "noticia": 3,
+        "fala": "E tem mais na economia. Segundo a ata do Copom divulgada nesta terça-feira, o Banco Central fechou a porta para cortes na taxa Selic no curto prazo, refletindo inflação desancorada e pressões fiscais.",
+        "tela": "Copom fecha porta para cortes",
+        "editoria": "economia",
+        "destaque": "Taxa Selic",
+        "imagens": [
+          "brazilian currency real coins",
+          "financial graph on a screen"
+        ],
+        "imagem_ia": "financial charts on a monitor screen in a modern office, green and red lines",
+        "contexto": "sem cortes no curto prazo",
+        "imagem_prompt": "brazilian currency real coins"
+      },
+      {
+        "noticia": 2,
+        "fala": "No mundo político, o presidente Lula foi o único líder de um país membro do G vinte presente nos Estados Unidos que não compareceu ao jantar oferecido por Donald Trump.",
+        "tela": "Lula falta a jantar de Trump",
+        "editoria": "política",
+        "destaque": "Único ausente",
+        "imagens": [
+          "washington dc capitol building exterior",
+          "formal dinner table setup"
+        ],
+        "imagem_ia": "white house exterior view in washington dc during evening time with warm lights",
+        "contexto": "líder do G20 não foi ao jantar",
+        "imagem_prompt": "washington dc capitol building exterior"
+      },
+      {
+        "noticia": 4,
+        "fala": "E olha só o tempo: a Climatempo avisa que o Brasil deve receber a passagem de cinco frentes frias até o Natal, mas o calor e a umidade continuam predominando no país.",
+        "tela": "Cinco frentes frias até o Natal",
+        "editoria": "Brasil",
+        "destaque": "5 frentes frias",
+        "imagens": [
+          "sunny day with clouds in brazil",
+          "weather forecast map on screen"
+        ],
+        "imagem_ia": "sunny tropical beach in Brazil with bright blue sky and some white clouds",
+        "contexto": "",
+        "imagem_prompt": "sunny day with clouds in brazil"
+      }
+    ],
+    "titulo": "STF mantém escala 6x1 e Copom segura Selic | Giro 60",
+    "descricao": "Supremo atinge cinco a zero para manter escala 6x1 e Copom fecha porta para cortes na Selic. Confira o resumo do dia.",
+    "pergunta": "Você acha que a escala seis por um vai mudar a sua rotina? 👇",
+    "hashtags": [
+      "escala6x1",
+      "stf",
+      "economia",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 69,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-15T18:37:13.582Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-15T18:43:08.331Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- número e"
+    },
+    {
+      "ts": "2026-12-15T18:43:13.520Z",
+      "acao": "revisor: aprovar depois de 1 correção(ões)"
+    },
+    {
+      "ts": "2026-12-15T18:43:13.523Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-15T18:43:13.524Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 1,
+    "passos": [
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-15T18:43:13.520Z"
+  },
+  "versao": 2,
+  "aprovada_em": "2026-12-15T18:43:13.523Z",
+  "producao_pedida": "2026-12-15T18:43:13.523Z"
+}
