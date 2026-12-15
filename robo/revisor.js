@@ -292,6 +292,7 @@ async function reconferir(cfg, pauta) {
 // ------------------------------------------------------------------ o agente da pauta
 // Revisa, corrige, corta e decide. Grava tudo em pauta.revisor (fica no histórico do giro).
 async function revisarPauta(cfg, pauta) {
+  cfg = r.cfgDoFormato(cfg, pauta);   // checagem do viral: 1 notícia basta, duração de 70 a 110 s
   const { refazerRoteiro } = require('./pautas');
   let tentativas = 0;
   const passos = [];

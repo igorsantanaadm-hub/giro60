@@ -12,6 +12,7 @@ com o Jararaca e o Sabia Não? tudo o que usa a mesma conta ou a mesma chave. Es
 | **Groq** (reserva da IA) | grátis, sem cartão (console.groq.com) | por modelo: ~30 pedidos/min, 1.000/dia, 8.000 tokens/min, 200 mil tokens/dia (gpt-oss-120b; dez/2026) | só quando o Gemini falha: até ~40 chamadas no dia ruim; quadros do vídeo: 1 chamada por notícia (qwen3.8-27b, 3 imagens) | 01/12/2026 |
 | Kokoro (voz reserva) | grátis | roda no servidor do Actions (modelo em cache) | — | 24/11/2026 |
 | **Tavily** (busca das matérias) | grátis | **1.000 créditos/mês por conta** | 1 a 2 créditos por notícia checada, até 10 por edição ≈ **300 a 500/mês**; em dia fraco as rodadas extras checam até +16 (01/12/2026) | 24/11/2026 |
+| **Tavily** (checagem do viral, 15/12/2026) | grátis | mesma cota acima | até 6 notícias checadas (+4 na rodada extra) por vídeo, 3 vídeos por semana ≈ **80 a 130 créditos/mês a mais** | 15/12/2026 |
 | **GitHub Actions** | grátis (repo privado) | **2.000 min/mês por conta, somando todos os robôs** | pautas ~4 min × 2, produção ~6 min × 2, cliques ~1 min × ~12, segurança 8/dia ≈ **900 a 1.200 min/mês** | 24/11/2026 |
 | Pexels / Pixabay (fotos) | grátis, mesmas chaves do Jararaca | Pexels: 200 pedidos/hora; Pixabay: 100 por minuto | ~5 a 10 por vídeo | 24/11/2026 |
 | Google News e feeds RSS | grátis, sem chave | o Google recusa muitos pedidos juntos (por isso o robô espera 1,5 s entre os feeds) | 12 feeds × 2 | 24/11/2026 |

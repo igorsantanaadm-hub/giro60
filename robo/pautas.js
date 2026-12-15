@@ -69,7 +69,7 @@ async function coletar(cfg, usados, agora = Date.now()) {
 }
 
 // ------------------------------------------------------------------ 2. triagem
-async function triagem(cfg, candidatos, usados) {
+async function triagem(cfg, candidatos, usados, sistema = P.TRIAGEM) {   // sistema: P.TRIAGEM_VIRAL na checagem do viral
   const schema = { type: 'OBJECT', properties: { itens: { type: 'ARRAY', items: { type: 'OBJECT', properties: {
     id: { type: 'INTEGER' }, nota: { type: 'INTEGER' }, assunto: { type: 'STRING' }, editoria: { type: 'STRING', enum: cfg.editorias },
     violencia: { type: 'BOOLEAN' },
@@ -83,7 +83,7 @@ async function triagem(cfg, candidatos, usados) {
       (usados.length ? '\n\nASSUNTOS JÁ USADOS NOS ÚLTIMOS GIROS:\n' + usados.slice(-40).map(u => '- ' + u.slice(0, 140)).join('\n') : '') +
       '\n\nMANCHETES:\n' + parte.map(x => '[' + x.id + '] (' + x.veiculo + ') ' + x.titulo).join('\n');
     try {
-      const resp = await s.gemini(cfg, P.TRIAGEM, pedido, schema, 0.2, 'Triagem ' + lotes);
+      const resp = await s.gemini(cfg, sistema, pedido, schema, 0.2, 'Triagem ' + lotes);
       for (const x of resp.itens || []) if (parte.some(p => p.id === Number(x.id))) notas.set(Number(x.id), x);
     } catch (e) { falhas++; c.log('triagem do lote ' + lotes + ' falhou: ' + e.message); }
   }
@@ -172,6 +172,7 @@ function blocoNoticias(noticias) {
 }
 
 async function escrever(cfg, noticias, edicao, extra) {
+  if (edicao && edicao.formato === 'viral') return escreverViral(r.cfgDoFormato(cfg, edicao), noticias, extra);
   const schema = { type: 'OBJECT', properties: {
     gancho_fala: { type: 'STRING' }, gancho_tela: { type: 'STRING' },
     cenas: { type: 'ARRAY', items: { type: 'OBJECT', properties: {
@@ -205,6 +206,35 @@ async function escrever(cfg, noticias, edicao, extra) {
   return k;
 }
 
+// 🔎 Checagem do que viralizou (15/12/2026): a IA escolhe 1 das notícias checadas e conta em 4 capítulos
+async function escreverViral(cfg, noticias, extra) {
+  const capitulo = { type: 'OBJECT', properties: { fala: { type: 'STRING' }, tela: { type: 'STRING' }, destaque: { type: 'STRING' },
+    contexto: { type: 'STRING' }, imagens: { type: 'ARRAY', items: { type: 'STRING' } }, imagem_ia: { type: 'STRING' } },
+    required: ['fala', 'tela', 'destaque', 'imagens', 'imagem_ia'] };
+  const schema = { type: 'OBJECT', properties: { noticia: { type: 'INTEGER' }, gancho_fala: { type: 'STRING' }, gancho_tela: { type: 'STRING' },
+    capitulos: { type: 'ARRAY', items: capitulo }, titulo: { type: 'STRING' }, descricao: { type: 'STRING' }, pergunta: { type: 'STRING' },
+    hashtags: { type: 'ARRAY', items: { type: 'STRING' } } },
+    required: ['noticia', 'gancho_fala', 'gancho_tela', 'capitulos', 'titulo', 'descricao', 'pergunta', 'hashtags'] };
+  const serie = r.SERIES.viral;
+  const edsCartao = Array.isArray(cfg.cartoes) ? cfg.cartoes : Object.keys(cfg.cartoes || {});
+  const pedido = 'FECHAMENTO FIXO (já incluído pelo sistema, conte no tempo): "' + serie.fala + '"\n\n' + blocoNoticias(noticias) +
+    (edsCartao.length ? '\n\nCARTÃO (tela sem foto, com o destaque grande): editorias ' + edsCartao.join(', ') +
+      '. Se escolher uma notícia dessas editorias, destaque e contexto são obrigatórios em TODOS os capítulos.' : '') + (extra ? '\n\n' + extra : '');
+  const sistema = P.ROTEIRO_VIRAL.replace(/\{MIN\}/g, cfg.duracao_min_seg || 70).replace(/\{MAX\}/g, cfg.duracao_max_seg || 110);
+  return arrumarRoteiroViral(await s.gemini(cfg, sistema, pedido, schema, 0.6, 'Roteiro do viral'), noticias);
+}
+
+// O código confere o roteiro do viral (puro, testável): 1 notícia que existe, 4 capítulos com o nome fixo de cada um
+function arrumarRoteiroViral(k, noticias) {
+  const tema = noticias.find(n => n.n === Number(k.noticia)) || noticias[0] || {};
+  const caps = (k.capitulos || []).slice(0, r.CAPITULOS_VIRAL.length);
+  k.cenas = caps.map((x, i) => Object.assign({}, x, { noticia: tema.n, editoria: tema.editoria || '', capitulo: r.CAPITULOS_VIRAL[i] }));
+  delete k.capitulos; delete k.noticia;
+  k = arrumarRoteiro(k, noticias, r.SERIES.viral, r.CAPITULOS_VIRAL.length);
+  k.formato = 'viral';
+  return k;
+}
+
 // Números das notícias pedidas pelo /pauta que ficaram sem cena no roteiro (puro, testável)
 function pedidasFora(roteiro, noticias) {
   return noticias.filter(n => n.pedido && !(roteiro.cenas || []).some(x => x.noticia === n.n)).map(n => n.n);
@@ -212,12 +242,13 @@ function pedidasFora(roteiro, noticias) {
 
 // O código confere o que a IA devolveu (puro, testável): só notícias que existem, sem repetir, na ordem de impacto
 // que a IA escolheu; termos de foto em lista (1 a 3); fechamento da série; nome do canal.
-function arrumarRoteiro(k, noticias, serie) {
-  const vistas = new Set();
+// porNoticia: quantas cenas a MESMA notícia pode ter (1 no giro; 4 na checagem do viral, uma por capítulo).
+function arrumarRoteiro(k, noticias, serie, porNoticia = 1) {
+  const vistas = new Map();
   k.cenas = (k.cenas || []).filter(x => {
     const n = Number(x.noticia);
-    if (!noticias.some(y => y.n === n) || vistas.has(n)) return false;
-    vistas.add(n); x.noticia = n; return true;
+    if (!noticias.some(y => y.n === n) || (vistas.get(n) || 0) >= porNoticia) return false;
+    vistas.set(n, (vistas.get(n) || 0) + 1); x.noticia = n; return true;
   });
   for (const x of k.cenas) {
     x.imagens = (Array.isArray(x.imagens) ? x.imagens : [x.imagem_prompt]).map(s2 => String(s2 || '').trim()).filter(Boolean).slice(0, 3);
@@ -234,7 +265,8 @@ function arrumarRoteiro(k, noticias, serie) {
 
 // Notícias que entraram no roteiro (na ordem dele) e as que a IA deixou de fora (ficam guardadas para um ajuste)
 function separarNoticias(todas, roteiro) {
-  const usadas = (roteiro.cenas || []).map(x => todas.find(n => n.n === x.noticia)).filter(Boolean);
+  // sem repetir: na checagem do viral a mesma notícia tem 4 capítulos, mas conta uma vez só
+  const usadas = [...new Set((roteiro.cenas || []).map(x => todas.find(n => n.n === x.noticia)).filter(Boolean))];
   return { usadas, fora: todas.filter(n => !usadas.includes(n)) };
 }
 
@@ -261,6 +293,7 @@ async function revisar(cfg, roteiro, noticias) {
 // Ajuste pedido pelo Telegram (novo gancho, mais curto, instrução livre): reescreve e reconfere.
 // Os fatos e as fontes nunca mudam: só o texto.
 async function refazerRoteiro(cfg, pauta, instrucao) {
+  cfg = r.cfgDoFormato(cfg, pauta.edicao);   // a checagem do viral tem as próprias regras de duração
   const todas = (pauta.noticias || []).concat(pauta.noticias_fora || []);   // pode trazer de volta uma que ficou de fora
   const novo = await escrever(cfg, todas, pauta.edicao,
     'ROTEIRO ATUAL (JSON):\n' + JSON.stringify(pauta.roteiro) + '\n\nPEDIDO DE AJUSTE DO DONO DO CANAL: ' + instrucao +
@@ -309,15 +342,20 @@ function formatarPauta(p) {
 
 // ------------------------------------------------------------------ principal
 async function principal() {
-  const cfg = c.lerConfig();
+  let cfg = c.lerConfig();
   const agora = new Date();
   const hoje = agora.toISOString();
   // Rodando pelo botão (Run workflow), FORCAR=true: sempre gera, para a próxima edição.
   // Rodada automática (largada, cron de reserva, novo giro pedido pelo editor): a edição é a da largada (agenda.edicaoDaRodada);
   // chegou tarde para ela, não monta nada (07/12/2026: cron atrasado da manhã montava o giro da noite às 7h37).
   const manual = process.env.FORCAR === 'true';
-  const edicao = manual ? ag.proximaEdicao(cfg, agora) : ag.edicaoDaRodada(cfg, agora);
-  if (!edicao) { c.log('sem edição no config.yml; nada a fazer'); return; }
+  // botão com formato "viral": monta a checagem do viral para o próximo dia dela (para testar fora do horário)
+  const edicao = manual ? (process.env.FORMATO === 'viral' ? ag.edicaoViral(cfg, agora, true) : ag.proximaEdicao(cfg, agora)) : ag.edicaoDaRodada(cfg, agora);
+  if (!edicao) { c.log('nenhuma edição para esta rodada (a largada do viral só trabalha nos dias dele); nada a fazer'); return; }
+  // 🔎 checagem do viral (15/12/2026): mesmo caminho do giro, com as regras dela (config.yml → viral)
+  const viral = edicao.formato === 'viral';
+  const cfgGiro = cfg;
+  cfg = r.cfgDoFormato(cfg, edicao);
   if (!manual && edicao.atrasada) {
     c.log('rodada atrasada: a edição da ' + edicao.nome + ' (' + ag.diaHoraBR(edicao.publicar_em) + ') já está em cima da hora; ' +
       'o giro da edição seguinte começa na largada dela'); return;
@@ -331,7 +369,7 @@ async function principal() {
     const { candidatos, falhas, lidas } = await coletar(cfg, usados);
     if (!candidatos.length) throw new Error('nenhuma manchete nova (' + lidas + ' lidas; feeds com falha: ' + (falhas.join(', ') || 'nenhum') + ')');
     passo = 'triagem';
-    const escolhidas = await triagem(cfg, candidatos, usados);
+    const escolhidas = await triagem(cfg, candidatos, usados, viral ? P.TRIAGEM_VIRAL : P.TRIAGEM);
 
     // 3. checagem, uma notícia por vez, até completar o giro
     let falhasIA = 0;   // checagens seguidas que falharam por causa da IA (Google sobrecarregado)
@@ -341,7 +379,8 @@ async function principal() {
     // Notícias pedidas pelo /pauta (03/12/2026): já passaram na MESMA checagem e ainda não estragaram. Entram primeiro,
     // e escolherNoticias e o roteiro as mantêm (a IA só escolhe a posição). Nunca mais que o máximo do giro.
     passo = 'notícias pedidas';
-    const pedidos = (await require('./encomenda').pedidosDoGiro(cfg, lerPautas(), agora)).slice(0, meta);
+    // (a checagem do viral não leva notícia pedida: ela é de um assunto só)
+    const pedidos = viral ? [] : (await require('./encomenda').pedidosDoGiro(cfgGiro, lerPautas(), agora)).slice(0, meta);
     const aprovadas = pedidos.map(p => Object.assign({}, p.noticia, { pedido: p.id }));
     for (const n of aprovadas) checadas.add(r.norm(n.manchete).slice(0, 70));
     if (pedidos.length) c.log(pedidos.length + ' notícia(s) pedida(s) pelo /pauta entram neste giro: ' + pedidos.map(p => p.id).join(', '));
@@ -390,7 +429,7 @@ async function principal() {
       const ja = new Set(candidatos.map(x => r.norm(x.titulo).slice(0, 70)));
       const mais = (await coletar(Object.assign({}, cfg, { janela_horas: horas }), usados)).candidatos
         .filter(x => !ja.has(r.norm(x.titulo).slice(0, 70)));
-      if (mais.length) await checarLista(ordemDeChecagem(await triagem(cfg, mais, usados), extras));
+      if (mais.length) await checarLista(ordemDeChecagem(await triagem(cfg, mais, usados, viral ? P.TRIAGEM_VIRAL : P.TRIAGEM), extras));
     }
     if (aprovadas.length < minimo) {
       await c.telegram('📰 Giro 60 — edição da ' + edicao.nome + ' (' + c.dataBR() + ')\nSó ' + aprovadas.length + ' notícia(s) passaram na checagem ' +
@@ -406,7 +445,7 @@ async function principal() {
     const { usadas: noticias, fora: noticiasFora } = separarNoticias(candidatas, roteiro);
     const id = c.novoId(proximoNumero(agora), agora);
     const pauta = {
-      id, criada_em: hoje, status: 'aguardando', categoria: 'giro', edicao,
+      id, criada_em: hoje, status: 'aguardando', categoria: viral ? 'viral' : 'giro', edicao,
       // vale X horas depois de criado, e nunca menos que 1 h depois do horário da edição (giro feito à mão de manhã para a noite)
       vence_em: new Date(Math.max(agora.getTime() + (cfg.validade_horas || 9) * 3600000, Date.parse(edicao.publicar_em) + 3600000)).toISOString(),
       tema: noticias.map(n => n.assunto).join(' · '),
@@ -487,5 +526,5 @@ async function principal() {
 }
 
 if (require.main === module) principal();
-module.exports = { arrumarRoteiro, separarNoticias, principal, coletar, formatarPauta, escrever, revisar, refazerRoteiro, assuntosUsados, proximoNumero, ordemDeChecagem, jaTemGiro, blocoNoticias,
+module.exports = { arrumarRoteiro, arrumarRoteiroViral, escreverViral, separarNoticias, principal, coletar, formatarPauta, escrever, revisar, refazerRoteiro, assuntosUsados, proximoNumero, ordemDeChecagem, jaTemGiro, blocoNoticias,
   lerPautas, pesquisarNoticia, checar, noticiaAprovada, pedidasFora };

@@ -3,6 +3,9 @@
 ## O que é este repositório
 Robô que produz **2 giros de notícias por dia** (manhã e noite) para o canal **Giro 60**: um vídeo vertical de ~60 s
 com 3 a 5 notícias, na ordem de impacto, narrado por IA, com fotos ilustrativas de banco de imagens.
+**Checagem do viral (15/12/2026, em teste):** 3º vídeo, só terça, quinta e sábado às 12h30 (`config.yml → viral`): UM assunto
+que está circulando, em 4 capítulos (O susto, A explicação, Até onde vai, O que muda), 70 a 110 s, com as agências de
+checagem como fonte extra. Mesma checagem do giro; boato de briga política fica de fora; boato nunca é dito como fato.
 Publica no Instagram e no Facebook (API da Meta) e no YouTube e no TikTok (Buffer). Quem aprova é o **editor**
 (agente revisor, `robo/revisor.js`); o Igor só recebe os avisos no Telegram.
 

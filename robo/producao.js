@@ -152,7 +152,7 @@ async function imagemDaCena(pauta, cena, n, termo, destino, usadas, cfg = c.lerC
 // ------------------------------------------------------------------ principal
 async function produzir(pauta, pasta, opcoes = {}) {
   const k = pauta.roteiro;
-  const cfg = c.lerConfig();
+  const cfg = r.cfgDoFormato(c.lerConfig(), pauta);   // checagem do viral: duração própria (config.yml → viral)
   const blocos = montarBlocos(k);
 
   // 1. narração: uma gravação por bloco (define a duração de tudo)
@@ -230,7 +230,7 @@ async function produzir(pauta, pasta, opcoes = {}) {
   const ed = pauta.edicao || {};
   const rotulo = new Intl.DateTimeFormat('pt-BR', { timeZone: c.FUSO, weekday: 'short', day: '2-digit', month: '2-digit' })
     .format(ed.publicar_em ? new Date(ed.publicar_em) : new Date()) + (ed.nome ? ' · ' + ed.nome : '');
-  const rotuloFechamento = ag.edicoes(cfg).map(e => 'às ' + e.texto.replace(':', 'h')).join(' e ');
+  const rotuloFechamento = ag.edicoes(cfg).map(e => 'às ' + e.texto.replace(':', 'h')).join(' e ');   // só os 2 giros diários
   const principal = (k.cenas || [])[0] || {};
   // dados de cada tela (os mesmos nos dois caminhos: animado e parado). A abertura segue a 1ª notícia (foto ou cartão).
   const dadosDe = s => {
@@ -238,6 +238,7 @@ async function produzir(pauta, pasta, opcoes = {}) {
     const base = cena || (s.tipo === 'gancho' ? principal : null);
     const cartao = s.tipo === 'fechamento' ? null : (cena ? cartoes[s.cena] : cartoes[0]) || null;
     return { tela: s.tela, editoria: cena ? cena.editoria : (cartao ? principal.editoria : ''), indice: s.cena + 1, total,
+      capitulo: cena ? cena.capitulo || '' : '',   // checagem do viral: "O susto", "A explicação"... no lugar da editoria
       rotulo: s.tipo === 'fechamento' ? rotuloFechamento : rotulo, serie: k.serie || '',
       destaque: base ? base.destaque : '', contexto: cartao && base ? base.contexto || '' : '', cartao,
       fonte: cena ? fonteDaCena(cena) : '',
@@ -370,7 +371,7 @@ async function principal() {
       return;
     }
     // agente revisor (config.yml → revisor): confere o vídeo no lugar do Igor
-    const cfg = c.lerConfig();
+    const cfg = r.cfgDoFormato(c.lerConfig(), pauta);
     const rv = require('./revisor');
     const modoRev = rv.modo(cfg);
     let decisao = modoRev === 'desligado' ? null : rv.decidirVideo(pauta, res, cfg);   // 1º a checagem técnica (código)

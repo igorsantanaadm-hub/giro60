@@ -64,3 +64,9 @@
 - A Central (só lê) passa a avisar antes de faltar vídeo. Novo `robo/cotas.js` (igual no Sabia, Giro 60, VARzeiro e E Você?): conta imagens da Cloudflare (58 neurons por imagem, 10 mil/dia), Gemini texto e voz, Groq, Tavily e Pixabay, e anota `esgotada_em` quando o serviço diz que a cota do dia/mês acabou.
 - `producao`: vídeo montado zera `falhas_seguidas`; cada produção que falha soma. Grava sozinho no fim de cada rodada; o `git add ... dados` que já existe leva o arquivo junto. Formato: `central/docs/formatos.md` → "Vigia de riscos".
 - "conta" é um apelido (serviço + 6 letras embaralhadas da chave, ex.: `gemini-3fa9c1`), nunca a chave: chave igual em robôs diferentes = mesmo apelido = a Central mostra a cota dividida. 100 testes.
+
+## 15/12/2026 — 🔎 "Checagem do viral": 3º vídeo do dia, em teste (ter, qui e sáb, 12h30)
+- Base: reels do @explicadinho.br ("imposto do pecado", ~58× a mediana do perfil). 1 assunto que está circulando, em 4 capítulos com nome fixo na tela (O susto, A explicação, Até onde vai, O que muda), 70 a 110 s; fecho "Manda esse vídeo pra quem recebeu essa história".
+- Mesmo caminho do giro (`edicao.formato: 'viral'`, `r.cfgDoFormato`): coleta com os feeds de sempre + Aos Fatos, Lupa e Estadão Verifica (RSS grátis), triagem própria (`TRIAGEM_VIRAL`: boato de bolso/saúde/serviço; boato de briga política = nota baixa), mesma checagem, roteiro `ROTEIRO_VIRAL` (boato nunca dito como fato).
+- Agenda: largada 10h37 (Cloudflare + cron de reserva só ter/qui/sáb); fora dos dias, a rodada não faz nada. O viral fica FORA de `edicoes()`: botões de agenda, /pauta e "próximo livre" continuam com os 2 giros. Teste manual: "Pautas" → Run workflow → formato viral.
+- Corrigido junto: asterisco de fechar antes de pontuação ("*taxado*?") aparecia na tela. Tela final sem "Checadas em 2 veículos" (pedido do Igor): agora "Todo dia às 07h30 e 18h30". 103 testes. Tavily: ~100 créditos/mês a mais (docs/custos.md).

@@ -10,6 +10,8 @@ on:
     - cron: '37 18 * * *'   # 15h37: giro da NOITE (publica 18h30)
     - cron: '17 19 * * *'   # 16h17: repescagem da noite
     - cron: '47 19 * * *'   # 16h47: 2ª repescagem da noite
+    - cron: '37 13 * * 2,4,6'   # 10h37 de ter, qui e sáb: CHECAGEM DO VIRAL (publica 12h30; config.yml → viral)
+    - cron: '17 14 * * 2,4,6'   # 11h17: repescagem do viral
   repository_dispatch:      # 🏁 largada: a recepção da Cloudflare chama no minuto certo (02/12/2026); o cron acima fica de reserva
     types: [largada]
   workflow_dispatch:        # botão "Run workflow" para gerar um giro agora (vale para a próxima edição)
@@ -18,6 +20,12 @@ on:
         description: 'Deixe "manual". (O robô usa "editor" quando descarta um giro e busca outro da mesma edição.)'
         required: false
         default: manual
+      formato:
+        description: 'giro = o de sempre (próxima edição); viral = monta a checagem do viral para o próximo dia dela'
+        required: false
+        default: giro
+        type: choice
+        options: [giro, viral]
 
 permissions:
   contents: write           # para salvar o giro e a memória de assuntos no repositório
@@ -58,6 +66,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           # botão = gera para a próxima edição; largada, crons e o editor = edição da largada (correção de 07/12)
           FORCAR: ${{ github.event_name == 'workflow_dispatch' && inputs.origem != 'editor' }}
+          FORMATO: ${{ inputs.formato }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}                # agente revisor: chamar a produção do vídeo
         run: node robo/pautas.js
 

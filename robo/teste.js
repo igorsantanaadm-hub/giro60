@@ -113,6 +113,58 @@ t('segredo: falta de segredo dá erro claro (sem mostrar valor nenhum)', () => {
   assert.throws(() => c.segredo('SEGREDO_QUE_NAO_EXISTE'), /falta o segredo SEGREDO_QUE_NAO_EXISTE/);
 });
 
+// ================================================================== 🔎 checagem do que viralizou (15/12/2026)
+t('viral: largada das 10h37 monta a checagem só na terça, quinta e sábado; os giros não mudam', () => {
+  const ter = agd.edicaoDaRodada(cfg, new Date('2026-12-15T13:37:00Z'));   // terça, 10h37
+  assert.deepStrictEqual([ter.nome, ter.formato, ter.publicar_em, ter.atrasada], ['checagem do viral', 'viral', '2026-12-15T15:30:00.000Z', false]);
+  assert.strictEqual(agd.edicaoDaRodada(cfg, new Date('2026-12-15T14:17:00Z')).formato, 'viral');   // repescagem 11h17
+  assert.strictEqual(agd.edicaoDaRodada(cfg, new Date('2026-12-14T13:37:00Z')), null);              // segunda: nada
+  assert.strictEqual(agd.edicaoDaRodada(cfg, new Date('2026-12-15T08:37:00Z')).nome, 'manhã');
+  assert.strictEqual(agd.edicaoDaRodada(cfg, new Date('2026-12-15T18:37:00Z')).nome, 'noite');
+  // fora dos botões de agenda e do /pauta: as edições continuam 2
+  assert.deepStrictEqual(agd.edicoes(cfg).map(e => e.texto), ['07:30', '18:30']);
+  // botão "Run workflow" com formato viral: o próximo dia dela (terça 15h → quinta 17/12)
+  assert.strictEqual(agd.edicaoViral(cfg, new Date('2026-12-15T18:00:00Z'), true).publicar_em, '2026-12-17T15:30:00.000Z');
+  assert.strictEqual(agd.edicaoViral(Object.assign({}, cfg, { viral: Object.assign({}, cfg.viral, { ligado: false }) }), new Date('2026-12-15T13:37:00Z')), null);
+  // a largada do viral está nas largadas da Cloudflare e no cron de reserva
+  assert.ok(cfg.largadas.includes(cfg.viral.largada));
+  assert.ok(fs.readFileSync(path.join(__dirname, '..', '.github', 'workflows', 'pautas.yml'), 'utf8').includes("'37 13 * * 2,4,6'"));
+});
+
+t('viral: regras próprias (1 assunto, 70 a 110 s, agências de checagem) só na pauta do viral', () => {
+  const ed = agd.edicaoDaRodada(cfg, new Date('2026-12-15T13:37:00Z'));
+  const cv = r.cfgDoFormato(cfg, ed);
+  assert.deepStrictEqual([cv.noticias_minimo, cv.cenas_por_noticia, cv.duracao_min_seg, cv.duracao_max_seg], [1, 4, 70, 110]);
+  assert.ok(cv.fontes.some(f => f.nome === 'Aos Fatos') && cv.fontes.length === cfg.fontes.length + cfg.viral.fontes.length);
+  assert.strictEqual(r.cfgDoFormato(cfg, { edicao: ed }).duracao_max_seg, 110);   // também pela pauta
+  assert.strictEqual(r.cfgDoFormato(cfg, { nome: 'noite' }), cfg);                 // giro: nada muda
+  assert.strictEqual(r.serieDaEdicao('checagem do viral').nome, 'Checagem do viral');
+});
+
+t('viral: o roteiro vira 4 capítulos da MESMA notícia, com o nome de cada capítulo na tela', () => {
+  const p = pautaTeste();
+  const cap = (fala, destaque) => ({ fala, tela: 'Tela *um*', destaque, contexto: 'c', imagens: ['phone screen'], imagem_ia: 'a phone on a table' });
+  const k = pa.arrumarRoteiroViral({ noticia: 2, gancho_fala: 'O Pix vai ser taxado? Calma.', gancho_tela: 'Pix *taxado*?',
+    capitulos: [cap('um', ''), cap('dois', 'R$ 5 mil'), cap('três', ''), cap('quatro', ''), cap('cinco sobra', '')],
+    titulo: 'Pix taxado? O que é verdade | Giro sessenta', descricao: 'd', pergunta: 'Você recebeu? 👇', hashtags: ['pix'] }, p.noticias);
+  assert.strictEqual(k.cenas.length, 4);
+  assert.ok(k.cenas.every(x => x.noticia === 2 && x.imagem_prompt === 'phone screen'));
+  assert.deepStrictEqual(k.cenas.map(x => x.capitulo), ['O susto', 'A explicação', 'Até onde vai', 'O que muda']);
+  assert.strictEqual(k.fechamento_fala, r.SERIES.viral.fala);
+  assert.strictEqual(k.titulo, 'Pix taxado? O que é verdade | Giro 60');
+  assert.strictEqual(k.formato, 'viral');
+  // a notícia conta 1 vez só no giro (as outras ficam de fora)
+  const sep = pa.separarNoticias(p.noticias, k);
+  assert.deepStrictEqual(sep.usadas.map(n => n.n), [2]);
+  // número inventada? cai na 1ª notícia, nunca some
+  assert.strictEqual(pa.arrumarRoteiroViral({ noticia: 99, capitulos: [cap('a', '')] }, p.noticias).cenas[0].noticia, p.noticias[0].n);
+  // na tela, a etiqueta é o capítulo
+  const html = v.htmlAnimado({ tipo: 'cena', duracao: 3, dados: { tela: 'Tela *um*', editoria: 'brasil', capitulo: 'O susto', indice: 1, total: 4 }, legendas: [], fotos: [] });
+  assert.ok(html.includes('• O SUSTO'));
+  // o asterisco antes do "?" não aparece na tela
+  assert.deepStrictEqual(v.palavrasDaManchete('Pix vai ser *taxado*?').map(w => [w.p, w.am]), [['Pix', false], ['vai', false], ['ser', false], ['taxado?', true]]);
+});
+
 // ================================================================== edições e agenda
 t('edições: pautas das 5h37 são da manhã (7h30); das 15h37 são da noite (18h30)', () => {
   const manha = agd.edicaoDaRodada(cfg, new Date('2026-11-24T08:37:00Z'));      // 5h37 de Brasília
@@ -132,8 +184,9 @@ t('edições: cron atrasado da manhã NÃO monta o giro da noite (bug de G261205
   // às 7h15 também é tarde (menos de 20 min para as 7h30); às 6h47 ainda dá
   assert.strictEqual(agd.edicaoDaRodada(cfg, new Date('2026-12-05T10:15:00Z')).atrasada, true);
   assert.strictEqual(agd.edicaoDaRodada(cfg, new Date('2026-12-05T09:47:00Z')).atrasada, false);
-  // às 11h (meio do dia), ainda é a rodada da manhã: atrasada, e nunca a noite
-  assert.strictEqual(agd.edicaoDaRodada(cfg, new Date('2026-12-05T14:00:00Z')).nome, 'manhã');
+  // às 11h (meio do dia), nunca a noite: na sexta é a rodada da manhã (atrasada); no sábado é a da checagem do viral (15/12)
+  assert.strictEqual(agd.edicaoDaRodada(cfg, new Date('2026-12-04T13:00:00Z')).nome, 'manhã');
+  assert.strictEqual(agd.edicaoDaRodada(cfg, new Date('2026-12-05T14:00:00Z')).nome, 'checagem do viral');
   // a largada da Cloudflare pode chegar uns segundos antes das 15h37: já vale a noite
   const cedo = agd.edicaoDaRodada(cfg, new Date('2026-12-05T18:36:50Z'));
   assert.deepStrictEqual([cedo.nome, cedo.publicar_em, cedo.atrasada], ['noite', '2026-12-05T21:30:00.000Z', false]);
@@ -743,7 +796,8 @@ t('resumo diário: mostra os giros do dia e avisa aprovado sem vídeo', () => {
   const travada = Object.assign(pautaTeste(), { id: 'G261124-2', status: 'aprovada', aprovada_em: '2026-11-24T19:00:00Z',
     criada_em: '2026-11-24T18:37:00Z', vence_em: '2026-11-25T03:37:00Z', edicao: { nome: 'noite', publicar_em: '2026-11-24T21:30:00Z' } });
   const txt = rt.resumo([noAr, travada], cfg, new Date('2026-11-25T00:37:00Z'));
-  assert.ok(txt.includes('Giros de hoje: 2 de 2') && txt.includes('G261124-1 (manhã): 🚀 no ar'));
+  // 24/11/2026 foi terça: dia de checagem do viral, então são 3 vídeos no dia
+  assert.ok(txt.includes('Giros de hoje: 2 de 3') && txt.includes('G261124-1 (manhã): 🚀 no ar'));
   assert.ok(txt.includes('sem vídeo: G261124-2'), txt);
 });
 
@@ -1208,7 +1262,9 @@ t('largada: cada horário do config.yml tem o cron de reserva no pautas.yml (Bra
   assert.ok(Array.isArray(cfg.largadas) && cfg.largadas.length, 'falta largadas no config.yml');
   for (const h of cfg.largadas) {
     const [hh, mm] = String(h).split(':').map(Number);
-    assert.ok(yml.includes("cron: '" + mm + ' ' + ((hh + 3) % 24) + " * * *'"), 'sem cron de reserva para a largada ' + h);
+    // a largada do viral só roda nos dias dele (ter, qui, sáb = 2,4,6)
+    const dias = cfg.viral && h === cfg.viral.largada ? '2,4,6' : '*';
+    assert.ok(yml.includes("cron: '" + mm + ' ' + ((hh + 3) % 24) + ' * * ' + dias + "'"), 'sem cron de reserva para a largada ' + h);
   }
   assert.ok(/repository_dispatch:[\s\S]*largada/.test(yml), 'pautas.yml não atende a largada');
 });

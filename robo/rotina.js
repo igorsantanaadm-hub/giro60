@@ -19,7 +19,7 @@ function resumo(pautas, cfg, agora = new Date()) {
   const hoje = c.dataBR(agora);
   const doDia = pautas.filter(p => c.dataBR(new Date(p.criada_em)) === hoje);
   const l = ['🌙 Resumo do Giro 60 — ' + hoje];
-  l.push('📰 Giros de hoje: ' + doDia.length + ' de ' + ag.edicoes(cfg).length + ' · no ar: ' + doDia.filter(publicado).length +
+  l.push('📰 Giros de hoje: ' + doDia.length + ' de ' + (ag.edicoes(cfg).length + (ag.edicaoViral(cfg, agora) ? 1 : 0)) + ' · no ar: ' + doDia.filter(publicado).length +
     ' · descartados: ' + doDia.filter(p => p.status === 'descartada').length);
   for (const p of doDia) {
     const estado = publicado(p) ? '🚀 no ar' : p.agendado ? '🕗 agendado para ' + ag.diaHoraBR(p.agendado) : p.status === 'descartada' ? '🗑 descartado'

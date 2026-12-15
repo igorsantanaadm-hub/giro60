@@ -23,7 +23,7 @@ edicoes:
     publica: "18:30"
 # 🏁 Largada (02/12/2026): a recepção da Cloudflare começa as pautas no minuto certo (o horário do GitHub atrasa).
 # Hora de Brasília. Se mudar, mude também o cron do pautas.yml e rode de novo "Instalar a recepção (Cloudflare)".
-largadas: ["05:37", "15:37"]
+largadas: ["05:37", "10:37", "15:37"]   # 10:37 = checagem do viral (só nos dias dela; nos outros, não faz nada)
 validade_horas: 9                 # giro não publicado X horas depois de criado vira notícia velha: o robô não publica
 pedido_validade_horas: 24         # notícia pedida pelo /pauta: se não entrar num giro em X horas desde o pedido, fica de fora
 
@@ -99,6 +99,30 @@ veiculos_reconhecidos_minimo: 1
 # Sites que NÃO contam como veículo (fóruns e agregadores que só repetem notícia dos outros)
 fontes_ignoradas:
   - bcharts.com.br
+
+# ---------------------------------------------------------------- 🔎 checagem do que viralizou (15/12/2026)
+# Um vídeo a mais, de UM assunto que está circulando, explicado em 4 capítulos (O susto, A explicação, Até onde vai,
+# O que muda), ~90 s. Base: os reels do @explicadinho.br. EM TESTE: terça, quinta e sábado às 12h30.
+# Mesma checagem do giro (2 veículos ou fonte oficial); boato só entra já checado, e nunca briga de político.
+# Para desligar: ligado: false. Se mudar a largada, mude também "largadas" acima, o cron do pautas.yml e
+# rode de novo "Instalar a recepção (Cloudflare)".
+viral:
+  ligado: true
+  dias: [ter, qui, sab]
+  publica: "12:30"
+  largada: "10:37"
+  janela_horas: 48                # aceita o que circula há até 2 dias
+  candidatas_checadas: 6          # cada uma gasta 1 a 2 créditos da Tavily
+  candidatas_extras: 4
+  duracao_min_seg: 70
+  duracao_max_seg: 110
+  fontes:                         # agências de checagem (feed aberto e grátis), além dos feeds do giro
+    - nome: Aos Fatos
+      url: https://www.aosfatos.org/noticias/feed/
+    - nome: Lupa
+      url: https://lupa.uol.com.br/feed
+    - nome: Estadão Verifica
+      url: https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/estadao-verifica/
 
 # ---------------------------------------------------------------- vídeo
 duracao_min_seg: 30               # a duração varia com o dia: dia fraco, vídeo curto (decisão de 25/11/2026)

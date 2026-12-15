@@ -123,7 +123,7 @@ function htmlTela(tipo, dados) {
     h += logo(190, 560, 150);
     h += `<div class="manchete" data-caber style="top:860px;height:260px;justify-content:center;text-align:center"><div style="font-size:96px">${destacar(dados.tela || 'Siga o *Giro 60*')}</div></div>`;
     h += `<div style="position:absolute;left:80px;right:80px;top:1170px;text-align:center;font-size:44px;font-weight:600;color:${COR.cinza};line-height:1.3">` +
-      `As notícias que importam, rápido.<br>Checadas em 2 veículos, ${esc(dados.rotulo || 'duas vezes por dia')}.</div>`;
+      `As notícias que importam, rápido.<br>Todo dia ${esc(dados.rotulo || 'duas vezes por dia')}.</div>`;
     if (dados.legenda) h += `<div class="legenda" data-caber style="top:1420px"><div>${destacar(dados.legenda)}</div></div>`;
     return h + AJUSTE;
   }
@@ -133,7 +133,8 @@ function htmlTela(tipo, dados) {
     h += '<div class="pontos">' + Array.from({ length: dados.total }, (_, i) =>
       `<i class="${i + 1 < dados.indice ? 'feito' : i + 1 === dados.indice ? 'agora' : ''}"></i>`).join('') + '</div>';
   }
-  const etiqueta = tipo === 'gancho' ? (dados.serie || 'Giro de notícias') : dados.editoria;
+  // checagem do viral: a etiqueta é o capítulo ("• O SUSTO"), não a editoria
+  const etiqueta = tipo === 'gancho' ? (dados.serie || 'Giro de notícias') : dados.capitulo ? '• ' + dados.capitulo.toUpperCase() : dados.editoria;
   if (etiqueta) h += `<div class="etiqueta" style="background:${tipo === 'gancho' ? COR.vermelho : corEditoria(dados.editoria)}">${esc(etiqueta)}</div>`;
   h += `<div class="manchete" data-caber><div>${destacar(dados.tela)}</div></div>`;
   // destaque: o dado mais forte da notícia (número ou até 3 palavras), grande, em amarelo, sobre a foto
@@ -170,8 +171,9 @@ function palavrasDaManchete(tela) {
   let dentro = false;
   for (const bruto of String(tela || '').split(/\s+/).filter(Boolean)) {
     let p = bruto;
-    const abre = p.startsWith('*'), fecha = p.endsWith('*');
-    p = p.replace(/^\*|\*$/g, '');
+    // o asterisco de fechar pode vir antes da pontuação ("*taxado*?"): sai do mesmo jeito (15/12/2026)
+    const abre = p.startsWith('*'), fecha = /\*[?!.,:;…]*$/.test(p);
+    p = p.replace(/^\*/, '').replace(/\*([?!.,:;…]*)$/, '$1');
     if (abre) dentro = true;
     const am = dentro || (/\d/.test(p) && !/^60\b/.test(p));
     saida.push({ p, am });
@@ -397,13 +399,13 @@ function htmlAnimado(cena) {
     h += logo(190, 560, 150);
     h += `<div class="manchete" data-caber style="top:860px;height:260px;justify-content:center;text-align:center"><div style="font-size:96px">${manchete}</div></div>`;
     h += `<div id="sub" style="position:absolute;left:80px;right:80px;top:1170px;text-align:center;font-size:44px;font-weight:600;color:${COR.cinza};line-height:1.3;opacity:0">` +
-      `As notícias que importam, rápido.<br>Checadas em 2 veículos, ${esc(d.rotulo || 'duas vezes por dia')}.</div>`;
+      `As notícias que importam, rápido.<br>Todo dia ${esc(d.rotulo || 'duas vezes por dia')}.</div>`;
   } else {
     h += logo(60, 60, 64);
     h += `<div class="data">${esc(d.rotulo || '')}</div>`;
     if (tipo === 'cena' && d.total) h += '<div class="pontos">' + Array.from({ length: d.total }, (_, i) =>
       i + 1 < d.indice ? '<i class="feito"></i>' : i + 1 === d.indice ? '<i class="agora"><b></b></i>' : '<i></i>').join('') + '</div>';
-    const etiqueta = tipo === 'gancho' ? (d.serie || 'Giro de notícias') : d.editoria;
+    const etiqueta = tipo === 'gancho' ? (d.serie || 'Giro de notícias') : d.capitulo ? '• ' + d.capitulo.toUpperCase() : d.editoria;
     if (etiqueta) h += `<div class="etiqueta" style="opacity:0;background:${tipo === 'gancho' ? COR.vermelho : corEditoria(d.editoria)}">${esc(etiqueta)}</div>`;
     h += `<div class="manchete" data-caber><div>${manchete}</div></div>`;
     if (d.grafico) {

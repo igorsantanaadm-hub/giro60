@@ -38,6 +38,27 @@ function proximaEdicao(cfg, agora = new Date()) {
   return null;
 }
 
+// 🔎 CHECAGEM DO QUE VIRALIZOU (15/12/2026, config.yml → viral): um vídeo a mais, só em alguns dias da semana.
+// Fica FORA de edicoes() de propósito: os botões de agenda, o /pauta e o "próximo horário livre" continuam só com
+// os 2 giros. Devolve a edição do viral no DIA de "agora" (ou null se hoje não é dia dele);
+// com proxima = true, o próximo dia de viral cujo horário ainda está a mais de 20 min (botão "Run workflow").
+function edicaoViral(cfg, agora = new Date(), proxima = false) {
+  const v = cfg.viral;
+  if (!v || v.ligado === false) return null;
+  // dias em 3 letras (seg, ter, qua, qui, sex, sab, dom), com ou sem acento
+  const dias = (v.dias || []).map(d => DIAS_CURTOS[String(d).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').slice(0, 3)])
+    .filter(d => d !== undefined);
+  const [h, m] = String(v.publica || '12:30').split(':').map(Number);
+  const p = c.partesBR(agora);
+  for (let i = 0; i <= (proxima ? 7 : 0); i++) {
+    const d = new Date(emBR(p.ano, p.mes, p.dia, h, m || 0).getTime() + i * 86400000);
+    if (!dias.includes(c.partesBR(d).semana)) continue;
+    if (proxima && d.getTime() <= agora.getTime() + 20 * 60000) continue;
+    return { nome: 'checagem do viral', texto: String(v.publica || '12:30'), publicar_em: d.toISOString(), formato: 'viral' };
+  }
+  return null;
+}
+
 // A qual edição pertence uma RODADA AUTOMÁTICA de pautas (largada, repescagens, novo giro pedido pelo editor)?
 // Correção de 07/12/2026: antes era "a próxima edição a mais de 20 min da hora em que o robô roda". Um cron de
 // reserva atrasado (o GitHub chega a atrasar 1 h) que caía depois das 7h10 montava o giro da NOITE às 7h37
@@ -55,7 +76,10 @@ function edicaoDaRodada(cfg, agora = new Date()) {
     const t = emBR(p.ano, p.mes, p.dia, h, m).getTime() + dia * 86400000;
     if (t <= agora.getTime() + 10 * 60000 && (ultima === null || t > ultima)) ultima = t;
   }
-  const e = proximaEdicao(cfg, new Date(ultima));
+  // a largada do viral (config.yml → viral.largada) é dele: no dia de viral monta a checagem; nos outros dias, nada
+  const pu = c.partesBR(new Date(ultima)), v = cfg.viral;
+  const ehViral = v && v.ligado !== false && String(v.largada || '') === String(pu.hora).padStart(2, '0') + ':' + String(pu.minuto).padStart(2, '0');
+  const e = ehViral ? edicaoViral(cfg, new Date(ultima)) : proximaEdicao(cfg, new Date(ultima));
   if (!e) return null;
   return Object.assign(e, { largada: new Date(ultima).toISOString(), atrasada: Date.parse(e.publicar_em) - agora.getTime() < 20 * 60000 });
 }
@@ -117,4 +141,4 @@ function interpretarHorario(texto, agora = new Date()) {
 const diaHoraBR = iso => new Intl.DateTimeFormat('pt-BR', { timeZone: c.FUSO, weekday: 'short', day: '2-digit', month: '2-digit',
   hour: '2-digit', minute: '2-digit' }).format(new Date(iso));
 
-module.exports = { quandoHora, edicoes, proximaEdicao, edicaoDaRodada, proximoLivre, interpretarHorario, diaHoraBR, MAX_DIAS };
+module.exports = { quandoHora, edicoes, proximaEdicao, edicaoViral, edicaoDaRodada, proximoLivre, interpretarHorario, diaHoraBR, MAX_DIAS };
