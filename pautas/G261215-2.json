@@ -1,7 +1,7 @@
 {
   "id": "G261215-2",
   "criada_em": "2026-12-15T18:37:13.582Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -623,6 +623,18 @@
     {
       "ts": "2026-12-15T18:43:13.524Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-15T18:49:11.455Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-15T18:49:11.458Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-15T18:49:11.460Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -641,5 +653,71 @@
   },
   "versao": 2,
   "aprovada_em": "2026-12-15T18:43:13.523Z",
-  "producao_pedida": "2026-12-15T18:43:13.523Z"
+  "producao_pedida": "2026-12-15T18:43:13.523Z",
+  "video": {
+    "produzido_em": "2026-12-15T18:49:11.455Z",
+    "duracao": 58.875,
+    "tamanho_mb": 6.9,
+    "file_id": "BAACAgEAAxkDAAIBJ2shi6ZIJmmDff3mWRKikRy2ynZuAALTBwACQxYIRW6jGmjqw3IaPQQ",
+    "telegram_msg": 295,
+    "prompts": [
+      "brazilian supreme court building",
+      "working office desk in brazil",
+      "brazilian supreme court building"
+    ],
+    "minutos_producao": 3.8,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "openverse:2d7414f1-d772-4f12-b763-0f9328a327fd",
+          "banco": "openverse",
+          "credito": "BKM_BR / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:e9f5d14f-c75b-4260-8ff6-a8140854c2a1",
+          "banco": "openverse",
+          "credito": "aka Paty Oliveira / Maionese_paty / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "wikimedia:File:Supreme Federal Court - Statue.jpg",
+          "banco": "wikimedia",
+          "credito": "Dasfour2022 / CC BY-SA 4.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [],
+      [],
+      []
+    ],
+    "creditos": [
+      "BKM_BR / CC BY 2.0",
+      "aka Paty Oliveira / Maionese_paty / CC BY 2.0",
+      "Dasfour2022 / CC BY-SA 4.0"
+    ],
+    "aprovado_em": "2026-12-15T18:49:11.458Z"
+  },
+  "mensagens": [
+    295
+  ],
+  "revisor_agendar": "2026-12-15T18:49:11.460Z"
 }
