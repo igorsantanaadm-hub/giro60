@@ -166,7 +166,8 @@ function descricaoYoutube(roteiro, capitulosTexto, fontes, creditos) {
 }
 
 // Duração estimada das notícias (sem o fechamento) abaixo do que a IA deveria entregar? Devolve os segundos ou 0.
-const alvoNoticias = sc => Math.max(120, sc.duracao_min_seg - 30);
+// alvo da fala: acima do mínimo, porque a voz lê mais rápido que a estimativa (1º teste: estimou 235 s, saíram 204; 16/12)
+const alvoNoticias = sc => Math.max(150, sc.duracao_min_seg + 30);
 function curtoDemais(roteiro, sc = PADRAO) {
   const s = r.estimarDuracao({ gancho_fala: roteiro.gancho_fala, cenas: roteiro.cenas || [] });
   return s < alvoNoticias(sc) ? s : 0;
@@ -185,7 +186,7 @@ async function escrever(cfg, sc, noticias, extra) {
     hashtags: { type: 'ARRAY', items: { type: 'STRING' } },
   }, required: ['gancho_fala', 'gancho_tela', 'cenas', 'titulo', 'capa_texto', 'descricao', 'pergunta', 'hashtags'] };
   const nmax = Math.min(noticias.length, sc.noticias_max);
-  const nmin = Math.min(nmax, Math.max(sc.noticias_min, nmax - 2));   // quase o máximo: com 2 giros por dia sobra notícia (~30 por semana)
+  const nmin = Math.min(nmax, Math.max(sc.noticias_min, nmax - 1));   // quase o máximo: com 2 giros por dia sobra notícia (~30 por semana)
   // o fechamento entra depois, pelo código: a IA conta só o tempo da abertura e das notícias
   const sistema = P.SEMANA.replace('{NMIN}', nmin).replace('{NMAX}', nmax)
     .replace('{MIN}', alvoNoticias(sc)).replace('{MAX}', Math.max(180, sc.duracao_max_seg - 30));

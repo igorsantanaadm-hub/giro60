@@ -1427,7 +1427,7 @@ t('cotas: grava dados/cotas.json no fim da rodada (arquivo de teste) e não grav
     assert.strictEqual(c2.resto.length, 2);
     const curto = { gancho_fala: 'Abertura curta.', cenas: [{ fala: 'palavra '.repeat(100) }] };
     assert.ok(sm.curtoDemais(curto, sm.PADRAO) > 0);
-    curto.cenas[0].fala = 'palavra '.repeat(600);
+    curto.cenas[0].fala = 'palavra '.repeat(800);
     assert.strictEqual(sm.curtoDemais(curto, sm.PADRAO), 0);
   });
 
