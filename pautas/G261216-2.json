@@ -1,7 +1,7 @@
 {
   "id": "G261216-2",
   "criada_em": "2026-12-16T18:37:13.076Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -557,6 +557,18 @@
     {
       "ts": "2026-12-16T18:53:23.764Z",
       "acao": "revisor: refazer vídeo (no vídeo: Na cena 4, o número na tela (115 dias) está diferente dos fatos checados e da narração (180 dias) no segundo 46. · no vídeo: Na cena 4, o nú)"
+    },
+    {
+      "ts": "2026-12-16T18:58:33.465Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-16T18:58:33.468Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-16T18:58:33.469Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -585,6 +597,61 @@
     "trocas": [],
     "sem_imagem": []
   },
-  "imagens_refazer": [],
-  "imagens_recusadas": []
+  "imagens_recusadas": [],
+  "video": {
+    "produzido_em": "2026-12-16T18:58:33.465Z",
+    "duracao": 64.5,
+    "tamanho_mb": 7.9,
+    "file_id": "BAACAgEAAxkDAAIBKmsi31jQhY4IQr9HPSsGcttz9EDDAAIFCAACMIMZRTsuy4-pNtWgPQQ",
+    "telegram_msg": 298,
+    "prompts": [
+      "artificial intelligence concept",
+      "brazilian congress building"
+    ],
+    "minutos_producao": 3,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [
+        {
+          "id": "pixabayv:43022",
+          "banco": "video",
+          "credito": "Pixabay / ChristianBodhi",
+          "ia": false,
+          "video": true,
+          "do_acervo": true
+        },
+        {
+          "id": "openverse:bcf0df70-a345-4f37-9ce0-aae70bd58c17",
+          "banco": "openverse",
+          "credito": "seier+seier / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        }
+      ],
+      []
+    ],
+    "creditos": [
+      "Pixabay / ChristianBodhi",
+      "seier+seier / CC BY 2.0"
+    ],
+    "aprovado_em": "2026-12-16T18:58:33.468Z"
+  },
+  "mensagens": [
+    298
+  ],
+  "revisor_agendar": "2026-12-16T18:58:33.469Z"
 }
