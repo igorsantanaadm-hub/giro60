@@ -553,6 +553,10 @@
     {
       "ts": "2026-12-16T18:48:20.802Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-16T18:53:23.764Z",
+      "acao": "revisor: refazer vídeo (no vídeo: Na cena 4, o número na tela (115 dias) está diferente dos fatos checados e da narração (180 dias) no segundo 46. · no vídeo: Na cena 4, o nú)"
     }
   ],
   "descartes_edicao": 0,
@@ -571,5 +575,16 @@
   },
   "versao": 2,
   "aprovada_em": "2026-12-16T18:48:20.801Z",
-  "producao_pedida": "2026-12-16T18:48:20.801Z"
+  "producao_pedida": "2026-12-16T18:53:23.764Z",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: Na cena 4, o número na tela (115 dias) está diferente dos fatos checados e da narração (180 dias) no segundo 46.",
+      "no vídeo: Na cena 4, o número na tela (180 dias) é exibido incorretamente como 115 dias no início do segundo 46 antes de mudar para 180."
+    ],
+    "trocas": [],
+    "sem_imagem": []
+  },
+  "imagens_refazer": [],
+  "imagens_recusadas": []
 }
