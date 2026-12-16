@@ -1,7 +1,7 @@
 {
   "id": "G261216-1",
   "criada_em": "2026-12-16T08:37:21.961Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -569,6 +569,18 @@
     {
       "ts": "2026-12-16T08:42:12.678Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-16T08:47:53.717Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-16T08:47:53.720Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-16T08:47:53.722Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -592,5 +604,61 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-16T08:42:12.678Z",
-  "producao_pedida": "2026-12-16T08:42:12.678Z"
+  "producao_pedida": "2026-12-16T08:42:12.678Z",
+  "video": {
+    "produzido_em": "2026-12-16T08:47:53.717Z",
+    "duracao": 52.791667,
+    "tamanho_mb": 6.8,
+    "file_id": "BAACAgEAAxkDAAIBKWsiUDiCTLTO0OjKI1UD-u2UnRfRAAJHCgACMIMRRVcOO9FdLWWFPQQ",
+    "telegram_msg": 297,
+    "prompts": [
+      "artificial intelligence concept",
+      "digital technology screen",
+      "artificial intelligence concept"
+    ],
+    "minutos_producao": 4.5,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [
+        {
+          "id": "pixabayv:43022",
+          "banco": "video",
+          "credito": "Pixabay / ChristianBodhi",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:c3fc05cb-f58b-4cfd-8931-81178769a343",
+          "banco": "openverse",
+          "credito": "Sibe Kokke / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / ChristianBodhi",
+      "Sibe Kokke / CC BY 2.0"
+    ],
+    "aprovado_em": "2026-12-16T08:47:53.720Z"
+  },
+  "mensagens": [
+    297
+  ],
+  "revisor_agendar": "2026-12-16T08:47:53.722Z"
 }
