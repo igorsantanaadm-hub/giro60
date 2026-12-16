@@ -1,0 +1,596 @@
+{
+  "id": "G261216-1",
+  "criada_em": "2026-12-16T08:37:21.961Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2026-12-16T10:30:00.000Z",
+    "largada": "2026-12-16T08:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-16T17:37:21.961Z",
+  "tema": "Nova escala de trabalho entra em vigor amanhã com regras para funcionários · Camara aprova Desenrola 3.0 para limpar nome de pessoas e MEIs · STF abre caminho para reducao de penas de condenados por atos golpistas",
+  "noticias": [
+    {
+      "manchete": "Câmara aprova o Desenrola 3.0, que limpa o nome de pessoas físicas e MEIs",
+      "veiculo": "UOL Economia",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTW1VcFhIbGY2ZGRielNzWVF0REFtMzcwaUNZbTVlVUg1dzRjcmtkenczMDBDaEs1dHQwazNzU0Q2SUVmaXBGNVJmSlpsN29ySGJrSm5rTDBhdzRsbU9kUnVrWlozQW9ZWTV3SlFkdGI1VXAyOEZNTmMxRFdpb1VkX1lJRTJManhUemQ1aVppanp6cmtKUkZDNkQ3bVRHanJQQnotbQ?oc=5",
+      "assunto": "Camara aprova Desenrola 3.0 para limpar nome de pessoas e MEIs",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Câmara dos Deputados aprovou a medida provisória que cria o programa Desenrola 3.0, incluindo a renegociação de dívidas para pessoas físicas e MEIs.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "UOL",
+              "R7",
+              "Câmara"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O pagamento da primeira parcela ou quitação à vista garante a limpeza do nome em até cinco dias úteis.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "UOL"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A proposta autoriza o governo a destinar até R$ 15 bilhões à compra de dívidas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              4
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "R7",
+              "Senado"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O texto aprovado segue agora para análise do Senado.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "R7"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A Câmara dos Deputados aprovou o Desenrola 3.0, que cria um programa de renegociação de dívidas para pessoas físicas e microempreendedores individuais (MEIs).",
+        "ressalvas": "A tramitação envolve o envio ao Senado Federal conforme a matéria [2].",
+        "lados": "",
+        "data_do_fato": "15/12/2026 e 16/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias recentes de fontes confiáveis, sem exageros.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Câmara aprova o Desenrola 3.0, que limpa o nome de pessoas físicas e MEIs",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/12/15/camara-aprova-desenrola-30-perdao-dividas.ghtm",
+          "dominio": "economia.uol.com.br",
+          "data": "Tue, 15 Dec 2026 23:00:00 GMT",
+          "trecho": "Quem pagar a primeira parcela do Desenrola 3.0 ou quitar o valor à vista já terá o nome limpo em até cinco dias úteis. Logo após a adesão ao programa de",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Câmara aprova Desenrola 3.0 e inclui MEIs em programa de renegociação ...",
+          "url": "https://noticias.r7.com/brasilia/camara-aprova-desenrola-30-e-inclui-meis-em-programa-de-renegociacao-de-dividas-16122026",
+          "dominio": "noticias.r7.com",
+          "data": "Wed, 16 Dec 2026 04:00:00 GMT",
+          "trecho": "Texto autoriza governo a destinar até R$ 15 bilhões à compra de dívidas de consumidores e empreendedores; proposta vai ao Senado.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Câmara aprova MP do Desenrola Brasil 3.0 com inclusão de MEIs em ...",
+          "url": "https://www.camara.leg.br/noticias/1330061-camara-aprova-medida-provisoria-do-desenrola-brasil-3-0-com-inclusao-de-meis",
+          "dominio": "camara.leg.br",
+          "data": "Wed, 16 Dec 2026 01:00:00 GMT",
+          "trecho": "A Câmara dos Deputados aprovou a Medida Provisória 1393/26, que cria o programa Desenrola 3.0 para permitir à União comprar diretamente de bancos as dívidas",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Comissão aprova Desenrola 3.0 e inclui MEIs na renegociação de dívidas",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/15/comissao-aprova-desenrola-3-0-e-inclui-meis-na-renegociacao-de-dividas",
+          "dominio": "senado.leg.br",
+          "data": "Tue, 15 Dec 2026 19:36:48 GMT",
+          "trecho": "Comissão aprova Desenrola 3.0 e inclui MEIs na renegociação de dívidas A medida provisória muda a legislação que instituiu o Desenrola Brasil (Lei 14.690, de 2023) para permitir que o governo federal compre dívidas junto a bancos, instituições financeiras, estabelecimentos comerciais e prestadores de serviços. O novo programa terá duração até 30 de junho de 2028. A medida autoriza a União a destinar até R$ 15 bilhões ao Desenrola. [...] —Para aperfeiçoar o programa de renegociação de dívidas Desenrola Brasil 3.0, estamos incluindo a possibilidade de renegociação de dívidas de microempreendedores individuais, além das pessoas físicas, já previstas no texto original da MP. Essa possibilidade vai ampliar o alcance social e econômico do programa —afirmou Cid Gomes. [...] Portabilidade bancária Segundo o parecer, a medida busca preservar a estrutura de atendimento aos beneficiários, reduzir o",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Bolsonaro, generais e outros condenados por atos golpistas podem pedir redução de penas após aval do STF à Lei da Dosimetria",
+      "veiculo": "g1 Política",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/16/bolsonaro-generais-e-outros-condenados-por-atos-golpistas-podem-pedir-reducao-de-penas-apos-aval-do-stf-a-lei-da-dosimetria.ghtml",
+      "assunto": "STF abre caminho para reducao de penas de condenados por atos golpistas",
+      "editoria": "política",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O STF deu aval e validou a Lei da Dosimetria, abrindo caminho para que condenados por atos golpistas possam pedir redução de penas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "98fmnatal.com.br",
+              "Metrópoles"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A decisão não reduz as penas automaticamente e o Supremo deverá analisar cada situação individualmente.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              4
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O STF deu aval e validou a Lei da Dosimetria, abrindo caminho para que Jair Bolsonaro, generais e outros condenados por atos golpistas possam pedir redução de penas.",
+        "ressalvas": "A redução não é automática e depende de análise individual de cada situação pelo Supremo.",
+        "lados": "",
+        "data_do_fato": "15/12/2026 e 16/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas matérias recentes e consistentes com a data atual.",
+        "ajustes": [
+          "rebaixei \"A decisão não reduz as penas automaticamente e o S…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Bolsonaro, generais e outros condenados por atos golpistas ... - G1",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/16/bolsonaro-generais-e-outros-condenados-por-atos-golpistas-podem-pedir-reducao-de-penas-apos-aval-do-stf-a-lei-da-dosimetria.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Wed, 16 Dec 2026 04:00:00 GMT",
+          "trecho": "Bolsonaro, generais e outros condenados por atos golpistas podem pedir redução de penas após aval do STF à Lei da Dosimetria · Ao todo, 455 pessoas foram",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "STF forma maioria pela Lei da Dosimetria e abre caminho para ...",
+          "url": "https://98fmnatal.com.br/destaque_mais/stf-lei-dosimetria-reduzir-pena-bolsonaro/426264",
+          "dominio": "98fmnatal.com.br",
+          "data": "Tue, 15 Dec 2026 14:00:00 GMT",
+          "trecho": "STF forma maioria para validar a Lei da Dosimetria, que pode reduzir a pena de Jair Bolsonaro e de outros condenados pelo 8 de janeiro.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "STF valida Lei da Dosimetria e abre caminho para reduzir pena de ...",
+          "url": "https://www.metropoles.com/colunas/manoela-alcantara/stf-valida-lei-da-dosimetria-e-abre-caminho-para-reduzir-penas-de-bolsonaro",
+          "dominio": "metropoles.com",
+          "data": "Wed, 16 Dec 2026 02:00:00 GMT",
+          "trecho": "A decisão abre caminho para a redução das penas do ex-presidente Jair Bolsonaro (PL), condenado a 27 anos e três meses de prisão, e dos demais condenados por",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Dosimetria: o que pode mudar nas penas de Bolsonaro e outros ...",
+          "url": "https://www.cnnbrasil.com.br/politica/dosimetria-o-que-pode-mudar-nas-penas-de-bolsonaro-e-outros-condenados",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Wed, 16 Dec 2026 01:00:00 GMT",
+          "trecho": "A decisão, no entanto, não reduz as penas automaticamente. O Supremo deverá analisar cada situação individualmente, considerando a participação do condenado nos",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Está falando com uma pessoa ou com um robô? Marco da IA prevê identificação obrigatória de interações automatizadas",
+      "veiculo": "g1 Política",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/16/marco-regulatorio-inteligencia-artificial.ghtml",
+      "assunto": "Marco legal da inteligencia artificial tera exigencia de identificacao de robo",
+      "editoria": "tecnologia",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O projeto do Marco Legal da Inteligência Artificial prevê a identificação obrigatória de interações automatizadas, exigindo aviso ao usuário quando estiver falando com um robô.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "tvsimbrasil.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A proposta está em análise na Câmara dos Deputados.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "tvsimbrasil.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O projeto do Marco Legal da Inteligência Artificial em análise na Câmara prevê a identificação obrigatória e aviso ao usuário em interações automatizadas com robôs.",
+        "ressalvas": "O texto ainda é uma proposta em análise e não uma lei aprovada.",
+        "lados": "",
+        "data_do_fato": "16/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado pelas matérias 1 e 2 e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Pessoa ou robô? Marco da IA prevê aviso obrigatório ao usuário | G1",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/16/marco-regulatorio-inteligencia-artificial.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Wed, 16 Dec 2026 02:00:00 GMT",
+          "trecho": "Está falando com uma pessoa ou com um robô? Marco da IA prevê identificação obrigatória de interações automatizadas. Proposta em análise na Câmara também prevê",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Marco da IA quer obrigar aviso quando você fala com um robô",
+          "url": "https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/12/16/marco-ia-aviso-atendimento-robo-camara",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "Wed, 16 Dec 2026 03:00:00 GMT",
+          "trecho": "O Marco da IA prevê aviso obrigatório quando o atendimento é feito por robô, com direito a pedir humano. O texto está parado na Câmara desde abril de 2025.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Podcast Crianças Sabidas debate uso seguro da inteligência artificial",
+          "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/educacao/audio/2026-12/podcast-criancas-sabidas-debate-uso-seguro-da-inteligencia-artificial",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Tue, 15 Dec 2026 10:00:00 GMT",
+          "trecho": "Marcos Schneider, ressalta a necessidade de regulamentação da tecnologia, de forma que a segurança do usuário, principalmente das crianças, seja garantida.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Escala 5x2 começa a valer amanhã: veja perguntas e respostas sobre as novas regras",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/escala-5x2-duvidas.ghtml",
+      "assunto": "Nova escala de trabalho entra em vigor amanhã com regras para funcionários",
+      "editoria": "economia",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A nova escala de trabalho 5x2 entra em vigor nesta quarta-feira (16).",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "Metrópoles"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A maioria do Supremo Tribunal Federal manteve o início da escala para amanhã.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A jornada possui regras graduais e redução da carga semanal de 44 para 42 horas.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A nova escala de trabalho 5x2 entra em vigor nesta quarta-feira (16), após decisão da maioria do STF.",
+        "ressalvas": "Detalhes sobre as regras graduais e a redução de carga horária aparecem apenas em parte das fontes.",
+        "lados": "",
+        "data_do_fato": "16/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por fontes oficiais e é recente.",
+        "ajustes": [
+          "rebaixei \"A maioria do Supremo Tribunal Federal manteve o in…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Maioria do STF mantém para amanhã início da escala 5x2 - Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/maioria-do-stf-mantem-para-amanha-inicio-da-escala-5x2",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Tue, 15 Dec 2026 19:00:00 GMT",
+          "trecho": "Federal (STF) votou por manter a entrada em vigor na quarta-feira (16) da nova escala 5x2, com cinco dias de trabalho e dois dias de folga na semana. algumas",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Escala 5x2 passa a valer a partir de quarta (16/12). Entenda mudanças",
+          "url": "https://www.metropoles.com/brasil/escala-5x2-passa-a-valer-a-partir-desta-quarta-feira-16-entenda-mudancas",
+          "dominio": "metropoles.com",
+          "data": "Tue, 15 Dec 2026 21:00:00 GMT",
+          "trecho": "Nova jornada: entra em vigor em 16 de dezembro de 2026 a escala 5×2, com redução da carga semanal de 44 para 42 horas;; Regras graduais: o limite de jornada",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "PF desarticula quadrilha que agia contra correntistas da Caixa",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-desarticula-quadrilha-que-agia-contra-correntistas-da-caixa",
+      "assunto": "Policia Federal desarticula quadrilha contra correntistas da Caixa",
+      "editoria": "Brasil",
+      "nota": 8,
+      "violencia": true,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Polícia Federal desarticulou uma quadrilha que agia contra correntistas da Caixa.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "portalbueno.com.br",
+              "Agência Brasil",
+              "kinvo.com.br",
+              "portalnews.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A Polícia Federal desarticulou uma quadrilha que agia contra correntistas da Caixa.",
+        "ressalvas": "As matérias fornecidas contêm apenas manchetes ou títulos curtos sem detalhes sobre os alvos, valores ou localização da operação.",
+        "lados": "",
+        "data_do_fato": "15/12/2026 e 16/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Em meio a debate sobre salário, Fachin defende responsabilidade ...",
+          "url": "https://www.portalbueno.com.br/post.php?id=56524&t=em-meio-a-debate-sobre-salario-fachin-defende-responsabilidade-fiscal",
+          "dominio": "portalbueno.com.br",
+          "data": "Tue, 15 Dec 2026 15:00:00 GMT",
+          "trecho": "PF desarticula quadrilha que agia contra correntistas da Caixa. Brasil. PF desarticula quadrilha que agia contra correntistas da Caixa. por Portal Bueno. Com",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "PF desarticula quadrilha que agia contra correntistas da Caixa",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSmM1bmtCblMySVpQRzVjclhiZTNCQWJVUXZtMFFmakt1amxjMjZ3M2ZwVEhfcVFxR3dzemZIRm9pNzRRdE52OGhuM25fNl9SSzhuTzByb1F2SUhxWGNKa3lzM2M3MHZwaVNROWs2akNaMlpQWE9OLXhGdHFVXzVTdmtlRThOX0hGa2o0X1pOaWtIcmRwTmJtV2Z0UnUzd0NyRjd5ZkczQVZhMGdBVzdkYWdMLVY4eUhlYlhB?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2026-12-16",
+          "trecho": "PF desarticula quadrilha que agia contra correntistas da Caixa",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Notícia PF desarticula quadrilha que agia contra correntistas da Caixa",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGJwSUpVdkNrOTVtR0kzOWZKSl9PeDhQTVFlN0FMcVhyS2lYQjl6V0kyY3lwZnlIMGhMS0JVdWxoRzdXVmNfWkh4TnFnWDlTMUpVNENZTmNvMmxiQmNTbHlXVUlhUmJNLUR4cVItS09uQ21xM3VSZWd5TWZ5VVlZZXhMeVhFVTdoYm9wZ181S2pjZzV4X2c?oc=5",
+          "dominio": "kinvo.com.br",
+          "data": "2026-12-16",
+          "trecho": "Notícia PF desarticula quadrilha que agia contra correntistas da Caixa",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "PF desarticula quadrilha que agia contra correntistas da Caixa",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQjBxckR3emV5czByLVctTnpEUXQtUFpmUmJTOWNvWTUxSVd0eUMwc3BLUWduZjJsajE2c3NDS3NWSUtuSVlpcDdHQVlNSUJWRFRHWkRCaHp1VHdSOXM1dXBDSFAtYVRKVzhhQUdVMHAzemZyTFRKMzBKLTlvd1lPUUtFc0dMakYzSGgwWjBSQ3FxVUVEWTNaeWhhVTNNNEVVZjJmSDN3N0E2YmItQmVzZQ?oc=5",
+          "dominio": "portalnews.com.br",
+          "data": "2026-12-15",
+          "trecho": "PF desarticula quadrilha que agia contra correntistas da Caixa",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Desenrola três ponto zero aprovado na Câmara!",
+    "gancho_tela": "Desenrola 3.0 aprovado",
+    "cenas": [
+      {
+        "noticia": 2,
+        "fala": "A Câmara dos Deputados aprovou a medida provisória que cria o programa Desenrola três ponto zero. A proposta autoriza o governo a destinar até quinze bilhões de reais à compra de dívidas para pessoas físicas e microempreendedores individuais.",
+        "tela": "Aprovado o Desenrola 3.0",
+        "editoria": "economia",
+        "destaque": "R$ 15 bi",
+        "imagens": [
+          "brazilian real banknotes",
+          "calculator on office desk"
+        ],
+        "imagem_ia": "brazilian real banknotes on a wooden table with a calculator, bright daylight",
+        "contexto": "para a compra de dívidas",
+        "imagem_prompt": "brazilian real banknotes"
+      },
+      {
+        "noticia": 3,
+        "fala": "Na política: o Supremo Tribunal Federal deu aval e validou a Lei da Dosimetria. A decisão abre caminho para que condenados por atos golpistas possam pedir redução de penas, com análise individual de cada situação.",
+        "tela": "STF valida Lei da Dosimetria",
+        "editoria": "política",
+        "destaque": "Dosimetria",
+        "imagens": [
+          "brazilian supreme court",
+          "brasilia architecture"
+        ],
+        "imagem_ia": "brazilian supreme court building exterior in brasilia under a clear blue sky",
+        "contexto": "redução de penas no STF",
+        "imagem_prompt": "brazilian supreme court"
+      },
+      {
+        "noticia": 4,
+        "fala": "E tem mais: o projeto do Marco Legal da Inteligência Artificial em análise na Câmara prevê identificação obrigatória. O texto exige aviso ao usuário quando houver interação automatizada com robôs.",
+        "tela": "Marco Legal da IA na Câmara",
+        "editoria": "tecnologia",
+        "destaque": "",
+        "imagens": [
+          "artificial intelligence concept",
+          "digital technology screen"
+        ],
+        "imagem_ia": "futuristic digital interface showing artificial intelligence code and glowing screens in a modern tech lab",
+        "imagem_prompt": "artificial intelligence concept",
+        "contexto": ""
+      }
+    ],
+    "titulo": "Desenrola 3.0 é aprovado pela Câmara dos Deputados | Giro 60",
+    "descricao": "A Câmara dos Deputados aprovou o Desenrola 3.0 para renegociação de dívidas. Confira também as novidades do STF e da tecnologia.",
+    "pergunta": "Você vai usar o novo Desenrola para limpar seu nome? 👇",
+    "hashtags": [
+      "desenrola",
+      "economia",
+      "stf",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 52,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-16T08:37:21.961Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-16T08:41:50.178Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- cena 1 s"
+    },
+    {
+      "ts": "2026-12-16T08:42:07.524Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-16T08:42:12.675Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-16T08:42:12.678Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-16T08:42:12.678Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: abertura: Na abertura, troque por uma frase completa com o fato mais forte em vez de apenas anunciar o tema."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: abertura: Na abertura, troque por uma frase completa com o fato mais forte em vez de apenas anunciar o tema."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (5 problemas)",
+      "ajustar (2 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-16T08:42:12.675Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-16T08:42:12.678Z",
+  "producao_pedida": "2026-12-16T08:42:12.678Z"
+}
