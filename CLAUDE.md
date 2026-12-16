@@ -6,6 +6,9 @@ com 3 a 5 notícias, na ordem de impacto, narrado por IA, com fotos ilustrativas
 **Checagem do viral (15/12/2026, em teste):** 3º vídeo, só terça, quinta e sábado às 12h30 (`config.yml → viral`): UM assunto
 que está circulando, em 4 capítulos (O susto, A explicação, Até onde vai, O que muda), 70 a 110 s, com as agências de
 checagem como fonte extra. Mesma checagem do giro; boato de briga política fica de fora; boato nunca é dito como fato.
+**Resumo da semana (16/12/2026, veio do VARzeiro):** todo domingo às 11h17, um vídeo LONGO e DEITADO (16:9, 4 a 9 min) para o
+YouTube com as notícias que foram ao ar nos giros da semana (`robo/semana.js`, `robo/horizontal.js`, `semana.yml`).
+Sobe direto pela API do YouTube (`robo/youtube_envio.js`; o Buffer só publica Shorts).
 Publica no Instagram e no Facebook (API da Meta) e no YouTube e no TikTok (Buffer). Quem aprova é o **editor**
 (agente revisor, `robo/revisor.js`); o Igor só recebe os avisos no Telegram.
 
@@ -68,6 +71,14 @@ editoria) → checagem uma a uma (Tavily + Gemini + `aplicarRegras`) até juntar
 editoria) → roteiro (1 cena por notícia) → travas + revisão → agente revisor (corrige até 2×, aprova ou chama o Igor) → Telegram.
 `cliques.js`: ✅ Aprovar → `producao.js` (voz, fotos, telas, FFmpeg) → vídeo no Telegram → ✅ Aprovar vídeo →
 📤 Publicar agora ou 🕗 Agendar (📅 = horário da edição).
+
+## Fluxo do resumo da semana (`robo/semana.js`)
+Giros (manhã e noite; o viral fica de fora) com status `video_aprovado`/`agendada`/`publicado` dos últimos 7 dias → uma notícia
+por cena, sem repetir assunto (fica a mais nova; ~30 por semana) → a IA escolhe de 8 a 10 e escreve a fala longa e o título do
+capítulo (a TELA é a do giro, já conferida) → travas + revisão (a mesma do giro); problema grave → reescreve 1 vez → o que sobrar
+no capítulo é cortado → `producao.produzir` faz as cenas em pé (narração em partes) → `horizontal.js` põe a cena à esquerda e um
+painel de capítulos à direita (1920×1080) e faz a capa → YouTube (público, marcado como IA, categoria 25) só se tudo estiver
+limpo e os segredos existirem; senão, Telegram + artefato para subir à mão. Registro em `semana/S<AAMMDD>.json`.
 
 ## Convenções
 - Fuso `America/Sao_Paulo`. Cron em UTC e **fora da hora cheia**.
