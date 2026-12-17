@@ -1,7 +1,7 @@
 {
   "id": "G261217-3",
   "criada_em": "2026-12-17T18:37:08.741Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -662,6 +662,18 @@
     {
       "ts": "2026-12-17T18:45:41.701Z",
       "acao": "revisor: refazer vídeo (no vídeo: Abertura/cena 1: Cartao de abertura e cena 1 sao em formato cartao, mas as seguintes noticias possuem imagens.)"
+    },
+    {
+      "ts": "2026-12-17T18:52:58.456Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-17T18:52:58.459Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-17T18:52:58.460Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -690,6 +702,61 @@
     "trocas": [],
     "sem_imagem": []
   },
-  "imagens_refazer": [],
-  "imagens_recusadas": []
+  "imagens_recusadas": [],
+  "video": {
+    "produzido_em": "2026-12-17T18:52:58.456Z",
+    "duracao": 57.708333,
+    "tamanho_mb": 6.9,
+    "file_id": "BAACAgEAAxkDAAIBNGskL4knxr7OClQLmqjkflLgvZOrAAL-CAACYxggRcoXLgdQqIwIPQQ",
+    "telegram_msg": 308,
+    "prompts": [
+      "smartphone with social media apps",
+      "teenager using smartphone"
+    ],
+    "minutos_producao": 5.3,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [],
+      [
+        {
+          "id": "pixabayv:174003",
+          "banco": "video",
+          "credito": "Pixabay / Amorn_mimi",
+          "ia": false,
+          "video": true,
+          "do_acervo": true
+        },
+        {
+          "id": "openverse:47826ff1-1222-4b34-b513-e591cd5245dc",
+          "banco": "openverse",
+          "credito": "rawpixel / CC0",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / Amorn_mimi",
+      "rawpixel / CC0"
+    ],
+    "aprovado_em": "2026-12-17T18:52:58.459Z"
+  },
+  "mensagens": [
+    308
+  ],
+  "revisor_agendar": "2026-12-17T18:52:58.460Z"
 }
