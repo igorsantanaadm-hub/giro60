@@ -1,7 +1,7 @@
 {
   "id": "G261217-1",
   "criada_em": "2026-12-17T08:37:11.921Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -697,6 +697,18 @@
     {
       "ts": "2026-12-17T08:44:53.227Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-17T08:51:20.001Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-17T08:51:20.004Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-17T08:51:20.006Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -715,5 +727,70 @@
   },
   "versao": 2,
   "aprovada_em": "2026-12-17T08:44:53.226Z",
-  "producao_pedida": "2026-12-17T08:44:53.226Z"
+  "producao_pedida": "2026-12-17T08:44:53.226Z",
+  "video": {
+    "produzido_em": "2026-12-17T08:51:20.001Z",
+    "duracao": 48.25,
+    "tamanho_mb": 8.1,
+    "file_id": "BAACAgEAAxkDAAIBMmsjooZC131IW3VUG2AivUqXkg3IAAKlCAACYxggRXxXoJmgoMwcPQQ",
+    "telegram_msg": 306,
+    "prompts": [
+      "teenager driving a car with adult supervisor",
+      "driving school car interior dashboard",
+      "teenager driving a car with adult supervisor"
+    ],
+    "minutos_producao": 5.3,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [
+        {
+          "id": "pixabayv:2165",
+          "banco": "video",
+          "credito": "Pixabay / VariousPhotography",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "pixabay:1866521",
+          "banco": "pixabay",
+          "credito": "Pixabay / Pexels",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "pixabay:7614510",
+          "banco": "pixabay",
+          "credito": "Pixabay / roro93380",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      []
+    ],
+    "creditos": [
+      "Pixabay / VariousPhotography",
+      "Pixabay / Pexels",
+      "Pixabay / roro93380"
+    ],
+    "aprovado_em": "2026-12-17T08:51:20.004Z"
+  },
+  "mensagens": [
+    306
+  ],
+  "revisor_agendar": "2026-12-17T08:51:20.006Z"
 }
