@@ -1,0 +1,681 @@
+{
+  "id": "G261217-3",
+  "criada_em": "2026-12-17T18:37:08.741Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-12-17T21:30:00.000Z",
+    "largada": "2026-12-17T18:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-18T03:37:08.741Z",
+  "tema": "Opções de pagamento do IPVA 2027 em Minas Gerais · Banco Central decreta liquidação de fintech investigada por lavagem de dinheiro · José Sarney segue internado com quadro de pneumonia · Itália aprova lei que proíbe acesso de menores de 13 anos às redes",
+  "noticias": [
+    {
+      "manchete": "BC decreta liquidação do BK Bank, fintech investigada por suspeita de lavagem de dinheiro para o PCC",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-liquidacao-extrajudicial-instituicao-de-pagamento.ghtml",
+      "assunto": "Banco Central decreta liquidação de fintech investigada por lavagem de dinheiro",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Banco Central decretou a liquidação extrajudicial da fintech BK Bank.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "clicrbs.com.br",
+              "Metrópoles"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "A instituição é investigada por suspeita de lavagem de dinheiro para a facção criminosa PCC.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "clicrbs.com.br",
+              "Metrópoles"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "Segundo o Banco Central, a decisão ocorreu devido a violações graves e recorrentes às normas do sistema de pagamentos.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A defesa do BK Bank negou irregularidades e alegou cumprimento das normas do BC.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Banco Central decretou nesta quinta-feira a liquidação extrajudicial do BK Bank, fintech investigada por suspeita de lavagem de dinheiro para o PCC.",
+        "ressalvas": "",
+        "lados": "A defesa do BK Bank negou irregularidades e alegou o cumprimento das normas do Banco Central.",
+        "data_do_fato": "17/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, oficial, amplamente confirmada pelas matérias fornecidas e cumpre todas as diretrizes de checagem do Giro 60.",
+        "ajustes": [
+          "rebaixei \"Segundo o Banco Central, a decisão ocorreu devido …\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"A defesa do BK Bank negou irregularidades e alegou…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Banco Central decreta liquidação extrajudicial do BK Bank | G1",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-liquidacao-extrajudicial-instituicao-de-pagamento.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Thu, 17 Dec 2026 11:43:05 GMT",
+          "trecho": "BC decreta liquidação do BK Bank, fintech investigada por suspeita de lavagem de dinheiro para o PCC O Banco Central decretou nesta quinta-feira (17) a liquidação extrajudicial do BK Bank. A fintech é suspeita de lavar dinheiro para o PCC. A decisão ocorreu pelo descumprimento grave e recorrente de normas essenciais ao Sistema de Pagamentos Brasileiro. O BC também identificou violações às regras legais. [...] O Banco Central informou que continuará adotando as medidas necessárias para apurar as responsabilidades pelas irregularidades identificadas. O resultado das apurações poderá levar à aplicação de sanções administrativas e à comunicação dos fatos a outras autoridades competentes. Com a decretação da liquidação extrajudicial, os bens dos controladores e dos ex-administradores da instituição ficam indisponíveis a partir desta quinta-feira, conforme previsto em lei. [...] Investigação s",
+          "completo": "Banco Central decreta liquidação extrajudicial do BK Bank G1 Pular para o conteúdo Economia Moedas Dólar Comercial R$ 5,713 -1,11% Dólar Turismo R$ 5,944 -0,87% Euro Comercial R$ 6,119 -0,68% Euro Turismo R$ 6,375 -0,52% B3 Ibovespa 165.482 pts 1,14% Moedas Dólar Comercial R$ 5,713 -1,11% Dólar Turismo R$ 5,944 -0,87% Euro Comercial R$ 6,119 -0,68% Euro Turismo R$ 6,375 -0,52% B3 Ibovespa 165.482 pts 1,14% Moedas Dólar Comercial R$ 5,713 -1,11% Dólar Turismo R$ 5,944 -0,87% Euro Comercial R$ 6,119 -0,68% Euro Turismo R$ 6,375 -0,52% B3 Ibovespa 165.482 pts 1,14% Oferecido por BC decreta liquidação do BK Bank, fintech investigada por suspeita de lavagem de dinheiro para o PCC Autoridade identificou violações graves e recorrentes às normas do sistema de pagamentos. Segundo a Receita Federal, empresa teria movimentado R$ 46 bilhões em operações financeiras não rastreáveis entre 2020 e 2024. Por Redação g1 — São Paulo 17/12/2026 08h43 Atualizado 17/12/2026 Adicionar aos Favoritos --- O Banco Central decretou nesta quinta-feira (17) a liquidação extrajudicial do BK Bank. A fintech é suspeita de lavar dinheiro para o PCC. A decisão ocorreu pelo descumprimento grave e recorrente de normas essenciais ao Sistema de Pagamentos Brasileiro. O BC também identificou violações às regras legais. Apesar de representar menos de 0,0004% dos ativos do sistema nacional, a empresa mantinha 112 contratos ativos com prefeituras e órgãos públicos em setembro de 2025. Na Operação Carbono Oculto, a Receita Federal apontou que a fintech movimentou R$ 46 bilhões sem rastreamento entre 2020 e 2024 para a organização criminosa. A defesa do BK Bank negou irregularidades e alegou cumprimento das normas do BC. 1 de 1 Brasília, 10/07/2024 - Prédio do Banco Central do Brasil. — Foto: Raphael Ribeiro/BCB Brasília, 10/07/2024 - Prédio do Banco Central do Brasil. — Foto: Raphael Ribeiro/BCB Adicione o g1 aos Favoritos do Google Adicionar O Banco Central do Brasil (BC) decretou, nesta quinta-feira (17), a liquidação extrajudicial da BK Instituição de Pagamento S.A., conhecida como BK Bank. A fintech foi alvo da Operação Carbono Oculto, que investigou um suposto esquema de lavagem de dinheiro ligado à facção criminosa Primeiro Comando da Capital (PCC) . Segundo o BC, a decisão foi motivada pelo descumprimento grave, recorrente e persistente de normas essenciais ao funcionamento das instituições que integram o Sistema de Pagamentos Brasileiro (SPB). 📱 Favorite o g1 no Google e acompanhe as principais notícias do dia O órgão também identificou graves violações às normas legais que regulamentam a atividade da empresa. 🔎 A liquidação extrajudicial é um regime decretado pelo Banco Central para encerrar as atividades de uma instituição que não tem condições de continuar operando regularmente. Um liquidante é nomeado para administrar o processo, identificar os bens e as dívidas e realizar o pagamento dos credores, conforme as regras legais e os recursos disponíveis. Agora no g1 Agora no g1 De acordo com o BC, a BK tem baixa representatividade no mercado e responde por menos de 0,0004% dos ativos totais do Sistema Financeiro Nacional (SFN). A empresa também não possui captações por meio de instrumentos cobertos pelo Fundo Garantidor de Créditos (FGC). Apesar do pequeno porte, a fintech mantinha contratos com órgãos públicos e prefeituras de diversas cidades brasileiras , principalmente para o fornecimento de cartões de benefícios, como auxílio-alimentação. Em setembro de 2025, a empresa afirmava ter 112 contratos ativos com o setor público. O Banco Central informou que continuará adotando as medidas necessárias para apurar as responsabilidades pelas irregularidades identificadas. O resultado das apurações poderá levar à aplicação de sanções administrativas e à comunicação dos fatos a outras autoridades competentes. Com a decretação da liquidação extrajudicial, os bens dos controladores e dos ex-administradores da instituição ficam indisponíveis a partir desta quinta-feira, conforme previsto em lei. O que é o BK Bank Com sede em Barueri (SP), o BK Bank é uma fintech brasileira que oferecia serviços financeiros digitais para pessoas físicas e jurídicas. Inicialmente, a empresa atuava principalmente no segmento de benefícios corporativos, como vale-refeição e vale-alimentação. Com o passar dos anos, ampliou sua atuação e passou a oferecer outros serviços, entre eles: Contas digitais; Transferências e pagamentos; Depósitos e emissão de boletos; Gestão de cartões pré-pagos; Maquininhas de cartão e soluções de pagamento para o comércio eletrônico. A instituição também mantinha contratos com órgãos públicos e prefeituras para o fornecimento de cartões de benefícios sociais e meios eletrônicos de pagamento. Investigação sobre lavagem de dinheiro Em agosto do ano passado, o BK Bank foi alvo da Operação Carbono Oculto , que envolveu o Ministério Público e a Polícia Federal e investigou um suposto esquema de lavagem de dinheiro ligado à facção criminosa Primeiro C",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Banco Central decreta liquidação da fintech BK Bank, alvo de operação ...",
+          "url": "https://gauchazh.clicrbs.com.br/economia/noticia/2026/12/banco-central-decreta-liquidacao-da-fintech-bk-bank-alvo-de-operacao-contra-lavagem-de-dinheiro-do-pcc-cmxrqjeaa00ya01g96xqae3qk.html",
+          "dominio": "gauchazh.clicrbs.com.br",
+          "data": "Thu, 17 Dec 2026 15:00:00 GMT",
+          "trecho": "A fintech foi alvo da Operação Carbono Oculto, que investiga um suposto esquema de lavagem de dinheiro ligado ao crime organizado, especialmente à facção",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Banco Central decreta liquidação de fintech suspeita de ligação com PCC",
+          "url": "https://www.metropoles.com/brasil/bk-bank-banco-central-decreta-liquidacao-de-fintech-suspeita-de-ligacao-ao-pcc",
+          "dominio": "metropoles.com",
+          "data": "Thu, 17 Dec 2026 11:00:00 GMT",
+          "trecho": "BK Bank foi alvo de operação do MP e da Receita Federal, no ano passado, por suspeita de lavagem de dinheiro à facção criminosa PCC.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "IPVA 2027 em MG: vale mais a pena pagar à vista, em 3x ou em 12x no cartão? Veja a conta",
+      "veiculo": "O Tempo",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNc1VDWHhNdkgyMkhMQ1ZvN1ZrczJLaU1EMnA1VUpfRjMwa2kwbTV1amM0UlpXc1JybzE5Uk5EbkVQcGNZb3FTbERFbmpWOEF2S21TVlNLNGtocnktT3ZNUkcyZUFKdXJzR3VIdUNpVlZhUml5VnpKQy1UUUc1V2Eyc0Y1WW1ORm11ZGdRYVNSNVU0aVFfWl9BcVBoY1Y3elNEdzZaV2MtQ0I1d1VvWkotSnpnOFpNWGxXdFpWN3FNekx0ajBNSWZfNUVoNE8?oc=5",
+      "assunto": "Opções de pagamento do IPVA 2027 em Minas Gerais",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Os prazos do IPVA 2027 em Minas Gerais começam em dezembro, segundo publicações de dezembro de 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Veja",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A Secretaria de Fazenda de Minas Gerais divulgou orientações sobre o pagamento do IPVA 2027 por meio de terminais de instituições financeiras.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": true,
+            "veiculos": [
+              "mg.gov.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Os proprietários de veículos em Minas Gerais já podem conferir os prazos, descontos e opções de pagamento para o IPVA 2027.",
+        "ressalvas": "A matéria da O Tempo [3] é apenas uma manchete sem o texto completo da análise de pagamento à vista ou parcelado.",
+        "lados": "",
+        "data_do_fato": "17/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado pelas matérias recentes de dezembro de 2026 sobre o IPVA 2027 em Minas Gerais.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "IPVA 2027: prazos começam em dezembro com descontos de até 26%",
+          "url": "https://quatrorodas.abril.com.br/auto-servico/ipva-2027-prazos-comecam-em-dezembro-com-descontos-de-ate-26-veja-tabela-completa",
+          "dominio": "quatrorodas.abril.com.br",
+          "data": "Thu, 17 Dec 2026 15:00:00 GMT",
+          "trecho": "Como os prazos variam de dezembro de 2026 até abril de 2027, proprietários de dois desses estados já podem antecipar o pagamento antes da virada do ano. ... Minas",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Cartilha do IPVA 2027",
+          "url": "https://www.fazenda.mg.gov.br/export/sites/fazenda/empresas/impostos/ipva/files/CartilhaIPVA_2027.pdf",
+          "dominio": "fazenda.mg.gov.br",
+          "data": "Tue, 15 Dec 2026 18:00:00 GMT",
+          "trecho": "Para pagar o tributo, qualquer contribuinte, cliente ou não do Banco, deverá inserir o cartão de outra. Instituição Financeira (IF) no terminal de",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "IPVA 2027 em MG: vale mais a pena pagar à vista, em 3x ou em 12x no cartão? Veja a conta",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNc1VDWHhNdkgyMkhMQ1ZvN1ZrczJLaU1EMnA1VUpfRjMwa2kwbTV1amM0UlpXc1JybzE5Uk5EbkVQcGNZb3FTbERFbmpWOEF2S21TVlNLNGtocnktT3ZNUkcyZUFKdXJzR3VIdUNpVlZhUml5VnpKQy1UUUc1V2Eyc0Y1WW1ORm11ZGdRYVNSNVU0aVFfWl9BcVBoY1Y3elNEdzZaV2MtQ0I1d1VvWkotSnpnOFpNWGxXdFpWN3FNekx0ajBNSWZfNUVoNE8?oc=5",
+          "dominio": "otempo.com.br",
+          "data": "2026-12-17",
+          "trecho": "IPVA 2027 em MG: vale mais a pena pagar à vista, em 3x ou em 12x no cartão? Veja a conta",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "José Sarney está internado com pneumonia e insuficiência cardíaca",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/jose-sarney-esta-internado-com-pneumonia-e-insuficiencia-cardiaca",
+      "assunto": "José Sarney segue internado com quadro de pneumonia",
+      "editoria": "Brasil",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O ex-presidente José Sarney foi internado para tratar um quadro de pneumonia e insuficiência cardíaca.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "tvprefeito.com",
+              "Exame",
+              "Metrópoles"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A internação ocorreu em São Luís.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "tvprefeito.com",
+              "Exame"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "José Sarney tem 96 anos de idade.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "tvprefeito.com",
+              "Exame"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O ex-presidente José Sarney foi internado em São Luís com um quadro de pneumonia e insuficiência cardíaca.",
+        "ressalvas": "A matéria do Metrópoles menciona que ele tem boa evolução clínica.",
+        "lados": "",
+        "data_do_fato": "17/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "José Sarney é internado com pneumonia e insuficiência cardíaca ...",
+          "url": "https://tvprefeito.com/jose-sarney-e-internado-com-pneumonia-e-insuficiencia-cardiaca-em-sao-luis",
+          "dominio": "tvprefeito.com",
+          "data": "Thu, 17 Dec 2026 15:00:00 GMT",
+          "trecho": "O ex-presidente da República José Sarney, de 96 anos, voltou a ser internado em São Luís para tratar um novo quadro de pneumonia e insuficiência cardíaca.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Sarney é internado com pneumonia e insuficiência cardíaca em São Luís",
+          "url": "https://exame.com/brasil/sarney-e-internado-com-pneumonia-e-insuficiencia-cardiaca-em-sao-luis",
+          "dominio": "exame.com",
+          "data": "Thu, 17 Dec 2026 15:00:00 GMT",
+          "trecho": "José Sarney, de 96 anos, voltou a ser internado em São Luís nesta quinta-feira, 17, para tratar um quadro de pneumonia e insuficiência cardíaca.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Após receber alta, Sarney volta a ser hospitalizado com quadro de ...",
+          "url": "https://www.metropoles.com/brasil/apos-receber-alta-sarney-volta-a-ser-hospitalizado-com-quadro-de-pneumonia",
+          "dominio": "metropoles.com",
+          "data": "Thu, 17 Dec 2026 14:00:00 GMT",
+          "trecho": "De acordo com o boletim, Sarney está internado para tratar de uma pneumonia e insuficiência cardíaca. ... José Sarney tem boa evolução clínica, mas segue",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    },
+    {
+      "manchete": "Itália aprova lei que proíbe acesso de menores de 13 anos às redes sociais",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/17/italia-proibe-redes-sociais-para-menores-de-13-anos.ghtml",
+      "assunto": "Itália aprova lei que proíbe acesso de menores de 13 anos às redes",
+      "editoria": "mundo",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Itália aprovou uma lei que proíbe menores de 13 anos de utilizarem redes sociais.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "portalvv8.com.br",
+              "correiodamanhacanada.com",
+              "Folha",
+              "g1",
+              "Metrópoles",
+              "Terra",
+              "diariodepernambuco.com.br"
+            ],
+            "reconhecidos": 5
+          },
+          {
+            "texto": "A legislação impõe restrições para adolescentes de 13 e 14 anos, que só poderão acessá-las com contas vinculadas às de seus pais.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "UOL"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A medida aprovada pelo Senado italiano aguarda aprovação da Comissão Europeia para entrar em vigor.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "correiodamanhacanada.com"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "A Itália aprovou uma lei que proíbe menores de 13 anos de terem contas e acessarem redes sociais.",
+        "ressalvas": "Uma das fontes menciona que a medida ainda aguarda aprovação da Comissão Europeia para entrar em vigor.",
+        "lados": "",
+        "data_do_fato": "17/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente, amplamente confirmado por várias fontes e sem contradições relevantes.",
+        "ajustes": [
+          "rebaixei \"A legislação impõe restrições para adolescentes de…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Itália aprova lei que proíbe redes sociais para menores de 13 anos",
+          "url": "https://www.uol.com.br/tilt/noticias/afp/2026/12/17/italia-aprova-lei-que-proibe-redes-sociais-para-menores-de-13-anos.htm",
+          "dominio": "uol.com.br",
+          "data": "Thu, 17 Dec 2026 14:00:00 GMT",
+          "trecho": "A legislação também impõe restrições aos adolescentes de 13 e 14 anos, que só poderão acessá-las em contas vinculadas às de seus pais. As medidas fazem parte de",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Itália proíbe redes sociais para menores de 13 anos e França ...",
+          "url": "https://portalvv8.com.br/noticia/92397/italia-proibe-redes-sociais-para-menores-de-13-anos-e-franca-prepara-legislacao-similar",
+          "dominio": "portalvv8.com.br",
+          "data": "Thu, 17 Dec 2026 17:00:00 GMT",
+          "trecho": "A Itália aprovou uma lei que proíbe menores de 13 anos de utilizarem redes sociais. A legislação estabelece uma regra de transição para adolescentes de 13 e 14",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Menores de treze anos proibidos de usar redes sociais na Itália",
+          "url": "https://www.correiodamanhacanada.com/menores-de-treze-anos-proibidos-de-usar-redes-sociais-na-italia",
+          "dominio": "correiodamanhacanada.com",
+          "data": "Thu, 17 Dec 2026 15:00:00 GMT",
+          "trecho": "O Senado italiano aprovou hoje uma lei que proíbe menores de 13 anos de utilizarem redes sociais, medida que aguarda aprovação da Comissão Europeia para entrar",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "França e Itália restringem redes sociais para crianças - 17/12/2026",
+          "url": "https://www1.folha.uol.com.br/tec/2026/12/franca-prepara-proibicao-de-redes-sociais-para-menores-de-15-anos-italia-veta-para-menores-de-13.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Thu, 17 Dec 2026 15:00:00 GMT",
+          "trecho": "A Itália aprovou uma lei que proíbe crianças com menos de 13 anos de ter contas em redes sociais, tornando-se mais um país a impor restrições ao uso de",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Itália aprova lei que proíbe acesso de menores de 13 anos às redes sociais",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaFlqLVdBSjI0SGlBc1pXLXZXSE9BZi05WFFqQkRreERnRFNlalptU2txQndTVE9ZbjFKOWtqTGE3RGRfc2NFQ1BqZnNCS1diMWJFbVlDQThidlBDX1lpVXpWZjNUZUhiVGprTlBmS054eUhVbGR6MWlOcjAxZUxDVklkU3NXTHNZN09OcEFGMDlMQkY2ekxOVmJmWk1MUVEwdV9VaGY3R0otbFdO0gG7AUFVX3lxTFByaURRcUlOeUpmR1dMYUdfOExESzRXdVpCd2FfdEJfUk5ZbFZZelVaeDN5Ym1yeGxXZkE1eHhWaFluemo5OXZ1MkNnVU94elRFVjBZcDMtMkRYeHBCWVczTXBNWHlkTS1RSFBqX2FVWG1KWTFqczVqc2xUNDd0bUhacTZUWDFmT00zeW4wdUhKNFBKYmprd2wtcWVvV0djc2ZnWkNiTS1KN3JTaGZ2d2U0VGV1TnRiOXFIcGs?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-17",
+          "trecho": "Itália aprova lei que proíbe acesso de menores de 13 anos às redes sociais",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Itália veta redes para menores de 13 anos; França prepara lei semelhante",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOemlYbmtHd3RzUDI2QmZwVjg5NzZRRGNkRW1JMGhmcHc3RHFXUENNbmNiRGZ3WkwwdmNaWTVyUnhqZ0gxeXZvUEFHX1BOclItaXhaNUIySHU0cDhjNGtfRlpaSUNXWkJnem8xMURIV00zN29ZSl81NDZyVmV1TFY5anFWRWY4THY4TUxrYkpMVHg0QUdBcnFUM1JsSkU5X1RPd1pwUmt0VQ?oc=5",
+          "dominio": "metropoles.com",
+          "data": "2026-12-17",
+          "trecho": "Itália veta redes para menores de 13 anos; França prepara lei semelhante",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Itália proíbe redes sociais para menores de 13 anos",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYWEtc0RreTQ1cDhZVHRlVnpaNXI4aHEtTlJGOG90TWVQRzllUHhtQmdYVWM2NlFQQjI5QkRXNzhVTnJRU1E1LXF4S3hsenU0U3Q0QWVXeVpmalcyaXc1TV9TMjVycWp4M2NrNU11d3BLRG9WY085WDdzM3JoSEJTeEVRTG9xN3I3Qzc1amN6bkd0Mnc0TVllZjNhbEc0RndwU0VLLWVnYzI5RGVfMEZjajAzUDFNZklGb1FUSUNnRU1HVFdQX1pRVjRUY0UtNGlNTTFR?oc=5",
+          "dominio": "terra.com.br",
+          "data": "2026-12-17",
+          "trecho": "Itália proíbe redes sociais para menores de 13 anos",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Itália proíbe redes sociais para menores de 13 anos",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObHdRSnROd1dfSXg3aURYUFhlMzZPWV9UZE1ydXBHUXlSUHlIVk1XSWxuUmRpY1BMLVVmcDBPc3dCLXAyRUIxc201SWhQWDJUZWFianE5bTZCaUs3V2xHOUdkY1ZqQmhpSU1WbEdlLUhPSmEyZUVLZ3Jlenc5ZDFNTXlXeGFFdGRlMGk3eEY1VVNpb3FYMFp6Y3plRThDTnRCTTRjQi1BczBuYlNjU1h5d19hQWMzY054?oc=5",
+          "dominio": "diariodepernambuco.com.br",
+          "data": "2026-12-17",
+          "trecho": "Itália proíbe redes sociais para menores de 13 anos",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Fim de ano e álcool nas festas: entenda os riscos da mistura com remédios",
+      "veiculo": "CNN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON2czWEtOM0hrY0pQR2FKOEpwWUlrZlhyN0hyREVtRGlldl9hMEFKb1lpVGZQeHdFTVlaTk45cU5OX3NCeVM5RkFHZWMzeDdfR3JyclRuRlZVRzduTmxTS3RaenhiV3pMQkhBbDhuX1dfdmlYUDhmRWRNeUNfeDM5cUlncUNfZnJubDl6Nm0xSUlyaEpJQ3ZqMy1YSkN4TU1JaVpzdWJiV3FxRHdH?oc=5",
+      "assunto": "Alerta sobre riscos de misturar álcool de festas com remédios",
+      "editoria": "saúde e ciência",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Especialistas alertam para os riscos da mistura entre álcool e medicamentos durante as festas de fim de ano.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "jurua24horas.com",
+              "itatiaia.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Entre os sintomas mais comuns da interação entre álcool e determinados medicamentos estão tontura e sonolência, podendo ocorrer situações mais graves.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "jurua24horas.com"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Especialistas alertam para os riscos da mistura de álcool com remédios nas festas de fim de ano, destacando sintomas como tontura e sonolência.",
+        "ressalvas": "A matéria não detalha todas as situações graves mencionadas no texto por corte na fonte.",
+        "lados": "",
+        "data_do_fato": "17/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas matérias recentes e reflete um alerta informativo padrão para o período.",
+        "ajustes": [
+          "rebaixei \"Entre os sintomas mais comuns da interação entre á…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Fim de ano e álcool nas festas: entenda os riscos da mistura com remédios",
+          "url": "https://www.cnnbrasil.com.br/saude/fim-de-ano-e-alcool-nas-festas-entenda-os-riscos-da-mistura-com-remedios",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Thu, 17 Dec 2026 07:00:00 GMT",
+          "trecho": "Entre os sintomas mais comuns da interação entre álcool e determinados medicamentos estão tontura e sonolência. Em situações mais graves, podem ocorrer",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Fim de ano e álcool nas festas: entenda os riscos da mistura com remédios",
+          "url": "https://jurua24horas.com/noticia/fim-de-ano-e-alcool-nas-festas-entenda-os-riscos-da-mistura-com-remedios",
+          "dominio": "jurua24horas.com",
+          "data": "Thu, 17 Dec 2026 09:00:00 GMT",
+          "trecho": "Entre os sintomas mais comuns da interação entre álcool e determinados medicamentos estão tontura e sonolência. Em situações mais graves, podem ocorrer",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Álcool e remédio: médicos alertam para riscos da mistura",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE40cHZnVm1hNmcxd3hLWlVKVW90bzNzNVhfdFRzRnc4dTJOR3pNOWNhNEJaVXY5Q2RjV1otMzlZRVljRThRcnVCOFhRVDB4dG93djJ5RVM2WFREbGpCbkJreEFpWHRxQUNIQmQxdklCZjAzX3NNaUJnS1VWQmI?oc=5",
+          "dominio": "itatiaia.com.br",
+          "data": "2026-12-17",
+          "trecho": "Álcool e remédio: médicos alertam para riscos da mistura",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Banco Central decreta liquidação de fintech investigada!",
+    "gancho_tela": "Liquidação do BK Bank",
+    "cenas": [
+      {
+        "noticia": 2,
+        "fala": "O Banco Central decretou a liquidação extrajudicial do BK Bank. A fintech é investigada por suspeita de lavagem de dinheiro para o PCC. A defesa do banco negou irregularidades e afirmou que cumpre as normas do órgão.",
+        "tela": "Banco Central liquida fintech",
+        "editoria": "economia",
+        "destaque": "BK Bank",
+        "imagens": [
+          "brazilian money banknotes",
+          "financial building exterior"
+        ],
+        "imagem_ia": "a modern bank building facade in Brazil with a glass entrance, daylight",
+        "contexto": "liquidação extrajudicial decretada pelo Banco Central",
+        "imagem_prompt": "brazilian money banknotes"
+      },
+      {
+        "noticia": 1,
+        "fala": "Em Minas Gerais, proprietários de veículos já podem conferir os prazos e opções de pagamento para o IPVA dois mil e vinte sete. A Secretaria de Fazenda do estado divulgou as orientações para quitação do tributo por meio de terminais bancários.",
+        "tela": "IPVA 2027 em Minas Gerais",
+        "editoria": "economia",
+        "destaque": "IPVA 2027",
+        "imagens": [
+          "brazilian car license plate",
+          "state tax document"
+        ],
+        "imagem_ia": "a modern car dashboard in Brazil with a smartphone showing a tax payment screen, soft afternoon light",
+        "contexto": "prazos e pagamento divulgados pela Fazenda",
+        "imagem_prompt": "brazilian car license plate"
+      },
+      {
+        "noticia": 4,
+        "fala": "No Brasil, o ex-presidente José Sarney, de noventa e seis anos, foi internado em São Luís para tratar um quadro de pneumonia e insuficiência cardíaca. Segundo as informações, ele apresenta boa evolução clínica.",
+        "tela": "José Sarney internado aos 96",
+        "editoria": "Brasil",
+        "destaque": "96 anos",
+        "imagens": [
+          "hospital building exterior",
+          "medical center sign"
+        ],
+        "imagem_ia": "a modern hospital building in Brazil with green trees around, daytime",
+        "contexto": "internado para tratar pneumonia e insuficiência cardíaca",
+        "imagem_prompt": "hospital building exterior"
+      },
+      {
+        "noticia": 5,
+        "fala": "No mundo, a Itália aprovou uma lei que proíbe menores de treze anos de terem contas e acessarem redes sociais. A medida ainda aguarda a aprovação da Comissão Europeia para entrar em vigor.",
+        "tela": "Itália proíbe redes sociais",
+        "editoria": "mundo",
+        "destaque": "Menores de 13",
+        "imagens": [
+          "smartphone with social media apps",
+          "teenager using smartphone"
+        ],
+        "imagem_ia": "a smartphone displaying social media icons on screen, dark background with soft glow",
+        "contexto": "proibidos de acessar redes sociais na Itália",
+        "imagem_prompt": "smartphone with social media apps"
+      }
+    ],
+    "titulo": "Banco Central decreta liquidação do BK Bank e notícias do dia | Giro 60",
+    "descricao": "Confira a liquidação do BK Bank pelo Banco Central, os prazos do IPVA 2027 em Minas Gerais e outras notícias do dia.",
+    "pergunta": "Você já conferiu o valor do seu imposto este ano? 👇",
+    "hashtags": [
+      "bancocentral",
+      "economia",
+      "noticias",
+      "giro60"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 68,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-17T18:37:08.741Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-17T18:40:37.438Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-17T18:41:01.525Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-17T18:41:06.933Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-17T18:41:06.935Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-17T18:41:06.935Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (1 problema)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-17T18:41:06.933Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-17T18:41:06.935Z",
+  "producao_pedida": "2026-12-17T18:41:06.935Z"
+}
