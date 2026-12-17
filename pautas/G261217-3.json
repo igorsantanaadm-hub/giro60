@@ -658,6 +658,10 @@
     {
       "ts": "2026-12-17T18:41:06.935Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-17T18:45:41.701Z",
+      "acao": "revisor: refazer vídeo (no vídeo: Abertura/cena 1: Cartao de abertura e cena 1 sao em formato cartao, mas as seguintes noticias possuem imagens.)"
     }
   ],
   "descartes_edicao": 0,
@@ -677,5 +681,15 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-17T18:41:06.935Z",
-  "producao_pedida": "2026-12-17T18:41:06.935Z"
+  "producao_pedida": "2026-12-17T18:45:41.701Z",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: Abertura/cena 1: Cartao de abertura e cena 1 sao em formato cartao, mas as seguintes noticias possuem imagens."
+    ],
+    "trocas": [],
+    "sem_imagem": []
+  },
+  "imagens_refazer": [],
+  "imagens_recusadas": []
 }
