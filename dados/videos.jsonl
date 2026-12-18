@@ -191,3 +191,5 @@
 {"video_id":"G261218-1","data":"2026-12-18T10:31:06.795Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/1193566919683472/","agendada":true,"titulo":"Prazo do décimo terceiro termina hoje | Giro 60"}
 {"video_id":"G261218-2","data":"2026-12-18T19:10:40.270Z","status":"aguardando_aprovacao","categoria":"giro","duracao":51.208333,"gancho":"Comprovante do Pix vai mudar.","titulo":"Comprovantes do Pix mudam em 2027 | Giro 60","cenas":4,"imagens":4,"minutos_producao":5.8,"trilha":"propria-documentario.mp3"}
 {"video_id":"G261218-2","data":"2026-12-18T19:10:40.272Z","status":"aprovado","titulo":"Comprovantes do Pix mudam em 2027 | Giro 60","duracao":51.208333,"edicao":"noite"}
+{"video_id":"G261218-2","data":"2026-12-18T19:11:05.362Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-18T21:30:00.000Z","titulo":"Comprovantes do Pix mudam em 2027 | Giro 60"}
+{"video_id":"G261218-2","data":"2026-12-18T19:11:06.503Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-18T21:30:00.000Z","titulo":"Comprovantes do Pix mudam em 2027 | Giro 60"}
