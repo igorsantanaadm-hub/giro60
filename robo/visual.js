@@ -57,6 +57,18 @@ function cartaoDaCena(cfg, cena) {
   if (!ed) return null;
   return { icone: iconeDoCartao(mapa[ed], [cena.destaque, cena.contexto, cena.tela].join(' ')) };
 }
+// MENOS TEXTO NA TELA (12/12/2026, [motor], item 4 da auditoria; decisão do Igor):
+// - na tela vai só o AVISO CURTO da imagem; autor, banco e licença vão na legenda das redes (regras.js → legendaRede,
+//   linha "Imagens: ..."). "Imagem gerada por IA" continua SEMPRE na tela (as redes exigem).
+// - o selo amarelo do número some quando o título já mostra o mesmo número (o número aparecia duas vezes).
+function rotuloDaImagem(f) {
+  if (!f) return '';
+  return f.ia ? 'Imagem gerada por IA' : f.video ? 'Vídeo ilustrativo' : 'Imagem ilustrativa';
+}
+function repeteNoTitulo(tela, destaque) {
+  const n = x => String(x || '').replace(/\*/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
+  return !!n(destaque) && n(tela).includes(n(destaque));
+}
 // tamanho do número grande do cartão: quanto mais longo o texto, menor (nunca estoura a largura)
 const tamCartao = d => { const n = String(d || '').length; return n <= 8 ? 150 : n <= 12 ? 120 : n <= 18 ? 90 : 72; };
 const CSS_CARTAO = `
@@ -152,7 +164,7 @@ function htmlTela(tipo, dados) {
   // fonte: os veículos que confirmaram a notícia (o diferencial do canal aparecendo na tela)
   // texto longo diminui (até 12 letras: 92 px; até 20: 70 px; mais que isso: 54 px) para nunca estourar a foto
   const tamDestaque = String(dados.destaque || '').length <= 12 ? '' : String(dados.destaque).length <= 20 ? ' style="font-size:70px"' : ' style="font-size:54px"';
-  const destaque = dados.destaque ? `<div class="destaque"${tamDestaque}>${esc(dados.destaque)}</div>` : '';
+  const destaque = dados.destaque && !repeteNoTitulo(dados.tela, dados.destaque) ? `<div class="destaque"${tamDestaque}>${esc(dados.destaque)}</div>` : '';
   const fonte = dados.fonte ? `<b>Fonte: ${esc(dados.fonte)}</b>` : '';
   // cartão de texto e números (07/12/2026): no lugar da foto, ícone + número grande + frase-chave, na cor da editoria
   if (dados.cartao) {
@@ -165,7 +177,7 @@ function htmlTela(tipo, dados) {
     return h + AJUSTE;
   }
   h += '<div class="foto">' + (dados.imagem
-    ? `<img src="${arq(dados.imagem)}"><div class="credito"><span>Imagem ilustrativa${dados.credito ? ' · ' + esc(dados.credito) : ''}</span>${fonte}</div>`
+    ? `<img src="${arq(dados.imagem)}"><div class="credito"><span>${rotuloDaImagem({ ia: dados.ia })}</span>${fonte}</div>`
     : `<div class="semfoto" style="color:${corEditoria(dados.editoria)}">${tipo === 'cena' ? dados.indice : '60'}</div>${fonte ? '<div class="credito"><span></span>' + fonte + '</div>' : ''}`) + destaque + '</div>';
   if (dados.legenda) h += `<div class="legenda" data-caber><div>${destacar(dados.legenda)}</div></div>`;
   return h + AJUSTE;
@@ -205,7 +217,9 @@ const CSS_CHEIA = `
 .manchete div{text-shadow:0 6px 30px rgba(0,0,0,.55)}
 .destaque{position:absolute;left:${SEG.esquerda}px;top:384px;max-width:${SEG.direita - SEG.esquerda}px}
 .fonte{position:absolute;left:${SEG.esquerda}px;right:${MARGEM_DIR}px;top:912px;font-size:30px;font-weight:800;color:${COR.amarelo};opacity:0;letter-spacing:.5px}
-.credito-ia{position:absolute;right:60px;top:130px;font-size:24px;font-weight:600;color:rgba(255,255,255,.8);text-align:right}
+.credito-ia{position:absolute;right:${MARGEM_DIR}px;top:${SEG.topo + 22}px;font-size:28px;font-weight:700;color:#fff;text-align:right;
+  background:rgba(7,20,40,.6);padding:4px 14px;border-radius:8px;white-space:nowrap}
+.credito-ia:empty{display:none}
 .data{z-index:2}
 `;
 
@@ -324,7 +338,7 @@ function fotos(t){
     const op=k===0?easeOut((t+.35)/.35):(t<f.inicio?0:easeOut((t-f.inicio)/.3)); im.style.opacity=op;
     const p=clamp((t-f.inicio)/Math.max(.5,f.fim-f.inicio+.3)); const s=k%2?1.13-.1*p:1.03+.1*p;
     im.style.transform='scale('+s.toFixed(4)+')'; if(t>=f.inicio) atual=k; });
-  const cr=$('#cred'); if(cr&&C.fotos[atual]) cr.textContent=C.fotos[atual].ia?'Imagem gerada por IA':(C.fotos[atual].video?'Vídeo ilustrativo':'Imagem ilustrativa')+(C.fotos[atual].credito?' · '+C.fotos[atual].credito:'');
+  const cr=$('#cred'); if(cr&&C.fotos[atual]) cr.textContent=C.fotos[atual].rotulo;   // só o aviso curto (o crédito vai na legenda da rede)
 }
 // vídeo de fundo: a cada quadro vai para o instante certo (em loop) e espera a imagem chegar
 function videos(t){
@@ -472,7 +486,7 @@ function htmlAnimado(cena) {
           <div class="mp-cid" id="mplc" style="left:${G.pCid[0]}px;top:${G.pCid[1] + 50}px">${esc(m.nome_cidade)} (${esc(m.sigla)})</div>` : '') +
         `</div><div class="sombra cima"></div><div class="sombra baixo"></div><div class="credito-ia" id="cred">Mapa: IBGE</div>` +
         (d.fonte ? `<div class="fonte" id="fonte">Fonte: ${esc(d.fonte)}</div>` : '') +
-        (d.destaque ? `<div class="destaque">${esc(d.destaque)}</div>` : '');
+        (d.destaque && !repeteNoTitulo(d.tela, d.destaque) ? `<div class="destaque">${esc(d.destaque)}</div>` : '');
       const tUF = momentoDoNome(cena, m.nome_uf, 0.6);
       const tCid = G.pCid ? momentoDoNome(cena, m.nome_cidade, Math.max(tUF + 3, cena.duracao * 0.6)) : null;
       extras.mapa = { cam0: G.cam0, cam1: G.cam1, cam2: G.pCid ? G.cam2 : null, tUF: Math.max(0.3, tUF - 0.2),
@@ -492,16 +506,16 @@ function htmlAnimado(cena) {
     h += `<div class="foto" style="opacity:0">` + (fotos ||
       `<div class="semfoto" style="color:${corEditoria(d.editoria)}">${tipo === 'cena' ? d.indice : '60'}</div>`) + '</div>' +
       '<div class="sombra cima"></div><div class="sombra baixo"></div>' +
-      `<div class="credito-ia" id="cred">${fotos ? 'Imagem ilustrativa' : ''}</div>` +
+      `<div class="credito-ia" id="cred">${esc(rotuloDaImagem((cena.fotos || [])[0]))}</div>` +
       (d.fonte ? `<div class="fonte" id="fonte">Fonte: ${esc(d.fonte)}</div>` : '') +
-      (d.destaque ? `<div class="destaque"${tamDestaque}>${esc(d.destaque)}</div>` : '');
+      (d.destaque && !repeteNoTitulo(d.tela, d.destaque) ? `<div class="destaque"${tamDestaque}>${esc(d.destaque)}</div>` : '');
     }
   }
   if (tipo === 'fechamento') h += '<div id="segue">SEGUE O CANAL</div>';
   h += `<div class="legenda" id="leg"><div id="legt"></div></div><div id="wipe"></div>`;
   const dados = { tipo, duracao: cena.duracao, destaque: d.destaque || '', seg: AREA_SEGURA,
     legendas: (cena.legendas || []).map(l => ({ inicio: l.inicio, fim: l.fim, palavras: l.palavras.map(w => [w.p, w.inicio, w.fim]) })),
-    fotos: (cena.fotos || []).map(f => ({ inicio: f.inicio, fim: f.fim, credito: f.credito || '', ia: !!f.ia, video: !!f.video })) };
+    fotos: (cena.fotos || []).map(f => ({ inicio: f.inicio, fim: f.fim, rotulo: rotuloDaImagem(f) })) };
   Object.assign(dados, extras);
   return h + '<script>window.C=' + JSON.stringify(dados).replace(/</g, '\\u003c') + ';' + SCRIPT_ANIM() + '</script></body></html>';
 }
@@ -533,5 +547,5 @@ async function renderizar(telas) {
   return telas.map(t => t.destino);
 }
 
-module.exports = { LARGURA, ALTURA, AREA_SEGURA, COR, htmlTela, htmlAnimado, palavrasDaManchete, renderizar, abrirNavegador, destacar, corEditoria,
+module.exports = { LARGURA, ALTURA, AREA_SEGURA, COR, rotuloDaImagem, repeteNoTitulo, htmlTela, htmlAnimado, palavrasDaManchete, renderizar, abrirNavegador, destacar, corEditoria,
   cartaoDaCena, iconeDoCartao, ICONES, momentoDoNome, numeroDoDestaque, desenhoDoGrafico };

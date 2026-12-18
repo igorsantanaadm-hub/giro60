@@ -297,7 +297,7 @@ async function produzir(pauta, pasta, opcoes = {}) {
     await v.renderizar(segs.map((s, i) => {
       const foto = fotoDoSegmento(s);
       const img = foto && !foto.video ? foto : null;
-      return { html: v.htmlTela(s.tipo, Object.assign(dadosDe(s), { legenda: s.legenda, imagem: img && img.arquivo, credito: img && img.credito })),
+      return { html: v.htmlTela(s.tipo, Object.assign(dadosDe(s), { legenda: s.legenda, imagem: img && img.arquivo, credito: img && img.credito, ia: !!(img && img.ia) })),   // ia: o plano B também marca "Imagem gerada por IA"
         destino: (s.tela_png = path.join(pasta, 'tela' + String(i).padStart(2, '0') + '.png')) };
     }));
     segs.forEach(s => { s.tela = s.tela_png; });

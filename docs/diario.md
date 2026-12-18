@@ -98,3 +98,8 @@
 - Causa: o Igor trocou o nome da conta na Cloudflare (para o nome dele não aparecer no navegador). Esse nome faz parte do endereço `*.workers.dev`, e os robôs e o webhook do Telegram continuavam no endereço antigo, que deixou de existir.
 - Conserto: "Instalar a recepção (Cloudflare)" rodado nos 4 robôs; o `cloudflare/endereco.txt` passou para o endereço novo e o webhook foi religado sem apagar os cliques pendentes. Cliques testados logo depois: verdes nos 4.
 - Regra: mudou o nome da conta (subdomínio) da Cloudflare → rodar "Instalar a recepção" em cada robô na hora.
+
+## 18/12/2026 — [motor] menos texto na tela (auditoria de 12/12, item 4; regra confirmada pelo Igor)
+- Na tela só o aviso curto da imagem (`rotuloDaImagem`: "Imagem ilustrativa", "Vídeo ilustrativo", "Imagem gerada por IA"), agora na linha da editoria, dentro da área segura e legível (28 px). Autor e licença ficam só na legenda das redes ("Imagens: ..."). Regra do CLAUDE.md atualizada.
+- O selo amarelo do número some quando o título já mostra o mesmo número (`repeteNoTitulo`); no cartão o número grande fica.
+- Corrigido junto: no plano B (telas paradas) a imagem de IA saía como "Imagem ilustrativa"; agora o `ia` chega à tela. Data e selo da série ficam para o item 6. 126 testes.

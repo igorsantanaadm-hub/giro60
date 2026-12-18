@@ -595,7 +595,8 @@ t('visual: tela mostra manchete, editoria, progresso, foto com crédito; texto p
   const h = v.htmlTela('cena', { tela: 'Inflação de *outubro*: 0,4%', legenda: 'segundo o IBGE', imagem: '/tmp/f.jpg', credito: 'Pexels / Ana',
     editoria: 'economia', indice: 2, total: 5, rotulo: 'ter., 24/11 · manhã' });
   assert.ok(h.includes('<b class="am">outubro</b>') && h.includes('<b class="am">0,4%</b>'));
-  assert.ok(h.includes('Imagem ilustrativa · Pexels / Ana') && h.includes('economia') && h.includes(v.corEditoria('economia')));
+  // 12/12/2026 (item 4): na tela só o aviso curto; autor e licença vão na legenda das redes
+  assert.ok(h.includes('Imagem ilustrativa') && !h.includes('Pexels / Ana') && h.includes('economia') && h.includes(v.corEditoria('economia')));
   assert.strictEqual((h.match(/<i class="agora">/g) || []).length, 1);
   assert.strictEqual((h.match(/<i class="feito">/g) || []).length, 1);
   const sem = v.htmlTela('cena', { tela: 'x', editoria: 'mundo', indice: 3, total: 5 });
@@ -766,7 +767,7 @@ t('imagem de IA: descrição da cena + foco de cada termo; estilo proíbe rosto 
   assert.ok(/no recognizable faces/.test(im.ESTILO) && /No text/.test(im.ESTILO));
   const h = v.htmlAnimado({ tipo: 'cena', duracao: 3, legendas: [], fotos: [{ arquivo: '/tmp/a.jpg', credito: '', ia: true, inicio: 0, fim: 3 }],
     dados: { tela: 'x', indice: 1, total: 1 } });
-  assert.ok(h.includes('"ia":true') && h.includes('Imagem gerada por IA'), 'a página sabe que a imagem é de IA e mostra o aviso');
+  assert.ok(h.includes('"rotulo":"Imagem gerada por IA"') && h.includes('>Imagem gerada por IA<'), 'a página sabe que a imagem é de IA e mostra o aviso');
   assert.ok(h.includes('class="sombra cima"'), 'tela cheia: imagem no fundo com escurecimento');
   assert.strictEqual(cfg.imagens, 'ia');
   const k = pa.arrumarRoteiro({ cenas: [{ noticia: 1, imagens: ['a'], imagem_ia: '' }] }, pautaTeste().noticias, r.serieDaEdicao('manhã'));
@@ -1251,6 +1252,27 @@ t('gráfico e mapa nas telas animadas: linha de referência no número da fala, 
   assert.ok(abre.includes('"t0":-1,"t1":0') && html.includes('"t0":0.5'));
 });
 
+t('menos texto [motor]: aviso curto da imagem na tela (crédito na legenda da rede) e selo que repete o título some', () => {
+  assert.strictEqual(v.rotuloDaImagem({ ia: true, credito: '' }), 'Imagem gerada por IA');
+  assert.strictEqual(v.rotuloDaImagem({ video: true, credito: 'Pixabay/ana' }), 'Vídeo ilustrativo');
+  assert.strictEqual(v.rotuloDaImagem({ credito: 'NASA / CC BY 2.0' }), 'Imagem ilustrativa');
+  assert.ok(v.repeteNoTitulo('Gasolina chega a *R$ 6,41* o litro', 'R$ 6,41'));
+  assert.ok(!v.repeteNoTitulo('Gasolina sobe pela 3ª vez', 'R$ 6,41') && !v.repeteNoTitulo('x', ''));
+  const foto = (tela, f) => v.htmlAnimado({ tipo: 'cena', duracao: 3, legendas: [], fotos: [Object.assign({ arquivo: '/tmp/a.jpg', inicio: 0, fim: 3 }, f)],
+    dados: { tela, destaque: 'R$ 6,41', fonte: 'g1', indice: 1, total: 3 } });
+  const repete = foto('Gasolina chega a *R$ 6,41*', { credito: 'Pixabay/ana' }), nao = foto('Gasolina sobe de novo', { credito: 'NASA / CC BY 2.0' });
+  assert.ok(!repete.includes('class="destaque"') && nao.includes('class="destaque"'), 'selo só quando o título não mostra o número');
+  assert.ok(!repete.includes('Pixabay/ana') && !nao.includes('CC BY'), 'autor e licença não vão para a tela');
+  assert.ok(foto('x', { ia: true }).includes('>Imagem gerada por IA<'), 'imagem de IA sempre marcada na tela');
+  // o plano B (telas paradas) também marca a imagem de IA
+  assert.ok(v.htmlTela('cena', { tela: 'x', imagem: '/tmp/a.jpg', credito: '', ia: true, indice: 1, total: 2 }).includes('Imagem gerada por IA'));
+  // o cartão é o desenho do número: lá o número grande fica mesmo repetindo o título
+  assert.ok(v.htmlAnimado({ tipo: 'cena', duracao: 3, legendas: [], fotos: [], dados: { tela: 'Corte de *R$ 7 bi*', destaque: 'R$ 7 bi', cartao: { icone: 'moeda' }, indice: 1, total: 2 } }).includes('class="destaque"'));
+  // e o crédito completo continua na legenda das redes
+  const p = pautaTeste(); p.video = { creditos: ['NASA / CC BY 2.0'] };
+  assert.ok(r.legendaRede(p, 'instagram').includes('Imagens: NASA / CC BY 2.0'));
+});
+
 t('quadro 0 [motor]: a montagem final não escurece o começo (o 1º quadro é a capa), só o fim', () => {
   const f = require('./video').filtroImagem(42.5);
   assert.ok(!/fade=t=in/.test(f), 'sem fade de entrada');
@@ -1641,7 +1663,7 @@ async function testesQuadroZero() {
     for (const cartao of [null, { icone: 'moeda' }]) {
       n++;
       await abrir({ tipo: 'gancho', duracao: 4, legendas: leg, fotos: [],
-        dados: { tela: 'Gasto com juros chega a *R$ 1.741*', destaque: 'R$ 1.741', serie: 'Giro da manhã', editoria: 'economia', cartao } }, 'abre');
+        dados: { tela: cartao ? 'Gasto com juros chega a *R$ 1.741*' : 'Gasto com juros bate *recorde*', destaque: 'R$ 1.741', serie: 'Giro da manhã', editoria: 'economia', cartao } }, 'abre');
       const q0 = await ler(0);
       assert.ok(q0.opEtiqueta === 1 && q0.opDestaque === 1 && q0.opPalavras.length && q0.opPalavras.every(o => o === 1), 'quadro 0 com selo, título e número: ' + JSON.stringify(q0));
       for (let t = 0; t <= 1.0001; t += 1 / 24) assert.strictEqual((await ler(t)).destaque, 'R$ 1.741', 'número diferente do real em ' + t.toFixed(2) + ' s');
@@ -1683,7 +1705,7 @@ async function testesAreaSegura() {
   const pasta = fs.mkdtempSync(path.join(os.tmpdir(), 'giro-seg-'));
   const S = v.AREA_SEGURA;
   const TEXTOS = ['.etiqueta', '.destaque', '.manchete > div', '.fonte', '#legt', '.legenda > div', '.contexto', '.icone', '.gf-rot', '.gf-bolha',
-    '.gf .grm', '#segue', '#sub', '.mp-uf', '.mp-cid', '.foto .credito b'];
+    '.gf .grm', '#segue', '#sub', '.mp-uf', '.mp-cid', '.foto .credito b', '.foto .credito span', '.credito-ia'];
   try {
     const pag = await nav.newPage({ viewport: { width: v.LARGURA, height: v.ALTURA } });
     const foraDaArea = () => pag.evaluate(({ TEXTOS, S }) => {
@@ -1705,7 +1727,7 @@ async function testesAreaSegura() {
     const an = require('./animacao'), of = require('./dados_oficiais');
     const fala = 'Segundo o governo, a medida começa a valer na semana que vem em Mato Grosso do Sul e em São José dos Pinhais para todos os trabalhadores';
     const leg = [{ inicio: 0, fim: 6, palavras: an.palavrasComTempo(fala, 0, 6) }];
-    const tela = 'Governo anuncia corte de *R$ 1,2 trilhão* no orçamento de 2027 e reação imediata do mercado';
+    const tela = 'Governo anuncia corte *bilionário* no orçamento de 2027 e reação imediata do mercado financeiro';   // sem o número: o selo aparece
     const base = { tela, editoria: 'economia', destaque: 'R$ 1,2 trilhão', fonte: 'g1 · Folha de S.Paulo · Agência Brasil', indice: 2, total: 5, rotulo: 'sex., 12/12 · manhã', serie: 'Resumo do dia' };
     const foto = path.join(pasta, 'f.jpg');
     require('child_process').execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'lavfi', '-i', 'color=c=gray:s=1080x1920', '-frames:v', '1', foto]);
