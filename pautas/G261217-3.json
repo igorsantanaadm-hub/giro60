@@ -674,6 +674,14 @@
     {
       "ts": "2026-12-17T18:52:58.460Z",
       "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-18T00:09:05.611Z",
+      "acao": "publicado no instagram"
+    },
+    {
+      "ts": "2026-12-18T00:09:12.368Z",
+      "acao": "publicado no facebook"
     }
   ],
   "descartes_edicao": 0,
@@ -758,5 +766,16 @@
   "mensagens": [
     308
   ],
-  "revisor_agendar": "2026-12-17T18:52:58.460Z"
+  "redes": {
+    "instagram": {
+      "id": "18078558626770564",
+      "permalink": "https://www.instagram.com/reel/DhEbk13TLMz/",
+      "quando": "2026-12-18T00:09:00+0000"
+    },
+    "facebook": {
+      "id": "2173833083233652",
+      "permalink": "",
+      "quando": "2026-12-18T00:09:12.368Z"
+    }
+  }
 }
