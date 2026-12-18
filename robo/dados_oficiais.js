@@ -105,7 +105,8 @@ const malha = (onde, intra) => `${IBGE}/v3/malhas/${onde}?formato=application/vn
 // ------------------------------------------------------------------ desenho do mapa (puro, testável)
 // Transforma as malhas (GeoJSON) em caminhos SVG já na tela, e calcula as 3 câmeras: Brasil inteiro → estado → cidade.
 // caixa = [x0, y0, x1, y1] onde o Brasil inteiro cabe. A longitude é achatada como no Brasil (latitude ~15°S).
-function geometriaDoMapa(ufsGeo, munGeo, codUF, codCidade, caixa = [40, 300, 1040, 810]) {
+// 12/12/2026 [motor]: caixa dentro da área segura (robo/visual.js → AREA_SEGURA), acima do título.
+function geometriaDoMapa(ufsGeo, munGeo, codUF, codCidade, caixa = [72, 380, 880, 740]) {
   const aneis = g => !g ? [] : g.type === 'Polygon' ? [g.coordinates] : g.type === 'MultiPolygon' ? g.coordinates : [];
   const k0 = Math.cos(15 * Math.PI / 180);
   const bruto = ([lon, lat]) => [lon * k0, -lat];

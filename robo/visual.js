@@ -1,12 +1,23 @@
 // 🎨 Visual do Giro 60: telas 1080×1920 em HTML, fotografadas com o Chrome (Playwright).
 // Estilo de telejornal: fundo azul-noite, marca vermelha, etiqueta colorida da editoria, manchete grande,
-// foto ilustrativa com crédito e legenda da narração embaixo (acima da área que os botões do Reels/TikTok cobrem).
+// foto ilustrativa com crédito e legenda da narração, todo texto importante dentro da AREA_SEGURA (fora da interface das redes).
 // Fonte: Archivo (Google Fonts, licença OFL), carregada na hora; sem internet, cai para Arial.
 const fs = require('fs');
 const os = require('os');
 const path = require('path');
 
 const LARGURA = 1080, ALTURA = 1920;
+// ÁREA SEGURA (12/12/2026, [motor]): o pedaço da tela que NENHUMA rede cobre com a interface (nome do perfil,
+// descrição, botões de curtir/comentar/compartilhar). Todo texto importante (editoria, número, título, fonte,
+// legenda falada) fica aqui dentro; o teste "área segura" confere no Chrome. Medidas em 1080×1920, pela rede mais rígida:
+//  - topo 288 px: YouTube Shorts (Reels ~270 = 14%; TikTok ~240)
+//  - base 672 px livres (até 1248): Reels 35% e Shorts 672 (TikTok ~660)
+//  - esquerda 72 px: TikTok ~120 nos anúncios, Reels 6% (~65), Shorts 48 — 72 é o mais apertado que não esmaga o texto
+//  - direita 200 px livres (até 880): coluna de botões do Shorts (192) e do TikTok (~180)
+// Referências: guia de anúncios da Meta (Reels 14/35/6%), modelos de "safe zone" do TikTok e do Google Ads (vertical).
+// Medidas não oficiais em texto; se uma rede mudar, troque só aqui e rode npm test.
+const AREA_SEGURA = { topo: 288, base: 1248, esquerda: 72, direita: 880 };
+const SEG = AREA_SEGURA, MARGEM_DIR = LARGURA - SEG.direita;   // 200 px livres à direita
 const COR = { noite: '#0B1F3A', noite2: '#13315C', vermelho: '#E63946', amarelo: '#FFD166', branco: '#FFFFFF', cinza: '#AFC3DA' };
 // cor da etiqueta de cada editoria (a que não estiver aqui usa o vermelho da marca)
 const COR_EDITORIA = { 'brasil': '#2A9D8F', 'politica': '#7B61FF', 'economia': '#1F9D55', 'mundo': '#3A86FF',
@@ -46,17 +57,33 @@ function cartaoDaCena(cfg, cena) {
   if (!ed) return null;
   return { icone: iconeDoCartao(mapa[ed], [cena.destaque, cena.contexto, cena.tela].join(' ')) };
 }
+// MENOS TEXTO NA TELA (12/12/2026, [motor], item 4 da auditoria; decisão do Igor):
+// - na tela vai só o AVISO CURTO da imagem; autor, banco e licença vão na legenda das redes (regras.js → legendaRede,
+//   linha "Imagens: ..."). "Imagem gerada por IA" continua SEMPRE na tela (as redes exigem).
+// - o selo amarelo do número some quando o título já mostra o mesmo número (o número aparecia duas vezes).
+function rotuloDaImagem(f) {
+  if (!f) return '';
+  return f.ia ? 'Imagem gerada por IA' : f.video ? 'Vídeo ilustrativo' : 'Imagem ilustrativa';
+}
+function repeteNoTitulo(tela, destaque) {
+  const n = x => String(x || '').replace(/\*/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
+  return !!n(destaque) && n(tela).includes(n(destaque));
+}
+// Chamada da tela final por cima da última notícia (18/12/2026, item 5): o texto da tela do fechamento
+// (regras.js → SERIES, ex.: "Amanhã cedo tem *mais*") e o botão (config.yml → fechamento.botao).
+const htmlChamada = (tela, botao, estilo = '') => `<div class="chamada" id="chamada"${estilo}><div class="ch-t">${destacar(tela)}</div>` +
+  `<div class="ch-b" id="chb">${esc(botao || 'SEGUE O CANAL')}</div></div>`;
 // tamanho do número grande do cartão: quanto mais longo o texto, menor (nunca estoura a largura)
-const tamCartao = d => { const n = String(d || '').length; return n <= 8 ? 190 : n <= 12 ? 150 : n <= 18 ? 112 : 88; };
+const tamCartao = d => { const n = String(d || '').length; return n <= 8 ? 150 : n <= 12 ? 120 : n <= 18 ? 90 : 72; };
 const CSS_CARTAO = `
 body.cartao{background:radial-gradient(circle at 50% 28%, var(--cor) 0%, rgba(0,0,0,0) 62%), linear-gradient(160deg, ${COR.noite2} 0%, ${COR.noite} 55%, #071428 100%)}
-.icone{position:absolute;left:50%;top:330px;width:240px;height:240px;margin-left:-120px;color:#fff;z-index:1}
+.icone{position:absolute;left:${(SEG.esquerda + SEG.direita) / 2 - 65}px;top:300px;width:130px;height:130px;color:#fff;z-index:1}
 .icone svg{width:100%;height:100%;display:block}
-body.cartao .destaque{left:60px;right:60px;top:610px;max-width:none;text-align:center;background:none;color:${COR.amarelo};box-shadow:none;
+body.cartao .destaque{left:${SEG.esquerda}px;right:${MARGEM_DIR}px;top:445px;max-width:none;text-align:center;background:none;color:${COR.amarelo};box-shadow:none;
   padding:0;line-height:1;transform-origin:center center;text-shadow:0 10px 40px rgba(0,0,0,.45)}
-.contexto{position:absolute;left:80px;right:80px;top:840px;height:130px;display:flex;align-items:flex-start;justify-content:center;
+.contexto{position:absolute;left:${SEG.esquerda + 20}px;right:${MARGEM_DIR + 20}px;top:615px;height:100px;display:flex;align-items:flex-start;justify-content:center;
   text-align:center;font-size:48px;font-weight:700;line-height:1.15;color:${COR.cinza};z-index:2}
-body.cartao .manchete{top:990px;height:320px}
+body.cartao .manchete{top:715px;height:185px}
 `;
 
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, x => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[x]));
@@ -81,11 +108,11 @@ body{font-family:Archivo,'Liberation Sans',Arial,sans-serif;color:${COR.branco};
 .pontos i{display:block;width:70px;height:10px;border-radius:5px;background:rgba(255,255,255,.18)}
 .pontos i.feito{background:rgba(255,255,255,.55)}
 .pontos i.agora{background:${COR.vermelho}}
-.etiqueta{position:absolute;left:60px;top:240px;font-size:38px;font-weight:800;text-transform:uppercase;letter-spacing:2px;
+.etiqueta{position:absolute;left:${SEG.esquerda}px;top:${SEG.topo + 12}px;font-size:38px;font-weight:800;text-transform:uppercase;letter-spacing:2px;
   padding:10px 26px;border-radius:10px}
-.manchete{position:absolute;left:60px;right:60px;top:320px;height:300px;display:flex;align-items:center}
+.manchete{position:absolute;left:${SEG.esquerda}px;right:${MARGEM_DIR}px;top:380px;height:260px;display:flex;align-items:center}
 .manchete div{font-size:92px;font-weight:900;line-height:1.04;letter-spacing:-1px}
-.foto{position:absolute;left:60px;right:60px;top:650px;height:700px;border-radius:28px;overflow:hidden;background:${COR.noite2};
+.foto{position:absolute;left:${SEG.esquerda}px;right:${MARGEM_DIR}px;top:656px;height:340px;border-radius:28px;overflow:hidden;background:${COR.noite2};
   box-shadow:0 24px 60px rgba(0,0,0,.45)}
 .foto img{width:100%;height:100%;object-fit:cover;display:block}
 .foto .credito{position:absolute;left:0;right:0;bottom:0;padding:14px 22px;font-size:26px;font-weight:500;color:#fff;
@@ -95,7 +122,12 @@ body{font-family:Archivo,'Liberation Sans',Arial,sans-serif;color:${COR.branco};
 .destaque{position:absolute;left:34px;top:34px;max-width:880px;background:${COR.amarelo};color:${COR.noite};font-size:92px;font-weight:900;
   line-height:1;padding:16px 30px;border-radius:18px;box-shadow:0 14px 40px rgba(0,0,0,.45);letter-spacing:-1px}
 .semfoto{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:230px;font-weight:900;opacity:.25}
-.legenda{position:absolute;left:60px;right:60px;top:1385px;height:220px;display:flex;align-items:center;justify-content:center}
+.legenda{position:absolute;left:${SEG.esquerda}px;right:${MARGEM_DIR}px;top:1010px;height:230px;display:flex;align-items:center;justify-content:center}
+.chamada{position:absolute;left:${SEG.esquerda}px;right:${MARGEM_DIR}px;top:${SEG.topo + 72}px;min-height:200px;z-index:6;
+  background:rgba(7,20,40,.95);border-left:10px solid ${COR.vermelho};border-radius:14px;padding:24px 28px;
+  display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:18px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.chamada .ch-t{font-size:58px;font-weight:900;line-height:1.05;letter-spacing:-.5px}
+.chamada .ch-b{font-size:40px;font-weight:900;letter-spacing:2px;color:#fff;background:${COR.vermelho};padding:10px 30px;border-radius:60px}
 .legenda div{font-size:64px;font-weight:800;line-height:1.12;text-align:center;background:rgba(7,20,40,.82);
   border-left:10px solid ${COR.vermelho};padding:18px 30px;border-radius:12px}
 </style></head><body><div class="faixa"></div>`;
@@ -120,11 +152,11 @@ window.addEventListener('load', () => {
 function htmlTela(tipo, dados) {
   let h = cabeca();
   if (tipo === 'fechamento') {
-    h += logo(190, 560, 150);
-    h += `<div class="manchete" data-caber style="top:860px;height:260px;justify-content:center;text-align:center"><div style="font-size:96px">${destacar(dados.tela || 'Siga o *Giro 60*')}</div></div>`;
-    h += `<div style="position:absolute;left:80px;right:80px;top:1170px;text-align:center;font-size:44px;font-weight:600;color:${COR.cinza};line-height:1.3">` +
-      `As notícias que importam, rápido.<br>Todo dia ${esc(dados.rotulo || 'duas vezes por dia')}.</div>`;
-    if (dados.legenda) h += `<div class="legenda" data-caber style="top:1420px"><div>${destacar(dados.legenda)}</div></div>`;
+    h += logo(200, 310, 110);
+    h += `<div class="manchete" data-caber style="top:480px;height:220px;justify-content:center;text-align:center"><div style="font-size:96px">${destacar(dados.tela || 'Siga o *Giro 60*')}</div></div>`;
+    h += `<div style="position:absolute;left:${SEG.esquerda}px;right:${MARGEM_DIR}px;top:715px;text-align:center;font-size:44px;font-weight:600;color:${COR.cinza};line-height:1.3">` +
+      `${esc(dados.frase != null ? dados.frase : 'As notícias que importam, rápido.')}<br>Todo dia ${esc(dados.rotulo || 'duas vezes por dia')}.</div>`;
+    if (dados.legenda) h += `<div class="legenda" data-caber><div>${destacar(dados.legenda)}</div></div>`;
     return h + AJUSTE;
   }
   h += logo(60, 60, 64);
@@ -141,8 +173,10 @@ function htmlTela(tipo, dados) {
   // fonte: os veículos que confirmaram a notícia (o diferencial do canal aparecendo na tela)
   // texto longo diminui (até 12 letras: 92 px; até 20: 70 px; mais que isso: 54 px) para nunca estourar a foto
   const tamDestaque = String(dados.destaque || '').length <= 12 ? '' : String(dados.destaque).length <= 20 ? ' style="font-size:70px"' : ' style="font-size:54px"';
-  const destaque = dados.destaque ? `<div class="destaque"${tamDestaque}>${esc(dados.destaque)}</div>` : '';
+  const destaque = dados.destaque && !repeteNoTitulo(dados.tela, dados.destaque) ? `<div class="destaque"${tamDestaque}>${esc(dados.destaque)}</div>` : '';
   const fonte = dados.fonte ? `<b>Fonte: ${esc(dados.fonte)}</b>` : '';
+  // tela final junto da última notícia (18/12/2026): a chamada vai por cima, igual ao vídeo animado
+  const chamada = dados.chamada ? htmlChamada(dados.chamada, dados.botao) : '';
   // cartão de texto e números (07/12/2026): no lugar da foto, ícone + número grande + frase-chave, na cor da editoria
   if (dados.cartao) {
     h += `<div class="foto" style="background:${corEditoria(dados.editoria)};display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;text-align:center;padding:40px">` +
@@ -151,13 +185,13 @@ function htmlTela(tipo, dados) {
       (dados.contexto ? `<div style="font-size:44px;font-weight:700;line-height:1.15">${esc(dados.contexto)}</div>` : '') +
       (fonte ? '<div class="credito"><span></span>' + fonte + '</div>' : '') + '</div>';
     if (dados.legenda) h += `<div class="legenda" data-caber><div>${destacar(dados.legenda)}</div></div>`;
-    return h + AJUSTE;
+    return h + chamada + AJUSTE;
   }
   h += '<div class="foto">' + (dados.imagem
-    ? `<img src="${arq(dados.imagem)}"><div class="credito"><span>Imagem ilustrativa${dados.credito ? ' · ' + esc(dados.credito) : ''}</span>${fonte}</div>`
+    ? `<img src="${arq(dados.imagem)}"><div class="credito"><span>${rotuloDaImagem({ ia: dados.ia })}</span>${fonte}</div>`
     : `<div class="semfoto" style="color:${corEditoria(dados.editoria)}">${tipo === 'cena' ? dados.indice : '60'}</div>${fonte ? '<div class="credito"><span></span>' + fonte + '</div>' : ''}`) + destaque + '</div>';
   if (dados.legenda) h += `<div class="legenda" data-caber><div>${destacar(dados.legenda)}</div></div>`;
-  return h + AJUSTE;
+  return h + chamada + AJUSTE;
 }
 
 // ------------------------------------------------------------------ telas ANIMADAS (28/11/2026)
@@ -188,13 +222,15 @@ const CSS_CHEIA = `
 .foto{left:0;right:0;top:0;height:${ALTURA}px;border-radius:0;box-shadow:none;z-index:0}
 .sombra{position:absolute;left:0;right:0;z-index:1;pointer-events:none}
 .sombra.cima{top:0;height:560px;background:linear-gradient(rgba(7,20,40,.88),rgba(7,20,40,0))}
-.sombra.baixo{top:760px;bottom:0;background:linear-gradient(rgba(7,20,40,0),rgba(7,20,40,.78) 30%,rgba(7,20,40,.94))}
+.sombra.baixo{top:420px;bottom:0;background:linear-gradient(rgba(7,20,40,0),rgba(7,20,40,.72) 25%,rgba(7,20,40,.9))}
 .logo,.data,.pontos,.etiqueta,.manchete,.legenda,.destaque,.fonte,.credito-ia{z-index:2}
-.manchete{top:960px;height:340px;align-items:flex-end}
+.manchete{top:520px;height:380px;align-items:flex-end}
 .manchete div{text-shadow:0 6px 30px rgba(0,0,0,.55)}
-.destaque{position:absolute;left:60px;top:700px}
-.fonte{position:absolute;left:60px;top:1318px;font-size:30px;font-weight:800;color:${COR.amarelo};opacity:0;letter-spacing:.5px}
-.credito-ia{position:absolute;right:60px;top:130px;font-size:24px;font-weight:600;color:rgba(255,255,255,.8);text-align:right}
+.destaque{position:absolute;left:${SEG.esquerda}px;top:384px;max-width:${SEG.direita - SEG.esquerda}px}
+.fonte{position:absolute;left:${SEG.esquerda}px;right:${MARGEM_DIR}px;top:912px;font-size:30px;font-weight:800;color:${COR.amarelo};opacity:0;letter-spacing:.5px}
+.credito-ia{position:absolute;right:${MARGEM_DIR}px;top:${SEG.topo + 22}px;font-size:28px;font-weight:700;color:#fff;text-align:right;
+  background:rgba(7,20,40,.6);padding:4px 14px;border-radius:8px;white-space:nowrap}
+.credito-ia:empty{display:none}
 .data{z-index:2}
 `;
 
@@ -219,7 +255,7 @@ const CSS_ANIM = `
 const CSS_EXTRAS = `
 #wipe{position:absolute;top:-10%;left:0;width:1300px;height:120%;z-index:9;pointer-events:none;
   background:linear-gradient(90deg,transparent,${COR.vermelho} 18%,${COR.vermelho} 82%,transparent);transform:skewX(-14deg) translateX(-1700px)}
-.gf-rot{position:absolute;left:60px;top:330px;font-size:30px;font-weight:800;color:${COR.cinza};letter-spacing:2px;text-transform:uppercase;z-index:2}
+.gf-rot{position:absolute;left:${SEG.esquerda}px;top:376px;font-size:30px;font-weight:800;color:${COR.cinza};letter-spacing:2px;text-transform:uppercase;z-index:2}
 .gf{position:absolute;left:0;top:0;z-index:1}
 .gf .gr{stroke:rgba(255,255,255,.12);stroke-width:2}.gf .gr.v{stroke-dasharray:6 8}
 .gf .grt{fill:${COR.cinza};font-size:26px;font-weight:700;text-anchor:end;font-family:Archivo,Arial}
@@ -239,8 +275,8 @@ const CSS_EXTRAS = `
   text-shadow:0 4px 20px rgba(0,0,0,.8);opacity:0;white-space:nowrap;text-transform:uppercase}
 .mp-cid{position:absolute;font-size:52px;font-weight:900;color:#fff;background:${COR.vermelho};padding:6px 20px;border-radius:8px;white-space:nowrap;
   transform-origin:50% 0;box-shadow:0 14px 40px rgba(0,0,0,.5);opacity:0}
-body.mapa .destaque{top:830px}
-#segue{position:absolute;left:50%;top:1318px;width:640px;margin-left:-320px;text-align:center;font-size:52px;font-weight:900;letter-spacing:2px;
+body.grafico .manchete,body.mapa .manchete{top:760px;height:140px}
+#segue{position:absolute;left:${(SEG.esquerda + SEG.direita) / 2 - 300}px;top:912px;width:600px;text-align:center;font-size:52px;font-weight:900;letter-spacing:2px;
   color:#fff;background:${COR.vermelho};padding:14px 0;border-radius:80px;box-shadow:0 20px 60px rgba(230,57,70,.45);opacity:0}
 `;
 
@@ -265,7 +301,7 @@ function desenhoDoGrafico(g, destaque) {
   let lo = Math.min(...vs), hi = Math.max(...vs);
   const passo = [0.05, 0.1, 0.25, 0.5, 1, 2, 2.5, 5, 10, 25, 50, 100].find(x => (hi - lo) / x <= 6) || 100;
   lo = Math.floor(lo / passo) * passo; hi = Math.ceil(hi / passo) * passo; if (hi === lo) hi = lo + passo;
-  const X0 = 150, X1 = 990, Y0 = 430, Y1 = 860;
+  const X0 = 150, X1 = SEG.direita - 72, Y0 = 440, Y1 = 690;   // 12/12: dentro da área segura (rótulo do último mês até 880)
   const px = i => X0 + (X1 - X0) * i / Math.max(1, g.pontos.length - 1), py = v => Y1 - (Y1 - Y0) * (v - lo) / (hi - lo);
   const casasGrade = passo === 0.05 || passo === 0.25 ? 2 : passo < 1 || passo === 2.5 ? 1 : 0;
   let grade = '';
@@ -287,14 +323,14 @@ function desenhoDoGrafico(g, destaque) {
     ref: temRef ? { y: +py(ref).toFixed(1), texto: String(destaque) } : null };
 }
 
-// O roteiro da animação que roda dentro da página (as funções de robo/animacao.js são coladas aqui)
-const SCRIPT_ANIM = (contagemFn) => `
+// O roteiro da animação que roda dentro da página
+const SCRIPT_ANIM = () => `
 const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
 const easeOut=x=>1-Math.pow(1-clamp(x),3);
 const easeBack=x=>{x=clamp(x);const c1=1.7,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2);};
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const escH=s=>String(s).replace(/[&<>"]/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[x]));
-const contagem=${contagemFn};
+const ABERTURA_ADIANTA=5;   // segundos: na abertura, todas as entradas já terminaram no quadro 0
 function entra(el,t0,t,dy=40,dur=.35,dx=0){ if(!el)return; const p=easeOut((t-t0)/dur); el.style.opacity=p;
   el.style.transform='translate('+((1-p)*dx)+'px,'+((1-p)*dy)+'px)'; }
 let legAtual=-1;
@@ -313,7 +349,7 @@ function fotos(t){
     const op=k===0?easeOut((t+.35)/.35):(t<f.inicio?0:easeOut((t-f.inicio)/.3)); im.style.opacity=op;
     const p=clamp((t-f.inicio)/Math.max(.5,f.fim-f.inicio+.3)); const s=k%2?1.13-.1*p:1.03+.1*p;
     im.style.transform='scale('+s.toFixed(4)+')'; if(t>=f.inicio) atual=k; });
-  const cr=$('#cred'); if(cr&&C.fotos[atual]) cr.textContent=C.fotos[atual].ia?'Imagem gerada por IA':(C.fotos[atual].video?'Vídeo ilustrativo':'Imagem ilustrativa')+(C.fotos[atual].credito?' · '+C.fotos[atual].credito:'');
+  const cr=$('#cred'); if(cr&&C.fotos[atual]) cr.textContent=C.fotos[atual].rotulo;   // só o aviso curto (o crédito vai na legenda da rede)
 }
 // vídeo de fundo: a cada quadro vai para o instante certo (em loop) e espera a imagem chegar
 function videos(t){
@@ -330,14 +366,22 @@ function grafico(t){
   const x=P[i][0]+(P[i+1][0]-P[i][0])*r, y=P[i][1]+(P[i+1][1]-P[i][1])*r, k=Math.round(f);
   $('#gfclip').setAttribute('width',(x-g.X0+12).toFixed(1));
   const pt=$('#gfpt'); pt.setAttribute('cx',x.toFixed(1)); pt.setAttribute('cy',y.toFixed(1));
-  const b=$('#gfb'); b.style.left=Math.max(330,x)+'px'; b.style.top=y+'px'; b.style.opacity=clamp((t-g.t0)/.3);
-  $('#gfv').textContent=g.fmt[0]+(g.vs[i]+(g.vs[i+1]-g.vs[i])*r).toFixed(g.casas).replace('.',',')+g.fmt[1]; $('#gfd').textContent='em '+g.datas[k];
+  // 12/12/2026 [motor]: a bolha mostra só DADO REAL: o ponto da série mais perto da ponta da linha, com a data dele.
+  // Antes ela mostrava a conta intermediária entre dois meses ("R$ 5,17 em 01/10" quando o dado era 5,12).
+  const j=k;
+  const b=$('#gfb'); b.style.left=Math.max(330,P[j][0])+'px'; b.style.top=P[j][1]+'px'; b.style.opacity=clamp((t-g.t0)/.3);
+  $('#gfv').textContent=g.fmt[0]+g.vs[j].toFixed(g.casas).replace('.',',')+g.fmt[1]; $('#gfd').textContent='em '+g.datas[j];
   const q=(Math.max(0,t-g.t1)%1.2)/1.2, pu=$('#gfpu'); pu.setAttribute('cx',x.toFixed(1)); pu.setAttribute('cy',y.toFixed(1));
   pu.setAttribute('r',(16+40*q).toFixed(1)); pu.setAttribute('opacity',t<g.t1?0:(1-q).toFixed(2));
   const rf=$('#gfref'); if(rf) rf.setAttribute('opacity',clamp((t-g.tref)/.4));
 }
+// rótulo centrado (estado, cidade) não sai da área segura pelos lados (12/12/2026)
+function dentro(el){ if(!el||el.dataset.x) return; const larg=C.seg.direita-C.seg.esquerda-8;
+  let tam=parseFloat(getComputedStyle(el).fontSize); while(el.offsetWidth>larg&&tam>28){tam-=2;el.style.fontSize=tam+'px';}
+  const w=el.offsetWidth, x=parseFloat(el.style.left);
+  el.dataset.x=1; el.style.left=Math.min(C.seg.direita-w/2,Math.max(C.seg.esquerda+w/2,x))+'px'; }
 function mapa(t){
-  const m=C.mapa; if(!m) return;
+  const m=C.mapa; if(!m) return; dentro($('#mplu'));
   const z1=suave((t-m.tUF)/1.3), z2=m.cam2?suave((t-m.tZ)/1.4):0;
   const A=z2>0?m.cam1:m.cam0, B=z2>0?m.cam2:m.cam1, p=z2>0?z2:z1;
   const k=Math.exp(Math.log(A.k)+(Math.log(B.k)-Math.log(A.k))*p), fa=B.k===A.k?p:(k-A.k)/(B.k-A.k);
@@ -348,6 +392,7 @@ function mapa(t){
   if(!m.cam2) return;
   $('#mpcid').style.fill='rgba(230,57,70,'+(0.15+0.75*clamp((t-m.tZ-.6)/.8)).toFixed(3)+')';
   const a=clamp((t-m.tCid)/.4); $('#mpalvo').setAttribute('opacity',a.toFixed(2));
+  dentro($('#mplc'));
   const lc=$('#mplc'); lc.style.opacity=a.toFixed(2); lc.style.transform='translate(-50%,0) scale('+(.6+.4*easeBack(a)).toFixed(3)+')';
   const dq=Math.max(0,t-m.tCid), q1=(dq/1.1)%1, q2=((dq+.55)/1.1)%1;
   $('#mpp1').setAttribute('r',(26+80*q1).toFixed(1)); $('#mpp1').setAttribute('opacity',(1-q1).toFixed(2));
@@ -361,18 +406,29 @@ window.setT=function(t){
     const lg=$('.logo'); if(lg){const p=easeBack(t/.5); lg.style.transform='scale('+(.7+.3*p)+')'; lg.style.opacity=clamp(t/.25);}
     $$('.w').forEach((w,i)=>entra(w,.25+i*.06,t,36)); entra($('#sub'),.6,t,30); legenda(t); return;
   }
-  entra($('.etiqueta'),0,t,0,.3,-60);
-  $$('.w').forEach((w,i)=>entra(w,.08+i*.045,t,36,.32));
-  const ft=$('.foto'); if(ft){ft.style.opacity=easeOut((t+.15)/.3);}
+  // ABERTURA PRONTA NO QUADRO 0 (12/12/2026, [motor]): o 1º quadro vira a capa e a 1ª imagem no feed, então a abertura
+  // já nasce com selo, título e número (valor real, sem contagem). As entradas usam o relógio adiantado (te);
+  // o movimento da abertura é a faixa vermelha passando e o número dando uma batida. As outras cenas não mudam.
+  const pronta=C.tipo==='gancho', te=pronta?t+ABERTURA_ADIANTA:t;
+  entra($('.etiqueta'),0,te,0,.3,-60);
+  $$('.w').forEach((w,i)=>entra(w,.08+i*.045,te,36,.32));
+  const ft=$('.foto'); if(ft){ft.style.opacity=easeOut((te+.15)/.3);}
   fotos(t);
-  const dt=$('.destaque'); if(dt&&C.destaque&&!C.grafico){ const t0=C.tipo==='gancho'?.6:.45; const p=easeBack((t-t0)/.35);
+  const dt=$('.destaque'); if(dt&&C.destaque&&!C.grafico){
+    if(pronta){ const bate=Math.sin(Math.PI*clamp(t/.45)); dt.style.opacity=1; dt.style.transform='scale('+(1+.1*bate).toFixed(3)+')'; dt.textContent=C.destaque; }
+    // 12/12/2026 [motor]: sem contagem. O número já entra com o valor real (só o "pulo" anima); a contagem mostrava
+    // valores falsos ("R$ 1 bi" para R$ 7 bi) em quem pausava, tirava print ou recebia o quadro como capa.
+    else { const t0=.45; const p=easeBack((t-t0)/.35);
     dt.style.opacity=clamp((t-t0)/.12); dt.style.transform='scale('+(.6+.4*p)+') rotate('+((1-clamp((t-t0)/.35))*-4)+'deg)';
-    dt.textContent=contagem(C.destaque,(t-t0)/.9); }
-  const fo=$('#fonte'); if(fo) fo.style.opacity=clamp((t-.6)/.3);
+    dt.textContent=C.destaque; } }
+  const fo=$('#fonte'); if(fo) fo.style.opacity=clamp((te-.6)/.3);
   grafico(t); mapa(t);
-  if(C.tipo==='gancho'){ const lg=$('.logo'); if(lg){ const p=easeBack(t/.45); lg.style.transformOrigin='0 0'; lg.style.transform='scale('+(1.7-.7*p).toFixed(3)+')'; } }
-  const ic=$('.icone'); if(ic){ const p=easeBack((t-.1)/.4); ic.style.opacity=clamp((t-.1)/.2)*.92; ic.style.transform='scale('+(.5+.5*p)+')'; }
-  entra($('#ctx'),.9,t,30);
+  if(pronta){ const lg=$('.logo'); if(lg){ const p=easeBack(t/.45); lg.style.transformOrigin='0 0'; lg.style.transform='scale('+(1.7-.7*p).toFixed(3)+')'; } }
+  const ic=$('.icone'); if(ic){ const p=easeBack((te-.1)/.4); ic.style.opacity=clamp((te-.1)/.2)*.92; ic.style.transform='scale('+(.5+.5*p)+')'; }
+  entra($('#ctx'),.9,te,30);
+  // tela final junto da última notícia: a chamada entra quando a despedida começa e o botão pulsa (como o "SEGUE O CANAL")
+  const ch=$('#chamada'); if(ch&&C.chamada!=null){ const t0=C.chamada; entra(ch,t0,t,0,.35,-80);
+    const bt=$('#chb'), bate=t>t0+.5?1+.06*Math.abs(Math.sin((t-t0-.5)*Math.PI*1.4)):1; bt.style.transform='scale('+bate.toFixed(3)+')'; }
   const bar=$('.pontos i.agora b'); if(bar) bar.style.width=(clamp(t/C.duracao)*100)+'%';
   legenda(t);
   return videos(t);
@@ -396,10 +452,10 @@ function htmlAnimado(cena) {
   const manchete = palavrasDaManchete(d.tela || (tipo === 'fechamento' ? 'Siga o *Giro 60*' : ''))
     .map(w => `<span class="w${w.am ? ' am' : ''}">${esc(w.p)}</span>`).join(' ');
   if (tipo === 'fechamento') {
-    h += logo(190, 560, 150);
-    h += `<div class="manchete" data-caber style="top:860px;height:260px;justify-content:center;text-align:center"><div style="font-size:96px">${manchete}</div></div>`;
-    h += `<div id="sub" style="position:absolute;left:80px;right:80px;top:1170px;text-align:center;font-size:44px;font-weight:600;color:${COR.cinza};line-height:1.3;opacity:0">` +
-      `As notícias que importam, rápido.<br>Todo dia ${esc(d.rotulo || 'duas vezes por dia')}.</div>`;
+    h += logo(200, 310, 110);
+    h += `<div class="manchete" data-caber style="top:480px;height:220px;justify-content:center;text-align:center"><div style="font-size:96px">${manchete}</div></div>`;
+    h += `<div id="sub" style="position:absolute;left:${SEG.esquerda}px;right:${MARGEM_DIR}px;top:715px;text-align:center;font-size:44px;font-weight:600;color:${COR.cinza};line-height:1.3;opacity:0">` +
+      `${esc(d.frase != null ? d.frase : 'As notícias que importam, rápido.')}<br>Todo dia ${esc(d.rotulo || 'duas vezes por dia')}.</div>`;
   } else {
     h += logo(60, 60, 64);
     h += `<div class="data">${esc(d.rotulo || '')}</div>`;
@@ -418,14 +474,16 @@ function htmlAnimado(cena) {
         <clipPath id="gfc"><rect id="gfclip" x="${g.X0 - 12}" y="0" width="0" height="${ALTURA}"/></clipPath></defs>
         ${g.grade}
         <g clip-path="url(#gfc)"><path d="${linha}L${g.pts[g.pts.length - 1][0]},${g.Y1}L${g.X0},${g.Y1}Z" fill="url(#gfa)"/><path class="linha" d="${linha}"/></g>
-        ${g.ref ? `<g id="gfref" opacity="0"><line x1="${g.X0}" x2="990" y1="${g.ref.y}" y2="${g.ref.y}" class="ref"/><text x="${g.X0 + 10}" y="${g.ref.y + 40}" class="reft">${esc(g.ref.texto)}</text></g>` : ''}
+        ${g.ref ? `<g id="gfref" opacity="0"><line x1="${g.X0}" x2="${SEG.direita - 72}" y1="${g.ref.y}" y2="${g.ref.y}" class="ref"/><text x="${g.X0 + 10}" y="${g.ref.y + 40}" class="reft">${esc(g.ref.texto)}</text></g>` : ''}
         <circle id="gfpu" r="16" fill="none" stroke="${COR.amarelo}" stroke-width="4" opacity="0"/>
         <circle id="gfpt" r="13" fill="${COR.amarelo}" stroke="${COR.noite}" stroke-width="5" cx="${g.pts[0][0]}" cy="${g.pts[0][1]}"/></svg>
         <div class="gf-bolha" id="gfb" style="opacity:0"><span id="gfv"></span><small id="gfd"></small></div>` +
         (d.fonte ? `<div class="fonte" id="fonte">Fonte: ${esc(d.fonte)}</div>` : '');
       const t1 = Math.max(2.5, Math.min(cena.duracao * 0.6, momentoDoNome(cena, String(d.destaque || '').split(/\s+/).pop(), cena.duracao * 0.45) + 0.4));
-      extras.grafico = { pts: g.pts, X0: g.X0, t0: 0.5, t1,
-        tref: g.ref ? Math.min(t1 - 0.6, momentoDoNome(cena, String(d.destaque).split(/\s+/).slice(-1)[0], t1 - 1)) : 0,
+      // na abertura o gráfico já nasce desenhado (quadro 0 = capa), com a bolha no último valor
+      const pronto = tipo === 'gancho';
+      extras.grafico = { pts: g.pts, X0: g.X0, t0: pronto ? -1 : 0.5, t1: pronto ? 0 : t1,
+        tref: pronto ? -1 : g.ref ? Math.min(t1 - 0.6, momentoDoNome(cena, String(d.destaque).split(/\s+/).slice(-1)[0], t1 - 1)) : 0,
         vs: d.grafico.pontos.map(p => p.v), datas: d.grafico.pontos.map(p => p.data.slice(0, 5)), casas: d.grafico.casas,
         fmt: [d.grafico.prefixo || '', d.grafico.sufixo || ''] };
     } else if (d.mapa && d.mapa.geo) {
@@ -442,7 +500,7 @@ function htmlAnimado(cena) {
           <div class="mp-cid" id="mplc" style="left:${G.pCid[0]}px;top:${G.pCid[1] + 50}px">${esc(m.nome_cidade)} (${esc(m.sigla)})</div>` : '') +
         `</div><div class="sombra cima"></div><div class="sombra baixo"></div><div class="credito-ia" id="cred">Mapa: IBGE</div>` +
         (d.fonte ? `<div class="fonte" id="fonte">Fonte: ${esc(d.fonte)}</div>` : '') +
-        (d.destaque ? `<div class="destaque">${esc(d.destaque)}</div>` : '');
+        (d.destaque && !repeteNoTitulo(d.tela, d.destaque) ? `<div class="destaque">${esc(d.destaque)}</div>` : '');
       const tUF = momentoDoNome(cena, m.nome_uf, 0.6);
       const tCid = G.pCid ? momentoDoNome(cena, m.nome_cidade, Math.max(tUF + 3, cena.duracao * 0.6)) : null;
       extras.mapa = { cam0: G.cam0, cam1: G.cam1, cam2: G.pCid ? G.cam2 : null, tUF: Math.max(0.3, tUF - 0.2),
@@ -462,19 +520,19 @@ function htmlAnimado(cena) {
     h += `<div class="foto" style="opacity:0">` + (fotos ||
       `<div class="semfoto" style="color:${corEditoria(d.editoria)}">${tipo === 'cena' ? d.indice : '60'}</div>`) + '</div>' +
       '<div class="sombra cima"></div><div class="sombra baixo"></div>' +
-      `<div class="credito-ia" id="cred">${fotos ? 'Imagem ilustrativa' : ''}</div>` +
+      `<div class="credito-ia" id="cred">${esc(rotuloDaImagem((cena.fotos || [])[0]))}</div>` +
       (d.fonte ? `<div class="fonte" id="fonte">Fonte: ${esc(d.fonte)}</div>` : '') +
-      (d.destaque ? `<div class="destaque"${tamDestaque}>${esc(d.destaque)}</div>` : '');
+      (d.destaque && !repeteNoTitulo(d.tela, d.destaque) ? `<div class="destaque"${tamDestaque}>${esc(d.destaque)}</div>` : '');
     }
   }
-  if (tipo === 'fechamento') h += '<div id="segue">SEGUE O CANAL</div>';
-  h += `<div class="legenda" id="leg"${tipo === 'fechamento' ? ' style="top:1420px"' : ''}><div id="legt"></div></div><div id="wipe"></div>`;
-  const dados = { tipo, duracao: cena.duracao, destaque: d.destaque || '',
+  if (tipo === 'fechamento') h += `<div id="segue">${esc(d.botao || 'SEGUE O CANAL')}</div>`;
+  if (cena.chamada) h += htmlChamada(cena.chamada.tela, d.botao, ' style="opacity:0"');
+  h += `<div class="legenda" id="leg"><div id="legt"></div></div><div id="wipe"></div>`;
+  const dados = { tipo, duracao: cena.duracao, destaque: d.destaque || '', seg: AREA_SEGURA, chamada: cena.chamada ? cena.chamada.inicio : null,
     legendas: (cena.legendas || []).map(l => ({ inicio: l.inicio, fim: l.fim, palavras: l.palavras.map(w => [w.p, w.inicio, w.fim]) })),
-    fotos: (cena.fotos || []).map(f => ({ inicio: f.inicio, fim: f.fim, credito: f.credito || '', ia: !!f.ia, video: !!f.video })) };
+    fotos: (cena.fotos || []).map(f => ({ inicio: f.inicio, fim: f.fim, rotulo: rotuloDaImagem(f) })) };
   Object.assign(dados, extras);
-  const { contagem } = require('./animacao');
-  return h + '<script>window.C=' + JSON.stringify(dados).replace(/</g, '\\u003c') + ';' + SCRIPT_ANIM(contagem.toString()) + '</script></body></html>';
+  return h + '<script>window.C=' + JSON.stringify(dados).replace(/</g, '\\u003c') + ';' + SCRIPT_ANIM() + '</script></body></html>';
 }
 
 // ------------------------------------------------------------------ renderização
@@ -504,5 +562,5 @@ async function renderizar(telas) {
   return telas.map(t => t.destino);
 }
 
-module.exports = { LARGURA, ALTURA, COR, htmlTela, htmlAnimado, palavrasDaManchete, renderizar, abrirNavegador, destacar, corEditoria,
+module.exports = { LARGURA, ALTURA, AREA_SEGURA, COR, rotuloDaImagem, repeteNoTitulo, htmlTela, htmlAnimado, palavrasDaManchete, renderizar, abrirNavegador, destacar, corEditoria,
   cartaoDaCena, iconeDoCartao, ICONES, momentoDoNome, numeroDoDestaque, desenhoDoGrafico };
