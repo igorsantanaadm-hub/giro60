@@ -1,7 +1,7 @@
 {
   "id": "G261218-2",
   "criada_em": "2026-12-18T18:37:24.722Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -653,6 +653,18 @@
     {
       "ts": "2026-12-18T19:03:47.865Z",
       "acao": "revisor: refazer vídeo (no vídeo: Aos 16 segundos, a imagem mostra um símbolo R$ enorme de fundo sem relação direta com a notícia sobre o valor exato do salário mínimo. · no )"
+    },
+    {
+      "ts": "2026-12-18T19:10:40.269Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-18T19:10:40.272Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-18T19:10:40.274Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -691,11 +703,85 @@
     ],
     "sem_imagem": []
   },
-  "imagens_refazer": [
-    4
-  ],
   "imagens_recusadas": [
     "openverse:4d49da91-3c63-4edf-aa85-bfc5c8b87bf7",
     "pixabay:63211"
-  ]
+  ],
+  "video": {
+    "produzido_em": "2026-12-18T19:10:40.269Z",
+    "duracao": 51.208333,
+    "tamanho_mb": 5.1,
+    "file_id": "BAACAgEAAxkDAAIBPGslhS9u8_HNYOxK3ifuU_8uy3xLAAJ6DwACYxgwRS1idIn-YRumPQQ",
+    "telegram_msg": 316,
+    "prompts": [
+      "stethoscope on doctor desk",
+      "modern hospital corridor blurred",
+      "havana malecon cuba street view",
+      "havana malecon cuba street view"
+    ],
+    "minutos_producao": 5.8,
+    "voz": "Kokoro (reserva: Gemini (voz): resposta sem áudio)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [
+        {
+          "id": "agencia:https://imagens.ebc.com.br/fBVRqkht4p75tGZWP6WZc1lDvwA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/04/24/_d6a1629.jpg?itok=ab3FgB4T",
+          "banco": "agencias",
+          "credito": "Foto: Fernando Frazão/Agência Brasil",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        },
+        {
+          "id": "openverse:93110fac-b96b-4335-8a05-14885709ac41",
+          "banco": "openverse",
+          "credito": "Carlos Ebert / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        }
+      ],
+      [
+        {
+          "id": "openverse:19fbeabe-a390-4e87-995c-e209f79a8297",
+          "banco": "openverse",
+          "credito": "Richard Hurd / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:baf193e0-c537-4076-a2c8-64192de39f09",
+          "banco": "openverse",
+          "credito": "Effervescing Elephant / CC BY-SA 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Foto: Fernando Frazão/Agência Brasil",
+      "Carlos Ebert / CC BY 2.0",
+      "Richard Hurd / CC BY 2.0",
+      "Effervescing Elephant / CC BY-SA 2.0"
+    ],
+    "aprovado_em": "2026-12-18T19:10:40.272Z"
+  },
+  "mensagens": [
+    316
+  ],
+  "revisor_agendar": "2026-12-18T19:10:40.274Z"
 }
