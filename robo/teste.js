@@ -113,6 +113,58 @@ t('segredo: falta de segredo dá erro claro (sem mostrar valor nenhum)', () => {
   assert.throws(() => c.segredo('SEGREDO_QUE_NAO_EXISTE'), /falta o segredo SEGREDO_QUE_NAO_EXISTE/);
 });
 
+// ================================================================== 🔎 checagem do que viralizou (15/12/2026)
+t('viral: largada das 10h37 monta a checagem só na terça, quinta e sábado; os giros não mudam', () => {
+  const ter = agd.edicaoDaRodada(cfg, new Date('2026-12-15T13:37:00Z'));   // terça, 10h37
+  assert.deepStrictEqual([ter.nome, ter.formato, ter.publicar_em, ter.atrasada], ['checagem do viral', 'viral', '2026-12-15T15:30:00.000Z', false]);
+  assert.strictEqual(agd.edicaoDaRodada(cfg, new Date('2026-12-15T14:17:00Z')).formato, 'viral');   // repescagem 11h17
+  assert.strictEqual(agd.edicaoDaRodada(cfg, new Date('2026-12-14T13:37:00Z')), null);              // segunda: nada
+  assert.strictEqual(agd.edicaoDaRodada(cfg, new Date('2026-12-15T08:37:00Z')).nome, 'manhã');
+  assert.strictEqual(agd.edicaoDaRodada(cfg, new Date('2026-12-15T18:37:00Z')).nome, 'noite');
+  // fora dos botões de agenda e do /pauta: as edições continuam 2
+  assert.deepStrictEqual(agd.edicoes(cfg).map(e => e.texto), ['07:30', '18:30']);
+  // botão "Run workflow" com formato viral: o próximo dia dela (terça 15h → quinta 17/12)
+  assert.strictEqual(agd.edicaoViral(cfg, new Date('2026-12-15T18:00:00Z'), true).publicar_em, '2026-12-17T15:30:00.000Z');
+  assert.strictEqual(agd.edicaoViral(Object.assign({}, cfg, { viral: Object.assign({}, cfg.viral, { ligado: false }) }), new Date('2026-12-15T13:37:00Z')), null);
+  // a largada do viral está nas largadas da Cloudflare e no cron de reserva
+  assert.ok(cfg.largadas.includes(cfg.viral.largada));
+  assert.ok(fs.readFileSync(path.join(__dirname, '..', '.github', 'workflows', 'pautas.yml'), 'utf8').includes("'37 13 * * 2,4,6'"));
+});
+
+t('viral: regras próprias (1 assunto, 70 a 110 s, agências de checagem) só na pauta do viral', () => {
+  const ed = agd.edicaoDaRodada(cfg, new Date('2026-12-15T13:37:00Z'));
+  const cv = r.cfgDoFormato(cfg, ed);
+  assert.deepStrictEqual([cv.noticias_minimo, cv.cenas_por_noticia, cv.duracao_min_seg, cv.duracao_max_seg], [1, 4, 70, 110]);
+  assert.ok(cv.fontes.some(f => f.nome === 'Aos Fatos') && cv.fontes.length === cfg.fontes.length + cfg.viral.fontes.length);
+  assert.strictEqual(r.cfgDoFormato(cfg, { edicao: ed }).duracao_max_seg, 110);   // também pela pauta
+  assert.strictEqual(r.cfgDoFormato(cfg, { nome: 'noite' }), cfg);                 // giro: nada muda
+  assert.strictEqual(r.serieDaEdicao('checagem do viral').nome, 'Checagem do viral');
+});
+
+t('viral: o roteiro vira 4 capítulos da MESMA notícia, com o nome de cada capítulo na tela', () => {
+  const p = pautaTeste();
+  const cap = (fala, destaque) => ({ fala, tela: 'Tela *um*', destaque, contexto: 'c', imagens: ['phone screen'], imagem_ia: 'a phone on a table' });
+  const k = pa.arrumarRoteiroViral({ noticia: 2, gancho_fala: 'O Pix vai ser taxado? Calma.', gancho_tela: 'Pix *taxado*?',
+    capitulos: [cap('um', ''), cap('dois', 'R$ 5 mil'), cap('três', ''), cap('quatro', ''), cap('cinco sobra', '')],
+    titulo: 'Pix taxado? O que é verdade | Giro sessenta', descricao: 'd', pergunta: 'Você recebeu? 👇', hashtags: ['pix'] }, p.noticias);
+  assert.strictEqual(k.cenas.length, 4);
+  assert.ok(k.cenas.every(x => x.noticia === 2 && x.imagem_prompt === 'phone screen'));
+  assert.deepStrictEqual(k.cenas.map(x => x.capitulo), ['O susto', 'A explicação', 'Até onde vai', 'O que muda']);
+  assert.strictEqual(k.fechamento_fala, r.SERIES.viral.fala);
+  assert.strictEqual(k.titulo, 'Pix taxado? O que é verdade | Giro 60');
+  assert.strictEqual(k.formato, 'viral');
+  // a notícia conta 1 vez só no giro (as outras ficam de fora)
+  const sep = pa.separarNoticias(p.noticias, k);
+  assert.deepStrictEqual(sep.usadas.map(n => n.n), [2]);
+  // número inventada? cai na 1ª notícia, nunca some
+  assert.strictEqual(pa.arrumarRoteiroViral({ noticia: 99, capitulos: [cap('a', '')] }, p.noticias).cenas[0].noticia, p.noticias[0].n);
+  // na tela, a etiqueta é o capítulo
+  const html = v.htmlAnimado({ tipo: 'cena', duracao: 3, dados: { tela: 'Tela *um*', editoria: 'brasil', capitulo: 'O susto', indice: 1, total: 4 }, legendas: [], fotos: [] });
+  assert.ok(html.includes('• O SUSTO'));
+  // o asterisco antes do "?" não aparece na tela
+  assert.deepStrictEqual(v.palavrasDaManchete('Pix vai ser *taxado*?').map(w => [w.p, w.am]), [['Pix', false], ['vai', false], ['ser', false], ['taxado?', true]]);
+});
+
 // ================================================================== edições e agenda
 t('edições: pautas das 5h37 são da manhã (7h30); das 15h37 são da noite (18h30)', () => {
   const manha = agd.edicaoDaRodada(cfg, new Date('2026-11-24T08:37:00Z'));      // 5h37 de Brasília
@@ -132,8 +184,9 @@ t('edições: cron atrasado da manhã NÃO monta o giro da noite (bug de G261205
   // às 7h15 também é tarde (menos de 20 min para as 7h30); às 6h47 ainda dá
   assert.strictEqual(agd.edicaoDaRodada(cfg, new Date('2026-12-05T10:15:00Z')).atrasada, true);
   assert.strictEqual(agd.edicaoDaRodada(cfg, new Date('2026-12-05T09:47:00Z')).atrasada, false);
-  // às 11h (meio do dia), ainda é a rodada da manhã: atrasada, e nunca a noite
-  assert.strictEqual(agd.edicaoDaRodada(cfg, new Date('2026-12-05T14:00:00Z')).nome, 'manhã');
+  // às 11h (meio do dia), nunca a noite: na sexta é a rodada da manhã (atrasada); no sábado é a da checagem do viral (15/12)
+  assert.strictEqual(agd.edicaoDaRodada(cfg, new Date('2026-12-04T13:00:00Z')).nome, 'manhã');
+  assert.strictEqual(agd.edicaoDaRodada(cfg, new Date('2026-12-05T14:00:00Z')).nome, 'checagem do viral');
   // a largada da Cloudflare pode chegar uns segundos antes das 15h37: já vale a noite
   const cedo = agd.edicaoDaRodada(cfg, new Date('2026-12-05T18:36:50Z'));
   assert.deepStrictEqual([cedo.nome, cedo.publicar_em, cedo.atrasada], ['noite', '2026-12-05T21:30:00.000Z', false]);
@@ -734,7 +787,8 @@ t('resumo diário: mostra os giros do dia e avisa aprovado sem vídeo', () => {
   const travada = Object.assign(pautaTeste(), { id: 'G261124-2', status: 'aprovada', aprovada_em: '2026-11-24T19:00:00Z',
     criada_em: '2026-11-24T18:37:00Z', vence_em: '2026-11-25T03:37:00Z', edicao: { nome: 'noite', publicar_em: '2026-11-24T21:30:00Z' } });
   const txt = rt.resumo([noAr, travada], cfg, new Date('2026-11-25T00:37:00Z'));
-  assert.ok(txt.includes('Giros de hoje: 2 de 2') && txt.includes('G261124-1 (manhã): 🚀 no ar'));
+  // 24/11/2026 foi terça: dia de checagem do viral, então são 3 vídeos no dia
+  assert.ok(txt.includes('Giros de hoje: 2 de 3') && txt.includes('G261124-1 (manhã): 🚀 no ar'));
   assert.ok(txt.includes('sem vídeo: G261124-2'), txt);
 });
 
@@ -1209,7 +1263,9 @@ t('largada: cada horário do config.yml tem o cron de reserva no pautas.yml (Bra
   assert.ok(Array.isArray(cfg.largadas) && cfg.largadas.length, 'falta largadas no config.yml');
   for (const h of cfg.largadas) {
     const [hh, mm] = String(h).split(':').map(Number);
-    assert.ok(yml.includes("cron: '" + mm + ' ' + ((hh + 3) % 24) + " * * *'"), 'sem cron de reserva para a largada ' + h);
+    // a largada do viral só roda nos dias dele (ter, qui, sáb = 2,4,6)
+    const dias = cfg.viral && h === cfg.viral.largada ? '2,4,6' : '*';
+    assert.ok(yml.includes("cron: '" + mm + ' ' + ((hh + 3) % 24) + ' * * ' + dias + "'"), 'sem cron de reserva para a largada ' + h);
   }
   assert.ok(/repository_dispatch:[\s\S]*largada/.test(yml), 'pautas.yml não atende a largada');
 });
@@ -1301,6 +1357,118 @@ t('cotas: grava dados/cotas.json no fim da rodada (arquivo de teste) e não grav
     assert.strictEqual(q.salvar(), null, 'depois de gravar, a rodada começa do zero');
   } finally { Object.assign(q.CONFIG, antes); fs.rmSync(pasta, { recursive: true, force: true }); }
 });
+
+// ------------------------------------------------------------------ resumo da semana (16/12/2026, veio do VARzeiro)
+{
+  const sm = require('./semana');
+  const hz = require('./horizontal');
+  const yt = require('./youtube_envio');
+  const agora = new Date('2026-12-20T15:00:00Z');   // domingo, 12h de Brasília
+  const fonteT = (n, dominio) => ({ n, dominio, url: 'https://' + dominio + '/m' + n, titulo: 't', trecho: 'x', completo: '' });
+  const not = (n, assunto) => ({ n, assunto, manchete: assunto, editoria: 'economia', fontes: [fonteT(1, 'g1.globo.com'), fonteT(2, 'uol.com.br')],
+    checagem: { fato_central: assunto, afirmacoes: [{ texto: assunto, status: 'CONFIRMADO', fontes: [1, 2] }], veredito: 'PASSA' } });
+  const cenaT = (n, tela) => ({ noticia: n, editoria: 'economia', tela, destaque: 'R$ 1.630', imagens: ['banknotes'], imagem_prompt: 'banknotes', fala: 'fala do giro ' + n });
+  const giro = (id, criada, status, noticias, extra = {}) => Object.assign({ id, criada_em: criada, status, categoria: 'giro', edicao: { nome: 'manhã' },
+    noticias, roteiro: { cenas: noticias.map(x => cenaT(x.n, 'Tela ' + id + ' ' + x.n)) } }, extra);
+  const pautas = [
+    giro('G261215-1', '2026-12-15T08:37:00Z', 'video_aprovado', [not(1, 'Governo define salário mínimo de 2027 em mil seiscentos reais'), not(2, 'Senado aprova reforma do setor elétrico')]),
+    giro('G261218-2', '2026-12-18T18:37:00Z', 'agendada', [not(1, 'Senado aprova reforma do setor elétrico em votação final'), not(2, 'IBGE divulga inflação de novembro')]),
+    giro('G261219-1', '2026-12-19T08:37:00Z', 'descartada', [not(1, 'Assunto descartado não entra')]),
+    giro('G261210-1', '2026-12-10T08:37:00Z', 'video_aprovado', [not(1, 'Notícia velha fora da janela')]),
+    giro('G261219-2', '2026-12-19T13:37:00Z', 'video_aprovado', [not(1, 'Viral do Pix taxado é falso')], { categoria: 'viral', edicao: { formato: 'viral' } }),
+  ];
+
+  t('semana: id, período e giros da semana (só os que foram ao ar, dentro da janela, sem a checagem do viral)', () => {
+    assert.strictEqual(sm.idSemana(agora), 'S261220');
+    assert.strictEqual(sm.rotuloSemana(agora, 7), '14 a 20/12');
+    assert.strictEqual(sm.rotuloSemana(new Date('2026-12-02T15:00:00Z'), 7), '26/11 a 02/12');
+    assert.deepStrictEqual(sm.girosDaSemana(pautas, agora, 7).map(p => p.id), ['G261215-1', 'G261218-2']);
+  });
+
+  t('semana: notícias sem repetir assunto (fica a mais nova), renumeradas, com a tela do giro', () => {
+    const ns = sm.noticiasDaSemana(sm.girosDaSemana(pautas, agora, 7));
+    assert.deepStrictEqual(ns.map(n => n.n), [1, 2, 3]);
+    assert.deepStrictEqual(ns.map(n => n._pauta), ['G261215-1', 'G261218-2', 'G261218-2'], 'a reforma de 15/12 sai: voltou em 18/12');
+    assert.strictEqual(ns[1]._cena.tela, 'Tela G261218-2 1');
+    const bloco = sm.blocoParaIA(ns);
+    assert.ok(bloco.includes('NOTÍCIA 2 [economia] · foi ao ar na sexta, 18/12') && bloco.includes('Como saiu no giro: "fala do giro 1"'));
+  });
+
+  t('semana: o roteiro usa a tela do giro e a fala da IA; nada de notícia inventada ou repetida', () => {
+    const ns = sm.noticiasDaSemana(sm.girosDaSemana(pautas, agora, 7));
+    const k = sm.arrumarSemana({ gancho_fala: 'A semana teve salário mínimo novo.', gancho_tela: 'A semana', titulo: 'Resumo da semana: tudo | Giro sessenta',
+      capa_texto: '*Salário mínimo*', descricao: 'd', pergunta: 'Qual notícia mais mexeu com você? 👇', hashtags: ['noticias'],
+      cenas: [{ noticia: 2, capitulo: 'Reforma elétrica aprovada', fala: 'Fala longa.' }, { noticia: 2, fala: 'repetida' }, { noticia: 9, fala: 'inventada' },
+        { noticia: 1, capitulo: '', fala: 'Outra.' }] }, ns, Object.assign({}, sm.PADRAO, { noticias_max: 8 }));
+    assert.deepStrictEqual(k.cenas.map(x => x.noticia), [2, 1]);
+    assert.strictEqual(k.cenas[0].tela, 'Tela G261218-2 1', 'tela do giro');
+    assert.strictEqual(k.cenas[0].fala, 'Fala longa.', 'fala da IA');
+    assert.strictEqual(k.cenas[1].capitulo, 'Tela G261215-1 1', 'sem capítulo: usa a manchete');
+    assert.strictEqual(k.titulo, 'Resumo da semana: tudo | Giro 60');
+    assert.strictEqual(k.capa_texto, 'Salário mínimo');
+    assert.ok(k.fechamento_fala.endsWith('conta nos comentários: qual notícia mais mexeu com você?') && !/👇/u.test(k.fechamento_fala));
+    // "Giro 60" é a única exceção a algarismo na fala (as travas aceitam)
+    assert.ok(!r.travas(Object.assign({}, k, { gancho_fala: 'x' }), ns, Object.assign({}, cfg, { duracao_min_seg: 0, duracao_max_seg: 9999 })).some(a => /algarismo/.test(a)));
+  });
+
+  t('semana: alertas graves travam o envio; na dúvida o capítulo sai (se sobrarem notícias)', () => {
+    const { graves, avisos } = sm.separarAlertas(['notícia 2: detalhe sem fonte: data', 'abertura longa (13 palavras)', 'duração estimada de 600 s, fora da faixa']);
+    assert.deepStrictEqual(graves, ['notícia 2: detalhe sem fonte: data']);
+    assert.deepStrictEqual(avisos, ['duração estimada de 600 s, fora da faixa']);
+    const rot = () => ({ cenas: [1, 2, 3, 4, 5].map(n => ({ noticia: n })) });
+    const c1 = sm.cortarCapitulos(rot(), ['notícia 2: opinião/adjetivo: x', 'título: detalhe sem fonte'], 4);
+    assert.deepStrictEqual(c1.roteiro.cenas.map(x => x.noticia), [1, 3, 4, 5]);
+    assert.deepStrictEqual(c1.cortadas, [2]);
+    assert.deepStrictEqual(c1.resto, ['título: detalhe sem fonte'], 'problema fora de capítulo continua travando');
+    const c3 = sm.cortarCapitulos(rot(), ['detalhe sem fonte: cena 3: "as negociações continuam nos bastidores"'], 4);
+    assert.deepStrictEqual(c3.cortadas, [3], '"cena 3" é a posição no roteiro');
+    assert.deepStrictEqual(c3.resto, []);
+    const c2 = sm.cortarCapitulos(rot(), ['notícia 1: x', 'notícia 2: x'], 4);
+    assert.strictEqual(c2.roteiro.cenas.length, 5, 'sobrariam 3: não corta, segura o envio');
+    assert.strictEqual(c2.resto.length, 2);
+    const curto = { gancho_fala: 'Abertura curta.', cenas: [{ fala: 'palavra '.repeat(100) }] };
+    assert.ok(sm.curtoDemais(curto, sm.PADRAO) > 0);
+    curto.cenas[0].fala = 'palavra '.repeat(800);
+    assert.strictEqual(sm.curtoDemais(curto, sm.PADRAO), 0);
+  });
+
+  t('semana: capítulos do YouTube (0:00, nada abaixo de 10 s) e o painel com a marca do Giro 60', () => {
+    const segs = [{ tipo: 'gancho', cena: -1, duracao: 4 }, { tipo: 'cena', cena: 0, duracao: 20 }, { tipo: 'cena', cena: 0, duracao: 15 },
+      { tipo: 'cena', cena: 1, duracao: 6 }, { tipo: 'cena', cena: 2, duracao: 40 }, { tipo: 'fechamento', cena: -2, duracao: 8 }];
+    const caps = hz.capitulos(segs, { cenas: [{ capitulo: 'Salário mínimo' }, { tela: 'Dólar *cai*' }, { capitulo: 'Dengue' }] });
+    assert.deepStrictEqual(caps.painel.map(p => [p.tipo, p.inicio, p.fim]), [['gancho', 0, 4], ['cena', 4, 39], ['cena', 39, 45], ['cena', 45, 85], ['fechamento', 85, 93]]);
+    assert.deepStrictEqual(caps.youtube, [{ inicio: 0, titulo: 'Salário mínimo' }, { inicio: 39, titulo: 'Dólar cai e Dengue' }]);
+    assert.strictEqual(hz.textoCapitulos(caps.youtube), '0:00 Salário mínimo\n0:39 Dólar cai e Dengue');
+    assert.strictEqual(hz.tempo(3725), '1:02:05');
+    assert.strictEqual(hz.bitratePrevia(360), 891);
+    assert.strictEqual(hz.bitratePrevia(10), 1500);
+    assert.strictEqual(hz.bitratePrevia(5000), 250);
+    const html = hz.htmlPainel({ semana: '14 a 20/12', titulos: ['A', 'B'], atual: 1 });
+    assert.ok(html.includes('Capítulo 2 de 2') && html.includes('>GIRO<') && !/VAR|ESPN/.test(html));
+  });
+
+  t('semana: descrição do YouTube e dados do envio (público, marcado como IA, Notícias, canal certo)', () => {
+    const d = sm.descricaoYoutube({ descricao: 'Tudo da semana.', pergunta: 'Qual? 👇', hashtags: ['brasil'] }, '0:00 A',
+      [{ dominio: 'g1.globo.com', url: 'https://g1.globo.com/x' }], ['Foto: Fulano (CC BY 4.0)']);
+    assert.ok(d.startsWith('Tudo da semana.') && d.includes('Capítulos:\n0:00 A') && d.includes('https://g1.globo.com/x') &&
+      d.includes('Imagens: Foto: Fulano (CC BY 4.0)') && d.includes(r.AVISO_IA) && d.includes('#giro60'));
+    const m = yt.metadados({ titulo: 'Resumo <da> semana', descricao: 'x', tags: ['noticias'] });
+    assert.strictEqual(m.snippet.title, 'Resumo da semana');
+    assert.strictEqual(m.snippet.categoryId, '25');
+    assert.strictEqual(m.status.privacyStatus, 'public');
+    assert.strictEqual(m.status.containsSyntheticMedia, true);
+    assert.strictEqual(yt.limpo('a'.repeat(120), 100).length, 100);
+    assert.ok(yt.canalCerto('Giro 60', 'giro60') && yt.canalCerto('canalgiro60', 'giro60') && !yt.canalCerto('VARzeiro', 'giro60'));
+  });
+
+  t('semana: narração em partes e mais fotos por capítulo longo', () => {
+    assert.deepStrictEqual(pr.gruposDeBlocos(7, 3), [[0, 1, 2], [3, 4, 5], [6]]);
+    assert.deepStrictEqual(pr.gruposDeBlocos(2, 3), [[0, 1]]);
+    const segs = () => [{ tipo: 'cena', cena: 0, duracao: 40 }];
+    assert.strictEqual(pr.planoDeFotos(segs()).get(0), 3, 'giro: no máximo 3');
+    assert.strictEqual(pr.planoDeFotos(segs(), 6).get(0), 6, 'resumo: até 6');
+  });
+}
 
 // largada.mjs é do Worker (módulo ES): carrega à parte e só então fecha a contagem
 import('../cloudflare/largada.mjs').then(L => {

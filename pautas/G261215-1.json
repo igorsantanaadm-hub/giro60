@@ -1,0 +1,601 @@
+{
+  "id": "G261215-1",
+  "criada_em": "2026-12-15T08:37:11.459Z",
+  "status": "video_aprovado",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2026-12-15T10:30:00.000Z",
+    "largada": "2026-12-15T08:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-15T17:37:11.459Z",
+  "tema": "Lula decreta luto oficial de três dias pela morte do cacique Raoni · São Paulo confirma primeira morte por Mpox em 2026 · OpenAI lanca ferramenta que controla computador por voz · Delacao cita suposto recebimento de propina por ex-ministro",
+  "noticias": [
+    {
+      "manchete": "Lula decreta luto oficial de 3 dias pela morte do cacique Raoni",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVHkxNC1ud3AtTDFIc0p6NmZ6VDR0R2paY1l1cHRYcHFhcFc3bXRvQjZvWHlDa0UyWUpFbGJxTllJR00wZVJ3U0l5bVJiamJ3ZzZXYTlKX3c3RVFob2x0cHFDN1V5dVhsbjZsVV8tVmlEQmhJM2hJTGhfU2pwcFlZbUJJc0R3MGNSVHdVVDU2cF8tR0ZacXRGcl9RUzdkUWZ5MEJFYVNVN29NckotRXNxTndIQnItQUNiN3gyVGF2bmwtXzTSAdIBQVVfeXFMUExWdlE4S3daZ1lhdERsUUNxNEo1dmw3NS1sM1ZRREZZSzg2VWpnemxpbEg4T0tVbTJXQ25PbnVzRDZkbno2cF9rMnB1SFdxaEFZaFpoZ0tJMnFOTWhXT21jZXdpY3BaenVTaG1NcVdFanprWWdqNV9pQktEY3lJS242X21jYWpFZlpyQV84bVhhOWVZbU5SQWU3UE9aNXZlalVsQ3FJRW5uMGFDR0tZeVZnMHdlalZNYlVlTjRhUy1taGR6ZHYtTmczdUYwV0pWUnZn?oc=5",
+      "assunto": "Lula decreta luto oficial de três dias pela morte do cacique Raoni",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O presidente Lula decretou luto oficial de três dias pela morte do cacique Raoni.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "pt.org.br",
+              "BBC",
+              "Poder360",
+              "g1",
+              "Agência Brasil"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "O líder indígena morreu aos 94 anos em decorrência de um câncer.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "pt.org.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O presidente Lula decretou luto oficial de três dias pela morte do cacique Raoni, segundo as matérias.",
+        "ressalvas": "A causa da morte e a idade de Raoni são sustentadas apenas pela matéria [1], enquanto as demais fontes apenas confirmam o decreto de luto nas manchetes.",
+        "lados": "",
+        "data_do_fato": "14/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre o decreto de luto oficial está confirmado por múltiplas fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Lula decreta luto de 3 dias pela morte do cacique Raoni: 'Guerreiro e amigo'",
+          "url": "https://pt.org.br/lula-decreta-luto-de-3-dias-pela-morte-do-cacique-raoni-guerreiro-e-amigo",
+          "dominio": "pt.org.br",
+          "data": "Mon, 14 Dec 2026 21:00:00 GMT",
+          "trecho": "Lula decreta luto de 3 dias pela morte do cacique Raoni: 'Guerreiro e amigo'. Líder indígena morreu aos 94 anos em decorrência de um câncer; presidente",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Cacique Raoni: Lula decreta luto oficial de 3 dias por morte do 'amigo'; as reações no Brasil e no mundo",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzbmYybXlBSGpKWHB0aHJJclZnbTV3YktaNWJISHF0dXdEdDFacGZIZnM3UkJnYm1nSXc2bzhDSnJXZWRPUlBTYmZrV1ExMlk1MThzRjlmSlpaMmxreEc4Vks3Z9IBaEFVX3lxTFBrYUJaVTdDbFRfeng2RUMxbGVqbEpqdUJqMnJXZkVoeGNnbWVWNExoZUVNMVZTdHB5OEhuQkpiM3Vtbm5YU3Nwbzc0VldJRWNpVi1Ub0FWVjdaaU5vQjVfRHJGMjFYWk9H?oc=5",
+          "dominio": "bbc.com",
+          "data": "2026-12-14",
+          "trecho": "Cacique Raoni: Lula decreta luto oficial de 3 dias por morte do 'amigo'; as reações no Brasil e no mundo",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Lula decreta luto oficial de 3 dias pela morte do cacique Raoni",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb0IxT3REa2htR2NiR0JYcjZZS1Byc2xTM2RnX1BEUnFlMHg1WDhSa3ROcEpmZ3RHWTlJTXJPcmZNTDh5bVhUV29Md29SUXVvVm1tSzZWaHBZQlljQ1dYc1pwT2hCcVV4eFJNMUNZZEZRckpCYkQ2SkNXcm5ibzg4U1AwYWZTNDNwWHBhdDNXVWFPVm5tTDBmdGt6MWVibzREbEhjdEJSWGM?oc=5",
+          "dominio": "poder360.com.br",
+          "data": "2026-12-15",
+          "trecho": "Lula decreta luto oficial de 3 dias pela morte do cacique Raoni",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Lula decreta luto oficial de 3 dias pela morte do cacique Raoni",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVHkxNC1ud3AtTDFIc0p6NmZ6VDR0R2paY1l1cHRYcHFhcFc3bXRvQjZvWHlDa0UyWUpFbGJxTllJR00wZVJ3U0l5bVJiamJ3ZzZXYTlKX3c3RVFob2x0cHFDN1V5dVhsbjZsVV8tVmlEQmhJM2hJTGhfU2pwcFlZbUJJc0R3MGNSVHdVVDU2cF8tR0ZacXRGcl9RUzdkUWZ5MEJFYVNVN29NckotRXNxTndIQnItQUNiN3gyVGF2bmwtXzTSAdIBQVVfeXFMUExWdlE4S3daZ1lhdERsUUNxNEo1dmw3NS1sM1ZRREZZSzg2VWpnemxpbEg4T0tVbTJXQ25PbnVzRDZkbno2cF9rMnB1SFdxaEFZaFpoZ0tJMnFOTWhXT21jZXdpY3BaenVTaG1NcVdFanprWWdqNV9pQktEY3lJS242X21jYWpFZlpyQV84bVhhOWVZbU5SQWU3UE9aNXZlalVsQ3FJRW5uMGFDR0tZeVZnMHdlalZNYlVlTjRhUy1taGR6ZHYtTmczdUYwV0pWUnZn?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-15",
+          "trecho": "Lula decreta luto oficial de 3 dias pela morte do cacique Raoni",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Lula decreta luto oficial de três dias pela morte de Raoni",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUHdkY0ZTWEhVRDJ0WGNSQUhiMVMtOW1UdHJ4cVdmc2k3ZWEydWIzTWRTMW5rNVBUc0JkTmNjcmNCV2d1SGoyMFBEZUhFM2FoNlZ0Y3h3bDQwZlg2c0x3Z3BNY1BCYk16eTdWempFYUEtaEJJYVNOOTQxM2xZdWZqaEJNLUZaRVBuZVMtXzk5ZWhLYk1yN2poUHc5WjJFUm1QWHRSd1ZoSXVQazNkQ0tnM09ONk9fZEZ4YU4yOU5zNndJbWtSbzNRNnNxb2V2WUg0VEFOak5nN0h0YWVf?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2026-12-14",
+          "trecho": "Lula decreta luto oficial de três dias pela morte de Raoni",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "São Paulo confirma primeira morte por Mpox em 2026; estado tem 897 casos",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaXlnRS1UY1I0dVY1eU9TV1B6bUhPdWJXUEV6WG1uWEZIdnc0T205OUtmMHY2YXRmOUxDdFE5ZHJGNXZuMS1DaFM1SF9ZVHlYQ19HTHAtZ0xORHYzanRDdHZYempidG1PMHJtZ1pZWVRIUkZnZWN0WnZFbHpTbG56OTNITnZ1d0lTV2tzbFVWb0hKOHBoZ2RqcHE4bEF6UUt6dmFOempTZ2d6eUtuVkNxeWZnUkU4a3JxQWtmSkxRMVhDdjhzR0ZzODZn0gHYAUFVX3lxTE1INGpJZ0IxVnVJSmJaYnRrZ296b0dPUUFWZWdvNy1IZm9OT2VQYk5uQW8xMjNuc0FuU0N5R2hGNUo2dHZtbFZnSkxiOUtUNTAzc0pPQmlQb3I2amFIbERtNkh3MnpHdVFDaGotb0M3SEIwRUdIdm5GOUQ5SmFpSTZHa09WZXlyOE13VnJhM2M2VHFfcElTN3VuWlZmakJyeWlJcWJOREpyWElBTnhZOVExOE45SlNVOG00aF9LM1F2R0g2amQ5OUM2LTBySmFHOVlHQXZuaUFVbA?oc=5",
+      "assunto": "São Paulo confirma primeira morte por Mpox em 2026",
+      "editoria": "saúde e ciência",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Secretaria de Estado da Saúde de São Paulo confirmou a primeira morte por mpox no estado em 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "Metrópoles",
+              "g1"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O estado de São Paulo registra 897 casos confirmados da doença em 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "g1"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A vítima era uma pessoa de 30 anos.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O óbito ocorreu em 11 de dezembro.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A Secretaria de Estado da Saúde de São Paulo confirmou a primeira morte por mpox no estado em 2026, além de registrar 897 casos da doença.",
+        "ressalvas": "A idade da vítima e a data exata do óbito foram mencionadas apenas por um dos veículos.",
+        "lados": "",
+        "data_do_fato": "15/12/2026",
+        "veredito": "PASSA",
+        "motivo": "Fato central recente, confirmado por múltiplas matérias oficiais.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "SP confirma primeira morte por mpox; estado registra 897 casos em 2026",
+          "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/14/sp-confirma-primeira-morte-por-mpox-estado-registra-897-casos-em-2026.ghtm",
+          "dominio": "noticias.uol.com.br",
+          "data": "Tue, 15 Dec 2026 01:00:00 GMT",
+          "trecho": "A Secretaria de Estado da Saúde de São Paulo confirmou a 1ª morte por mpox no estado em 2026. Ao todo, o estado já registra 897 casos confirmados da doença.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "São Paulo confirma primeira morte por mpox em 2026. Vítima tinha 30 anos",
+          "url": "https://www.metropoles.com/sao-paulo/sao-paulo-confirma-primeira-morte-por-mpox-em-2026-vitima-tinha-30-anos",
+          "dominio": "metropoles.com",
+          "data": "Tue, 15 Dec 2026 06:00:00 GMT",
+          "trecho": "Morte por mpox: a Secretaria de Estado da Saúde de São Paulo confirmou o primeiro óbito pela doença no estado em 2026, ocorrido em 11 de dezembro;; Dados",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "São Paulo confirma primeira morte por Mpox em 2026; estado tem 897 ...",
+          "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/sao-paulo-confirma-primeira-morte-por-mpox-em-2026-estado-tem-897-casos.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Tue, 15 Dec 2026 05:00:00 GMT",
+          "trecho": "A primeira morte pela doença no Brasil em 2026 foi confirmada em 13 de novembro, no Rio de Janeiro. O paciente tinha entre 40 e 49 anos e apresentava uma",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Fundador da Reag diz em delação que Jaques Wagner recebia propina mensal, afirma site",
+      "veiculo": "Estadão",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUU5LcGMwaGFMWjJTUTJuM2NnNk50Yk5IVFRrN29UWXU4di1fSkFsUWtIenA5U3NGaTY1V1h5R2ZXNFR0bWFWSWZpdDB2dXRnX2N5MHJBS2Q2cExZS1pvWnFpemRqcUZLbXY4TldVSVFNOHJFWXdDYXlzcFVxQlVld0hiVUo3dHBuUUJ1dVdiQmRqNmsyX1hpZUh5Zll3enI0aU9RMS03UU9JQS1NdTA1S3hfcUxvejROeVZ6bHZ30gHDAUFVX3lxTE12dHVYZk5acWRpSU8tcGVMMjZyNVhuS3l6SjlubV9qYVJoZWVkaWdqMlJSUWFjOFdJd0RFeldfVlJKTmZCalNWRF83Z01XM08xRW5ieXJvdlNSXzE5NWphdU5sSTFlX1dCVk9NbW5qZU1seEljRWpTS1hOZ21VMTdQZTRjWEpEUV9DcFUtX2pjVU9wNEJRX0RnWS1fRlRfcFAwdTBPWTRtYnZDY1AzZ00tdFRCd05fcFJZQkVkT3VGUHdUaw?oc=5",
+      "assunto": "Delacao cita suposto recebimento de propina por ex-ministro",
+      "editoria": "política",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O fundador da Reag, João Carlos Mansur, afirmou em delação que o senador Jaques Wagner recebia pagamentos mensais de propina.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "timesbrasil.com.br",
+              "Estadão",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O senador Jaques Wagner negou as acusações.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "timesbrasil.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Segundo fontes de imprensa com base em delação, o fundador da Reag, João Carlos Mansur, afirmou que o senador Jaques Wagner recebia propina mensal.",
+        "ressalvas": "Trata-se de alegações feitas em delação premiada/acordo de colaboração, necessitando de apuração e comprovação pelas autoridades.",
+        "lados": "O fundador da Reag afirma que o senador recebia propina; o senador Jaques Wagner nega as acusações.",
+        "data_do_fato": "14/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias das fontes principais fornecidas (Estadão, UOL e Times Brasil), sendo um evento recente de relevância jornalística.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Acervo Histórico - Blog Dinomar Miranda",
+          "url": "https://dinomarmiranda.com/acervo-historico",
+          "dominio": "dinomarmiranda.com",
+          "data": "Sat, 12 Dec 2026 02:22:03 GMT",
+          "trecho": "2022 (1.726 posts) março 2022 (147 posts) - 18/03/2022 - Ministério Público quer manutenção de condenação de ex-governador do Tocantins e ex-secretário de Administração por crime contra as finanças públicas - 18/03/2022 - Arraias (TO): Centro de Referência à mulher e Delegacia especializada de Arraias realizam blitz educativas, palestras e orientações - 17/03/2022 - Presos dois suspeitos de mando e planejamento ao assalto ao dono do Posto Cajueiro, em Campos Belos (GO) [...] 2021 (1.874 posts) outubro 2021 (185 posts) - 24/10/2021 - Dupla suspeita aplicar golpes após oferecer eletrodomésticos em grupos de mensagens são presos no Tocantins - 24/10/2021 - Polícia Civil desvenda estrupo de jovem de 18 anos e prende dois suspeitos pelo crime em Tocantinópolis (TO) - 22/10/2021 - Governo de Goiás prorroga prazo para empresas interessadas em negociar o recebimento de créditos junto ao Estado [",
+          "completo": "Consulte o acervo histórico do Blog Dinomar Miranda, publicado desde 2007. São quase duas décadas de notícias, reportagens e registros sobre o Nordeste Goiano, o Sudeste do Tocantins e outras regiões. Explore as publicações por ano e mês ou utilize a pesquisa para localizar notícias e acontecimentos que marcaram nossa história. 2026 (285 posts) dezembro 2026 (36 posts) - 12/12/2026 - Blog Dinomar Miranda disponibiliza acervo histórico com quase duas décadas de jornalismo e memória regional - 12/12/2026 - Terras Raras: Aclara prevê investir R$ 4,17 bilhões em Nova Roma, mas desafio será transformar promessa em desenvolvimento - 12/12/2026 - MP acompanha vínculos de profissionais de enfermagem em Campos Belos (GO); Prefeitura já foi multada - 12/12/2026 - Campos-belenses participam da revitalização de histórica hidrelétrica em Minas Gerais - 11/12/2026 - Veado é flagrado em área em restauração e simboliza recuperação da vida no Cerrado da Chapada dos Veadeiros - 11/12/2026 - Moradores da região da Contagem, em Aurora do Tocantins (TO), denunciam precariedade das estradas e cobram providências da prefeitura - 11/12/2026 - Estudantes de Arraias (TO) são premiados em concurso regional de redação com foco no Enem - 11/12/2026 - Dois homens são presos por suspeita de envolvimento na morte de Douglas Alves Cruz, em Dianópolis (TO) - 11/12/2026 - Chapada dos Veadeiros ganha reforço na conservação com nova reserva em Cavalcante (GO) - 11/12/2026 - Cavalcante (GO) começa a construir plano para prevenir incêndios e proteger o Cerrado - 11/12/2026 - Arraias conquista nota máxima no Enade 2025; curso de Direito da UFT alcança conceito 5 - 10/12/2026 - Onda de calor coloca cidades do Nordeste Goiano em alerta; termômetros podem chegar a 39°C - 10/12/2026 - Jornalista Dinomar Miranda fala à TV Justiça sobre livro que conecta a resistência negra do Haiti à história dos Kalungas - 10/12/2026 - Ônibus da Real Maia quebra durante viagem e passageiros ficam horas sem assistência na estrada - 10/12/2026 - Caminhoneiro morre atropelado por outro caminhão após descer para sinalizar rodovia entre Goiás e Tocantins - 10/12/2026 - Posse articula criação de distrito industrial para atrair empresas ligadas à cadeia das terras raras - 09/12/2026 - E-book do romance “Pele Negra – Conexão Haiti-Brasil Kalunga” já está à venda; duas histórias, uma mesma raiz - 09/12/2026 - Campos Belos registra 271 nascimentos e 94 casamentos em 2025; divórcios somaram 23 - 09/12/2026 - Autora de Campos Belos (GO) lança livro inspirado em histórias reais de superação - 09/12/2026 - Ramiro Terra Ronca: documentário de Diego Corvo revela a história de um homem que fez das cavernas sua vida - 09/12/2026 - Dois dias sem sinal: pane da Vivo deixa cidades do Nordeste Goiano incomunicáveis e expõe descaso com consumidores - 09/12/2026 - Prefeitura de Aparecida de Goiânia abre concurso público com quase 3 mil vagas e salários de até R$ 4,5 mil - 07/12/2026 - Seduc-GO esclarece fila por matrículas em Monte Alegre e afirma que nenhum aluno ficará sem vaga - 07/12/2026 - Feriado de 8 de dezembro garante descanso prolongado em Campos Belos e outras oito cidades de Goiás - 07/12/2026 - Após famílias enfrentarem filas durante a madrugada, escola se manifesta sobre falta de vagas pela manhã em Monte Alegre (GO) - 07/12/2026 - Jovem de Campos Belos (GO) morre em grave acidente na TO-110, próximo a Aurora - 06/12/2026 - Biomédica Millene Almeida inaugura clínica de estética em Brasília e prepara atendimento em Campos Belos (GO) - 06/12/2026 - Famílias são obrigadas a passar a noite em fila para conseguir vaga em escola estadual de Monte Alegre de Goiás - 06/12/2026 - Campos Belos (GO) inaugura nova sede do Corpo de Bombeiros após mais de uma década de mobilização pela unidade - 06/12/2026 - Orgulho do Nordeste Goiano: Monte Alegre conquista 9º lugar em concurso estadual - 06/12/2026 - 50 mil hectares do Parque Terra Ronca entram na mira de processo de desapropriação - 04/12/2026 - Prefeitura de Campos Belos (GO) abre seleção com 50 vagas imediatas e 100 para cadastro de reserva - 04/12/2026 - Prefeitura de Paranã (TO) não tem ponto eletrônico nem folha de frequência padronizada - 04/12/2026 - IFG abre concurso público com 63 vagas para professores em Goiás; salários chegam a R$ 13,7 mil - 04/12/2026 - Governo Federal discute investimentos e projetos para fortalecer Posse e região de Campos Belos - 03/12/2026 - Após morte de trabalhador em explosão, polícia destrói restos de explosivos em fazenda de Arraias (TO) novembro 2026 (44 posts) - 26/11/2026 - Polícia investiga plano de atentados contra autoridades no TO; operação cumpre mandados em Arraias e região - 26/11/2026 - Gomide critica cancelamento de audiência sobre orçamento estadual em Campos Belos (GO) - 26/11/2026 - Revitalização do fórum de Campos Belos (GO) é entregue pelo TJGO - 25/11/2026 - Famílias quilombolas ficam desabrigadas após temporal e cobram resposta da Prefeitura de Arraias (TO) - 24/11/2026 - IBGE abr",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Em delação, fundador da Reag diz que Jaques Wagner recebia propina ...",
+          "url": "https://timesbrasil.com.br/brasil/em-delacao-fundador-da-reag-diz-que-jaques-wagner-recebia-propina-mensal-do-banco-master",
+          "dominio": "timesbrasil.com.br",
+          "data": "Mon, 14 Dec 2026 17:00:00 GMT",
+          "trecho": "Fundador da Reag, João Carlos Mansur afirma em delação que Jaques Wagner recebia propina mensal do Master pelo Credcesta. Senador nega as acusações.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Fundador da Reag diz em delação que Jaques Wagner recebia propina ...",
+          "url": "https://www.estadao.com.br/politica/fundador-da-reag-diz-em-delacao-que-jaques-wagner-recebia-propina-mensal-afirma-site",
+          "dominio": "estadao.com.br",
+          "data": "Mon, 14 Dec 2026 19:00:00 GMT",
+          "trecho": "O fundador da Reag, João Carlos Mansur, afirmou em delação à Polícia Federal que o senador Jaques Wagner (PT-BA) recebia propina mensalmente pela criação do",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Fundador da Reag diz em delação que Jaques Wagner recebia propina ...",
+          "url": "https://noticias.uol.com.br/colunas/natalia-portinari/2026/12/14/jaques-wagner-recebia-propina-mensal-por-consignado-do-master-diz-delator.htm",
+          "dominio": "noticias.uol.com.br",
+          "data": "Mon, 14 Dec 2026 15:00:00 GMT",
+          "trecho": "O senador Jaques Wagner (PT-BA) recebia do Master pagamentos mensais de propina como uma contrapartida pela criação do Credcesta, cartão consignado que",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Lula decreta luto oficial pelo cacique Raoni.",
+    "gancho_tela": "Luto oficial por Raoni",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "O presidente Lula decretou luto oficial de três dias pela morte do cacique Raoni. A decisão foi anunciada após o falecimento do líder indígena.",
+        "tela": "Luto oficial pelo cacique Raoni",
+        "editoria": "Brasil",
+        "destaque": "três dias",
+        "imagens": [
+          "indigenous leader raoni portrait",
+          "brazilian flag at half mast"
+        ],
+        "imagem_ia": "An indigenous leader with a traditional feather headdress looking out towards a horizon, soft natural lighting, realistic photography.",
+        "contexto": "de luto oficial decretado",
+        "imagem_prompt": "indigenous leader raoni portrait"
+      },
+      {
+        "noticia": 2,
+        "fala": "E na saúde: São Paulo confirmou a primeira morte por mpox em dois mil e vinte e seis. A Secretaria de Estado da Saúde registrou oitocentos e noventa e sete casos da doença no estado.",
+        "tela": "Primeira morte por mpox em SP",
+        "editoria": "saúde e ciência",
+        "destaque": "897",
+        "imagens": [
+          "hospital building exterior sao paulo",
+          "medical research laboratory equipment"
+        ],
+        "imagem_ia": "A modern hospital exterior in Brazil with clean architecture under a cloudy sky, documentary style.",
+        "contexto": "casos confirmados de mpox no estado",
+        "imagem_prompt": "hospital building exterior sao paulo"
+      },
+      {
+        "noticia": 4,
+        "fala": "E na política: segundo delação, o fundador da Reag, João Carlos Mansur, afirmou que o senador Jaques Wagner recebia propina mensal. O senador nega todas as acusações.",
+        "tela": "Delação cita senador",
+        "editoria": "política",
+        "destaque": "Jaques Wagner",
+        "imagens": [
+          "brazilian national congress brasilia",
+          "legal documents on a desk"
+        ],
+        "imagem_ia": "The Brazilian National Congress building in Brasilia under bright daylight, architectural photography.",
+        "contexto": "citado em delação negada pela defesa",
+        "imagem_prompt": "brazilian national congress brasilia"
+      }
+    ],
+    "titulo": "Cacique Raoni morre e Lula decreta luto oficial | Giro 60",
+    "descricao": "Presidente Lula decreta luto oficial de três dias pela morte do cacique Raoni. Confira as principais notícias desta manhã no Giro 60.",
+    "pergunta": "Você já conhecia a história do cacique Raoni? 👇",
+    "hashtags": [
+      "raoni",
+      "brasil",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 46,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-15T08:37:11.459Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-15T08:39:42.042Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- detalhe "
+    },
+    {
+      "ts": "2026-12-15T08:39:57.795Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- detalhe "
+    },
+    {
+      "ts": "2026-12-15T08:40:02.416Z",
+      "acao": "revisor: cortou OpenAI lanca ferramenta que controla computador por voz"
+    },
+    {
+      "ts": "2026-12-15T08:40:12.814Z",
+      "acao": "ajuste: Algumas notícias foram CORTADAS pelo editor e não existem mais. Monte o giro só com as notícias da lista, com abertura n"
+    },
+    {
+      "ts": "2026-12-15T08:40:27.480Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-15T08:40:32.199Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-15T08:40:32.202Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-15T08:40:32.202Z",
+      "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-15T08:47:17.901Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-15T08:47:17.903Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-15T08:47:17.905Z",
+      "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-15T08:47:39.743Z",
+      "acao": "agendado para 2026-12-15T10:30:00.000Z"
+    },
+    {
+      "ts": "2026-12-15T08:47:44.910Z",
+      "acao": "tiktok agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-15T08:47:45.711Z",
+      "acao": "youtube agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-15T10:32:22.523Z",
+      "acao": "publicado no instagram"
+    },
+    {
+      "ts": "2026-12-15T10:32:31.202Z",
+      "acao": "publicado no facebook"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: CENA 2 (notícia 2): Trocar a abreviação \"SP\" por \"São Paulo\" na tela para evitar confusão na leitura rápida."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: CENA 2 (notícia 2): Trocar a abreviação \"SP\" por \"São Paulo\" na tela para evitar confusão na leitura rápida."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (1 problema)",
+      "ajustar (2 problemas)",
+      "cortar (1 problema)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-15T08:40:32.199Z"
+  },
+  "versao": 5,
+  "cortadas": [
+    {
+      "n": 3,
+      "assunto": "OpenAI lanca ferramenta que controla computador por voz",
+      "manchete": "Você fala, a IA faz: OpenAI lança ferramenta que controla o computador por voz e promete ser 26 vezes mais rápida que o ChatGPT",
+      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/14/voce-fala-a-ia-faz-openai-lanca-ferramenta-que-controla-o-computador-por-voz-e-promete-ser-26-vezes-mais-rapida-que-o-chatgpt.ghtml",
+      "veiculo": "g1 Economia",
+      "editoria": "tecnologia",
+      "motivos": [
+        "detalhe sem fonte: cena 3: O computador inteiro"
+      ]
+    }
+  ],
+  "cortes": 1,
+  "aprovada_em": "2026-12-15T08:40:32.202Z",
+  "producao_pedida": "2026-12-15T08:40:32.202Z",
+  "video": {
+    "produzido_em": "2026-12-15T08:47:17.900Z",
+    "duracao": 53.375,
+    "tamanho_mb": 7.6,
+    "file_id": "BAACAgEAAxkDAAIBJmsg_pSqJwatDJPV8z5LZ7-ZSzhcAAJ8BwACQxYIRbtKHonsTCsSPQQ",
+    "telegram_msg": 294,
+    "prompts": [
+      "indigenous leader raoni portrait",
+      "brazilian flag at half mast",
+      "indigenous leader raoni portrait",
+      "hospital building exterior sao paulo",
+      "medical research laboratory equipment",
+      "hospital building exterior sao paulo"
+    ],
+    "minutos_producao": 5.8,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "pixabay:1368797",
+          "banco": "pixabay",
+          "credito": "Pixabay / Boboshow",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:25624",
+          "banco": "video",
+          "credito": "Pixabay / ReginaFerreiraVlogs",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:902796af-bd45-4000-967f-f1490333619c",
+          "banco": "openverse",
+          "credito": "DFID - UK Department for… / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:dd655a93-7916-4472-9ddb-89dbcb6dd1af",
+          "banco": "openverse",
+          "credito": "jontintinjordan / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      []
+    ],
+    "creditos": [
+      "Pixabay / Boboshow",
+      "Pixabay / ReginaFerreiraVlogs",
+      "DFID - UK Department for… / CC BY 2.0",
+      "jontintinjordan / CC BY 2.0"
+    ],
+    "aprovado_em": "2026-12-15T08:47:17.903Z"
+  },
+  "mensagens": [
+    294
+  ],
+  "buffer_auto": {
+    "tiktok": {
+      "id": "6b20feb0c9b6d3500d969a20",
+      "quando": "2026-12-15T10:30:00.000Z",
+      "conta": "canalgiro60",
+      "criado_em": "2026-12-15T08:47:44.910Z"
+    },
+    "youtube": {
+      "id": "6b20feb1c9b6d3500d969a4d",
+      "quando": "2026-12-15T10:30:00.000Z",
+      "conta": "Giro 60",
+      "criado_em": "2026-12-15T08:47:45.711Z"
+    }
+  },
+  "redes": {
+    "instagram": {
+      "id": "18137055793745426",
+      "permalink": "https://www.instagram.com/reel/Dg90g2uCUZS/",
+      "quando": "2026-12-15T10:32:18+0000"
+    },
+    "facebook": {
+      "id": "1470186261352943",
+      "permalink": "https://www.facebook.com/reel/1470186261352943/",
+      "quando": "2026-12-15T10:32:31.202Z"
+    }
+  }
+}

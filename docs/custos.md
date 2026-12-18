@@ -12,6 +12,7 @@ com o Jararaca e o Sabia Não? tudo o que usa a mesma conta ou a mesma chave. Es
 | **Groq** (reserva da IA) | grátis, sem cartão (console.groq.com) | por modelo: ~30 pedidos/min, 1.000/dia, 8.000 tokens/min, 200 mil tokens/dia (gpt-oss-120b; dez/2026) | só quando o Gemini falha: até ~40 chamadas no dia ruim; quadros do vídeo: 1 chamada por notícia (qwen3.8-27b, 3 imagens) | 01/12/2026 |
 | Kokoro (voz reserva) | grátis | roda no servidor do Actions (modelo em cache) | — | 24/11/2026 |
 | **Tavily** (busca das matérias) | grátis | **1.000 créditos/mês por conta** | 1 a 2 créditos por notícia checada, até 10 por edição ≈ **300 a 500/mês**; em dia fraco as rodadas extras checam até +16 (01/12/2026) | 24/11/2026 |
+| **Tavily** (checagem do viral, 15/12/2026) | grátis | mesma cota acima | até 6 notícias checadas (+4 na rodada extra) por vídeo, 3 vídeos por semana ≈ **80 a 130 créditos/mês a mais** | 15/12/2026 |
 | **GitHub Actions** | grátis (repo privado) | **2.000 min/mês por conta, somando todos os robôs** | pautas ~4 min × 2, produção ~6 min × 2, cliques ~1 min × ~12, segurança 8/dia ≈ **900 a 1.200 min/mês** | 24/11/2026 |
 | Pexels / Pixabay (fotos) | grátis, mesmas chaves do Jararaca | Pexels: 200 pedidos/hora; Pixabay: 100 por minuto | ~5 a 10 por vídeo | 24/11/2026 |
 | Google News e feeds RSS | grátis, sem chave | o Google recusa muitos pedidos juntos (por isso o robô espera 1,5 s entre os feeds) | 12 feeds × 2 | 24/11/2026 |
@@ -27,6 +28,8 @@ com o Jararaca e o Sabia Não? tudo o que usa a mesma conta ou a mesma chave. Es
 | **IBGE** (malhas e municípios) | grátis, sem chave (servicodados.ibge.gov.br) | sem cota publicada | 3 pedidos por notícia com mapa (≈ 1 a 3 MB) | 08/12/2026 |
 | Cloudflare Workers AI (imagens FLUX) | grátis | 10 mil neurônios/dia por conta; conta própria opcional em `CF_IMAGENS_*` | até ~5 imagens por vídeo; acabou a cota, o robô pausa a IA por `pausa_cota_imagens_horas` (4 h) | 07/12/2026 |
 | YouTube Data API v3 (inscritos do canal) | grátis, sem cartão (chave YOUTUBE_API_KEY) | 10.000 unidades/dia | 1 consulta por dia | 04/12/2026 |
+| YouTube Data API v3 (envio do resumo da semana, OAuth) | grátis, sem cartão (app próprio no Google Cloud, `YOUTUBE_CLIENT_*` e `YOUTUBE_REFRESH_TOKEN`; serve o mesmo app do VARzeiro) | 100 envios/dia; 10.000 unidades/dia por projeto (cada envio ~1.600) | 1 envio por semana + 2 consultas | 16/12/2026 |
+| Resumo da semana (Gemini e Actions) | mesmas cotas acima | — | domingo: ~4 pedidos de voz (narração em partes de 3 blocos), ~4 a 6 de texto, até 60 imagens conferidas; ~35 a 60 min de Actions (≈ 200 min/mês) | 16/12/2026 |
 
 ## Os dois limites que apertam
 

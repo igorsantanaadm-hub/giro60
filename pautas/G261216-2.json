@@ -1,0 +1,680 @@
+{
+  "id": "G261216-2",
+  "criada_em": "2026-12-16T18:37:13.076Z",
+  "status": "video_aprovado",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-12-16T21:30:00.000Z",
+    "largada": "2026-12-16T18:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-17T03:37:13.076Z",
+  "tema": "Governo sanciona lei que taxa big techs e aumenta imposto sobre bancos · Temporal em São Paulo causa alagamentos e arrasta carros pelas ruas · Câmara aprova urgência para marco regulatório de IA no Brasil · Prefeito de Canoas é afastado em operação contra corrupção",
+  "noticias": [
+    {
+      "manchete": "Governo sanciona lei que taxa big techs, aumenta imposto sobre bancos e acaba com isenção de investimentos",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNjJyWkZMZnBuaXBaclFjRzc2NVFFTGg4azBjMXI1TFFMd0lmMms3bE9TamJrQ2pFc2pYTnlDNWF1Z3FGUGMxSlBpelRaLXNaR2RyQThieTQyRXNsdVJvZVdrMlJtUHVLQXBmemNCX05mNEZ0TTFhcUxCOXZIaHVJdnhRZFEzd1lycmNSMFpQc0JydWw3OTBFblAtQzBOdlI2TGV2cV9KOEYxZWRSY1plcU8zUEp2cnNPdkY5RHpVV0VLTEJqckVWZl8tV242STVuQm8wcHk1OThYR1VoNm9CY05Ed2hGRVpqQmUwQ3BlTGlYd9IBgAJBVV95cUxPVXdvdTlTdXpjcDR2Qk9McTlyQ2cxMlc2WEV2d3BUczBYYUxGMUJPczhXa3VlcEMyNGhxakQ4TGw5VFhSZDJjYjJsSkxQeDNJQWRDMWJuVXpuVjJyQ2x1R2VYS0NVNWNtSnFSZkI3dlpBdExzcHNwNEl6VWhKakNtQ3A3aDBpLTRITFZ6eXg1ZmRJTUFsM1VJVXNDZ0lYUE5LNXRSc2xHaVBTMi00VnhHWVVlYU4tcmprTUFjamFtWWh3UWcxd0c3akVSUHdJcXhramdqTU9zQkVkT2QwNnJhVVVmajVINHVHMXJWOVpjZTRmMzJCY2UxNzJMQXhOTUoz?oc=5",
+      "assunto": "Governo sanciona lei que taxa big techs e aumenta imposto sobre bancos",
+      "editoria": "economia",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O governo federal sancionou sem vetos a lei que taxa big techs, aumenta o imposto sobre bancos e altera regras de Imposto de Renda sobre aplicações financeiras.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "Agência Brasil",
+              "O Globo"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A lei foi assinada pelo vice-presidente em exercício Geraldo Alckmin e publicada no Diário Oficial da União desta quarta-feira (16).",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "Agência Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "As medidas fazem parte do pacote de ajuste fiscal do governo federal.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "Agência Brasil"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O governo federal sancionou, sem vetos, lei que cria a taxação de big techs (Cide-Digital), aumenta a CSLL de bancos de 20% para 25% e estabelece a cobrança de 5% de Imposto de Renda sobre novos títulos de investimentos antes isentos.",
+        "ressalvas": "A aplicação da contribuição da Cide-Digital depende de regulamentação e as novas cobranças começam a valer em 2027.",
+        "lados": "",
+        "data_do_fato": "16/12/2026",
+        "veredito": "PASSA",
+        "motivo": "Notícia recente e plenamente confirmada pelas fontes oficiais e veículos jornalísticos informados.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Governo sanciona lei que taxa big techs, aumenta imposto sobre bancos e acaba com isenção de investimentos",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/16/governo-sanciona-lei-que-taxa-big-techs-aumenta-imposto-sobre-bancos-e-acaba-com-isencao-de-investimentos.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Wed, 16 Dec 2026 12:00:00 GMT",
+          "trecho": "Medidas fazem parte do pacote de ajuste fiscal do governo Lula. Novas cobranças começam a valer em 2027 Adicionar O governo federal sancionou, sem vetos, a lei que cria uma tributação para grandes empresas de tecnologia, as chamadas big techs, aumenta a contribuição de bancos e estabelece novas regras para a cobrança de Imposto de Renda sobre aplicações financeiras. O texto também estabelece regras para a implementação do Imposto Seletivo, criado pela reforma tributária, e altera a arrecadação de recursos destinados às entidades do Sistema S (veja os principais pontos mais abaixo). [...] Governo sanciona lei que taxa big techs, aumenta imposto sobre bancos e acaba com isenção de investimentos Saiba o que muda A aplicação da contribuição ainda dependerá de regulamentação específica do governo. Aumento do imposto sobre bancos A alíquota da CSLL dos bancos sobe de 20% para 25%. 🔎A CSLL é u",
+          "completo": "Deseja receber as notícias mais importantes em tempo real? Ative as notificações do G1! Agora não Ativar Pular para o conteúdo MENU Política buscar Entrar com Conta Globo MENU Política Entrar com Conta Globo Governo sanciona lei que taxa big techs, aumenta imposto sobre bancos e acaba com isenção de investimentos Medidas fazem parte do pacote de ajuste fiscal do governo Lula. Novas cobranças começam a valer em 2027 Por Kellen Barreto, g1 — Brasília 16/12/2026 09h15 Atualizado há 4 horas Adicionar a Fontes Preferidas Image 1: Entenda como vai funcionar o imposto sobre as big techs Image 2 Assista também no Assista ao próximo Cancelar Assista também Reveja Sair do vídeo Título: Subtítulo: 10 10 Assistir agora Pular Resumo Pular Abertura Assistir do início 00:00/00:00 AGORA Use as teclas para avançar Minimizar vídeo Espelhar em outro dispositivo Carregando Entenda como vai funcionar o imposto sobre as big techs Adicione o g1 como Fonte Preferida no Google Adicionar O governo federal sancionou, sem vetos, a lei que cria uma tributação para grandes empresas de tecnologia, as chamadas big techs, aumenta a contribuição de bancos e estabelece novas regras para a cobrança de Imposto de Renda sobre aplicações financeiras. O texto também estabelece regras para a implementação do Imposto Seletivo, criado pela reforma tributária, e altera a arrecadação de recursos destinados às entidades do Sistema S (veja os principais pontos mais abaixo). LEIA TAMBÉM: Taxação e regulação das big techs: entenda o que pode mudar para usuários e consumidores A lei foi publicada no Diário Oficial da União (DOU) desta quarta-feira (16), e assinada pelo vice-presidente Geraldo Alckmin, que estava em exercício durante a viagem do presidente Luiz Inácio Lula da Silva (PT) para a Cúpula do G20, nos Estados Unidos. A taxação de big techs e outras medidas contidas no projeto fazem parte do pacote de ajuste fiscal apresentado pelo governo Lula, que busca equilibrar as contas públicas. Image 3: Geraldo Alckmin e Lula — Foto: Jornal Nacional/ Reprodução/i.s3.glbimg.com/v1/AUTH 59edd422c0c84a879bd37670ae4f538a/internal photos/bs/2026/5/Y/FH1J3kT6issrgIU6S8uQ/globo-canal-4-20261203-2000-frame-83861.jpeg) 1 de 1 Geraldo Alckmin e Lula — Foto: Jornal Nacional/ Reprodução Geraldo Alckmin e Lula — Foto: Jornal Nacional/ Reprodução Entre as principais medidas estão: ➡️a criação da Contribuição de Intervenção no Domínio Econômico sobre a Economia Digital (Cide-Digital), com alíquota de até 5% sobre receitas de grandes plataformas; ➡️o aumento da Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos; e ➡️a cobrança de 5% de Imposto de Renda sobre rendimentos de novas emissões de títulos que atualmente são isentos, como LCI e LCA. Segundo o governo federal, as medidas devem gerar R$ 22 bilhões em receitas adicionais em 2027. Desse total, R$ 15 bilhões já foram incorporados pela Comissão Mista de Orçamento à proposta de Orçamento para o próximo ano. Saiba o que muda Tributação das grandes plataformas digitais A lei cria a Cide-Digital, contribuição que poderá ter alíquota de até 5% sobre receitas obtidas no Brasil com atividades como publicidade, intermediação de bens e serviços e exploração econômica de dados. A cobrança será direcionada a grandes grupos econômicos com faturamento global anual de pelo menos 750 milhões de euros e receitas anuais de, no mínimo, R$ 100 milhões no Brasil com as atividades sujeitas à contribuição. A legislação também prevê a possibilidade de redução de até 75% da alíquota para empresas que empreguem intensivamente trabalhadores com vínculo formal no país. Os recursos arrecadados deverão financiar políticas de proteção de crianças e adolescentes, segurança de dados pessoais, combate a fraudes e golpes no ambiente digital, promoção da saúde mental, digitalização dos serviços do SUS e fortalecimento do jornalismo. A aplicação da contribuição ainda dependerá de regulamentação específica do governo. Aumento do imposto sobre bancos A alíquota da CSLL dos bancos sobe de 20% para 25%. 🔎A CSLL é um tributo federal que incide sobre o lucro das empresas e financia a seguridade social. O aumento da contribuição para as instituições financeiras está previsto para começar em abril de 2027 . Fim da isenção para novas emissões de investimentos A lei estabelece a cobrança de 5% de Imposto de Renda sobre os rendimentos de novas emissões de títulos que atualmente contam com isenção tributária. Estão incluídos: Letras de Crédito Imobiliário (LCI); Letras de Crédito do Agronegócio (LCA); Certificados de Recebíveis Imobiliários (CRI); Certificados de Recebíveis do Agronegócio (CRA); Letras Imobiliárias Garantidas (LIG). A tributação também alcançará os rendimentos de aplicações dos Fundos de Investimento Imobiliário (FIIs) e dos Fundos de Investimento nas Cadeias Produtivas Agroindustriais (Fiagros) nesses títulos. A mudança, no entanto, não atinge os títulos emitidos e integralizados até 31 de dezembro de 2026. A isenção será preservada mesmo",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Alckmin sanciona lei que institui imposto para big techs",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/publicada-lei-que-institui-imposto-para-big-techs",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Wed, 16 Dec 2026 16:09:00 GMT",
+          "trecho": "Alckmin sanciona lei que institui imposto para big techs Versão em áudio Audio 1 O governo federal sancionou, sem vetos,a Lei nº 15.588, que institui a Cide-Digital –tributação que vai incidir sobre as grandes plataformas digitais ou big techs.A legislação também amplia a contribuição do setor financeiro e estabelece novas regras para a tributação de aplicações financeiras.Image 35Image 36 [...] Big techs A cobrança atingirá empresas que, no ano anterior, tenham registrado receita global de pelo menos € 750 milhões de euros (cerca de R$ 4,5 bilhões) e receita mínima de R$ 100 milhões com serviços digitais tributáveis no Brasil ou exploração econômica de dados de titulares localizados no país. Entre as atividades tributadas estão publicidade digital, intermediação digital e exploração econômica de dados. A contribuição começará a ser cobrada em abril de 2027. [...] Alíquotas A Lei nº 15.5",
+          "completo": "Pular para o conteúdo principal ![Image 1: logo ebc](https://ebc.com.br/ \"Ir para o portal EBC\")agência Brasil radio Agência rádio MEC rádio Nacional tv Brasil carta de serviços ![Image 2: logo da transparênciatransparência](https://www.ebc.com.br/acesso-a-informacao \"Ir para o site de Acesso à Informação da EBC\") ![Image 3: logo Agência Brasil](https://agenciabrasil.ebc.com.br/) A+A- PORENGESP Menu A+A- PORENGESP ![Image 4: início Início Image 5: seta para direita](https://agenciabrasil.ebc.com.br/)![Image 6: últimas notícias Últimas Notícias Image 7: seta para direita](https://agenciabrasil.ebc.com.br/ultimas)![Image 8: foto agência Foto Agência Image 9: seta para direita](https://agenciabrasil.ebc.com.br/fotos)![Image 10: especiais Especial Image 11: seta para direita](https://agenciabrasil.ebc.com.br/especiais)![Image 12: radioagência nacional Radioagência Nacional Image 13: seta para direita](https://agenciabrasil.ebc.com.br/radioagencia-nacional)![Image 14: campeonatos Tabelas Image 15: seta para direita](https://agenciabrasil.ebc.com.br/esportes/tabelas)![Image 16: feed rss Feed Rss Image 17: seta para direita](https://rss.ebc.com.br/)![Image 18: whatsapp Whatsapp Image 19: seta para direita](https://www.whatsapp.com/channel/0029VaoRTgrInlqYLSk59B2M)![Image 20: sobre Sobre Image 21: seta para direita](https://agenciabrasil.ebc.com.br/sobre) Cultura ![Image 22: seta para direita](https://agenciabrasil.ebc.com.br/cultura) Direitos Humanos ![Image 23: seta para direita](https://agenciabrasil.ebc.com.br/direitos-humanos) Economia ![Image 24: seta para direita](https://agenciabrasil.ebc.com.br/economia) Educação ![Image 25: seta para direita](https://agenciabrasil.ebc.com.br/educacao) Esportes ![Image 26: seta para direita](https://agenciabrasil.ebc.com.br/esportes) Geral ![Image 27: seta para direita](https://agenciabrasil.ebc.com.br/geral) Internacional ![Image 28: seta para direita](https://agenciabrasil.ebc.com.br/internacional) Justiça ![Image 29: seta para direita](https://agenciabrasil.ebc.com.br/justica) Meio Ambiente ![Image 30: seta para direita](https://agenciabrasil.ebc.com.br/meio-ambiente) Política ![Image 31: seta para direita](https://agenciabrasil.ebc.com.br/politica) Saúde ![Image 32: seta para direita](https://agenciabrasil.ebc.com.br/saude) Últimas Notícias CulturaDireitos HumanosEconomiaEducaçãoEsportesGeralInternacionalJustiçaMeio AmbientePolíticaSaúde Economia Alckmin sanciona lei que institui imposto para big techs Texto foi publicado nesta quarta no DOU Agência Brasil Publicado em 16/12/2026 - 10:09 Brasília Image 33: Brasília (DF - Artistas e jornalistas defendem remuneração de conteúdo por big techs. Pagamento é um dos pontos mais polêmicos do PL das Fake News. Foto: Pixabay/Wikimedia © Pixabay/Wikimedia Versão em áudio Audio 1 O governo federal sancionou, sem vetos,a Lei nº 15.588, que institui a Cide-Digital –tributação que vai incidir sobre as grandes plataformas digitais ou big techs. A legislação também amplia a contribuição do setor financeiro e estabelece novas regras para a tributação de aplicações financeiras.Image 35Image 36 Aprovada na Câmara na última sexta-feira (11), o texto foi assinado pelo presidente em exercício Geraldo Alckmin e publicado na edição desta quarta-feira (16) do Diário Oficial da União. A Lei integra a segunda fase do ajuste fiscal do governo, que reúne medidas para aumentar a arrecadação e reduzir despesas. Siga o canal da Agência Brasil noWhatsApp Big techs A Contribuição de Intervenção no Domínio Econômico sobre Serviços Digitais (Cide-Digital) terá alíquota de 5% sobre a receita bruta mensal obtida no Brasil por grandes empresas de tecnologia. A cobrança atingirá empresas que, no ano anterior, tenham registrado receita global de pelo menos € 750 milhões de euros (cerca de R$ 4,5 bilhões) e receita mínima de R$ 100 milhões com serviços digitais tributáveis no Brasil ou exploração econômica de dados de titulares localizados no país. Entre as atividades tributadas estão publicidade digital, intermediação digital e exploração econômica de dados. A contribuição começará a ser cobrada em abril de 2027. Alíquotas A Lei nº 15.588eleva de 20% para 25% a alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos, a partir de abril de 2027. Além disso, estabelece cobrança de 5% de Imposto de Renda sobre rendimentos de pessoas físicas em títulos atualmente isentos – é o caso de Letras de Crédito do Agronegócio (LCA), Letras de Crédito Imobiliário (LCI), Recibos de Crédito do Agronegócio (RCA), Recibos de Crédito Imobiliário (RCI) e Letras Imobiliárias Garantidas (LIG). A tributação também alcançará rendimentos obtidos por fundos imobiliários (FIIs) e fundos do agronegócio (Fiagros) em aplicações financeiras que deixarão de ser isentas. Títulos emitidos e integralizados até 31 de dezembro de 2026 manterão a isenção, inclusive quando negociados posteriormente. Outras medidas A nova lei aumenta de 3,5% para 7% a retenção feita pela Receita Feder",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Governo sanciona projeto do ajuste fiscal que taxa big techs e aumenta ...",
+          "url": "https://oglobo.globo.com/economia/noticia/2026/12/16/governo-sanciona-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-aumenta-tributo-de-banco.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Wed, 16 Dec 2026 12:00:00 GMT",
+          "trecho": "A lei prevê a criação de uma contribuição tributária para big techs, a elevação da taxação de bancos, além da cobrança de Imposto de Renda sobre títulos",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Ruas viram rios e carros ficam submersos após temporal em SP; enxurrada arrasta veículo",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQT25aXzV2ZEhQMkI4cTBsRUFNVXdfSE1jUzVETTYyRkkzWmluenhqeHpFWkc0d3BPTnJ3NV9NU2d0anQ5aXI4WG9pZklNYllrYnlLQjRVMy1ua2llNGpHUFhlQ0k0VXFxRnZJRFpWSDZRVUQxZEZEeVJ3TXhmei1GVXVzRU5jbUV3Rm12b05qd3VlNUptMndYQ0FicGN0eEdmWGFjRXkwVzcwWEIzM0R3ZkdTbjU0X29OM2xpNEFTYTZFTTllQkpUdTY1Wlo2Y3pPSzdjek1aZzVXcEZZdlVyU2x3V0tIWkFzTllMdDlRY1NpX3FmMTl30gGGAkFVX3lxTFBiWEVndGpzZ2VjUFR4a0JSb3A4V3RpWTF6ZktfdHhDYWxHT3lDT25abnNlQjVBeXRIVUcwZHNxYW40ZTVCUUpaTHlIUHR1MG83dVp4anlISTJfWklSLXB5OXlUVk5NcTVkNGNMckMxbjh3WkJsTmFnZ1k1NkJfc2t2MFJIV2xQbGEzODMzeW1hVVVBVHppYUpqZnBvZUhsTUlZX042X25rSFhFS21HSTJJWDN2Vkg3YzZYeHNQS3NSU29hTzYydGVDQVVqX2FmMDBhcTJDMFZINnNWRDRyaDZMM2NGVmdJcW8tZ1JNc0w4ZFVBR2Y0S3JGVHUyVEVUWlVGb3Jlenc?oc=5",
+      "assunto": "Temporal em São Paulo causa alagamentos e arrasta carros pelas ruas",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A chuva que atingiu São Paulo na manhã desta quarta-feira (16) transformou ruas em rios e deixou carros submersos em diferentes regiões da cidade.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "meteored.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O temporal em São Paulo registrou 24 pontos de alagamento nesta quarta-feira (16).",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "meteored.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Um temporal atingiu São Paulo na manhã de quarta-feira (16/12/2026), transformando ruas em rios e deixando carros submersos.",
+        "ressalvas": "O número exato de pontos de alagamento é mencionado apenas por manchete sem detalhamento no corpo do texto.",
+        "lados": "",
+        "data_do_fato": "16/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente, ocorreu hoje e está confirmado pelas matérias fornecidas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Ruas viram rios e carros ficam submersos após temporal em SP - G1",
+          "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/sao-paulo-entra-em-estado-de-atencao-para-alagamentos-inmet-emite-alerta-de-tempestade-para-todo-o-estado.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Wed, 16 Dec 2026 12:00:00 GMT",
+          "trecho": "A chuva que atingiu São Paulo na manhã desta quarta-feira (16) transformou ruas em rios e deixou carros submersos em diferentes regiões da cidade.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Temporal em São Paulo registra 24 pontos de alagamento nesta quarta-feira (16)",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeFFNNHBDVGdhMlZxV0VGYXdLSTFNNlhDN1Zxc1FlMjI0NmNXV3RVbE1pOEttbHRFNlRiQU9BYkVPeERURXkwWUgwQXVocnczYy03YlNhX2JUNFo1aUpIbUVEWEh0d2kxcld1TXlNQTFEUUprQURqM1BnMmJDR242YkR0SGViMHlWRHhFU0oyV2hTMWVRSTJJVndsa1UybXFmM3ZLcWFnS1daS09uaGcyQy1STGpialF1SzEzdFplOXd0LTFIdEE?oc=5",
+          "dominio": "meteored.com.br",
+          "data": "2026-12-16",
+          "trecho": "Temporal em São Paulo registra 24 pontos de alagamento nesta quarta-feira (16)",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Câmara aprova urgência de projeto que cria regras para uso de inteligência artificial no Brasil",
+      "veiculo": "g1 Política",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-urgencia-de-projeto-que-cria-regras-para-uso-de-ia-no-brasil.ghtml",
+      "assunto": "Câmara aprova urgência para marco regulatório de IA no Brasil",
+      "editoria": "tecnologia",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Câmara aprovou nesta quarta-feira a urgência de projeto que regulamenta o uso da Inteligência Artificial no Brasil.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "O Globo",
+              "Exame",
+              "CNN Brasil",
+              "band.com.br",
+              "Poder360"
+            ],
+            "reconhecidos": 5
+          }
+        ],
+        "fato_central": "A Câmara aprovou nesta quarta-feira a urgência de projeto que regulamenta o uso da Inteligência Artificial no Brasil.",
+        "ressalvas": "O mérito do projeto de lei ainda precisa ser votado.",
+        "lados": "",
+        "data_do_fato": "16/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está recente, confirmado por múltiplas fontes e matérias válidas do dia.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Câmara aprova urgência de projeto que regulamenta IA",
+          "url": "https://oglobo.globo.com/economia/noticia/2026/12/16/camara-aprova-urgencia-de-projeto-que-regulamenta-ia.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Wed, 16 Dec 2026 17:00:00 GMT",
+          "trecho": "A Câmara aprovou nesta quarta-feira a urgência de um projeto de lei que regulamenta o uso da Inteligência Artificial (IA). A iniciativa ainda não teve o",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Debatedores alertam para impacto da inteligência artificial em quase 14 ...",
+          "url": "https://www.camara.leg.br/noticias/1329984-debatedores-alertam-para-impacto-da-inteligencia-artificial-em-quase-14-milhoes-de-empregos-e-cobram-regulacao",
+          "dominio": "camara.leg.br",
+          "data": "Tue, 15 Dec 2026 22:00:00 GMT",
+          "trecho": "PL 2338/23: marco legal da inteligência artificial, já aprovado pelo Senado e em análise em comissão especial da Câmara;; Convenção 193 da OIT: trata do",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Câmara aprova urgência de projeto que regulamenta uso da inteligência artificial",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd2JLQmhKMHRHUGNNcGlMeG4yQTBUNi16a1NTZ3lleEk4UlRhUlpmRkI2OEcxRGlYcDlacXFlUE1VdlY4MkF6WTE2LXNkd2owXzRkcEdERUowdDZTdGVhQ2Znb2xpYW0ybTFtVTZEYXI1M3JrbkRkZkF5N3QxREdzSjUzTUlxVGxGd2tsaXJoVE9JM1hMT25ZcXBvWE1wbXh6T3ZzbEJOSWlCZw?oc=5",
+          "dominio": "exame.com",
+          "data": "2026-12-16",
+          "trecho": "Câmara aprova urgência de projeto que regulamenta uso da inteligência artificial",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Câmara aprova urgência do projeto que regulamenta inteligência artificial",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPck1KcE5VNlE2NzBwYTFBSmlEdFpiZGFUN2ZaMTdRb0J3Zy11TWlaZm1rZVFDMWhCZFFXVG16LWZTQnRGZ1ROMm4yX21aRFNER3FneG5YSFlnRzJZRlQ5bnpBQ1hKYUpYaEJ3dXQ1VjhYZUF2YjJXZXc3d2szZTRYeWdTcWJfVjFMNXJzY2FXX2gtdkF1MzNtelYxSE85X25GYzdiSkpnNFlMdl91V2JUeExn?oc=5",
+          "dominio": "cnnbrasil.com.br",
+          "data": "2026-12-16",
+          "trecho": "Câmara aprova urgência do projeto que regulamenta inteligência artificial",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Câmara aprova com urgência projeto que regulamenta uso de IA no Brasil",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdnVPVXdfMlNFNWlZQ3l4M2hmbm9zNGJaYmE0dXp3dVhFUDlrT2tmOUxxZ2swQ3A3YTM4V2E3bUlaS2VxbFo0ZC1OcG1OWTJCZkF3S3hQM1FEVm81ZnkxcTZUWk1aRjNhWWNMTFFaTHVUblpiZkdZZm9EcVpRNVVnbDE3SzRWVktQOWZWRUtieFBjTWU0emhaMW9oSTQ1YkhtNTh4RVFR?oc=5",
+          "dominio": "band.com.br",
+          "data": "2026-12-16",
+          "trecho": "Câmara aprova com urgência projeto que regulamenta uso de IA no Brasil",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Câmara aprova regime de urgência para marco legal da IA",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOVZ5bThPcHFBcjh0SllZNlp6UzBiVk1vZ3NzX2hDQ19iU1BRMUVGSUZJQk9aMU51T05HNGJaUTZtU2lfU1BzN1IwdmFDeVJkSjgxc0NmUWhwNVIzSldjOHFEcFRIaE1KSFMwckZpenJubG1Fb0JwOXdwQ2tfUG0tMEZ6cERrNHBodVNESDMyb191TnlrYUpRUkp3bkl1QzA5cFE?oc=5",
+          "dominio": "poder360.com.br",
+          "data": "2026-12-16",
+          "trecho": "Câmara aprova regime de urgência para marco legal da IA",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Prefeito de Canoas, Airton Souza, é afastado do cargo em operação sobre suposto esquema de corrupção e lavagem de dinheiro",
+      "veiculo": "GZH",
+      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNVXYtdUdVMU4yZHFsMW9qQVFieHZiQWpVNXdfc2VVR0Nlck5xalg3eGRHZkRtVjM1QTI5dTQ0NGZQeFQ3VEtJd3U4RE1vZVlqWGI5Z0gzN1JwVmJaYTJMT3VkeWJCV1BiSmRoTVphN1VDVnl2NVZPWUZoZnotQ0RUdEpJd2hBMS1tSHo4bFNRRmJsNmFNS0pEQXJkZ0p6RGRsUklWaC1ZY1M5MENjandrcm85dS1VMDJ3LWdzdEQ0bUFFdzhsLWJlTjR1eEpST05JM1N6VkxkNmJLSFQySk1GaUR0VTJuOWRmM0JGM09XNW5wTmNhX04wU051VGlLeUFWQmVRcmFkMXRsalNqUXlYRVRGdnhnX1pDTkM1aXJILUZqUFBMajB4WXdHcXdIRFB1anhj?oc=5",
+      "assunto": "Prefeito de Canoas é afastado em operação contra corrupção",
+      "editoria": "Brasil",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Justiça afastou o prefeito de Canoas, Airton Souza, e outros agentes por 180 dias em operação contra corrupção e lavagem de dinheiro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "InfoMoney",
+              "clicrbs.com.br"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "A investigação apura suspeitas de corrupção, fraude em contratos e lavagem de dinheiro na prefeitura, com prejuízo estimado em mais de R$ 30 milhões.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "InfoMoney"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O prefeito de Canoas, Airton Souza, foi afastado do cargo por 180 dias pela Justiça em operação que investiga corrupção e lavagem de dinheiro.",
+        "ressalvas": "Investigado, não condenado.",
+        "lados": "",
+        "data_do_fato": "16/12/2026",
+        "veredito": "PASSA",
+        "motivo": "Fato recente, confirmado por múltiplas fontes confiáveis e dentro dos padrões exigidos.",
+        "ajustes": [
+          "rebaixei \"A investigação apura suspeitas de corrupção, fraud…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Prefeito de Canoas é afastado em operação contra corrupção - G1",
+          "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/16/operacao-prefeitura-canoas-policia-rs.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Wed, 16 Dec 2026 09:00:00 GMT",
+          "trecho": "A Justiça afastou o prefeito de Canoas, Airton Souza, e 10 agentes por 180 dias. Eles são investigados por suspeita de corrupção e lavagem de dinheiro. A",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Prefeito de Canoas (RS) é afastado por 180 dias em operação que investiga ...",
+          "url": "https://www.infomoney.com.br/politica/prefeito-de-canoas-rs-e-afastado-por-180-dias-em-operacao-que-investiga-corrupcao",
+          "dominio": "infomoney.com.br",
+          "data": "Wed, 16 Dec 2026 12:00:00 GMT",
+          "trecho": "A operação investiga suspeitas de corrupção, fraude em contratos e lavagem de dinheiro na prefeitura, com prejuízo estimado em mais de R$ 30 milhões. Segundo os",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Saiba quem são os secretários de Canoas afastados do cargo em ...",
+          "url": "https://gauchazh.clicrbs.com.br/seguranca/noticia/2026/12/saiba-quem-sao-os-secretarios-de-canoas-afastados-do-cargo-em-operacao-contra-corrupcao-cmxq5s4ra00wp0189eqm0tv9q.html",
+          "dominio": "gauchazh.clicrbs.com.br",
+          "data": "Wed, 16 Dec 2026 15:00:00 GMT",
+          "trecho": "Prefeito de Canoas, Airton Souza, é afastado do cargo em operação sobre suposto esquema de corrupção e lavagem de dinheiro",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Canoas: operação do MPRS e da Polícia Civil contra corrupção e ...",
+          "url": "https://www.mprs.mp.br/noticias/68211",
+          "dominio": "mprs.mp.br",
+          "data": "",
+          "trecho": "8 hours ago",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Google pagará acordo de US$ 1 bilhão e escolas dos EUA poderão fazer buscas sem modo de IA",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/16/google-buscas-sem-ia-escolas-eua.ghtml",
+      "assunto": "Google pagará acordo bilionário para escolas nos EUA",
+      "editoria": "tecnologia",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Google vai pagar US$ 1 bilhão e permitir que escolas e pais nos Estados Unidos utilizem ferramentas de busca e o Gemini sem o modo de inteligência artificial.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Valor",
+              "portaldoholanda.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Google pagará um acordo de US$ 1 bilhão e permitirá que escolas e pais nos Estados Unidos usem buscas sem o modo de inteligência artificial.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "16/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Ansiedade em relação à IA passa de preocupações com demissões para ...",
+          "url": "https://valor.globo.com/inovacao/noticia/2026/12/16/ansiedade-em-relacao-a-ia-passa-de-preocupacoes-com-demissoes-para-medos-existenciais.ghtml",
+          "dominio": "valor.globo.com",
+          "data": "Wed, 16 Dec 2026 17:00:00 GMT",
+          "trecho": "Finanças Google pagará US$ 1 bi e permitirá que escolas nos EUA optem por não usar IA em buscas Pais também poderão desativar o Gemini,",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Google pagará US$1 bi e permitirá que escolas optem por não usar modo de ...",
+          "url": "https://www.portaldoholanda.com.br/mundo/google-pagara-us1-bi-e-permitira-que-escolas-optem-por-nao-usar-modo-de-ia-em-buscas-nos-eua",
+          "dominio": "portaldoholanda.com.br",
+          "data": "Wed, 16 Dec 2026 12:00:00 GMT",
+          "trecho": "16 Dez (Reuters) - O Google vai pagar US$1 bilhão e permitir que pais e escolas dos Estados Unidos utilizem seu mecanismo de busca online sem o modo de",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Governo Trump amplia dependência de Cuba dos EUA - Folha",
+          "url": "https://www1.folha.uol.com.br/mundo/2026/12/governo-trump-amplia-dependencia-economica-de-cuba-em-meio-a-ameacas.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Wed, 16 Dec 2026 15:00:00 GMT",
+          "trecho": "As sanções dos EUA e o bloqueio ao petróleo provocaram o aumento da fome, a escassez de medicamentos, o fechamento de escolas, a falta de água encanada,",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Governo taxa big techs e aumenta impostos.",
+    "gancho_tela": "Impostos novos",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "O governo federal sancionou a lei que cria a nova taxação de big techs e aumenta a contribuição social sobre o lucro líquido dos bancos de vinte para vinte e cinco por cento. A medida também estabelece a cobrança de cinco por cento de Imposto de Renda sobre novos títulos de investimentos antes isentos. As novas cobranças começam a valer em dois mil e vinte e sete.",
+        "tela": "Governo taxa big techs e bancos",
+        "editoria": "economia",
+        "destaque": "25%",
+        "imagens": [
+          "brazilian real banknotes",
+          "digital technology office",
+          "financial market charts"
+        ],
+        "imagem_ia": "a modern computer server room with blue lighting and a digital tax symbol floating in the air, clean composition",
+        "contexto": "de imposto sobre bancos a partir de 2027",
+        "imagem_prompt": "brazilian real banknotes"
+      },
+      {
+        "noticia": 2,
+        "fala": "Um forte temporal atingiu São Paulo nesta quarta-feira, transformando ruas em verdadeiros rios e deixando vários carros submersos em diferentes regiões da capital.",
+        "tela": "Temporal alaga São Paulo",
+        "editoria": "Brasil",
+        "destaque": "ruas em rios",
+        "imagens": [
+          "flooded street in sao paulo",
+          "heavy rain on urban traffic",
+          "submerged cars in water"
+        ],
+        "imagem_ia": "a flooded urban street in brazil with heavy rain falling and water reaching car tires, gray overcast sky",
+        "contexto": "",
+        "imagem_prompt": "flooded street in sao paulo"
+      },
+      {
+        "noticia": 3,
+        "fala": "No Congresso, a Câmara aprovou a urgência de um projeto de lei que regulamenta o uso da Inteligência Artificial no Brasil. O mérito da proposta ainda precisa ser votado pelos deputados.",
+        "tela": "Urgência para IA no Brasil",
+        "editoria": "tecnologia",
+        "destaque": "regulação de IA",
+        "imagens": [
+          "artificial intelligence concept",
+          "brazilian congress building",
+          "digital code screen"
+        ],
+        "imagem_ia": "a glowing digital brain graphic floating above a conference table in a modern government room, soft focus",
+        "contexto": "",
+        "imagem_prompt": "artificial intelligence concept"
+      },
+      {
+        "noticia": 5,
+        "fala": "No Rio Grande do Sul, a Justiça afastou o prefeito de Canoas, Airton Souza, por cento e oitenta dias. A decisão ocorreu durante uma operação que investiga suspeita de corrupção e lavagem de dinheiro.",
+        "tela": "Prefeito de Canoas afastado",
+        "editoria": "Brasil",
+        "destaque": "180 dias",
+        "imagens": [
+          "brazilian courthouse building",
+          "police investigation office",
+          "news microphones in press conference"
+        ],
+        "imagem_ia": "a modern city hall building in brazil viewed from the street level on a clear day, realistic architecture",
+        "contexto": "de afastamento determinado pela Justiça",
+        "imagem_prompt": "brazilian courthouse building"
+      }
+    ],
+    "titulo": "Governo taxa big techs e aumenta impostos | Giro 60",
+    "descricao": "O governo federal sancionou lei que taxa big techs, aumenta imposto de bancos e cria cobrança em investimentos. Veja os destaques do dia no Giro 60.",
+    "pergunta": "O que você acha das novas regras para investimentos? 👇",
+    "hashtags": [
+      "impostos",
+      "economia",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 73,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-16T18:37:13.076Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-16T18:48:11.472Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- impacto "
+    },
+    {
+      "ts": "2026-12-16T18:48:20.798Z",
+      "acao": "revisor: aprovar depois de 1 correção(ões)"
+    },
+    {
+      "ts": "2026-12-16T18:48:20.801Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-16T18:48:20.802Z",
+      "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-16T18:53:23.764Z",
+      "acao": "revisor: refazer vídeo (no vídeo: Na cena 4, o número na tela (115 dias) está diferente dos fatos checados e da narração (180 dias) no segundo 46. · no vídeo: Na cena 4, o nú)"
+    },
+    {
+      "ts": "2026-12-16T18:58:33.465Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-16T18:58:33.468Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-16T18:58:33.469Z",
+      "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-16T18:58:49.515Z",
+      "acao": "agendado para 2026-12-16T21:30:00.000Z"
+    },
+    {
+      "ts": "2026-12-16T21:31:44.439Z",
+      "acao": "publicado no instagram"
+    },
+    {
+      "ts": "2026-12-16T21:31:54.514Z",
+      "acao": "publicado no facebook"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 1,
+    "passos": [
+      "ajustar (3 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-16T18:48:20.798Z"
+  },
+  "versao": 2,
+  "aprovada_em": "2026-12-16T18:48:20.801Z",
+  "producao_pedida": "2026-12-16T18:53:23.764Z",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: Na cena 4, o número na tela (115 dias) está diferente dos fatos checados e da narração (180 dias) no segundo 46.",
+      "no vídeo: Na cena 4, o número na tela (180 dias) é exibido incorretamente como 115 dias no início do segundo 46 antes de mudar para 180."
+    ],
+    "trocas": [],
+    "sem_imagem": []
+  },
+  "imagens_recusadas": [],
+  "video": {
+    "produzido_em": "2026-12-16T18:58:33.465Z",
+    "duracao": 64.5,
+    "tamanho_mb": 7.9,
+    "file_id": "BAACAgEAAxkDAAIBKmsi31jQhY4IQr9HPSsGcttz9EDDAAIFCAACMIMZRTsuy4-pNtWgPQQ",
+    "telegram_msg": 298,
+    "prompts": [
+      "artificial intelligence concept",
+      "brazilian congress building"
+    ],
+    "minutos_producao": 3,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [
+        {
+          "id": "pixabayv:43022",
+          "banco": "video",
+          "credito": "Pixabay / ChristianBodhi",
+          "ia": false,
+          "video": true,
+          "do_acervo": true
+        },
+        {
+          "id": "openverse:bcf0df70-a345-4f37-9ce0-aae70bd58c17",
+          "banco": "openverse",
+          "credito": "seier+seier / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        }
+      ],
+      []
+    ],
+    "creditos": [
+      "Pixabay / ChristianBodhi",
+      "seier+seier / CC BY 2.0"
+    ],
+    "aprovado_em": "2026-12-16T18:58:33.468Z"
+  },
+  "mensagens": [
+    298
+  ],
+  "redes": {
+    "instagram": {
+      "id": "17980246403940005",
+      "permalink": "https://www.instagram.com/reel/DhBkur9CX13/",
+      "quando": "2026-12-16T21:31:38+0000"
+    },
+    "facebook": {
+      "id": "3273327629536866",
+      "permalink": "https://www.facebook.com/reel/3273327629536866/",
+      "quando": "2026-12-16T21:31:54.514Z"
+    }
+  }
+}

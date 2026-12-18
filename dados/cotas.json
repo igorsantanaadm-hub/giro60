@@ -1,27 +1,27 @@
 {
-  "atualizado_em": "2026-12-11T18:51:45.451Z",
+  "atualizado_em": "2026-12-17T18:52:59.736Z",
   "cotas": [
     {
       "nome": "Texto (Gemini)",
-      "usado": 53,
+      "usado": 64,
       "limite": null,
       "unidade": "pedidos",
-      "zera_em": "2026-12-12T08:00:00.000Z",
+      "zera_em": "2026-12-18T08:00:00.000Z",
       "esgotada_em": null,
       "conta": "gemini-3364c6"
     },
     {
       "nome": "Voz (Gemini TTS)",
-      "usado": 4,
+      "usado": 5,
       "limite": null,
       "unidade": "pedidos",
-      "zera_em": "2026-12-12T08:00:00.000Z",
+      "zera_em": "2026-12-18T08:00:00.000Z",
       "esgotada_em": null,
       "conta": "gemini-3364c6"
     },
     {
       "nome": "Busca (Tavily)",
-      "usado": 27,
+      "usado": 97,
       "limite": 1000,
       "unidade": "créditos",
       "zera_em": "2027-01-01T00:00:00.000Z",
@@ -30,7 +30,7 @@
     },
     {
       "nome": "Fotos (Pixabay)",
-      "usado": 3,
+      "usado": 4,
       "limite": null,
       "unidade": "pedidos",
       "zera_em": null,
@@ -39,7 +39,7 @@
     }
   ],
   "producao": {
-    "ultima_ok": "2026-12-11T18:51:45.451Z",
+    "ultima_ok": "2026-12-17T18:52:59.736Z",
     "falhas_seguidas": 0,
     "ultimo_erro": ""
   }

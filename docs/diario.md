@@ -79,3 +79,22 @@
 - Título, legenda falada e fonte ficavam entre 62% e 84% da altura, embaixo da descrição e dos botões do Reels/TikTok/Shorts; gráfico e bolha iam até a coluna de botões.
 - Nova `AREA_SEGURA` em `robo/visual.js` (topo 288, base 1248, esquerda 72, direita 880, em 1080×1920; pela rede mais rígida: Meta 14/35/6%, Shorts 288/672/192, TikTok ~240/660/180). Todas as telas (foto, cartão, gráfico, mapa, abertura, fechamento e o plano B parado) foram reposicionadas; caixa do mapa em `dados_oficiais.js`; nomes do mapa diminuem para caber.
 - Teste novo no Chrome confere, a cada 0,5 s, que todo texto visível está dentro da área. Marca, data e crédito continuam no topo (itens 4 e 6). 115 testes.
+
+## 15/12/2026 — 🔎 "Checagem do viral": 3º vídeo do dia, em teste (ter, qui e sáb, 12h30)
+- Base: reels do @explicadinho.br ("imposto do pecado", ~58× a mediana do perfil). 1 assunto que está circulando, em 4 capítulos com nome fixo na tela (O susto, A explicação, Até onde vai, O que muda), 70 a 110 s; fecho "Manda esse vídeo pra quem recebeu essa história".
+- Mesmo caminho do giro (`edicao.formato: 'viral'`, `r.cfgDoFormato`): coleta com os feeds de sempre + Aos Fatos, Lupa e Estadão Verifica (RSS grátis), triagem própria (`TRIAGEM_VIRAL`: boato de bolso/saúde/serviço; boato de briga política = nota baixa), mesma checagem, roteiro `ROTEIRO_VIRAL` (boato nunca dito como fato).
+- Agenda: largada 10h37 (Cloudflare + cron de reserva só ter/qui/sáb); fora dos dias, a rodada não faz nada. O viral fica FORA de `edicoes()`: botões de agenda, /pauta e "próximo livre" continuam com os 2 giros. Teste manual: "Pautas" → Run workflow → formato viral.
+- Corrigido junto: asterisco de fechar antes de pontuação ("*taxado*?") aparecia na tela. Tela final sem "Checadas em 2 veículos" (pedido do Igor): agora "Todo dia às 07h30 e 18h30". 103 testes. Tavily: ~100 créditos/mês a mais (docs/custos.md).
+
+## 16/12/2026 — resumo da semana: vídeo longo no YouTube (veio do VARzeiro)
+- Pedido do Igor (mesmo formato do VARzeiro). `robo/semana.js` + `semana.yml` (domingo 11h17, longe do VARzeiro às 9h07): junta as notícias dos giros que foram ao ar na semana (sem pesquisa nova; viral fica de fora), a IA escolhe 8 a 10 e escreve a fala longa, as telas vêm dos giros. Revisor: grave reescreve 1 vez, depois corta o capítulo; sobrou problema, não sobe sozinho.
+- `robo/horizontal.js` (cena em pé à esquerda + painel de capítulos, capa, prévia) com as cores e a marca do Giro 60; envio direto pela API do YouTube (`robo/youtube_envio.js`, `ferramentas/youtube-autorizar.js`), categoria 25, trava de canal ("giro60", sem contar espaço). Sem os 3 segredos: pacote no Telegram + artefato.
+- `producao.js`: narração em partes, até 6 fotos por capítulo, limites de duração da pauta (`limites`) na checagem técnica, e o capítulo não aparece na cena em pé (o viral usa esse campo). Sem placares. Descrição do YouTube leva o crédito das imagens.
+- Testado: 7 testes novos (110), seleção com as pautas reais (32 notícias sem repetir nos últimos 7 dias), painel e capa no Chrome, montagem com FFmpeg num vídeo de teste. Falta: os 3 segredos do YouTube e o 1º teste no GitHub (Run workflow com "Só testar").
+- 1º teste no GitHub (16/12): 3:24, 9 capítulos (a voz lê mais rápido que a estimativa: 235 s estimados, 204 reais). O alvo da fala subiu para mínimo + 30 s e a IA usa 9 ou 10 notícias.
+
+## 17/12/2026 — [motor] cliques parados: nome da conta da Cloudflare mudou
+- Por volta das 19h os "Cliques do Telegram" dos 4 robôs falharam juntos com `recepção da Cloudflare (/fila): fetch failed` (o código já tenta 3 vezes).
+- Causa: o Igor trocou o nome da conta na Cloudflare (para o nome dele não aparecer no navegador). Esse nome faz parte do endereço `*.workers.dev`, e os robôs e o webhook do Telegram continuavam no endereço antigo, que deixou de existir.
+- Conserto: "Instalar a recepção (Cloudflare)" rodado nos 4 robôs; o `cloudflare/endereco.txt` passou para o endereço novo e o webhook foi religado sem apagar os cliques pendentes. Cliques testados logo depois: verdes nos 4.
+- Regra: mudou o nome da conta (subdomínio) da Cloudflare → rodar "Instalar a recepção" em cada robô na hora.

@@ -1,0 +1,841 @@
+{
+  "id": "G261217-1",
+  "criada_em": "2026-12-17T08:37:11.921Z",
+  "status": "video_aprovado",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2026-12-17T10:30:00.000Z",
+    "largada": "2026-12-17T08:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-17T17:37:11.921Z",
+  "tema": "Temporal causa alagamentos e trânsito caótico em São Paulo · Câmara aprova CNH a partir de 16 anos e exame para motoristas · Câmara aprova projeto que blinda políticos de restrições bancárias",
+  "noticias": [
+    {
+      "manchete": "Temporal em SP causa transbordamento do rio Tietê, alagamentos e trânsito de 1.115 km",
+      "veiculo": "Jovem Pan",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN1FKYVBnaGlDZ3UtUjNtUVhsUkxJN3hWTktwRl84VWF0Y1o2dko3U19qT1BwaldKTmJDWTg2ZEFtRTB2cElvTnlUZEpKdjRWMFVKOEJrR01zM091ZnVSQVdyVzAzdjlxams4SHlxbEw3Z25uWlVSTTV4cjV0dGhtMFNTNnlraERfZTBySjZLYWpvV3pmcUxaMzRTRjNSekd6QV9yUGdtN1RXU2RycXZGa0FYUU1UOGc?oc=5",
+      "assunto": "Temporal causa alagamentos e trânsito caótico em São Paulo",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Um temporal em São Paulo em 16/12/2026 provocou o transbordamento do Rio Tietê e alagamentos pela cidade.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "Estadão",
+              "Folha"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O trânsito na capital paulista ultrapassou 1.000 km de lentidão no final da tarde de quarta-feira.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "Estadão"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A Prefeitura de São Paulo suspendeu o rodízio de veículos e a Defesa Civil disparou alerta extremo.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Estadão"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Um temporal atingiu São Paulo em 16 de dezembro de 2026, provocando o transbordamento do Rio Tietê, alagamentos e congestionamento superior a 1.000 km.",
+        "ressalvas": "As matérias registram até 1.070 km de lentidão às 17h43, sem citar explicitamente o valor de 1.115 km mencionado no título da manchete.",
+        "lados": "",
+        "data_do_fato": "16/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está totalmente confirmado e é recente: o temporal do dia 16/12/2026 causou o transbordamento do Rio Tietê, alagamentos e mais de 1.000 km de trânsito em SP.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Temporal em SP: Alerta extremo, carros submersos e 1.000 km de caos",
+          "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/16/temporal-provoca-caos-em-sao-paulo-deixa-carros-submersos-e-causa-mais-de-mil-quilometros-de-congestionamento.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Wed, 16 Dec 2026 23:00:00 GMT",
+          "trecho": "Sob alerta extremo, o temporal em São Paulo causou alagamentos, paralisou a Marginal Tietê e gerou mil quilômetros de trânsito após chuvas recordes. São Paulo",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Chuva faz Tietê transbordar, bloqueia Marginal, alaga mais de 50 vias na cidade e rodízio é suspenso",
+          "url": "https://www.estadao.com.br/sao-paulo/ruas-viram-rios-e-carros-ficam-submersos-em-sp-previsao-e-de-temporal-ate-sexta-npr",
+          "dominio": "estadao.com.br",
+          "data": "Wed, 16 Dec 2026 18:24:56 GMT",
+          "trecho": "TecMundoJornal do CarroE-InvestidorPulsaPaladarDescubraAssine Image 1: Assine Estadão Entrar TecMundoJornal do CarroE-InvestidorPulsaPaladarDescubraAssine HojeTecMundoJCE-InvestidorPulsaPaladarDescubraAssine PUBLICIDADE 00:39 Image 2: Thumbnail do video:Temporal causa alagamentos e deixa veículos submersos em SP Notícia Estadão São Paulo [...] Chuva faz Tietê transbordar, bloqueia Marginal, alaga mais de 50 vias na cidade e rodízio é suspenso Confira o resumo que a LE.IA, a IA do Estadão, fez pra você Gerando resumo Abrir o resumo A chuva que atinge São Paulo nesta quarta-feira, 16, provocou o transbordamento do Rio Tietê, paralisou a Linha 7 - Rubi de trem, alagou mais de 50 vias e deixou carros submersos em diversos pontos da cidade. Por volta das 18h38, a Prefeitura anunciou a suspensão do rodízio de veículos. [...] Informação em dia por R$1,90/mês A cidade tem enfrentado meses com pr",
+          "completo": "TecMundoJornal do CarroE-InvestidorPulsaPaladarDescubraAssine Image 1: Assine Estadão Entrar TecMundoJornal do CarroE-InvestidorPulsaPaladarDescubraAssine HojeTecMundoJCE-InvestidorPulsaPaladarDescubraAssine PUBLICIDADE 00:39 Image 2: Thumbnail do video:Temporal causa alagamentos e deixa veículos submersos em SP Notícia Estadão São Paulo Chuva faz Tietê transbordar, bloqueia Marginal, alaga mais de 50 vias na cidade e rodízio é suspenso Segundo a CET, Marginal Tietê, sentido Castelo Branco, está fechada nas pistas local, central e expressa após a Ponte da Vila Guilherme, em razão de alagamento sob a Ponte das Bandeiras PUBLICIDADE Image 3: Foto do autor Ana Magalhães Por Ana Magalhães 16/12/2026 15h24 Atualização: 16/12/2026 19h41 Adicionar o Estadão aos favoritos Confira o resumo que a LE.IA, a IA do Estadão, fez pra você Gerando resumo Abrir o resumo A chuva que atinge São Paulo nesta quarta-feira, 16, provocou o transbordamento do Rio Tietê, paralisou a Linha 7 - Rubi de trem, alagou mais de 50 vias e deixou carros submersos em diversos pontos da cidade. Por volta das 18h38 , a Prefeitura anunciou a suspensão do rodízio de veículos. Após o caos da manhã, a capital voltou a entrar em estado de atenção para alagamentos às 15h47. Às 17h43, a cidade já registrava mais de 1070 km de lentidão . Image 4: Assine o Estadão Informação em dia por R$1,90/mês Saia das distrações e atualize-se com informação que realmente importam! Sem distração, atualize-se com informação que realmente importam! ASSINE O ESTADÃO![Image 5](https://www.estadao.com.br/assine/?sub-canal=botao&componente=touchpoint-banner) Preço promocional por tempo determinado, consulte as condições. A cidade tem enfrentado meses com precipitação acima da média, causada pelo fenômeno climático El Niño, que deve provocar um verão marcado por alternância entre dias quentes e temporais. Publicidade Image 6: Um dos alagamentos foi registrado na via lateral à Rodovia Ayrton Senna, próximo ao Parque Ecológico, na zona leste de São Paulo. Motoristas enfrentam trânsito parado na Marginal Tietê, altura da ponte Vila Maria no sentido Rod. Castelo Branco. Foto: Daniel Teixeira/Estadão A Companhia de Engenharia de Tráfego (CET) informa que a Marginal Tietê, sentido Castelo Branco, está bloqueada nas pistas local, central e expressa após a Ponte da Vila Guilherme , em razão de alagamento sob a Ponte das Bandeiras. Image 7: Um dos alagamentos foi registrado na via lateral à Rodovia Ayrton Senna, próximo ao Parque Ecológico, na zona leste de São Paulo. Um dos alagamentos foi registrado na via lateral à Rodovia Ayrton Senna, próximo ao Parque Ecológico, na zona leste de São Paulo.Foto: Reprodução/Redes Sociais PUBLICIDADE Na via lateral à Rodovia Ayrton Senna, próximo ao Parque Ecológico, na zona leste da capital, um veículo foi arrastado e ficou boiando na rua. Também foram registrados alagamentos na Avenida Pires do Rio, em Itaquera, na Avenida Celso Garcia e na região da Estação Brooklin. A Polícia Militar informou que resgatou, na tarde desta quarta-feira, um homem que caiu no rio Barueri-Mirim, na região central do município, em decorrência das fortes chuvas. Os policiais localizaram a vítima nas proximidades da Avenida Feres Nacif Chaluppe. ![Image 8: EstadãoInformação de credibilidade por R$1,90/mês APROVEITE A OFERTA Preço promocional por tempo determinado, consulte as condições.](https://www.estadao.com.br/assine/?sub-canal=botao&componente=touchpoint-testeira) Publicidade Circulação da Linha 7-Rubi interrompida A chuva causou o alagamento de parte do trecho da Linha 7-Rubi, opera parcialmente. A ocorrência provocou a interrupção da circulação entre as estações Francisco Morato e Campo Limpo Paulista. De acordo com a atualização divulgada pela TIC Trens, empresa que administra o serviço, às 16h21, a operação foi dividida em dois trechos: de Palmeiras-Barra Funda a Francisco Morato e de Campo Limpo Paulista a Jundiaí. Aeroportos A Aena disse que o Aeroporto de Congonhas está disponível para pousos e decolagens, além de todos os serviços para atendimento aos passageiros. Em razão das condições meteorológicas, porém, há 16 chegadas e 17 partidas canceladas nesta quarta-feira. Publicidade A Aena orienta que os passageiros com viagens programadas verifiquem a situação de seus voos diretamente com as companhias aéreas antes de se deslocarem ao aeroporto. Alerta extremo A Defesa Civil de São Paulo emitiu um alerta extremo de chuva na tarde desta quarta-feira. O aviso foi disparado em razão do volume de chuva registrado na cidade e do risco de alagamentos e extravasamento de rios e córregos. A notificação chamou a atenção dos usuários por ser acompanhada de um sinal sonoro mais longo e diferente do habitual. A mensagem recebida nos aparelhos dizia: “Chuva forte persistente nas zonas norte e leste de São Paulo. Tem raios e vento. Atinge municípios vizinhos. Abrigue-se!”. Publicidade PUBLICIDADE De acordo com a Defesa Civil, São Paulo acumulou 123 milímetros de chuva na",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Motoristas encaram 6 h de congestionamento em São Paulo",
+          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/motoristas-encaram-6-horas-de-congestionamento-em-dia-de-caos-em-sao-paulo.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Wed, 16 Dec 2026 22:00:00 GMT",
+          "trecho": "Ao meio-dia, a cidade registrava 21 pontos de alagamentos, sendo 11 intransitáveis. Na zona leste, os bombeiros usaram botes para resgatar pessoas ilhadas em",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Câmara aprova CNH a partir de 16 anos e exame psicológico para todos os motoristas; texto vai ao Senado",
+      "veiculo": "Valor Econômico",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbDBnWUZ4UTU0dzNMRHlxakNqV016OHpwZDRSNWRSYy1kNEdyWDQwdGh2QzhHQzZ6N2tLaFlwcldiTXdfQUQ0WlJvQjhqT0V3VVFPRGo4andrZDRSVXdKTTZ5ekRSZEtON0ZrbkZLdWU3SlN5NHVOUFZDalE2YjZYVlU5cmNGMHFMOXdIa2Y3V3NJZmdlNFp5ZmtzdU8xVnNZa29RMTc1c094N0h2OW5hNzVDa0JVR2pqbG9rZEZaRFJob2NIRUV6TDNNTnEyYUhkb0w5MHRBVjh0QWRFdmx3YTFKbWM4aDhkWExfSjdoa9IB_gFBVV95cUxNelhtNm5ORlhBZlZTUUVKVWFkV3F5T1VHSEw4N0ZpdmhnLXVWYzluLUhxckI3WHVtYnZhckp4ckEwdWNZc2VvVkFIOGZCeUh3QzRCRnFfODBaLXVJa1VfaVppTHNWRXc4bi0wOFA2WFJXUmhEZ2syVVFkTDY3cmZRQVBoYk9DNnAzMkRISWxreFRfUHRfQXpzTjUxa3ZhbVlHbDNkZnY4UUYxaFh5WndwZHRIc2ZUV2FVVWRDallWWTBIejdkYS1FQ0NCUC1JUEZfdUFsdWtHMHdzblMtNE9laWxxdXJJTnh3LW5ueThhRHA4a3gyZnRMeExwMXN0Zw?oc=5",
+      "assunto": "Câmara aprova CNH a partir de 16 anos e exame para motoristas",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Uma comissão especial da Câmara dos Deputados aprovou um projeto que permite que jovens de 16 e 17 anos obtenham autorização para dirigir carros.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Exame",
+              "Veja",
+              "O Globo"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O texto aprovado é um substitutivo ao Projeto de Lei 8085/14, apresentado pelo relator Aureo Ribeiro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Exame",
+              "Veja",
+              "O Globo"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "A proposta estabelece que os menores de idade só poderão dirigir em vias urbanas, das 5h às 23h59, acompanhados por um motorista habilitado há pelo menos dois anos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Exame",
+              "Veja",
+              "O Globo"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O projeto prevê a obrigatoriedade da avaliação psicológica em todas as renovações da CNH.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Veja",
+              "O Globo"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O texto ainda precisa passar pelo plenário da Câmara e pelo Senado antes de entrar em vigor.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Exame",
+              "Veja",
+              "O Globo"
+            ],
+            "reconhecidos": 3
+          }
+        ],
+        "fato_central": "Uma comissão especial da Câmara dos Deputados aprovou um projeto que permite que jovens de 16 e 17 anos obtenham autorização para dirigir automóveis sob supervisão, além de prever exame psicológico obrigatório em todas as renovações da CNH.",
+        "ressalvas": "O projeto ainda precisa ser votado pelo plenário da Câmara e passar pelo Senado antes de virar lei.",
+        "lados": "",
+        "data_do_fato": "09/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, o fato central está amplamente confirmado pelas fontes e traz detalhes consistentes sobre a aprovação em comissão especial.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Adolescentes com CNH? Entenda o projeto aprovado na Câmara e o que dizem especialistas | Exame",
+          "url": "https://exame.com/brasil/adolescentes-com-cnh-entenda-o-projeto-aprovado-na-camara-e-o-que-dizem-especialistas",
+          "dominio": "exame.com",
+          "data": "Sun, 13 Dec 2026 11:00:00 GMT",
+          "trecho": "Proposta permite que adolescentes de 16 e 17 anos obtenham permissão para dirigir veículos leves acompanhados por adultos, com regras específicas. A medida está em análise no Congresso e levanta preocupações sobre segurança viária devido à imaturidade dos jovens. O projeto prevê concessão automática da CNH definitiva aos 18 anos se não houver infrações graves. [...] Adolescentes de 16 e 17 anos poderão obter autorização para dirigir automóveis acompanhados por um condutor habilitado, caso avance uma proposta de reforma do Código de Trânsito Brasileiro (CTB) aprovada pela comissão especial da Câmara dos Deputados. A medida faz parte do Projeto de Lei 8085/14, que reúne o conteúdo de 271 propostas relacionadas ao trânsito e ainda precisa passar pelo plenário da Câmara antes de retornar ao Senado. [...] O projeto permite que adolescentes de 16 e 17 anos obtenhão autorização para dirigir aut",
+          "completo": "Paulo Guimarães: \"a antecipação da idade está associada à ampliação e à qualificação do processo de aprendizagem, e não simplesmente à autorização para dirigir mais cedo\" (Marcos Santos/USP Imagens/Agência USP) Colaboradora Publicado em 13 de dezembro de 2026 às 08h00. Proposta permite que adolescentes de 16 e 17 anos obtenham permissão para dirigir veículos leves acompanhados por adultos, com regras específicas. A medida está em análise no Congresso e levanta preocupações sobre segurança viária devido à imaturidade dos jovens. O projeto prevê concessão automática da CNH definitiva aos 18 anos se não houver infrações graves. Adolescentes de 16 e 17 anos poderão obter autorização para dirigir automóveis acompanhados por um condutor habilitado, caso avance uma proposta de reforma do Código de Trânsito Brasileiro (CTB) aprovada pela comissão especial da Câmara dos Deputados. A medida faz parte do Projeto de Lei 8085/14, que reúne o conteúdo de 271 propostas relacionadas ao trânsito e ainda precisa passar pelo plenário da Câmara antes de retornar ao Senado. A mudança, porém, levanta questões sobre a segurança viária e a preparação dos jovens para assumir a direção. Para Paulo Guimarães, CEO do Observatório Nacional de Segurança Viária (ONSV), a combinação entre inexperiência ao volante e imaturidade na tomada de decisões pode aumentar a exposição dos adolescentes a acidentes. \"Nos Estados Unidos, condutores de 16 a 19 anos apresentam taxa de envolvimento em sinistros fatais quase três vezes superior à dos condutores com mais de 20 anos\", afirma ao citar, como exemplo, levantamentos dos Centros de Controle e Prevenção de Doenças (CDC) e o Insurance Institute for Highway Safety (IIHS). Pelo texto aprovado na comissão, adolescentes poderão obter uma permissão para conduzir veículos da categoria B, automóveis leves. A autorização terá regras específicas para limitar as condições de circulação e exigir supervisão durante a aprendizagem. Entre as restrições previstas estão: Segundo a proposta, o jovem receberá automaticamente a CNH definitiva ao completar 18 anos, sem custo adicional, desde que não tenha cometido infrações graves ou gravíssimas nem seja reincidente em infrações médias. O modelo, entretanto, não garante por si só que o adolescente esteja preparado para dirigir sem supervisão. Guimarães avalia que o acompanhante precisa ter condições de orientar o jovem, e não apenas possuir habilitação. \"Saber dirigir é diferente de saber ensinar alguém a dirigir\", afirma. Para ele, seria importante exigir qualificação adicional, experiência e histórico adequado de comportamento no trânsito, além de um programa estruturado de aprendizagem durante o período de permissão. Um dos principais pontos de atenção está no desenvolvimento de habilidades cognitivas relacionadas à condução. Segundo Guimarães, a percepção de riscos, o controle de impulsos e a capacidade de antecipar as consequências de determinados comportamentos ainda estão em desenvolvimento nessa faixa etária. O problema não se limita à experiência prática ao volante. A tomada de decisões em situações inesperadas também exige habilidades que podem não estar plenamente assimilados entre os adolescentes. \"Existem dois fatores que, combinados, aumentam significativamente o risco: a inexperiência na condução de veículos e a imaturidade no processo de tomada de decisão\", disse. Na avaliação do especialista, as restrições previstas no projeto também precisam ser discutidas. A circulação exclusivamente em vias urbanas, por exemplo, não significa necessariamente uma exposição menor ao perigo. \"O ambiente urbano não é necessariamente mais seguro, pois concentra conflitos com pedestres, ciclistas e motociclistas, exigindo elevada capacidade de percepção\", diz. O horário permitido também é um ponto de atenção. Como a autorização se estenderia até 23h59, os jovens poderiam dirigir em condições de baixa visibilidade e maior possibilidade de fadiga. Guimarães também defende restrições ao transporte de outros adolescentes, já que a presença de passageiros da mesma faixa etária pode provocar distrações e influenciar o comportamento do motorista. A possibilidade de começar a aprender a dirigir antes dos 18 anos já existe em outros países, mas costuma estar associada a modelos de habilitação gradual. Nos Estados Unidos, por exemplo, o sistema é conhecido como Graduated Driver Licensing (GDL) e estabelece etapas de aprendizagem, supervisão e autonomia antes da concessão da habilitação plena. Segundo Guimarães, estudos internos do país associam esses programas a uma redução de aproximadamente 21% nos sinistros fatais envolvendo condutores de 16 anos. Na França, a aprendizagem acompanhada pode começar aos 15 anos, após uma formação inicial. O modelo exige pelo menos um ano de condução supervisionada e 3 mil quilômetros percorridos antes da conclusão do processo de habilitação. Já na Suécia, uma reforma permitiu o início da aprendizagem supervisionada aos 16 anos, mantendo a habilit",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "CNH com 16 anos? Projeto é aprovado por comissão na Câmara; veja como funciona | Quatro Rodas",
+          "url": "https://quatrorodas.abril.com.br/noticias/jovens-16-17-anos-podem-tirar-cnh-regras-autoescolas",
+          "dominio": "quatrorodas.abril.com.br",
+          "data": "Thu, 10 Dec 2026 19:25:17 GMT",
+          "trecho": "CNH com 16 anos? Projeto é aprovado por comissão na Câmara; veja como funciona A comissão especial da Câmara dos Deputados, que analisa mudanças no Código de Trânsito Brasileiro (CTB), aprovou nesta quarta-feira (9) o texto o qual permite que jovens de 16 e 17 anos dirijam automóveis. Trata-se do texto substitutivo apresentado pelo relator, o deputado Aureo Ribeiro (Solidariedade-RJ), ao Projeto de Lei 8085/14. A proposta aprovada consolida 271 projetos de lei e ainda precisa ser votada pelo Plenário da Câmara. Caso aprovada, ela precisa passar pelo Senado. [...] CNH O que muda para jovens de 16 e 17 anos ao volante? Segundo o texto aprovado, jovens de 16 e 17 anos podem obter a permissão para dirigir na categoria B, ou seja, automóveis. A condução deverá ocorrer apenas em vias urbanas, das 5h às 23h59, com um acompanhante maior de 18 anos habilitado há pelo menos dois anos. [...] Quais ",
+          "completo": "CNH com 16 anos? Projeto é aprovado por comissão na Câmara; veja como funciona Substitutivo do PL 8085/14 também muda regras das autoescolas, amplia exame psicológico e reduz idade mínima para categorias profissionais Duas mulheres caminham em um pátio pavimentado ao lado de vários carros brancos de autoescola estacionados em fila, com faixas amarelas e pretas na lataria. Ao fundo, árvores e um muro completam o cenário ao ar livre sob luz natural do dia A comissão especial da Câmara dos Deputados , que analisa mudanças no Código de Trânsito Brasileiro (CTB) , aprovou nesta quarta-feira (9) o texto o qual permite que jovens de 16 e 17 anos dirijam automóveis. Trata-se do texto substitutivo apresentado pelo relator, o deputado Aureo Ribeiro (Solidariedade-RJ) , ao Projeto de Lei 8085/14 . A proposta aprovada consolida 271 projetos de lei e ainda precisa ser votada pelo Plenário da Câmara. Caso aprovada, ela precisa passar pelo Senado. “Como o jovem de 16 anos pode votar, também pode dirigir. Se tem responsabilidade para escolher quem vai governar o país, também pode dirigir no nosso país. A gente quer ampliar essa discussão”, declarou Ribeiro, em março deste ano. CNH\") O que muda para jovens de 16 e 17 anos ao volante? Segundo o texto aprovado, jovens de 16 e 17 anos podem obter a permissão para dirigir na categoria B , ou seja, automóveis. A condução deverá ocorrer apenas em vias urbanas, das 5h às 23h59 , com um acompanhante maior de 18 anos habilitado há pelo menos dois anos. Ao completar 18 anos , esse condutor receberá a CNH definitiva de forma automática e sem custo, desde que não tenha cometido infração grave ou gravíssima nem reincidido em infração média . Quais são as novas regras para autoescolas e CNH profissional? Outra mudança apontada pelo texto, está associada às autoescolas, que passarão a se chamar “escolas de trânsito”. A carga horária mínima de aulas práticas passará das atuais 2 horas-aula para 5 horas-aula nas categorias A e B e para 10 horas-aula nas categorias C, D e E . Nas categorias profissionais D e E, a idade mínima para obter a CNH cairá de 21 para 20 anos . Exame de habilitação CNH autoescola Como ficam os exames psicológicos na renovação da CNH? O projeto diz que a avaliação psicológica será obrigatória em todas as renovações da CNH , e não apenas na primeira habilitação. Haverá ainda um prontuário nacional de perícias médicas e psicológicas , permanente e unificado entre os estados, para evitar divergências.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Idade mínima para dirigir vai mudar para 16 anos? Entenda o que foi aprovado na Câmara",
+          "url": "https://oglobo.globo.com/brasil/noticia/2026/12/10/idade-minima-para-dirigir-vai-mudar-para-16-anos-entenda-o-que-foi-aprovado-na-camara.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Thu, 10 Dec 2026 18:20:00 GMT",
+          "trecho": "Idade mínima para dirigir vai mudar para 16 anos? Entenda o que foi aprovado na Câmara Adolescentes de 16 e 17 anos poderão dirigir carros no Brasil, desde que acompanhados por um motorista habilitado. Essa é uma possibilidade que está prevista em um projeto de lei aprovado nesta quarta-feira (9) pela comissão especial da Câmara dos Deputados que analisa mudanças no Código de Trânsito Brasileiro (CTB). A proposta estabelece regras específicas para a condução de veículos por menores de idade, como restrições de horários e de locais de circulação. [...] A autorização, no entanto, não será irrestrita. Pelo projeto, os adolescentes só poderão dirigir em vias urbanas, entre 5h e 23h59, e deverão estar acompanhados por um adulto com mais de 18 anos que tenha Carteira Nacional de Habilitação (CNH) há pelo menos dois anos. Ao completar 18 anos, o jovem receberá automaticamente a CNH definitiva, ",
+          "completo": "Idade mínima para dirigir vai mudar para 16 anos? Entenda o que foi aprovado na Câmara Proposta prevê autorização especial para adolescentes, com restrições de horário e circulação. Texto ainda precisa passar pelo plenário da Câmara e pelo Senado para entrar em vigor Por O Globo — Rio de Janeiro Atualizado Câmara aprova proposta que reduz para 16 anos idade mínima para dirigir sob supervisão; projeto ainda será votado Adolescentes de 16 e 17 anos poderão dirigir carros no Brasil, desde que acompanhados por um motorista habilitado. Essa é uma possibilidade que está prevista em um projeto de lei aprovado nesta quarta-feira (9) pela comissão especial da Câmara dos Deputados que analisa mudanças no Código de Trânsito Brasileiro (CTB). A proposta estabelece regras específicas para a condução de veículos por menores de idade, como restrições de horários e de locais de circulação. Para entrar em vigor, o texto ainda precisa aprovado pelo plenário da Casa e retornar ao Senado antes de ser sancionado. O texto, relatado pelo deputado Aureo Ribeiro (Solidariedade-RJ), permite que jovens a partir dos 16 anos obtenham uma Permissão para Dirigir (PPD) na categoria B, destinada a automóveis. Atualmente, a idade mínima para conseguir a habilitação no país é de 18 anos. A autorização, no entanto, não será irrestrita. Pelo projeto, os adolescentes só poderão dirigir em vias urbanas, entre 5h e 23h59, e deverão estar acompanhados por um adulto com mais de 18 anos que tenha Carteira Nacional de Habilitação (CNH) há pelo menos dois anos. Ao completar 18 anos, o jovem receberá automaticamente a CNH definitiva, sem custo adicional, desde que não tenha cometido infrações graves ou gravíssimas nem seja reincidente em infrações médias. O projeto já está valendo? Não. A aprovação ocorreu apenas na comissão especial da Câmara. O texto ainda precisa ser votado pelo plenário da Casa e, depois, retornar ao Senado para nova análise. Portanto, as regras atuais continuam em vigor, e menores de 18 anos não estão autorizados a dirigir. A proposta aprovada reúne 271 projetos de lei que tratam de alterações no Código de Trânsito Brasileiro. Além da redução da idade mínima para dirigir, o texto estabelece mudanças nas regras de formação de condutores, fiscalização eletrônica, circulação de bicicletas elétricas e patinetes e acesso à habilitação por pessoas de baixa renda. Mudanças nas autoescolas O projeto também prevê transformações no nome das autoescolas, que passarão a ser chamadas de \"escolas de trânsito\". A proposta estabelece uma carga horária mínima de aulas práticas de cinco horas para as categorias A e B, destinadas a motocicletas e automóveis, respectivamente. Para as categorias C, D e E, que abrangem caminhões e ônibus, o mínimo será de dez horas. Outra alteração reduz de 21 para 20 anos a idade mínima para obter habilitação nas categorias profissionais D e E. O texto também prevê que a avaliação psicológica passe a ser obrigatória em todas as renovações da CNH, e não apenas no processo de primeira habilitação. A medida será acompanhada pela criação de um prontuário nacional unificado de perícias médicas e psicológicas. Bicicletas elétricas e patinetes A proposta incorpora ao Código de Trânsito Brasileiro regras específicas para bicicletas elétricas, patinetes elétricos e outros equipamentos de mobilidade autopropelidos. Pelo texto, esses veículos deverão circular preferencialmente em ciclovias, ciclofaixas e ciclorrotas. Na ausência dessas estruturas, poderão utilizar áreas destinadas a pedestres, desde que respeitem o limite de 6 km/h. Em último caso, a circulação será permitida em vias com velocidade máxima de até 60 km/h. O projeto também estabelece a obrigatoriedade do uso de capacete para condutores e passageiros de equipamentos autopropelidos. A exigência não se aplica a bicicletas e patinetes nem a triciclos e quadriciclos autopropelidos com cabine fechada. Limites de velocidade e radares O texto propõe reduzir os limites máximos de velocidade em vias sem sinalização específica. Nas vias de trânsito rápido, o limite passaria de 80 km/h para 70 km/h. Nas vias arteriais, a redução seria de 60 km/h para 50 km/h. A instalação de radares eletrônicos também teria novas exigências. Os equipamentos dependeriam de estudos técnicos prévios, que deverão ser públicos, além de sinalização ostensiva sobre o limite de velocidade fiscalizado. A proposta proíbe a instalação de radares ocultos ou posicionados em árvores e passarelas. Também veda contratos que estabeleçam remuneração das empresas responsáveis pela fiscalização com base em um percentual do valor arrecadado com multas. CNH social e apoio às escolas de trânsito Na área social, o projeto determina que 5% dos recursos arrecadados com multas de trânsito em cada estado e no Distrito Federal sejam destinados ao financiamento da habilitação de pessoas de baixa renda. A proposta também prevê a criação de escolas públicas de trânsito, com veículos adaptados para atender candidatos com def",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Câmara aprova projeto que blinda políticos, incluindo investigados, de restrições bancárias",
+      "veiculo": "Brasil 247",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMHp3VmhVdmt0LTF2ODE0UGw0SDE4QjlzMXo1d3RSemRqS3JLRTVRX2hWQkFnaEhWanF0X0dydk8wU19obE1nMGpmQ0pwSm0wYnlKY0Vkdk9TWEtUYjdQSUl3VnNTUzV0a1BjSWUyT056WW5jVHRtT2NfMDc4UHc2VUlMeDN4VXJfTHVFWndsSDg2blYtX0RZb2NZdXlmMUdvTjd1ZXpIOGlrQVhTWlpUU1RBbDdyUS1WaGhVWmZGRVd4eTg?oc=5",
+      "assunto": "Câmara aprova projeto que blinda políticos de restrições bancárias",
+      "editoria": "política",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Câmara aprovou projeto que prevê multa diária a bancos que negarem serviços a políticos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "Exame",
+              "UOL",
+              "brasil247.com",
+              "ochefaodanoticia.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O projeto prevê multa diária de R$ 10 mil para instituições financeiras que não justificarem a recusa em até cinco dias úteis.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Exame"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O projeto inclui investigados e réus na proteção contra restrições bancárias.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "brasil247.com",
+              "ochefaodanoticia.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A votação ocorreu por 410 votos a 19.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              4
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ochefaodanoticia.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "A Câmara dos Deputados aprovou projeto que pune com multa bancos que negarem serviços a políticos, incluindo investigados e réus.",
+        "ressalvas": "O projeto ainda precisa passar por outras etapas legislativas, como a tramitação no Senado e sanção.",
+        "lados": "",
+        "data_do_fato": "16/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas fontes e matérias recentes de ontem.",
+        "ajustes": [
+          "rebaixei \"O projeto prevê multa diária de R$ 10 mil para ins…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Câmara aprova multa a bancos que negarem serviços a políticos ...",
+          "url": "https://exame.com/brasil/camara-aprova-multa-a-bancos-que-negarem-servicos-a-politicos-investigados-texto-vai-a-sancao",
+          "dominio": "exame.com",
+          "data": "Wed, 16 Dec 2026 23:00:00 GMT",
+          "trecho": "Projeto prevê multa diária de R$ 10 mil para instituições financeiras que não justificarem, em até cinco dias úteis, a recusa de abertura de conta ou",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Câmara inclui investigados em PL que pune banco por ?discriminar? políticos",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWFNMbm15UVFXVDJzUWZhbGVQaGdKWVphVUtLSEEwSnhRdFJ0ZlFTRllmVDhLTVlDc1lOY0lhTlVKVFExRV9zRjFlMjdxZzBnSzc1NHJFbUFyczJSVXFMb0tjbTBZNlpoRVJ0UW1XWTUwbE11bDMtS3dPbS1Nc19UTkktVjdLSWpJT1FUNXlmV0tDRXAyeHcxSXJwRVhITzI1MjBISVM4ckFyazQ3S01lODI1YlJJUENYR2JkczFvSXZMblZx?oc=5",
+          "dominio": "economia.uol.com.br",
+          "data": "2026-12-16",
+          "trecho": "Câmara inclui investigados em PL que pune banco por ?discriminar? políticos",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Câmara aprova projeto que blinda políticos, incluindo investigados, de restrições bancárias",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMHp3VmhVdmt0LTF2ODE0UGw0SDE4QjlzMXo1d3RSemRqS3JLRTVRX2hWQkFnaEhWanF0X0dydk8wU19obE1nMGpmQ0pwSm0wYnlKY0Vkdk9TWEtUYjdQSUl3VnNTUzV0a1BjSWUyT056WW5jVHRtT2NfMDc4UHc2VUlMeDN4VXJfTHVFWndsSDg2blYtX0RZb2NZdXlmMUdvTjd1ZXpIOGlrQVhTWlpUU1RBbDdyUS1WaGhVWmZGRVd4eTg?oc=5",
+          "dominio": "brasil247.com",
+          "data": "2026-12-16",
+          "trecho": "Câmara aprova projeto que blinda políticos, incluindo investigados, de restrições bancárias",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Câmara aprova PL dos bancos por 410 a 19 e recoloca investigados e réus na proteção",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWkJyQlgxTGthVmtpbE83RTNSeDU2elpWb0RGNzV2eVNzMGJsclh5c2FEQmoyOERJSzFSYzdRZ281ZUZaV1NpZ0VFakZ5a2hFYUl2aGN6TFUxcVQxcG4xQjItZEI5MHd2cEJzX192bllDTGNaaDhRMzR6YU96NHJjbmI3d1ktT1ZQ?oc=5",
+          "dominio": "ochefaodanoticia.com.br",
+          "data": "2026-12-17",
+          "trecho": "Câmara aprova PL dos bancos por 410 a 19 e recoloca investigados e réus na proteção",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Vale-refeição, alimentação e transporte vão diminuir com a escala 5x2? Veja o que muda",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/17/vale-refeicao-alimentacao-e-transporte-5x2.ghtml",
+      "assunto": "Impacto da escala 5x2 nos vales refeição e transporte",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A mudança para a escala 5x2 gera dúvidas sobre a possível diminuição nos valores de vale-refeição, alimentação e transporte.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 6,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "sicnoticias.pt",
+              "Veja",
+              "cadernomercado.com.br",
+              "csb.org.br",
+              "direitonews.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A jornada de trabalho passa de 44 para 42 horas semanais.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A possibilidade de alteração no vale-refeição e no vale-alimentação depende das condições em que são atribuídos, como o cálculo por dia.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "sicnoticias.pt"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "A adoção da escala 5x2 levanta debates e análises sobre o impacto potencial na redução de benefícios como vale-refeição, alimentação e transporte.",
+        "ressalvas": "O texto não traz uma confirmação definitiva de corte de benefícios, apenas analisa a possibilidade dependendo das regras de atribuição.",
+        "lados": "",
+        "data_do_fato": "17/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias e manchetes recentes de dezembro de 2026, tratando-se de análise de impacto atual.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Vale-refeição, alimentação e transporte vão diminuir com a ... - G1",
+          "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/17/vale-refeicao-alimentacao-e-transporte-5x2.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Thu, 17 Dec 2026 02:00:00 GMT",
+          "trecho": "Vale-refeição, alimentação e transporte vão diminuir com a escala 5x2? Veja … pode impactar o valor dos benefícios; 44 para 42 horas semanais.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Brasil começa a implementar escala 5x2: o que muda para os ...",
+          "url": "https://sicnoticias.pt/mundo/brasil/2026-12-16-brasil-comeca-a-implementar-escala-5x2-o-que-muda-para-os-trabalhadores--f5d548bb",
+          "dominio": "sicnoticias.pt",
+          "data": "Wed, 16 Dec 2026 09:00:00 GMT",
+          "trecho": "Já no vale-refeição e no vale-alimentação, a possibilidade de alteração depende das condições em que são atribuídos. Se o valor for calculado por dia",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Escala 5×2 pode reduzir vale-refeição e vale-transporte? Entenda o que muda",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSjhHb2FnSmxEVUpMbnVJR29TQVdiYmRaX0NDaE1QRmhyNVVKbmx5RWlqZnZnRGRfRmxHWUsyd0tVLTlPUVNFMmN3Z0trZS1QTDIzMEpkVjAwc0pXRlpvU1MxZ05TSm9lR3FvUVFuNGZobkVmVDEzcG9LcnFiM1psejVuMlgtb3h5M3R4ZkFoS3dfckhJbHh0ajhoTDdMXzRSVzZMbXF3VzdOOW9veWNF?oc=5",
+          "dominio": "veja.abril.com.br",
+          "data": "2026-12-16",
+          "trecho": "Escala 5×2 pode reduzir vale-refeição e vale-transporte? Entenda o que muda",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Escala 5×2: saiba se vale-refeição e transporte podem diminuir",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObWlmM0lYZnpGSm5CR1BsOFBUVV9HWG9LMVZzMzlEMDN4QUJ5eG52bm92c2xNWklEYlJxMlFJTlgyS0RmY1pVdks3bVRGOGM5YlRxWWtGRjU3bU44STNncVpSUUxTNmV6TTU3NWRZdlFCMG1ka3ExOGlDTHBDQXNrdjVXTGVia2ZIa2lBb3luR0J0Y1VYa0RLZjRWSXhrVHFvMl9BeV9OcHR4MnhMcUM4UzhiME1kSzNSMVpDSktHV1o1QQ?oc=5",
+          "dominio": "cadernomercado.com.br",
+          "data": "2026-12-17",
+          "trecho": "Escala 5×2: saiba se vale-refeição e transporte podem diminuir",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Escala 5×2 começa agora! Veja o que muda nos salários, folgas e jornada de trabalho",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeGF3T21ZeWwyRS1pbUJQcUI4aWFmUm12azl0NmtVY1B1ZlgtMmtxR3pjU1Z5cHJGMzd0UFhDdUVKMFBfeDVSU0k3WjZWYllGN0ZJMFctSFZfVldnSndJYzF4YlB0ZTJQdzNRZWtOUVBnZ091eHFwZHlrdnhQTnBHMXlR?oc=5",
+          "dominio": "csb.org.br",
+          "data": "2026-12-16",
+          "trecho": "Escala 5×2 começa agora! Veja o que muda nos salários, folgas e jornada de trabalho",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Escala 5x2 começa a valer nesta quarta; veja 12 perguntas e respostas sobre as novas regras",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMVg5VjduU0twQU5KWDkzSHB4M1pUSXR1NDZnZUc0TGZHX2pGYmRncTZQZE1LR0J6LTZNTm5WckljS0tOa1FLWWRjeUpWY2MtZWlxOFJ2Y3pCUDEzcUs3SEVOeC1mSE1MQ1pPVGtteWhibGVmR0h1N3Nwbk9GalNpVTBqV2NEc3FHbFVKUzZuMVctLTU3NjZMNXluVWJCcGEwMkNSREpVS2NqUnJfQnZF?oc=5",
+          "dominio": "direitonews.com.br",
+          "data": "2026-12-16",
+          "trecho": "Escala 5x2 começa a valer nesta quarta; veja 12 perguntas e respostas sobre as novas regras",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Anvisa proíbe importação de insumos para canetas emagrecedoras",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/anvisa-proibe-importacao-de-insumos-para-canetas-emagrecedoras",
+      "assunto": "Anvisa proíbe importação de insumos para canetas emagrecedoras",
+      "editoria": "saúde e ciência",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Anvisa suspendeu a importação de insumos para canetas emagrecedoras.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "Poder360",
+              "Agência Brasil",
+              "O Globo",
+              "CNN Brasil",
+              "SBT News"
+            ],
+            "reconhecidos": 5
+          },
+          {
+            "texto": "A medida vale por 270 dias e será mantida até a revisão das regras para farmácias.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Poder360"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A Anvisa suspendeu a importação de insumos para canetas emagrecedoras, segundo os veículos informados.",
+        "ressalvas": "Detalhes sobre o prazo e a revisão das regras foram informados apenas por uma fonte.",
+        "lados": "",
+        "data_do_fato": "16/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por várias fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Anvisa suspende importação de insumos para canetas ...",
+          "url": "https://www.poder360.com.br/poder-saude/anvisa-suspende-importacao-de-insumos-para-canetas-emagrecedoras",
+          "dominio": "poder360.com.br",
+          "data": "Wed, 16 Dec 2026 18:00:00 GMT",
+          "trecho": "Anvisa suspende importação de insumos para canetas emagrecedoras. Medida vale por 270 dias e será mantida até a revisão das regras para farmácias que",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Anvisa proíbe importação de insumos para canetas emagrecedoras",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQWg2Z1VFM3l0VXAxT1lQYUttU2VxUjBxZnVPZVEwN3B5d1ZMTE9YaFpRY2lxRnlmOXNycFEtdE5JcEp4dzMxbE9rbEhXUEVkVzN4S1lpM0M3d19VMWJ2b2xUNVd5U3BxQXRzN3p0Nm5WUkQ4UldrZUFIUHRYZlJaUGY3cEFoVHFSd1FFM2I4eHFGQml5ZEJLalY5d1Z3SEcxN1NxMVZrbldWVEFaN1Z6X3psc0FzY09F?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2026-12-16",
+          "trecho": "Anvisa proíbe importação de insumos para canetas emagrecedoras",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Anvisa suspende importação de insumos para manipulação de canetas emagrecedoras",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeWUxanpqM1BtWkFBdE1lZTRrQW9sb0ROSWdyd2h3ajBvVEFzaUJncFdFNnpjZENwSGYteEhDNGRsV09GNWxKcTNjckJOampRTUNDWXFSTmNidGpQQnpnX2VRclk4ZjVFc3lEMkhLd3c5blVkcWRNRjd1bTdjMDlQaFBCQm9PRUxzZlJOcmJmWmNjNjdQZ0pHZGRjNnlCakY1Z3ZmSzRtZUFnc3hhMHIxVGhQc3hYak9qWVlBcGFfejUyNExreU8xNURZVDNWQkhj0gHfAUFVX3lxTE5veXNGaXpIZUs3TGEwYWZIYVpPTXd3Q09Vb0ppZXk5V1dWaUktVGlYVUxGbU1TLTh5MVVtV2FIRTZNLVU2TmI3T0RxUnhwYUdQMHplV0NBZ0tNbFJ5ZXVseGxlcmJYZXU5NlRvaUNRVGxyWkVxeHYtYkQzeEFWLVFLOVVxNlNEcW1qR3UtZUYyeU9EZGxpRkpCQjMzNjlNek4tUi1VdXVIVm1aNkJfdzNEbUI2RWxBRmlaTG5BUVM2R0oxWlVTZXRxenE0QUozQlU2Sm9vTnpmUEh2cHY0Uzg?oc=5",
+          "dominio": "oglobo.globo.com",
+          "data": "2026-12-16",
+          "trecho": "Anvisa suspende importação de insumos para manipulação de canetas emagrecedoras",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Anvisa rejeita regras e suspende importação para canetas manipuladas",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYS01dDN0bThKd2xFSFhTVWZlbzNIcVlZNDJ1M1hlUk1DRWU4Rk1VWHRFd0hDeE1vcHd2M2k5YnVqeUVrdTVZVGdVN3BJdDNjeU1SeUY1cVN0eVB2MGloRGo0ZmhUaVF6MDBMWnBOUWIyMFJTLWp4ME0wdzNkUTUtQjR6SUg5U09lLV9HbU43dklxWWMwdlIzT2x3bFhONUZLR1hPSUZrVQ?oc=5",
+          "dominio": "cnnbrasil.com.br",
+          "data": "2026-12-16",
+          "trecho": "Anvisa rejeita regras e suspende importação para canetas manipuladas",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Anvisa suspende importação de insumos para canetas emagrecedoras",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUG9odEJCS2Zxa19tb2RqdFUzM2tJR3VCSW1odHh5TnZSNjdFWTBBMDlEbU0xNTUwZHI5RUljX3otYUM1YWVIZUFpek1lLURuMkFNNm9rbjlCR2k4Y1IzYU05NS0zc2Z0OEdVazcxanIyQUxqb2pFaUtfSnBSMlZycG5QMnJyTmJscmUzVmpieWpURGIwNXdQUzBXSWZCV19XOFZYb3FJeFFyQQ?oc=5",
+          "dominio": "sbtnews.sbt.com.br",
+          "data": "2026-12-16",
+          "trecho": "Anvisa suspende importação de insumos para canetas emagrecedoras",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "São Paulo teve mil quilômetros de trânsito após temporal.",
+    "gancho_tela": "Mil km de trânsito em São Paulo",
+    "cenas": [
+      {
+        "noticia": 3,
+        "fala": "Um temporal forte atingiu São Paulo e causou o transbordamento do Rio Tietê. A capital registrou mais de mil quilômetros de congestionamento no final da tarde, com diversos pontos de alagamento pela cidade.",
+        "tela": "Temporal em São Paulo",
+        "editoria": "Brasil",
+        "destaque": "1 mil km",
+        "imagens": [
+          "flooded street in Sao Paulo traffic jam",
+          "heavy rain traffic Brazil"
+        ],
+        "imagem_ia": "A flooded avenue in Sao Paulo during a heavy rainstorm at dusk, cars stuck in traffic with headlights on, dark grey sky and wet asphalt",
+        "contexto": "de lentidão após temporal em São Paulo",
+        "imagem_prompt": "flooded street in Sao Paulo traffic jam"
+      },
+      {
+        "noticia": 1,
+        "fala": "E atenção: comissão da Câmara aprovou projeto que permite jovens de dezesseis e dezessete anos dirigirem carros. Mas há regras: apenas em vias urbanas, até meia-noite e com acompanhante habilitado. O texto ainda precisa passar pelo Senado.",
+        "tela": "Jovens de 16 anos podem dirigir?",
+        "editoria": "Brasil",
+        "destaque": "dezesseis anos",
+        "imagens": [
+          "teenager driving a car with adult supervisor",
+          "driving school car interior dashboard"
+        ],
+        "imagem_ia": "A young teenager sitting in the driver seat of a car looking through the windshield, urban street background during daytime",
+        "contexto": "",
+        "imagem_prompt": "teenager driving a car with adult supervisor"
+      },
+      {
+        "noticia": 5,
+        "fala": "No cenário político, a Câmara aprovou projeto que pune com multa diária bancos que negarem serviços a políticos, incluindo investigados e réus. O texto ainda vai para o Senado.",
+        "tela": "Multa para bancos",
+        "editoria": "política",
+        "destaque": "multa diária",
+        "imagens": [
+          "bank building facade in Brazil",
+          "modern bank entrance exterior"
+        ],
+        "imagem_ia": "Bank building facade in Brazil with a large entrance and modern glass architecture, overcast day",
+        "contexto": "para bancos que negarem serviços a políticos",
+        "imagem_prompt": "bank building facade in Brazil"
+      }
+    ],
+    "titulo": "São Paulo tem trânsito de mil quilômetros após temporal | Giro 60",
+    "descricao": "Temporal em São Paulo provoca alagamentos e mais de mil quilômetros de lentidão. Confira as principais notícias desta manhã no Giro 60.",
+    "pergunta": "Você enfrentou o trânsito em São Paulo ontem? 👇",
+    "hashtags": [
+      "saopaulo",
+      "transito",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 52,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-17T08:37:11.921Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-17T08:44:43.665Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-17T08:44:53.223Z",
+      "acao": "revisor: aprovar depois de 1 correção(ões)"
+    },
+    {
+      "ts": "2026-12-17T08:44:53.226Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-17T08:44:53.227Z",
+      "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-17T08:51:20.001Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-17T08:51:20.004Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-17T08:51:20.006Z",
+      "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-17T08:51:42.148Z",
+      "acao": "agendado para 2026-12-17T10:30:00.000Z"
+    },
+    {
+      "ts": "2026-12-17T08:51:47.024Z",
+      "acao": "tiktok agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-17T08:51:48.024Z",
+      "acao": "youtube agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-17T10:31:29.570Z",
+      "acao": "publicado no instagram"
+    },
+    {
+      "ts": "2026-12-17T10:31:39.670Z",
+      "acao": "publicado no facebook"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 1,
+    "passos": [
+      "ajustar (2 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-17T08:44:53.223Z"
+  },
+  "versao": 2,
+  "aprovada_em": "2026-12-17T08:44:53.226Z",
+  "producao_pedida": "2026-12-17T08:44:53.226Z",
+  "video": {
+    "produzido_em": "2026-12-17T08:51:20.001Z",
+    "duracao": 48.25,
+    "tamanho_mb": 8.1,
+    "file_id": "BAACAgEAAxkDAAIBMmsjooZC131IW3VUG2AivUqXkg3IAAKlCAACYxggRXxXoJmgoMwcPQQ",
+    "telegram_msg": 306,
+    "prompts": [
+      "teenager driving a car with adult supervisor",
+      "driving school car interior dashboard",
+      "teenager driving a car with adult supervisor"
+    ],
+    "minutos_producao": 5.3,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [
+        {
+          "id": "pixabayv:2165",
+          "banco": "video",
+          "credito": "Pixabay / VariousPhotography",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "pixabay:1866521",
+          "banco": "pixabay",
+          "credito": "Pixabay / Pexels",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "pixabay:7614510",
+          "banco": "pixabay",
+          "credito": "Pixabay / roro93380",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      []
+    ],
+    "creditos": [
+      "Pixabay / VariousPhotography",
+      "Pixabay / Pexels",
+      "Pixabay / roro93380"
+    ],
+    "aprovado_em": "2026-12-17T08:51:20.004Z"
+  },
+  "mensagens": [
+    306
+  ],
+  "buffer_auto": {
+    "tiktok": {
+      "id": "6b23a2a292ff9b69bfb2e57f",
+      "quando": "2026-12-17T10:30:00.000Z",
+      "conta": "canalgiro60",
+      "criado_em": "2026-12-17T08:51:47.024Z"
+    },
+    "youtube": {
+      "id": "6b23a2a3ab6e7f6c76b5e43d",
+      "quando": "2026-12-17T10:30:00.000Z",
+      "conta": "Giro 60",
+      "criado_em": "2026-12-17T08:51:48.024Z"
+    }
+  },
+  "redes": {
+    "instagram": {
+      "id": "18155767663480093",
+      "permalink": "https://www.instagram.com/reel/DhC9_2dh2qM/",
+      "quando": "2026-12-17T10:31:23+0000"
+    },
+    "facebook": {
+      "id": "1908995453612065",
+      "permalink": "https://www.facebook.com/reel/1908995453612065/",
+      "quando": "2026-12-17T10:31:39.670Z"
+    }
+  }
+}

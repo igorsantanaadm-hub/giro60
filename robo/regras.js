@@ -217,8 +217,27 @@ const FECHAMENTO_FALA = 'Esse foi o Giro 60. Siga o canal para o próximo giro.'
 const SERIES = {
   manha: { nome: 'Giro da manhã', fala: 'Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.', tela: 'À noite tem o *resumo do dia*' },
   noite: { nome: 'Resumo do dia', fala: 'Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.', tela: 'Amanhã cedo tem *mais*' },
+  // 🔎 checagem do que viralizou (15/12/2026): o fecho pede para mandar a quem recebeu a história (é o que espalha o vídeo)
+  viral: { nome: 'Checagem do viral', fala: 'Manda esse vídeo pra quem recebeu essa história. E segue o Giro 60.', tela: 'Manda pra quem *recebeu*' },
 };
-const serieDaEdicao = nomeEdicao => /manh/.test(norm(nomeEdicao)) ? SERIES.manha : SERIES.noite;
+const serieDaEdicao = nomeEdicao => /viral/.test(norm(nomeEdicao)) ? SERIES.viral : /manh/.test(norm(nomeEdicao)) ? SERIES.manha : SERIES.noite;
+
+// 🔎 Checagem do que viralizou (15/12/2026, base @explicadinho.br): 1 assunto, 4 capítulos com nome fixo (o código põe).
+const CAPITULOS_VIRAL = ['O susto', 'A explicação', 'Até onde vai', 'O que muda'];
+// As regras do config.yml valem para os giros; a checagem do viral troca algumas (config.yml → viral). Puro, testável.
+// "x" é a edição (ou a pauta, que guarda a edição): só muda quando ela é do formato viral.
+function cfgDoFormato(cfg, x) {
+  const ed = x && x.edicao ? x.edicao : x;
+  if (!ed || ed.formato !== 'viral') return cfg;
+  const v = cfg.viral || {};
+  return Object.assign({}, cfg, {
+    fontes: (cfg.fontes || []).concat(v.fontes || []),          // as agências de checagem entram junto com os feeds de sempre
+    janela_horas: v.janela_horas || 48,                          // o viral pode ter 1 ou 2 dias
+    noticias_por_giro: 2, noticias_minimo: 1, cenas_por_noticia: CAPITULOS_VIRAL.length,
+    candidatas_checadas: v.candidatas_checadas || 6, candidatas_extras: v.candidatas_extras || 4,
+    duracao_min_seg: v.duracao_min_seg || 70, duracao_max_seg: v.duracao_max_seg || 110,
+  });
+}
 const FECHAMENTO_TELA = 'Siga o *Giro 60*';
 // O nome do canal é sempre "Giro 60": a regra de "número por extenso" fazia a IA escrever "Giro sessenta" no título
 const corrigeNome = s => typeof s === 'string' ? s.replace(/giro\s+sessenta/gi, 'Giro 60') : s;
@@ -343,6 +362,6 @@ function legendaRede(pauta, rede) {
 module.exports = {
   norm, palavras, host, limpa, naoConta, ehOficial, ehReconhecido, RECONHECIDOS, grupoSite, nomeVeiculo, emPortugues, chaves, mesmoAssunto, relevantes,
   dec, lerRss, naoENoticia, intercalar, STATUS, aplicarRegras, fontesUsadas, escolherNoticias,
-  PALAVRAS_POR_SEG, FECHAMENTO_FALA, FECHAMENTO_TELA, SERIES, serieDaEdicao, nomeDoCanal, estimarDuracao, numeros, travas,
+  PALAVRAS_POR_SEG, FECHAMENTO_FALA, FECHAMENTO_TELA, SERIES, serieDaEdicao, CAPITULOS_VIRAL, cfgDoFormato, nomeDoCanal, estimarDuracao, numeros, travas,
   legendaRede, hashtagsFinais, fontesDoGiro, fontesParaMostrar, AVISO_IA,
 };

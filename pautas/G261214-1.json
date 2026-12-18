@@ -1,0 +1,804 @@
+{
+  "id": "G261214-1",
+  "criada_em": "2026-12-14T13:57:46.097Z",
+  "status": "video_aprovado",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-12-14T21:30:00.000Z"
+  },
+  "vence_em": "2026-12-14T22:57:46.097Z",
+  "tema": "Prazo para pagamento da segunda parcela do décimo terceiro termina nesta semana · Polícia Federal passa a exigir conta no gov.br para emitir passaportes · Rio Grande do Sul recebe alerta de grande perigo para tempestades · Governo envia projeto para combater supersalários ao Congresso",
+  "noticias": [
+    {
+      "manchete": "Rio Grande do Sul tem aviso de grande perigo de tempestades",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-grande-do-sul-tem-aviso-de-grande-perigo-de-tempestades",
+      "assunto": "Rio Grande do Sul recebe alerta de grande perigo para tempestades",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Inmet emitiu um alerta vermelho de tempestade para o Rio Grande do Sul, com previsão de chuvas superiores a 100 mm e ventos acima de 100 km/h.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              4,
+              5,
+              6
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "ndmais.com.br",
+              "istoe.com.br",
+              "Exame",
+              "Veja"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O aviso meteorológico aponta risco de alagamentos, quedas de árvores, estragos em plantações, danos em edificações e falta de energia.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ndmais.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Santa Catarina e Paraná também foram colocados sob alerta laranja para tempestades.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ndmais.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Inmet emitiu um alerta vermelho de tempestade para o Rio Grande do Sul, indicando risco de chuvas intensas superiores a 100 mm e ventos acima de 100 km/h.",
+        "ressalvas": "A previsão abrange o período entre domingo (13) e segunda-feira (14/12/2026).",
+        "lados": "",
+        "data_do_fato": "13/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está devidamente confirmado por matérias recentes e fontes oficiais.",
+        "ajustes": [
+          "rebaixei \"O aviso meteorológico aponta risco de alagamentos,…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"Santa Catarina e Paraná também foram colocados sob…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "RS entra em alerta vermelho de tempestade com risco de alagamentos, granizo e ventos acima de 100 km/h enquanto outros dois estados estão em alerta laranja",
+          "url": "https://ndmais.com.br/tempo/alerta-vermelho-tempestade-rs-alerta-laranja-sc-pr",
+          "dominio": "ndmais.com.br",
+          "data": "Sun, 13 Dec 2026 13:13:35 GMT",
+          "trecho": "Este resumo foi útil?Sim Não Obrigado pela avaliação. Resumo e áudio gerados por inteligência artificial a partir do texto desta matéria. Image 10: Mapa geográfico do Rio Grande do Sul e fronteiras vizinhas com uma grande mancha vermelha cobrindo as regiões oeste, central e sul do estado. Cidades como Uruguaiana, Santa Maria, Bagé e Ijuí aparecem dentro da área vermelha.Mapa do Inmet indica extensa área em alerta vermelho para tempestades severas no Rio Grande do Sul Foto: Reprodução/Inmet [...] O Inmet (Instituto Nacional de Meteorologia) emitiu um alerta vermelho de tempestade para o Rio Grande do Sul. O aviso passa a valer a partir das 21h deste domingo (13) até às 9h de segunda-feira (14). O alerta vermelho inclui chuva superior a 100 mm, risco de granizo e ventos superiores a 100 km/h. Conteúdos em alta [...] Alerta vermelho de tempestade inclui alagamentos e quedas de árvores Desli",
+          "completo": "Navegar para o conteúdo principal da página Menu ![Image 4: Logo - ND Mais](https://ndmais.com.br/ \"ND Mais\") ND PlayBusca Últimas notícias Stories Santa Catarina Grande Florianópolis Joinville e Norte de SC Blumenau e Vale do Itajaí Itajaí e Litoral Norte de SC Chapecó e Oeste de SC Criciúma e Sul de SC Lages e Serra de SC Brasil Brasília São Paulo Política Economia Publicações Legais Jornal ND Image 5: Logo - ND MaisFechar ![Image 6: ND Play](https://ndmais.com.br/nd-play/ \"ND Play\") Página Inicial Últimas notícias Brasil Brasília São Paulo Mundo Santa Catarina Grande Florianópolis Joinville e Norte de SC Blumenau e Vale do Itajaí Itajaí e Litoral Norte de SC Chapecó e Oeste de SC Criciúma e Sul de SC Lages e Serra de SC Colunistas Notícias Política Eleições 2026 Apuração e resultados Candidatos Notícias das Eleições 2026 Economia Agronegócios Negócios Finanças Pessoais Justiça Segurança Saúde Infraestrutura Educação Turismo Cidadania Tecnologia Meio Ambiente Animais Carros Ciência e Espaço Mundo Obituário Serviços Empregos e Concursos Indicadores Loterias Tempo Trânsito Transportes Estilo de Vida Arquitetura e Decoração Bem-estar Casa e Jardinagem Comportamento Gastronomia Receitas Moda e Beleza Pets Religião Entretenimento ND Mais Pop Astrologia Famosos Internet Novelas Reality Shows A Fazenda Casa do Patrão BBB Séries TV Cultura Cinema Dança Literatura Música Teatro Esportes Copa do Mundo Futebol Avaí Barra FC Brusque FC Chapecoense Concórdia Atlético Clube Criciúma EC Figueirense Hercílio Luz FC Inter de Lages Joinville Esporte Clube Marcílio Dias Nação Araquari Futsal Basquete Automobilismo Surfe Lutas Vôlei Esportes Radicais Esportes Olímpicos Outros Esportes Projetos especiais 150 anos da Imigração Italiana ACIF ACORS ACATS – Apaixonados por supermercado ADS Drones Agrícolas AgroAcademy Agro, saúde e cooperação Anoreg/SC: segurança sem burocracia Bicentenário da Imigração Alemã no Brasil Blumenau 176 anos CBA Empreendimentos Cidade para Pessoas Colorindo Histórias Copa NDTV Cota empreendimentos Decora Mais Destino Inverno 2026 Dimas Direitos da Criança e do Adolescente – Blumenau Direitos dos Idosos – Blumenau Engenhação Estilo Beiramar Feira CasaPronta Festival de Dança de Joinville Help Emergências Médicas Imbralit Intelbras IPM Sistemas Jurerê in Khronos Maratona da Solidariedade Mercado Imobiliário Ibagy No Fim do Dia Nexti Nossas Empresas Grandes Histórias Oeste Itajaí Nossas Raízes Novidades do Grupo ND OAB-SC Prefeitura de Florianópolis Ricco Samart Incorporadora Saúde Mais SC 500 anos SC saudável – sabor à mesa Segurança Energética Soluções ambientais Tá rolando no Beto Carrero Terraza Urbanismo Trabalhe na Indústria TV Inova SC Univali Ver Mais Gourmet Vivacorp Viver Mais, Viver Bem NDTV Record SC no ar Balanço Geral Balanço Geral Florianópolis Balanço Geral Blumenau Balanço Geral Criciúma Balanço Geral Itajaí Balanço Geral Joinville Balanço Geral Oeste Tribuna do Povo Blumenau Tribuna do Povo Joinville Ver Mais Ver Mais Blumenau Ver Mais Criciúma Ver Mais Itajaí Ver Mais Joinville Ver Mais Oeste A Hora da Venenosa Cidade Alerta SC ND Notícias Clube da Bola Central do Tempo Canta+ 2ª temporada 1ª temporada Anita: Amor, Luta e Liberdade Documentário Viva Açores! Jornal ND Leia o Jornal ND Digital Assine o Jornal ND Blog do Jornal ND Clube ND – Benefícios do Jornal ND Editoriais do Jornal ND Artigos do Jornal ND Charges do Jornal ND Publicações Legais do Jornal ND Acervo Histórico do Jornal ND Publicações Legais Núcleo de Dados Vitrine ![Image 7: Ícone do Google Adicione o ND Mais aos Favoritos E veja as notícias do Brasil e de SC com destaque em suas buscas no Google Adicionar](https://www.google.com/preferences/source?q=ndmais.com.br) ![Image 8: ND Mais](https://ndmais.com.br/ \"ND Mais\") Serviços › Tempo RS entra em alerta vermelho de tempestade com risco de alagamentos, granizo e ventos acima de 100 km/h enquanto outros dois estados estão em alerta laranja Alerta vermelho de tempestade coloca RS em risco para alagamentos, quedas de árvores e ventos superiores a 100 km/h 13/12/2026 às 10h13 ![Image 9: Foto do perfil do autor - Camila Eloisa](https://ndmais.com.br/autor/camila-eloisa/ \"Ver perfil - Camila Eloisa\") Camila EloisaFlorianópolis Receba as principais notícias no WhatsApp Resumo IA Entenda em 30 segundos Ouvir matéria Ouvir 2 min de áudio Anúncio Pular 1×Audio 1 1. 1 O Inmet emitiu alerta vermelho de tempestade para o Rio Grande do Sul entre domingo (13) e segunda-feira (14), com chuva superior a 100 mm e ventos acima de 100 km/h. 2. 2 O fenômeno traz grande risco de alagamentos, quedas de árvores, estragos em plantações e danos em edificações, além de transtornos no transporte público e falta de energia. 3. 3 Santa Catarina e Paraná também foram colocados sob alerta laranja para tempestades neste domingo, com previsão de acumulados de até 100 mm e ventos de até 100 km/h. Este resumo foi útil?Sim Não Obrigado pela avaliação. Resumo e áudio gerados por inteligência artificial a par",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Inmet publica aviso meteorológico de temporal para o Sul do país | Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-publica-aviso-meteorologico-de-temporal-para-o-sul-do-pais",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Tue, 08 Dec 2026 14:00:00 GMT",
+          "trecho": "Meio Ambiente Inmet publica aviso meteorológico de temporal para o Sul do país Brasília (DF), 27/06/2025 - Chuvas atingem o Rio Grande do Sul Foto: Mauricio Tonetto / Secom Mudanças repentinas na direção do vento associadas a alta umidade e calor favorecem a ocorrência de tempestades severas na Região Sul do país. A informação foi divulgada nesta terça-feira (8), pelo Instituto Nacional de Meteorologia (Inmet). [...] Nos próximos dias, pode haver ocorrência de mesovórtices. O fenômeno, como o observado em Tupanciretã (RS) no mês passado, ocorre quando há formação de uma área de rotação intensa dentro de tempestades severas ou ciclones tropicais. As áreas de instabilidade devem atingir Paraná, Santa Catarina e Rio Grande do Sul, entre hoje e o próximo domingo (13). Os maiores acumulados de chuva devem variar de região a cada dia. [...] Na quarta-feira (9), chuvas intensas acompanhadas de ",
+          "completo": "Meio Ambiente Inmet publica aviso meteorológico de temporal para o Sul do país Brasília (DF), 27/06/2025 - Chuvas atingem o Rio Grande do Sul Foto: Mauricio Tonetto / Secom Mudanças repentinas na direção do vento associadas a alta umidade e calor favorecem a ocorrência de tempestades severas na Região Sul do país. A informação foi divulgada nesta terça-feira (8), pelo Instituto Nacional de Meteorologia (Inmet). Nos próximos dias, pode haver ocorrência de mesovórtices. O fenômeno, como o observado em Tupanciretã (RS) no mês passado, ocorre quando há formação de uma área de rotação intensa dentro de tempestades severas ou ciclones tropicais. As áreas de instabilidade devem atingir Paraná, Santa Catarina e Rio Grande do Sul, entre hoje e o próximo domingo (13). Os maiores acumulados de chuva devem variar de região a cada dia. Na quarta-feira (9), chuvas intensas acompanhadas de rajadas de vento superiores a 60 quilômetros por hora (km/h) e possível queda de granizo são esperadas no centro e norte do Rio Grande do Sul, além de áreas do oeste, sudoeste e noroeste do Paraná e pontos de Santa Catarina. Os três estados estarão sob aviso meteorológico de perigo para tempestade. No Rio Grande do Sul a área de abrangência vai desde a região de fronteira com a Argentina até o litoral norte do estado. Na quinta-feira (10), o oeste, noroeste e norte do Paraná e áreas do centro e norte de Santa Catarina devem receber os maiores volumes de chuvas. Na sexta-feira (11), o Rio Grande do Sul volta a registrar fortes precipitações que também devem alcançar o oeste de Santa Catarina e o sudoeste e oeste do Paraná. No sábado (12), os três estados devem receber grandes acumulados de chuvas, especialmente as porções central, noroeste, oeste e sudoeste do Paraná, oeste de Santa Catarina e oeste e noroeste do Rio Grande do Sul. No domingo, as chuvas devem se concentrar mais sobre o estado do Rio Grande do Sul, podendo ocorrer também no oeste, noroeste e sudoeste do Paraná. Fungos O Inmet alerta que áreas de lavoura na região estão mais propícias ao desenvolvimento de doenças fúngica, entre elas a ferrugem asiática da soja. O problema pode ocorrer devido a combinação entre precipitações frequentes, elevada umidade e períodos com menor incidência de radiação solar. Fachada do centro de pesquisa biológica Instituto Butantan Brasília-DF 08/12/2026 - Na manhã dessa terça feira um homem ameaça explodir uma caminhonete estacionada em frente ao Palácio do Itamaraty, na Esplanada dos Ministérios. Foto: Marcelo Camargo/Agência Brasil A Defesa Civil do Estado de São Paulo mantém equipes técnicas presencialmente nos municípios afetados pelas chuvas e pelos ventos fortes, acompanhando de perto a evolução das ocorrências e as necessidades locais. Em articulação direta com as prefeituras, as equipes estaduais oferecem orientação técnica e apoio às ações de resposta, além de atuar na avaliação das solicitações apresentadas pelos municípios e na articulação do atendimento humanitário às famílias afetadas, em conjunto com o Fundo Social de São Paulo (FUSSP). Foto: Defesa Civil SP Brasília (DF), 27/06/2025 - Chuvas atingem o Rio Grande do Sul Foto: Mauricio Tonetto / Secom Meio Ambiente Inmet publica aviso meteorológico de temporal para o Sul do país Brasília (DF) 05/08/2026 - Comércio na Rodoviária do Plano Piloto de Brasília Foto: Fabio Rodrigues-Pozzebom/ Agência Brasil China - 25/06/2026 - Ministro da Fazenda, Dario Durigan, durante Cooperação Financeira China-Brasil: Entrega da Carta de Intenções de Emissão de Panda Bonds Foto: Divulgação/MF Economia Tesouro anuncia primeira oferta de títulos da dívida no mercado chinês Ver mais",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Inmet emite alertas de grande perigo para calor e tempestades nesta segunda; veja a previsão",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSmVCTGc4WUk1Y182cXZZTVBaQloyanZzZ2VycE03M01yaUxrYm1IMFl4TGFUUklGSWlyclpwVmJpcFBLYk9LWk5YblVXT2NHRzRfR0lQTktUR19aWTV3blZrOXZob0NyLXdOdXUzTFc4TDlEMHZfc0RsLU9URUhJWTFhaF92eGw4aWViYWwyRmJHNGhvV1VCVkk2SDc1aUd6XzllNHFKQzZDSnpEU2NnZklkTWRSenZVZTFqMFBpNzE4UDNocE5GSkJNcFpFclRCa3Ztb1NFU3ZydTFLNEpPRHVlZHk4SmtqTmMw0gH6AUFVX3lxTE10cTMwOThkY2RUT01mdFc1OGxsODc5YUlQdnFOQkIxTHF4eWhQbDZ0eDY5elljU1h2cGFOUUpKaGFLVUtlTjhFakVoZjZUWE5zdGRhMGNfSGl3N3NTMFJQNENsZ1NyWUc4RDZ2TVMxTGlUT3EtQ053SDBSZkM3NnRlaWJEeUxldkNjaXRtbkFjcUpTYTFqcUdQdlJrR3dqcTNvLUNpcm50RUx3V0w1WEptMlVSZGgzUnBhUGlrdHBJMUw4ZFNLV0dMR1kxOU44MElqY2xMdjRyR0ptMWRsQjk0UW0xRlc1VTZ6SjNXeW5oM3lMemkzaHJQWnc?oc=5",
+          "dominio": "oglobo.globo.com",
+          "data": "2026-12-14",
+          "trecho": "Inmet emite alertas de grande perigo para calor e tempestades nesta segunda; veja a previsão",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Inmet emite alerta vermelho para tempestades no RS; veja áreas de risco",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPT2RGQzFfOTB0NHp4R09zcU9wVW5fUUVQTnY2Ym0tLXFCVHF4dzgwSjRnTk1vTmVfUXBBbm5malcwaWRqTFV4enFGdDJCWDdhd050RVhNYW4zUmIzaDFqYVh0cEdGQkRaUTlqczZkU3FBX0h2eW5pb29TT2F4TVlIRWd6Q1VRUDVBbnFvUThXUVRfWVE?oc=5",
+          "dominio": "istoe.com.br",
+          "data": "2026-12-14",
+          "trecho": "Inmet emite alerta vermelho para tempestades no RS; veja áreas de risco",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Inmet alerta para tempestades em cinco estados e prevê risco máximo no RS",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZFNwbFROTS1oNmR2ejNmXzc0RUEwcU9rRVRjdWtucGoxQXQ5Zl9XeEIxSW1mZHphYl9IcVlBZUU4MnNMdWQycnhMRTlQZkhMVUY1S2MtZ0ExZ2cycEVYMVNuenNzXzJDaHJvMlA2aDNXSC1aVUg2UlBMVjZuUFQzY21ZSlJQSVVzRGw5Z042Q1YxOEEzNExlSkdrUktzU3dm?oc=5",
+          "dominio": "exame.com",
+          "data": "2026-12-13",
+          "trecho": "Inmet alerta para tempestades em cinco estados e prevê risco máximo no RS",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Alerta vermelho de tempestade para o Rio Grande do Sul é emitido pelo Inmet",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM24xaEE2X2RBd2JoOHBETG9IOFQ1ZThya3p3dlRlQ2dRTE9GajdzaC1zQnJCeHpRYWZnUXU4OGdlaTVvdmtnMVN2WnJVMm8zM3l2S0FPQ0tkS1J2dFZUSGFSZ3lwRWVJZVR1VlN2cDF0NVNha19la0tOV3NhbkRFZEdmOElmZE84QndYdFo3UzZPVTNWVVF6WmZzYmM4UGo5RTZSS3FuNG91cUFGZEE?oc=5",
+          "dominio": "veja.abril.com.br",
+          "data": "2026-12-13",
+          "trecho": "Alerta vermelho de tempestade para o Rio Grande do Sul é emitido pelo Inmet",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "13º salário: prazo para pagamento da 2ª parcela termina nesta semana; calculadora mostra o valor a receber",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/14/13o-salario-prazo-para-pagamento-da-2a-parcela-termina-nesta-semana-calculadora-mostra-o-valor-a-receber.ghtml",
+      "assunto": "Prazo para pagamento da segunda parcela do décimo terceiro termina nesta semana",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O prazo para o pagamento da segunda parcela do décimo terceiro salário termina nesta semana, com limite em 18 de dezembro de 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "nsctotal.com.br",
+              "correio24horas.com.br",
+              "g1",
+              "metro1.com.br",
+              "Metrópoles"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "Embora o prazo legal termine em 20 de dezembro, a data limite é antecipada para sexta-feira por cair em um domingo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "nsctotal.com.br",
+              "correio24horas.com.br",
+              "Metrópoles"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O prazo para o pagamento da segunda parcela do 13º salário termina nesta semana, devendo ser quitado pelas empresas até sexta-feira (18 de dezembro de 2026).",
+        "ressalvas": "O prazo legal final é 20 de dezembro, mas é antecipado por cair em dia não útil.",
+        "lados": "",
+        "data_do_fato": "14/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato é recente, amplamente confirmado pelas matérias fornecidas e cumpre os critérios para publicação.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Segunda parcela do 13º salário cai mais cedo nesta semana, mas será ...",
+          "url": "https://www.nsctotal.com.br/economia/segunda-parcela-do-13o-salario-cai-mais-cedo-nesta-semana-mas-sera-menor-que-a-primeira-veja-calculo",
+          "dominio": "nsctotal.com.br",
+          "data": "Mon, 14 Dec 2026 10:00:00 GMT",
+          "trecho": "Veja as datas de pagamento do décimo terceiro salário em 2026 · Primeira parcela: até 30 de novembro de 2026; · Segunda parcela: até 18 de dezembro de 2026.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Segunda parcela do 13° tem que ser paga até sexta",
+          "url": "https://www.correio24horas.com.br/brasil/segunda-parcela-do-13-tem-que-ser-paga-ate-sexta-veja-as-principais-duvidas-dos-trabalhadores-sobre-o-beneficio-1226",
+          "dominio": "correio24horas.com.br",
+          "data": "Mon, 14 Dec 2026 08:00:00 GMT",
+          "trecho": "A segunda parcela do décimo terceiro salário deve ser paga até a próxima sexta-feira (18). Embora o prazo legal termine em 20 de dezembro, neste ano a data",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "13º salário: prazo para pagamento da 2ª parcela termina nesta semana - G1",
+          "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/14/13o-salario-prazo-para-pagamento-da-2a-parcela-termina-nesta-semana-calculadora-mostra-o-valor-a-receber.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Mon, 14 Dec 2026 11:00:00 GMT",
+          "trecho": "Última parcela do benefício deve ser depositada até esta sexta-feira (18). Trabalhadores podem usar calculadora do g1 para estimar o valor líquido e conferir se",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Segunda parcela do 13º salário termina nesta semana - Metro 1",
+          "url": "https://www.metro1.com.br/noticias/economia/192799,segunda-parcela-do-13o-salario-termina-nesta-semana",
+          "dominio": "metro1.com.br",
+          "data": "Mon, 14 Dec 2026 12:00:00 GMT",
+          "trecho": "As empresas têm até esta sexta-feira (18) para concluir o pagamento da segunda parcela do 13º salário aos funcionários contratados pelo regime de carteira",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Segunda parcela do 13º salário será paga antecipadamente nesta ...",
+          "url": "https://www.metropoles.com/brasil/segunda-parcela-13o-salario-sera-paga-antecipadamente-nesta-semana",
+          "dominio": "metropoles.com",
+          "data": "Mon, 14 Dec 2026 10:00:00 GMT",
+          "trecho": "Prazo de pagamento: a segunda parcela do 13º salário deve ser quitada até 18 de dezembro; Os trabalhadores brasileiros têm até 20 de dezembro para receber a",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "PF passa a exigir conta no gov.br para emissão de passaporte, inclusive de crianças; veja o que muda",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/14/pf-passa-a-exigir-conta-no-govbr-para-emissao-de-passaporte-inclusive-de-criancas-veja-o-que-muda.ghtml",
+      "assunto": "Polícia Federal passa a exigir conta no gov.br para emitir passaportes",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Polícia Federal passa a exigir conta no gov.br para a emissão de passaporte, inclusive para crianças.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "O Globo",
+              "mercadoeeventos.com.br",
+              "CNN Brasil",
+              "portaltela.com",
+              "ncnews.com.br",
+              "aliadosbrasiloficial.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A nova exigência entra em vigor a partir de 14 de dezembro de 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "O Globo",
+              "mercadoeeventos.com.br",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "A Polícia Federal passa a exigir conta no gov.br para a emissão de passaporte, incluindo crianças, a partir de 14 de dezembro de 2026.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "14/12/2026",
+        "veredito": "PASSA",
+        "motivo": "Fato recente, confirmado por múltiplas fontes e manchetes sem divergências.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Polícia Federal exigirá conta no gov.br para emissão de passaporte ...",
+          "url": "https://oglobo.globo.com/economia/noticia/2026/12/11/policia-federal-exigira-conta-no-govbr-para-emissao-de-passaporte-para-adultos-e-criancas-veja-a-partir-de-quando.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Fri, 11 Dec 2026 13:00:00 GMT",
+          "trecho": "A Polícia Federal (PF) passará a exigir uma conta própria no gov.br para quem solicitar a emissão de passaporte no Brasil. A mudança entra em vigor em 14 de",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Brasileiros terão novas exigências para emitir passaporte a partir desta ...",
+          "url": "https://www.mercadoeeventos.com.br/noticias/politica/brasileiros-terao-novas-exigencias-para-emitir-passaporte-a-partir-desta-segunda-14",
+          "dominio": "mercadoeeventos.com.br",
+          "data": "Mon, 14 Dec 2026 11:00:00 GMT",
+          "trecho": "A Polícia Federal (PF) adotou um formulário eletrônico integrado à plataforma Gov.br, que exige que todos os solicitantes tenham uma conta individual com",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "PF fará novas exigências para emissão de passaporte a partir de hoje; veja",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxON3hFbmozdEVCNUFNc3hOeF82NW1rMVd6VFUtMmNDbjhUTklJLXh2cHIxcGZBQXFOeU1uX1dJbWowclVmOE4zaVRLU2dIM245NG5Lbmg0UFp1R1Z3aDVhbnRLS0JtWmVEVEpCa05XNXoySkpuZWdPbkhfTEl0QndUdldNVHUwcE1ITUdnR3lWT2hsdlVfZ0R6UFRQY3JDVzZVRXozVUFnWmswcDZGUVZCV2dQOFFyWVFHcURN?oc=5",
+          "dominio": "cnnbrasil.com.br",
+          "data": "2026-12-14",
+          "trecho": "PF fará novas exigências para emissão de passaporte a partir de hoje; veja",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "PF passa a exigir conta gov.br para emissão de passaporte; veja mudanças",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWUtkZFplVnY5RmFvdDdLQzRaSWQ5dTVSb2UxQ0pfZnI1SndSeFlEdU14Q3FFY1hvSkRYRjljSXNPOUZoN09XQW5ySzFkWDc3dHpqU2RNaTBZSXdOR1JzTXBjZlRqRlQ2NUVqNmlEdm9JdHVXdFBCTnJoTU53dzktQi1hU2hlSExTMVdGTHZKVUd3VXRU?oc=5",
+          "dominio": "portaltela.com",
+          "data": "2026-12-14",
+          "trecho": "PF passa a exigir conta gov.br para emissão de passaporte; veja mudanças",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Criança precisa ter conta gov.br para tirar passaporte? Veja o que muda com nova regra da PF",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTk1RbV9IVDkzdWNyV0hFM2t3Rjg1eFQ4SWw2bWFudkdwMml3QWlZMlEtZnlyWUFsMkZLa0FfYk9FSnROX254M0ticzhLeE5FUFZMM08xUmNqWm1VMmVscEpxNWpVUU5JeXpnanQ5MGRUTXdwN2hJaGx4MkJCd2QxS09FUGpqMkRKNzludGZJUEFRQzRnUGNsQnJiX0Nsc0ZEN1cwenlCUENnRGJSWWdraTdxay1KVDJNMkRLUldRMWQwZmM?oc=5",
+          "dominio": "ncnews.com.br",
+          "data": "2026-12-14",
+          "trecho": "Criança precisa ter conta gov.br para tirar passaporte? Veja o que muda com nova regra da PF",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Polícia Federal exigirá conta no gov.br para emissão de passaporte para adultos e crianças; veja a partir de quando",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOY0tYcEUtb1dsR0JxOTZXYVdTRUtVdmxWa3JZSm9LYlo3WThodVpYbGRYbDRWSDBNMzF0MXJUbE1TcHRpNHFrc3FPaW5sTXFURmJEekk2d29sS3d6WW5aRTI4NzE3UUFHX2dxMEdCTnRjanM1Q1JORGFlOFNNTUlxT3JIMno1dmRtRUUtQk5QSHRiakFtS3V1c2NOb2NtQndiR3BnREJuZlozNmZNejJuSXZPaHNkYlVTbURJYW5PMEZSdllCLTdVUUo2bTRCX3lSUEVBZ054RVQyWkxlV0diT3ZnWGZaLW1VNmVVU1YwY2dtSWJx?oc=5",
+          "dominio": "aliadosbrasiloficial.com.br",
+          "data": "2026-12-14",
+          "trecho": "Polícia Federal exigirá conta no gov.br para emissão de passaporte para adultos e crianças; veja a partir de quando",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Governo deve encaminhar projeto para combater supersalários ao Congresso nesta segunda, diz ministro",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/14/durigan-diz-que-governo-deve-encaminhar-projeto-para-combater-supersalarios-ao-congresso-nesta-segunda.ghtml",
+      "assunto": "Governo envia projeto para combater supersalários ao Congresso",
+      "editoria": "economia",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O presidente Lula declarou que o governo deve enviar um projeto de lei ao Congresso Nacional nesta segunda-feira (14) para combater e acabar com os supersalários no serviço público.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "cartacapital.com.br",
+              "broadcast.com.br",
+              "CNN Brasil",
+              "osul.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O anúncio foi reforçado durante live com o deputado federal André Janones, após ter sido mencionado anteriormente durante a cerimônia de diplomação de Lula no TSE.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "cartacapital.com.br",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O presidente Lula afirmou que enviará um projeto de lei ao Congresso Nacional nesta segunda-feira (14) para combater os supersalários no serviço público.",
+        "ressalvas": "O envio do projeto é uma intenção anunciada pelo Executivo e depende de protocolo formal no Legislativo.",
+        "lados": "",
+        "data_do_fato": "14/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias com base nas declarações do próprio presidente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Lula defende reforma política e propõe projeto contra supersalários",
+          "url": "https://www.cartacapital.com.br/politica/diplomado-lula-defende-reforma-politica-e-promete-enviar-projeto-contra-supersalarios-ao-congresso",
+          "dominio": "cartacapital.com.br",
+          "data": "Thu, 10 Dec 2026 22:30:42 GMT",
+          "trecho": "Diplomado, Lula defende reforma política e promete enviar projeto contra supersalários ao Congresso ApoieSiga-nos no Seguir no Google News Diplomado nesta quinta-feira 10 para um quarto mandato à frente da Presidência da República, Lula (PT) afirmou que uma reforma no sistema político brasileiro estará entre as prioridades de seu próximo governo e anunciou a intenção de enviar ao Congresso, ainda nesta semana, um projeto de combate aos supersalários no funcionalismo público. [...] Durante o discurso, o petista se dirigiu ao presidente do Senado, Davi Alcolumbre (União-AP), e afirmou contar com o apoio do Legislativo para promover uma reforma política. Lula criticou o atual modelo de financiamento de partidos e campanhas eleitorais. Segundo o presidente, é necessário que os parlamentares saibam de onde vêm os recursos que financiam suas atividades políticas, pois “dinheiro fácil ou sem sa",
+          "completo": "Política Diplomado, Lula defende reforma política e promete enviar projeto contra supersalários ao Congresso O presidente criticou os fundos eleitoral e partidário e pediu o apoio do Legislativo para promover mudanças 10.12.2026 19h30 Helena PrestesDiplomado, Lula defende reforma política e promete enviar projeto contra supersalários ao Congresso Diplomado, Lula defende reforma política e promete enviar projeto contra supersalários ao Congresso ApoieSiga-nos no Seguir no Google News Diplomado nesta quinta-feira 10 para um quarto mandato à frente da Presidência da República, Lula (PT) afirmou que uma reforma no sistema político brasileiro estará entre as prioridades de seu próximo governo e anunciou a intenção de enviar ao Congresso, ainda nesta semana, um projeto de combate aos supersalários no funcionalismo público. Durante o discurso, o petista se dirigiu ao presidente do Senado, Davi Alcolumbre (União-AP), e afirmou contar com o apoio do Legislativo para promover uma reforma política. Lula criticou o atual modelo de financiamento de partidos e campanhas eleitorais. Segundo o presidente, é necessário que os parlamentares saibam de onde vêm os recursos que financiam suas atividades políticas, pois “dinheiro fácil ou sem sacrifício nunca ajudou ninguém”. Adicionar aos Favoritos no GoogleFavorito adicionado no Google Receba,Inscreva-se em primeira mão , as principais notícias da CartaCapital no seu WhatsApp! “Eu sou um homem que não concordo com Fundo Eleitoral ou Fundo Partidário, isso levou a política à promiscuidade. E eu acho que a gente precisa moralizar a política para que o povo volte a respeitar”, disse. A declaração ocorre no mesmo dia em que o Senado aprovou, em dois turnos, a Proposta de Emenda à Constituição (PEC) do ajuste fiscal, que prevê a redução dos recursos do Fundo Eleitoral quando acionados os mecanismos de contenção de despesas públicas. O texto, que ainda será analisado pela Câmara dos Deputados, também abre caminho para a retomada do financiamento empresarial de campanhas eleitorais, modalidade declarada inconstitucional pelo Supremo Tribunal Federal em 2015. A cerimônia, conduzida pelo presidente do Tribunal Superior Eleitoral (TSE), Kassio Nunes Marques , reuniu mais de mil convidados. Lula discursou por cerca de 40 minutos e permaneceu durante boa parte da solenidade de óculos escuros, em razão de uma cirurgia nas pálpebras realizada no último sábado 5. Quarto mandato Em seu discurso, Lula relembrou sua trajetória no movimento sindical e as disputas eleitorais das quais participou ao longo de sua carreira. O petista também afirmou que o quarto mandato marca o encerramento de um ciclo de sua vida política e dedicou o diploma às mulheres e aos jovens. O presidente saiu em defesa da segurança das urnas eletrônicas e fez referência à tentativa de golpe de Estado que se seguiu à derrota de Jair Bolsonaro (PL) nas eleições de 2022. Diplomado ao lado do vice-presidente Geraldo Alckmin (PSB), Lula está formalmente habilitado a assumir o novo mandato. Na última sexta-feira 4, o TSE aprovou, por unanimidade e sem ressalvas, as contas de campanha da chapa. A posse acontece no dia 5 de janeiro de 2027, em conformidade com a emenda constitucional promulgada em 2021 que alterou a data de início dos mandatos presidenciais. O presidente Lula (PT) ao lado do vice-presidente Geraldo Alckmin (PSB). Foto: Sergio Lima/AFP Apoie o jornalismo que chama as coisas pelo nome Muita gente esqueceu o que escreveu, disse ou defendeu. Nós não. O compromisso de CartaCapital com os princípios do bom jornalismo permanece o mesmo. O combate à desigualdade nos importa. A denúncia das injustiças importa. Importa uma democracia digna do nome. Importa o apego à verdade factual e a honestidade. Estamos aqui, há mais de 30 anos, porque nos importamos. Como nossos fiéis leitores, CartaCapital segue atenta. Se o bom jornalismo também importa para você, nos ajude a seguir lutando. Assine a edição semanal de CartaCapital ou contribua com o quanto puder. Leia também Justiça TSE inicia diplomação de Lula e Alckmin; saiba os próximos passos Por Helena Prestes Justiça TSE inicia diplomação de Lula e Alckmin; saiba os próximos passos Por Helena Prestes Economia Senado aprova a PEC do ajuste fiscal de Lula Por Vinícius Nunes",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Lula diz que vai mandar projeto sobre supersalários ao Congresso na ...",
+          "url": "https://www.broadcast.com.br/news/lula-diz-que-vai-mandar-projeto-sobre-supersalarios-ao-congresso-na-segunda",
+          "dominio": "broadcast.com.br",
+          "data": "Sat, 12 Dec 2026 14:00:00 GMT",
+          "trecho": "O presidente Lula disse que vai mandar um projeto de lei ao Congresso na segunda-feira para acabar com os supersalários no serviço público.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Lula diz que enviará projeto sobre supersalários na segunda-feira (14) | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/lula-diz-que-enviara-projeto-sobre-supersalarios-na-segunda-feira-14",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Sat, 12 Dec 2026 14:59:21 GMT",
+          "trecho": "Lula diz que enviará projeto sobre supersalários na segunda-feira (14) O presidente Luiz Inácio Lula da Silva (PT) anunciou neste sábado (12) que deve enviar na segunda-feira (14) um projeto de lei ao Congresso Nacional sobre os altos salários no serviço público do país. \"Se prepare que eu vou mandar essa segunda-feira, eu vou mandar para o Congresso um projeto de lei, sabe, acabando com os altos salários desse país\", disse. [...] O petista anunciou a decisão durante live com o deputado federal André Janones (Rede-MG), no Palácio da Alvorada. As transmissões ao vivo com o parlamentar fazem parte da nova estratégia de comunicação do governo. [...] Na quinta-feira (10), durante sua cerimônia de diplomação, Lula já havia dito que o governo avançaria com o envio da proposta. O corte nos chamados \"supersalários\" é uma das medidas defendidas por aliados do governo para reequilibrar as contas p",
+          "completo": "Lula diz que enviará projeto sobre supersalários na segunda-feira (14) Presidente anunciou envio da proposta durante live com o deputado federal André Janones (Rede-MG); projeto de lei deve ser enviado durante o fim do ano legislativo no Congresso Leticia Martins, da CNN Brasil, Letícia Corrêa, da CNN Brasil\\ , São Paulo e Brasília O presidente Luiz Inácio Lula da Silva (PT) anunciou neste sábado (12) que deve enviar na segunda-feira (14) um projeto de lei ao Congresso Nacional sobre os altos salários no serviço público do país. \"Se prepare que eu vou mandar essa segunda-feira, eu vou mandar para o Congresso um projeto de lei, sabe, acabando com os altos salários desse país\", disse. O petista anunciou a decisão durante live com o deputado federal André Janones (Rede-MG), no Palácio da Alvorada. As transmissões ao vivo com o parlamentar fazem parte da nova estratégia de comunicação do governo. Atualmente, o teto constitucional do funcionalismo é de R$ 46.366,19 mensais , valor equivalente ao salário dos ministros do STF (Supremo Tribunal Federal). O pagamento de benefícios e verbas indenizatórias, conhecidos como “penduricalhos” , permite, contudo, que servidores e integrantes dos Poderes recebam acima desse limite. Na quinta-feira (10), durante sua cerimônia de diplomação, Lula já havia dito que o governo avançaria com o envio da proposta. O corte nos chamados \"supersalários\" é uma das medidas defendidas por aliados do governo para reequilibrar as contas públicas. Na cerimônia, Lula também defendeu avançar com uma reforma política e do Judiciário em seu discurso. De acordo com ele, é necessário \"moralizar\" a política. \"Quero dizer para vocês que, nesta semana ainda, vou aproveitar o trabalho intenso que o Senado e a Câmara estão fazendo e vou mandar um projeto discutindo os altos salários no país\", declarou em discurso durante o evento no TSE (Tribunal Superior Eleitoral).",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Projeto de combate aos supersalários deve chegar ao Congresso nesta ...",
+          "url": "https://www.osul.com.br/projeto-de-combate-aos-supersalarios-deve-chegar-ao-congresso-nesta-segunda",
+          "dominio": "osul.com.br",
+          "data": "Sun, 13 Dec 2026 23:00:00 GMT",
+          "trecho": "Congresso Nacional, nesta segunda-feira (14), um projeto de lei focado na regulamentação dos supersalários do funcionalismo público.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Lula e Trump: as arestas entre os presidentes que irão se encontrar no G20",
+      "veiculo": "BBC News Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cr894jw1j95eo?at_medium=RSS&at_campaign=rss",
+      "assunto": "Lula e Trump debatem arestas políticas durante encontro no G20",
+      "editoria": "política",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O presidente Luiz Inácio Lula da Silva marcou reuniões paralelas no G20, em Miami, com os líderes da China, do México e do Canadá.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "BBC"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Lula terá um encontro bilateral com o presidente Xi Jinping e uma reunião trilateral com Claudia Sheinbaum e Mark Carney.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "BBC"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Os encontros vão discutir acordos comerciais e alinhamentos geopolíticos.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O presidente Luiz Inácio Lula da Silva marcou reuniões em paralelo à Cúpula do G20, em Miami, com os líderes da China, do México e do Canadá para discutir acordos comerciais e alinhamentos geopolíticos.",
+        "ressalvas": "Não há previsão de reunião bilateral entre Lula e Donald Trump na cúpula.",
+        "lados": "",
+        "data_do_fato": "14/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias e refere-se a eventos programados para a cúpula do G20.",
+        "ajustes": [
+          "rebaixei \"Os encontros vão discutir acordos comerciais e ali…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Lula marca reuniões com rivais de Trump em pleno G20 nos EUA | Blogs | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/blogs/americo-martins/internacional/lula-marca-reunioes-com-rivais-de-trump-em-pleno-g20-nos-eua",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Sat, 12 Dec 2026 20:32:56 GMT",
+          "trecho": "Lula marca reuniões com rivais de Trump em pleno G20 nos EUA Além disso, pode acontecer uma articulação de resistência a pontos das propostas que Trump quer ver aprovadas na declaração final do G20, o grupo das maiores economias do mundo. Brasil, China, México e Canadá estão entre os países mais atingidos pelas tarifas impostas pelo líder dos EUA em sua guerra comercial global. Todos têm motivos, portanto, para buscar pontos de convergência nas suas ações e negociações com a Casa Branca. [...] \"Problema comum\" No Planalto, a leitura é que os três enxergam Trump como um \"problema comum\", diante da tentativa do presidente norte-americano de transformar todo o continente em uma grande área de influência dos Estados Unidos. Lula e Carney se reuniram há menos de um mês em Manila, nas Filipinas, durante a cúpula da Asean, e trataram justamente de acordos comerciais. Os dois têm, hoje, a agenda",
+          "completo": "Lula marca reuniões com rivais de Trump em pleno G20 nos EUA Presidente vai discutir acordos comerciais e alinhamentos geopolíticos com os líderes da China, do México e do Canadá durante a cúpula, na semana que vem, em Miami O presidente Luiz Inácio Lula da Silva (PT) marcou reuniões com os líderes de três dos principais países rivais de Donald Trump em paralelo à Cúpula do G20, que vai acontecer na semana que vem, em Miami, nos Estados Unidos. Lula terá um encontro bilateral com o presidente Xi Jinping, da China, e uma inédita reunião trilateral com a presidente do México, Claudia Sheinbaum, e com o primeiro-ministro do Canadá, Mark Carney. Segundo a CNN Brasil apurou, os principais assuntos desses encontros serão o aumento do comércio entre esses países e um maior alinhamento dos seus interesses geopolíticos. Além disso, pode acontecer uma articulação de resistência a pontos das propostas que Trump quer ver aprovadas na declaração final do G20, o grupo das maiores economias do mundo. Brasil, China, México e Canadá estão entre os países mais atingidos pelas tarifas impostas pelo líder dos EUA em sua guerra comercial global. Todos têm motivos, portanto, para buscar pontos de convergência nas suas ações e negociações com a Casa Branca. A CNN Brasil apurou que, entre os principais pontos da reunião trilateral, estão: - discussões de acordos comerciais - ações em conjunto contra o narcotráfico e facções criminosas no continente - maior colaboração na área de defesa - políticas relacionadas a minerais críticos - e uma coordenação diplomática mais próxima entre Brasil, México e Canadá O governo brasileiro quer assinar um acordo comercial com o Canadá em no máximo seis meses e pretende acelerar os entendimentos com o México, de acordo com os mesmos interlocutores ouvidos pela CNN Brasil . O possível entendimento com os canadenses poderá ser o primeiro tratado de livre comércio negociado pelo Brasil sem a participação dos outros integrantes do Mercosul. A negociação com o México deve demorar um pouco mais. O presidente Lula afirmou no início do mês, na cúpula do Mercosul, em Montevidéu, que iria negociar sem os outros países do bloco, já que Uruguai e Argentina estão fazendo seus próprios acordos. Lula, Sheinbaum e Carney governam as três maiores economias das Américas depois dos Estados Unidos e são hoje os principais líderes progressistas do continente. \"Problema comum\" No Planalto, a leitura é que os três enxergam Trump como um \"problema comum\", diante da tentativa do presidente norte-americano de transformar todo o continente em uma grande área de influência dos Estados Unidos. Lula e Carney se reuniram há menos de um mês em Manila, nas Filipinas, durante a cúpula da Asean, e trataram justamente de acordos comerciais. Os dois têm, hoje, a agenda mais firme de resistência à política externa de Trump na região. O Canadá é alvo dos ataques mais abertos do presidente dos EUA, que chegou a ameaçar anexar o território do país vizinho. Presidente dos EUA, Donald Trump, e o primeiro-ministro do Canadá, Mark Carney • 7 de outubro de 2025 REUTERS/Evelyn Hockstein Desde 22 de agosto, Washington aplica tarifas específicas contra produtos canadenses, que se somam às sobretaxas de 50% sobre aço, alumínio e cobre. O Canadá retaliou em setembro, ao elevar para 50% suas tarifas sobre o aço e o alumínio norte-americanos, e Trump ameaça taxar em 50% os carros canadenses a partir de janeiro de 2027. Em janeiro deste ano, Carney já havia contrariado os EUA ao fechar um acordo com a China que reduziu as tarifas sobre carros elétricos do país asiático em troca de acesso ao mercado chinês para a canola canadense. Sheinbaum, por sua vez, tem uma margem de manobra bem menor do que os outros dois líderes. O México paga desde julho uma tarifa de 10% sobre parte de suas exportações, além das sobretaxas sobre metais e automóveis, e convive com a incerteza sobre o futuro do acordo de livre comércio da América do Norte, que a Casa Branca se recusou a renovar em 1º de julho. Mais de 80% das exportações mexicanas vão para os Estados Unidos, que são, de longe, o principal parceiro comercial do país. Trump e Sheinbaum na cúpula da APEC - 18.11.26 • Reprodução X/Claudia Sheinbaum O México também está mais exposto a pressões de Washington em temas como migração e combate aos cartéis. Por isso, a presidente resiste a Trump, mas evita o confronto aberto e tenta fechar ainda em dezembro um acordo para reduzir as tarifas. Mesmo com essas diferenças, interessa aos três alinhar melhor suas posições para defender uma integração maior do continente e resistir à política do secretário de Estado norte-americano, Marco Rubio, que comanda a ofensiva dos EUA sobre governos da região, da Venezuela a Cuba. Na conversa trilateral, os líderes do Brasil, do México e do Canadá também devem discutir como combater em conjunto o narcotráfico e o financiamento internacional das facções criminosas, segundo as mesmas fontes. A China também tem um papel central nesse tabul",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Lula e Trump: As feridas abertas entre os dois presidentes em encontro no ...",
+          "url": "https://www.bbc.com/portuguese/articles/cr894jw1j95eo",
+          "dominio": "bbc.com",
+          "data": "Mon, 14 Dec 2026 09:00:00 GMT",
+          "trecho": "Se por um lado, não há previsão de reunião bilateral com Trump, Lula tem encontros confirmados com o presidente da China, Xi Jinping, do México, Cláudia",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Rio Grande do Sul tem alerta vermelho para tempestade.",
+    "gancho_tela": "Alerta vermelho no RS",
+    "cenas": [
+      {
+        "noticia": 3,
+        "fala": "Alerta vermelho do Inmet para o Rio Grande do Sul. A previsão indica chuvas intensas superiores a cem milímetros e ventos acima de cem quilômetros por hora, conforme o aviso válido para o início desta semana.",
+        "tela": "Alerta vermelho de tempestade no RS",
+        "editoria": "Brasil",
+        "destaque": "100 mm",
+        "imagens": [
+          "heavy rain storm over city streets",
+          "dark storm clouds over southern brazil"
+        ],
+        "imagem_ia": "heavy rain pouring down on a city street in southern brazil with dark storm clouds overhead, dramatic lighting",
+        "contexto": "de chuva e ventos fortes no estado",
+        "imagem_prompt": "heavy rain storm over city streets"
+      },
+      {
+        "noticia": 1,
+        "fala": "E tem mais: o prazo para o pagamento da segunda parcela do décimo terceiro salário termina nesta semana. As empresas devem quitar o valor até sexta-feira, dezoito de dezembro de dois mil e vinte e seis. A data foi antecipada por cair em um domingo.",
+        "tela": "Segunda parcela do 13º até sexta",
+        "editoria": "economia",
+        "destaque": "18 de dez",
+        "imagens": [
+          "brazilian real banknotes",
+          "calendar december 2026",
+          "calculator on office desk"
+        ],
+        "imagem_ia": "a wooden office desk with a calendar showing december and a calculator next to brazilian real banknotes, soft window light",
+        "contexto": "limite para pagamento da segunda parcela",
+        "imagem_prompt": "brazilian real banknotes"
+      },
+      {
+        "noticia": 2,
+        "fala": "No Brasil: vai tirar passaporte? A Polícia Federal passou a exigir conta no gov ponto br para a emissão do documento, inclusive para crianças, a partir desta segunda-feira.",
+        "tela": "Passaporte exige conta no gov.br",
+        "editoria": "Brasil",
+        "destaque": "gov.br",
+        "imagens": [
+          "blue passport on wooden table",
+          "smartphone with government website"
+        ],
+        "imagem_ia": "a dark blue passport lying on a wooden table next to a smartphone showing a login screen, studio lighting",
+        "contexto": "",
+        "imagem_prompt": "blue passport on wooden table"
+      },
+      {
+        "noticia": 4,
+        "fala": "Agora, economia: o governo vai enviar ao Congresso Nacional um projeto de lei para combater os supersalários no serviço público, segundo afirmou o presidente Lula.",
+        "tela": "Projeto contra supersalários no Congresso",
+        "editoria": "economia",
+        "destaque": "Supersalários",
+        "imagens": [
+          "brazilian national congress building brasilia",
+          "documents on a desk with pen"
+        ],
+        "imagem_ia": "the national congress building in brasilia under a bright sunny sky with a green lawn in front",
+        "contexto": "projeto enviado ao congresso nacional",
+        "imagem_prompt": "brazilian national congress building brasilia"
+      }
+    ],
+    "titulo": "Alerta vermelho de tempestade no Rio Grande do Sul | Giro 60",
+    "descricao": "Inmet emite alerta vermelho de tempestade para o Rio Grande do Sul com chuvas intensas. Confira as principais notícias no Giro 60.",
+    "pergunta": "Você está na região afetada pelo alerta de tempestade? 👇",
+    "hashtags": [
+      "tempestade",
+      "riograndedosul",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 65,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-14T13:57:46.097Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-14T14:19:15.139Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-14T14:20:05.718Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-14T14:20:10.404Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-14T14:20:10.407Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-14T14:20:10.407Z",
+      "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-14T14:29:56.455Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-14T14:29:56.459Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-14T14:29:56.460Z",
+      "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-14T14:30:15.796Z",
+      "acao": "agendado para 2026-12-14T21:30:00.000Z"
+    },
+    {
+      "ts": "2026-12-14T14:30:21.713Z",
+      "acao": "tiktok agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-14T14:30:23.861Z",
+      "acao": "youtube agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-14T21:31:00.664Z",
+      "acao": "publicado no instagram"
+    },
+    {
+      "ts": "2026-12-14T21:31:12.218Z",
+      "acao": "publicado no facebook"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: CENA 2: No início da frase, remova a expressão \"E tem mais:\" por violar a regra de evitar lista de assuntos e manter a linguagem direta."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: CENA 2: No início da frase, remova a expressão \"E tem mais:\" por violar a regra de evitar lista de assuntos e manter a linguagem direta."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (1 problema)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-14T14:20:10.404Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-14T14:20:10.407Z",
+  "producao_pedida": "2026-12-14T14:20:10.407Z",
+  "video": {
+    "produzido_em": "2026-12-14T14:29:56.455Z",
+    "duracao": 60.083333,
+    "tamanho_mb": 6.7,
+    "file_id": "BAACAgEAAxkDAAIBJGsf_WM8v1QTiIfwWsZrgpcGV9YiAALIBwACQxYAAUVg_nEB3w_izD0E",
+    "telegram_msg": 292,
+    "prompts": [
+      "blue passport on wooden table",
+      "smartphone with government website"
+    ],
+    "minutos_producao": 7.5,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [
+        {
+          "id": "openverse:e0366063-3ada-4561-9c77-2d668719a459",
+          "banco": "openverse",
+          "credito": "rawpixel / CC0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "wikimedia:File:Smartphone Photos From Orbit.jpg",
+          "banco": "wikimedia",
+          "credito": "NASA Ames / domínio público",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      []
+    ],
+    "creditos": [
+      "rawpixel / CC0",
+      "NASA Ames / domínio público"
+    ],
+    "aprovado_em": "2026-12-14T14:29:56.459Z"
+  },
+  "mensagens": [
+    292
+  ],
+  "buffer_auto": {
+    "tiktok": {
+      "id": "6b1ffd7d19a737144a63648a",
+      "quando": "2026-12-14T21:30:00.000Z",
+      "conta": "canalgiro60",
+      "criado_em": "2026-12-14T14:30:21.713Z"
+    },
+    "youtube": {
+      "id": "6b1ffd7f4cf49780cd1149f3",
+      "quando": "2026-12-14T21:30:00.000Z",
+      "conta": "Giro 60",
+      "criado_em": "2026-12-14T14:30:23.861Z"
+    }
+  },
+  "redes": {
+    "instagram": {
+      "id": "18353626540254151",
+      "permalink": "https://www.instagram.com/reel/Dg8bE3LThtO/",
+      "quando": "2026-12-14T21:30:54+0000"
+    },
+    "facebook": {
+      "id": "29122729020762921",
+      "permalink": "https://www.facebook.com/reel/29122729020762921/",
+      "quando": "2026-12-14T21:31:12.218Z"
+    }
+  }
+}

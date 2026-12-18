@@ -1,0 +1,450 @@
+{
+  "id": "G261217-2",
+  "criada_em": "2026-12-17T13:37:14.922Z",
+  "status": "video_aprovado",
+  "categoria": "viral",
+  "edicao": {
+    "nome": "checagem do viral",
+    "texto": "12:30",
+    "publicar_em": "2026-12-17T15:30:00.000Z",
+    "formato": "viral",
+    "largada": "2026-12-17T13:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-17T22:37:14.922Z",
+  "tema": "Ford do Brasil faz recall de SUV Territory por risco de incêndio.",
+  "noticias": [
+    {
+      "manchete": "Ford do Brasil faz recall do SUV Territory por risco de incêndio",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/carros/noticia/2026/12/17/recall-ford-territory.ghtml",
+      "assunto": "Ford do Brasil faz recall de SUV Territory por risco de incêndio.",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Ford do Brasil realiza um recall do SUV Territory devido a um risco de incêndio por falha em tubo de combustível.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "autossegredos.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O recall afeta modelos do Territory dos anos 2024 e 2025.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "autossegredos.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "A Ford do Brasil faz recall do SUV Territory por risco de incêndio.",
+        "ressalvas": "Detalhes específicos sobre chassi e agendamento não constam nas manchetes.",
+        "lados": "",
+        "data_do_fato": "17/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado pelas matérias e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Ford do Brasil faz recall do SUV Territory por risco de incêndio",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nN3J2MjNJdHpGNGtoak9rVkpPQm9vQk1tMXhvTjlNMnlRbWJocGxRY0duQWdKLTJRZ25EQllSUlJUSF8zVUpzS1JJQzlyRC01b251Um1DbVgzYkZWMVNPNDBzQk5NdFFRM01DVHhRbzJVM211UmdKUEVqQlFDeVHSAY4BQVVfeXFMTWZsQlM5WWIycm9LSWM4dW12NENOcVJKNXd0VDV2SVlYX2cyVEdyTmJ0V1R6am5Td2cwTjdYOXR0dTRNNXhLWWlpcEtqRGtYbmRDUTBZbElveXZYUVFzbkNsRGtrRENVXzBnSVVOdy14b2w1NjhpWnhsOVdSRkx2MVBYUm1QMlI4RmlEWHdfUQ?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-17",
+          "trecho": "Ford do Brasil faz recall do SUV Territory por risco de incêndio",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 2,
+          "titulo": "Ford faz recall para Territory 2024 e 2025 por falha em tubo de combustível",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRm9aNFprUk0xeWJ0LXVYSzliWGsyZ3Y1bzMtYmVYaS1xSGZqSDNmUXZKSXRMdTJqUVZ0YlQyeFB5YTdxZjNiMmRJcFVPdXdfbWMzM3VlU2JCVEhWZUlubzVHcUtDbFBCTHR5Y0hRRHZSVXJDQmVFc2Q0MG12dHZnR2VLWGNMd19mVE5wM3g5MmhvdlkzQ3V2Z1dBeFE4UdIBowFBVV95cUxQQ0hLazdWWHVMRVkyd0tGemZfc3ZtektkV0lsVHBxamgzd2tCNVFRQkRzcnFmTkt3MS01dlhybHpyQmpNZTRBWUZ4WUVfbEtzOTRPLU5HTXRjVGRZeXROQzFPSS1QUkRnc3NtYlMtTWlMV3V5X244dkZPSUF5UGl2dFNlaWxJdlZtcG0xNHU5ZGpDSVIxTkZ4cDloSWtqN2J6d0hn?oc=5",
+          "dominio": "autossegredos.com.br",
+          "data": "2026-12-17",
+          "trecho": "Ford faz recall para Territory 2024 e 2025 por falha em tubo de combustível",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Banco Central decreta liquidação do BK Bank, fintech investigada por suspeita de lavagem de dinheiro para o PCC",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbEcySnprYVoxSXRqMFV6dXpFWUNfN3NTYkIxSVR6YkRDa2hCemdxRTJlMDE1OHBYYWxuaThMd2xXMUlrdHpUUC0xcUFCcEkxYXlPYWVYbTFoaWxqZmN3VC1aVnMtN29SS0lXSTNZZUtyU2hKSU1wZm9iNTBsazJtZVJpNnREVGtucVdGS00wUEpaWVpQa3RFVXNiOVFMRTNWU3BVRGNXWm5zU0pTbl9IcHVPTk9CeHZiMnfSAcgBQVVfeXFMT19hV2lyZkRIVTNnRkJQWVRwVy1wa0hRVTZyU1dtTjRTcW9NbC1KUlhIN0JKTWg2Y1ZWRnJvby1aZzI5MTNLSWJjWUFDZk5walFFMl80UnJlT0FxT0NrdWFKa3JGRlhRMXdBUnN3WjVNZ2otR2o4Vl9DelJ3UEhiYUo3cC1pOUdxSGh3aFVBQ1JOSndXeWJISFZLeWROcEFJTkphVGNZOFlRNDJrT3loN3JsdkdEWG9RbHlJZVo4ZTVLXzVhZ1JwZWU?oc=5",
+      "assunto": "Banco Central decreta liquidação de fintech investigada por lavagem de dinheiro.",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Banco Central decretou a liquidação da fintech BK Bank.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles",
+              "g1",
+              "veronoticias.com",
+              "timesbrasil.com.br",
+              "portalr10.com"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A fintech é investigada por suspeita de lavagem de dinheiro para o PCC.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles",
+              "g1"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O BK Bank foi alvo de operação do Ministério Público e da Receita Federal no ano passado.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Banco Central decretou a liquidação do BK Bank, fintech investigada por suspeita de lavagem de dinheiro para o PCC.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "17/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente e está amplamente confirmado pelas fontes e manchetes apresentadas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Banco Central decreta liquidação de fintech suspeita de ligação ao PCC",
+          "url": "https://www.metropoles.com/brasil/bk-bank-banco-central-decreta-liquidacao-de-fintech-suspeita-de-ligacao-ao-pcc",
+          "dominio": "metropoles.com",
+          "data": "Thu, 17 Dec 2026 11:00:00 GMT",
+          "trecho": "BK Bank foi alvo de operação do MP e da Receita Federal no ano passado, por suspeita de lavagem de dinheiro à facção criminosa PCC.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Banco Central decreta liquidação do BK Bank, fintech investigada por suspeita de lavagem de dinheiro para o PCC",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbEcySnprYVoxSXRqMFV6dXpFWUNfN3NTYkIxSVR6YkRDa2hCemdxRTJlMDE1OHBYYWxuaThMd2xXMUlrdHpUUC0xcUFCcEkxYXlPYWVYbTFoaWxqZmN3VC1aVnMtN29SS0lXSTNZZUtyU2hKSU1wZm9iNTBsazJtZVJpNnREVGtucVdGS00wUEpaWVpQa3RFVXNiOVFMRTNWU3BVRGNXWm5zU0pTbl9IcHVPTk9CeHZiMnfSAcgBQVVfeXFMT19hV2lyZkRIVTNnRkJQWVRwVy1wa0hRVTZyU1dtTjRTcW9NbC1KUlhIN0JKTWg2Y1ZWRnJvby1aZzI5MTNLSWJjWUFDZk5walFFMl80UnJlT0FxT0NrdWFKa3JGRlhRMXdBUnN3WjVNZ2otR2o4Vl9DelJ3UEhiYUo3cC1pOUdxSGh3aFVBQ1JOSndXeWJISFZLeWROcEFJTkphVGNZOFlRNDJrT3loN3JsdkdEWG9RbHlJZVo4ZTVLXzVhZ1JwZWU?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-17",
+          "trecho": "Banco Central decreta liquidação do BK Bank, fintech investigada por suspeita de lavagem de dinheiro para o PCC",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "BC decreta liquidação extrajudicial do BK Bank, investigado por suspeita de lavagem de dinheiro",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWmpLQ3lfOGo1empFdk5FaE5nZ0R5VmY1QXlwb1B3aWUtWFVDRGpoLTFkUlN5eV9Fb2Rpc3BzOU9NZlBkdXEtZlV1VTJiak42SmpYb2taNmkteXNqdVo4Z002M0tZbmJLYTVkMlVvcGR4MjV6eDIxdnB1VGpxQS1xS0EtZVhqX05VZjQ0YkFuQm1ZMU02RmFvWVRtbUZRWm5GM3otLUg1bi1aM2lMVVhCT0FhaTlFZFVVdTFBSzRMUFpsYUlMQXA0bA?oc=5",
+          "dominio": "veronoticias.com",
+          "data": "2026-12-17",
+          "trecho": "BC decreta liquidação extrajudicial do BK Bank, investigado por suspeita de lavagem de dinheiro",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Banco Central liquida BK Bank, fintech investigada por movimentar R$ 17,7 bilhões em operações ligadas ao crime organizado",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWER2VkZHWUM0a0wtb2ZLTEsyczB3UGtqUzJWMUJNLXRyeW1Ib2RFVVRsQ2g2UXBNVHJ2ckc5Q211RHZFR00yVlA5QU1BbzhROENkMkx0eGhxbzJWQkl1eUxObXdJUVdtNE02RXFlTHByMW1DekpaQVdRNVZiWWVybkpLR2NfYk5uMDJSQ0x5UFhXNkVLWGw3eTl4b2lOYXVDUmhuQkttUkkya3RFZHdHX2M3MmQzMVF0eUhxRzhrQklUd3g1Q3lhR2ZweEZ1cUpKQjFzXzVxVEN6NnVreFBpeDdvTzJwQVZmblE?oc=5",
+          "dominio": "timesbrasil.com.br",
+          "data": "2026-12-17",
+          "trecho": "Banco Central liquida BK Bank, fintech investigada por movimentar R$ 17,7 bilhões em operações ligadas ao crime organizado",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "BC decreta liquidação da BK, investigada em operações contra lavagem de dinheiro",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRU9uaXpYM3pMTTYxVi1BR042TER6Y1pjMENMdElIZTUwOWhfbkFIR2J1cVctVjUtck5WdVRTbFkwLTlWWkVXX01DeVA0c0wzVC1TUGRVclFNZTVHZWdOd1pnR3A0LTAwREQ0WVpvS3BnbHN5RkdqZjNfNlhUWVFFdE1peHo4dzhRSmt4SXZ1NTN4UFV0VklJZS14WmxpM2ZQX1ExWDhPY0hXTUxIajh3ZjRWNzNYM0c0bkM4LXFkNVRTNV9XUk54V9IBzgFBVV95cUxOdDJqeVdOaTRDWURTUV9fSlIzcE9kNzljaXBLS2d1a0JmcGtoWUt4Q2puWi1BZWZkRDN4cnptZXc1R2h6WWJBQWFGTUhqT2hKNThDdFAzb2FOOF9namRIeGkzOWQ3QnBiSldUNTJBdGNzNElmSjI2b1BJOW9OdHJ2NXBZbzBkUDVmYm5pZzVyNXotT1l5YWN1S2s3dXZGM3JycjVHN1YyTW9oUE5nSjZQTlNEZllRb1dnNkRrUzZzU3JhVTBIekpEeWlGOUdyUQ?oc=5",
+          "dominio": "portalr10.com",
+          "data": "2026-12-17",
+          "trecho": "BC decreta liquidação da BK, investigada em operações contra lavagem de dinheiro",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "A Ford do Brasil faz recall do SUV Territory.",
+    "gancho_tela": "Recall do *Ford Territory*",
+    "titulo": "Recall da Ford Territory é real? O que se sabe | Giro 60",
+    "descricao": "A Ford do Brasil faz recall do SUV Territory devido a risco de incêndio. Entenda o que é verdade.",
+    "pergunta": "Você tem esse modelo de SUV na garagem? 👇",
+    "hashtags": [
+      "ford",
+      "recall",
+      "carros"
+    ],
+    "cenas": [
+      {
+        "fala": "Circula nas redes que a Ford do Brasil está realizando um recall do SUV modelo Territory por causa de um problema grave. A menção que gerou alertas entre proprietários envolve um risco de incêndio por falha mecânica. O assunto ganhou enorme repercussão entre motoristas que possuem esse tipo de veículo na garagem.",
+        "tela": "Alerta de *incêndio* no SUV",
+        "destaque": "Risco de incêndio",
+        "imagens": [
+          "modern SUV car",
+          "car repair workshop",
+          "vehicle engine part"
+        ],
+        "imagem_ia": "A modern smartphone showing a blurry warning message on a dark background.",
+        "contexto": "Falha em tubo de combustível",
+        "noticia": 1,
+        "editoria": "economia",
+        "capitulo": "O susto",
+        "imagem_prompt": "modern SUV car"
+      },
+      {
+        "fala": "Segundo os dados oficiais divulgados, a informação é totalmente verdadeira. A Ford do Brasil realiza um recall do SUV Territory por causa de um defeito localizado exatamente em um tubo de combustível que pode vazar.",
+        "tela": "Recall *confirmado* pela Ford",
+        "destaque": "Tubo de combustível",
+        "imagens": [
+          "car assembly line",
+          "automotive engine close up",
+          "mechanic inspecting car"
+        ],
+        "imagem_ia": "A silver SUV parked inside a bright modern automotive showroom with soft lighting.",
+        "contexto": "Problema localizado no sistema",
+        "noticia": 1,
+        "editoria": "economia",
+        "capitulo": "A explicação",
+        "imagem_prompt": "car assembly line"
+      },
+      {
+        "fala": "Até o momento, detalhes específicos sobre a numeração exata de chassi afetada simplesmente não constam nas manchetes divulgadas pela montadora. Também não foram informados publicamente ainda os prazos detalhados para o atendimento nas concessionárias autorizadas em todo o país.",
+        "tela": "Detalhes de *chassi* em aberto",
+        "destaque": "Sem dados de chassi",
+        "imagens": [
+          "car dealership exterior",
+          "clipboard with checklist",
+          "modern service desk"
+        ],
+        "imagem_ia": "A close up of a metallic car chassis being welded in a bright industrial factory.",
+        "contexto": "Faltam números específicos divulgados",
+        "noticia": 1,
+        "editoria": "economia",
+        "capitulo": "Até onde vai",
+        "imagem_prompt": "car dealership exterior"
+      },
+      {
+        "fala": "Para quem possui o veículo mencionado, a orientação primordial envolve buscar informações diretamente com a marca oficial. É estritamente necessário verificar junto à montadora se o automóvel precisa passar logo pelo procedimento de reparo na oficina.",
+        "tela": "Procure a *concessionária*",
+        "destaque": "Verificar o veículo",
+        "imagens": [
+          "car keys on table",
+          "modern car steering wheel",
+          "automobile dashboard"
+        ],
+        "imagem_ia": "A set of car keys resting on a clean wooden table inside a bright living room.",
+        "contexto": "Necessidade de checar a marca",
+        "noticia": 1,
+        "editoria": "economia",
+        "capitulo": "O que muda",
+        "imagem_prompt": "car keys on table"
+      }
+    ],
+    "fechamento_fala": "Manda esse vídeo pra quem recebeu essa história. E segue o Giro 60.",
+    "fechamento_tela": "Manda pra quem *recebeu*",
+    "serie": "Checagem do viral",
+    "formato": "viral"
+  },
+  "duracao_estimada": 75,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-17T13:37:14.922Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-17T13:42:37.402Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-17T13:43:11.913Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-17T13:43:51.717Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-17T13:43:51.719Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-17T13:43:51.720Z",
+      "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-17T13:46:56.918Z",
+      "acao": "revisor: refazer vídeo (curto demais: 69.5 s)"
+    },
+    {
+      "ts": "2026-12-17T13:50:39.576Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-17T13:50:39.579Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-17T13:50:39.581Z",
+      "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-17T13:51:04.563Z",
+      "acao": "agendado para 2026-12-17T15:30:00.000Z"
+    },
+    {
+      "ts": "2026-12-17T13:51:09.535Z",
+      "acao": "tiktok agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-17T13:51:10.420Z",
+      "acao": "youtube agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-17T15:31:47.526Z",
+      "acao": "publicado no instagram"
+    },
+    {
+      "ts": "2026-12-17T15:31:53.659Z",
+      "acao": "publicado no facebook"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: cena 1: Na cena 1, remova a introdução sobre circulação nas redes sociais e vá direto ao fato confirmado."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: cena 1: Na cena 1, remova a introdução sobre circulação nas redes sociais e vá direto ao fato confirmado."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (6 problemas)",
+      "ajustar (2 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-17T13:43:51.717Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-17T13:43:51.719Z",
+  "producao_pedida": "2026-12-17T13:46:56.918Z",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "curto demais: 69.5 s"
+    ],
+    "trocas": [],
+    "sem_imagem": []
+  },
+  "imagens_recusadas": [],
+  "video": {
+    "produzido_em": "2026-12-17T13:50:39.576Z",
+    "duracao": 68.875,
+    "tamanho_mb": 4.2,
+    "file_id": "BAACAgEAAxkDAAIBM2sj6K7MSFwbNSohR0xsLbreArk2AALRCAACYxggRV8IH9kTf0OmPQQ",
+    "telegram_msg": 307,
+    "prompts": [],
+    "minutos_producao": 2.4,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [
+      "curto demais: 68.9 s"
+    ],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "creditos": [],
+    "aprovado_em": "2026-12-17T13:50:39.579Z"
+  },
+  "mensagens": [
+    307
+  ],
+  "buffer_auto": {
+    "tiktok": {
+      "id": "6b23e8cd23d0df237af3dae8",
+      "quando": "2026-12-17T15:30:00.000Z",
+      "conta": "canalgiro60",
+      "criado_em": "2026-12-17T13:51:09.535Z"
+    },
+    "youtube": {
+      "id": "6b23e8ce9e0b1ec716d58df9",
+      "quando": "2026-12-17T15:30:00.000Z",
+      "conta": "Giro 60",
+      "criado_em": "2026-12-17T13:51:10.420Z"
+    }
+  },
+  "redes": {
+    "instagram": {
+      "id": "18122003318147290",
+      "permalink": "https://www.instagram.com/reel/DhDgVF4PDSo/",
+      "quando": "2026-12-17T15:31:39+0000"
+    },
+    "facebook": {
+      "id": "2377862639705062",
+      "permalink": "https://www.facebook.com/reel/2377862639705062/",
+      "quando": "2026-12-17T15:31:53.659Z"
+    }
+  }
+}
