@@ -77,3 +77,9 @@
 - `producao.js`: narração em partes, até 6 fotos por capítulo, limites de duração da pauta (`limites`) na checagem técnica, e o capítulo não aparece na cena em pé (o viral usa esse campo). Sem placares. Descrição do YouTube leva o crédito das imagens.
 - Testado: 7 testes novos (110), seleção com as pautas reais (32 notícias sem repetir nos últimos 7 dias), painel e capa no Chrome, montagem com FFmpeg num vídeo de teste. Falta: os 3 segredos do YouTube e o 1º teste no GitHub (Run workflow com "Só testar").
 - 1º teste no GitHub (16/12): 3:24, 9 capítulos (a voz lê mais rápido que a estimativa: 235 s estimados, 204 reais). O alvo da fala subiu para mínimo + 30 s e a IA usa 9 ou 10 notícias.
+
+## 17/12/2026 — [motor] cliques parados: nome da conta da Cloudflare mudou
+- Por volta das 19h os "Cliques do Telegram" dos 4 robôs falharam juntos com `recepção da Cloudflare (/fila): fetch failed` (o código já tenta 3 vezes).
+- Causa: o Igor trocou o nome da conta na Cloudflare (para o nome dele não aparecer no navegador). Esse nome faz parte do endereço `*.workers.dev`, e os robôs e o webhook do Telegram continuavam no endereço antigo, que deixou de existir.
+- Conserto: "Instalar a recepção (Cloudflare)" rodado nos 4 robôs; o `cloudflare/endereco.txt` passou para o endereço novo e o webhook foi religado sem apagar os cliques pendentes. Cliques testados logo depois: verdes nos 4.
+- Regra: mudou o nome da conta (subdomínio) da Cloudflare → rodar "Instalar a recepção" em cada robô na hora.
