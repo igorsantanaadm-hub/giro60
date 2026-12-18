@@ -603,12 +603,11 @@
         "editoria": "mundo",
         "destaque": "Tensão EUA-Cuba",
         "imagens": [
-          "havana coastline stormy sky",
-          "military map outline strategic overview"
+          "havana malecon cuba street view"
         ],
-        "imagem_ia": "A dramatic wide view of the ocean shoreline at Havana Malecon with waves crashing against the stone wall, overcast stormy sky.",
+        "imagem_ia": "havana malecon cuba street view",
         "contexto": "",
-        "imagem_prompt": "havana coastline stormy sky"
+        "imagem_prompt": "havana malecon cuba street view"
       }
     ],
     "titulo": "Comprovantes do Pix mudam em 2027 | Giro 60",
@@ -650,6 +649,10 @@
     {
       "ts": "2026-12-18T18:53:52.946Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-18T19:03:47.865Z",
+      "acao": "revisor: refazer vídeo (no vídeo: Aos 16 segundos, a imagem mostra um símbolo R$ enorme de fundo sem relação direta com a notícia sobre o valor exato do salário mínimo. · no )"
     }
   ],
   "descartes_edicao": 0,
@@ -673,5 +676,26 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-18T18:53:52.945Z",
-  "producao_pedida": "2026-12-18T18:53:52.945Z"
+  "producao_pedida": "2026-12-18T19:03:47.865Z",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: Aos 16 segundos, a imagem mostra um símbolo R$ enorme de fundo sem relação direta com a notícia sobre o valor exato do salário mínimo.",
+      "no vídeo: Aos 44 segundos, a imagem mostra um avião militar moderno genérico que não representa especificamente a tensão atual entre EUA e Cuba."
+    ],
+    "trocas": [
+      {
+        "cena": 4,
+        "termos": "havana malecon cuba street view"
+      }
+    ],
+    "sem_imagem": []
+  },
+  "imagens_refazer": [
+    4
+  ],
+  "imagens_recusadas": [
+    "openverse:4d49da91-3c63-4edf-aa85-bfc5c8b87bf7",
+    "pixabay:63211"
+  ]
 }
