@@ -1273,10 +1273,33 @@ t('menos texto [motor]: aviso curto da imagem na tela (crédito na legenda da re
   assert.ok(r.legendaRede(p, 'instagram').includes('Imagens: NASA / CC BY 2.0'));
 });
 
-t('quadro 0 [motor]: a montagem final não escurece o começo (o 1º quadro é a capa), só o fim', () => {
-  const f = require('./video').filtroImagem(42.5);
-  assert.ok(!/fade=t=in/.test(f), 'sem fade de entrada');
-  assert.ok(f.includes('fade=t=out:st=42.25'), 'fade de saída continua');
+t('quadro 0 e loop [motor]: a montagem final não escurece o começo (capa) nem o fim (o loop emenda sem preto)', () => {
+  const f = require('./video').filtroImagem();
+  assert.ok(!/fade/.test(f), 'sem fade na imagem');
+});
+
+t('tela final [motor]: a despedida vai por cima da última notícia (modo junto); modo tela mantém a tela própria', () => {
+  const an = require('./animacao');
+  const segs = [{ tipo: 'gancho', cena: -1, tela: 'G', legenda: 'g', duracao: 2 },
+    { tipo: 'cena', cena: 0, tela: 'A', legenda: 'a', duracao: 3, foto: 0 },
+    { tipo: 'cena', cena: 1, tela: 'B', legenda: 'b1', duracao: 3, foto: 0 }, { tipo: 'cena', cena: 1, tela: 'B', legenda: 'b2', duracao: 2, foto: 1 },
+    { tipo: 'fechamento', cena: -2, tela: 'Amanhã cedo tem *mais*', legenda: 'Esse foi o resumo', duracao: 2.5 },
+    { tipo: 'fechamento', cena: -2, tela: 'Amanhã cedo tem *mais*', legenda: 'segue o canal', duracao: 1.5 }];
+  const j = an.juntarFechamento(segs, 'junto');
+  assert.ok(!j.some(x => x.tipo === 'fechamento'), 'sem cena de fechamento separada');
+  assert.deepStrictEqual(j.slice(-2).map(x => [x.tipo, x.cena, x.foto, x.tela, x.chamada]), [['cena', 1, 1, 'B', 'Amanhã cedo tem *mais*'], ['cena', 1, 1, 'B', 'Amanhã cedo tem *mais*']]);
+  assert.strictEqual(segs[4].tipo, 'fechamento', 'os segmentos originais não mudam (resumo da semana e áudio)');
+  assert.strictEqual(an.juntarFechamento(segs, 'tela'), segs);
+  const cenas = an.linhaDoTempo(j, () => null, s => ({ tela: s.tela }));
+  assert.strictEqual(cenas.length, 3);
+  assert.deepStrictEqual(cenas[2].chamada, { inicio: 5, tela: 'Amanhã cedo tem *mais*' }, 'a chamada entra quando a despedida começa');
+  assert.strictEqual(cenas[2].duracao, 9, 'a duração total do vídeo não muda (só some a tela parada)');
+  const h = v.htmlAnimado(Object.assign({}, cenas[2], { dados: { tela: 'B', indice: 2, total: 2, botao: 'SEGUE O CANAL' } }));
+  assert.ok(h.includes('id="chamada"') && h.includes('<b class="am">mais</b>') && h.includes('SEGUE O CANAL') && h.includes('"chamada":5'));
+  // plano B (telas paradas) e textos do config
+  assert.ok(v.htmlTela('cena', { tela: 'B', chamada: 'Amanhã cedo tem *mais*', botao: 'SIGA', indice: 2, total: 2 }).includes('>SIGA<'));
+  assert.ok(v.htmlAnimado({ tipo: 'fechamento', duracao: 2, legendas: [], fotos: [], dados: { botao: 'SIGA JÁ', frase: 'Frase nova' } }).includes('SIGA JÁ'));
+  assert.ok(cfg.fechamento && cfg.fechamento.modo === 'junto' && cfg.fechamento.botao, 'config.yml → fechamento');
 });
 
 // ================================================================== largada (Cloudflare, 02/12/2026)
@@ -1705,7 +1728,7 @@ async function testesAreaSegura() {
   const pasta = fs.mkdtempSync(path.join(os.tmpdir(), 'giro-seg-'));
   const S = v.AREA_SEGURA;
   const TEXTOS = ['.etiqueta', '.destaque', '.manchete > div', '.fonte', '#legt', '.legenda > div', '.contexto', '.icone', '.gf-rot', '.gf-bolha',
-    '.gf .grm', '#segue', '#sub', '.mp-uf', '.mp-cid', '.foto .credito b', '.foto .credito span', '.credito-ia'];
+    '.gf .grm', '#segue', '#sub', '.mp-uf', '.mp-cid', '.foto .credito b', '.foto .credito span', '.credito-ia', '.chamada', '#chb'];
   try {
     const pag = await nav.newPage({ viewport: { width: v.LARGURA, height: v.ALTURA } });
     const foraDaArea = () => pag.evaluate(({ TEXTOS, S }) => {
@@ -1742,10 +1765,12 @@ async function testesAreaSegura() {
       ['notícia com gráfico', 'cena', { ...base, destaque: 'R$ 5,20', grafico: { rotulo: 'Dólar · PTAX de venda', prefixo: 'R$ ', casas: 2, pontos } }, []],
       ['notícia com mapa', 'cena', { ...base, mapa: { geo, nome_uf: 'Mato Grosso do Sul', nome_cidade: 'Três Lagoas', sigla: 'MS' } }, []],
       ['fechamento', 'fechamento', { tela: 'Siga o *Giro 60*', rotulo: 'às 07h30 e às 18h30' }, []],
+      ['última notícia com a chamada da tela final', 'cena', { ...base, botao: 'SEGUE O CANAL' }, [{ arquivo: foto, credito: 'x', ia: true, inicio: 0, fim: 6 }],
+        { inicio: 2, tela: 'Manda pra quem *recebeu* essa história' }],
     ];
-    for (const [nome, tipo, dados, fotos] of casos) {
+    for (const [nome, tipo, dados, fotos, chamada] of casos) {
       n++;
-      await abrir(v.htmlAnimado({ tipo, duracao: 6, legendas: leg, fotos, dados }), 'a' + n);
+      await abrir(v.htmlAnimado({ tipo, duracao: 6, legendas: leg, fotos, dados, chamada }), 'a' + n);
       for (let t = 0; t <= 6; t += 0.5) {
         await pag.evaluate(t => window.setT(t), t);
         const ruins = await foraDaArea();
@@ -1755,7 +1780,8 @@ async function testesAreaSegura() {
     }
     for (const [nome, tipo, dados] of [['tela parada com foto', 'cena', { ...base, imagem: foto, credito: 'Pixabay', legenda: fala }],
       ['tela parada em cartão', 'cena', { ...base, contexto: 'o maior bloqueio', cartao: { icone: 'moeda' }, legenda: fala }],
-      ['tela parada do fechamento', 'fechamento', { legenda: fala, rotulo: 'às 07h30' }]]) {
+      ['tela parada do fechamento', 'fechamento', { legenda: fala, rotulo: 'às 07h30' }],
+      ['tela parada da última notícia com a chamada', 'cena', { ...base, imagem: foto, legenda: fala, chamada: 'Amanhã cedo tem *mais*', botao: 'SEGUE O CANAL' }]]) {
       n++;
       await abrir(v.htmlTela(tipo, dados), 'p' + n);
       { const r = await foraDaArea(); assert.deepStrictEqual(r, [], nome + ': texto fora da área segura: ' + r.join('; ')); }

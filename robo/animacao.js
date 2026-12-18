@@ -28,6 +28,19 @@ function palavrasComTempo(texto, inicio, duracao) {
   });
 }
 
+// TELA FINAL JUNTO DA ÚLTIMA NOTÍCIA (18/12/2026, [motor], item 5 da auditoria). A despedida falada tinha uma tela
+// própria e parada (~5 s sem notícia; no loop, corte seco cartão → preto → abertura). Com modo "junto"
+// (config.yml → fechamento.modo), os trechos do fechamento viram trechos da ÚLTIMA notícia: a imagem e o título dela
+// continuam, a legenda acende a despedida e a "chamada" (texto da tela do fechamento + botão) entra por cima.
+// Puro, testável. Não mexe nos segmentos originais (o resumo da semana e o áudio continuam usando os de sempre).
+function juntarFechamento(segs, modo) {
+  if (modo === 'tela') return segs;
+  const ultima = [...segs].reverse().find(s => s.tipo === 'cena');
+  if (!ultima) return segs;
+  return segs.map(s => s.tipo !== 'fechamento' ? s
+    : Object.assign({}, s, { tipo: 'cena', cena: ultima.cena, foto: ultima.foto, zoomGrupo: ultima.zoomGrupo, chamada: s.tela, tela: ultima.tela }));
+}
+
 // Junta os segmentos (legendas) em cenas, com tempos LOCAIS (0 = começo da cena).
 // fotoDe(seg) → { arquivo, credito } | null · dadosDe(seg) → dados da tela (tela, editoria, destaque, fonte…)
 function linhaDoTempo(segs, fotoDe, dadosDe) {
@@ -40,6 +53,7 @@ function linhaDoTempo(segs, fotoDe, dadosDe) {
       cenas.push(cena);
     }
     const local = t - cena.inicioGlobal;
+    if (s.chamada && !cena.chamada) cena.chamada = { inicio: r3(local), tela: s.chamada };   // a despedida começa aqui
     cena.legendas.push({ texto: s.legenda, inicio: r3(local), fim: r3(local + s.duracao), palavras: palavrasComTempo(s.legenda, local, s.duracao) });
     const foto = fotoDe(s);
     const ultima = cena.fotos[cena.fotos.length - 1];
@@ -105,4 +119,4 @@ async function filmar(cenas, destino, fps = 24) {
   return destino;
 }
 
-module.exports = { palavrasComTempo, linhaDoTempo, quadrosDasCenas, filmar };
+module.exports = { palavrasComTempo, juntarFechamento, linhaDoTempo, quadrosDasCenas, filmar };

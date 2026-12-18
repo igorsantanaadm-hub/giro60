@@ -69,6 +69,10 @@ function repeteNoTitulo(tela, destaque) {
   const n = x => String(x || '').replace(/\*/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
   return !!n(destaque) && n(tela).includes(n(destaque));
 }
+// Chamada da tela final por cima da última notícia (18/12/2026, item 5): o texto da tela do fechamento
+// (regras.js → SERIES, ex.: "Amanhã cedo tem *mais*") e o botão (config.yml → fechamento.botao).
+const htmlChamada = (tela, botao, estilo = '') => `<div class="chamada" id="chamada"${estilo}><div class="ch-t">${destacar(tela)}</div>` +
+  `<div class="ch-b" id="chb">${esc(botao || 'SEGUE O CANAL')}</div></div>`;
 // tamanho do número grande do cartão: quanto mais longo o texto, menor (nunca estoura a largura)
 const tamCartao = d => { const n = String(d || '').length; return n <= 8 ? 150 : n <= 12 ? 120 : n <= 18 ? 90 : 72; };
 const CSS_CARTAO = `
@@ -119,6 +123,11 @@ body{font-family:Archivo,'Liberation Sans',Arial,sans-serif;color:${COR.branco};
   line-height:1;padding:16px 30px;border-radius:18px;box-shadow:0 14px 40px rgba(0,0,0,.45);letter-spacing:-1px}
 .semfoto{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:230px;font-weight:900;opacity:.25}
 .legenda{position:absolute;left:${SEG.esquerda}px;right:${MARGEM_DIR}px;top:1010px;height:230px;display:flex;align-items:center;justify-content:center}
+.chamada{position:absolute;left:${SEG.esquerda}px;right:${MARGEM_DIR}px;top:${SEG.topo + 72}px;min-height:200px;z-index:6;
+  background:rgba(7,20,40,.95);border-left:10px solid ${COR.vermelho};border-radius:14px;padding:24px 28px;
+  display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:18px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.chamada .ch-t{font-size:58px;font-weight:900;line-height:1.05;letter-spacing:-.5px}
+.chamada .ch-b{font-size:40px;font-weight:900;letter-spacing:2px;color:#fff;background:${COR.vermelho};padding:10px 30px;border-radius:60px}
 .legenda div{font-size:64px;font-weight:800;line-height:1.12;text-align:center;background:rgba(7,20,40,.82);
   border-left:10px solid ${COR.vermelho};padding:18px 30px;border-radius:12px}
 </style></head><body><div class="faixa"></div>`;
@@ -146,7 +155,7 @@ function htmlTela(tipo, dados) {
     h += logo(200, 310, 110);
     h += `<div class="manchete" data-caber style="top:480px;height:220px;justify-content:center;text-align:center"><div style="font-size:96px">${destacar(dados.tela || 'Siga o *Giro 60*')}</div></div>`;
     h += `<div style="position:absolute;left:${SEG.esquerda}px;right:${MARGEM_DIR}px;top:715px;text-align:center;font-size:44px;font-weight:600;color:${COR.cinza};line-height:1.3">` +
-      `As notícias que importam, rápido.<br>Todo dia ${esc(dados.rotulo || 'duas vezes por dia')}.</div>`;
+      `${esc(dados.frase != null ? dados.frase : 'As notícias que importam, rápido.')}<br>Todo dia ${esc(dados.rotulo || 'duas vezes por dia')}.</div>`;
     if (dados.legenda) h += `<div class="legenda" data-caber><div>${destacar(dados.legenda)}</div></div>`;
     return h + AJUSTE;
   }
@@ -166,6 +175,8 @@ function htmlTela(tipo, dados) {
   const tamDestaque = String(dados.destaque || '').length <= 12 ? '' : String(dados.destaque).length <= 20 ? ' style="font-size:70px"' : ' style="font-size:54px"';
   const destaque = dados.destaque && !repeteNoTitulo(dados.tela, dados.destaque) ? `<div class="destaque"${tamDestaque}>${esc(dados.destaque)}</div>` : '';
   const fonte = dados.fonte ? `<b>Fonte: ${esc(dados.fonte)}</b>` : '';
+  // tela final junto da última notícia (18/12/2026): a chamada vai por cima, igual ao vídeo animado
+  const chamada = dados.chamada ? htmlChamada(dados.chamada, dados.botao) : '';
   // cartão de texto e números (07/12/2026): no lugar da foto, ícone + número grande + frase-chave, na cor da editoria
   if (dados.cartao) {
     h += `<div class="foto" style="background:${corEditoria(dados.editoria)};display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;text-align:center;padding:40px">` +
@@ -174,13 +185,13 @@ function htmlTela(tipo, dados) {
       (dados.contexto ? `<div style="font-size:44px;font-weight:700;line-height:1.15">${esc(dados.contexto)}</div>` : '') +
       (fonte ? '<div class="credito"><span></span>' + fonte + '</div>' : '') + '</div>';
     if (dados.legenda) h += `<div class="legenda" data-caber><div>${destacar(dados.legenda)}</div></div>`;
-    return h + AJUSTE;
+    return h + chamada + AJUSTE;
   }
   h += '<div class="foto">' + (dados.imagem
     ? `<img src="${arq(dados.imagem)}"><div class="credito"><span>${rotuloDaImagem({ ia: dados.ia })}</span>${fonte}</div>`
     : `<div class="semfoto" style="color:${corEditoria(dados.editoria)}">${tipo === 'cena' ? dados.indice : '60'}</div>${fonte ? '<div class="credito"><span></span>' + fonte + '</div>' : ''}`) + destaque + '</div>';
   if (dados.legenda) h += `<div class="legenda" data-caber><div>${destacar(dados.legenda)}</div></div>`;
-  return h + AJUSTE;
+  return h + chamada + AJUSTE;
 }
 
 // ------------------------------------------------------------------ telas ANIMADAS (28/11/2026)
@@ -415,6 +426,9 @@ window.setT=function(t){
   if(pronta){ const lg=$('.logo'); if(lg){ const p=easeBack(t/.45); lg.style.transformOrigin='0 0'; lg.style.transform='scale('+(1.7-.7*p).toFixed(3)+')'; } }
   const ic=$('.icone'); if(ic){ const p=easeBack((te-.1)/.4); ic.style.opacity=clamp((te-.1)/.2)*.92; ic.style.transform='scale('+(.5+.5*p)+')'; }
   entra($('#ctx'),.9,te,30);
+  // tela final junto da última notícia: a chamada entra quando a despedida começa e o botão pulsa (como o "SEGUE O CANAL")
+  const ch=$('#chamada'); if(ch&&C.chamada!=null){ const t0=C.chamada; entra(ch,t0,t,0,.35,-80);
+    const bt=$('#chb'), bate=t>t0+.5?1+.06*Math.abs(Math.sin((t-t0-.5)*Math.PI*1.4)):1; bt.style.transform='scale('+bate.toFixed(3)+')'; }
   const bar=$('.pontos i.agora b'); if(bar) bar.style.width=(clamp(t/C.duracao)*100)+'%';
   legenda(t);
   return videos(t);
@@ -441,7 +455,7 @@ function htmlAnimado(cena) {
     h += logo(200, 310, 110);
     h += `<div class="manchete" data-caber style="top:480px;height:220px;justify-content:center;text-align:center"><div style="font-size:96px">${manchete}</div></div>`;
     h += `<div id="sub" style="position:absolute;left:${SEG.esquerda}px;right:${MARGEM_DIR}px;top:715px;text-align:center;font-size:44px;font-weight:600;color:${COR.cinza};line-height:1.3;opacity:0">` +
-      `As notícias que importam, rápido.<br>Todo dia ${esc(d.rotulo || 'duas vezes por dia')}.</div>`;
+      `${esc(d.frase != null ? d.frase : 'As notícias que importam, rápido.')}<br>Todo dia ${esc(d.rotulo || 'duas vezes por dia')}.</div>`;
   } else {
     h += logo(60, 60, 64);
     h += `<div class="data">${esc(d.rotulo || '')}</div>`;
@@ -511,9 +525,10 @@ function htmlAnimado(cena) {
       (d.destaque && !repeteNoTitulo(d.tela, d.destaque) ? `<div class="destaque"${tamDestaque}>${esc(d.destaque)}</div>` : '');
     }
   }
-  if (tipo === 'fechamento') h += '<div id="segue">SEGUE O CANAL</div>';
+  if (tipo === 'fechamento') h += `<div id="segue">${esc(d.botao || 'SEGUE O CANAL')}</div>`;
+  if (cena.chamada) h += htmlChamada(cena.chamada.tela, d.botao, ' style="opacity:0"');
   h += `<div class="legenda" id="leg"><div id="legt"></div></div><div id="wipe"></div>`;
-  const dados = { tipo, duracao: cena.duracao, destaque: d.destaque || '', seg: AREA_SEGURA,
+  const dados = { tipo, duracao: cena.duracao, destaque: d.destaque || '', seg: AREA_SEGURA, chamada: cena.chamada ? cena.chamada.inicio : null,
     legendas: (cena.legendas || []).map(l => ({ inicio: l.inicio, fim: l.fim, palavras: l.palavras.map(w => [w.p, w.inicio, w.fim]) })),
     fotos: (cena.fotos || []).map(f => ({ inicio: f.inicio, fim: f.fim, rotulo: rotuloDaImagem(f) })) };
   Object.assign(dados, extras);

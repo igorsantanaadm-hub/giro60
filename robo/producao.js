@@ -256,6 +256,8 @@ async function produzir(pauta, pasta, opcoes = {}) {
   const rotuloFechamento = ag.edicoes(cfg).map(e => 'às ' + e.texto.replace(':', 'h')).join(' e ');   // só os 2 giros diários
   const principal = (k.cenas || [])[0] || {};
   // dados de cada tela (os mesmos nos dois caminhos: animado e parado). A abertura segue a 1ª notícia (foto ou cartão).
+  // tela final (18/12/2026, item 5): config.yml → fechamento { modo: junto | tela, botao, frase }
+  const fech = Object.assign({ modo: 'junto', botao: 'SEGUE O CANAL' }, cfg.fechamento || {});
   const dadosDe = s => {
     const cena = s.tipo === 'cena' ? k.cenas[s.cena] : null;
     const base = cena || (s.tipo === 'gancho' ? principal : null);
@@ -267,10 +269,13 @@ async function produzir(pauta, pasta, opcoes = {}) {
       rotulo: s.tipo === 'fechamento' ? rotuloFechamento : rotulo, serie: k.serie || '',
       destaque: base ? base.destaque : '', contexto: cartao && base ? base.contexto || '' : '', cartao,
       fonte: cena ? fonteDaCena(cena) : '',
+      chamada: s.chamada || '', botao: fech.botao, frase: fech.frase,
       // a abertura repete o gráfico/mapa da 1ª notícia (ela fala do mesmo assunto)
       grafico: s.tipo === 'fechamento' ? null : ((extras[cena ? s.cena : 0] || {}).grafico || null),
       mapa: s.tipo === 'fechamento' ? null : ((extras[cena ? s.cena : 0] || {}).mapa || null) };
   };
+  // vídeo em pé: a despedida vai por cima da última notícia (modo "junto"); o resumo da semana (deitado) mantém a tela própria
+  const segsVideo = semana ? segs : require('./animacao').juntarFechamento(segs, fech.modo);
   const trilha = opcoes.semTrilha ? null : video.acharTrilha();
   const audios = narr.audios.map(a => a.destino);
   const destino = path.join(pasta, pauta.id + '.mp4');
@@ -280,7 +285,7 @@ async function produzir(pauta, pasta, opcoes = {}) {
   if (cfg.animacao !== false && !opcoes.semAnimacao) {
     try {
       const anim = require('./animacao');
-      const cenas = anim.linhaDoTempo(segs, fotoDoSegmento, dadosDe);
+      const cenas = anim.linhaDoTempo(segsVideo, fotoDoSegmento, dadosDe);
       c.log('3/4 filmagem animada: ' + cenas.length + ' cenas');
       const semSom = await anim.filmar(cenas, path.join(pasta, 'sem-som-animado.mp4'), cfg.video_fps || 24);
       c.log('4/4 áudio');
@@ -293,16 +298,16 @@ async function produzir(pauta, pasta, opcoes = {}) {
     }
   }
   if (!mp4) {
-    c.log('3/4 telas paradas: ' + segs.length);
-    await v.renderizar(segs.map((s, i) => {
+    c.log('3/4 telas paradas: ' + segsVideo.length);
+    await v.renderizar(segsVideo.map((s, i) => {
       const foto = fotoDoSegmento(s);
       const img = foto && !foto.video ? foto : null;
       return { html: v.htmlTela(s.tipo, Object.assign(dadosDe(s), { legenda: s.legenda, imagem: img && img.arquivo, credito: img && img.credito, ia: !!(img && img.ia) })),   // ia: o plano B também marca "Imagem gerada por IA"
         destino: (s.tela_png = path.join(pasta, 'tela' + String(i).padStart(2, '0') + '.png')) };
     }));
-    segs.forEach(s => { s.tela = s.tela_png; });
+    segsVideo.forEach(s => { s.tela = s.tela_png; });
     c.log('4/4 montagem');
-    mp4 = video.montar(segs, audios, pasta, destino, trilha);
+    mp4 = video.montar(segsVideo, audios, pasta, destino, trilha);
   }
   const todas = [].concat(...fotos);
   return { mp4, segs, frases, prompts, imagens: [...new Set(todas.filter(Boolean).map(f => f.arquivo))],

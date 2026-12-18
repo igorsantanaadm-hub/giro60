@@ -8,7 +8,6 @@ const v = require('./visual');
 
 const FPS = 30;
 const ZOOM = 0.07;          // 7% de aproximação ao longo da cena
-const FADE = 0.25;          // fade de saída, em segundos (sem fade de entrada: o quadro 0 é a capa, 12/12/2026)
 const VOLUME_TRILHA = 0.22; // volume da trilha nas pausas; enquanto a voz fala, ela abaixa sozinha (ducking)
 
 const ff = (args, rotulo) => {
@@ -55,11 +54,12 @@ function montar(segmentos, audios, pasta, destino, trilha) {
   return misturarAudio(semSom, audios, pasta, destino, trilha);
 }
 
-// Filtro da imagem na montagem final. 12/12/2026 [motor]: SEM escurecer o começo. O quadro 0 é o que o Instagram,
-// o TikTok e o YouTube mostram como capa e 1ª imagem no feed; com o fade de entrada ele saía preto.
-// O fade de saída fica (o fim do vídeo será revisto junto com a tela final).
-function filtroImagem(total) {
-  return '[0:v]fade=t=out:st=' + Math.max(0, total - FADE).toFixed(2) + ':d=' + FADE + '[video]';
+// Filtro da imagem na montagem final: SEM escurecer o começo nem o fim ([motor]).
+// 12/12/2026: o quadro 0 é o que o Instagram, o TikTok e o YouTube mostram como capa e 1ª imagem no feed (saía preto).
+// 18/12/2026: o fim também não escurece: as redes repetem o vídeo em loop e o preto virava um corte seco antes da
+// abertura. O som continua terminando com um fade curto (sem estalo).
+function filtroImagem() {
+  return '[0:v]null[video]';
 }
 
 // Junta o vídeo sem som (das telas paradas OU da filmagem animada, robo/animacao.js) com a narração e a trilha
@@ -83,7 +83,7 @@ function misturarAudio(semSom, audios, pasta, destino, trilha) {
   } else filtro += '[1:a]anull[mix];';
   // volume parelho entre os vídeos (padrão de streaming) e fade no fim
   filtro += '[mix]loudnorm=I=-14:TP=-1.5:LRA=11,afade=t=out:st=' + Math.max(0, total - 0.4).toFixed(2) + ':d=0.4[audio];' +
-    filtroImagem(total);
+    filtroImagem();
   ff(args.concat(['-filter_complex', filtro, '-map', '[video]', '-map', '[audio]',
     '-c:v', 'libx264', '-preset', 'medium', '-crf', '23', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-level', '4.1',
     '-c:a', 'aac', '-b:a', '160k', '-ar', '44100', '-ac', '2', '-movflags', '+faststart', '-shortest', destino]), 'montagem final');

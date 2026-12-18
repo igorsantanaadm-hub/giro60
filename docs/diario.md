@@ -103,3 +103,8 @@
 - Na tela só o aviso curto da imagem (`rotuloDaImagem`: "Imagem ilustrativa", "Vídeo ilustrativo", "Imagem gerada por IA"), agora na linha da editoria, dentro da área segura e legível (28 px). Autor e licença ficam só na legenda das redes ("Imagens: ..."). Regra do CLAUDE.md atualizada.
 - O selo amarelo do número some quando o título já mostra o mesmo número (`repeteNoTitulo`); no cartão o número grande fica.
 - Corrigido junto: no plano B (telas paradas) a imagem de IA saía como "Imagem ilustrativa"; agora o `ia` chega à tela. Data e selo da série ficam para o item 6. 126 testes.
+
+## 18/12/2026 — [motor] tela final junto da última notícia (auditoria de 12/12, item 5)
+- A despedida tinha tela própria e parada (~5 s sem notícia) e o vídeo escurecia até o preto: no loop, corte seco. Agora (`fechamento.modo: junto`) a fala da despedida vai por cima da ÚLTIMA notícia: a imagem e o título continuam e a chamada (texto da tela da série + botão pulsando) entra no topo da área segura. A imagem não escurece mais no fim (o som segue com fade curto).
+- Para copiar: `animacao.juntarFechamento` (pura), `cena.chamada` na `linhaDoTempo`, `htmlChamada` em `visual.js` (vídeo e plano B), `video.filtroImagem` sem fade e a seção `fechamento` no config.yml (modo, botão, frase). `modo: tela` volta à tela própria. Resumo da semana (deitado) não muda.
+- Falas e textos das séries (SERIES, FECHAMENTO_FALA) não foram tocados. 129 testes.
