@@ -1,7 +1,7 @@
 {
   "id": "G261219-1",
   "criada_em": "2026-12-19T08:37:39.683Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -723,6 +723,18 @@
     {
       "ts": "2026-12-19T08:40:07.154Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-19T08:44:33.073Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-19T08:44:33.076Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-19T08:44:33.077Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -746,5 +758,73 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-19T08:40:07.154Z",
-  "producao_pedida": "2026-12-19T08:40:07.154Z"
+  "producao_pedida": "2026-12-19T08:40:07.154Z",
+  "video": {
+    "produzido_em": "2026-12-19T08:44:33.073Z",
+    "duracao": 49.2,
+    "tamanho_mb": 6,
+    "file_id": "BAACAgEAAxkDAAIBPWsmQ-9CEhcJjr-b1izZYIKuIdVAAAKLCQACJN4wRVIDNMJvNNmUPQQ",
+    "telegram_msg": 317,
+    "prompts": [
+      "young person holding car steering wheel",
+      "car interior dashboard view",
+      "young person holding car steering wheel",
+      "dark storm clouds over a city"
+    ],
+    "minutos_producao": 3.5,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [
+        {
+          "id": "pixabayv:24125",
+          "banco": "video",
+          "credito": "Pixabay / WestNL",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:5c2a91b6-0204-4f08-b071-02b017e13534",
+          "banco": "openverse",
+          "credito": "allenran 917 / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:112957",
+          "banco": "video",
+          "credito": "Pixabay / Ditscha",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        }
+      ],
+      []
+    ],
+    "creditos": [
+      "Pixabay / WestNL",
+      "allenran 917 / CC BY 2.0",
+      "Pixabay / Ditscha"
+    ],
+    "aprovado_em": "2026-12-19T08:44:33.076Z"
+  },
+  "mensagens": [
+    317
+  ],
+  "revisor_agendar": "2026-12-19T08:44:33.077Z"
 }
