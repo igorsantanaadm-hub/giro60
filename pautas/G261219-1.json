@@ -1,0 +1,750 @@
+{
+  "id": "G261219-1",
+  "criada_em": "2026-12-19T08:37:39.683Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2026-12-19T10:30:00.000Z",
+    "largada": "2026-12-19T08:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-19T17:37:39.683Z",
+  "tema": "Receita Federal divulga edital de concurso com 146 vagas e altos salários · Câmara aprova projeto que permite tirar CNH a partir dos 16 anos · Alerta de tempestades com ventos de até 100 km/h em cinco estados · AGU processa Meta e TikTok por lucros com anúncios de apostas",
+  "noticias": [
+    {
+      "manchete": "Receita Federal divulga edital de novo concurso com 146 vagas e salários de até R$ 22,9 mil",
+      "veiculo": "GZH",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNbzVxZmJQbFJqaEVTOTFNdkZ2ajYyZmlNZmVDdlFPbS1UTkZia3V2Y1VuMlhyLVVtTnhDcW5SYnBkbWZHUmdEVzI5Y2J5V2VneUk3TE1tbXItZDVMT3hjRDRJRTMtRlZzcEtPVFhPbmN3cXJ3dFZfa1VzeHRwODUxTDN3VlBJa0F6VkFodTRaTFZNOTVoWDJ2YWZvZzRFVkNDblFhamt5NkpYak10WVR1T1RZbjJBMXBaUGEzUHdtN0pwRE5ETDctcGdXY0RlbGtvc0U4NDFvMmVHX0trYWh6TE5LXzh3aGh1OXRDM3ZfWEFQVWwtOV9uMGNVeGVRQmRxN1VYNw?oc=5",
+      "assunto": "Receita Federal divulga edital de concurso com 146 vagas e altos salários",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Receita Federal publicou edital de concurso público com 146 vagas e salários iniciais de até R$ 22,9 mil.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "clicrbs.com.br",
+              "verdesmares.com.br",
+              "dol.com.br",
+              "agazeta.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O concurso oferece 30 vagas para auditor-fiscal e 116 para analista-tributário, com exigência de nível superior.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "As provas objetivas e discursivas estão previstas para o dia 21 de março de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "clicrbs.com.br"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "A Receita Federal publicou, em 18 de dezembro de 2026, edital de concurso público com 146 vagas para nível superior e salários iniciais de até R$ 22,9 mil.",
+        "ressalvas": "Nenhuma",
+        "lados": "",
+        "data_do_fato": "18/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias, é recente e possui dados claros informados em fontes oficiais divulgadas nos textos.",
+        "ajustes": [
+          "rebaixei \"O concurso oferece 30 vagas para auditor-fiscal e …\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Receita Federal abre concurso com 146 vagas e salários de até R$ 22 mi | G1",
+          "url": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/18/receita-federal-publica-edital-de-concurso.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Fri, 18 Dec 2026 11:12:30 GMT",
+          "trecho": "A fachada da Superintendência da Receita Federal. — Foto: Pillar Pedreira/Agência Senado Adicione o g1 aos Favoritos do Google Adicionar A Receita Federal publicou nesta sexta-feira (18) o edital de um novo concurso público com 146 vagas para cargos de nível superior e salários iniciais que chegam a R$ 22.921,71. [...] As oportunidades são para os cargos de auditor-fiscal e analista-tributário. Os candidatos devem ter diploma de graduação em curso superior reconhecido pelo Ministério da Educação (MEC). As taxas de inscrição são de R$ 230 para o cargo de auditor-fiscal e R$ 130 para o de analista-tributário. O pagamento poderá ser feito até 5 de fevereiro de 2027. [...] De acordo com o edital, 30% das vagas e das oportunidades que surgirem durante a validade do concurso serão reservadas a pessoas negras, indígenas e quilombolas. Outros 5% serão destinados a pessoas com deficiência. A dist",
+          "completo": "A fachada da Superintendência da Receita Federal. — Foto: Pillar Pedreira/Agência Senado Adicione o g1 aos Favoritos do Google Adicionar A Receita Federal publicou nesta sexta-feira (18) o edital de um novo concurso público com 146 vagas para cargos de nível superior e salários iniciais que chegam a R$ 22.921,71. As oportunidades são para os cargos de auditor-fiscal e analista-tributário . Os candidatos devem ter diploma de graduação em curso superior reconhecido pelo Ministério da Educação (MEC). As taxas de inscrição são de R$ 230 para o cargo de auditor-fiscal e R$ 130 para o de analista-tributário . O pagamento poderá ser feito até 5 de fevereiro de 2027. Candidatos inscritos no CadÚnico e doadores de medula óssea cadastrados em entidades reconhecidas pelo Ministério da Saúde poderão solicitar a isenção da taxa, conforme os prazos estabelecidos nos editais. O concurso oferece oportunidades para dois cargos: Distribuição das vagas e os salários --- --- --- Cargo Vagas Salário inicial Auditor-Fiscal 30 R$ 22.921,71 Analista-Tributário 116 R$ 12.735,99 Total 146 De acordo com o edital, 30% das vagas e das oportunidades que surgirem durante a validade do concurso serão reservadas a pessoas negras, indígenas e quilombolas. Outros 5% serão destinados a pessoas com deficiência. A distribuição será feita da seguinte forma: - 25% para pessoas negras; - 3% para indígenas; - 2% para quilombolas; - 5% para pessoas com deficiência. As provas objetivas e discursivas estão previstas para 21 de março de 2027 e serão aplicadas em todas as capitais brasileiras e no Distrito Federal. Segundo o edital, os exames serão realizados em dois períodos, já que os candidatos terão avaliações de conhecimentos básicos, conhecimentos específicos e uma prova discursiva no mesmo dia. A divisão será a seguinte: - Manhã (8h às 12h): prova objetiva de conhecimentos básicos e prova discursiva. - Tarde (15h às 19h): prova objetiva de conhecimentos específicos. As provas objetivas terão 140 questões de múltipla escolha, sendo 60 de conhecimentos básicos e 80 de conhecimentos específicos. As disciplinas variam conforme o cargo escolhido e incluem português, inglês, raciocínio lógico, direito constitucional, direito administrativo, contabilidade e legislação tributária, entre outras. Já a prova discursiva terá formatos diferentes para cada cargo: 1. Auditor-Fiscal: duas questões, uma de Direito Tributário e outra de Legislação Aduaneira, valendo 30 pontos cada. 2. Analista-Tributário: uma questão de Direito Tributário e Previdenciário, valendo 30 pontos. Em ambos os casos, as respostas deverão ter entre 20 e 30 linhas. Para ser aprovado na prova objetiva, o candidato deverá acertar pelo menos 50% das questões de conhecimentos básicos e 50% das de conhecimentos específicos, além de não zerar nenhuma disciplina. Na prova discursiva, será necessário alcançar pelo menos metade da pontuação total. A divulgação dos locais de prova está prevista para 15 de março de 2027 . Os portões serão fechados às 7h30, no período da manhã, e às 14h30, à tarde, sempre pelo horário de Brasília. A seleção será realizada em duas etapas e contará com avaliações de conhecimentos e procedimentos previstos no edital. Entre as fases estão: - 1ª etapa: Primeira Fase: Prova Objetiva, de caráter eliminatório e classificatório; Segunda Fase: Prova Discursiva, de caráter eliminatório e classificatório; Terceira Fase: Pesquisa de Vida Pregressa, de caráter eliminatório; - 2ª etapa: Curso de Formação Profissional, de caráter eliminatório; Investigação Social, de caráter eliminatório. O curso de formação será realizado presencialmente em São Paulo. O concurso terá validade de dois anos, contados a partir da homologação do resultado, podendo ser prorrogado uma vez pelo mesmo período. Isso significa que candidatos aprovados poderão ser convocados durante o prazo de validade da seleção, conforme a classificação e as necessidades da administração pública. As cidades de lotação dos aprovados ainda serão divulgadas pela Receita Federal. 📅 Cronograma - Inscrições: 21 de dezembro de 2026 a 4 de fevereiro de 2027. - Pedido de isenção da taxa: 21 de dezembro de 2026 a 5 de janeiro de 2027. - Pagamento da taxa de inscrição: até 5 de fevereiro de 2027. - Divulgação dos locais de prova: 15 de março de 2027. - Aplicação das provas objetivas e discursivas: 21 de março de 2027. - Divulgação do gabarito preliminar: 23 de março de 2027. - Divulgação do gabarito definitivo e do resultado preliminar da prova objetiva: 30 de abril de 2027. - Resultado definitivo da prova objetiva: 17 de maio de 2027. - Resultado preliminar da prova discursiva: 14 de junho de 2027. - Resultado definitivo da prova discursiva: 21 de julho de 2027.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Receita Federal divulga edital de novo concurso com 146 vagas e salários de até R$ 22,9 mil",
+          "url": "https://gauchazh.clicrbs.com.br/viral/noticia/2026/12/receita-federal-divulga-edital-de-novo-concurso-com-146-vagas-e-salarios-de-ate-r-229-mil-cmxt355uw012t01he7czneyf9.html",
+          "dominio": "gauchazh.clicrbs.com.br",
+          "data": "Sat, 19 Dec 2026 02:00:00 GMT",
+          "trecho": "Provas serão aplicadas em 21 de março de 2027 em todas as capitais brasileiras e no Distrito Federal.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Receita Federal divulga edital de concurso com 146 vagas e salários de até R$ 22,9 mil - Papo Carreira",
+          "url": "https://diariodonordeste.verdesmares.com.br/papo-carreira/receita-federal-divulga-edital-de-concurso-com-146-vagas-e-salarios-de-ate-r-229-mil-1.3812944",
+          "dominio": "diariodonordeste.verdesmares.com.br",
+          "data": "Fri, 18 Dec 2026 16:00:00 GMT",
+          "trecho": "A Receita Federal do Brasil divulgou, nesta sexta-feira (18), o edital de um novo concurso público com 146 vagas imediatas de nível superior.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Concurso Receita Federal: edital é publicado com 146 ...",
+          "url": "https://dol.com.br/concursos/federais/971347/concurso-receita-federal-edital-e-publicado-com-146-vagas-e-salarios-de-ate-r-24-mil",
+          "dominio": "dol.com.br",
+          "data": "Fri, 18 Dec 2026 10:00:00 GMT",
+          "trecho": "Concurso Receita Federal: edital é publicado com 146 vagas e salários de até R$ 24 mil. Edital contempla cargos de auditor-fiscal e analista-tributário, exige",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Receita Federal publica edital de concurso com salário de ...",
+          "url": "https://www.agazeta.com.br/concursos/receita-federal-publica-edital-de-concurso-com-salario-de-quase-r-23-mil-1226",
+          "dominio": "agazeta.com.br",
+          "data": "Fri, 18 Dec 2026 11:00:00 GMT",
+          "trecho": "A Receita Federal publicou nesta sexta-feira (18) o edital de abertura de concurso público com 146 vagas efetivas para o quadro de carreiras tributárias,",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Câmara aprova projeto que permite dirigir a partir dos 16 anos; veja o que falta para virar lei",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/carros/noticia/2026/12/19/camara-aprova-projeto-que-permite-dirigir-a-partir-dos-16-anos-veja-o-que-falta-para-virar-lei.ghtml",
+      "assunto": "Câmara aprova projeto que permite tirar CNH a partir dos 16 anos",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Câmara dos Deputados aprovou um projeto que autoriza jovens de 16 e 17 anos a obter a Carteira Nacional de Habilitação com restrições e acompanhante, segundo a Câmara e notícias recentes.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 6,
+            "oficial": true,
+            "veiculos": [
+              "prensamercosur.org",
+              "Câmara",
+              "g1",
+              "hojemais.com.br",
+              "tupi.fm",
+              "pordentrodetudo.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A proposta reformula o código de trânsito e agora será enviada ao Senado para nova votação, conforme informou a Câmara dos Deputados.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3,
+              5,
+              6
+            ],
+            "independentes": 4,
+            "oficial": true,
+            "veiculos": [
+              "Câmara",
+              "g1",
+              "tupi.fm",
+              "pordentrodetudo.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A Câmara dos Deputados aprovou um projeto de lei que autoriza jovens de 16 e 17 anos a dirigir automóveis com acompanhante e restrições, seguindo agora para análise do Senado.",
+        "ressalvas": "O projeto ainda precisa ser aprovado pelo Senado e sancionado para virar lei.",
+        "lados": "",
+        "data_do_fato": "17/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente, amplamente confirmado pelas matérias oficiais e de manchetes, e cumpre todas as diretrizes do Giro 60.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Brasil — Brasil: Câmara aprova projeto que permite CNH a partir dos 16 anos com restrições",
+          "url": "https://prensamercosur.org/2026/12/17/brasil-brasil-camara-aprova-projeto-que-permite-cnh-a-partir-dos-16-anos-com-restricoes",
+          "dominio": "prensamercosur.org",
+          "data": "Fri, 18 Dec 2026 08:00:00 GMT",
+          "trecho": "A Câmara dos Deputados aprovou um projeto que autoriza jovens de 16 anos ou mais a obter a Carteira Nacional de Habilitação (CNH).",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Projeto que autoriza jovens de 16 e 17 anos a dirigir automóvel com acompanhante em vias urbanas, aprovado pela Câmara, vai ao Senado - Rádio Câmara - Portal da Câmara dos Deputados",
+          "url": "https://www.camara.leg.br/radio/programas/painel-eletronico/1330940-projeto-que-autoriza-jovens-de-16-e-17-anos-a-dirigir-automovel-com-acompanhante-em-vias-urbanas-aprovado-pela-camara-vai-ao-senado",
+          "dominio": "camara.leg.br",
+          "data": "Fri, 18 Dec 2026 08:00:00 GMT",
+          "trecho": "Painel Eletrônico Aureo Ribeiro falou que as modificações feitas pelo governo tinham como objetivo reduzir o preço para quem vai tirar a CNH (Carteira Nacional de Habilitação). “A gente entende que precisa ter um preço um preço acessível à população, porque a carteira de motorista é um passaporte para arrumar emprego”, diz. O deputado falou que a proposta “investe na qualificação, entendendo que a qualificação é o requisito principal para você ter uma carteira de motorista” – sem aumentar valores. [...] Sobre os radares e limites de velocidade, o relator diz que o texto contém o que já está nas resoluções do Contran (Conselho Nacional de Trânsito). “Primeiro, não tem como ter um radar escondido, só para arrecadar”, afirma. O texto também prevê novos limites de velocidade em locais onde não há sinalização específica: 50 km/h para via as vias arteriais urbanas e 70 km/h nas vias de trânsit",
+          "completo": "Painel Eletrônico Projeto que autoriza jovens de 16 e 17 anos a dirigir automóvel com acompanhante em vias urbanas, aprovado pela Câmara, vai ao Senado 17/12/2026 - 08h00 - Entrevista: Dep. Aureo Ribeiro (SD-RJ) Câmara aprova projeto que autoriza jovens de 16 e 17 anos a dirigir automóvel com acompanhante em vias urbanas. A proposta, que reformula o código de trânsito, será enviada ao Senado para nova votação. O relator, deputado Aureo Ribeiro (Solidariedade-RJ) diz que a comissão especial, que analisou o texto, foi buscar experiências de países desenvolvidos, que permitem ao jovem dirigir aos 16 anos de idade. Aureo Ribeiro esclarece que o jovem terá de passar por uma autoescola. Além disso, ele terá um regramento de horário: só poderá dirigir até as 23h59. Também não poderá dirigir em rodovia federal. “O jovem de 16 anos não vai poder ter autonomia de dirigir esse veículo sozinho. Ele vai estar sempre acompanhado de um maior de idade com dois anos de habilitação”, reforça. Aureo Ribeiro ressalta que o jovem, hoje, já pode votar, ser aprendiz e desenvolver um trabalho. O deputado lembra que o motorista vai fazer um estado probatório. “Ele não pode receber multa gravíssima, senão perde o benefício de poder dirigir aos 16 anos”, explica. “A gente entende que quando mais a gente investir em educação de trânsito, mais prepara esse jovem e a gente tem um condutor mais responsável”, declara. Aureo Ribeiro falou que as modificações feitas pelo governo tinham como objetivo reduzir o preço para quem vai tirar a CNH (Carteira Nacional de Habilitação). “A gente entende que precisa ter um preço um preço acessível à população, porque a carteira de motorista é um passaporte para arrumar emprego”, diz. O deputado falou que a proposta “investe na qualificação, entendendo que a qualificação é o requisito principal para você ter uma carteira de motorista” – sem aumentar valores. “A gente está fazendo um texto para salvar vidas e com valor reduzido da carteira de”, afirma. Aureo destaca que a proposta fortalece o instrutor autônomo, “fundamental a gente garantir renda, empregabilidade para essas pessoas”. Pelo texto, o carro do instrutor autônomo deverá ter duplo comando. Segundo ele, a proposta garante condições de trabalho ao instrutor autônomo e mais uma opção para quem não quiser frequentar uma auto escola. O texto aprovado estabelece um mínimo de 10 aulas (de 50 minutos cada) para os jovens de 16 e 17 anos. Aureo Ribeiro ressalta, no entanto, que isto é um piso. “Podem ser 20 horas, 30 horas, pode ser o tempo necessário para ele ter segurança para fazer a prova prática no Detran para poder obter a carteira de motorista”, explica. Sobre os radares e limites de velocidade, o relator diz que o texto contém o que já está nas resoluções do Contran (Conselho Nacional de Trânsito). “Primeiro, não tem como ter um radar escondido, só para arrecadar”, afirma. O texto também prevê novos limites de velocidade em locais onde não há sinalização específica: 50 km/h para via as vias arteriais urbanas e 70 km/h nas vias de trânsito rápido. Pelo projeto, a avaliação psicológica será obrigatória em todas as renovações da CNH, e não apenas na primeira habilitação. O projeto também cria um prontuário nacional de perícias médicas e psicológicas, permanente e unificado entre os estados, para evitar divergências nos dados. “A gente sabe que a questão psicológica tem afetado muito a população brasileira e precisa ter muito cuidado para quem está num volante, para o veículo não se tornar uma arma”, afirma. Pelo texto, patinetes e bicicletas elétricas seguem as mesmas regras das bicicletas convencionais, salvo quando houver regra específica. Já os condutores e passageiros de equipamentos autopropelidos terão de usar capacete. A exigência não se aplica a patinetes e bicicletas nem a triciclos e quadriciclos autopropelidos com cabine fechada. Aureo Ribeiro afirma que é preciso partir da premissa de que o Brasil tem um trânsito muito violento. “A base que a gente construiu nesse texto, do novo código, é para que a gente possa ter um trânsito mais seguro e diminuir o número de mortes”, afirma. Aureo Ribeiro destacou o trabalho da comissão especial do novo código de trânsito, que analisou 270 projetos de lei. “Foram mais de 15 audiências e seminários para discutir o tema”, conta. “Eu acho que essa matéria é um grande ganho e um avanço para o Brasil para que a gente possa ter um trânsito mais seguro para nossa população”, afirma. Apresentação: Mauro Ceccherini",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Câmara aprova projeto que permite dirigir a partir dos 16 anos; veja o que falta para virar lei",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeG5fVTg2b3gwenF5cE5tWG9ydWZWU2E5RDYtWk9CRHBkalV4OVRoN1cwanJjSHM1OGNLR2ltdk1fREo5QW1LZXNQNWYtWWlFaEdXMTY1d2VFckwzMEV0QV83WlVyYVlQTG9MWVlBRERGTGtnNU5FZlhQdXliM0ZaZTdHSTJyeXFPWVNlemluU1pMY2lyck5uSTRSWmFZVlY4TGgzZ1hoM1VVbEdYUld6d3kwb1QzVUY1VzltTGlxOWl4b1hqNC1CcG41MjFwc0pHZjJRM1hFWUlHczYtVnkxbNIB7wFBVV95cUxQcF92LUROVElsd05IMVFwVEZ4amNCMFI2ZWFaSGZHalR1OHozTVZRektqM1VibGR1NVhJcjFiVFJwMjUwOUlyWmlSZ1M1V0hYNG9QRUFrR3pLRGxJZ1gzNUFnc2JWUHdlR3lHWjEtbkZZcWpGVlNhN0NvTlctNkp2dk1XVEhkRnp5Ykh0U21vaWVscGhnbzNQMjFMV3J2RHdGTE50UVJST3lFbkl6ZEFYNzh1cVVTR3FHa0hFR1JZUWdyOGpYT2JaQ185ZHZVcE95RDk0dHBxcHNNb282LVFIZDBCc3hsRC0tOVBjM2xpWQ?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-19",
+          "trecho": "Câmara aprova projeto que permite dirigir a partir dos 16 anos; veja o que falta para virar lei",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Câmara aprova projeto que permite dirigir aos 16 anos com acompanhante; veja o que muda",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeEFEUUUzVE1wdWJtQzNHYmpINmpEUU1KU0pVaEFrcURMakJPRE5sODVzMzZ2bl9oV1Rja1V6ME5LRHZ4bXRpa2Z6MFpma0RMdUZPbWpyWEMwWklpazNwRUp4QTQ3Q3NVR283UERIQUxPY2V4TTAyd0JSbmlldTE4RDRNeEl1QnBJTXM3c0plQndqbDFwVTl6bWtNMk93X0hqMmlLTlZDWU14QzJKcWJNZWdPSHljS3pnbWphbDc0U3NDN1pRbll5TEZEOXRQeVlYc3NBWTBGd2N4Zw?oc=5",
+          "dominio": "hojemais.com.br",
+          "data": "2026-12-17",
+          "trecho": "Câmara aprova projeto que permite dirigir aos 16 anos com acompanhante; veja o que muda",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Câmara aprova CNH a partir dos 16 anos e exame psicológico para todos os motoristas, mas a mudança ainda depende do Senado",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQVktVWx2cTEzVDRFQWFzNlBPbnVHVjA5RWxHWG15SGVMVVI5S0ItWHFTOXdJQXFnOFhxQXlTMzNCSDBlXzhxLUNJdjBHeFB0bzhCUy1YUzZCLVl1LWE0X1IwXzFiSzA0dDJ5MEM5bHZRRVN5M3lKNkx0UW5WcDVkdUVPdUxWYTg?oc=5",
+          "dominio": "tupi.fm",
+          "data": "2026-12-18",
+          "trecho": "Câmara aprova CNH a partir dos 16 anos e exame psicológico para todos os motoristas, mas a mudança ainda depende do Senado",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Dirigir aos 16 anos com acompanhante é aprovado na Câmara e vai ao Senado; veja as regras",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORFFPS3dJempWX3JGb0g0c2tJa25UV2dOX3NfMERxQVFaRFdJUXdfdGlLNG04eXJkMVpJSmRBbE1BbUtVbmR0QzJSZk9nRmlCRjBVQkNnTmZuQ0o5ZUdjWkozM1R6RW8xLUJaZVBuQVVNamlBUE1FblB1Zk9HZlhtT0NfMnRyT19MNVF3MWFZMU1KX3VLamJfTXNiUzdOaUtGLVhvM1JVcjFCek9ZOWFuS1ItWjdld2h3YWVmTQ?oc=5",
+          "dominio": "pordentrodetudo.com.br",
+          "data": "2026-12-17",
+          "trecho": "Dirigir aos 16 anos com acompanhante é aprovado na Câmara e vai ao Senado; veja as regras",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Cinco estados têm alerta de tempestades neste sábado; ventos podem chegar a 100 km/h",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ04xZFMwUllxbldVbmZ1UmxKOTZrT0ZZTGk3T05kTEsxdm5xQ0wtLWdob2RfNWs3eUZMVl95djB2Z04xN0loR1pXa082Q3pleVVVeVdGeTNfbV9PNWRJZFUzZ1FZdjlfVlpJLXdOLVJoMzJQWXFGai10VWtSY3lyN3c1aVdhZzh4eGZHbVFMQ0hiSzhiT3BvYzEtNTBRTk1wRUNrODBYMW5XQlNpVHFFS1ZfYjZvczk0WHZZTDU5Z2YtN25kOXJ6OHdMTzM4ajU2bmF5TjFfLWQtZ9IB6AFBVV95cUxPZVQwX0U0Mk16YVVXQWxHdkt0bmlSaFhkeV9hb05CWjhvelJrRENOU1NxdktfMzBIbzBiXzZzc2ZPLXNpLW8xakI4RWo3czJBc1RFSHpxaFFLMkVHOVYyVzNtTWoyaW5OTEl3Z0xQS3VHTzBmQTlqOURVODdNR01HdmRMSHJvZ3MwbkJOSHVJUGlYNVVuUlpZWXNPTDFOX0JpR0M2Zm9IOHNOaFNOTHo2SzdiMmhwVi1TRmZVeHQ1eGZmYnc2VjdLekNmZ2tpaHVnNHVkSzNiQ0NfZTRaczBXOHhYcDVXU0xI?oc=5",
+      "assunto": "Alerta de tempestades com ventos de até 100 km/h em cinco estados",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Cinco estados têm alerta de tempestades neste sábado com ventos que podem chegar a 100 km/h.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "bandab.com.br",
+              "esbrasil.com.br",
+              "gmconline.com.br",
+              "abcmais.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A formação de uma nova frente fria na costa de São Paulo reforça o risco de temporais no Sudeste.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Cinco estados têm alerta de tempestades neste sábado com ventos podendo chegar a 100 km/h, segundo matérias e manchetes.",
+        "ressalvas": "A matéria principal não detalha quais são os cinco estados específicos no texto curto fornecido.",
+        "lados": "",
+        "data_do_fato": "19/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente (sábado, 19/12/2026) e está confirmado pelas fontes e manchetes.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Cinco estados têm alerta de tempestades neste sábado; ventos podem chegar a 100 km/h",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/19/cinco-estados-tem-alerta-de-tempestades-neste-sabado-ventos-podem-chegar-a-100-kmh.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Sat, 19 Dec 2026 02:00:00 GMT",
+          "trecho": "Formação de uma nova frente fria na costa de São Paulo reforça o risco de temporais no Sudeste. Mesmo com a chuva, último fim de semana da primavera será de",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Por que quase 3 mil cidades estão em alerta por temporal | TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/rs/rio-grande-do-sul/infra/noticia/2026/12/13/por-que-quase-3-mil-cidades-alerta-temporal-granizo",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "Mon, 14 Dec 2026 01:32:33 GMT",
+          "trecho": "O Inmet colocou 145 cidades do Rio Grande do Sul em alerta vermelho no domingo (13 de dezembro) e outras 2.999 cidades de 11 estados em alerta amarelo até terça-feira (15 de dezembro), por risco de temporal, vento forte e granizo. No Rio Grande do Sul, o alerta vermelho prevê ventos acima de 100 km/h e chuva de 60 mm/h, com até 175 mm em 72 horas. Nos demais estados, em alerta amarelo, o vento varia de 40 a 60 km/h, com rajadas a 88 km/h. [...] Por que tantas cidades estão em alerta ao mesmo tempo O Rio Grande do Sul soma 497 cidades no alerta amarelo, além das 145 do alerta vermelho. Não é a primeira vez em 2026: a TV Sim já mostrou por que o Rio Grande do Sul vive temporal atrás de temporal neste ano. O calor que antecedeu este temporal também motivou alerta vermelho do Inmet dias antes. Em novembro, outra tempestade com vento de 100 km/h já havia colocado a Região Sul em alerta vermel",
+          "completo": "O Inmet colocou 145 cidades do Rio Grande do Sul em alerta vermelho no domingo (13 de dezembro) e outras 2.999 cidades de 11 estados em alerta amarelo até terça-feira (15 de dezembro), por risco de temporal, vento forte e granizo. No Rio Grande do Sul, o alerta vermelho prevê ventos acima de 100 km/h e chuva de 60 mm/h, com até 175 mm em 72 horas. Nos demais estados, em alerta amarelo, o vento varia de 40 a 60 km/h, com rajadas a 88 km/h. O Inmet lista risco de danos em edificações, corte de energia, queda de árvores, alagamentos e transtornos no trânsito. Por que tantas cidades estão em alerta ao mesmo tempo A combinação de temperatura máxima próxima de 35°C com ponto de orvalho de 25°C indica ar muito úmido. Esse cenário cria instabilidade atmosférica e favorece a formação de nuvens de tempestade, segundo o Inmet. Minas Gerais lidera a lista, com 711 cidades em alerta amarelo. O Rio Grande do Sul soma 497 cidades no alerta amarelo, além das 145 do alerta vermelho. Não é a primeira vez em 2026: a TV Sim já mostrou por que o Rio Grande do Sul vive temporal atrás de temporal neste ano. O calor que antecedeu este temporal também motivou alerta vermelho do Inmet dias antes. Em novembro, outra tempestade com vento de 100 km/h já havia colocado a Região Sul em alerta vermelho. Publicidade O que muda para quem mora nas áreas de alerta O Inmet recomenda desligar aparelhos elétricos e disjuntores durante a tempestade, guardar documentos em sacos plásticos em caso de alagamento e buscar abrigo, evitando exposição a céu aberto. Quem precisar de socorro deve acionar a Defesa Civil (199) ou o Corpo de Bombeiros (193). No campo, o granizo já danificou lavouras de milho e tabaco em Nova Alvorada (RS) nesta semana. Um temporal em novembro causou R$ 437,54 milhões em prejuízo ao agronegócio gaúcho, atingindo 768 propriedades e 835 famílias, com R$ 72,23 milhões em lavouras perdidas. Produtores de hortaliças, legumes e frutas são os mais vulneráveis a esses temporais, por terem menos margem para recuperar uma safra perdida. O que esse temporal repete É pelo menos a terceira vez em 2026 que o Rio Grande do Sul recebe alerta vermelho por vento acima de 100 km/h, depois dos episódios de agosto e novembro. O alerta atual vale até a segunda-feira (14 de dezembro) no RS e até a terça-feira (15 de dezembro) nos demais estados, quando o Inmet reavalia. O prejuízo de novembro mostra que a conta de uma tempestade não fecha antes de a próxima chegar.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Granizo e ventos de até 100 km/h: Paraná está sob alerta laranja de tempestade neste sábado; veja as regiões em risco",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMGUwRThNNV9Dei1fSWlaQVZwUF9PVm94eUVPejFORUYtVEIyLU81NGM0aWJVU3JYOVpUUzRoR2xfNGd1S0VfUzhTUkVOdVhjYmMwNjNrc2F2SDBTZVdhWDA2VHgzdnpsdUg1Y19DNUQ5ZFE2T3FzcnJOWGNxSHRWMklBdkpUV1YxX2VhSF9RVjFhNkJveWlWaUJLM0lrZXZmUV9nd3RCT0xWbzMyTGdUcnRKVF9NamZGb1R4ZTIwZGxDTkZEOFN1MVc1eTZOYTdoN3J2LWJVeVEtNFpSV2NzQ0R6OGplNTJsbDk5ZUJSSdIB9AFBVV95cUxQMENKeFUxUkdDb3BxWi1BQnphMkItVEdCYXNfZ2VXLUlOQ1c0VWJqUDFIN2VPSzItSDAtcmJ2RkJPRUx3M05Wd2hqU3FNZHlNdEFPOXBWcjBIaVRhQnRXNzhXbFREZndIRDhKWFZLaVpMZDBkSVhkdnNNeWtDeDEyazc2NFRzUWNuU3lfRHh4YlAtTDJOR0E3YmhCNkRJaUZNTGpONW01N2F2a3ZxT0lXVU1TTjVIUmVZYnBLb1BNT0FaUTd3STZCc3RjYXVZanJpV2NfX2Z4Q3VlZlFYcExwbmVacThDcTltaFRDMWswbm9ZV1JX?oc=5",
+          "dominio": "bandab.com.br",
+          "data": "2026-12-19",
+          "trecho": "Granizo e ventos de até 100 km/h: Paraná está sob alerta laranja de tempestade neste sábado; veja as regiões em risco",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Espírito Santo tem alerta de tempestade em todo o Estado",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObGQ3ZnBsTUVNZ3B4OWd6Xy1ieTJPLTMzZ1psMVh0UFRIWEFSZ0tjRDJRellUSDZ1MWxJbldRNjY2MVV3RFBMQnlIOHFJendZQkhfSDBBOG1ZRkxicVdncHp4R1dBcy1vbS1NUnpld1dZNUN4M0F1alZxaDNRd3hMdk9QaEIwdno3?oc=5",
+          "dominio": "esbrasil.com.br",
+          "data": "2026-12-18",
+          "trecho": "Espírito Santo tem alerta de tempestade em todo o Estado",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Novo alerta de tempestade coloca 293 cidades do Paraná em risco de chuva de 100 mm e ventos de 100 km/h; veja a lista",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdUtSNmpwdHZsSG8tMDBRalM2TGY3TDhUSy1fRVVURjRYZXNJQ0NsVnctUFFQNWRJdFpKSjByWm0zR3ZtVHF4X1Ffc2hIa1ZkaUNwX215WXhSLWJWRGNrbUZacDQtVURBc0Ixa0ZyWnY4Q29CcmF0ak50TUtPVFVWU05JZnhDN1lFYkhIUXZTS0d1SW5SVVE4YVhjc0xleUxrS2g1bnFBR0hrakk0S09UREMxclMxNVg0ZDhiUjJKOWp2UnRNbmVqYmhOWTRTY3BVWU40Z09mUXFwY1pxTFFSSVdpcDRIRXFSN1phaHhNWdIB9AFBVV95cUxOTTNuUnRQOTFyYnFscklTVVQyMnNrQmNBVjdFdW1SVFRKWmw2dzBvMGtJQzM3ZWdpelFIN0stMEdSQ2FhUmVra1hfSEc0SDZCRkxWa1c0V3dvQjhyeVFKNFYxdEFFemZ1M0sxY1VrbUVSNm1pSk83U25tN3dRSzdIbXozQUlnVk91SzRaZVZOWG90aEdHd2ZhY2RydDcxeFFPdkQzWTZsYmxxVUJDSHl5Y3B3WFVkMW5LQ1pVYlgzX2ZIVlZTaFg1LWx2YVJDODhrbFhzQURrTV9BTFlncUVrVW1ld3Z2MlJUcWR4LXluVDR3eVJM?oc=5",
+          "dominio": "gmconline.com.br",
+          "data": "2026-12-18",
+          "trecho": "Novo alerta de tempestade coloca 293 cidades do Paraná em risco de chuva de 100 mm e ventos de 100 km/h; veja a lista",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "RS tem dois alertas para tempestade: Vento de 100 km/h é um dos riscos no sábado (19); veja onde",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWWxQNVFHUE5hbHRfR3RUeUJhY2FpTDBIRzFQWFVVTmVmRFpsRzFha2RmcjQtcHBKUEVvOW4zb1FFV0RvMC1TRDdPdHMxdlJfOXpwaFhYeXZYY2poZU9yVHI3SVFyeWRPaXFiOTI0Um9zNWh4dDYtNm5iSlBoMUE5Smk2SERYbkM1ZTJHQnF6d3lfdTRZbVVUcGFxV0FraWJwY1ZwYTdSQ2dCWWxLVVNibmpvTk1PQ2NQX1laS29ZQUcyWndJSU1xaXNDSGY?oc=5",
+          "dominio": "abcmais.com",
+          "data": "2026-12-18",
+          "trecho": "RS tem dois alertas para tempestade: Vento de 100 km/h é um dos riscos no sábado (19); veja onde",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "AGU processa Meta e TikTok por lucros com anúncios de bets",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets",
+      "assunto": "AGU processa Meta e TikTok por lucros com anúncios de apostas",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A AGU processou a Meta e o TikTok por lucros com anúncios de apostas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "Metrópoles",
+              "mobiletime.com.br",
+              "98fmnatal.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A AGU cobra R$ 3,1 milhões no processo.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O processo envolve bets ilegais e ocorre após proibição.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "mobiletime.com.br",
+              "98fmnatal.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "A Advocacia-Geral da União (AGU) processou a Meta e o TikTok por lucros com anúncios de bets, segundo as matérias.",
+        "ressalvas": "Detalhes como valores cobrados ou o caráter ilegal das bets não são confirmados por todas as fontes.",
+        "lados": "",
+        "data_do_fato": "18/12/2026 e 19/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central de que a AGU processou Meta e TikTok por anúncios de bets está confirmado por múltiplas fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "AGU processa Meta e TikTok por lucros com anúncios de bets",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcVNudW5vZUVmLWZzRlVjenhXbVlOYUZZTEx4WUlCYjBZRk44MkVBeDl3bEFVTi1rZmF1RU1IV05XUmlkdlhKdGxDc1hVYUo5ZnhSMWpiNnNHcFE5QnJKVXUyeWZ4eTFRbXlvQnMtYWFyXzlWckFXOTRqaFNnWHMxbXhxQl82Z2hMWHlDWjJkT0pLc0RscHRORVhYXzNzZnp6dG5hTVA3VXdsaHZGZlUzTm9SelJxdw?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2026-12-18",
+          "trecho": "AGU processa Meta e TikTok por lucros com anúncios de bets",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 2,
+          "titulo": "AGU processa Meta e TikTok por anúncios de bets e cobra R$ 3,1 milhões",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZGg0bHQzOHpmRVFnNlFDYlRDQllNWVlnM2ZBRHJMcmgtQkJmcVNTcEpxYWo5WnZTTS1Qb3Rxd0t3SFYtWjZJRUVVUzlBYl9LYU5ZbGZ3WGc3QnY2dm55M0RsUmY0N3ItYzZrX0hXM29XLWdEVWNDOUkxNFBLZWVNM05mbHNPa0JPOUVySFV0V201VG1Qd0x1MFhvN09xeE9JVGlfdA?oc=5",
+          "dominio": "metropoles.com",
+          "data": "2026-12-19",
+          "trecho": "AGU processa Meta e TikTok por anúncios de bets e cobra R$ 3,1 milhões",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "AGU entra com processo contra Meta e TikTok por lucrarem com bets ilegais",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oNDY3WW1JWmZUaVFnNDgzNzE0UGF6OGU0RVFlQ2dwSGVQRHNkYllzbUhSUHpaVjU5Z1ktVDJjemgzRENhMU9hZExrWmRpMmx3bDZtdEF1VFNIN1MzOVFpeXUzanJXS1hoQXZ6NGt4ZEF5WGpTUXAxOVVJcw?oc=5",
+          "dominio": "mobiletime.com.br",
+          "data": "2026-12-19",
+          "trecho": "AGU entra com processo contra Meta e TikTok por lucrarem com bets ilegais",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "AGU processa Meta e TikTok por anúncios de bets após proibição",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRnUxdG9qazVpY19YZEQ1U0J4dHhuVWNUcWZHZmMzbEhCQ2RNS0plQVVHZ1dzWXVvejZzNGs4WlliZnNSVHdwU1ZBRllxVjR0SVJtaXVIUXp3TXhzbGh4bVFsQS15akphTVpjdFgwek9uQUdfOFJadV9tREx6aFNLcWxrUDJzcHZ3R2t5aTRn?oc=5",
+          "dominio": "98fmnatal.com.br",
+          "data": "2026-12-18",
+          "trecho": "AGU processa Meta e TikTok por anúncios de bets após proibição",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Casos de Covid-19 estão em alta em todo o Brasil, alerta Fiocruz",
+      "veiculo": "CartaCapital",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSWsxLWtOMHRQeEF5Xy0wZjlnUGFZWmpqOHhoQm5vbTVZelJYWGVvcGVQUlBNS3lkcVFWNzVaTWw1UWtGc2xCaWJyd3NTaWF2NHlHbFk2aXdKRFl2UTZ2UzUxMjhWeVpuY2k4WGFhX0NjYVk5SHhRaE5xMWJ5VWRNTmlDOXhldzVVNFhaUjVDbkxLVUpRU3pXWWdjRVRTckhuRG16Qw?oc=5",
+      "assunto": "Fiocruz alerta para alta de casos de Covid-19 no Brasil",
+      "editoria": "saúde e ciência",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Fiocruz alerta para a alta de casos de SRAG por Covid-19 em todo o Brasil.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "tmc.com.br",
+              "cartacapital.com.br",
+              "Agência Brasil",
+              "ig.com.br",
+              "meon.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O Ministério da Saúde reforça a importância da vacinação dos grupos especiais e de medidas de prevenção.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "tmc.com.br",
+              "cartacapital.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Não há indicação de um cenário semelhante ao da pandemia, segundo o Ministério da Saúde.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "tmc.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "A Fiocruz alertou para o aumento de casos de SRAG por Covid-19 em todo o Brasil.",
+        "ressalvas": "O Ministério da Saúde afirma que não há indicação de um cenário semelhante ao da pandemia.",
+        "lados": "",
+        "data_do_fato": "10/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas matérias e fontes confiáveis dentro do período recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Ministério da Saúde reforça alerta para alta de casos graves de Covid-19",
+          "url": "https://tmc.com.br/brasil/ministerio-da-saude-reforca-alerta-para-alta-de-casos-graves-de-covid-19",
+          "dominio": "tmc.com.br",
+          "data": "Sat, 12 Dec 2026 12:03:41 GMT",
+          "trecho": "(Foto: Tânia Rêgo/Agência Brasil) O Ministério da Saúde mantém o alerta para o aumento de casos graves de Covid-19 no país e reforça a importância da vacinação e das medidas de prevenção. Segundo dados do InfoGripe, da Fiocruz, divulgados na quinta-feira (10/12), o número de casos de Síndrome Respiratória Aguda Grave provocados pela doença apresentou crescimento nas últimas seis semanas. O Rio de Janeiro está entre os estados em nível de alerta. [...] Apesar da alta recente, o Ministério da Saúde afirma que não há indicação de um cenário semelhante ao da pandemia. Entre 2023 e 2026, os casos graves caíram 81% e as mortes tiveram redução de 88%. A orientação é que crianças, idosos, gestantes e pessoas imunocomprometidas mantenham a vacinação em dia. Quem apresentar sintomas respiratórios deve usar máscara, manter os ambientes ventilados e procurar atendimento médico, principalmente se fiz",
+          "completo": "(Foto: Tânia Rêgo/Agência Brasil) O Ministério da Saúde mantém o alerta para o aumento de casos graves de Covid-19 no país e reforça a importância da vacinação e das medidas de prevenção. Segundo dados do InfoGripe, da Fiocruz, divulgados na quinta-feira (10/12), o número de casos de Síndrome Respiratória Aguda Grave provocados pela doença apresentou crescimento nas últimas seis semanas. O Rio de Janeiro está entre os estados em nível de alerta. Apesar da alta recente, o Ministério da Saúde afirma que não há indicação de um cenário semelhante ao da pandemia. Entre 2023 e 2026, os casos graves caíram 81% e as mortes tiveram redução de 88%. A orientação é que crianças, idosos, gestantes e pessoas imunocomprometidas mantenham a vacinação em dia. Quem apresentar sintomas respiratórios deve usar máscara, manter os ambientes ventilados e procurar atendimento médico, principalmente se fizer parte dos grupos de risco.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Casos de Covid-19 estão em alta em todo o Brasil, alerta Fiocruz",
+          "url": "https://www.cartacapital.com.br/saude/casos-de-covid-19-estao-em-alta-em-todo-o-brasil-alerta-fiocruz",
+          "dominio": "cartacapital.com.br",
+          "data": "Fri, 18 Dec 2026 22:00:00 GMT",
+          "trecho": "O instituto alerta para a importância de toda as pessoas dos grupos especiais estarem em dia com as doses periódicas da vacina contra o coronavírus.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Casos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVDhHclRsRHNFTENoUjZGblhPQ2ZDWjNmdWtJRndWYk11QlpPVWlva0tGOTlOeDFNSVcta1dIbDZhd083UnhQS25ZRnlNSzVDMDJIVWoxdXYyLTh4WjQ5dlZ5RmpuSkNTby0tR25RUktBb05vWWNFbmtGdS1La3V6dzROUHdMeHhaVWVROG1OSEJuU0J0a2VEVmJuWHNlbnNTclhXdjRNaV9oRm9oUmV4OW0tWEM1a2w3UGV1VUJMNA?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2026-12-18",
+          "trecho": "Casos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Fiocruz: casos de SRAG por covid-19 estão em alta em todo o país",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdGVoTnZDN1NPVW5EazBCVnNMT1p2N2xIWTM2R0c1dHl6Nk9qNXZCVERwZnRPbDNsZ2tJdzRxcXFTT2ZqTUN4RjJfcS0xSk1pMzZyWXQ3c01fM0l6YmtxdnhRWXVCeFFxMzRKdWd0LWh5M0ZJY0J6ekJXODc1WWdrQzlUNlRQekxQNVcxaHVrdFFnVXYtRDdobDhxbmI3UmFxdExSLU5HY9IBrAFBVV95cUxQZlRTd09HcHBrLWV6cjJhMmpJZllaNTdMZHB6cnhUVzhzQ2pSdUptdUttMldPOGx2OWFLMG1aRlkwNjhSMEFUbUhqY0x3TVRCN1lsNDNqVXNOY1AwYVFVb0RHRWZrdjdhUlE5ZGx6ZkhGeWNWZldZVEJWZEt4czVBTFlQa0R2UHAxWkgxbWlLaGhVM3lfY1hYS3pGYXJaS1BZNUVfSjhSNDJzaVcz?oc=5",
+          "dominio": "saude.ig.com.br",
+          "data": "2026-12-19",
+          "trecho": "Fiocruz: casos de SRAG por covid-19 estão em alta em todo o país",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Fiocruz aponta alta de casos graves de covid-19 em todo o país e reforça vacinação de idosos e crianças",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbGRTVDF4b1RoUTB0NF9GQk5jdXJTYTNWSW0xdUVJb3dzTjc4bzVrT1VaMW5QZnBIcnJ3cUFfTmVWNk80SUVYU0JuR3E1MVU1M2FWVDJWLWVGUTNUbjZlVkNiWVd4NUMybV81OFVjX3JsMmJLWE13QTFrWUNNRDVTQVFmdVRoLWdfeTJLUDItZzBIX3hEZ3lPemlKZw?oc=5",
+          "dominio": "meon.com.br",
+          "data": "2026-12-18",
+          "trecho": "Fiocruz aponta alta de casos graves de covid-19 em todo o país e reforça vacinação de idosos e crianças",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Casos graves de covid-19 avançam e acendem alerta no Nordeste",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd1FMNGE1ekRCdlMwS3BfR0hLclp1eW81bVczeWkzRjIyYUVwVWZqdWdQaDhxSXJ1b21EU2lDeGozUVZJRG5qWXlWU3dTbGpoT0dCQXdYTHRybjdPc2hHS1F1eFc0TVZ4UTllZFU2aTJPNzVKLVFBc2w5SlpGaXpGaW1ETldzdjRVVlc4ZlZwUTZLb1lqSDVIQm9lcTdRWjlKTzVJUlFEWFRGd2tYUlFnTHg3djI1cnM?oc=5",
+          "dominio": "tvguararapes.com.br",
+          "data": "2026-12-18",
+          "trecho": "Casos graves de covid-19 avançam e acendem alerta no Nordeste",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Salários de até vinte e dois mil reais na Receita.",
+    "gancho_tela": "R$ 22,9 mil na Receita",
+    "cenas": [
+      {
+        "noticia": 3,
+        "fala": "Atenção para quem busca vaga pública. A Receita Federal publicou edital de concurso com cento e quarenta e seis vagas para nível superior. Os salários iniciais chegam a vinte e dois mil e novecentos reais, com provas previstas para o dia vinte e um de março de vinte e sete.",
+        "tela": "Concurso na Receita Federal",
+        "editoria": "economia",
+        "destaque": "R$ 22,9 mil",
+        "imagens": [
+          "brazilian tax authority building",
+          "office desk with laptop and calculator"
+        ],
+        "imagem_ia": "a modern office desk in Brazil with a laptop showing financial documents, a calculator, and a notebook, soft natural light",
+        "contexto": "salário inicial para nível superior no edital",
+        "imagem_prompt": "brazilian tax authority building"
+      },
+      {
+        "noticia": 1,
+        "fala": "E tem mais: a Câmara dos Deputados aprovou um projeto que autoriza jovens de dezesseis e dezessete anos a dirigir com restrições e acompanhante. A proposta ainda precisa passar pelo Senado e ser sancionada para virar lei.",
+        "tela": "Jovens de 16 e 17 anos podem dirigir",
+        "editoria": "Brasil",
+        "destaque": "16 e 17 anos",
+        "imagens": [
+          "young person holding car steering wheel",
+          "car interior dashboard view"
+        ],
+        "imagem_ia": "a teenager sitting in the driver seat of a car holding the steering wheel, bright daylight, realistic interior view",
+        "contexto": "idade mínima autorizada no novo projeto",
+        "imagem_prompt": "young person holding car steering wheel"
+      },
+      {
+        "noticia": 2,
+        "fala": "No tempo, cinco estados têm alerta de tempestades neste sábado, com ventos que podem chegar a cem quilômetros por hora.",
+        "tela": "Alerta de tempestade e ventos fortes",
+        "editoria": "Brasil",
+        "destaque": "100 km/h",
+        "imagens": [
+          "dark storm clouds over a city",
+          "heavy rain and wind outside"
+        ],
+        "imagem_ia": "dark stormy clouds gathering over a Brazilian city street with heavy wind blowing trees, dramatic afternoon light",
+        "contexto": "velocidade máxima prevista para os ventos",
+        "imagem_prompt": "dark storm clouds over a city"
+      },
+      {
+        "noticia": 4,
+        "fala": "E a Advocacia-Geral da União processou a Meta e o TikTok por lucros obtidos com anúncios de apostas online.",
+        "tela": "AGU processa Meta e TikTok",
+        "editoria": "economia",
+        "destaque": "Meta e TikTok",
+        "imagens": [
+          "smartphone showing social media apps",
+          "legal documents on a wooden table"
+        ],
+        "imagem_ia": "a smartphone displaying social media icons on screen placed on a wooden desk next to legal paperwork, studio lighting",
+        "contexto": "empresas processadas por anúncios de apostas",
+        "imagem_prompt": "smartphone showing social media apps"
+      }
+    ],
+    "titulo": "Concurso da Receita Federal com vagas e altos salários | Giro 60",
+    "descricao": "Receita Federal publica edital com cento e quarenta e seis vagas. Veja também novidade para jovens ao dirigir e alerta de tempestades.",
+    "pergunta": "Você faria a prova para este concurso da Receita Federal? 👇",
+    "hashtags": [
+      "concurso",
+      "receitafederal",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 63,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-19T08:37:39.683Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-19T08:39:47.355Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-19T08:40:02.564Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-19T08:40:07.151Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-19T08:40:07.154Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-19T08:40:07.154Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: abertura: A abertura não traz o fato mais forte do giro, focando em um detalhe financeiro em vez da notícia principal completa."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: abertura: A abertura não traz o fato mais forte do giro, focando em um detalhe financeiro em vez da notícia principal completa."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (2 problemas)",
+      "ajustar (2 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-19T08:40:07.151Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-19T08:40:07.154Z",
+  "producao_pedida": "2026-12-19T08:40:07.154Z"
+}
