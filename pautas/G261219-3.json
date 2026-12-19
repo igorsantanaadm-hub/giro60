@@ -1,0 +1,195 @@
+{
+  "id": "G261219-3",
+  "criada_em": "2026-12-19T13:41:49.960Z",
+  "status": "descartada",
+  "categoria": "viral",
+  "edicao": {
+    "nome": "checagem do viral",
+    "texto": "12:30",
+    "publicar_em": "2026-12-19T15:30:00.000Z",
+    "formato": "viral",
+    "largada": "2026-12-19T13:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-19T22:41:49.960Z",
+  "tema": "Tesouro Nacional projeta que dívida pública brasileira pode atingir trilhões em breve.",
+  "noticias": [],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "É falso que Janja foi excluída de foto do G-vinte.",
+    "gancho_tela": "Janja excluída de *foto* do G-vinte?",
+    "titulo": "Janja excluída de foto do G-20? O que é verdade | Giro 60",
+    "descricao": "Circula nas redes que a primeira-dama Janja foi excluída de foto do G-20. Veja o que os fatos mostram.",
+    "pergunta": "Você recebeu essa história no WhatsApp? 👇",
+    "hashtags": [
+      "janja",
+      "g20",
+      "fatos",
+      "noticias"
+    ],
+    "cenas": [
+      {
+        "fala": "Circula nas redes sociais que a primeira-dama Janja teria sido excluída de uma foto oficial de reunião do G-vinte. A postagem gerou muitas dúvidas e milhares de compartilhamentos entre os usuários das plataformas digitais de mensagens instantâneas e vídeos.",
+        "tela": "Suposta *exclusão* em reunião do G-vinte",
+        "destaque": "G-vinte",
+        "imagens": [
+          "smartphone screen news",
+          "social media feed abstract",
+          "digital chat bubbles"
+        ],
+        "imagem_ia": "A close-up photo of a modern smartphone showing blurred social media posts and notification alerts on a dark surface.",
+        "contexto": "Boato circulando nas redes sociais",
+        "noticia": 2,
+        "editoria": "política",
+        "capitulo": "O susto",
+        "imagem_prompt": "smartphone screen news"
+      },
+      {
+        "fala": "Segundo as apurações e agências de checagem, a informação que circula nainternet é completamente falsa. Os dados oficiais mostram que a primeira-dama nem sequer participou do evento e tampouco viajou para o local onde ocorreu a reunião.",
+        "tela": "História é *falsa*, diz checagem",
+        "destaque": "Não participou",
+        "imagens": [
+          "red checkmark symbol",
+          "document stamp rejected",
+          "news verification report"
+        ],
+        "imagem_ia": "A wide shot of a modern newsroom desk with a computer monitor displaying verification graphics and documents.",
+        "contexto": "Ausência confirmada no evento",
+        "noticia": 2,
+        "editoria": "política",
+        "capitulo": "A explicação",
+        "imagem_prompt": "red checkmark symbol"
+      },
+      {
+        "fala": "Como ela não integrou a comitiva oficial do governo brasileiro no período, torna-se fisicamente impossível qualquer participação na imagem contestada pelas publicações virais na rede mundial de computadores.",
+        "tela": "Viagem *não* aconteceu",
+        "destaque": "Comitiva oficial",
+        "imagens": [
+          "calendar dates close up",
+          "world map travel routes",
+          "empty conference room"
+        ],
+        "imagem_ia": "A close-up of a desk calendar showing highlighted dates and a pen resting beside it.",
+        "contexto": "Ausência na viagem oficial",
+        "noticia": 2,
+        "editoria": "política",
+        "capitulo": "Até onde vai",
+        "imagem_prompt": "calendar dates close up"
+      },
+      {
+        "fala": "Para quem assiste, a orientação básica é sempre consultar fontes jornalísticas confiáveis e canais oficiais antes de repassar qualquer boato. Assim você evita espalhar informações incorretas para os seus contatos.",
+        "tela": "Confirme antes de *compartilhar*",
+        "destaque": "Fontes oficiais",
+        "imagens": [
+          "digital newspaper tablet",
+          "magnifying glass research",
+          "information verification icon"
+        ],
+        "imagem_ia": "A person holding a digital tablet displaying fact-checking labels with charts and research tools in the background.",
+        "contexto": "Orientações sobre checagem",
+        "noticia": 2,
+        "editoria": "política",
+        "capitulo": "O que muda",
+        "imagem_prompt": "digital newspaper tablet"
+      }
+    ],
+    "fechamento_fala": "Manda esse vídeo pra quem recebeu essa história. E segue o Giro 60.",
+    "fechamento_tela": "Manda pra quem *recebeu*",
+    "serie": "Checagem do viral",
+    "formato": "viral"
+  },
+  "duracao_estimada": 64,
+  "alertas": [
+    "duração estimada de 64 s, fora da faixa de 70 a 110 s",
+    "detalhe sem fonte: cena 3: Como ela não integrou a comitiva oficial do governo brasileiro no período"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-19T13:41:49.960Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-19T13:44:41.339Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-19T13:44:57.547Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-19T13:45:02.662Z",
+      "acao": "revisor: cortou Tesouro Nacional projeta que dívida pública brasileira pode atingir trilhões em breve."
+    },
+    {
+      "ts": "2026-12-19T13:45:14.218Z",
+      "acao": "ajuste: Algumas notícias foram CORTADAS pelo editor e não existem mais. Monte o giro só com as notícias da lista, com abertura n"
+    },
+    {
+      "ts": "2026-12-19T13:45:30.173Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-19T13:45:34.968Z",
+      "acao": "revisor: cortou Checagem desmente boato sobre exclusão de Janja em foto do G-20."
+    },
+    {
+      "ts": "2026-12-19T13:45:34.969Z",
+      "acao": "revisor: descartar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-19T13:45:34.969Z",
+      "acao": "descartada pelo editor"
+    }
+  ],
+  "descartes_edicao": 1,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: CENA 2 (notícia 2): Corrija a palavra colada \"nainternet\" separando os termos."
+    ],
+    "decisao": "descartar",
+    "motivos": [
+      "detalhe sem fonte: cena 3: Como ela não integrou a comitiva oficial do governo brasileiro no período",
+      "depois do corte sobraram só 0 notícia(s)"
+    ],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (7 problemas)",
+      "ajustar (3 problemas)",
+      "cortar (3 problemas)",
+      "ajustar (4 problemas)",
+      "cortar (1 problema)",
+      "descartar"
+    ],
+    "em": "2026-12-19T13:45:34.969Z"
+  },
+  "versao": 5,
+  "cortadas": [
+    {
+      "n": 1,
+      "assunto": "Tesouro Nacional projeta que dívida pública brasileira pode atingir trilhões em breve.",
+      "manchete": "Dívida pública pode chegar a R$ 11,5 trilhões em 2027, prevê Tesouro Nacional",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/18/divida-publica-pode-chegar-a-r-115-trilhoes-em-2027-preve-tesouro-nacional.ghtml",
+      "veiculo": "g1 Economia",
+      "editoria": "economia",
+      "motivos": [
+        "opinião/adjetivo: notícia 1: \"a projeção sobre a dívida pública federal chamou a atenção e gerou muitas conversas sobre o futuro da economia brasileira\"",
+        "opinião/adjetivo: notícia 1: \"Muita gente comentou sobre o tamanho desse montante previsto para os próximos anos.\"",
+        "opinião/adjetivo: notícia 1: \"Previsão de *dívida* assusta na economia\""
+      ]
+    },
+    {
+      "n": 2,
+      "assunto": "Checagem desmente boato sobre exclusão de Janja em foto do G-20.",
+      "manchete": "Janja não foi excluída de foto de reunião do G-20; primeira-dama nem sequer participou do evento",
+      "link": "https://www.estadao.com.br/estadao-verifica/janja-excluida-foto-g20-enganoso/",
+      "veiculo": "Estadão Verifica",
+      "editoria": "política",
+      "motivos": [
+        "detalhe sem fonte: cena 3: Como ela não integrou a comitiva oficial do governo brasileiro no período"
+      ]
+    }
+  ],
+  "cortes": 2
+}
