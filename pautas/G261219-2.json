@@ -1,0 +1,192 @@
+{
+  "id": "G261219-2",
+  "criada_em": "2026-12-19T13:37:14.816Z",
+  "status": "descartada",
+  "categoria": "viral",
+  "edicao": {
+    "nome": "checagem do viral",
+    "texto": "12:30",
+    "publicar_em": "2026-12-19T15:30:00.000Z",
+    "formato": "viral",
+    "largada": "2026-12-19T13:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-19T22:37:14.816Z",
+  "tema": "Banco Central limita transferência de dinheiro recebido à noite em finais de semana e feriados.",
+  "noticias": [],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "São Paulo ampliou a vacinação contra a mpox.",
+    "gancho_tela": "Vacina contra mpox *ampliada*.",
+    "titulo": "Vacinação contra mpox ampliada em São Paulo | Giro 60",
+    "descricao": "O governo de São Paulo ampliou a vacinação contra a mpox após receber três mil frascos do imunizante.",
+    "pergunta": "Você vai buscar a vacina nos locais indicados? 👇",
+    "hashtags": [
+      "mpox",
+      "vacina",
+      "saude"
+    ],
+    "cenas": [
+      {
+        "fala": "O governo do estado de São Paulo anunciou a ampliação da vacinação contra a mpox. A medida ocorre após o recebimento de três mil frascos de vacina nesta sexta-feira.",
+        "tela": "Recebimento de três mil *frascos*.",
+        "destaque": "Três mil",
+        "imagens": [
+          "vials on a table",
+          "medical laboratory science"
+        ],
+        "imagem_ia": "Medical vials sitting on a sterile laboratory table with soft lighting.",
+        "contexto": "Lote recebido pelo estado",
+        "noticia": 2,
+        "editoria": "saúde e ciência",
+        "capitulo": "O susto",
+        "imagem_prompt": "vials on a table"
+      },
+      {
+        "fala": "Segundo o governo do estado de São Paulo, a imunização recebeu um novo lote para atender a demanda. Os insumos chegaram para reforçar os estoques estaduais nesta sexta-feira.",
+        "tela": "Reforço na *imunização*.",
+        "destaque": "Sexta-feira",
+        "imagens": [
+          "hospital vaccination room",
+          "nurse preparing syringe"
+        ],
+        "imagem_ia": "A medical professional in a clinic preparing a dose for vaccination.",
+        "contexto": "Data de recebimento do lote",
+        "noticia": 2,
+        "editoria": "saúde e ciência",
+        "capitulo": "A explicação",
+        "imagem_prompt": "hospital vaccination room"
+      },
+      {
+        "fala": "De acordo com o governo do estado de São Paulo, a aplicação das doses será direcionada para pessoas com maior risco de exposição ao vírus. A estratégia foca no público-alvo definido pelas autoridades sanitárias.",
+        "tela": "Público de maior *risco*.",
+        "destaque": "Maior risco",
+        "imagens": [
+          "health clinic waiting area",
+          "doctor consulting patient"
+        ],
+        "imagem_ia": "A doctor talking to a patient inside a modern healthcare consultation room.",
+        "contexto": "Público-alvo da imunização",
+        "noticia": 2,
+        "editoria": "saúde e ciência",
+        "capitulo": "Até onde vai",
+        "imagem_prompt": "health clinic waiting area"
+      },
+      {
+        "fala": "Segundo o governo do estado de São Paulo, quem integra os grupos de risco deve procurar os postos indicados. A recomendação é seguir as instruções oficiais de saúde.",
+        "tela": "Busque os postos *indicados*.",
+        "destaque": "São Paulo",
+        "imagens": [
+          "public health sign",
+          "modern hospital entrance"
+        ],
+        "imagem_ia": "The exterior facade of a public health center under daylight.",
+        "contexto": "Local de aplicação das doses",
+        "noticia": 2,
+        "editoria": "saúde e ciência",
+        "capitulo": "O que muda",
+        "imagem_prompt": "public health sign"
+      }
+    ],
+    "fechamento_fala": "Manda esse vídeo pra quem recebeu essa história. E segue o Giro 60.",
+    "fechamento_tela": "Manda pra quem *recebeu*",
+    "serie": "Checagem do viral",
+    "formato": "viral"
+  },
+  "duracao_estimada": 58,
+  "alertas": [
+    "duração estimada de 58 s, fora da faixa de 70 a 110 s",
+    "detalhe sem fonte: cena 2: Segundo o governo do estado de São Paulo, a imunização recebeu um novo lote para atender a demanda. Os insumos chegaram para reforçar os estoques estaduais nesta sexta-feira.",
+    "detalhe sem fonte: cena 4: Segundo o governo do estado de São Paulo, quem integra os grupos de risco deve procurar os postos indicados. A recomendação é seguir as instruções oficiais de saúde."
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-19T13:37:14.816Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-19T13:39:31.212Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- detalhe "
+    },
+    {
+      "ts": "2026-12-19T13:40:57.597Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-19T13:41:02.326Z",
+      "acao": "revisor: cortou Banco Central limita transferência de dinheiro recebido à noite em finais de semana e feriados."
+    },
+    {
+      "ts": "2026-12-19T13:41:14.227Z",
+      "acao": "ajuste: Algumas notícias foram CORTADAS pelo editor e não existem mais. Monte o giro só com as notícias da lista, com abertura n"
+    },
+    {
+      "ts": "2026-12-19T13:41:29.825Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- detalhe "
+    },
+    {
+      "ts": "2026-12-19T13:41:34.660Z",
+      "acao": "revisor: cortou São Paulo vai ampliar vacinação contra Mpox em dezembro; veja quem recebe."
+    },
+    {
+      "ts": "2026-12-19T13:41:34.661Z",
+      "acao": "revisor: descartar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-19T13:41:34.661Z",
+      "acao": "descartada pelo editor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: CENA 2 (notícia 2): Remova esta cena pois ela repete a informação sobre o recebimento do lote já dita na cena anterior sem acrescentar novos fatos.",
+      "revisor: CENA 4 (notícia 2): Remova esta cena pois ela repete a recomendação de buscar os postos já implícita na estratégia de vacinação sem trazer novos fatos."
+    ],
+    "decisao": "descartar",
+    "motivos": [
+      "detalhe sem fonte: cena 2: Segundo o governo do estado de São Paulo, a imunização recebeu um novo lote para atender a demanda. Os insumos chegaram para reforçar os estoques estaduais nesta sexta-feira.",
+      "detalhe sem fonte: cena 4: Segundo o governo do estado de São Paulo, quem integra os grupos de risco deve procurar os postos indicados. A recomendação é seguir as instruções oficiais de saúde.",
+      "depois do corte sobraram só 0 notícia(s)"
+    ],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (3 problemas)",
+      "ajustar (4 problemas)",
+      "cortar (1 problema)",
+      "ajustar (9 problemas)",
+      "cortar (2 problemas)",
+      "descartar"
+    ],
+    "em": "2026-12-19T13:41:34.661Z"
+  },
+  "versao": 5,
+  "cortadas": [
+    {
+      "n": 1,
+      "assunto": "Banco Central limita transferência de dinheiro recebido à noite em finais de semana e feriados.",
+      "manchete": "BC limita transferência de dinheiro recebido à noite em finais de semana e feriados",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYkF2Q0VIWGo2b3ktUkdwX1dPbUpQX3FITy1TenJiNHBDc2VsQllhNWRWeXdQLUJPUVEtT0dkdzlRVFRmXzIxQUhNZnlrWU05Z3pwZTEycUJZWHlnckdTVzVVY3hsTVJSX3JLc0hSZEdJYWRIX2RQZS1Dek41R0ZySjBrQVlzTkJnRkNOWWYzZWpGd1VfMVhuN0tXOXV1VHUwT1YzeWZhN0pqdWxHSTYxRGliclBTSllFTUxzMXhTLXBaNWZNN1A2RWJEY0dTNEE?oc=5",
+      "veiculo": "Folha de S.Paulo",
+      "editoria": "economia",
+      "motivos": [
+        "impacto sem fonte: notícia 1: Conforme o Banco Central, a resolução entra em vigor na data estipulada para garantir a prevenção de fraudes. A instituição financeira fará a análise prévia caso haja solicitação de ampliação dos valores."
+      ]
+    },
+    {
+      "n": 2,
+      "assunto": "São Paulo vai ampliar vacinação contra Mpox em dezembro; veja quem recebe.",
+      "manchete": "Mpox: SP ampliará vacinação em dezembro; saiba quem receberá as doses",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLVpsNENLb0VKOW9JSlZkeEpTMldDYnY2cGZRbmNNZFZZS0hxMmJXcEN3UmMza3NCYS1TZHpQdElVVEh4cDlCbk05YW82d21ST2V2MVhFWUs0amZGR09HSTZHcGFZRkdBbDZEXzRoVGpfNTBXMU9SR3JsQ3NBVU0zNW1STUdFOUUwTk9KTmo2cmdqTTBHaWhqX01LcjgtOW1VY3owZWxKM2NNdFlpajU2RzNTTC0zYWYtSy1GMGJvYmjSAc8BQVVfeXFMT243d2EwWDZjQmJsZno2WmNzTzR6T0ZyY0NFUlI3MDRpRnAxWUNoemR6b3M4OUxCeVV6eHh0QVNRT0ZaRllOLW1vd2ktdHZkWWtVUDNVbFV2cTBqVFpRbUwwNW9QekhnNjdSZW1wT0FWZTdPMk0wc21CUkE2bFU4WndObjRtSkJVTk01WUY4TThtU2hnLVdJVGJ2WTAzWEVlMjIxeEJpNlJIbm5DVFFOcmhHV21HTXBUWW83TGlBeE9JYUk3MVRmUF9QaFp3MFQ4?oc=5",
+      "veiculo": "O GLOBO",
+      "editoria": "saúde e ciência",
+      "motivos": [
+        "detalhe sem fonte: cena 2: Segundo o governo do estado de São Paulo, a imunização recebeu um novo lote para atender a demanda. Os insumos chegaram para reforçar os estoques estaduais nesta sexta-feira.",
+        "detalhe sem fonte: cena 4: Segundo o governo do estado de São Paulo, quem integra os grupos de risco deve procurar os postos indicados. A recomendação é seguir as instruções oficiais de saúde."
+      ]
+    }
+  ],
+  "cortes": 2
+}
