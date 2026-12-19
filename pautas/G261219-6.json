@@ -1,7 +1,7 @@
 {
   "id": "G261219-6",
   "criada_em": "2026-12-19T18:29:58.316Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -548,6 +548,18 @@
     {
       "ts": "2026-12-19T18:34:21.625Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-19T18:38:50.654Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-19T18:38:50.657Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-19T18:38:50.659Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -571,5 +583,82 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-19T18:34:21.624Z",
-  "producao_pedida": "2026-12-19T18:34:21.624Z"
+  "producao_pedida": "2026-12-19T18:34:21.624Z",
+  "video": {
+    "produzido_em": "2026-12-19T18:38:50.654Z",
+    "duracao": 54.541667,
+    "tamanho_mb": 6.5,
+    "file_id": "BAACAgEAAxkDAAIBP2smzzbv9O2xeqKk3npBGH7ZpYBRAALJCQACJN44RaM_PZ_POXCNPQQ",
+    "telegram_msg": 319,
+    "prompts": [
+      "dark storm clouds over city",
+      "heavy rain falling in brazil",
+      "triathlon finish line crowd",
+      "athlete crossing finish line"
+    ],
+    "minutos_producao": 3.5,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [
+        {
+          "id": "agencia:https://imagens.ebc.com.br/NiI4KALELCK-IpxJGu55SBoFqKA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/03/22/_mg_0086.jpg?itok=_t9rdoH6",
+          "banco": "agencias",
+          "credito": "Foto: Fernando Frazão/Agência Brasil",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:4d5e4b97-5803-4cf3-b035-ae5cbf1cc2f9",
+          "banco": "openverse",
+          "credito": "jurvetson / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:29661",
+          "banco": "video",
+          "credito": "Pixabay / Joyvideo123",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:e21d4cd1-5d8a-474c-8106-338f6cfeebb4",
+          "banco": "openverse",
+          "credito": "Peter Mooney / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Foto: Fernando Frazão/Agência Brasil",
+      "jurvetson / CC BY 2.0",
+      "Pixabay / Joyvideo123",
+      "Peter Mooney / CC BY 2.0"
+    ],
+    "aprovado_em": "2026-12-19T18:38:50.657Z"
+  },
+  "mensagens": [
+    319
+  ],
+  "revisor_agendar": "2026-12-19T18:38:50.659Z"
 }
