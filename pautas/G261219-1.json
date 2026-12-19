@@ -735,6 +735,18 @@
     {
       "ts": "2026-12-19T08:44:33.077Z",
       "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-19T08:44:51.142Z",
+      "acao": "agendado para 2026-12-19T10:30:00.000Z"
+    },
+    {
+      "ts": "2026-12-19T08:44:53.937Z",
+      "acao": "tiktok agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-19T08:44:54.603Z",
+      "acao": "youtube agendado pelo Buffer"
     }
   ],
   "descartes_edicao": 0,
@@ -826,5 +838,19 @@
   "mensagens": [
     317
   ],
-  "revisor_agendar": "2026-12-19T08:44:33.077Z"
+  "agendado": "2026-12-19T10:30:00.000Z",
+  "buffer_auto": {
+    "tiktok": {
+      "id": "6b264405a35e6e409dafd802",
+      "quando": "2026-12-19T10:30:00.000Z",
+      "conta": "canalgiro60",
+      "criado_em": "2026-12-19T08:44:53.937Z"
+    },
+    "youtube": {
+      "id": "6b264406a35e6e409dafd803",
+      "quando": "2026-12-19T10:30:00.000Z",
+      "conta": "Giro 60",
+      "criado_em": "2026-12-19T08:44:54.603Z"
+    }
+  }
 }
