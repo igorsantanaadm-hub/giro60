@@ -1,7 +1,7 @@
 {
   "id": "G261220-1",
   "criada_em": "2026-12-20T08:37:19.227Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -569,6 +569,18 @@
     {
       "ts": "2026-12-20T08:40:30.550Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-20T08:45:23.008Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-20T08:45:23.011Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-20T08:45:23.012Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -587,5 +599,82 @@
   },
   "versao": 2,
   "aprovada_em": "2026-12-20T08:40:30.549Z",
-  "producao_pedida": "2026-12-20T08:40:30.549Z"
+  "producao_pedida": "2026-12-20T08:40:30.549Z",
+  "video": {
+    "produzido_em": "2026-12-20T08:45:23.008Z",
+    "duracao": 55.791667,
+    "tamanho_mb": 9.7,
+    "file_id": "BAACAgEAAxkDAAIBQGsnlaJHu2KegImH4Pe-LJo5ktdcAAK1CgACJN44RdK8OI4qwjZKPQQ",
+    "telegram_msg": 320,
+    "prompts": [
+      "congo river african landscape",
+      "medical research lab africa",
+      "dark storm clouds over city",
+      "heavy rain in urban street"
+    ],
+    "minutos_producao": 3.9,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [
+        {
+          "id": "pixabayv:134761",
+          "banco": "video",
+          "credito": "Pixabay / Teshy",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:16b033d8-5d5e-431e-81b1-95a6ec65d37f",
+          "banco": "openverse",
+          "credito": "US Army Africa / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "agencia:https://imagens.ebc.com.br/0Z-ITwUmIwHjeG9oy1OSEdmx0BQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/03/22/temporalrj_1.jpg?itok=1VPH7zQa",
+          "banco": "agencias",
+          "credito": "Foto: Fernando Frazão/Agência Brasil",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:0a5c0ba9-a43f-4edb-b1e3-272f3feb83d2",
+          "banco": "openverse",
+          "credito": "moonjazz / domínio público",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / Teshy",
+      "US Army Africa / CC BY 2.0",
+      "Foto: Fernando Frazão/Agência Brasil",
+      "moonjazz / domínio público"
+    ],
+    "aprovado_em": "2026-12-20T08:45:23.011Z"
+  },
+  "mensagens": [
+    320
+  ],
+  "revisor_agendar": "2026-12-20T08:45:23.012Z"
 }
