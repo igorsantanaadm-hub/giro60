@@ -624,6 +624,10 @@
     {
       "ts": "2026-12-20T18:47:47.047Z",
       "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-20T19:14:37.902Z",
+      "acao": "agendado para 2026-12-20T21:30:00.000Z"
     }
   ],
   "descartes_edicao": 0,
@@ -705,5 +709,5 @@
   "mensagens": [
     326
   ],
-  "revisor_agendar": "2026-12-20T18:47:47.047Z"
+  "agendado": "2026-12-20T21:30:00.000Z"
 }
