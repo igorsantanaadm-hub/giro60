@@ -628,6 +628,14 @@
     {
       "ts": "2026-12-20T19:14:37.902Z",
       "acao": "agendado para 2026-12-20T21:30:00.000Z"
+    },
+    {
+      "ts": "2026-12-20T21:31:07.317Z",
+      "acao": "publicado no instagram"
+    },
+    {
+      "ts": "2026-12-20T21:31:15.108Z",
+      "acao": "publicado no facebook"
     }
   ],
   "descartes_edicao": 0,
@@ -709,5 +717,16 @@
   "mensagens": [
     326
   ],
-  "agendado": "2026-12-20T21:30:00.000Z"
+  "redes": {
+    "instagram": {
+      "id": "18138428395743440",
+      "permalink": "https://www.instagram.com/reel/DhL34XdpUV0/",
+      "quando": "2026-12-20T21:31:02+0000"
+    },
+    "facebook": {
+      "id": "1749583099847883",
+      "permalink": "https://www.facebook.com/reel/1749583099847883/",
+      "quando": "2026-12-20T21:31:15.108Z"
+    }
+  }
 }
