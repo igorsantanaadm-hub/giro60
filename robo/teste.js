@@ -1487,8 +1487,25 @@ import('../cloudflare/largada.mjs').then(L => {
   });
   return testesConferencia();
 }).then(() => {
+  return filmagemComDefeito();
+}).then(() => {
   console.log('\n' + n + ' testes passaram.');
 }).catch(e => { console.error(e); process.exit(1); });
+
+// 20/12/2026 (veio do VARzeiro): se a filmagem animada falha (cena que não fica pronta, Chrome que não abre, FFmpeg que
+// não existe aqui no teste), o erro VOLTA para a produção, que monta com as telas paradas. Antes, o erro do FFmpeg
+// estourava solto e derrubava o robô (sem plano B).
+async function filmagemComDefeito() {
+  const anim = require('./animacao');
+  const cena = { tipo: 'gancho', duracao: 1, legendas: [], fotos: [], dados: { tela: 'x' }, inicioGlobal: 0 };
+  const destino = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'teste-filma-')), 'sem-som.mp4');
+  const naoFicaPronta = async () => ({ close: async () => {}, newPage: async () => ({
+    goto: async () => {}, waitForFunction: async () => { throw new Error('Timeout 20000ms exceeded'); } }) });
+  await assert.rejects(anim.filmar([cena], destino, 24, naoFicaPronta), /cena 1 \(gancho\) não ficou pronta/);
+  await assert.rejects(anim.filmar([cena], destino, 24, async () => { throw new Error('Chrome não encontrado'); }), /Chrome não encontrado/);
+  await new Promise(ok => setTimeout(ok, 300));   // dá tempo de um erro solto do FFmpeg aparecer (e derrubar o teste)
+  n++; console.log('✅ animação: filmagem com defeito devolve o erro de verdade (para voltar às telas paradas)');
+}
 
 // Conferência das imagens de IA (04/12/2026, veio do Sabia Não): gerador e conferente de mentira, sem internet.
 async function testesConferencia() {
