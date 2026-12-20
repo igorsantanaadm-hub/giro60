@@ -1,0 +1,639 @@
+{
+  "id": "G261220-2",
+  "criada_em": "2026-12-20T18:37:20.075Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-12-20T21:30:00.000Z",
+    "largada": "2026-12-20T18:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-21T03:37:20.075Z",
+  "tema": "Deputados de Minas Gerais aprovam adicional de férias para si · Irã amplia ataques e ameaça abastecimento global de petróleo · Indústria de transformação projeta 2027 difícil com juros altos · Avanço do sarampo nas Américas acende alerta no Brasil",
+  "noticias": [
+    {
+      "manchete": "Deputados de MG aprovam adicional de um terço de férias ao próprio salário",
+      "veiculo": "UOL Notícias",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSzluTUMzeVlPRTQyTDNYdTF1MGF5ODhPU05feEpBQXY0bmFVYlNSTEJ6cXNGU0tON0p0dlZVWEFPckFBUkk1Q0M5ajVHNERyOV9UbVBTa0UzOHNlUHp2MDhLa0Y0NXp5Y2JjZU00ZjUyTUl2Q0tsd3B3a2tCNGxPUGlqNzdpcUFERTNuM3RaWVBFenBvQk53ZXhMcnlGZXM1X1oyV0pMdDhJT2RBSmh1M2ptNVBSWmpQUHkzU0QxdFBWdTdiWWY4Szh6cThudHptZWVPUXh5UFlrczRX?oc=5",
+      "assunto": "Deputados de Minas Gerais aprovam adicional de férias para si",
+      "editoria": "política",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Deputados estaduais de Minas Gerais aprovaram uma alteração no Regimento Interno da ALMG que autoriza o recebimento de adicional de um terço de férias aos próprios salários.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "Terra",
+              "tvsimbrasil.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A mudança pode gerar um acréscimo anual estimado em cerca de R$ 892,5 mil aos cofres da Casa considerando os 77 parlamentares.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "Terra"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A aprovação ocorreu em meio a um contexto de orçamento com déficit fiscal previsto de R$ 9,7 bilhões para 2027 no estado.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "Terra",
+              "tvsimbrasil.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A Assembleia Legislativa informou que o dispositivo regulamentou direito já previsto e que até o momento não houve pagamento decorrente.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "UOL"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Deputados estaduais de Minas Gerais aprovaram uma alteração no Regimento Interno da Assembleia Legislativa autorizando o pagamento de adicional de um terço de férias para si próprios.",
+        "ressalvas": "A ALMG declarou que ainda não houve nenhum pagamento decorrente dessa regulamentação e que não há previsão para que ocorra.",
+        "lados": "",
+        "data_do_fato": "10/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente, amplamente confirmado pelas matérias encontradas e possui respaldo documental da resolução da ALMG.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Deputados de MG aprovam adicional de um terço de férias ao próprio salário",
+          "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/20/deputados-de-mg-aprovam-adicional-de-um-terco-de-ferias-ao-proprio-salario.ghtm",
+          "dominio": "noticias.uol.com.br",
+          "data": "Sun, 20 Dec 2026 08:30:00 GMT",
+          "trecho": "Deputados de MG aprovam adicional de um terço de férias ao próprio salário Uma alteração no Regimento Interno da Assembleia Legislativa de Minas Gerais, aprovada às pressas dias antes do início do recesso parlamentar, autoriza que os deputados estaduais mineiros passem a receber o adicional de um terço de férias. Com a mudança, estima-se que cada um dos 77 parlamentares deva receber anualmente um acréscimo de aproximadamente R$ 11,6 mil aos próprios salários, o que representaria um desembolso extra de cerca de R$ 892,5 mil nos cofres da Casa. [...] Tramitação acelerada O dispositivo que prevê o recebimento de um terço de férias pelos deputados foi incluído dentro do Projeto de Resolução 148/2026, de autoria da Mesa da Assembleia, que propunha uma série de alterações no Regimento Interno com o objetivo de modernizar, simplificar e agilizar procedimentos legislativos. O projeto foi aprovad",
+          "completo": "Deputados de MG aprovam adicional de um terço de férias ao próprio salário Deputados estaduais de MG passarão a receber adicional de um terço de férias Uma alteração no Regimento Interno da Assembleia Legislativa de Minas Gerais, aprovada às pressas dias antes do início do recesso parlamentar, autoriza que os deputados estaduais mineiros passem a receber o adicional de um terço de férias. Com a mudança, estima-se que cada um dos 77 parlamentares deva receber anualmente um acréscimo de aproximadamente R$ 11,6 mil aos próprios salários, o que representaria um desembolso extra de cerca de R$ 892,5 mil nos cofres da Casa. A autorização para o acréscimo de quase R$ 900 mil nas despesas foi promulgada em meio a um contexto de grave crise financeira em Minas Gerais. Na última terça-feira (16), a ALMG aprovou o orçamento do Estado para 2027, que prevê um déficit fiscal de R$ 9,7 bilhões no primeiro ano do governo Cleitinho Azevedo (Republicanos). Ao ser diplomado na última quinta-feira (17) pelo Tribunal Regional Eleitoral de Minas (TRE-MG), o futuro governador destacou em seu discurso a situação fiscal crítica do estado, dizendo que vai decretar calamidade financeira em Minas. Tramitação acelerada O dispositivo que prevê o recebimento de um terço de férias pelos deputados foi incluído dentro do Projeto de Resolução 148/2026, de autoria da Mesa da Assembleia, que propunha uma série de alterações no Regimento Interno com o objetivo de modernizar, simplificar e agilizar procedimentos legislativos. O projeto foi aprovado em plenário e promulgado em apenas dois dias, entre 9 e 10 de dezembro. A aprovação aconteceu na penúltima semana de trabalho da atual legislatura, 11 dias antes do início do recesso parlamentar, marcado para 21 de dezembro. O atual presidente da Casa, deputado Tadeu Leite (MDB), inclusive, está encerrando seu mandato parlamentar para assumir uma cadeira como conselheiro no Tribunal de Contas do Estado (TCE-MG) no início de 2027. De última hora A alteração sobre o terço de férias não estava prevista no projeto inicial de resolução. O trecho só foi inserido, junto com outros itens, dentro de um substitutivo apresentado no parecer de segundo turno da Mesa da Assembleia. O adicional não vem descrito de forma explícita na nova resolução publicada (RAL 5676, de 10 de dezembro de 2026), mas aparece em referência a um inciso da Constituição Federal. \"Art. 13 - (...) § 6º - O período de férias dos Deputados, a que se refere o § 8º do art. 53 da Constituição do Estado, é limitado a trinta dias por sessão legislativa, observado o disposto no inciso XVII do caput do art. 7º da Constituição da República .\". O referido inciso XVII, do art. 7º da Constituição, é justamente o que estabelece o \" gozo de férias anuais remuneradas com, pelo menos, um terço a mais do que o salário normal \". Demanda antiga O recebimento do adicional de um terço de férias é um desejo antigo dos deputados mineiros. Pelo menos desde 2019 o assunto é debatido na ALMG. Em 2023, uma Emenda à Constituição Estadual incluiu um parágrafo à legislação esclarecendo que \"o recesso corresponde ao período de férias dos deputados\". O pagamento do adicional, no entanto, ainda não estava formalmente previsto. Questionada pela reportagem do UOL , a ALMG informou que \"o referido dispositivo apenas regulamentou direito já previsto na Constituição de Minas Gerais quanto às férias dos deputados estaduais durante o recesso parlamentar, não tendo tratado de retroatividade\". Apesar de a Constituição Estadual de fato citar o período de férias, não havia, até então, nenhuma referência expressa ao pagamento do terço de férias aos deputados. A Assembleia Legislativa esclareceu também que até o momento \"não houve qualquer pagamento decorrente dessa regulamentação\" e que também ainda não há previsão para que esse pagamento ocorra. Procurada, a ALMG não respondeu aos questionamentos sobre as previsões de gastos nem sobre o impacto orçamentário esperado com a inclusão do novo dispositivo em seu Regimento Interno.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Deputados de MG aprovam adicional de R$ 11,5 mil de férias ao próprio salário",
+          "url": "https://www.terra.com.br/noticias/brasil/politica/deputados-de-mg-aprovam-adicional-de-r-115-mil-de-ferias-ao-proprio-salario,369dc87c1c5706f6be1664de8df9648f0x5mno17.html",
+          "dominio": "terra.com.br",
+          "data": "Sun, 20 Dec 2026 15:10:28 GMT",
+          "trecho": "Deputados de MG aprovam adicional de R$ 11,5 mil de férias ao próprio salário Medida foi promulgada às vésperas do recesso parlamentar e pode gerar uma despesa anual de R$ 892,5 mil aos cofres públicos A Assembleia Legislativa de Minas Gerais (ALMG) aprovou uma alteração no Regimento Interno que autoriza aos deputados estaduais o recebimento do adicional de um terço de férias. Receba as principais notícias direto no WhatsApp! Inscreva-se no canal do Terra [...] Com isso, o adicional de R$ 11.591,55 por ano será adicionado aos salários dos próprios deputados. A medida consta na Resolução 5.676, promulgada no dia 10 de dezembro deste ano, às vésperas do início do recesso parlamentar. Levado em contas os 77 deputados estaduais de Minas Gerais, a despesa anual com o adicional de férias pode chegar a R$ 892,5 mil. O benefício foi incorporado à legislação por meio de uma referência à Constitui",
+          "completo": "Deputados de MG aprovam adicional de R$ 11,5 mil de férias ao próprio salário Medida foi promulgada às vésperas do recesso parlamentar e pode gerar uma despesa anual de R$ 892,5 mil aos cofres públicos A Assembleia Legislativa de Minas Gerais (ALMG) aprovou uma alteração no Regimento Interno que autoriza aos deputados estaduais o recebimento do adicional de um terço de férias. Receba as principais notícias direto no WhatsApp! Inscreva-se no canal do Terra Com isso, o adicional de R$ 11.591,55 por ano será adicionado aos salários dos próprios deputados. A medida consta na Resolução 5.676, promulgada no dia 10 de dezembro deste ano, às vésperas do início do recesso parlamentar. Levado em contas os 77 deputados estaduais de Minas Gerais, a despesa anual com o adicional de férias pode chegar a R$ 892,5 mil. O benefício foi incorporado à legislação por meio de uma referência à Constituição Federal. \"O período de férias dos Deputados, a que se refere o § 8º do art. 53 da Constituição do Estado, é limitado a trinta dias por sessão legislativa, observado o disposto no inciso XVII do caput do art. 7º da Constituição da República\", afirma o parágrafo adicionado ao Regimento Interno. O inciso citado prevê \"gozo de férias anuais remuneradas com, pelo menos, um terço a mais do que o salário normal\". A discussão sobre a concessão do benefício aos deputados de Minas Gerais está em discussão desde 2019. A autorização para o acréscimo anual nas despesas ocorre após a ALMG aprovar o orçamento do Estado para 2027 na última terça-feira, 16, com um déficit fiscal de R$ 9,7 bilhões, no primeiro ano do governo Cleitinho Azevedo (Republicanos).",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Deputados de MG aprovam para si o terço de férias em meio a déficit",
+          "url": "https://tvsimbrasil.com.br/mg/minas-gerais/politica/noticia/2026/12/20/deputados-mg-aprovam-terco-ferias-deficit",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "Sun, 20 Dec 2026 16:00:00 GMT",
+          "trecho": "A ALMG aprovou em dois dias um adicional de um terço de férias para os próprios deputados, uma semana antes de votar o orçamento de 2027, com déficit que",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 5
+    },
+    {
+      "manchete": "Irã amplia ataques para além do Estreito de Ormuz e ameaça restringir o abastecimento global de petróleo",
+      "veiculo": "CNN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOU3RIZTRxY19zRU11TE5pRG0xa2RfeVJFRGRuQjhYUmxWa2NsQkhaWndwNVJzdTdaQnNzYWFDaThRWU9BWkxVak8yTllkbFNSdG5Qbkl2WTRfZEEyck5MVko2OUJFRDgwSDdkSjZWekVzQWtyRVdSMDFIdHZFcnZDakYxMXBEeHpyWDRfMjA1dnF5OTk5YW5qWjFWZm0zTzl0cUI4c1pXdXBiZ1k0UXBGNkFmUjRBSDVSZXZLWThUMmoyX2s2d2tzTktpeHhWbEdFQ1otT0xnZTVxRFpWTWkzdC1QWVp3REp0bEptVURGMA?oc=5",
+      "assunto": "Irã amplia ataques e ameaça abastecimento global de petróleo",
+      "editoria": "mundo",
+      "nota": 9,
+      "violencia": true,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Irã ampliou ataques com drones e mísseis para além do Estreito de Ormuz, ameaçando o abastecimento e as exportações globais de petróleo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "veronoticias.com",
+              "CNN Brasil",
+              "paranaurgente.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A ofensiva mira rotas alternativas de transporte que permitiam uma retomada parcial do fluxo com apoio das Forças Armadas dos Estados Unidos.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Até o momento, os ataques tiveram um efeito modesto sobre os preços do petróleo.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Irã ampliou ataques para além do Estreito de Ormuz, ameaçando restringir o abastecimento global de petróleo.",
+        "ressalvas": "Efeito sobre os preços é considerado modesto até o momento.",
+        "lados": "",
+        "data_do_fato": "20/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas matérias recentes e reflete informações atuais sobre o conflito.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Irã amplia ataques no Mar de Omã e ameaça exportações globais de petróleo",
+          "url": "https://veronoticias.com/mundo/ira-amplia-ataques-no-mar-de-oma-e-ameaca-exportacoes-globais-de-petroleo",
+          "dominio": "veronoticias.com",
+          "data": "Sat, 19 Dec 2026 20:00:00 GMT",
+          "trecho": "O Irã intensificou ataques com drones e mísseis contra embarcações além do Estreito de Ormuz, atingindo rotas alternativas de transporte de petróleo.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Irã amplia ataques para além do Estreito de Ormuz e ameaça restringir o abastecimento global de petróleo",
+          "url": "https://www.cnnbrasil.com.br/economia/money/mercado/ira-amplia-ataques-para-alem-do-estreito-de-ormuz-ameacando-restringir-o-abastecimento-global-de-petroleo",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Sun, 20 Dec 2026 14:00:00 GMT",
+          "trecho": "Até o momento, ataques tiveram efeito modesto sobre os preços do petróleo, mas estratégia revela como país tenta exercer pressão sobre o mercado de energia",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Irã amplia ataques para além do Estreito de Ormuz e ameaça sufocar fornecimento de petróleo",
+          "url": "https://www.cnnbrasil.com.br/internacional/ira-amplia-ataques-para-alem-do-estreito-de-ormuz-e-ameaca-sufocar-fornecimento-de-petroleo",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Sat, 19 Dec 2026 19:00:00 GMT",
+          "trecho": "Ofensiva com mísseis e drones mira rota alternativa que permitiu uma retomada parcial do fluxo com apoio das Forças Armadas dos Estados Unidos.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Irã amplia ataques além do Estreito de Ormuz e ameaça o mercado de petróleo",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOEhKaER1bnVuOHcwM3AxSHFwYlNnUGxhMmY1eGdkYUkwTEk1VzJYYW5YaEx2eFVxNlV5YXpVUWdHbVJyVmdSYzdHOTVkVTdFWnRTaHBjR1VBWDNpeTRzN3VLMFFhV011Tkg3UlhodDdFZ0FCanNIcHB6QjNpS3dBY252UkQ4NGVwSDFVRXd0Zy1idkhHVW91em4wYXhGenc3TE1qMkw0VE5QZ3hlZ0lRSm9OUXkxbmc?oc=5",
+          "dominio": "paranaurgente.com.br",
+          "data": "2026-12-20",
+          "trecho": "Irã amplia ataques além do Estreito de Ormuz e ameaça o mercado de petróleo",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Em queda, indústria de transformação deve ter 2027 mais difícil com juros altos e importados",
+      "veiculo": "Folha de S.Paulo",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNWljc0k0bXMzZklxZkxwakpJZVlQLU0wS0UtZmQ0Y1d0djZxc21tSmI2OHNSMWl3bVpmUG9SLUxZOUZQeEw0UWhXZXZETTk5QjZNVmNqT1p3d203NVowMzNtd3VCaWFMcDFaZG9lUUlrRzV3RWRRMjdvU21CeDJfYUxkMWxYaS1Yb0F1QXFIV2ptODdLNHRPU0FUcVZLYWt6NFJycHpUVEZJektUd2tQQS16RV96ZVUzZ2dBZEVPQlNqbWFyTlZxbkY0VWplSXJSZ0pPLVVzRmFzNUE?oc=5",
+      "assunto": "Indústria de transformação projeta 2027 difícil com juros altos",
+      "editoria": "economia",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A indústria de transformação projeta um ano de 2027 difícil, enfrentando juros altos, economia fraca, dólar caro, avanço de produtos asiáticos e o fim da escala 6x1, segundo especialistas e entidades do setor.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Folha",
+              "reporterpb.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A CNI projeta queda de 1,7% para a indústria de transformação em 2027, após recuo estimado de 1,4% em 2026, enquanto a Fiesp espera retração de 0,8%.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Folha"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Especialistas e entidades do setor avaliam que a indústria de transformação terá um 2027 difícil devido a fatores como juros elevados, economia fraca e avanço de produtos importados.",
+        "ressalvas": "Trata-se de projeções e análises para o ano de 2027.",
+        "lados": "",
+        "data_do_fato": "20/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por matéria recente e de fonte confiável.",
+        "ajustes": [
+          "rebaixei \"A CNI projeta queda de 1,7% para a indústria de tr…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Indústria enfrenta 'tempestade perfeita' em 2027 - 20/12/2026 - Economia - Folha",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/12/em-queda-industria-de-transformacao-deve-ter-2027-mais-dificil-com-juros-altos-e-importados.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Sun, 20 Dec 2026 12:29:00 GMT",
+          "trecho": "Única atividade em queda no PIB (Produto Interno Bruto) de 2026, a indústria de transformação, aquela que converte matéria-prima em produto, não terá alívio em 2027, quando enfrentará uma tempestade perfeita: juros elevados, economia fraca, dólar caro, avanço dos produtos asiáticos e o fim da escala 6x1. [...] \"Juros desse tamanho asfixiam o sistema produtivo, que não consegue se adaptar\", resume Rafael Cagnin, economista-chefe do Iedi (Instituto de Estudos para o Desenvolvimento Industrial). \"Quanto mais favorável é o ambiente econômico para investir, maior é a capacidade de adaptação a choques. Mas não é esse o cenário.\" Projeções da CNI (Confederação Nacional da Indústria) e da Fiesp (Federação das Indústrias do Estado de São Paulo) reforçam o diagnóstico de perda de tração. [...] A confederação projeta queda de 1,7% para a indústria de transformação em 2027, após recuo estimado de 1,",
+          "completo": "Única atividade em queda no PIB (Produto Interno Bruto) de 2026, a indústria de transformação, aquela que converte matéria-prima em produto, não terá alívio em 2027, quando enfrentará uma tempestade perfeita: juros elevados, economia fraca, dólar caro, avanço dos produtos asiáticos e o fim da escala 6x1. A avaliação é de especialistas e entidades do setor, que dizem que investir para enfrentar um cenário desafiador não é uma opção viável devido ao patamar da taxa básica de juros (Selic), que restringe o acesso ao crédito. A expectativa de analistas ouvidos no Boletim Focus, do Banco Central, é que a Selic, hoje em 13,75% ao ano, deve cair 0,75 ponto percentual até dezembro de 2027, para 13% ao ano, um patamar ainda muito restritivo. A pesquisa ainda aponta alta de 0,7% no PIB de 2027, ante 1,70% neste ano. \"Juros desse tamanho asfixiam o sistema produtivo, que não consegue se adaptar\", resume Rafael Cagnin, economista-chefe do Iedi (Instituto de Estudos para o Desenvolvimento Industrial). \"Quanto mais favorável é o ambiente econômico para investir, maior é a capacidade de adaptação a choques. Mas não é esse o cenário.\" Projeções da CNI (Confederação Nacional da Indústria) e da Fiesp (Federação das Indústrias do Estado de São Paulo) reforçam o diagnóstico de perda de tração. A confederação projeta queda de 1,7% para a indústria de transformação em 2027, após recuo estimado de 1,4% em 2026, enquanto a Fiesp espera retração de 0,8%, mesmo em relação à base de comparação baixa deste ano, com queda estimada pela entidade de 1,2%. Segundo dados do IBGE compilados pelo Iedi, o setor recuou 0,9% no acumulado do ano até outubro. A indústria extrativa, beneficiada pela alta do preço do petróleo, avançou 5,4% na mesma comparação. Para Stéfano Pacini, economista do FGV Ibre (Instituto Brasileiro de Economia), as perspectivas para o próximo ano são mais pessimistas do que as do início de 2026. \"Havia um consumo mais forte de bens duráveis e uma expectativa do início de um ciclo de queda da Selic, mas o quadro foi piorando. A indústria entra em situação pior em 2027, em um cenário desafiador.\" Em 2026, afirma Cagnin, a retração foi puxada pelos bens de capital (máquinas e equipamentos) e bens de consumo duráveis, mais sensíveis aos juros elevados, contexto que deve persistir. O temor é que a perda de ritmo da atividade transborde para o mercado de trabalho ao longo de 2027, o que afetaria também outros segmentos da indústria. \"Pode afetar os mercados de bens industriais que hoje ajudam a mitigar a queda do setor, mais relacionados à renda, como os bens de consumo não duráveis. Com o aumento do desemprego e ajustes nos salários, esse segmento tende a ser impactado, sobrepondo-se ao ambiente de juros elevados\", diz o economista do Iedi. André Rebelo, economista e diretor-executivo de projetos especiais da Fiesp, diz que a economia entrará em 2027 altamente endividada —com 85,3 milhões de pessoas e 9,5 milhões de empresas negativadas, segundo a Serasa— e sem espaço para cortes de juros antes de agosto de 2027. \"Nesse quadro, é um período em que todo mundo adia gastos para reduzir o endividamento\", afirma Rebelo. \"É um período de desalavancagem: as empresas resolvendo seus passivos e expandindo menos, adiando o consumo para pagar o banco.\" Além do mercado interno enfraquecido, as fábricas enfrentam o forte crescimento das importações. Segundo a CNI, o volume de compras de bens de consumo de outros países subiu 13,6% em 2026 até novembro, após já ter avançado 15,15% no ano anterior. \"Temos importações que crescem exageradamente, muitas delas com práticas desleais de comércio, como o dumping \\[quando um produto é vendido no Brasil a valores inferiores aos praticados no país de origem]\", diz Mario Sergio Telles, diretor de Desenvolvimento Industrial da CNI. De acordo com ele, com o fechamento de mercados nos Estados Unidos e na Europa, excedentes de produção da China têm sido enviados ao mercado brasileiro. \"O Brasil tem sido inundado por esses produtos\", afirma. DÓLAR E ESCALA 5X2 Ao contrário da leitura tradicional de que a moeda americana valorizada favorece a indústria, já que estimula exportações, Cagnin avalia que o câmbio atual tem funcionado mais como um fator de risco do que de competitividade. A cotação do dólar subiu de R$ 4,97, em 6 de outubro, a R$ 5,65 na última sexta (18), um avanço de mais de 13% em menos de três meses, encarecendo os insumos importados. Ele acredita que a volatilidade do dólar reduz o benefício para os exportadores pela imprevisibilidade, e aponta que, como as empresas ampliaram o uso de insumos importados, a pressão de custos aparece antes de qualquer ganho externo. A trava financeira também dificulta a resposta das fábricas às mudanças regulatórias e trabalhistas no horizonte, com o início da escala 5x2, implementado desde a última quarta-feira (16). Segundo o MTE (Ministério do Trabalho e Emprego), a indústria é o setor com o maior número de acordos coletivos que precisarão se adequar ao fim",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Em queda, indústria de transformação deve ter 2027 mais difícil com juros altos e importados",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMV9vdjM5Qy1EaWFMWWktVVowUkhFUjRPTFNKaUZBX0hoUDIwWGRkeXIwUWdENG1Cbk1nREMzMmdBTWNjeFVzN2V5ckF2MUhwTl9mRHB3T0NfWmNsQTRRanV6eWxUQkJDR011cEtJVks2X2N0OHdBNlRYZXowdnIxVU9EQnN3OWphTnJ2bmdTQjd4MjhySFhBZ2lGLV93aDVxVHFvY08tY0VWamwyV0VOLVFnUjhYMTRwVnA0dVlZZm9SMnVEdzdHakVfSkZEMW5xcjR4eWh6RDJsUHczZm91NnAxMm5RbVRtWXZwWTJKQQ?oc=5",
+          "dominio": "reporterpb.com.br",
+          "data": "2026-12-20",
+          "trecho": "Em queda, indústria de transformação deve ter 2027 mais difícil com juros altos e importados",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Avanço do sarampo nos EUA e na América Latina acende alerta para risco de surtos no Brasil",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX1VCeUZfRlZOQWxDUnFuenVsRTZVOXRFbzUyT29QLWZLTHd6Q3cyOVlBMlNoUHNMaFdIRlVHeVFCUHVVUl9sQzU5T1pvTkFpdzNjT2VMVUtpcWtuU0NLR0Y5cEw3eTgyMzNVa2dJbzdaSUJIeHJyakNTNUQ3VlJ0MEx0RU9RWVZsNmNGTTBMZUFka2ZQU25oaGdHamZKRzNUTXk4S250YV90VHJTSmJmTE5aVnNROVBOWTliTDFId1RyMWZlSmJzajNaZkNlV2RyTU5HczRWLXo5dw?oc=5",
+      "assunto": "Avanço do sarampo nas Américas acende alerta no Brasil",
+      "editoria": "saúde e ciência",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O avanço do sarampo nos EUA e na América Latina acende alerta para o risco de novos surtos no Brasil.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "olhardigital.com.br",
+              "virgula.me"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "As mortes por sarampo nos Estados Unidos sobem para 22 no pior surto em 35 anos.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              4
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "remador.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O avanço do sarampo nos Estados Unidos e na América Latina acende alerta para o risco de novos surtos no Brasil.",
+        "ressalvas": "As matérias fornecidas são apenas manchetes, sem o texto completo da notícia para detalhar dados epidemiológicos adicionais.",
+        "lados": "",
+        "data_do_fato": "20/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas manchetes recentes do dia 20/12/2026.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Avanço do sarampo nos EUA e na América Latina acende alerta para risco de surtos no Brasil",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX1VCeUZfRlZOQWxDUnFuenVsRTZVOXRFbzUyT29QLWZLTHd6Q3cyOVlBMlNoUHNMaFdIRlVHeVFCUHVVUl9sQzU5T1pvTkFpdzNjT2VMVUtpcWtuU0NLR0Y5cEw3eTgyMzNVa2dJbzdaSUJIeHJyakNTNUQ3VlJ0MEx0RU9RWVZsNmNGTTBMZUFka2ZQU25oaGdHamZKRzNUTXk4S250YV90VHJTSmJmTE5aVnNROVBOWTliTDFId1RyMWZlSmJzajNaZkNlV2RyTU5HczRWLXo5dw?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-20",
+          "trecho": "Avanço do sarampo nos EUA e na América Latina acende alerta para risco de surtos no Brasil",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 2,
+          "titulo": "Como o avanço do sarampo nas Américas acende alerta para o Brasil",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcFdJRHh0eGF1NUl0UXdfOEM4eE5RendqSHhKVkItVDF3WXVKX3ZsVHpkR1g0d0RDWWp5UE1aUnkwdkFuTUlEQ3BZQnVnSnZLOTBKOFJESnhHNXo5Ql9JRnNpMXBfOFB2R2w3cE5rRnZWRExDMUZUX1FtN3lGeEVLbTB3M21qbURnRG9jMklFYjhPdzFSbnhrN2U4Q3cyRVZaanl5NW1tRTJiY25aZ0JFYVFKZGVVMzhERzBuYnRadw?oc=5",
+          "dominio": "olhardigital.com.br",
+          "data": "2026-12-20",
+          "trecho": "Como o avanço do sarampo nas Américas acende alerta para o Brasil",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Avanço do sarampo nas Américas acende alerta para novos surtos no Brasil",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOWRVT2oxSTRUZlE5MFEzVXVyMldGWHE5LUVqUmV5OUQzV2dDdm9hRnVFaVJlcC1WR2JMNXV4RF83MkZ6MEJCS0pEX2R0VW54aDZjME1TU0lyMDBmUXo3YXZoWUsxNmlfSkxMR0NCQUhYdms2c2FzNGhOZEwyWmliM1UzaUExdHU0ZXY2SEZ1S3dITEF4S2dZaEpJM2pybjQ?oc=5",
+          "dominio": "virgula.me",
+          "data": "2026-12-20",
+          "trecho": "Avanço do sarampo nas Américas acende alerta para novos surtos no Brasil",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Mortes por sarampo nos Estados Unidos sobem para 22 no pior surto em 35 anos",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWldlN2xlVXNsTWdpS3BTZWFVS3llTmhOU0pGN29HZ1E0YmotWG1COG9fb21lV2lxdGlGcjBIczVON2pGNVhLMHV4ZzA4RjdfQ0xJbzJ2c3pUZHpyOGttQkdkSmNFMS1yTGNqd0loZDNqNGNtWFpKaDh0NEk1a0hlYjdwSXo1ZnNQVG5Yb1RoUEhYdXJNRUhKRXpnVjI0VXA3WUE?oc=5",
+          "dominio": "remador.com.br",
+          "data": "2026-12-20",
+          "trecho": "Mortes por sarampo nos Estados Unidos sobem para 22 no pior surto em 35 anos",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais",
+      "assunto": "Lula comemora nova escala 5x2 e admite dificuldades pontuais",
+      "editoria": "política",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O presidente Luiz Inácio Lula da Silva comemorou a entrada em vigor da escala 5x2 e admitiu possíveis dificuldades pontuais em alguns setores.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "canalrural.com.br",
+              "portalnews.com.br",
+              "capitalpolitica.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A mudança começou a valer na última quarta-feira, 16 de dezembro de 2026.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A declaração foi feita neste domingo, durante transmissão ao vivo no YouTube mediada pelo deputado federal André Janones.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O presidente Luiz Inácio Lula da Silva comemorou a entrada em vigor da nova escala 5x2 e admitiu a ocorrência de dificuldades pontuais em alguns setores.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "20/12/2026",
+        "veredito": "PASSA",
+        "motivo": "Fato central recente, confirmado por múltiplas matérias e sem contradições.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais | Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Sun, 20 Dec 2026 00:00:00 GMT",
+          "trecho": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais O presidente Luiz Inácio Lula da Silva comemorou neste domingo (20) a entrada em vigor da escala 5x2, que substitui o antigo modelo de seis dias de trabalho semanais por um de folga, e admitiu que a mudança pode provocar dificuldades pontuais em alguns setores. A mudança começou a valer na última quarta-feira (16). [...] “Sei que vai haver problemas em algumas categorias, mas, qualquer problema que tiver, o Ministério do Trabalho e os sindicatos estão preparados para sentar com os empresários e encontrar a solução. Não tem problema que não tenha solução\", declarou Lula neste domingo (20), durante uma transmissão ao vivo no Youtube, mediada pelo deputado federal André Janones (Rede-MG). [...] “O que é desagradável é que alguns não compreenderam a necessidade das pessoas ficarem felizes”, disse Lula, criticando a inicia",
+          "completo": "Política Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais 20/12/2026 - Presidente Lula e Janones falam com o Exército, durante live nesse domingo dia 20. Foto: Printscreen/Lula/Youtube O presidente Luiz Inácio Lula da Silva comemorou neste domingo (20) a entrada em vigor da escala 5x2, que substitui o antigo modelo de seis dias de trabalho semanais por um de folga, e admitiu que a mudança pode provocar dificuldades pontuais em alguns setores. A mudança começou a valer na última quarta-feira (16). “Sei que vai haver problemas em algumas categorias, mas, qualquer problema que tiver, o Ministério do Trabalho e os sindicatos estão preparados para sentar com os empresários e encontrar a solução. Não tem problema que não tenha solução\", declarou Lula neste domingo (20), durante uma transmissão ao vivo no Youtube, mediada pelo deputado federal André Janones (Rede-MG). Lula classificou a escala 5x2 como uma “conquista que o povo brasileiro merece comemorar” e fruto de uma luta do movimento sindical que ganhou corpo na década de 1980, resultando na redução constitucional da carga semanal de trabalho de 48 horas para 44 horas. “O que é desagradável é que alguns não compreenderam a necessidade das pessoas ficarem felizes”, disse Lula, criticando a iniciativa de entidades empresariais que recorreram ao Supremo Tribunal Federal (STF) para tentar retardar o fim da escala 6x1. “O fato de as pessoas terem um dia a mais para descansar é uma coisa extraordinária”, acrescentou o presidente. Segundo ele, o objetivo da medida aprovada por ampla maioria do Congresso Nacional é que as pessoas trabalhem felizes e se sintam compensadas “pelo esforço que fazem para ganhar o pão de cada dia”. “E o importante desta conquista é que não vai diminuir o salário \\[dos trabalhadores] por causa da diminuição da quantidade de horas trabalhadas”, concluiu o presidente. Novo modelo Com a entrada em vigor da escala 5x2, os trabalhadores passam a ter direito a dois dias de descanso remunerado por semana, e a jornada máxima semanal será reduzida de 44 para 42 horas, sem diminuição de salário. A alteração faz parte da Emenda Constitucional 141/2026, que prevê uma segunda redução: em 16 de dezembro de 2027, o limite semanal cairá para 40 horas. A escala 6x1 deixa de ser o modelo geral, mas empresas poderão continuar funcionando aos fins de semana, desde que organizem as equipes de acordo com as novas regras. Escala 5x2: veja o que muda a partir desta quarta-feira Fábrica da AGE do Brasil em Vinhedo A um dia da mudança, mais da metade de acordos prevê escala 5x2 Brasília (DF) 05/08/2026 - Trabalhador do serviço de limpeza da Rodoviária do Plano Piloto de Brasília Foto: Fabio Rodrigues-Pozzebom/ Agência Brasil 20/12/2026 - Presidente Lula e Janones falam com o Exército, durante live nesse domingo dia 20. Foto: Printscreen/Lula/Youtube Política Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais Rio de Janeiro (RJ), 15/08/2024 - Espaço de Desenvolvimento Infantil(EDI) Claudio Cavalcanti, em Botafogo. Foto: Tânia Rêgo/Agência Brasil Sonoridades de Brasília embalam série Meu Pedaço do Brasil deste domingo (20/12). TV Brasil Meu Pedaco do Brasil Bruno Barros e ian Coury. Foto: TV Brasil/ Divulgação Brasília (DF), 18/12/2026 - Espetáculo natalino no Recife ressalta elementos da cultura nordestina. Foto: Espetáculo natalino de Recife/Divulgação Cultura Espetáculo natalino no Recife ressalta elementos da cultura nordestina Rio de Janeiro (RJ), 05/09/2023 – Público lota a 20ª Bienal do Livro do Rio de Janeiro, no Riocentro, na Barra da Tijuca, zona oeste da capital fluminense. Foto: Tomaz Silva/Agência Brasil Cultura Presente de Natal: vencedores do Jabuti compartilham dicas de livros Rio de Janeiro (RJ), 02/03/2026 – O escritor Ruy Castro grava programas na Rádio MEC, com a esposa e jornalista Heloísa Seixas, e o programa Conversa com o Autor, com a jornalista Katy Navarro. Foto: Fernando Frazão/Agência Brasil Ver mais",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Lula comemora nova escala 5×2 e admite possíveis dificuldades pontuais",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSDNlRWpvSVBkR0swc1p0NWctYUYxZ0Fqekx1SjY5cm5DNThPZlh1U05MZ1F1V2tkc3hyQ3gxeFNUQ3RJX0hON2t2WkwtbW5PRldaOHlwZHRZUGNKaW1QdlRySC1WNE9PMDN0TTJnMm4yUDRpZ0NybmdMUGJJcmRRUlVVN2FXRTg1SGlBTXZwdXNLUjFSMk9PNXhVSkVPeTZKVWw4UmFOOE96VGVRY0pF?oc=5",
+          "dominio": "canalrural.com.br",
+          "data": "2026-12-20",
+          "trecho": "Lula comemora nova escala 5×2 e admite possíveis dificuldades pontuais",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRExUVHFidWRRcnFoQ2pydXAyR3B0eTFjWkhOeUpqdnRSMnN6MlFYMjZrZGdpSFBrazhDemh1a3ZOSW5Xbko2RnVHdkluRmhaRnFjc1JOVHhzMG0xNmZTeEZqMXZHakZ0MERRcTJDXzNFRmlOZDViRUNVQnlSeWpfOFN3VzBqeE5BU0ZGdzNySHRjcG43cy12aTUtMHlGNkdCR3ZMYnk1TEoxdTAtX3JXUGhzY0VidjNzVjJr?oc=5",
+          "dominio": "portalnews.com.br",
+          "data": "2026-12-20",
+          "trecho": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Lula comemora nova escala 5x2 e admite desafios",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZQ3U1eUpURTY4LVc1QnFTa0N1d1ZsVzdiRW95RTVhVlFPbEhJcUlxREdodmctaXhicWxIeUlESE16UUNodERxdVRvb0Y0UFB3eXNSTjBZR0kteC1hN184VTMxOTBpNkU?oc=5",
+          "dominio": "capitalpolitica.com.br",
+          "data": "2026-12-20",
+          "trecho": "Lula comemora nova escala 5x2 e admite desafios",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Deputados de Minas aprovam adicional de férias para si próprios.",
+    "gancho_tela": "Adicional de férias em Minas",
+    "cenas": [
+      {
+        "noticia": 5,
+        "fala": "Deputados estaduais de Minas Gerais aprovaram uma mudança para autorizar o pagamento do adicional de um terço de férias para si próprios. A medida pode custar cerca de oitocentos e noventa e dois mil e quinhentos reais por ano. Isso em meio a um déficit fiscal previsto de nove bilhões e setecentos milhões de reais para o estado. Segundo a Assembleia, nenhum pagamento foi feito até agora.",
+        "tela": "Deputados de Minas aprovam adicional de férias",
+        "editoria": "política",
+        "destaque": "R$ 892,5 mil",
+        "imagens": [
+          "brazilian legislative assembly building",
+          "politicians meeting room"
+        ],
+        "imagem_ia": "a large wooden parliament room in brazil with empty leather chairs and a podium under bright ceiling lights",
+        "contexto": "de impacto anual com o adicional em Minas",
+        "imagem_prompt": "brazilian legislative assembly building"
+      },
+      {
+        "noticia": 1,
+        "fala": "No mundo, o Irã ampliou ataques para além do Estreito de Ormuz, ameaçando as exportações globais de petróleo. O efeito nos preços ainda é modesto.",
+        "tela": "Irã amplia ataques e ameaça petróleo",
+        "editoria": "mundo",
+        "destaque": "Estreito de Ormuz",
+        "imagens": [
+          "oil tanker at sea",
+          "middle east oil refinery"
+        ],
+        "imagem_ia": "an oil tanker ship sailing through calm blue sea with smoke rising in the distant horizon under a bright sunny sky",
+        "contexto": "",
+        "imagem_prompt": "oil tanker at sea"
+      },
+      {
+        "noticia": 3,
+        "fala": "E na economia, especialistas projetam um dois mil e vinte e sete difícil para a indústria de transformação devido a juros altos e avanço de produtos asiáticos.",
+        "tela": "Indústria projeta 2027 difícil",
+        "editoria": "economia",
+        "destaque": "2027 difícil",
+        "imagens": [
+          "industrial factory interior",
+          "manufacturing assembly line"
+        ],
+        "imagem_ia": "a modern industrial factory floor with heavy machinery and metal parts under bright warehouse lights",
+        "contexto": "para a indústria nacional",
+        "imagem_prompt": "industrial factory interior"
+      },
+      {
+        "noticia": 2,
+        "fala": "Na saúde, o avanço do sarampo nos Estados Unidos e na América Latina acende o alerta para o risco de novos surtos no Brasil.",
+        "tela": "Alerta de sarampo no Brasil",
+        "editoria": "saúde e ciência",
+        "destaque": "Sarampo",
+        "imagens": [
+          "medical laboratory microscope",
+          "vaccine vial and syringe"
+        ],
+        "imagem_ia": "a modern medical laboratory with a microscope on a clean white table and blurred background of scientific equipment",
+        "contexto": "",
+        "imagem_prompt": "medical laboratory microscope"
+      }
+    ],
+    "titulo": "Deputados de Minas aprovam adicional de férias | Giro 60",
+    "descricao": "Deputados estaduais de Minas Gerais aprovam adicional de férias, Irã amplia ataques e indústria projeta ano difícil.",
+    "pergunta": "Você sabia dessa mudança na Assembleia Legislativa? 👇",
+    "hashtags": [
+      "minasgerais",
+      "politica",
+      "economia",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 69,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-20T18:37:20.075Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-20T18:41:42.161Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-20T18:42:01.753Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-20T18:42:07.330Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-20T18:42:07.332Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-20T18:42:07.333Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: descrição: Remova o resumo de múltiplos assuntos e deixe apenas o fato principal da abertura para evitar formato de lista."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: descrição: Remova o resumo de múltiplos assuntos e deixe apenas o fato principal da abertura para evitar formato de lista."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (8 problemas)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-20T18:42:07.330Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-20T18:42:07.332Z",
+  "producao_pedida": "2026-12-20T18:42:07.332Z"
+}
