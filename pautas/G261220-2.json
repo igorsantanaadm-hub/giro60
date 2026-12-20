@@ -1,7 +1,7 @@
 {
   "id": "G261220-2",
   "criada_em": "2026-12-20T18:37:20.075Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -612,6 +612,18 @@
     {
       "ts": "2026-12-20T18:42:07.333Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-20T18:47:47.043Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-20T18:47:47.046Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-20T18:47:47.047Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -635,5 +647,63 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-20T18:42:07.332Z",
-  "producao_pedida": "2026-12-20T18:42:07.332Z"
+  "producao_pedida": "2026-12-20T18:42:07.332Z",
+  "video": {
+    "produzido_em": "2026-12-20T18:47:47.043Z",
+    "duracao": 55.5,
+    "tamanho_mb": 5.5,
+    "file_id": "BAACAgEAAxkDAAIBRmsoItJHiHYtuokk6PPVIx2y2khDAALsBwACo21BRQFeFOLT41BMPQQ",
+    "telegram_msg": 326,
+    "prompts": [
+      "oil tanker at sea",
+      "middle east oil refinery",
+      "medical laboratory microscope"
+    ],
+    "minutos_producao": 3.8,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [
+        {
+          "id": "pixabayv:79147",
+          "banco": "video",
+          "credito": "Pixabay / extemporalist",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        }
+      ],
+      [],
+      [
+        {
+          "id": "pixabayv:262188",
+          "banco": "video",
+          "credito": "Pixabay / Kost9n4",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / extemporalist",
+      "Pixabay / Kost9n4"
+    ],
+    "aprovado_em": "2026-12-20T18:47:47.046Z"
+  },
+  "mensagens": [
+    326
+  ],
+  "revisor_agendar": "2026-12-20T18:47:47.047Z"
 }
