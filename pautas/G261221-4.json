@@ -1,7 +1,7 @@
 {
   "id": "G261221-4",
   "criada_em": "2026-12-21T19:28:07.943Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -729,6 +729,18 @@
     {
       "ts": "2026-12-21T19:37:00.583Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-21T19:42:25.960Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-21T19:42:25.963Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-21T19:42:25.965Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 2,
@@ -748,5 +760,93 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-21T19:37:00.583Z",
-  "producao_pedida": "2026-12-21T19:37:00.583Z"
+  "producao_pedida": "2026-12-21T19:37:00.583Z",
+  "video": {
+    "produzido_em": "2026-12-21T19:42:25.960Z",
+    "duracao": 50.958333,
+    "tamanho_mb": 7.1,
+    "file_id": "BAACAgEAAxkDAAIBTGspgSAVA8puKrk-c0SD4Y6NI6IcAAIbCQACo21RRZ90oelE7MtrPQQ",
+    "telegram_msg": 332,
+    "prompts": [
+      "hospital laboratory interior",
+      "medical research facility",
+      "baby shoes on a blanket",
+      "newborn baby nursery",
+      "student studying at a desk"
+    ],
+    "minutos_producao": 4.4,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [
+        {
+          "id": "pixabayv:40353",
+          "banco": "video",
+          "credito": "Pixabay / AlexKopeykin",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:6d115a13-42e9-43b1-8573-7248f85f2a76",
+          "banco": "openverse",
+          "credito": "DFID - UK Department for… / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabay:647400",
+          "banco": "pixabay",
+          "credito": "Pixabay / zephylwer0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:81de4f06-2bff-4cc7-9dfa-96fc5e49b89b",
+          "banco": "openverse",
+          "credito": "Children's Bureau Centennial / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:1028",
+          "banco": "video",
+          "credito": "Pixabay / Coverr-Free-Footage",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / AlexKopeykin",
+      "DFID - UK Department for… / CC BY 2.0",
+      "Pixabay / zephylwer0",
+      "Children's Bureau Centennial / CC BY 2.0",
+      "Pixabay / Coverr-Free-Footage"
+    ],
+    "aprovado_em": "2026-12-21T19:42:25.963Z"
+  },
+  "mensagens": [
+    332
+  ],
+  "revisor_agendar": "2026-12-21T19:42:25.965Z"
 }
