@@ -83,3 +83,9 @@
 - Causa: o Igor trocou o nome da conta na Cloudflare (para o nome dele não aparecer no navegador). Esse nome faz parte do endereço `*.workers.dev`, e os robôs e o webhook do Telegram continuavam no endereço antigo, que deixou de existir.
 - Conserto: "Instalar a recepção (Cloudflare)" rodado nos 4 robôs; o `cloudflare/endereco.txt` passou para o endereço novo e o webhook foi religado sem apagar os cliques pendentes. Cliques testados logo depois: verdes nos 4.
 - Regra: mudou o nome da conta (subdomínio) da Cloudflare → rodar "Instalar a recepção" em cada robô na hora.
+
+
+## 20/12/2026 — [motor] filmagem: FFmpeg que não abre não derruba mais o robô; push com 4 tentativas
+- O `robo/animacao.js` estava na versão antiga: se o FFmpeg não abrisse (`spawn ffmpeg ENOENT`) ou saísse no meio (`EPIPE`), o erro estourava solto e derrubava o robô sem o plano B (telas paradas). Veio a versão do VARzeiro (#10): erro volta para a produção e o FFmpeg só é morto se estiver vivo (o `kill(0)` que congelava a máquina). +1 teste (111).
+- 30 workflows dos 4 robôs (e-voce, giro60, sabia-nao, varzeiro) salvavam com `git pull --rebase && git push` UMA vez só: se outro robô salvasse no meio ou a rede do GitHub caísse (fafito, 18/12: "GnuTLS recv error"), o trabalho da rodada se perdia.
+- Agora são até 4 tentativas (espera 5, 10, 15, 20 s; desfaz rebase com conflito antes de tentar de novo). Se as 4 falharem, o aviso no Telegram sai como antes.
