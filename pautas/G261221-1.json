@@ -1,0 +1,660 @@
+{
+  "id": "G261221-1",
+  "criada_em": "2026-12-21T08:37:22.960Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2026-12-21T10:30:00.000Z",
+    "largada": "2026-12-21T08:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-21T17:37:22.960Z",
+  "tema": "BC estabelece limites de R$ 7 mil para recebimento fora do horário · Receita Federal abre concurso público com salários de até R$ 22,9 mil · Verão deve ser mais quente que o normal em quase todo o país · Atacante Yuri Alberto se despede do Corinthians após acordo",
+  "noticias": [
+    {
+      "manchete": "BC estabelece limites de até R$ 7 mil para movimentação de dinheiro recebido fora do horário comercial",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdjhMa2R2TkhadW1KYmxVMmRKbEJOWDhWRE1BT2FXY1lLNFhxd21zSG9SczNORFBhWHRUTFlnNWdPME9hdTFEMVJaejlGVkFhT2lwWm1QNzBoZEp6ZTZlQTZLS3JHSmVLemU2NU84OXdZbWVMZmtDaVQzS2tUbTlxY0ZIM1lHQTNPS1R4OFZhVmRwQlppWnZSZU9rUktLNlVtcmJMdkNjUEsyUWwxUW5RWkNMZXRsNFR2X2I0Y3UxTWJzR1dka2l6OFo0RFJYYWRCVk83dHFnamdHOHRKdFBBaGRJbTdTMG5HeDZfTdIB-wFBVV95cUxQUWk4U3dZeFhSamR4RnB1YkpmSEpoTTBQb0ZVNWRyZU5OMjJHNVNlUTVXemVWNXJRM2xuc05IT3JYWlp3LWVEUG5Ka25YN3kzZzV3aVlCdVNUT2owMHEzMDZxQnl3dkdHeEswbjVqaWhvVk9ENlNCR2liN2drUUhyWE1rYV9pUjRtVHBUUmR6SjFhRzd0TXdYaUF6X3RxbEV6cmtxR1BFaDdHLWw1cklrdzV3dkVRd0ZRaUJBeVRXSnQ0bHh3b1JIdkc5TkNvOWF1bXJaZEY3UXJ1a2FXNUlJRkFxU1REWEwtLXlHZ3ZIZzBleGNQRGowSk83dw?oc=5",
+      "assunto": "BC estabelece limites de R$ 7 mil para recebimento fora do horário",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Banco Central vai estabelecer limites de até R$ 7 mil para a movimentação de dinheiro recebido durante a noite, nos fins de semana e feriados.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "expressaorondonia.com.br",
+              "ampost.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Banco Central vai estabelecer limites de até R$ 7 mil para a movimentação de dinheiro recebido durante a noite (entre 20h e 6h), nos fins de semana e feriados, segundo o Banco Central.",
+        "ressalvas": "A matéria não detalha a data exata de vigência no corpo do texto principal.",
+        "lados": "",
+        "data_do_fato": "21/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "BC estabelece limites de até R$ 7 mil para movimentação de dinheiro recebido fora do horário comercial",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/21/bc-estabelece-limites-de-ate-r-7-mil-para-movimentacao-de-dinheiro-recebido-fora-do-horario-comercial.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Mon, 21 Dec 2026 05:00:00 GMT",
+          "trecho": "O Banco Central (BC) vai estabelecer limites para a movimentação de dinheiro recebido durante a noite (entre 20h e 6h), nos fins de semana e feriados.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "BC estabelece limites de até R$ 7 mil para movimentação de dinheiro recebido fora do horário comercial",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOajhYTXZmTVNvVmNiUDUwNDhIOFJ1cFJJX0tPOUMwZW03bmFxU1U5d2FhRjRXbTB3bGkyMHJ5TmhGNVBWeXRhSW5nVnRIOTFGVm94UzFRZEJFUHpRNWNwRGJub0FVbDB2MHpiWkZSUVNRNHdUSzVmdTlTNkNsTHRsOUgzdTlyRVZHQjJNbXBTZkw3X2gybW5FQWttWno4d3dXVzZRQ2g3SURPeWFnOGVRd05nUWJwWXYxaXNyR0RyUmF1QUw4UmhuQVBBRjJtNURX?oc=5",
+          "dominio": "expressaorondonia.com.br",
+          "data": "2026-12-21",
+          "trecho": "BC estabelece limites de até R$ 7 mil para movimentação de dinheiro recebido fora do horário comercial",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Banco Central limita movimentação de dinheiro à noite e em feriados a partir de março",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOXg4eHYyamV3OW9IQmc1SU8xUVRDUENWdUtJTmd1cFhibnFuZzZTRlFLUnlFM2V3WDhRWk5PSkhnSGpGdUF2NGpXN3gwLS1uOXpoZ053LU9PUzdqVlJGYjlCTVd5VXlwNDExWjIzTUF3dk85NDJ5QVpQSFVsRnpPaHkwMnpIWUxwUlh5ZTBkOHBZZkFSZEhwZC15WUFEaWVSSjlMM21YaVlPeWFfOU54R2NBelF6el95?oc=5",
+          "dominio": "estadodoparaonline.com",
+          "data": "2026-12-19",
+          "trecho": "Banco Central limita movimentação de dinheiro à noite e em feriados a partir de março",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Banco Central limita uso de dinheiro recebido à noite e nos fins de semana a R$ 7 mil",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUUxtSV9Nc2JEbERJRVBQUzg1cWJkOWwzV01fRGRCLU1oSWVlVlhOWXdVTUpyRC1FQ2h5T3pST0JWNElqSHN5dzUya0xra282alM2MWgtTGRnd1MzWlU3eElpMmVkWC0tMGJUdUIxR1NtUng1VklzWS03dXZJSS1OMjdGNXRrUlY0SC1sdFdzX2NtVDlPaVRsb0l2M3poSXJEOC1rdDI1UU14VHFyZE15YlYzYXM?oc=5",
+          "dominio": "ampost.com.br",
+          "data": "2026-12-21",
+          "trecho": "Banco Central limita uso de dinheiro recebido à noite e nos fins de semana a R$ 7 mil",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Banco Central estabelece limite para movimentações financeiras à noite e nos fins de semana",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLXBldWlkVldweDQyQjdoQmRLZlpNVlozaGQxVXc1ZmV6eFl4SU80SE1VODc2cjBYN3luUzVSNmg1bHV6eVppWDRTdzhhVFJYb2JvNFE5aWhzb09VUi1pSUk5Q3hEdGpnUGRhQzU3aFFWUzk0SVBYdHhRN2lHMmR5Q0xpT2pWcEdfb0JSejJVYmZPV2tEMl8zbnlrWU1sbzZNV3lZRXNrekRoN0ZiNGlDMEtxc2V3MDBtY3VxWkFzR19rV3lmRHZMc1NuaXlDQdIB0wFBVV95cUxPNGNPVzZFZ2txc1huVHM1MW91R3BrYVJVUnVyX1dzQ19aeDZPWXZEd2RabnFocndxcUVLaW1tMWxhaDh0clVTeG5rYWQ0b2ZaYXllVFNFaWhnOEpaUzN0M0xBSzRPWm5WNm5xNmViZ0hYckdRUXJqTFBBVFd6Tkk1QmNlSkFLQ0d0S2Y3NG9HY3o4NkRHVHk2eWo0SkhleXBSNXpBZmg5a09INlpKNC1pMVhiMFdpajAwUnVkVWQ1SllCUmNCNkR3S2VNNEpsbmtIVWlZ?oc=5",
+          "dominio": "portalr10.com",
+          "data": "2026-12-19",
+          "trecho": "Banco Central estabelece limite para movimentações financeiras à noite e nos fins de semana",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    },
+    {
+      "manchete": "Receita Federal abre inscrições para concurso com salários de até R$ 22,9 mil; veja como participar",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/21/receita-federal-abre-inscricoes-para-concurso-com-salarios-de-ate-r-229-mil-veja-como-participar.ghtml",
+      "assunto": "Receita Federal abre concurso público com salários de até R$ 22,9 mil",
+      "editoria": "economia",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Receita Federal abriu concurso público com 146 vagas e salários de até R$ 22,9 mil.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br",
+              "cnf.net.br",
+              "gynnoticias.com.br",
+              "g1",
+              "clicrbs.com.br",
+              "Folha",
+              "correio24horas.com.br"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "O edital foi publicado na sexta-feira, 18 de dezembro de 2026, com inscrições começando na segunda-feira, 21 de dezembro, e provas previstas para março de 2027.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br",
+              "cnf.net.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "As oportunidades são para os cargos de auditor-fiscal e analista-tributário.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "cnf.net.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "A Receita Federal abriu concurso público com 146 vagas e salários de até R$ 22,9 mil, conforme editais e notícias divulgados em dezembro de 2026.",
+        "ressalvas": "Detalhes completos sobre prazos de encerramento de inscrições e datas exatas das provas dependem da consulta ao edital completo.",
+        "lados": "",
+        "data_do_fato": "18/12/2026 a 21/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente, amplamente confirmado por múltiplas matérias e manchetes válidas sem contradições.",
+        "ajustes": [
+          "rebaixei \"O edital foi publicado na sexta-feira, 18 de dezem…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"As oportunidades são para os cargos de auditor-fis…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Receita Federal abre concurso com 146 vagas e salário de até R$ 22,9 mil",
+          "url": "https://tvsimbrasil.com.br/brasil/concursos/noticia/2026/12/19/receita-federal-abre-concurso-146-vagas-salario-22-9-mil",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "Sun, 20 Dec 2026 08:00:00 GMT",
+          "trecho": "Edital com 146 vagas foi publicado na sexta-feira (18 de dezembro), com prova em março de 2027 e salários de até R$ 22,9 mil.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Receita Federal abre concurso com 146 vagas e salários de até R$ 22,9 mil",
+          "url": "https://cnf.net.br/2026/12/18/receita-federal-abre-concurso-com-146-vagas-e-salarios-de-ate-r-229-mil",
+          "dominio": "cnf.net.br",
+          "data": "Sat, 19 Dec 2026 08:00:00 GMT",
+          "trecho": "Oportunidades são para os cargos de auditor-fiscal e analista-tributário. Inscrições começam na próxima segunda-feira (21), e provas serão realizadas em",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Receita Federal abre concurso com salários de até R$ 22,9 mil",
+          "url": "https://www.gynnoticias.com.br/brasil/receita-federal-abre-concurso-com-salarios-de-ate-r-229-mil/6606",
+          "dominio": "gynnoticias.com.br",
+          "data": "Sun, 20 Dec 2026 08:00:00 GMT",
+          "trecho": "ReceitaFederal ConcursoPúblico AuditorFiscal AnalistaTributário Vagas Emprego FGV GynNoticias.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Receita Federal abre inscrições para concurso com salários de até R$ 22,9 mil; veja como participar",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOM0dXcmJ2LWVJWFNwOHVhLVNtdzdBSWlueVBHWnl5TVpSX3RISVN3ZUs1ZVpjV2ZUSEJVVlZiWEVPRjJZeVNzRk9CY2EtT085bU53cy02Mzl5cWdfSzVQQm9RVk1hZjRDTHBqaEhreHhkbjB1azAxbUlMMUtqdkRORDhmVmxjR21PVW9QNlFya04xbDFZUkI0RlBlVldyRzB0aEZtWktZdXJfelFnMlZwb3VTbWxBV2p6TnZuMGFodkFGM3BTN1VlUDdEY1lQSmVmS3JkQzQxZjdoNTVNZE1JUWtMd0tkNV9RRHBRVkxYbmNITFQ4SDRXbVp1UmVZUmc4bVHSAZACQVVfeXFMT1hsSU9GRDFrVXppTnIwOVkzVXNMRXVxM3pzNVF4Q2ZzUGgyMmR4OGtPR3Z0MHpISmJDdnYyRUxXUFZyX1VXeDRKWlYtUnkzZVI3OUxQM0p3LUtKYm9VRUpkMmhRTGpRcXdIUVVZdnN0aHJ4RlFCbnBJNnVOS0JTaUxKTmUwbXhlVm1hYjZVZ0NiRmpDaW5jZHcyZjFoMVFUVmF1UWZUSV9ZVktaazllYy1Ma1VjRmdwUFZuUXlwMXczbXVGaHdTOGlfWkFON1Z6dUw4cmlCRkQ4cjJRUnZWSTVpeDVKc1AzSDdldXRoVmZNM2NNNmZyVkY4SHBnT1lPOG1Ub2VyTEtfRzRKc3BkY2s?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-21",
+          "trecho": "Receita Federal abre inscrições para concurso com salários de até R$ 22,9 mil; veja como participar",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Receita Federal abre inscrições para concurso com 146 vagas e salários de até R$ 22,9 mil; veja as vagas",
+          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOejl0dGRuYVRvd0ZjMS1oblFBRFRRb09PV1ZjSlk3eFhTbUNoY0xuX2lKTVRUa3hSNGpuMm0yMzFyMm5IQUJzdjVaMkFNTFc1aDYzXzBFTngxeEplUFVSaDBKanhZZ3JVRGtrY2NZdmcyaF9rNkh1dnVWcVktX1h3bExacXdLS0RwaXQySjBDelRGVmpsZ1dCZmYwbm5NeW9SYWR1MkdFdER2d3hTeFk0NkNrb0ZxVXNobUN6U1dXSVJ2aE5MQjRXVHVGUWxsR0dHbjVxbkMxWWczbG9FTEhNdzlWenpCLVprRjgzNWY4V3gzQ3JoRzRKcHF6aDV5dml0eE5tMFhleHF5ZDhFN0lUWVdfUlhULW5YNHlMYV83Zm02eGlZSmVnTU9QNjg?oc=5",
+          "dominio": "gauchazh.clicrbs.com.br",
+          "data": "2026-12-21",
+          "trecho": "Receita Federal abre inscrições para concurso com 146 vagas e salários de até R$ 22,9 mil; veja as vagas",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Receita Federal abre concurso com 146 vagas e salários de até R$ 22,9 mil",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUUZrcG53dGM1WDZOamVUZHFyQVdnUWYyeG9fMXAzVktuRWhBblBLempzelJ1TDB1UHY0WVNaZ0QwRDkwU2VBRGtUQk1kZGhlVkdmcGJDbDBRVE84bDF0VEdOeGE4dWF6TnRMOTl4U2hOTjgwTnhwVVgtY0RLRGNFVjBKVENYNEtLWlJMRG5sZlpGanhTSzcwMV9yYmpYTG5DeW1kdVpaTDNreVg1dmYyclIyZVYxR2g2eHNFZ29vTDg?oc=5",
+          "dominio": "folha.uol.com.br",
+          "data": "2026-12-21",
+          "trecho": "Receita Federal abre concurso com 146 vagas e salários de até R$ 22,9 mil",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Receita Federal abre concurso com 146 vagas e salários de até R$ 22,9 mil",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQN0V4YUNKdFJxdHd3Ql9FYWloN2pMYUoyVXh3X0dyaW4tZlVyellTUlQtNHBTYzI4OHk3aE52R2RxeDRhVnlpSExzbWVaYS1PUlZPOUxBZ2V2UElfdUN5UUxxMi10YS0zWDY2Q0NjMDZJT3ZPU0pQYy1NR2l1QUwtenFHNlpreFlhenBZdi0xdTZ6bTlENVpiU1JuQmR5YmJ0Z3VzTm9NYWVvUmt0VVZGaFNZb2pqbFYwc0F3V2gxQVFpNFhvTEVj?oc=5",
+          "dominio": "correio24horas.com.br",
+          "data": "2026-12-19",
+          "trecho": "Receita Federal abre concurso com 146 vagas e salários de até R$ 22,9 mil",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Verão deve ser mais quente que o normal em quase todo o país; veja o que esperar onde você mora",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUUVkNTBySFRRcWRQWXY4UFB2XzBDRlJQbng1YUZsck0xM0FHaENrQ3dyVE1nX041cHFMWlUtMGlBUl9wM3gydm92OWxOTm50d0JwSlRDNXB0RWdnN1ZyUjBrNThaSk44ZGhWUFZQZktSaS1CZXBrRXRFdFQ5a0t4bUh1SjZWcFJyUk9BWFVpTmt1MG5pUjg2UXRDMHlpYzl4WWxpeEwxQnd5TTF6TWtONkcxNXQxaVpIQXJhbG5YV3lseDhkb0hrUDQwNFdySjEwQUlGNDR4ZkRJQXdMLTg1NFRJZ1JjLUZNb2fSAfgBQVVfeXFMTnNmcHZ5dk9aUnNHTHNNcWY4bnYybVlvRDRpUGlvV0c1ck1vR0ZJb0hnMUZ4ajJuX2ItTVd4cEM5ZF9zSUliM2lnRDllVTFzZHhLRy15X3dpQ2JtUnhIenRYQ19oOS1GbXJmd3RiZm9zWEVLOE8yd1o0ME5mUlNGMVZzUlVobHhudEt6TFpxRm5sZ1ZLWDlJZHFVclZ0bE00ZEY4b1NVNUhPTDNfMXcwbjY5WGpnODVUUlRIRlg0bE9ZTG1Odnhfc0E0bWE2d1EyR0ZhUlN4ZWlDNnJvOHlsSmpLU1czTHE1R0ZUOHdTOWhRUlh3ZXVsRlc?oc=5",
+      "assunto": "Verão deve ser mais quente que o normal em quase todo o país",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O verão que começa em 21 de dezembro de 2026 deve ser mais quente do que a média em quase todo o Brasil, segundo prognóstico elaborado por INMET, CPTEC/INPE e Funceme.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "inmet.gov.br",
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O prognóstico aponta temperaturas 3 °C ou mais acima da média em áreas do Norte, onde a chuva deve ficar abaixo do normal.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": true,
+            "veiculos": [
+              "inmet.gov.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "No Sudeste e no Sul, a previsão indica chuvas mais intensas e acima da média para o trimestre de janeiro, fevereiro e março de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": true,
+            "veiculos": [
+              "inmet.gov.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Segundo o prognóstico do INMET, CPTEC/INPE e Funceme, o verão que começa nesta segunda-feira (21) deve ser mais quente do que a média em quase todo o país, com chuvas acima da média no Sudeste e no Sul e abaixo da média no Norte.",
+        "ressalvas": "Trata-se de um prognóstico climático para o trimestre de janeiro, fevereiro e março de 2027.",
+        "lados": "",
+        "data_do_fato": "21/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, oficial, baseada em dados de institutos meteorológicos de referência e amplamente confirmada pelas fontes fornecidas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Instituto Nacional de Meteorologia - INMET",
+          "url": "https://portal.inmet.gov.br/noticias/ver%C3%A3o-deve-ter-calor-acima-da-m%C3%A9dia-em-quase-todo-o-pa%C3%ADs-e-mais-chuva-no-sudeste",
+          "dominio": "portal.inmet.gov.br",
+          "data": "Sat, 19 Dec 2026 08:00:00 GMT",
+          "trecho": "Verão deve ter calor acima da média em quase todo o país e mais chuva no Sudeste Prognóstico elaborado pelo INMET, CPTEC/INPE e Funceme aponta temperaturas 3 °C ou mais acima da média em áreas do Norte, onde a chuva deve ficar abaixo do normal O verão, que começa na segunda-feira (21 de dezembro), às 17:50, deve ser mais quente do que a média em quase todo o Brasil e mais chuvoso principalmente no Sudeste e no Sul. [...] É o que indica o prognóstico climático para janeiro, fevereiro e março de 2027, elaborado em conjunto pelo Instituto Nacional de Meteorologia (INMET), pelo Centro de Previsão de Tempo e Estudos Climáticos do Instituto Nacional de Pesquisas Espaciais (CPTEC/INPE) e pela Fundação Cearense de Meteorologia e Recursos Hídricos (Funceme). [...] Na Região Sul, a chuva deve ficar acima da média em todas as áreas. Os maiores desvios, de até 200 mm, estão previstos para o Rio Gran",
+          "completo": "Verão deve ter calor acima da média em quase todo o país e mais chuva no Sudeste Prognóstico elaborado pelo INMET, CPTEC/INPE e Funceme aponta temperaturas 3 °C ou mais acima da média em áreas do Norte, onde a chuva deve ficar abaixo do normal O verão, que começa na segunda-feira (21 de dezembro), às 17:50, deve ser mais quente do que a média em quase todo o Brasil e mais chuvoso principalmente no Sudeste e no Sul. É o que indica o prognóstico climático para janeiro, fevereiro e março de 2027, elaborado em conjunto pelo Instituto Nacional de Meteorologia (INMET), pelo Centro de Previsão de Tempo e Estudos Climáticos do Instituto Nacional de Pesquisas Espaciais (CPTEC/INPE) e pela Fundação Cearense de Meteorologia e Recursos Hídricos (Funceme). As chuvas no Sudeste devem continuar intensas. Em Minas Gerais, por exemplo, o acumulado de chuva pode superar a média do trimestre em mais de 200 mm. No Norte, a situação é oposta: a previsão indica chuva abaixo da média em toda a região e temperaturas 3 °C ou mais acima do esperado em áreas de Roraima, do Amazonas, do Pará, do Tocantins, do Amapá e do Acre. Verão sob a influência do El Niño Em novembro, a temperatura da superfície do mar na região Niño 3.4, área do Pacífico usada como referência para monitorar o fenômeno, ficou 2,29 °C acima da média, pelo índice relativo. Nos meses do verão, o El Niño deve chegar em sua temperatura máxima. Segundo o Centro de Previsão Climática (CPC) da Administração Oceânica e Atmosférica dos Estados Unidos (NOAA), há 49% de chance de o El Niño ter intensidade forte. Isso acontece quando as temperaturas médias ficam entre 1,5 °C e 2,0 °C, entre janeiro e março. A chance de o fenômeno atingir a categoria muito forte no mesmo período é de 32%. Sudeste deve ter chuva acima da média No Sudeste, a previsão indica chuva acima da média em todos os estados, com destaque para Minas Gerais, onde o volume pode ficar mais de 200 mm acima do normal. As temperaturas também devem ficar acima da média em toda a região, com desvios de até 2 °C. Nesta época do ano, parte da chuva do Sudeste vem da Zona de Convergência do Atlântico Sul (ZCAS), faixa extensa de nuvens que vai da Amazônia ao oceano Atlântico. Os episódios de ZCAS podem provocar grandes volumes de chuva. Por isso, o INMET recomenda acompanhar as previsões do tempo dos próximos dias e das próximas semanas durante todo o verão. Sul também deve ter mais chuva Na Região Sul, a chuva deve ficar acima da média em todas as áreas. Os maiores desvios, de até 200 mm, estão previstos para o Rio Grande do Sul, o oeste de Santa Catarina e o Paraná. As temperaturas devem ficar até 2 °C acima da média em grande parte do Paraná e até 1 °C acima em Santa Catarina e no centro-sul paranaense. No Rio Grande do Sul, a previsão indica temperaturas próximas ou um pouco abaixo da média, com desvios de até 1 °C para menos. Norte e Nordeste com calor e chuva irregular No Norte, a previsão indica chuva abaixo da média em toda a região, com déficits severos em grande parte do Pará e no norte do Tocantins. As temperaturas devem ficar acima da média em todos os estados da região. O Nordeste deve ter chuva irregular, com um padrão chamado de dipolo: abaixo da média no norte da região e acima da média no sul. Entre o Maranhão e o Ceará, a chuva pode ficar até 300 mm abaixo da média. No sul da Bahia, o volume pode superar a média em até 200 mm. Todos os estados nordestinos devem ter temperaturas acima da média, com desvios acima de 2 °C no Maranhão, no Piauí, no Ceará, no oeste da Paraíba, em Pernambuco e no norte da Bahia. No centro do Maranhão, o desvio pode chegar a 3 °C. Centro-Oeste com chuva irregular No Centro-Oeste, a chuva deve ser irregular. A previsão indica volumes até 100 mm acima da média no sudeste de Mato Grosso, em Goiás, no Distrito Federal e em Mato Grosso do Sul. No norte de Mato Grosso, o déficit pode chegar a 200 mm. Segundo o prognóstico, a confiabilidade da previsão para a região nesse período é baixa. As temperaturas devem ficar mais de 2 °C acima da média em grande parte de Mato Grosso, no Pantanal e no centro de Mato Grosso do Sul. Figura 1: Previsão de anomalias de (a) precipitação (mm) e (b) temperatura média do ar (°C) para o trimestre janeiro, fevereiro, março/2027, produzida conjuntamente pelo INMET, CPTEC/INPE e FUNCEME. Impactos no campo O prognóstico traz ainda perspectivas para a agropecuária. No Norte e no Nordeste, a combinação de pouca chuva e calor pode prejudicar lavouras de soja, milho, mandioca, feijão e algodão, principalmente as cultivadas sem irrigação no Semiárido e no norte do Matopiba, região agrícola entre Maranhão, Tocantins, Piauí e Bahia. Na Bahia, a chuva prevista pode ajudar a recuperar a umidade do solo. No Centro-Oeste, no Sudeste e no Sul, a chuva acima da média pode favorecer as lavouras de soja, milho, cana-de-açúcar e café e o crescimento das pastagens. Por outro lado, o excesso de chuva pode dificultar o manejo e a colheita e favorecer doenças causadas por ",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Verão deve ser mais quente que o normal em quase todo o país; veja o que esperar onde você mora",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUUVkNTBySFRRcWRQWXY4UFB2XzBDRlJQbng1YUZsck0xM0FHaENrQ3dyVE1nX041cHFMWlUtMGlBUl9wM3gydm92OWxOTm50d0JwSlRDNXB0RWdnN1ZyUjBrNThaSk44ZGhWUFZQZktSaS1CZXBrRXRFdFQ5a0t4bUh1SjZWcFJyUk9BWFVpTmt1MG5pUjg2UXRDMHlpYzl4WWxpeEwxQnd5TTF6TWtONkcxNXQxaVpIQXJhbG5YV3lseDhkb0hrUDQwNFdySjEwQUlGNDR4ZkRJQXdMLTg1NFRJZ1JjLUZNb2fSAfgBQVVfeXFMTnNmcHZ5dk9aUnNHTHNNcWY4bnYybVlvRDRpUGlvV0c1ck1vR0ZJb0hnMUZ4ajJuX2ItTVd4cEM5ZF9zSUliM2lnRDllVTFzZHhLRy15X3dpQ2JtUnhIenRYQ19oOS1GbXJmd3RiZm9zWEVLOE8yd1o0ME5mUlNGMVZzUlVobHhudEt6TFpxRm5sZ1ZLWDlJZHFVclZ0bE00ZEY4b1NVNUhPTDNfMXcwbjY5WGpnODVUUlRIRlg0bE9ZTG1Odnhfc0E0bWE2d1EyR0ZhUlN4ZWlDNnJvOHlsSmpLU1czTHE1R0ZUOHdTOWhRUlh3ZXVsRlc?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-21",
+          "trecho": "Verão deve ser mais quente que o normal em quase todo o país; veja o que esperar onde você mora",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Yuri Alberto se despede do Corinthians depois de acordo: \"Não sairia pela porta dos fundos\"",
+      "veiculo": "ge",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOeXhITnVHU09KbEZnLW50U1BPdXgwRFAxRGlUcE1WUHpnZEVkVENnT2hpZFR3aEZfdU5wUHA1aEd3MlZqUUtPODdqTmpfbmFNQ1hETkFPT1NVMlNtaGxDTnJHVkV5Zk1CNEtCRUp5aVVoTTFkOE05bkFEVUFpdlBoZ0E4cUNNR3F0X0FfeWlSYngzZG5UTjhIb2diRWVLbjFDa1JzdE4wVlF2ZkJscWV1cFBlYXFVeDVQaERIVXdxbVZ3dDEtV3dzSnh1U19pNTVJRUs1ZFpsdWFjNndiQkExb3dGd2JGVjZfTnhORVNLc195Yy1KWlHSAYQCQVVfeXFMTWljdHZiMVNYSURyMjhxaGE4a3YyVGVIR0NWR1NPbEFSd3J5MFdMZXhXaS1TWUxmRW16MXZKUGJmT1BaWWZUQWVFeFI0M2tpRXk0TDJaV3ZnZDVvQWsyV19tNVpzSWkwcE9mYkpvUzBaaU5CaFN3NG9qZ1pNRGdYSjRhemx5V0JnUFpuNUJ0U2FCbURiamJhcFlWNEdldG03c1hPVy1JN1ZGcS04a0hlcFlKYm5xZEhudkJqU29NRURhXzFBQjVwSmVacGh5NVgyMmFvUGg4WFlGTE15bU1mcWZaSDAtYkJyUUZZZUw4QkpyM2R2cG9vUDAwUkZOajdkQU9LRzA?oc=5",
+      "assunto": "Atacante Yuri Alberto se despede do Corinthians após acordo",
+      "editoria": "esportes",
+      "nota": 6,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Yuri Alberto se despede do Corinthians após acordo com o clube.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "tmc.com.br",
+              "ge",
+              "espn.com.br",
+              "bntonline.com.br",
+              "jogada10.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O atacante abriu mão de R$ 164 milhões em dívidas e salários.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "tmc.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Yuri Alberto se despede do Corinthians após acordo, segundo veículos de imprensa e portais esportivos.",
+        "ressalvas": "O valor de R$ 164 milhões em dívidas e salários mencionado na despedida é sustentado apenas por uma matéria sem confirmação detalhada nas manchetes.",
+        "lados": "",
+        "data_do_fato": "20/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central da despedida de Yuri Alberto do Corinthians após acordo está amplamente confirmado e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Yuri Alberto se despede do Corinthians após acordo com o clube",
+          "url": "https://tmc.com.br/esporte/yuri-despede-corinthians-acordo",
+          "dominio": "tmc.com.br",
+          "data": "Sun, 20 Dec 2026 21:00:00 GMT",
+          "trecho": "Atacante agradeceu à torcida e ressaltou o respeito ao clube após abrir mão de R$ 164 milhões em dívidas e salários.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Yuri Alberto se despede do Corinthians depois de acordo: \"Não sairia pela porta dos fundos\"",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOeXhITnVHU09KbEZnLW50U1BPdXgwRFAxRGlUcE1WUHpnZEVkVENnT2hpZFR3aEZfdU5wUHA1aEd3MlZqUUtPODdqTmpfbmFNQ1hETkFPT1NVMlNtaGxDTnJHVkV5Zk1CNEtCRUp5aVVoTTFkOE05bkFEVUFpdlBoZ0E4cUNNR3F0X0FfeWlSYngzZG5UTjhIb2diRWVLbjFDa1JzdE4wVlF2ZkJscWV1cFBlYXFVeDVQaERIVXdxbVZ3dDEtV3dzSnh1U19pNTVJRUs1ZFpsdWFjNndiQkExb3dGd2JGVjZfTnhORVNLc195Yy1KWlHSAYQCQVVfeXFMTWljdHZiMVNYSURyMjhxaGE4a3YyVGVIR0NWR1NPbEFSd3J5MFdMZXhXaS1TWUxmRW16MXZKUGJmT1BaWWZUQWVFeFI0M2tpRXk0TDJaV3ZnZDVvQWsyV19tNVpzSWkwcE9mYkpvUzBaaU5CaFN3NG9qZ1pNRGdYSjRhemx5V0JnUFpuNUJ0U2FCbURiamJhcFlWNEdldG03c1hPVy1JN1ZGcS04a0hlcFlKYm5xZEhudkJqU29NRURhXzFBQjVwSmVacGh5NVgyMmFvUGg4WFlGTE15bU1mcWZaSDAtYkJyUUZZZUw4QkpyM2R2cG9vUDAwUkZOajdkQU9LRzA?oc=5",
+          "dominio": "ge.globo.com",
+          "data": "2026-12-20",
+          "trecho": "Yuri Alberto se despede do Corinthians depois de acordo: \"Não sairia pela porta dos fundos\"",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Yuri Alberto se despede do Corinthians: 'Jamais sairia pela porta dos fundos'",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNOXJrN0VUOG44VXFMRXdKVnZsaVBXNFpBSHV6TDkzajBmNHBndkF5QV85SzRCVElaa2FPSjJud1dpQXRlNzFiV3FvVmt0V1pmZEVyY3E3eExzX2NTVHpncmdrUy1LSG9Galh2MjZ4Ti1mY1Y3V3VQOUlyb0ExdnY0WEJKZXFZaXBSQWJKNHV5SFdLdXJuUE53QklwR2k0M0w1NXRIVlEwb2RsTElmOXFPbndYcmlwY0daY0ZfTHljbXpycEhnYTVzOElvbkdFa1lxNUNDSmhrVUUwNHp2RUF0MDVidG53VDNuM25qeDc1UTQ3VHloSVNTMFZ0eDlfYXRDOUZpRA?oc=5",
+          "dominio": "espn.com.br",
+          "data": "2026-12-20",
+          "trecho": "Yuri Alberto se despede do Corinthians: 'Jamais sairia pela porta dos fundos'",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Yuri Alberto se despede do Corinthians após acordo",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPemtxcjRscjhqZ3JIS3JZQ2hZdDZka3MtZ0RVLWV3UV9BSzYybmVUam0wTUVMZFRDTUtaeVRXS0ZWYmV6ZmhzZ3d2aTBPTEtGeFBqMXp1UmNjRy1pYUthaWN1eU5JLVd6SzdIMTgxNXJhRERkRnRTSUZKYndJc1dxV0ln?oc=5",
+          "dominio": "bntonline.com.br",
+          "data": "2026-12-21",
+          "trecho": "Yuri Alberto se despede do Corinthians após acordo",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Yuri Alberto se despede do Corinthians: “Jamais sairia pelos fundos”",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaWhudkRmZzR1UVBpV2NFeEt0TjNSY3lnb1phRFRpc2NPVzF1d1V3bkYzOEptdDdTdTM2amI5Y1pCYVdCQW1yY3NScC16NnNuZ3NfYmZfckdnb0FuR195aldJRFlDelFNRWx3YWpLZkZiZy1RSld6OG5USFBRYl9iRnpDZV9TUTJILXJwakt6OGhTVlYx0gGaAUFVX3lxTFBXcE82UjBJeThiektiU3ZCSWwyVnVlRG9JanJFSWtTZTlhUVQxNFRNRGlpWXNWLUt4ek5JaE1LT1FVZlJZdVdaVDZESEEtYW5MV0ZsdnpWcTZRRHNYSTA5OTQ5UDdDYmZTTDJ3dTQ5TjMyX3JPMkphSHFHbTY3Wk1EYmNTNUlldER4NjAybm5IWWxQX0UzX0VMcWc?oc=5",
+          "dominio": "jogada10.com.br",
+          "data": "2026-12-20",
+          "trecho": "Yuri Alberto se despede do Corinthians: “Jamais sairia pelos fundos”",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Tailândia resgata 240 migrantes de acampamentos em ilhas e investiga rede de tráfico humano",
+      "veiculo": "g1 Mundo",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/21/tailandia-resgata-240-migrantes-de-acampamentos-em-ilhas-e-investiga-rede-de-trafico-humano.ghtml",
+      "assunto": "Tailândia resgata 240 migrantes de rede de tráfico humano",
+      "editoria": "mundo",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "As autoridades tailandesas resgataram 240 migrantes de acampamentos em ilhas na província de Krabi e investigam uma rede de tráfico humano.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O alerta foi dado por dois homens de Bangladesh que nadaram até uma vila após serem mantidos em cativeiro.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Três cidadãos tailandeses são alvo de mandados de prisão expedidos no âmbito da investigação.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "As autoridades tailandesas resgataram 240 migrantes de acampamentos em ilhas na província de Krabi e iniciaram a investigação de uma rede de tráfico humano.",
+        "ressalvas": "A polícia investiga o caso e expediu mandados de prisão, mas os suspeitos ainda não foram capturados e o processo está em andamento.",
+        "lados": "",
+        "data_do_fato": "21/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, perfeitamente respaldada pelas fontes fornecidas e sem exageros.",
+        "ajustes": [
+          "rebaixei \"O alerta foi dado por dois homens de Bangladesh qu…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Tailândia resgata 240 migrantes de acampamentos em ilhas e investiga rede de tráfico humano | G1",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/21/tailandia-resgata-240-migrantes-de-acampamentos-em-ilhas-e-investiga-rede-de-trafico-humano.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Mon, 21 Dec 2026 06:37:43 GMT",
+          "trecho": "Migrantes da minoria Rohingya de Bangladesh e Myanmar foram encontrados em ilhas na província de Krabi — Foto: REUTERS Adicione o g1 aos Favoritos do Google Adicionar As autoridades tailandesas disseram nesta segunda-feira (21) que resgataram 240 pessoas e começaram a desmantelar uma suspeita rede de tráfico humano, depois que dois homens de Bangladesh deram o alarme ao nadarem até uma vila na província de Krabi, dizendo que estavam sendo mantidos em cativeiro havia semanas. [...] \"Eles estão sendo processados ​​em nosso centro NRM\", disse o chefe de polícia de Krabi, Phitsanu Atchanapornkul, à Reuters na segunda-feira, referindo-se ao Mecanismo Nacional de Encaminhamento da Tailândia , que tria e identifica vítimas de tráfico humano. \"O próximo passo é efetuar a prisão e dar continuidade à investigação\", disse ele, acrescentando que mandados de prisão foram expedidos para três cidadãos ",
+          "completo": "Migrantes da minoria Rohingya de Bangladesh e Myanmar foram encontrados em ilhas na província de Krabi — Foto: REUTERS Adicione o g1 aos Favoritos do Google Adicionar As autoridades tailandesas disseram nesta segunda-feira (21) que resgataram 240 pessoas e começaram a desmantelar uma suspeita rede de tráfico humano, depois que dois homens de Bangladesh deram o alarme ao nadarem até uma vila na província de Krabi, dizendo que estavam sendo mantidos em cativeiro havia semanas. A polícia encontrou um acampamento improvisado abandonado que, segundo eles, abrigava imigrantes ilegais de Bangladesh e membros da minoria rohingya de Myanmar. Posteriormente, descobriram grupos de migrantes em pequenas ilhas da província, no sul da Tailândia , um destino turístico popular. \"Eles estão sendo processados ​​em nosso centro NRM\", disse o chefe de polícia de Krabi, Phitsanu Atchanapornkul, à Reuters na segunda-feira, referindo-se ao Mecanismo Nacional de Encaminhamento da Tailândia , que tria e identifica vítimas de tráfico humano. \"O próximo passo é efetuar a prisão e dar continuidade à investigação\", disse ele, acrescentando que mandados de prisão foram expedidos para três cidadãos tailandeses. Segundo um documento interno da polícia tailandesa visto pela Reuters, os traficantes forneciam apenas uma refeição por dia aos migrantes, que eram atraídos com a promessa de emprego na Malásia. Aqueles que tentavam escapar eram espancados e os corpos de alguns que morreram eram jogados ao mar. O documento não inclui detalhes sobre o número e a identidade das vítimas fatais. Migrantes da minoria Rohingya de Bangladesh e Myanmar foram encontrados em ilhas na província de Krabi — Foto: REUTERS \"Aqueles que tinham dinheiro suficiente para pagar foram transportados para a Malásia\", diz o relatório policial. \"Aqueles que não podiam pagar foram submetidos a exigências de resgate de 300.000 taka de Bangladesh (US$ 2.400) por pessoa e detidos.\" A Tailândia tem sido, há muito tempo, um país de trânsito para redes de tráfico humano provenientes de Myanmar e Bangladesh com destino à Malásia, que tradicionalmente é vista como um refúgio seguro para aqueles que fogem de Myanmar, particularmente os rohingya. Mas a Malásia tem ficado cada vez mais frustrada com a presença de refugiados de Myanmar e devolveu quase 3.000 pessoas nos últimos meses, como parte de um acordo com o governo de Myanmar, apoiado pelos militares. Acampamentos escondidos dentro de plantações Krabi, no sul da Tailândia , é um destino turístico popular conhecido por suas inúmeras ilhas, praias e imponentes falésias de calcário. Após os dois homens de Bangladesh desembarcarem em uma vila no distrito de Khlong Thom, em Krabi, na quinta-feira, as autoridades tailandesas inicialmente realizaram buscas na ilha de Koh Tao Than, onde os homens disseram ter ficado detidos por cerca de 75 dias. Segundo o relatório policial, as autoridades descobriram indícios de alojamentos temporários escondidos entre plantações de seringueiras e palmeiras, mas não encontraram migrantes. Migrantes da minoria Rohingya de Bangladesh e Myanmar foram encontrados em ilhas na província de Krabi — Foto: REUTERS Fotografias divulgadas por autoridades de Krabi no sábado mostram um campo de detenção improvisado a céu aberto em Koh Tao Than, com algumas áreas separadas por arame farpado e cercas de bambu, e lonas estendidas entre as árvores servindo de abrigo. Uma operação de busca ampliada, que incluiu o uso de um drone com câmera térmica, localizou dois grupos de migrantes, incluindo 87 bengaleses e 35 rohingyas, em outra ilha próxima. Um terceiro grupo, descoberto em Koh Ma, nas águas entre as populares ilhas turísticas de Koh Lanta e Koh Phi Phi, estava sendo transportado para o continente, de acordo com o relatório interno. \"Os investigadores estavam reunindo provas, incluindo recibos de compras de mercadorias e provisões, bem como rastros financeiros\", dizia o relatório. Migrantes da minoria Rohingya de Bangladesh e Myanmar foram encontrados em ilhas na província de Krabi — Foto: REUTERS Cerca de 1,2 milhão de refugiados rohingya, em sua maioria muçulmanos, vivem em Bangladesh. Muitos deles fugiram da repressão militar em Mianmar em 2017, considerada genocida por um tribunal da ONU. Os combates contínuos em Myanmar, onde uma guerra civil assola o país desde um golpe de Estado em 2021, bem como a deterioração das condições nos campos de refugiados em Bangladesh, levaram milhares de pessoas a empreender jornadas perigosas através da Baía de Bengala e do Mar de Andaman. Entre janeiro e outubro deste ano, mais de 17.000 pessoas fugiram de Myanmar, sendo quase 11.000 por terra e o restante por mar, de acordo com dados da Agência da ONU para Refugiados, que também indicam que pelo menos 820 pessoas foram dadas como mortas ou desaparecidas. Agora no g1 Agora no g1",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Tailândia resgata 240 pessoas de acampamentos de tráfico humano em ilhas",
+          "url": "https://www.cnnbrasil.com.br/internacional/tailandia-resgata-240-pessoas-de-acampamentos-de-trafico-humano-em-ilhas",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Mon, 21 Dec 2026 06:00:00 GMT",
+          "trecho": "Vítimas de Bangladesh e da minoria rohingya eram atraídas com promessas de emprego na Malásia; três tailandeses são alvo de mandados de prisão.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Pix noturno terá limite de sete mil reais.",
+    "gancho_tela": "Limite de R$ 7 mil no Pix",
+    "cenas": [
+      {
+        "noticia": 5,
+        "fala": "O Banco Central vai estabelecer limites de até sete mil reais para a movimentação de dinheiro recebido durante a noite, nos fins de semana e feriados.",
+        "tela": "Novo limite para transferências noturnas",
+        "editoria": "economia",
+        "destaque": "R$ 7 mil",
+        "imagens": [
+          "smartphone banking app screen",
+          "nighttime city ATM machine"
+        ],
+        "imagem_ia": "a smartphone glowing in the dark showing a banking app screen on a wooden table, night lighting, cinematic",
+        "contexto": "limite para o dinheiro recebido à noite",
+        "imagem_prompt": "smartphone banking app screen"
+      },
+      {
+        "noticia": 1,
+        "fala": "E tem mais: a Receita Federal abriu concurso público com cento e quarenta e seis vagas e salários de até vinte e dois mil e novecentos reais.",
+        "tela": "Concurso da Receita Federal com vagas",
+        "editoria": "economia",
+        "destaque": "146 vagas",
+        "imagens": [
+          "brazilian tax office building",
+          "public exam application desk"
+        ],
+        "imagem_ia": "a modern government office building in Brazil with a sign at the entrance, bright daylight, architectural photography",
+        "contexto": "para salários de até vinte e dois mil e novecentos reais",
+        "imagem_prompt": "brazilian tax office building"
+      },
+      {
+        "noticia": 2,
+        "fala": "No Brasil, o verão que começa nesta segunda-feira deve ser mais quente do que a média em quase todo o país, com chuvas acima da média no Sudeste e no Sul.",
+        "tela": "Verão mais quente e chuvas no Sul",
+        "editoria": "Brasil",
+        "destaque": "3 °C a mais",
+        "imagens": [
+          "sunny beach in brazil",
+          "heavy summer rain street"
+        ],
+        "imagem_ia": "a sunny brazilian beach with bright blue water and clear sky, vibrant colors, wide angle",
+        "contexto": "de temperatura acima da média no Norte",
+        "imagem_prompt": "sunny beach in brazil"
+      },
+      {
+        "noticia": 4,
+        "fala": "No esporte, o jogador Yuri Alberto se despede do Corinthians após acordo com o clube.",
+        "tela": "Yuri Alberto se despede do Corinthians",
+        "editoria": "esportes",
+        "destaque": "Yuri Alberto",
+        "imagens": [
+          "soccer stadium field in brazil",
+          "football player on grass"
+        ],
+        "imagem_ia": "a professional soccer stadium in brazil with green grass and stadium lights on, cinematic lighting",
+        "contexto": "após acordo com o clube",
+        "imagem_prompt": "soccer stadium field in brazil"
+      }
+    ],
+    "titulo": "Pix terá limite de sete mil reais à noite | Giro 60",
+    "descricao": "O Banco Central vai limitar transferências noturnas do Pix. Confira também as notícias sobre o concurso da Receita Federal e a previsão do tempo para o verão.",
+    "pergunta": "Você costuma usar o Pix à noite? 👇",
+    "hashtags": [
+      "pix",
+      "economia",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 51,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-21T08:37:22.960Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-21T08:43:15.308Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- cena 1 s"
+    },
+    {
+      "ts": "2026-12-21T08:43:30.568Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-21T08:43:35.636Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-21T08:43:35.638Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-21T08:43:35.639Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: abertura: Troque para o fato mais forte do dia em vez de começar direto pelo Pix."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: abertura: Troque para o fato mais forte do dia em vez de começar direto pelo Pix."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (2 problemas)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-21T08:43:35.636Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-21T08:43:35.638Z",
+  "producao_pedida": "2026-12-21T08:43:35.638Z"
+}
