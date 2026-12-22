@@ -1,0 +1,340 @@
+{
+  "id": "G261222-1",
+  "criada_em": "2026-12-22T12:53:25.853Z",
+  "status": "aprovada",
+  "categoria": "atemporal",
+  "reserva": true,
+  "edicao": {
+    "nome": "reserva",
+    "texto": "reserva",
+    "publicar_em": null,
+    "formato": "atemporal"
+  },
+  "vence_em": "2027-02-05T12:53:25.853Z",
+  "tema": "O que é a taxa Selic e como ela mexe no seu bolso?",
+  "noticias": [
+    {
+      "manchete": "O que é a taxa Selic e como ela mexe no seu bolso?",
+      "veiculo": "investnews.com.br",
+      "link": "https://investnews.com.br/guias/taxa-selic",
+      "assunto": "o que é taxa Selic como funciona explicação",
+      "editoria": "economia",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A taxa Selic é a taxa básica de juros da economia brasileira, definida pelo Comitê de Política Monetária (Copom) do Banco Central.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "investnews.com.br",
+              "spcbrasil.com.br",
+              "UOL",
+              "Exame",
+              "b3.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O principal objetivo da taxa Selic é servir como instrumento de política monetária para o controle da inflação no país.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "investnews.com.br",
+              "spcbrasil.com.br",
+              "UOL",
+              "Exame",
+              "b3.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A taxa Selic serve como referência para as demais taxas de juros cobradas em empréstimos, financiamentos e cartões de crédito.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "investnews.com.br",
+              "spcbrasil.com.br",
+              "Exame",
+              "b3.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Banco Central atua no mercado aberto comprando e vendendo títulos públicos federais para manter a taxa Selic próxima da meta estabelecida.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "investnews.com.br",
+              "UOL",
+              "Exame"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A Selic é dividida em Selic Meta, que é a taxa definida pelo Copom, e Selic Over, que é a taxa real praticada diariamente entre os bancos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "investnews.com.br",
+              "spcbrasil.com.br",
+              "UOL",
+              "b3.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Comitê de Política Monetária (Copom) avalia a taxa Selic periodicamente a cada 45 dias.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "spcbrasil.com.br",
+              "UOL",
+              "b3.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Quando a Selic sobe, o crédito fica mais caro e o consumo tende a diminuir, ajudando a conter a alta dos preços.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "investnews.com.br",
+              "spcbrasil.com.br",
+              "UOL",
+              "Exame",
+              "b3.com.br"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "A taxa Selic é a taxa básica de juros da economia brasileira, definida pelo Comitê de Política Monetária (Copom) do Banco Central, funcionando como o principal instrumento para o controle da inflação e servindo de referência para empréstimos, financiamentos e investimentos.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "",
+        "veredito": "PASSA",
+        "motivo": "O tema explica de forma conceitual e consistente o que é a taxa Selic e como ela funciona, com amplo respaldo de todas as matérias fornecidas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Taxa Selic: o que é, como funciona, tabela e mais",
+          "url": "https://investnews.com.br/guias/taxa-selic",
+          "dominio": "investnews.com.br",
+          "data": "",
+          "trecho": "Taxa Selic: o que é, como funciona, tabela e mais O que é taxa Selic e como funciona? Quando o Banco Central deseja reduzir a taxa Selic, ele atua no mercado aberto comprando títulos públicos das instituições financeiras. Para que os bancos tenham interesse em vender esses títulos, o BC paga um preço mais alto por eles, o que implica em uma remuneração (rentabilidade) menor para esses papéis. Essa relação pode parecer contraintuitiva, mas funciona assim: quanto maior for o preço atual de um título, menor será a rentabilidade até seu vencimento, e o inverso também é verdadeiro. [...] Com essa operação, o Banco Central aumenta a liquidez no mercado e reduz a remuneração dos títulos públicos, pressionando a taxa Selic para baixo e alinhando-a à meta definida pelo Comitê de Política Monetária (Copom). Essa atuação diária no mercado aberto — por meio da compra e da venda de títulos públicos —",
+          "completo": "Últimas Negócios Investimentos Finanças Tecnologia Economia Carreira Off Work The Wall Street Journal Autores Política de Privacidade Quem somos Notícias + Negócios + Finanças + Tecnologia + Economia + Opinião + Carreira + Off Work + The Wall Street Journal + Últimas Notícias Ferramentas + Calculadoras + Comparadores + Simuladores Cotações + Cmbio + Ibovespa + Criptomoedas Descubra + Newsletter + Guias de investimento + Perfis Conteúdo de marca + Nubank + Nubank Cripto + Nu Empresas Últimas Negócios Investimentos Finanças Tecnologia Economia Carreira Off Work The Wall Street Journal Ferramentas + Calculadoras + Comparadores + Simuladores Cotações + Ibovespa + Criptomoedas Perfis Guias de investimento Conteúdo de marca + Nubank + Nubank Cripto + Nu Empresas Autores Política de Privacidade Quem somos TRENDING Série Negócios de Família Criptomoedas Morning call Newsletter Taxa Selic: o que é, como funciona, tabela e mais Taxa Selic é o principal instrumento de política monetária para controlar a inflação no país Por: Redação InvestNews 10 min A taxa Selic, definida pelo Copom — órgão do Banco Central do Brasil —, é o principal instrumento de política monetária para controlar a inflação no país. Como taxa básica de juros da economia, ela influencia diretamente o ritmo da atividade econômica: quando está em patamares elevados, desestimula o consumo ao encarecer o crédito, contribuindo assim para frear a demanda e, consequentemente, o aumento dos preços. Além de seu papel no controle da inflação, a taxa Selic serve como referência fundamental para o rendimento de diversos investimentos financeiros. Diante disso, compreender como a Selic é calculada e qual seu impacto nos diferentes setores da economia é essencial. Neste guia, você encontrará uma explicação detalhada sobre o que é a taxa Selic, como ela é determinada, de que forma influencia o dia a dia da população e como afeta as decisões de investimento. Vamos começar? O que é taxa Selic e como funciona? A Selic é a taxa básica de juros da economia brasileira. Ela é determinada pelo Comitê de Política Monetária (Copom), responsável por estabelecer diretrizes para a política monetária nacional. A taxa também é conhecida como “Selic meta”. Mas como garantir que a taxa Selic fique alinhada com a meta estabelecida pelo Comitê de Política Monetária (Copom)? O Banco Central atua diretamente para ajustar a taxa Selic e mantê-la dentro do intervalo definido pelo Copom. Para isso, o BC opera no “mercado aberto”, comprando e vendendo títulos públicos federais diariamente. Quando o Banco Central deseja reduzir a taxa Selic, ele atua no mercado aberto comprando títulos públicos das instituições financeiras. Para que os bancos tenham interesse em vender esses títulos, o BC paga um preço mais alto por eles, o que implica em uma remuneração (rentabilidade) menor para esses papéis. Essa relação pode parecer contraintuitiva, mas funciona assim: quanto maior for o preço atual de um título, menor será a rentabilidade até seu vencimento, e o inverso também é verdadeiro. Com essa operação, o Banco Central aumenta a liquidez no mercado e reduz a remuneração dos títulos públicos, pressionando a taxa Selic para baixo e alinhando-a à meta definida pelo Comitê de Política Monetária (Copom). Essa atuação diária no mercado aberto — por meio da compra e da venda de títulos públicos — é o principal mecanismo para ajustar a quantidade de dinheiro disponível na economia e manter a taxa Selic próxima da meta estabelecida. A taxa Selic, por sua vez, é referência para todas as demais taxas de juros praticadas no Brasil, influenciando diretamente os valores cobrados em empréstimos, financiamentos, cartões de crédito e outros produtos financeiros. Além disso, ela impacta o rendimento de diversas aplicações financeiras, como CDBs, fundos de investimento, poupança e títulos públicos atrelados à Selic. Essa articulação entre o Banco Central, o mercado de títulos públicos e a taxa Selic é fundamental para o controle da política monetária e para a estabilidade econômica do país. O que é Selic Over e Selic Meta A Selic é dividida em duas modalidades. A Selic Over , também conhecida como Selic Overnight, é a taxa média dos negócios feitos no Sistema Especial de Liquidação e de Custódia, ponderada dos juros praticados em empréstimos entre instituições financeiras com prazo de um dia útil. Ela é calculada e divulgada diariamente pelo BC. Já a Selic Meta , ou meta da taxa Selic, é a taxa definida pelo Copom. A Meta serve como referência para as negociações de títulos públicos no mercado financeiro e influencia diretamente as taxas de juro praticadas na economia. Taxa Selic e CDI Uma dúvida frequente entre os investidores brasileiros é sobre a relação entre a taxa Selic e o CDI (Certificado de Depósito Interbancário), já que se tratam de dois importantes indicadores financeiros no Brasil. O CDI é a taxa média dos empréstimos entre bancos, usada como benchmark para vários investimentos. Quando a Selic sobe, o",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "O que é Taxa Selic? Como ela impacta as suas finanças?",
+          "url": "https://www.spcbrasil.com.br/blog/o-que-e-taxa-selic",
+          "dominio": "spcbrasil.com.br",
+          "data": "",
+          "trecho": "O que é taxa Selic e como funciona? Ela funciona assim: os bancos emprestam dinheiro entre si diariamente pra manter o caixa em ordem. Esses empréstimos são feitos com juros, e quem define a taxa usada como referência é o Banco Central, por meio da Selic. Mas o impacto da Selic vai muito além dos bancos. Quando a Selic sobe, os juros de empréstimos e financiamentos aumentam — o que pode fazer as pessoas e empresas consumirem menos. Quando ela cai, o crédito fica mais barato, estimulando o consumo e os investimentos. [...] Como é definida a taxa Selic? Esse comitê é formado por economistas e diretores da instituição, que analisam uma série de indicadores da economia — como inflação, atividade econômica, câmbio e cenário internacional. A principal missão do Copom é manter a inflação sob controle. Se os preços estão subindo muito, eles aumentam a Selic pra frear o consumo. Se a economia est",
+          "completo": "Você já se perguntou o que é taxa Selic e por qual motivo ela aparece tanto nas notícias sobre economia? Mesmo que pareça distante do seu dia a dia, essa taxa tem impacto direto no seu bolso — desde o valor das parcelas de um empréstimo até o rendimento dos seus investimentos. E os reflexos são visíveis: em junho de 2025, o SPC Brasil e a CNDL registraram 71,28 milhões de brasileiros inadimplentes, o equivalente a 42,89% da população adulta. Um recorde que reforça como os juros elevados dificultam a vida financeira. Por isso, entender como essa taxa funciona é um passo importante pra tomar decisões financeiras com mais segurança. Quer entender mais? Vamos lá! Imagem representativa Acompanhe seu Score de Crédito e consulte seu CPF sempre que quiser! No app SPC Consumidor você encontra soluções pra cuidar melhor do seu crédito. Baixar app O que é taxa Selic e como funciona? A Selic é a taxa básica de juros da economia brasileira. Ela é a referência que o Banco Central usa pra controlar a inflação e influenciar o custo do crédito no país. Toda vez que você ouve dizer que os juros subiram ou caíram, é bem provável que a Selic esteja por trás disso. Ela funciona assim: os bancos emprestam dinheiro entre si diariamente pra manter o caixa em ordem. Esses empréstimos são feitos com juros, e quem define a taxa usada como referência é o Banco Central, por meio da Selic. Mas o impacto da Selic vai muito além dos bancos. Quando a Selic sobe, os juros de empréstimos e financiamentos aumentam — o que pode fazer as pessoas e empresas consumirem menos. Quando ela cai, o crédito fica mais barato, estimulando o consumo e os investimentos. Selic Meta e Selic Over A Selic tem duas versões que andam juntas, mas com funções diferentes: Selic Meta: é a taxa definida pelo Comitê de Política Monetária (Copom) do Banco Central. É a taxa oficial , usada como objetivo pra guiar a economia; Selic Over: é a taxa real praticada diariamente entre os bancos, nos empréstimos que eles fazem uns aos outros. Ela flutua um pouco, mas geralmente fica bem próxima da Selic Meta. Na prática, é a Selic Meta que o mercado acompanha e que influencia diretamente o valor dos juros que você paga num financiamento ou recebe em investimentos como o Tesouro Direto. Como é definida a taxa Selic? A Selic é definida a cada 45 dias pelo Comitê de Política Monetária (Copom), ligado ao Banco Central. Esse comitê é formado por economistas e diretores da instituição, que analisam uma série de indicadores da economia — como inflação, atividade econômica, câmbio e cenário internacional. A principal missão do Copom é manter a inflação sob controle. Se os preços estão subindo muito, eles aumentam a Selic pra frear o consumo. Se a economia está fraca e o consumo em baixa, eles reduzem a Selic pra incentivar a circulação de dinheiro. Ou seja, a Selic é uma ferramenta usada pelo governo pra manter o equilíbrio da economia impactando diretamente o seu bolso, seja pra pagar menos juros ou pra melhorar os rendimentos dos seus investimentos. Prazos e mudanças na taxa Selic ​​A Selic pode mudar a cada reunião do Copom, ou seja, a cada 45 dias. Mas essas mudanças nem sempre acontecem. O Copom só altera a Selic quando identifica que a economia precisa de ajustes. Na prática, isso quer dizer que a taxa pode: 1. Subir , quando a inflação está fora do controle; 2. Cair , quando a economia está desaquecida e precisa de estímulo; 3. Ficar estável , quando os indicadores estão dentro das metas. Essas decisões são baseadas em projeções e cenários futuros, e não apenas no momento atual. Por isso, é comum o mercado já esperar mudanças antes mesmo que aconteçam, o que afeta os preços, o crédito e os investimentos com antecedência. Imagem representativa Precisa de apoio estratégico na sua empresa? Solicite uma proposta personalizada e saiba como podemos te apoiar com diversas soluções. Solicitar proposta Impactos da taxa Selic nas finanças A Selic mexe com praticamente tudo na vida financeira: dos empréstimos ao rendimento da poupança. Ela influencia o comportamento de bancos, lojas, investidores e também dos consumidores. Com uma taxa Selic mais alta, o crédito fica mais caro e os investimentos em renda fixa rendem mais. Já com a Selic mais baixa, fica mais barato pegar dinheiro emprestado, mas o retorno dos investimentos tende a diminuir. Acompanhar a Selic te ajuda a entender os melhores momentos pra comprar, investir, ou até renegociar dívidas. A seguir, veja como ela interfere nos principais pontos do dia a dia: Operações de crédito Quando a Selic sobe, os juros dos empréstimos, financiamentos e do cartão de crédito também sobem. Isso acontece porque os bancos repassam esse custo para os clientes. Por isso, quando a Selic está alta, o melhor caminho é evitar dívidas longas ou buscar opções de crédito mais baratas. Já em cenários de Selic baixa, o crédito tende a ficar mais acessível, e pode valer a pena planejar compras maiores, sempre com atenção ao seu orçamento, claro. Investimento",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Taxa Selic: o que é, como é definida, histórico - Brasil Escola",
+          "url": "https://brasilescola.uol.com.br/economia/taxa-selic.htm",
+          "dominio": "brasilescola.uol.com.br",
+          "data": "",
+          "trecho": "Resumo sobre taxa Selic - A taxa nominal é calculada com base nas operações compromissadas, que são aquelas entre instituições financeiras e que utilizam o Tesouro Público Federal. - A Selic efetiva, ou real, é a calculada a partir da diferença entre a Selic nominal e a inflação. [...] Como a taxa Selic é definida? Entende-se por operação compromissada aquela feita entre duas instituições financeiras em que uma vende títulos públicos para a outra com o compromisso de recomprá-los com juros no próximo dia útil. Essa ação tem como objetivo garantir a liquidez dos bancos, isto é, a sua capacidade de converter ativos em dinheiro “vivo”. Os juros que são utilizados nessas transações diárias são levados em conta no cálculo da taxa Selic nominal. [...] Qual é a diferença entre Selic, inflação e CDI? --- --- --- A taxa Selic é a taxa básica de juros estabelecida pelo Comitê de Política Monetária",
+          "completo": "Taxa Selic é a taxa básica de juros no Brasil, estabelecida pelo Comitê de Política Monetária (Copom), do Banco Central do Brasil. Atua como uma referência para as instituições financeiras, sendo descrita como o principal instrumento para o controle da inflação e para o equilíbrio dos preços da economia brasileira. A taxa Selic é reavaliada a cada 45 dias pelo Copom e afeta diretamente a dinâmica econômica do país por provocar alteração nos investimentos de renda fixa, mudança no crédito e nos financiamentos e variação na curva da oferta e da demanda, o que interfere nos preços. Leia também: Afinal, o que é inflação? aqui Tópicos deste artigo Resumo sobre taxa Selic - Taxa Selic é a taxa básica de juros do Brasil. Ela é calculada pelo Comitê de Política Monetária (Copom), do Banco Central, a cada 45 dias. - Funciona como um referencial de juros para as instituições financeiras e para os bancos e, por essa razão, é compreendida como uma meta. - É definida com base na análise de fatores macroeconômicos, como a inflação, o resultado primário das contas públicas, a produção nacional e a conjuntura geopolítica internacional. - Ao falarmos sobre taxa Selic, devemos separar a meta da Selic nominal e da Selic real. - A taxa nominal é calculada com base nas operações compromissadas, que são aquelas entre instituições financeiras e que utilizam o Tesouro Público Federal. - A Selic efetiva, ou real, é a calculada a partir da diferença entre a Selic nominal e a inflação. - Quando a taxa Selic sobe, o crédito fica mais caro, e, por conseguinte, ficam mais caros os empréstimos e os financiamentos. Por isso, o consumo é menor, e a inflação tende a diminuir. - Quando a Selic desce, o crédito fica mais barato, criando um cenário propício para empréstimos e para financiamentos. O consumo aumenta e, a depender da oferta, pode fazer os preços aumentarem. Anuncie aqui - A taxa Selic é descrita como o principal instrumento do Banco Central para o controle da inflação e para a garantia da estabilidade dos preços em todo o território brasileiro. - No final de 2026, a meta da taxa de juros no Brasil foi estabelecida em 13,75% ao ano. - A taxa Selic mais baixa da história foi registrada em meio à pandemia de covid-19, em 2020, quando chegou a 2% ao ano. O que é taxa Selic? Imagem explicando o que é taxa Selic. Taxa Selic é a taxa básica de juros da economia do Brasil, tendo como principais objetivos o controle dos índices inflacionários e a garantia da estabilidade dos preços em todo o território nacional . Ela funciona como uma referência para que os bancos e as instituições financeiras que trabalham com crédito possam promover os seus próprios reajustes dentro de uma margem preestabelecida. No entanto, não há obrigatoriedade na sua aplicação. O órgão responsável pela taxa Selic é o Comitê de Política Monetária (Copom), composto por diretores e pelo presidente do Banco Central do Brasil (BC), e ela é ajustada a cada 45 dias com base na análise das conjunturas econômicas nacional e internacional. Como a taxa Selic é definida? A taxa Selic é definida em reuniões periódicas do Comitê de Política Monetária (Copom) realizadas a cada 45 dias, ou oito vezes ao ano . Para estabelecer uma meta da taxa de juros da economia brasileira, que é o que esse indicador representa, o Copom leva em consideração um conjunto de fatores macroeconômicos que são igualmente ponderados no momento de alterar a Selic. São eles: - comportamento recente da inflação, sendo esse um dos fatores determinantes para a variação na Selic, bem como a expectativa da inflação que é apresentada pelo Conselho Monetário Nacional (CMN); - resultado primário das contas públicas, analisando se há um cenário de maior arrecadação (superávit) ou de maiores despesas (déficit); Anuncie aqui - relação entre a produção econômica nacional e a demanda, analisando dados dos setores de indústria e de serviços, especialmente o comércio; - conjuntura geopolítica e econômica internacional, uma vez que a ocorrência de disputas geopolíticas, a exemplo do fechamento recente do Estreito de Ormuz e as disputas comerciais entre Estados Unidos e China, pode impactar diretamente os preços e o consumo no território brasileiro. Explicação do Banco Central do Brasil sobre como o Comitê de Política Monetária (Copom) define a taxa Selic. Quando ouvimos falar sobre a taxa Selic na mídia, as reportagens estão referindo-se comumente à meta da taxa de juros no Brasil. Porém, existe também a taxa Selic nominal, cujo valor pode ser diferente da primeira e utiliza como base de cálculo as operações que são registradas diariamente no Sistema Especial de Liquidação e Custódia (Selic), de onde vem o seu nome. A obtenção da taxa Selic nominal dá-se por uma média das taxas de juros que estão sendo aplicadas nas chamadas operações compromissadas com os títulos públicos federais no período de um dia útil. Entende-se por operação compromissada aquela feita entre duas instituições financeiras em que uma vende títulos públ",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Examinando: entenda o que é e como funciona a taxa Selic | EXAME",
+          "url": "https://exame.com/videos/examinando/examinando-entenda-o-que-e-e-como-funciona-a-taxa-selic",
+          "dominio": "exame.com",
+          "data": "",
+          "trecho": "Examinando: entenda o que é e como funciona a taxa Selic Mas afinal, como é definida a Selic? Para fazer a taxa de juros subir, o Banco Central coloca mais títulos públicos à venda. Com mais títulos disponíveis, o preço cai, é a lei da oferta e da demanda. Se ele fica mais barato, a 700 reais, por exemplo, e ainda promete pagar mil reais em um ano, então o juros recebido passa a ser de 300 reais, o que representa uma taxa de 43%. E assim o BC induz uma nova taxa Selic, mais alta. [...] De uma forma simplificada, funciona assim: se a inflação está muito alta, o BC aumenta a taxa Selic, porque com os juros mais altos, as pessoas tendem a comprar menos e com uma demanda menor, os preços caem e a inflação cai junto. Já para estimular o consumo, o BC abaixa o juros. Com a taxa mais baixa, são feitos mais empréstimos e mais dinheiro entra em circulação na economia, e então as pessoas conseguem",
+          "completo": "Examinando: entenda o que é e como funciona a taxa Selic É comum escutar que a taxa Selic é a “taxa mãe” da economia; vídeo explica o que é a taxa, para que ela serve e como ela afeta sua vida yt thumbnail Esse tem sido um ano instável para os mercados financeiros. Com a pandemia da covid-19, e algumas outras questões como a guerra do petróleo, a bolsa de valores já sofreu fortes perdas e o dólar bateu recorde atrás de recorde, mas os dois índices também já apresentaram sinais de recuperação. Os motivos para toda essa volatilidade são vários, e um deles é a chamada taxa Selic. Isso aconteceu depois que o Banco Central decidiu cortar a Selic para 2% por cento ao ano, a menor taxa da história. A medida foi uma ação do governo para tentar conter um pouco os efeitos econômicos da crise global. Mas afinal, o que é a Selic? Hoje nós vamos examinar o que é a taxa, para que ela serve e o mais importante, como ela afeta sua vida. É comum escutar que a taxa Selic é a “taxa mãe” da economia. E isso acontece porque ela é um parâmetro para os juros cobrados em qualquer empréstimo. Ou seja, se você pega dinheiro emprestado para pagar o financiamento de um carro ou de um apartamento, o juros que você paga por esse crédito tem como base a Selic. Claro que a taxa cobrada pelos bancos é muito maior, mas a lógica é que se a Selic abaixar ou aumentar, os juros sigam esse mesmo movimento. Mas afinal, como é definida a Selic? Todos os dias, as pessoas sacam e depositam dinheiro no banco. Dependendo do que é maior, os saques ou os depósitos, o banco termina o dia com dinheiro sobrando ou faltando. Mas existe um limite mínimo que as instituições financeiras precisam ter em caixa. E quando acontece de o saldo banco no fim do dia ficar abaixo desse limite, eles costumam pegar um empréstimo de um dia com outros bancos. Quando esse dinheiro é devolvido são cobrados os juros. E esse juros é definido pela taxa Selic. É comum dizer que o Copom, que é o Comitê de Política Monetária do Banco Central, define a taxa Selic anual. Mas na verdade, ele define apenas uma meta para essa taxa. A instituição não impõe uma taxa a ser seguida, mas ela usa alguns mecanismos para forçar o aumento ou a diminuição dos juros. A principal medida tomada pelo Banco Central para regular os juros é basicamente comprar ou vender títulos. Vamos supor que um título público custa hoje oitocentos reais e promete pagar mil daqui a um ano. Isso significa que os juros recebidos por quem comprar esse título são de 200 reais, o que representa uma taxa de 25%. Para fazer a taxa de juros subir, o Banco Central coloca mais títulos públicos à venda. Com mais títulos disponíveis, o preço cai, é a lei da oferta e da demanda. Se ele fica mais barato, a 700 reais, por exemplo, e ainda promete pagar mil reais em um ano, então o juros recebido passa a ser de 300 reais, o que representa uma taxa de 43%. E assim o BC induz uma nova taxa Selic, mais alta. E esse mecanismo também serve para diminuir a taxa, a lógica usada é fazer o contrário. Para baixar a Selic, o Banco Central ao invés de colocar à venda, ele compra títulos públicos. Com menos oferta no mercado, o preço sobe. Usando o mesmo exemplo, o título que custava 800 reais passa a valer 900, enquanto promete um retorno de mil reais em um ano. Ou seja, os juros caem para 100 reais, e a taxa diminui para 11%. E agora, depois de entender o que é a Selic, você deve estar se perguntando: “Mas como ela afeta minha vida?” Pode parecer que não, mas a taxa de juros está diretamente ligada com o dia a dia das pessoas. Até na sua ida ao supermercado. Você com certeza já ouviu falar na inflação. De uma forma geral, ela calcula o quanto os preços de coisas do consumo diário das pessoas aumentaram ou diminuíram. Então se o tomate, o arroz ou a carne estão muito mais caros nos mercados em um determinado mês, essa alta de preço vai interferir no valor da inflação. Acontece que a taxa de juros é o principal mecanismo do Banco Central para controlar a inflação. De uma forma simplificada, funciona assim: se a inflação está muito alta, o BC aumenta a taxa Selic, porque com os juros mais altos, as pessoas tendem a comprar menos e com uma demanda menor, os preços caem e a inflação cai junto. Já para estimular o consumo, o BC abaixa o juros. Com a taxa mais baixa, são feitos mais empréstimos e mais dinheiro entra em circulação na economia, e então as pessoas conseguem comprar mais. A Selic também tem influência nos empréstimos que as pessoas pegam com bancos ou outras instituições financeiras. Ou seja, sobe a Selic, também sobem as outras taxas, ou cai a Selic, e as outras também caem. Mais lidas 01 02 03 exame no whatsapp Receba as notícias da Exame no seu WhatsApp Fique ligado Nos acontecimentos mais relevantes do Brasil e mundo. E-mail inválido Desperta Mais de Economia Último corte da Selic? Bancos revisam projeções e veem juros mais altos no fim do ano Último corte da Selic? Bancos revisam projeções e veem juros mais altos no fim do ano:format",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Taxa Selic - o que é, significado e definição | Bora Investir",
+          "url": "https://borainvestir.b3.com.br/glossario/taxa-selic",
+          "dominio": "borainvestir.b3.com.br",
+          "data": "",
+          "trecho": "Taxa Selic - O que é, significado e definição Como funciona a taxa Selic? - Selic Over: corresponde à taxa média das operações diárias entre instituições financeiras com lastro em títulos públicos. - Selic Meta: estabelecida pelo Copom como a taxa ideal para alcançar os objetivos da política monetária, como o controle da inflação e o estímulo ao crescimento econômico.",
+          "completo": "Glossário Taxa Selic - O que é, significado e definição Descubra o que é a taxa Selic, como funciona, seu impacto na economia e nos investimentos. Entenda por que ela é tão importante A taxa Selic é a taxa básica de juros da economia brasileira e serve como referência para diversas operações financeiras, como empréstimos, financiamentos e investimentos. Ela é definida pelo Comitê de Política Monetária (Copom) , vinculado ao Banco Central, em reuniões realizadas em intervalos aproximados de 45 dias. O nome “Selic” deriva do Sistema Especial de Liquidação e Custódia , que é o ambiente no qual ocorre a negociação de títulos públicos federais. Como funciona a taxa Selic? A Selic influencia diretamente o custo do dinheiro na economia e é definida pelo Copom ao considerar fatores como inflação, crescimento econômico e condições externas. Ela opera em dois níveis principais: - Selic Over : corresponde à taxa média das operações diárias entre instituições financeiras com lastro em títulos públicos. - Selic Meta : estabelecida pelo Copom como a taxa ideal para alcançar os objetivos da política monetária, como o controle da inflação e o estímulo ao crescimento econômico. Qual é o objetivo da taxa Selic? O principal objetivo da taxa Selic é controlar a inflação . Quando a inflação sobe, o Banco Central pode aumentar a Selic para encarecer o crédito e desestimular o consumo, o que, em tese, reduz a pressão sobre os preços. Por outro lado, em períodos de baixo crescimento econômico, o Banco Central pode reduzir a Selic para facilitar o crédito e estimular o consumo e os investimentos na economia real. Como a Selic impacta a economia? Consumo e crédito - Juros altos elevam o custo de financiamentos e empréstimos e diminuem o consumo. - Juros baixos facilitam o acesso ao crédito e incentivam o consumo e a produção. Inflação - Taxas mais altas ajudam a conter a inflação ao reduzir o consumo. - Taxas mais baixas estimulam a demanda, o que pode gerar aumento nos preços. Investimentos - A Selic afeta diretamente a rentabilidade de investimentos em renda fixa, como o Tesouro Direto e os CDBs, o que os tornam mais ou menos atrativos conforme a variação da taxa. A Selic e os investimentos A taxa Selic tem um papel crucial nos investimentos, especialmente em ativos de renda fixa. Renda fixa - Quando a Selic está alta, títulos como o Tesouro Selic oferecem maior rentabilidade e se tornam opções atrativas. - Em cenários de queda da Selic, investimentos atrelados a índices de inflação ou ao mercado de ações podem ganhar destaque. Renda variável - Taxas mais baixas favorecem o mercado de ações, já que empresas conseguem acessar crédito mais barato, o que tende a melhorar seus resultados financeiros e atrair investidores. Histórico e importância da taxa Selic Desde a adoção do regime de metas de inflação, em 1999, a Selic tornou-se um dos principais instrumentos de política monetária no Brasil. - Inflação : é o principal indicador avaliado pelo Banco Central ao ajustar a Selic. - Câmbio : variações na Selic influenciam a entrada e saída de capital estrangeiro, com impacto na cotação do dólar. A Selic exerce impacto direto na vida das pessoas, já que afeta as taxas de financiamento imobiliário, os juros do cartão de crédito e até mesmo o rendimento de aplicações financeiras. A taxa Selic é um dos pilares mais importantes da economia brasileira, pois desempenha papel fundamental na regulação da inflação , no incentivo ao consumo e nos investimentos. Para investidores, acompanhar as variações da Selic é essencial para tomar decisões estratégicas, especialmente em momentos de instabilidade econômica. Explore o universo das finanças e dos investimentos, aprofunde seus conhecimentos e acompanhe o Bora Investir : o canal de notícias e informações relevantes da B3 . Aqui, você encontrará tudo o que precisa para alinhar suas finanças aos seus objetivos e investir com sabedoria.",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "A taxa Selic controla a inflação do país.",
+    "gancho_tela": "O que é a *Selic*?",
+    "titulo": "O que é a taxa Selic? | Giro 60",
+    "descricao": "Entenda o que é a taxa Selic, como ela funciona e de que forma impacta a economia e o seu bolso.",
+    "pergunta": "Você já sabia disso? 👇",
+    "hashtags": [
+      "selic",
+      "economia",
+      "bancocentral"
+    ],
+    "cenas": [
+      {
+        "fala": "A taxa Selic é a taxa básica de juros da economia brasileira. Ela é definida pelo Banco Central para controlar a inflação.",
+        "tela": "A taxa básica de *juros*",
+        "destaque": "Banco Central",
+        "contexto": "Define a taxa básica da economia",
+        "imagens": [
+          "brazilian central bank",
+          "economy money finance"
+        ],
+        "imagem_ia": "A realistic photo of a modern glass building representing a financial institution with soft lighting.",
+        "noticia": 1,
+        "editoria": "economia",
+        "imagem_prompt": "brazilian central bank"
+      },
+      {
+        "fala": "O Banco Central usa títulos públicos para manter a taxa perto da meta. O Copom se reúne a cada quarenta e cinco dias para avaliar esse valor.",
+        "tela": "Reunião a cada 45 dias",
+        "destaque": "45 dias",
+        "contexto": "Período de avaliação da taxa",
+        "imagens": [
+          "business meeting table",
+          "calendar and clock"
+        ],
+        "imagem_ia": "A close up of a calendar page with a clock resting on a wooden table.",
+        "noticia": 1,
+        "editoria": "economia",
+        "imagem_prompt": "business meeting table"
+      },
+      {
+        "fala": "Quando a Selic sobe, o crédito fica mais caro e o consumo diminui. Isso ajuda a conter a alta dos preços no país.",
+        "tela": "Crédito mais *caro*",
+        "destaque": "conter a alta",
+        "contexto": "Efeito no controle de preços",
+        "imagens": [
+          "shopping cart empty",
+          "increasing chart graph"
+        ],
+        "imagem_ia": "A digital screen showing a rising economic graph with green and red lines.",
+        "noticia": 1,
+        "editoria": "economia",
+        "imagem_prompt": "shopping cart empty"
+      },
+      {
+        "fala": "Pouca gente sabe que existem dois tipos: a Selic Meta, que é a decidida pelo comitê, e a Selic Over, que é a taxa real entre os bancos.",
+        "tela": "Selic Meta e *Selic Over*",
+        "destaque": "taxa real",
+        "contexto": "Praticada diariamente entre os bancos",
+        "imagens": [
+          "bank vault door",
+          "digital banking app"
+        ],
+        "imagem_ia": "A 3D render of two glowing metallic coins side by side representing different versions of a currency.",
+        "noticia": 1,
+        "editoria": "economia",
+        "imagem_prompt": "bank vault door"
+      }
+    ],
+    "fechamento_fala": "Curtiu a explicação? Segue o Giro 60.",
+    "fechamento_tela": "Segue o *Giro 60*",
+    "serie": "Giro explica",
+    "formato": "atemporal"
+  },
+  "duracao_estimada": 48,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-22T12:53:25.853Z",
+      "acao": "criada para o estoque de reserva"
+    },
+    {
+      "ts": "2026-12-22T12:53:59.168Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- cena 2: "
+    },
+    {
+      "ts": "2026-12-22T12:54:03.872Z",
+      "acao": "revisor: aprovar depois de 1 correção(ões)"
+    },
+    {
+      "ts": "2026-12-22T12:53:25.853Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-22T12:54:03.875Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 1,
+    "passos": [
+      "ajustar (2 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-22T12:54:03.872Z"
+  },
+  "versao": 2,
+  "aprovada_em": "2026-12-22T12:53:25.853Z",
+  "producao_pedida": "2026-12-22T12:53:25.853Z"
+}
