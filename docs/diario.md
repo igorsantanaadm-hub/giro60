@@ -65,6 +65,21 @@
 - `producao`: vídeo montado zera `falhas_seguidas`; cada produção que falha soma. Grava sozinho no fim de cada rodada; o `git add ... dados` que já existe leva o arquivo junto. Formato: `central/docs/formatos.md` → "Vigia de riscos".
 - "conta" é um apelido (serviço + 6 letras embaralhadas da chave, ex.: `gemini-3fa9c1`), nunca a chave: chave igual em robôs diferentes = mesmo apelido = a Central mostra a cota dividida. 100 testes.
 
+## 12/12/2026 — [motor] quadro 0 com o gancho (auditoria de 12/12, item 1)
+- O quadro 0 (capa padrão e 1ª imagem no feed) saía preto: fade de entrada na montagem final (`video.js`) + abertura que começava vazia (título, selo e número entravam aos poucos; o número contava e mostrava valores falsos, ex.: "R$ 1.442" para R$ 1.741).
+- Agora: sem fade de entrada (`filtroImagem`, o de saída fica para o item 5) e a abertura (`gancho`) já nasce pronta: selo, título e número real no quadro 0; o movimento é a faixa vermelha e uma batida do número. Gráfico da abertura já desenhado. As notícias não mudaram.
+- Para copiar: `robo/visual.js` (setT: `pronta`/`ABERTURA_ADIANTA`; `extras.grafico` com t0 −1 na abertura) e `robo/video.js` (`filtroImagem`). Teste novo abre a página no Chrome e confere o 1º segundo quadro a quadro (sem Chrome, pula). 105 testes.
+
+## 12/12/2026 — [motor] número sempre real na animação (auditoria de 12/12, item 2)
+- Nas notícias, o número grande contava do zero ("R$ 1 bi", "R$ 5 bi" para R$ 7 bi). Agora entra já com o valor real; só o "pulo" anima. A função `contagem` saiu de `animacao.js` (e da página).
+- A bolha do gráfico do BC mostrava contas intermediárias entre dois meses com a data de um mês real ("R$ 5,17 em 01/10" quando o dado era 5,12). Agora mostra só o ponto real da série mais perto da ponta da linha, com a data dele.
+- Para copiar: `robo/visual.js` (setT → destaque com `C.destaque`; `grafico()` → bolha em `P[k]`/`vs[k]`) e `robo/animacao.js`. Teste no Chrome confere quadro a quadro número e bolha. 105 testes.
+
+## 12/12/2026 — [motor] texto dentro da área segura das redes (auditoria de 12/12, item 3)
+- Título, legenda falada e fonte ficavam entre 62% e 84% da altura, embaixo da descrição e dos botões do Reels/TikTok/Shorts; gráfico e bolha iam até a coluna de botões.
+- Nova `AREA_SEGURA` em `robo/visual.js` (topo 288, base 1248, esquerda 72, direita 880, em 1080×1920; pela rede mais rígida: Meta 14/35/6%, Shorts 288/672/192, TikTok ~240/660/180). Todas as telas (foto, cartão, gráfico, mapa, abertura, fechamento e o plano B parado) foram reposicionadas; caixa do mapa em `dados_oficiais.js`; nomes do mapa diminuem para caber.
+- Teste novo no Chrome confere, a cada 0,5 s, que todo texto visível está dentro da área. Marca, data e crédito continuam no topo (itens 4 e 6). 115 testes.
+
 ## 15/12/2026 — 🔎 "Checagem do viral": 3º vídeo do dia, em teste (ter, qui e sáb, 12h30)
 - Base: reels do @explicadinho.br ("imposto do pecado", ~58× a mediana do perfil). 1 assunto que está circulando, em 4 capítulos com nome fixo na tela (O susto, A explicação, Até onde vai, O que muda), 70 a 110 s; fecho "Manda esse vídeo pra quem recebeu essa história".
 - Mesmo caminho do giro (`edicao.formato: 'viral'`, `r.cfgDoFormato`): coleta com os feeds de sempre + Aos Fatos, Lupa e Estadão Verifica (RSS grátis), triagem própria (`TRIAGEM_VIRAL`: boato de bolso/saúde/serviço; boato de briga política = nota baixa), mesma checagem, roteiro `ROTEIRO_VIRAL` (boato nunca dito como fato).
@@ -84,6 +99,15 @@
 - Conserto: "Instalar a recepção (Cloudflare)" rodado nos 4 robôs; o `cloudflare/endereco.txt` passou para o endereço novo e o webhook foi religado sem apagar os cliques pendentes. Cliques testados logo depois: verdes nos 4.
 - Regra: mudou o nome da conta (subdomínio) da Cloudflare → rodar "Instalar a recepção" em cada robô na hora.
 
+## 18/12/2026 — [motor] menos texto na tela (auditoria de 12/12, item 4; regra confirmada pelo Igor)
+- Na tela só o aviso curto da imagem (`rotuloDaImagem`: "Imagem ilustrativa", "Vídeo ilustrativo", "Imagem gerada por IA"), agora na linha da editoria, dentro da área segura e legível (28 px). Autor e licença ficam só na legenda das redes ("Imagens: ..."). Regra do CLAUDE.md atualizada.
+- O selo amarelo do número some quando o título já mostra o mesmo número (`repeteNoTitulo`); no cartão o número grande fica.
+- Corrigido junto: no plano B (telas paradas) a imagem de IA saía como "Imagem ilustrativa"; agora o `ia` chega à tela. Data e selo da série ficam para o item 6. 126 testes.
+
+## 18/12/2026 — [motor] tela final junto da última notícia (auditoria de 12/12, item 5)
+- A despedida tinha tela própria e parada (~5 s sem notícia) e o vídeo escurecia até o preto: no loop, corte seco. Agora (`fechamento.modo: junto`) a fala da despedida vai por cima da ÚLTIMA notícia: a imagem e o título continuam e a chamada (texto da tela da série + botão pulsando) entra no topo da área segura. A imagem não escurece mais no fim (o som segue com fade curto).
+- Para copiar: `animacao.juntarFechamento` (pura), `cena.chamada` na `linhaDoTempo`, `htmlChamada` em `visual.js` (vídeo e plano B), `video.filtroImagem` sem fade e a seção `fechamento` no config.yml (modo, botão, frase). `modo: tela` volta à tela própria. Resumo da semana (deitado) não muda.
+- Falas e textos das séries (SERIES, FECHAMENTO_FALA) não foram tocados. 129 testes.
 
 ## 20/12/2026 — [motor] filmagem: FFmpeg que não abre não derruba mais o robô; push com 4 tentativas
 - O `robo/animacao.js` estava na versão antiga: se o FFmpeg não abrisse (`spawn ffmpeg ENOENT`) ou saísse no meio (`EPIPE`), o erro estourava solto e derrubava o robô sem o plano B (telas paradas). Veio a versão do VARzeiro (#10): erro volta para a produção e o FFmpeg só é morto se estiver vivo (o `kill(0)` que congelava a máquina). +1 teste (111).
@@ -94,7 +118,12 @@
 - Pedido do Igor. Entraram: g1 Principais, UOL Notícias e UOL Economia (BBC e Google Notícias já estavam).
 - O UOL manda data em português e acento em ISO-8859-1: o leitor ignorava o feed inteiro sem avisar. Corrigido em `lerRss` e `lerFeed`.
 - Reuters ficou de fora: não consegui testar o feed direto, e pelo Google Notícias vieram 4 itens, o primeiro sem título. NewsAPI/GNews não entraram: pedem chave e o plano grátis tem restrições.
+
 ## 21/12/2026 — [motor] proteções da fábrica no vídeo pronto (só avisam)
 - `robo/fabrica.js`, igual em todos os canais: primeiro/último quadro preto, imagem parada por 5 s ou mais, volume e pico medidos no MP4. ~10 s por vídeo.
 - Não barra nada: vira a linha "🏭 Só aviso" no Telegram e `avisos_fabrica` na pauta. Depois de uma semana de medidas, decidir o que passa a refazer o vídeo.
 - Calibrado com 6 Reels reais do Jararaca (nenhum alarme) e 3 vídeos com defeito de propósito (todos pegos); zoom lento não conta como parado.
+
+## 22/12/2026 — quadro 0, área segura e tela final entram no ar (pedido 3 aproveitado, OK do Igor)
+- Itens 1 a 5 da auditoria de 12/12 juntados à versão principal; o fundo da chamada final ficou opaco (o número da notícia aparecia por trás).
+- Para voltar à tela final antiga: `fechamento.modo: tela` no config.yml.

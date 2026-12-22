@@ -137,6 +137,15 @@ duracao_max_seg: 75
 # Vídeo animado (28/11/2026): legenda palavra por palavra, manchete entrando, número contando, fotos trocando.
 # false = volta às telas paradas com zoom (o robô também volta sozinho se a animação falhar).
 animacao: true
+# Tela final (18/12/2026, [motor], item 5 da auditoria). A FALA da despedida e o texto grande de cada série ficam no
+# código (robo/regras.js → SERIES); aqui ficam o jeito de mostrar e os textos pequenos, fáceis de trocar.
+#   modo: junto = a despedida é falada por cima da ÚLTIMA notícia, com a chamada entrando por cima (sem tela parada;
+#               o vídeo recomeça em loop sem corte seco) · tela = a tela própria antiga (marca + chamada), do tamanho da fala
+#   botao: o texto do botão que pulsa · frase: a 1ª linha da tela própria (só no modo tela)
+fechamento:
+  modo: junto
+  botao: SEGUE O CANAL
+  frase: As notícias que importam, rápido.
 # Imagens (revisto em 07/12/2026). Para cada imagem, o robô tenta as fontes NESTA ORDEM; a 1ª que passar na conferência
 # da IA (a imagem combina com a NOTÍCIA?) fica. Mude a ordem à vontade; tire uma fonte da lista para não usar.
 #   agencias  = foto da própria matéria (Agência Brasil, Agência Senado, Agência Câmara), quando ela é fonte da notícia

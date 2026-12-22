@@ -2,7 +2,7 @@
 // Cada cena (abertura, cada notícia, fechamento) vira UMA página HTML com uma função setT(t) que desenha o quadro
 // do instante t. O Chrome tira um retrato por quadro (24 por segundo) e o FFmpeg junta tudo num MP4 sem som;
 // o áudio (voz + trilha) é misturado depois, igual ao caminho antigo (robo/video.js → misturarAudio).
-// Sem biblioteca nova: as animações (entrada, contagem do número, troca de foto, zoom) são feitas aqui mesmo.
+// Sem biblioteca nova: as animações (entrada, pulo do número, troca de foto, zoom) são feitas aqui mesmo.
 const fs = require('fs');
 const os = require('os');
 const path = require('path');
@@ -28,6 +28,19 @@ function palavrasComTempo(texto, inicio, duracao) {
   });
 }
 
+// TELA FINAL JUNTO DA ÚLTIMA NOTÍCIA (18/12/2026, [motor], item 5 da auditoria). A despedida falada tinha uma tela
+// própria e parada (~5 s sem notícia; no loop, corte seco cartão → preto → abertura). Com modo "junto"
+// (config.yml → fechamento.modo), os trechos do fechamento viram trechos da ÚLTIMA notícia: a imagem e o título dela
+// continuam, a legenda acende a despedida e a "chamada" (texto da tela do fechamento + botão) entra por cima.
+// Puro, testável. Não mexe nos segmentos originais (o resumo da semana e o áudio continuam usando os de sempre).
+function juntarFechamento(segs, modo) {
+  if (modo === 'tela') return segs;
+  const ultima = [...segs].reverse().find(s => s.tipo === 'cena');
+  if (!ultima) return segs;
+  return segs.map(s => s.tipo !== 'fechamento' ? s
+    : Object.assign({}, s, { tipo: 'cena', cena: ultima.cena, foto: ultima.foto, zoomGrupo: ultima.zoomGrupo, chamada: s.tela, tela: ultima.tela }));
+}
+
 // Junta os segmentos (legendas) em cenas, com tempos LOCAIS (0 = começo da cena).
 // fotoDe(seg) → { arquivo, credito } | null · dadosDe(seg) → dados da tela (tela, editoria, destaque, fonte…)
 function linhaDoTempo(segs, fotoDe, dadosDe) {
@@ -40,6 +53,7 @@ function linhaDoTempo(segs, fotoDe, dadosDe) {
       cenas.push(cena);
     }
     const local = t - cena.inicioGlobal;
+    if (s.chamada && !cena.chamada) cena.chamada = { inicio: r3(local), tela: s.chamada };   // a despedida começa aqui
     cena.legendas.push({ texto: s.legenda, inicio: r3(local), fim: r3(local + s.duracao), palavras: palavrasComTempo(s.legenda, local, s.duracao) });
     const foto = fotoDe(s);
     const ultima = cena.fotos[cena.fotos.length - 1];
@@ -54,24 +68,7 @@ function linhaDoTempo(segs, fotoDe, dadosDe) {
 }
 const r3 = x => Math.round(x * 1000) / 1000;
 
-// Contagem do número do destaque: "17 mil" em p = 0,5 → "9 mil"; "4,64%" → "2,32%"; "R$ 56 bi" → "R$ 28 bi".
-// Sem número, devolve o texto como está. p vai de 0 a 1 (o começo é mais rápido: parece um placar).
-// Só conta quando o destaque É uma quantidade: número no começo (pode ter "R$", "US$", "+" ou "−" antes) e não colado
-// em "x", "ª", "º" ou "/" (senão "Fim da 6x1" virava "Fim da 4x1" e "3ª alta" contava de 1ª a 3ª).
-function contagem(destaque, p) {
-  const texto = String(destaque || '');
-  if (!/^(?:R\$|US\$|€|\+|−|-)?\s?\d/.test(texto)) return texto;
-  const m = texto.match(/(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d+))?(?![\dxXªº°\/])/);
-  if (!m) return texto;
-  const valor = Number(m[1].replace(/\./g, '') + (m[2] ? '.' + m[2] : ''));
-  if (/^\d{4}$/.test(m[0]) && valor >= 1900 && valor <= 2100) return texto;   // ano não é placar
-  const casas = m[2] ? m[2].length : 0;
-  const q = Math.min(1, Math.max(0, p));
-  const atual = valor * (1 - Math.pow(1 - q, 3));
-  let [int, dec] = atual.toFixed(casas).split('.');
-  if (m[1].includes('.')) int = int.replace(/\B(?=(\d{3})+(?!\d))/g, '.');
-  return texto.replace(m[0], int + (dec ? ',' + dec : ''));
-}
+// (12/12/2026 [motor]: a contagem do número saiu; mostrava valores falsos no meio da animação.)
 
 // Quantos quadros cada cena ocupa (acumulando, para o vídeo não escorregar do áudio)
 function quadrosDasCenas(cenas, fps) {
@@ -145,4 +142,4 @@ async function filmar(cenas, destino, fps = 24, abrirNavegador = v.abrirNavegado
   return destino;
 }
 
-module.exports = { palavrasComTempo, linhaDoTempo, contagem, quadrosDasCenas, filmar };
+module.exports = { palavrasComTempo, juntarFechamento, linhaDoTempo, quadrosDasCenas, filmar };

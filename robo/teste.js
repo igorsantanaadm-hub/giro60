@@ -617,7 +617,8 @@ t('visual: tela mostra manchete, editoria, progresso, foto com crédito; texto p
   const h = v.htmlTela('cena', { tela: 'Inflação de *outubro*: 0,4%', legenda: 'segundo o IBGE', imagem: '/tmp/f.jpg', credito: 'Pexels / Ana',
     editoria: 'economia', indice: 2, total: 5, rotulo: 'ter., 24/11 · manhã' });
   assert.ok(h.includes('<b class="am">outubro</b>') && h.includes('<b class="am">0,4%</b>'));
-  assert.ok(h.includes('Imagem ilustrativa · Pexels / Ana') && h.includes('economia') && h.includes(v.corEditoria('economia')));
+  // 12/12/2026 (item 4): na tela só o aviso curto; autor e licença vão na legenda das redes
+  assert.ok(h.includes('Imagem ilustrativa') && !h.includes('Pexels / Ana') && h.includes('economia') && h.includes(v.corEditoria('economia')));
   assert.strictEqual((h.match(/<i class="agora">/g) || []).length, 1);
   assert.strictEqual((h.match(/<i class="feito">/g) || []).length, 1);
   const sem = v.htmlTela('cena', { tela: 'x', editoria: 'mundo', indice: 3, total: 5 });
@@ -757,15 +758,6 @@ t('animação: segmentos viram cenas com tempo local, legendas e janelas de foto
   assert.strictEqual(q[1].primeiro, 48);
 });
 
-t('animação: o número do destaque conta até o valor; nome com número, ano e palavra ficam parados', () => {
-  assert.strictEqual(an.contagem('17 mil', 1), '17 mil');
-  assert.strictEqual(an.contagem('17 mil', 0), '0 mil');
-  assert.strictEqual(an.contagem('4,64%', 1), '4,64%');
-  assert.strictEqual(an.contagem('R$ 56 bi', 0.5), 'R$ 49 bi');
-  assert.strictEqual(an.contagem('1.200 mortos', 1), '1.200 mortos');
-  for (const fixo of ['Fim da 6x1', '3ª alta', '2026', 'Golpes com IA']) assert.strictEqual(an.contagem(fixo, 0.3), fixo, fixo);
-});
-
 t('animação: a página da cena tem a manchete palavra por palavra, os dados da legenda e texto sempre neutralizado', () => {
   assert.deepStrictEqual(v.palavrasDaManchete('Inflação sobe *0,22%* no Giro 60').map(w => w.p + (w.am ? '*' : '')), ['Inflação', 'sobe', '0,22%*', 'no', 'Giro', '60']);
   const cena = { tipo: 'cena', duracao: 4, legendas: [{ inicio: 0, fim: 4, palavras: an.palavrasComTempo('O <b>dólar</b> cai', 0, 4) }],
@@ -797,7 +789,7 @@ t('imagem de IA: descrição da cena + foco de cada termo; estilo proíbe rosto 
   assert.ok(/no recognizable faces/.test(im.ESTILO) && /No text/.test(im.ESTILO));
   const h = v.htmlAnimado({ tipo: 'cena', duracao: 3, legendas: [], fotos: [{ arquivo: '/tmp/a.jpg', credito: '', ia: true, inicio: 0, fim: 3 }],
     dados: { tela: 'x', indice: 1, total: 1 } });
-  assert.ok(h.includes('"ia":true') && h.includes('Imagem gerada por IA'), 'a página sabe que a imagem é de IA e mostra o aviso');
+  assert.ok(h.includes('"rotulo":"Imagem gerada por IA"') && h.includes('>Imagem gerada por IA<'), 'a página sabe que a imagem é de IA e mostra o aviso');
   assert.ok(h.includes('class="sombra cima"'), 'tela cheia: imagem no fundo com escurecimento');
   assert.strictEqual(cfg.imagens, 'ia');
   const k = pa.arrumarRoteiro({ cenas: [{ noticia: 1, imagens: ['a'], imagem_ia: '' }] }, pautaTeste().noticias, r.serieDaEdicao('manhã'));
@@ -1257,7 +1249,7 @@ t('dados oficiais: geometria do mapa cabe na caixa e dá zoom no estado e na cid
   const g = of.geometriaDoMapa(ufs, muns, 41, 4102604);
   assert.ok(g.estados.length === 2 && g.estados[1].alvo && g.estados[1].d.startsWith('M'));
   assert.ok(g.cam1.k > 1 && g.cam2.k > g.cam1.k, 'zoom cresce: Brasil → estado → cidade');
-  assert.ok(g.pCid[0] > 40 && g.pCid[0] < 1040 && g.pCid[1] > 300 && g.pCid[1] < 810, 'a cidade fica no meio da área do mapa');
+  assert.ok(g.pCid[0] > 72 && g.pCid[0] < 880 && g.pCid[1] > 380 && g.pCid[1] < 740, 'a cidade fica no meio da área do mapa (dentro da área segura)');
   assert.strictEqual(of.geometriaDoMapa(ufs, muns, 99, null), null);
 });
 
@@ -1276,6 +1268,60 @@ t('gráfico e mapa nas telas animadas: linha de referência no número da fala, 
   const html = v.htmlAnimado({ tipo: 'cena', duracao: 10, legendas: cena.legendas.map(l => ({ inicio: 0, fim: 10, palavras: l.palavras.map(w => ({ ...w, fim: w.inicio + .3 })) })), fotos: [],
     dados: { tela: 'Dólar sobe', editoria: 'economia', destaque: 'R$ 5,60', grafico: { rotulo: 'Dólar · PTAX de venda', prefixo: 'R$ ', casas: 4, pontos } } });
   assert.ok(html.includes('class="grafico"') && html.includes('Banco Central') && html.includes('"grafico":{'));
+  // na abertura o gráfico já nasce desenhado (o quadro 0 é a capa); nas notícias ele se desenha com a fala
+  const abre = v.htmlAnimado({ tipo: 'gancho', duracao: 4, legendas: [], fotos: [],
+    dados: { tela: 'Dólar sobe', editoria: 'economia', destaque: 'R$ 5,60', grafico: { rotulo: 'Dólar', prefixo: 'R$ ', casas: 4, pontos } } });
+  assert.ok(abre.includes('"t0":-1,"t1":0') && html.includes('"t0":0.5'));
+});
+
+t('menos texto [motor]: aviso curto da imagem na tela (crédito na legenda da rede) e selo que repete o título some', () => {
+  assert.strictEqual(v.rotuloDaImagem({ ia: true, credito: '' }), 'Imagem gerada por IA');
+  assert.strictEqual(v.rotuloDaImagem({ video: true, credito: 'Pixabay/ana' }), 'Vídeo ilustrativo');
+  assert.strictEqual(v.rotuloDaImagem({ credito: 'NASA / CC BY 2.0' }), 'Imagem ilustrativa');
+  assert.ok(v.repeteNoTitulo('Gasolina chega a *R$ 6,41* o litro', 'R$ 6,41'));
+  assert.ok(!v.repeteNoTitulo('Gasolina sobe pela 3ª vez', 'R$ 6,41') && !v.repeteNoTitulo('x', ''));
+  const foto = (tela, f) => v.htmlAnimado({ tipo: 'cena', duracao: 3, legendas: [], fotos: [Object.assign({ arquivo: '/tmp/a.jpg', inicio: 0, fim: 3 }, f)],
+    dados: { tela, destaque: 'R$ 6,41', fonte: 'g1', indice: 1, total: 3 } });
+  const repete = foto('Gasolina chega a *R$ 6,41*', { credito: 'Pixabay/ana' }), nao = foto('Gasolina sobe de novo', { credito: 'NASA / CC BY 2.0' });
+  assert.ok(!repete.includes('class="destaque"') && nao.includes('class="destaque"'), 'selo só quando o título não mostra o número');
+  assert.ok(!repete.includes('Pixabay/ana') && !nao.includes('CC BY'), 'autor e licença não vão para a tela');
+  assert.ok(foto('x', { ia: true }).includes('>Imagem gerada por IA<'), 'imagem de IA sempre marcada na tela');
+  // o plano B (telas paradas) também marca a imagem de IA
+  assert.ok(v.htmlTela('cena', { tela: 'x', imagem: '/tmp/a.jpg', credito: '', ia: true, indice: 1, total: 2 }).includes('Imagem gerada por IA'));
+  // o cartão é o desenho do número: lá o número grande fica mesmo repetindo o título
+  assert.ok(v.htmlAnimado({ tipo: 'cena', duracao: 3, legendas: [], fotos: [], dados: { tela: 'Corte de *R$ 7 bi*', destaque: 'R$ 7 bi', cartao: { icone: 'moeda' }, indice: 1, total: 2 } }).includes('class="destaque"'));
+  // e o crédito completo continua na legenda das redes
+  const p = pautaTeste(); p.video = { creditos: ['NASA / CC BY 2.0'] };
+  assert.ok(r.legendaRede(p, 'instagram').includes('Imagens: NASA / CC BY 2.0'));
+});
+
+t('quadro 0 e loop [motor]: a montagem final não escurece o começo (capa) nem o fim (o loop emenda sem preto)', () => {
+  const f = require('./video').filtroImagem();
+  assert.ok(!/fade/.test(f), 'sem fade na imagem');
+});
+
+t('tela final [motor]: a despedida vai por cima da última notícia (modo junto); modo tela mantém a tela própria', () => {
+  const an = require('./animacao');
+  const segs = [{ tipo: 'gancho', cena: -1, tela: 'G', legenda: 'g', duracao: 2 },
+    { tipo: 'cena', cena: 0, tela: 'A', legenda: 'a', duracao: 3, foto: 0 },
+    { tipo: 'cena', cena: 1, tela: 'B', legenda: 'b1', duracao: 3, foto: 0 }, { tipo: 'cena', cena: 1, tela: 'B', legenda: 'b2', duracao: 2, foto: 1 },
+    { tipo: 'fechamento', cena: -2, tela: 'Amanhã cedo tem *mais*', legenda: 'Esse foi o resumo', duracao: 2.5 },
+    { tipo: 'fechamento', cena: -2, tela: 'Amanhã cedo tem *mais*', legenda: 'segue o canal', duracao: 1.5 }];
+  const j = an.juntarFechamento(segs, 'junto');
+  assert.ok(!j.some(x => x.tipo === 'fechamento'), 'sem cena de fechamento separada');
+  assert.deepStrictEqual(j.slice(-2).map(x => [x.tipo, x.cena, x.foto, x.tela, x.chamada]), [['cena', 1, 1, 'B', 'Amanhã cedo tem *mais*'], ['cena', 1, 1, 'B', 'Amanhã cedo tem *mais*']]);
+  assert.strictEqual(segs[4].tipo, 'fechamento', 'os segmentos originais não mudam (resumo da semana e áudio)');
+  assert.strictEqual(an.juntarFechamento(segs, 'tela'), segs);
+  const cenas = an.linhaDoTempo(j, () => null, s => ({ tela: s.tela }));
+  assert.strictEqual(cenas.length, 3);
+  assert.deepStrictEqual(cenas[2].chamada, { inicio: 5, tela: 'Amanhã cedo tem *mais*' }, 'a chamada entra quando a despedida começa');
+  assert.strictEqual(cenas[2].duracao, 9, 'a duração total do vídeo não muda (só some a tela parada)');
+  const h = v.htmlAnimado(Object.assign({}, cenas[2], { dados: { tela: 'B', indice: 2, total: 2, botao: 'SEGUE O CANAL' } }));
+  assert.ok(h.includes('id="chamada"') && h.includes('<b class="am">mais</b>') && h.includes('SEGUE O CANAL') && h.includes('"chamada":5'));
+  // plano B (telas paradas) e textos do config
+  assert.ok(v.htmlTela('cena', { tela: 'B', chamada: 'Amanhã cedo tem *mais*', botao: 'SIGA', indice: 2, total: 2 }).includes('>SIGA<'));
+  assert.ok(v.htmlAnimado({ tipo: 'fechamento', duracao: 2, legendas: [], fotos: [], dados: { botao: 'SIGA JÁ', frase: 'Frase nova' } }).includes('SIGA JÁ'));
+  assert.ok(cfg.fechamento && cfg.fechamento.modo === 'junto' && cfg.fechamento.botao, 'config.yml → fechamento');
 });
 
 // ================================================================== largada (Cloudflare, 02/12/2026)
@@ -1507,7 +1553,7 @@ import('../cloudflare/largada.mjs').then(L => {
     assert.strictEqual(L.largadaVencida('05:37', ms('2026-12-02T08:40:00Z'), v), null);
     assert.strictEqual(L.largadaVencida('05:37', ms('2026-12-02T09:17:00Z')), null);
   });
-  return testesConferencia();
+  return testesConferencia().then(testesQuadroZero).then(testesAreaSegura);
 }).then(() => {
   return filmagemComDefeito();
 }).then(() => {
@@ -1655,4 +1701,130 @@ async function testesBancos(ta) {
     c.buscar = buscarDeVerdade; ft.BANCOS.openverse = openverseDeVerdade; ft.BANCOS.wikimedia = wikiDeVerdade;
     fs.rmSync(pasta, { recursive: true, force: true });
   }
+}
+
+// Quadro 0 e contador (12/12/2026, [motor]): abre as cenas de verdade no Chrome e confere quadro a quadro.
+// Sem internet; precisa do Chrome do servidor (o GitHub já tem). Sem Chrome, avisa e pula.
+async function testesQuadroZero() {
+  let nav;
+  try { nav = await v.abrirNavegador(); } catch (e) { console.log('⏭️  quadro 0: pulado (' + e.message + ')'); return; }
+  const pasta = fs.mkdtempSync(path.join(os.tmpdir(), 'giro-q0-'));
+  try {
+    const pag = await nav.newPage({ viewport: { width: v.LARGURA, height: v.ALTURA } });
+    const abrir = async (cena, nome) => {
+      const arq = path.join(pasta, nome + '.html');
+      fs.writeFileSync(arq, v.htmlAnimado(cena));
+      await pag.goto('file://' + arq);
+      await pag.waitForFunction(() => document.body.dataset.pronto === '1', null, { timeout: 20000 });
+    };
+    const ler = t => pag.evaluate(t => { window.setT(t); const op = el => el ? +getComputedStyle(el).opacity : null;
+      const d = document.querySelector('.destaque');
+      return { destaque: d ? d.textContent : null, opDestaque: op(d), opEtiqueta: op(document.querySelector('.etiqueta')),
+        opPalavras: [...document.querySelectorAll('.manchete .w')].map(op), bolha: (document.querySelector('#gfv') || {}).textContent }; }, t);
+    const leg = [{ inicio: 0, fim: 4, palavras: [{ p: 'Juros', inicio: 0, fim: 1 }, { p: 'sobem', inicio: 1, fim: 4 }] }];
+    for (const cartao of [null, { icone: 'moeda' }]) {
+      n++;
+      await abrir({ tipo: 'gancho', duracao: 4, legendas: leg, fotos: [],
+        dados: { tela: cartao ? 'Gasto com juros chega a *R$ 1.741*' : 'Gasto com juros bate *recorde*', destaque: 'R$ 1.741', serie: 'Giro da manhã', editoria: 'economia', cartao } }, 'abre');
+      const q0 = await ler(0);
+      assert.ok(q0.opEtiqueta === 1 && q0.opDestaque === 1 && q0.opPalavras.length && q0.opPalavras.every(o => o === 1), 'quadro 0 com selo, título e número: ' + JSON.stringify(q0));
+      for (let t = 0; t <= 1.0001; t += 1 / 24) assert.strictEqual((await ler(t)).destaque, 'R$ 1.741', 'número diferente do real em ' + t.toFixed(2) + ' s');
+      console.log('✅ quadro 0: a abertura' + (cartao ? ' em cartão' : ' com foto') + ' já mostra selo, título e o número real em todo o 1º segundo');
+    }
+    n++;
+    const pontos = [{ data: '01/09/2026', v: 5.1 }, { data: '01/10/2026', v: 5.3 }, { data: '01/11/2026', v: 5.6 }];
+    await abrir({ tipo: 'gancho', duracao: 4, legendas: leg, fotos: [],
+      dados: { tela: 'Dólar sobe', editoria: 'economia', destaque: 'R$ 5,60', grafico: { rotulo: 'Dólar', prefixo: 'R$ ', casas: 2, pontos } } }, 'graf');
+    assert.strictEqual((await ler(0)).bolha, 'R$ 5,60', 'gráfico da abertura já mostra o último valor no quadro 0');
+    console.log('✅ quadro 0: o gráfico da abertura já nasce desenhado, com o último valor');
+    n++;
+    await abrir({ tipo: 'cena', duracao: 4, legendas: leg, fotos: [], dados: { tela: 'Juros sobem', destaque: 'R$ 7 bi', editoria: 'economia', indice: 1, total: 3 } }, 'cena');
+    assert.strictEqual((await ler(0)).opDestaque, 0, 'as notícias continuam com a entrada animada');
+    for (let t = 0; t <= 4; t += 1 / 24) {
+      const q = await ler(t);
+      if (q.opDestaque > 0) assert.strictEqual(q.destaque, 'R$ 7 bi', 'número diferente do real em ' + t.toFixed(2) + ' s');
+    }
+    console.log('✅ contador [motor]: nas notícias o número entra animado, mas sempre com o valor real (sem contagem)');
+    n++;
+    const serie = [5.71, 5.55, 5.43, 5.38, 5.12, 5.6], reais = new Set();
+    await abrir({ tipo: 'cena', duracao: 6, legendas: leg, fotos: [], dados: { tela: 'Dólar sobe', editoria: 'economia', destaque: 'R$ 5,60', indice: 2, total: 3,
+      grafico: { rotulo: 'Dólar', prefixo: 'R$ ', casas: 2, pontos: serie.map((x, i) => ({ data: '01/0' + (i + 4) + '/2026', v: x })) } } }, 'graf2');
+    const valido = new Set(serie.map(x => 'R$ ' + x.toFixed(2).replace('.', ',')));
+    for (let t = 0; t <= 6; t += 1 / 24) {
+      const b = (await ler(t)).bolha;
+      if (b) { assert.ok(valido.has(b), 'bolha do gráfico com valor que não está na série: ' + b + ' em ' + t.toFixed(2) + ' s'); reais.add(b); }
+    }
+    assert.ok(reais.size >= 3 && reais.has('R$ 5,60'), 'a bolha percorre a série e termina no último valor');
+    console.log('✅ contador [motor]: a bolha do gráfico só mostra valores reais da série, e termina no último');
+  } finally { await nav.close(); fs.rmSync(pasta, { recursive: true, force: true }); }
+}
+
+// Área segura (12/12/2026, [motor]): abre cada tipo de tela no Chrome, com textos compridos, e confere a cada meio
+// segundo que todo texto importante visível fica dentro de visual.AREA_SEGURA (fora da interface das redes).
+async function testesAreaSegura() {
+  let nav;
+  try { nav = await v.abrirNavegador(); } catch (e) { console.log('⏭️  área segura: pulado (' + e.message + ')'); return; }
+  const pasta = fs.mkdtempSync(path.join(os.tmpdir(), 'giro-seg-'));
+  const S = v.AREA_SEGURA;
+  const TEXTOS = ['.etiqueta', '.destaque', '.manchete > div', '.fonte', '#legt', '.legenda > div', '.contexto', '.icone', '.gf-rot', '.gf-bolha',
+    '.gf .grm', '#segue', '#sub', '.mp-uf', '.mp-cid', '.foto .credito b', '.foto .credito span', '.credito-ia', '.chamada', '#chb'];
+  try {
+    const pag = await nav.newPage({ viewport: { width: v.LARGURA, height: v.ALTURA } });
+    const foraDaArea = () => pag.evaluate(({ TEXTOS, S }) => {
+      const ruins = [];
+      for (const sel of TEXTOS) for (const el of document.querySelectorAll(sel)) {
+        let op = 1; for (let e = el; e && e.nodeType === 1; e = e.parentElement) { const a = e.getAttribute('opacity'); op *= +getComputedStyle(e).opacity * (a != null ? +a : 1); }
+        const r = el.getBoundingClientRect();
+        if (op < .05 || r.width < 1 || r.height < 1) continue;
+        if (r.top < S.topo - 1 || r.bottom > S.base + 1 || r.left < S.esquerda - 1 || r.right > S.direita + 1)
+          ruins.push(sel + ' [' + [r.left, r.top, r.right, r.bottom].map(Math.round).join(', ') + ']');
+      }
+      return ruins;
+    }, { TEXTOS, S });
+    const abrir = async (html, nome) => {
+      const arq = path.join(pasta, nome + '.html'); fs.writeFileSync(arq, html);
+      await pag.goto('file://' + arq);
+      await pag.waitForFunction(() => document.body.dataset.pronto === '1', null, { timeout: 20000 });
+    };
+    const an = require('./animacao'), of = require('./dados_oficiais');
+    const fala = 'Segundo o governo, a medida começa a valer na semana que vem em Mato Grosso do Sul e em São José dos Pinhais para todos os trabalhadores';
+    const leg = [{ inicio: 0, fim: 6, palavras: an.palavrasComTempo(fala, 0, 6) }];
+    const tela = 'Governo anuncia corte *bilionário* no orçamento de 2027 e reação imediata do mercado financeiro';   // sem o número: o selo aparece
+    const base = { tela, editoria: 'economia', destaque: 'R$ 1,2 trilhão', fonte: 'g1 · Folha de S.Paulo · Agência Brasil', indice: 2, total: 5, rotulo: 'sex., 12/12 · manhã', serie: 'Resumo do dia' };
+    const foto = path.join(pasta, 'f.jpg');
+    require('child_process').execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'lavfi', '-i', 'color=c=gray:s=1080x1920', '-frames:v', '1', foto]);
+    const q = (x0, y0, x1, y1, cod) => ({ properties: { codarea: cod }, geometry: { type: 'Polygon', coordinates: [[[x0, y0], [x1, y0], [x1, y1], [x0, y1], [x0, y0]]] } });
+    const geo = of.geometriaDoMapa({ features: [q(-74, -34, -50, 5, '11'), q(-58, -24, -51, -17, '50')] }, { features: [q(-52, -21, -51.6, -20.6, '5003702')] }, 50, 5003702);
+    const pontos = Array.from({ length: 30 }, (_, i) => ({ data: String(i % 28 + 1).padStart(2, '0') + '/' + String(i % 12 + 1).padStart(2, '0') + '/2026', v: 5 + Math.sin(i) / 3 }));
+    const casos = [
+      ['abertura com foto', 'gancho', base, [{ arquivo: foto, credito: 'Pixabay/usuario', inicio: 0, fim: 6 }]],
+      ['notícia com foto', 'cena', base, [{ arquivo: foto, credito: 'Pixabay/usuario', inicio: 0, fim: 6 }]],
+      ['notícia em cartão', 'cena', { ...base, contexto: 'o maior bloqueio desde que a regra fiscal começou a valer', cartao: { icone: 'moeda' } }, []],
+      ['abertura em cartão', 'gancho', { ...base, contexto: 'o maior bloqueio desde 2016', cartao: { icone: 'moeda' } }, []],
+      ['notícia com gráfico', 'cena', { ...base, destaque: 'R$ 5,20', grafico: { rotulo: 'Dólar · PTAX de venda', prefixo: 'R$ ', casas: 2, pontos } }, []],
+      ['notícia com mapa', 'cena', { ...base, mapa: { geo, nome_uf: 'Mato Grosso do Sul', nome_cidade: 'Três Lagoas', sigla: 'MS' } }, []],
+      ['fechamento', 'fechamento', { tela: 'Siga o *Giro 60*', rotulo: 'às 07h30 e às 18h30' }, []],
+      ['última notícia com a chamada da tela final', 'cena', { ...base, botao: 'SEGUE O CANAL' }, [{ arquivo: foto, credito: 'x', ia: true, inicio: 0, fim: 6 }],
+        { inicio: 2, tela: 'Manda pra quem *recebeu* essa história' }],
+    ];
+    for (const [nome, tipo, dados, fotos, chamada] of casos) {
+      n++;
+      await abrir(v.htmlAnimado({ tipo, duracao: 6, legendas: leg, fotos, dados, chamada }), 'a' + n);
+      for (let t = 0; t <= 6; t += 0.5) {
+        await pag.evaluate(t => window.setT(t), t);
+        const ruins = await foraDaArea();
+        assert.deepStrictEqual(ruins, [], nome + ' em ' + t + ' s: texto fora da área segura: ' + ruins.join('; '));
+      }
+      console.log('✅ área segura [motor]: ' + nome + ' (vídeo animado) — todo texto dentro, quadro a quadro');
+    }
+    for (const [nome, tipo, dados] of [['tela parada com foto', 'cena', { ...base, imagem: foto, credito: 'Pixabay', legenda: fala }],
+      ['tela parada em cartão', 'cena', { ...base, contexto: 'o maior bloqueio', cartao: { icone: 'moeda' }, legenda: fala }],
+      ['tela parada do fechamento', 'fechamento', { legenda: fala, rotulo: 'às 07h30' }],
+      ['tela parada da última notícia com a chamada', 'cena', { ...base, imagem: foto, legenda: fala, chamada: 'Amanhã cedo tem *mais*', botao: 'SEGUE O CANAL' }]]) {
+      n++;
+      await abrir(v.htmlTela(tipo, dados), 'p' + n);
+      { const r = await foraDaArea(); assert.deepStrictEqual(r, [], nome + ': texto fora da área segura: ' + r.join('; ')); }
+      console.log('✅ área segura [motor]: ' + nome + ' (plano B) — todo texto dentro');
+    }
+  } finally { await nav.close(); fs.rmSync(pasta, { recursive: true, force: true }); }
 }
