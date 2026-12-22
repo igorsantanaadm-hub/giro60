@@ -113,7 +113,7 @@ cuidadoso barraria, cada um em uma frase curta que diga ONDE está e COMO corrig
   capítulos do MESMO assunto de propósito; ali, aponte só capítulo que repete o anterior sem acrescentar nada);
 - na "Checagem do viral": boato contado como se fosse verdade, ou a conclusão (verdade ou não) sem apoio nos fatos checados.
 - EXCEÇÃO, só na série "Giro explica": as cenas são partes do MESMO tema de propósito, e o tema não precisa ser notícia recente. Ali, aponte
-  parte que repete a anterior e informação com prazo de validade (valor, taxa, recorde ou cargo que pode mudar em semanas).
+  parte que repete a anterior, ordem ou intervalo de tempo que os fatos não dizem, e informação com prazo de validade (valor, taxa, recorde ou cargo que pode mudar em semanas).
 Comece cada problema dizendo ONDE está: "notícia N:" (N = número da notícia), "abertura:", "título:", "pergunta:" ou "descrição:".
 Se estiver bom para ir ao ar, devolva lista vazia. Não invente problema nem aponte questão de gosto.`;
 
@@ -288,6 +288,7 @@ voz de IA, que explica UMA coisa que aparece sempre no noticiário e pouca gente
 feed. Linguagem de quem explica para um amigo: frases curtas, verbo forte, sem jargão. SEM TOMAR LADO: nada de opinião, ironia,
 torcida, adjetivo de valor ou rótulo político.
 FATOS: use SOMENTE os fatos checados. Nunca invente número, data, nome, lugar ou consequência. Respeite as ressalvas.
+TEMPO ENTRE OS FATOS: não calcule nem deduza. "Dias depois", "meses depois", "anos antes" só se os fatos disserem exatamente isso; na dúvida, use a data.
 NÃO PODE ENVELHECER: o vídeo sai daqui a semanas. Proibido "hoje", "ontem", "amanhã", "atualmente", "recentemente", "este ano",
 "nesta semana" e qualquer valor, taxa, recorde ou cargo que possa mudar. Data histórica pode.
 Devolva:
