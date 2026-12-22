@@ -112,6 +112,8 @@ cuidadoso barraria, cada um em uma frase curta que diga ONDE está e COMO corrig
 - duas cenas sobre o mesmo assunto, ou mais de 1 notícia de violência (EXCEÇÃO: na "Checagem do viral" as cenas são
   capítulos do MESMO assunto de propósito; ali, aponte só capítulo que repete o anterior sem acrescentar nada);
 - na "Checagem do viral": boato contado como se fosse verdade, ou a conclusão (verdade ou não) sem apoio nos fatos checados.
+- EXCEÇÃO, só na série "Giro explica": as cenas são partes do MESMO tema de propósito, e o tema não precisa ser notícia recente. Ali, aponte
+  parte que repete a anterior e informação com prazo de validade (valor, taxa, recorde ou cargo que pode mudar em semanas).
 Comece cada problema dizendo ONDE está: "notícia N:" (N = número da notícia), "abertura:", "título:", "pergunta:" ou "descrição:".
 Se estiver bom para ir ao ar, devolva lista vazia. Não invente problema nem aponte questão de gosto.`;
 
@@ -280,4 +282,36 @@ em qualquer campo: nunca "Giro sessenta". Duração total: entre {MIN} e {MAX} s
   semana mais mexeu com você? 👇"), até 80 caracteres, no máximo 1 emoji no fim. Nunca peça opinião sobre político ou partido.
 - hashtags: de 3 a 4, sem # e sem acento (ex.: noticias, brasil, resumodasemana). O sistema acrescenta a do canal.`;
 
-module.exports = { TRIAGEM_VIRAL, ROTEIRO_VIRAL, TRIAGEM, CHECAGEM, ROTEIRO, REVISAO, REVISOR_FINAL, REVISOR_VIDEO, REVISOR_QUADROS, ENCOMENDA, CONFERE_IMAGEM, SEMANA };
+// ================================================================== 🧯 VÍDEO ATEMPORAL PARA O ESTOQUE (22/12/2026)
+const ROTEIRO_ATEMPORAL = `Você é o redator do "Giro explica", do canal "Giro 60": vídeo vertical de {MIN} a {MAX} segundos, narrado por
+voz de IA, que explica UMA coisa que aparece sempre no noticiário e pouca gente entende. Público: o brasileiro em geral, rolando o
+feed. Linguagem de quem explica para um amigo: frases curtas, verbo forte, sem jargão. SEM TOMAR LADO: nada de opinião, ironia,
+torcida, adjetivo de valor ou rótulo político.
+FATOS: use SOMENTE os fatos checados. Nunca invente número, data, nome, lugar ou consequência. Respeite as ressalvas.
+NÃO PODE ENVELHECER: o vídeo sai daqui a semanas. Proibido "hoje", "ontem", "amanhã", "atualmente", "recentemente", "este ano",
+"nesta semana" e qualquer valor, taxa, recorde ou cargo que possa mudar. Data histórica pode.
+Devolva:
+- gancho_fala: a ABERTURA, até 9 palavras: 1 fato só, o mais surpreendente (ex.: "A Selic mexe até com o seu carnê."). Só se os fatos sustentarem.
+- gancho_tela: até 6 palavras, com 1 trecho entre *asteriscos* (vai em amarelo), ex.: "O que é a *Selic*?".
+- partes: EXATAMENTE 4, nesta ordem, cada uma com 1 ou 2 frases e informação nova:
+  1. a resposta direta: o que é. 2. como funciona. 3. o que isso muda na vida de quem assiste.
+  4. o detalhe que quase ninguém sabe.
+  Cada parte com: fala, tela (a frase da parte, até 7 palavras, 1 trecho entre *asteriscos*; números em ALGARISMOS), destaque (o dado
+  mais forte DESTA parte, até 3 palavras ou um número com unidade; tem que estar nos fatos), contexto (frase-chave do destaque, até 8
+  palavras, sem repetir o número), imagem_ia (DESCRIÇÃO EM INGLÊS de uma cena CONCRETA para um gerador de imagens, 1 ou 2 frases, com UM
+  sujeito principal; NUNCA rosto de pessoa real ou famosa, nunca texto legível, logotipo ou bandeira de partido; não escreva estilo) e
+  imagens (1 a 3 TERMOS DE BUSCA EM INGLÊS, 2 a 5 palavras, coisa ou lugar). As 4 partes com imagens DIFERENTES entre si.
+Regras da FALA: todo número POR EXTENSO, inclusive anos ("mil novecentos e setenta"); nenhum algarismo na fala. O nome do canal é sempre "Giro 60" (com algarismos).
+DURAÇÃO: entre {MIN} e {MAX} segundos contando o fechamento fixo (cerca de 2,5 palavras por segundo): uns 110 a 150 palavras.
+- titulo: até 60 caracteres, começando pela palavra que alguém pesquisaria, terminando com " | Giro 60"
+  (ex.: "O que é a Selic? | Giro 60").
+- descricao: 1 ou 2 frases sobre o tema.
+- pergunta: pergunta curta para os comentários (ex.: "Você já sabia disso? 👇"), até 80 caracteres, no máximo 1 emoji no fim. Nunca sobre político ou partido.
+- hashtags: de 3 a 4, sem # e sem acento, do assunto primeiro. O sistema acrescenta a do canal.`;
+// A mesma checagem do giro, sem exigir que o fato seja recente
+const CHECAGEM_ATEMPORAL = CHECAGEM.replace('e é de fato recente', 'e continua valendo (regra, conceito ou história, não notícia do momento)') + `
+O pedido aqui é um TEMA em forma de pergunta, não uma notícia: "fato_central" é a RESPOSTA, do jeito que as matérias sustentam.
+Liste de 5 a 9 afirmações úteis para explicar o tema. Deixe de fora valor, taxa, recorde ou cargo que possa mudar em semanas, e
+regra que alguma matéria diga que mudou ou está para mudar. Versões que se contradizem são DIVERGENTE.`;
+
+module.exports = { ROTEIRO_ATEMPORAL, CHECAGEM_ATEMPORAL, TRIAGEM_VIRAL, ROTEIRO_VIRAL, TRIAGEM, CHECAGEM, ROTEIRO, REVISAO, REVISOR_FINAL, REVISOR_VIDEO, REVISOR_QUADROS, ENCOMENDA, CONFERE_IMAGEM, SEMANA };

@@ -203,7 +203,7 @@ async function produzir(pauta, pasta, opcoes = {}) {
   // citado vira MAPA do IBGE com zoom no estado e na cidade. Nesses casos a cena não busca imagem. Falhou? Segue como antes.
   const extras = [];
   for (const [i, cena] of (k.cenas || []).entries()) {
-    extras[i] = cfg.dados_oficiais === false ? null : await oficiais.extrasDaCena(cena, cfg);
+    extras[i] = cfg.dados_oficiais === false || pauta.categoria === 'atemporal' ? null : await oficiais.extrasDaCena(cena, cfg);
     if (extras[i]) c.log('2/4 notícia ' + (i + 1) + ': ' + (extras[i].grafico ? 'gráfico (' + extras[i].grafico.rotulo + ')'
       : 'mapa (' + extras[i].mapa.nome_uf + (extras[i].mapa.nome_cidade ? ', ' + extras[i].mapa.nome_cidade : '') + ')'));
   }
@@ -251,7 +251,8 @@ async function produzir(pauta, pasta, opcoes = {}) {
   // 3. telas (uma por legenda)
   const total = (k.cenas || []).length;
   const ed = pauta.edicao || {};
-  const rotulo = new Intl.DateTimeFormat('pt-BR', { timeZone: c.FUSO, weekday: 'short', day: '2-digit', month: '2-digit' })
+  // vídeo atemporal (estoque): sem data na tela, porque não se sabe o dia em que sai
+  const rotulo = pauta.categoria === 'atemporal' ? k.serie : new Intl.DateTimeFormat('pt-BR', { timeZone: c.FUSO, weekday: 'short', day: '2-digit', month: '2-digit' })
     .format(ed.publicar_em ? new Date(ed.publicar_em) : new Date()) + (ed.nome ? ' · ' + ed.nome : '');
   const rotuloFechamento = ag.edicoes(cfg).map(e => 'às ' + e.texto.replace(':', 'h')).join(' e ');   // só os 2 giros diários
   const principal = (k.cenas || [])[0] || {};
@@ -346,7 +347,8 @@ function precisaVideo(p, agora = Date.now()) {
   return !!p.producao_pedida && (!p.video || String(p.video.produzido_em || '') < String(p.producao_pedida));
 }
 function filaDeProducao(pautas, agora = Date.now()) {
-  return pautas.filter(p => precisaVideo(p, agora)).sort((a, b) => String(a.producao_pedida || a.aprovada_em || a.id)
+  // reserva sempre por último: nunca passa na frente do giro
+  return pautas.filter(p => precisaVideo(p, agora)).sort((a, b) => (a.reserva ? 1 : 0) - (b.reserva ? 1 : 0) || String(a.producao_pedida || a.aprovada_em || a.id)
     .localeCompare(String(b.producao_pedida || b.aprovada_em || b.id)));
 }
 function lerPautas() {
@@ -435,7 +437,7 @@ async function principal() {
     }
     const aprovaSozinho = modoRev === 'sozinho' && decisao.acao === 'aprovar';
     const notaRevisor = decisao ? '\n' + (decisao.acao === 'aprovar' && modoRev === 'sozinho'
-      ? '🤖 Editor aprovou o vídeo: agenda no horário da edição.' + ((decisao.avisos || []).length
+      ? (pauta.reserva ? '🧯 Editor aprovou a reserva: fica guardada e só sai se um horário ficar vazio.' : '🤖 Editor aprovou o vídeo: agenda no horário da edição.') + ((decisao.avisos || []).length
         ? '\nℹ️ ' + decisao.avisos.join(' · ').slice(0, 300) : '') : rv.textoDecisao(decisao, modoRev)) : '';
     const msg = await c.telegramArquivo('sendVideo', { caption: (notaRevisor.trim() + '\n' + legenda).trim().slice(0, 1000), supports_streaming: true,
       width: v.LARGURA, height: v.ALTURA, duration: Math.round(res.checagem.duracao),
@@ -465,7 +467,7 @@ async function principal() {
       trilha: res.trilha ? res.trilha.arquivo : null,
     });
     // conta ao workflow onde está o arquivo, para ele guardar como artefato
-    if (process.env.GITHUB_ENV) fs.appendFileSync(process.env.GITHUB_ENV, 'VIDEO_ID=' + pauta.id + '\nVIDEO_MP4=' + res.mp4 + '\n');
+    if (process.env.GITHUB_ENV) fs.appendFileSync(process.env.GITHUB_ENV, 'VIDEO_ID=' + pauta.id + '\nVIDEO_MP4=' + res.mp4 + '\nVIDEO_DIAS=' + (pauta.reserva ? 50 : 7) + '\n');
     // aprovado pelo revisor: o mesmo caminho do ✅ Aprovar vídeo; o agendamento fica com os cliques (lá estão as chaves da Meta e do Buffer)
     if (aprovaSozinho) {
       const k = require('./cliques');

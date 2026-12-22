@@ -17,7 +17,7 @@ const publicado = p => !!(p.redes && (p.redes.instagram || p.redes.facebook));
 
 function resumo(pautas, cfg, agora = new Date()) {
   const hoje = c.dataBR(agora);
-  const doDia = pautas.filter(p => c.dataBR(new Date(p.criada_em)) === hoje);
+  const doDia = pautas.filter(p => p.categoria !== 'atemporal' && c.dataBR(new Date(p.criada_em)) === hoje);
   const l = ['🌙 Resumo do Giro 60 — ' + hoje];
   l.push('📰 Giros de hoje: ' + doDia.length + ' de ' + (ag.edicoes(cfg).length + (ag.edicaoViral(cfg, agora) ? 1 : 0)) + ' · no ar: ' + doDia.filter(publicado).length +
     ' · descartados: ' + doDia.filter(p => p.status === 'descartada').length);

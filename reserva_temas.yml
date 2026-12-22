@@ -1,0 +1,77 @@
+# 🧯 Temas do estoque de reserva (Giro explica) — pode acrescentar, trocar a ordem ou apagar pelo site do GitHub.
+# O robô pega o primeiro que ainda não usou. Escreva em forma de PERGUNTA e só o que não envelhece
+# (nada de valor de hoje, recorde ou quem ocupa um cargo). A resposta quem dá é a checagem, com 2 veículos ou fonte oficial.
+# busca = o que procurar (até umas 8 palavras) · editoria = uma das editorias do config.yml
+temas:
+  - tema: "O que é a taxa Selic e como ela mexe no seu bolso?"
+    busca: "o que é taxa Selic como funciona explicação"
+    editoria: economia
+  - tema: "O que é uma medida provisória?"
+    busca: "o que é medida provisória prazo Congresso explicação"
+    editoria: política
+  - tema: "Por que a conta de luz tem bandeira verde, amarela e vermelha?"
+    busca: "bandeiras tarifárias conta de luz como funcionam Aneel"
+    editoria: economia
+  - tema: "O que é El Niño e como ele muda o clima no Brasil?"
+    busca: "o que é El Niño efeitos no Brasil explicação"
+    editoria: saúde e ciência
+  - tema: "O que é uma CPI e o que ela pode fazer?"
+    busca: "o que é CPI poderes comissão parlamentar de inquérito"
+    editoria: política
+  - tema: "Como se mede a inflação no Brasil?"
+    busca: "como é calculado o IPCA IBGE cesta de produtos"
+    editoria: economia
+  - tema: "Como uma vacina ensina o corpo a se defender?"
+    busca: "como a vacina funciona sistema imunológico explicação"
+    editoria: saúde e ciência
+  - tema: "O que é uma PEC e por que é difícil de aprovar?"
+    busca: "o que é PEC três quintos dois turnos votação"
+    editoria: política
+  - tema: "Por que o dólar sobe e desce?"
+    busca: "por que o dólar sobe e desce oferta e demanda câmbio"
+    editoria: economia
+  - tema: "O que é um ciclone extratropical?"
+    busca: "o que é ciclone extratropical diferença furacão"
+    editoria: saúde e ciência
+  - tema: "O que é habeas corpus?"
+    busca: "o que é habeas corpus para que serve"
+    editoria: Brasil
+  - tema: "O que o PIB mede de verdade?"
+    busca: "o que é PIB como é calculado IBGE"
+    editoria: economia
+  - tema: "Como funciona o Conselho de Segurança da ONU?"
+    busca: "Conselho de Segurança da ONU membros permanentes poder de veto"
+    editoria: mundo
+  - tema: "Por que o Brasil tem tantos raios?"
+    busca: "por que o Brasil é campeão de raios Inpe"
+    editoria: saúde e ciência
+  - tema: "Como funciona um tribunal do júri?"
+    busca: "como funciona tribunal do júri jurados sorteio"
+    editoria: Brasil
+  - tema: "O que são superbactérias?"
+    busca: "o que são superbactérias resistência a antibióticos"
+    editoria: saúde e ciência
+  - tema: "O que é extradição?"
+    busca: "o que é extradição como funciona Brasil"
+    editoria: mundo
+  - tema: "Por que existem terremotos no Brasil?"
+    busca: "terremotos no Brasil por que acontecem placa tectônica"
+    editoria: saúde e ciência
+  - tema: "O que é a OTAN?"
+    busca: "o que é Otan artigo 5 defesa coletiva"
+    editoria: mundo
+  - tema: "Como funciona a criptografia das suas mensagens?"
+    busca: "criptografia de ponta a ponta como funciona mensagens"
+    editoria: tecnologia
+  - tema: "O que é a Bolsa de Valores?"
+    busca: "o que é bolsa de valores ações como funciona"
+    editoria: economia
+  - tema: "Como a Defesa Civil manda alerta para o seu celular?"
+    busca: "alerta Defesa Civil celular cell broadcast como funciona"
+    editoria: Brasil
+  - tema: "O que é segredo de Justiça?"
+    busca: "o que é segredo de justiça quando é decretado"
+    editoria: Brasil
+  - tema: "Por que o ano bissexto existe?"
+    busca: "por que existe ano bissexto explicação"
+    editoria: saúde e ciência

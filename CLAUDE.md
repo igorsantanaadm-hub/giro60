@@ -72,6 +72,10 @@ editoria) → roteiro (1 cena por notícia) → travas + revisão → agente rev
 `cliques.js`: ✅ Aprovar → `producao.js` (voz, fotos, telas, FFmpeg) → vídeo no Telegram → ✅ Aprovar vídeo →
 📤 Publicar agora ou 🕗 Agendar (📅 = horário da edição).
 
+## Estoque de reserva (22/12/2026: `robo/reserva.js`, `robo/atemporal.js`, `reserva_temas.yml`, `reserva.yml`)
+Uma vez por dia, se há menos de 3 guardados, faz um vídeo que não envelhece ("Giro explica", 1 tema em 4 partes), com a mesma checagem,
+editor e produção do giro. Fica guardado (`reserva: true`) e só sai se, 90 min depois do horário (7h30 e 18h30), nada saiu nem está agendado.
+
 ## Fluxo do resumo da semana (`robo/semana.js`)
 Giros (manhã e noite; o viral fica de fora) com status `video_aprovado`/`agendada`/`publicado` dos últimos 7 dias → uma notícia
 por cena, sem repetir assunto (fica a mais nova; ~30 por semana) → a IA escolhe de 8 a 10 e escreve a fala longa e o título do

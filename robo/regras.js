@@ -222,15 +222,26 @@ const SERIES = {
   noite: { nome: 'Resumo do dia', fala: 'Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.', tela: 'Amanhã cedo tem *mais*' },
   // 🔎 checagem do que viralizou (15/12/2026): o fecho pede para mandar a quem recebeu a história (é o que espalha o vídeo)
   viral: { nome: 'Checagem do viral', fala: 'Manda esse vídeo pra quem recebeu essa história. E segue o Giro 60.', tela: 'Manda pra quem *recebeu*' },
+  // 🧯 vídeo atemporal do estoque de reserva (22/12/2026): a despedida não fala em dia nem horário
+  atemporal: { nome: 'Giro explica', fala: 'Curtiu a explicação? Segue o Giro 60.', tela: 'Segue o *Giro 60*' },
 };
 const serieDaEdicao = nomeEdicao => /viral/.test(norm(nomeEdicao)) ? SERIES.viral : /manh/.test(norm(nomeEdicao)) ? SERIES.manha : SERIES.noite;
 
 // 🔎 Checagem do que viralizou (15/12/2026, base @explicadinho.br): 1 assunto, 4 capítulos com nome fixo (o código põe).
 const CAPITULOS_VIRAL = ['O susto', 'A explicação', 'Até onde vai', 'O que muda'];
+const PARTES_ATEMPORAL = 4;
+// 🧯 estoque de reserva: 1 tema em 4 partes, busca sem limite de data e trava contra palavra que envelhece o vídeo
+const cfgAtemporal = cfg => { const v = cfg.reserva || {};
+  return Object.assign({}, cfg, { atemporal: true, noticias_por_giro: 1, noticias_minimo: 1, cenas_por_noticia: PARTES_ATEMPORAL, materias_texto_completo: 5,
+    modelos: false, duracao_min_seg: v.duracao_min_seg || 35, duracao_max_seg: v.duracao_max_seg || 75 }); };
+// "hoje", "este ano", "2026"...: o vídeo pode sair semanas depois (puro, testável). O ano escrito por extenso na fala também conta.
+const ENVELHECE = /\b(hoje|ontem|amanha|atualmente|recentemente|agora ha pouco|acaba de|(?:n?est[ea]|ess[ea]) (?:semana|mes|ano)|(?:semana|mes|ano) (?:passad[oa]|que vem)|nos ultimos dias|nos proximos dias|202[6-9]|dois mil e vinte e (?:seis|sete|oito|nove))\b/g;
+const oQueEnvelhece = textos => [...new Set((norm(textos.filter(Boolean).join(' ')).match(ENVELHECE) || []))];
 // As regras do config.yml valem para os giros; a checagem do viral troca algumas (config.yml → viral). Puro, testável.
 // "x" é a edição (ou a pauta, que guarda a edição): só muda quando ela é do formato viral.
 function cfgDoFormato(cfg, x) {
   const ed = x && x.edicao ? x.edicao : x;
+  if (ed && ed.formato === 'atemporal') return cfgAtemporal(cfg);
   if (!ed || ed.formato !== 'viral') return cfg;
   const v = cfg.viral || {};
   return Object.assign({}, cfg, {
@@ -293,6 +304,8 @@ function travas(roteiro, noticias, cfg) {
     if (!String(c.imagem_prompt || '').trim()) alertas.push('cena ' + (i + 1) + ' sem termos de busca da foto');
   }
   if (!cenas.length) alertas.push('roteiro sem cenas');
+  // estoque de reserva: nada que envelheça o vídeo
+  if (cfg.atemporal) for (const p of oQueEnvelhece(falas(roteiro).concat(telas(roteiro), [roteiro.descricao, roteiro.pergunta]))) alertas.push('palavra proibida (envelhece o vídeo): "' + p + '"');
   // palavras proibidas (opinião e imputação de crime)
   const tudo = norm(falas(roteiro).concat(telas(roteiro), [roteiro.descricao, roteiro.pergunta]).join(' '));
   for (const p of cfg.palavras_proibidas || []) {
@@ -346,7 +359,7 @@ function legendaRede(pauta, rede) {
   const linhas = [];
   if (rede !== 'youtube') linhas.push(String(k.titulo || '').trim(), '');
   linhas.push(String(k.descricao || '').trim(), '');
-  linhas.push('📰 Neste giro:');
+  linhas.push(pauta.categoria === 'atemporal' ? '📌 Neste vídeo:' : '📰 Neste giro:');
   for (const c of k.cenas || []) linhas.push('• ' + semAsterisco(c.tela));
   if (String(k.pergunta || '').trim()) linhas.push('', String(k.pergunta).trim());
   linhas.push('');
@@ -356,7 +369,7 @@ function legendaRede(pauta, rede) {
   // crédito das imagens com licença (07/12/2026: CC BY e as agências públicas pedem autor e licença)
   const creditos = ((pauta.video && pauta.video.creditos) || []).filter(Boolean).slice(0, 8);
   if (creditos.length) linhas.push('Imagens: ' + creditos.join(' · '));
-  linhas.push('', AVISO_IA, '', hashtagsFinais(k.hashtags).join(' '));
+  linhas.push('', pauta.categoria === 'atemporal' ? AVISO_IA.replace('Cada notícia foi checada', 'As informações foram checadas') : AVISO_IA, '', hashtagsFinais(k.hashtags).join(' '));
   let texto = linhas.join('\n');
   if (rede === 'youtube') texto = texto.replace(/[<>]/g, '');   // o YouTube recusa descrição com < ou >
   return texto.slice(0, LIMITE_LEGENDA[rede] || 2200);
@@ -365,6 +378,6 @@ function legendaRede(pauta, rede) {
 module.exports = {
   norm, palavras, host, limpa, naoConta, ehOficial, ehReconhecido, RECONHECIDOS, grupoSite, nomeVeiculo, emPortugues, chaves, mesmoAssunto, relevantes,
   dec, lerRss, naoENoticia, intercalar, STATUS, aplicarRegras, fontesUsadas, escolherNoticias,
-  PALAVRAS_POR_SEG, FECHAMENTO_FALA, FECHAMENTO_TELA, SERIES, serieDaEdicao, CAPITULOS_VIRAL, cfgDoFormato, nomeDoCanal, estimarDuracao, numeros, travas,
+  PALAVRAS_POR_SEG, FECHAMENTO_FALA, FECHAMENTO_TELA, SERIES, serieDaEdicao, CAPITULOS_VIRAL, PARTES_ATEMPORAL, oQueEnvelhece, cfgDoFormato, nomeDoCanal, estimarDuracao, numeros, travas,
   legendaRede, hashtagsFinais, fontesDoGiro, fontesParaMostrar, AVISO_IA,
 };
