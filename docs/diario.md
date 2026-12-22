@@ -133,3 +133,8 @@
 - Mesma checagem (2 veículos ou fonte oficial), mesmo editor; trava nova barra "hoje", "este ano", 2026 etc. Na dúvida, troca de tema.
 - Sai só se o horário (7h30 e 18h30) ficou vazio 90 min depois. Máximo de 1 feita por dia, até 3 guardadas, validade de 45 dias.
 - Desligar: `reserva.ativo: false` no config.yml.
+
+## 22/12/2026 — teste que pedia FFmpeg parou o robô de 22h53 a hoje
+- O teste de área segura (#3) usava o FFmpeg, que só é instalado na produção; pautas, cliques e métricas falhavam no `npm test`. A edição das 7h30 não saiu.
+- A foto de teste agora sai do navegador. Regra: `npm test` tem de passar sem FFmpeg (conferir com o PATH sem ele antes de juntar).
+- Junto: no estoque de reserva, o destaque da tela tem de vir em algarismos (no VARzeiro saiu "mil novecentos e cinquenta e q").

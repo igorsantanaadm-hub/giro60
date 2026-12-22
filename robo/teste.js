@@ -1792,7 +1792,9 @@ async function testesAreaSegura() {
     const tela = 'Governo anuncia corte *bilionário* no orçamento de 2027 e reação imediata do mercado financeiro';   // sem o número: o selo aparece
     const base = { tela, editoria: 'economia', destaque: 'R$ 1,2 trilhão', fonte: 'g1 · Folha de S.Paulo · Agência Brasil', indice: 2, total: 5, rotulo: 'sex., 12/12 · manhã', serie: 'Resumo do dia' };
     const foto = path.join(pasta, 'f.jpg');
-    require('child_process').execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'lavfi', '-i', 'color=c=gray:s=1080x1920', '-frames:v', '1', foto]);
+    // a foto de mentira sai do próprio navegador: o FFmpeg só existe na máquina que monta o vídeo (22/12/2026: parou o robô inteiro)
+    await pag.setContent('<body style="margin:0;background:#888"></body>');
+    await pag.screenshot({ path: foto, type: 'jpeg' });
     const q = (x0, y0, x1, y1, cod) => ({ properties: { codarea: cod }, geometry: { type: 'Polygon', coordinates: [[[x0, y0], [x1, y0], [x1, y1], [x0, y1], [x0, y0]]] } });
     const geo = of.geometriaDoMapa({ features: [q(-74, -34, -50, 5, '11'), q(-58, -24, -51, -17, '50')] }, { features: [q(-52, -21, -51.6, -20.6, '5003702')] }, 50, 5003702);
     const pontos = Array.from({ length: 30 }, (_, i) => ({ data: String(i % 28 + 1).padStart(2, '0') + '/' + String(i % 12 + 1).padStart(2, '0') + '/2026', v: 5 + Math.sin(i) / 3 }));
@@ -1890,7 +1892,10 @@ async function testesReserva() {
     assert.strictEqual(k2.cenas.length, 4); assert.strictEqual(k2.serie, 'Giro explica'); assert.ok(k2.cenas.every(x => x.noticia === 1));
     assert.strictEqual(k2.fechamento_fala || k2.fechamento, r.SERIES.atemporal.fala);
     assert.deepStrictEqual(r.travas(k2, noticias, cfgA).filter(a => /notícia\(s\)|não diz de qual|proibida/.test(a)), []);
-    k2.cenas[1].fala += ' Isso mudou este ano.'; 
+    k2.cenas[2].destaque = 'mil novecentos e cinquenta e q';
+    assert.ok(r.travas(k2, noticias, cfgA).some(a => /cena 3: número por extenso/.test(a)), 'destaque por extenso (visto em V261222-2)');
+    k2.cenas[2].destaque = 'mil dias'; assert.ok(!r.travas(k2, noticias, cfgA).some(a => /por extenso no destaque/.test(a)));
+    k2.cenas[1].fala += ' Isso mudou este ano.';
     assert.ok(r.travas(k2, noticias, cfgA).some(a => /palavra proibida \(envelhece/.test(a)));
     assert.ok(!r.travas(k2, noticias, cfg).some(a => /envelhece/.test(a)), 'no giro normal "este ano" pode');
     const leg = r.legendaRede({ id: 'x', categoria: 'atemporal', roteiro: k2, noticias });
