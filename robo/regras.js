@@ -304,6 +304,8 @@ function travas(roteiro, noticias, cfg) {
     if (!String(c.imagem_prompt || '').trim()) alertas.push('cena ' + (i + 1) + ' sem termos de busca da foto');
   }
   if (!cenas.length) alertas.push('roteiro sem cenas');
+  // estoque de reserva: na tela o número vai em algarismo (por extenso estoura o selo: "mil novecentos e cinquenta e q")
+  if (cfg.atemporal) for (const [i, x] of (roteiro.cenas || []).entries()) if (/\b(mil|cem|cento|\w+centos|quinhentos|\w+enta|vinte|trinta) e \b|\bmil \w+centos\b/.test(norm(x.destaque) + ' ')) alertas.push('cena ' + (i + 1) + ': número por extenso no destaque da tela: escreva em algarismos');
   // estoque de reserva: nada que envelheça o vídeo
   if (cfg.atemporal) for (const p of oQueEnvelhece(falas(roteiro).concat(telas(roteiro), [roteiro.descricao, roteiro.pergunta]))) alertas.push('palavra proibida (envelhece o vídeo): "' + p + '"');
   // palavras proibidas (opinião e imputação de crime)
