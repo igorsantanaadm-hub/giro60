@@ -1556,7 +1556,8 @@ import('../cloudflare/largada.mjs').then(L => {
   return testesConferencia().then(testesReserva).then(testesQuadroZero).then(testesAreaSegura);
 }).then(() => {
   return filmagemComDefeito();
-}).then(() => {
+}).then(async () => {
+  await testeVideoSemTelegram();
   console.log('\n' + n + ' testes passaram.');
 }).catch(e => { console.error(e); process.exit(1); });
 
@@ -1936,4 +1937,13 @@ async function testesReserva() {
     await k.cobrirHorarios(cfg, agora, m); await k.cobrirHorarios(cfg, agora, m);
     assert.deepStrictEqual(salvas, ['G261219-9']); assert.ok(avisos.length === 1 && /sobraram: 1/.test(avisos[0]) && marcados.length);
   });
+}
+
+// 22/12/2026: vídeo pronto e aprovado não se perde porque o Telegram caiu
+async function testeVideoSemTelegram() {
+  const caiu = async () => { throw new Error('Telegram (sendVideo): sem conexão (fetch failed)'); };
+  assert.deepStrictEqual(await c.videoNoTelegram({}, 'v.mp4', true, caiu), {}, 'aprovado pelo editor: o vídeo segue');
+  await assert.rejects(c.videoNoTelegram({}, 'v.mp4', false, caiu), /sem conexão/, 'quem aprova é o Igor: sem mensagem não há botão');
+  assert.strictEqual((await c.videoNoTelegram({}, 'v.mp4', true, async (m, x, a) => ({ message_id: m === 'sendVideo' && a.video === 'v.mp4' ? 7 : 0 }))).message_id, 7);
+  n++; console.log('✅ produção: Telegram fora do ar não joga fora o vídeo aprovado');
 }
