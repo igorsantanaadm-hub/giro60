@@ -1,0 +1,832 @@
+{
+  "id": "G261218-2",
+  "criada_em": "2026-12-18T18:37:24.722Z",
+  "status": "video_aprovado",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-12-18T21:30:00.000Z",
+    "largada": "2026-12-18T18:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-19T03:37:24.722Z",
+  "tema": "Projeção indica salário mínimo de 1743 reais para 2027 · Pix terá novas regras e alterações de uso a partir de 2027 · Mais Médicos abre 800 vagas com bolsa de 14,1 mil reais · EUA traçam plano de ação militar em Cuba e Havana reforça defesas",
+  "noticias": [
+    {
+      "manchete": "Pix em 2027: quais são as novas regras e o que muda para os usuários",
+      "veiculo": "GZH",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbHlfT1VaRndHdWFzU0ctYmdKS1VTcWJjR2poM2tKaFJSOHN6Y21FRHh0czNLWlJ5Q0o3T0xub0hSYUVsZ0FmRERRdXROMk52VDlrYmZ4MXRYa2lETDlqZjlmMWwySXg4YUpnXzBvT1R1RExsNTgwXzFlbmNQWG00b1pPYkRESVQxOGlUWGhERy1yRGZINHRZMlpwVW5nQmlzakZONURvQWt2MmlhLVVVQU5OekdvZTZWd0ZSMVQ0QU5JS3FRbGtaX0xTOEtIYWRNTWgtMDVhZUFabmhWRExsZW00NklHZFU?oc=5",
+      "assunto": "Pix terá novas regras e alterações de uso a partir de 2027",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Banco Central determinou que, a partir de 1º de março de 2027, os comprovantes do Pix deixem de exibir informações comerciais e publicitárias não relacionadas ao pagamento.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              5,
+              6,
+              7,
+              8
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "tribunaonline.com.br",
+              "clicrbs.com.br",
+              "Veja",
+              "thmais.com.br",
+              "gmconline.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A medida anunciada pelo Banco Central busca reforçar a segurança contra fraudes e facilitar a identificação das operações nos comprovantes.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "tribunaonline.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Quando o pagamento for destinado a uma empresa com nome fantasia, essa informação deverá constar obrigatoriamente no comprovante.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "tribunaonline.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Banco Central determinou que, a partir de 1º de março de 2027, os comprovantes do Pix não poderão mais conter informações comerciais, anúncios ou links publicitários, segundo o anúncio das instituições financeiras.",
+        "ressalvas": "Os usuários continuarão podendo salvar e compartilhar os comprovantes normalmente.",
+        "lados": "",
+        "data_do_fato": "16/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia sobre as novas regras do Pix com validade em 2027 está confirmada pelas matérias fornecidas e possui fontes jornalísticas válidas.",
+        "ajustes": [
+          "rebaixei \"A medida anunciada pelo Banco Central busca reforç…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"Quando o pagamento for destinado a uma empresa com…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Fim do comprovante do PIX? Banco Central anuncia novas regras a partir de março - TribunaOnline - Espirito Santo",
+          "url": "https://tribunaonline.com.br/variedades/fim-do-comprovante-do-pix-banco-central-anuncia-novas-regras-a-partir-de-marco",
+          "dominio": "tribunaonline.com.br",
+          "data": "Wed, 16 Dec 2026 19:59:00 GMT",
+          "trecho": "- Banco Central determinou que, a partir de 1º de março de 2027, bancos retirem informações comerciais dos comprovantes do Pix. - A regra proíbe a divulgação de produtos, serviços, campanhas publicitárias ou links nos comprovantes, para reforçar a segurança contra fraudes. - Quando o pagamento for a empresa com nome fantasia, esse nome deverá aparecer obrigatoriamente no comprovante. - Usuários continuam podendo salvar ou compartilhar os comprovantes, que permanecerão disponíveis. [...] O comprovante do Pix continuará existindo, mas terá mudanças a partir de 1º de março de 2027. O Banco Central determinou que bancos e demais instituições financeiras retirem dos documentos informações comerciais que não estejam relacionadas ao pagamento realizado pelo usuário. A medida foi anunciada em 3 de setembro de 2026, por meio da Instrução Normativa BCB nº 774. As instituições participantes do sist",
+          "completo": "- Banco Central determinou que, a partir de 1º de março de 2027, bancos retirem informações comerciais dos comprovantes do Pix. - A regra proíbe a divulgação de produtos, serviços, campanhas publicitárias ou links nos comprovantes, para reforçar a segurança contra fraudes. - Quando o pagamento for a empresa com nome fantasia, esse nome deverá aparecer obrigatoriamente no comprovante. - Usuários continuam podendo salvar ou compartilhar os comprovantes, que permanecerão disponíveis. O comprovante do Pix continuará existindo, mas terá mudanças a partir de 1º de março de 2027. O Banco Central determinou que bancos e demais instituições financeiras retirem dos documentos informações comerciais que não estejam relacionadas ao pagamento realizado pelo usuário. A medida foi anunciada em 3 de setembro de 2026, por meio da Instrução Normativa BCB nº 774. As instituições participantes do sistema terão até o início de março para adaptar seus aplicativos às novas exigências. A atualização busca facilitar a identificação das informações da operação e reforçar a segurança dos usuários, especialmente diante de tentativas de fraude envolvendo pagamentos digitais. O que muda nos comprovantes do Pix? Os bancos não poderão mais utilizar o comprovante de pagamento como espaço para divulgar produtos, serviços, campanhas publicitárias ou ofertas. A proibição também alcança links e outros conteúdos que não tenham relação com a operação financeira. Outra mudança envolve os pagamentos destinados a empresas. Quando o estabelecimento possuir nome fantasia, essa informação deverá aparecer obrigatoriamente no comprovante, facilitando o reconhecimento do destinatário pelo consumidor. As novas exigências não impedem que os usuários continuem salvando ou compartilhando seus comprovantes. A alteração está relacionada ao conteúdo apresentado pelas instituições financeiras, e não à existência ou à validade do documento. Aplicativos terão mudanças na contestação de pagamentos A atualização também prevê alterações no funcionamento do Mecanismo Especial de Devolução (MED), ferramenta que permite solicitar a recuperação de dinheiro transferido em situações previstas na regulamentação, como golpes e fraudes. Os aplicativos bancários deverão apresentar orientações mais claras durante a abertura de uma contestação. O usuário poderá fornecer informações sobre a ocorrência e encaminhar documentos que auxiliem as instituições financeiras na investigação. O mecanismo não substitui os canais de defesa do consumidor em casos de desacordo comercial sem fraude. Uma divergência sobre o preço de um serviço contratado, por exemplo, deverá ser solucionada diretamente com o fornecedor ou pelos órgãos competentes. O prazo para solicitar a devolução em casos de fraude continua sendo de até 80 dias após a transferência. A recuperação do dinheiro, entretanto, não é garantida e depende da análise das instituições financeiras e da localização dos recursos. Contatos favoritos terão proteção adicional Os consumidores que utilizam a função de contatos favoritos nos aplicativos bancários também terão uma novidade. As instituições deverão armazenar a chave Pix associada ao destinatário salvo e emitir um aviso caso a identificação vinculada a essa chave seja alterada. A medida permitirá que o usuário confira eventuais mudanças antes de realizar um novo pagamento para um contato habitual.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Pagamento do IPVA 2027 começa na quarta-feira (16) com estreia do Pix Automático e descontos de até 26,21% - DetranRS - em defesa da vida",
+          "url": "https://www.detran.rs.gov.br/pagamento-do-ipva-2027-comeca-na-quarta-feira-16-com-estreia-do-pix-automatico-e-descontos-de-ate-26-21",
+          "dominio": "detran.rs.gov.br",
+          "data": "Mon, 14 Dec 2026 16:34:00 GMT",
+          "trecho": "Pagamento do IPVA 2027 começa na quarta-feira (16) com estreia do Pix Automático e descontos de até 26,21% A principal novidade desta edição é a disponibilidade do Pix Automático para quem optar pelo parcelamento em seis vezes sem juros, além da modernização completa do site e do aplicativo IPVA RS, que passam a contar com nova identidade visual e navegação simplificada. O pagamento do imposto começa na quarta-feira (16/12). A consulta dos valoresjápode ser feita na Central de Serviços doDetranRS. No site oficial detran.rs.gov.br, clique em\"Consulta de veículo\"e sigaas orientações da tela. [...] A evolução que facilita o uso para quem resolve diferentes assuntos a respeito do imposto pelo smartphone. A mudança foi desenhada a partir de como o cidadão realmente utiliza o serviço. De acordo com relatórios disponibilizados pela Procergs - Centro de Tecnologia da Informação e Comunicação do ",
+          "completo": "Pagamento do IPVA 2027 começa na quarta-feira (16) com estreia do Pix Automático e descontos de até 26,21% Proprietários de veículos podem consultar os valores na Central de Serviços do DetranRS Publicação: Registro da coletiva de imprensa, realizada na Receita Estadual. O governo do Estado anunciou, nesta segunda-feira (14/12), o calendário e as regras do IPVA 2027. A principal novidade desta edição é a disponibilidade do Pix Automático para quem optar pelo parcelamento em seis vezes sem juros, além da modernização completa do site e do aplicativo IPVA RS, que passam a contar com nova identidade visual e navegação simplificada. O pagamento do imposto começa na quarta-feira (16/12). A consulta dos valoresjápode ser feita na Central de Serviços doDetranRS. No site oficial detran.rs.gov.br, clique em\"Consulta de veículo\"e sigaas orientações da tela. É necessário login com o Gov.br. Quem optar por quitar o tributo em cota única até 30 de dezembro de 2026 garante 3% de desconto pela antecipação e fica livre da variação da Unidade Padrão Fiscal (UPF/RS). Somando os benefícios máximos de Bom Motorista (15%) e Bom Cidadão (5%), a redução total pode chegar a 26,21% para pessoas físicas. Ao todo, os descontos concedidos a motoristas que passaram de um a três anos sem multas e a contribuintes que incluíram o CPF na nota fiscal pelo menos 51 vezes em 2026 somam R$ 355 milhões no IPVA 2027 – alta de 8,2% na comparação com 2026. “O foco do IPVA 2027 é facilitar a vida do contribuinte gaúcho, unindo os maiores descontos do país a ferramentas digitais mais intuitivas. Com o Pix Automático e o novo portal, damos comodidade para que o cidadão organize seu orçamento sem correr o risco de perder prazos ou benefícios por esquecimento”, destaca o subsecretário adjunto da Receita Estadual, Luis Fernando Crivelaro. A expectativa da Secretaria da Fazenda (Sefaz) é arrecadar R$ 6,5 bilhões brutos com o IPVA 2027, valor que é repartido, automaticamente, em 50% para o Estado e 50% para o município do licenciamento do veículo. Pelas estimativas da Receita Estadual, o período de pagamento antecipado, até 30 de dezembro, deve representar uma arrecadação bruta de cerca de R$ 2 bilhões. Pix Automático garante comodidade no parcelamento O parcelamento em seis vezes sem juros segue disponível para quem aderir e quitar a primeira parcela até 29 de janeiro de 2027. A partir desta edição, ao realizar o pagamento da primeira cota, o contribuinte terá duas opções: pagar apenas aquela parcela ou autorizar o Pix Automático para as demais (com vencimentos de janeiro a junho). A adesão à modalidade automática poderá ser feita a qualquer momento entre as parcelas 1 e 5. A ferramenta foi criada para oferecer mais praticidade e reduzir os atrasos ao longo do semestre. No IPVA 2026, cerca de 460 mil pagamentos foram iniciados de forma parcelada em janeiro, mas apenas 160 mil permaneceram em dia até junho, uma queda média de aproximadamente 30% de um mês para o outro. Muitas vezes, isso aconteceu pelo esquecimento na hora de gerar o novo QR Code mensal, o que faz o proprietário perder os descontos de antecipação nas parcelas em atraso. Descontos máximos e antecipação de janeiro a março Além da economia máxima de 26,21% garantida para quem quitar o imposto até 30 de dezembro de 2026, o calendário do IPVA 2027 mantém descontos progressivos para os pagamentos efetuados nos três primeiros meses do ano, tanto na quitação em cota única quanto para quem aderir ao parcelamento em seis vezes e mantiver as mensalidades em dia. Para pagamentos realizados até 29 de janeiro de 2027, o desconto de antecipação é de 3%, o que permite uma redução acumulada de até 22,4% para pessoas físicas que contam com os benefícios máximos de Bom Motorista (15%) e Bom Cidadão (5%). Até 26 de fevereiro, o abatimento por antecipação passa para 2%, chegando ao desconto total de 21,6%. Já até 31 de março, o percentual de antecipação é de 1%, alcançando redução máxima de 20,8%. A partir de janeiro, os valores do imposto já contemplam a atualização da UPF/RS. No caso das pessoas jurídicas, que não participam dos programas Bom Motorista e Bom Cidadão, os descontos correspondem exclusivamente aos percentuais de antecipação de cada período: 7,77% em dezembro (considerando os 3% de antecipação mais a não aplicação da variação da UPF), 3% em janeiro, 2% em fevereiro e 1% em março. IPVA 2027 Descontos Máximos Bom Cidadão e Bom Motorista ampliam alcance na frota Os descontos para bons motoristas estão mantidos como nos anos anteriores e variam em três faixas conforme o período sem infrações cometidas no trânsito: - 15% para quem ficou sem multas entre 1º de novembro de 2023 e 31 de outubro de 2026; - 10% para quem não teve infrações desde 1º de novembro de 2024; - e 5% para quem dirigiu sem multas desde 1º de novembro de 2025. No IPVA 2027, a redução amplia seu alcance e passa a contemplar 1,686 milhão de veículos – o equivalente a 41% da frota tributável do Estado, e um crescimento de 4,2% em re",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Reforma tributária aperta caixa das empresas e abre mercado para fintechs",
+          "url": "https://finsidersbrasil.com.br/reportagem-exclusiva-fintechs/com-adiamento-improvavel-reforma-tributaria-aperta-caixa-das-empresas-e-abre-mercado-para-fintechs",
+          "dominio": "finsidersbrasil.com.br",
+          "data": "Tue, 15 Dec 2026 19:13:28 GMT",
+          "trecho": "Essas empresas, porém, terão de avaliar os efeitos das novas regras sobre as próprias operações. Afinal, a reforma muda a tributação dos serviços de tecnologia e das atividades financeiras, e o Itaú BBA estima que os serviços liderem a alta de preços provocada pela troca de tributos em 2027. Dessa forma, quem pretende ajudar o mercado a atravessar a transição terá de refazer as próprias contas. [...] Governo aposta em ajustes nas obrigações As datas da reforma ficam onde estão, mas as obrigações do dia a dia podem mudar por ato normativo da Receita Federal e do Comitê Gestor do IBS. Foi assim que os dois órgãos alteraram, no início deste mês, as regras de validação das notas fiscais eletrônicas e deixaram para março de 2027 a obrigatoriedade de documentos fiscais de alguns setores. [...] A principal garantia afasta a multa por falhas na emissão de documentos e na prestação de informações",
+          "completo": "Siga o Finsiders Brasil no Google Veja nossas notícias com mais destaque nas suas buscas. Adicionar Siga o Finsiders Brasil no Google Veja nossas notícias com mais destaque nas suas buscas. Adicionar Imagem: Finsiders Brasil gerada por IA via ChatGPT/OpenAI A poucos dias do início da reforma tributária , empresas e entidades setoriais discutem a possibilidade de adiar o cronograma previsto para janeiro de 2027. Os sistemas de emissão de notas fiscais ainda passam por ajustes, sobra pouco tempo para testar as novas ferramentas e parte da regulamentação continua pendente. Por isso, alguns setores pedem uma prorrogação de três meses a um ano, enquanto o governo federal mantém o calendário e admite apenas flexibilizar algumas obrigações. No meio dessa queda de braço, as empresas seguem a meio caminho: uma sondagem do Itaú BBA dá nota média de 5,7, em uma escala de zero a dez, ao preparo delas para a mudança. A pressa tem motivo. Quando os fogos de Réveillon estourarem no céu do Brasil, muda a cobrança de impostos sobre o consumo. A partir de 1º de janeiro, a Contribuição sobre Bens e Serviços (CBS) substitui o Programa de Integração Social (PIS) e a Contribuição para o Financiamento da Seguridade Social (Cofins). Ao mesmo tempo, avança a implantação do Imposto sobre Bens e Serviços ( IBS ), que vai ocupar o lugar do Imposto sobre Circulação de Mercadorias e Serviços ( ICMS ) e do Imposto sobre Serviços ( ISS ) a partir de 2029. Juntos, os dois tributos formam o Imposto sobre Valor Agregado ( IVA ) dual, modelo que só fica completo em 2033. A conta, contudo, vai além do departamento fiscal. A transição pode alterar o fluxo de caixa das companhias e elevar a necessidade de capital de giro, sobretudo à medida que entra em cena o split payment , mecanismo que separa o imposto no momento do pagamento. Nesse contexto, fintechs de crédito, gestão financeira e tecnologia enxergam espaço para oferecer soluções às empresas que precisam se adaptar. Essas empresas, porém, terão de avaliar os efeitos das novas regras sobre as próprias operações. Afinal, a reforma muda a tributação dos serviços de tecnologia e das atividades financeiras, e o Itaú BBA estima que os serviços liderem a alta de preços provocada pela troca de tributos em 2027. Dessa forma, quem pretende ajudar o mercado a atravessar a transição terá de refazer as próprias contas. Mudar o calendário exige emenda constitucional Adiar a reforma é juridicamente possível, mas o caminho é estreito, porque as datas da transição foram gravadas na Constituição pela Emenda Constitucional (EC) 132/2023 e detalhadas depois pela Lei Complementar (LC) 214/2025, avisam os especialistas ouvidos pelo Finsiders Brasil . Alexandre Jorge , sócio da área tributária do BBL Advogados , explica por que essa via praticamente se fechou. “Eventual adiamento, pela via legislativa, exigiria uma nova emenda constitucional, aprovada por três quintos dos deputados e dos senadores, em dois turnos em cada Casa. O recesso parlamentar começa em 23 de dezembro, e isso torna esse caminho praticamente inviável antes de janeiro”, afirma. Diante disso, parte das atenções se voltou para o Supremo Tribunal Federal (STF), onde o ministro Dias Toffoli relata duas Ações Diretas de Inconstitucionalidade (ADIs) sobre o tema. A ADI 8053 pede que a nova etapa de cobrança do IBS e da CBS só comece depois de concluída a regulamentação. Já a ADI 8071 sustenta que a CBS precisa respeitar a noventena, o prazo mínimo de 90 dias entre a fixação da alíquota e o início da cobrança. Como o Senado publicou a alíquota em 11 de dezembro, a cobrança, por essa tese, só poderia começar em março. “O argumento tem base técnica. A EC 132/23 dispensou a noventena geral dos tributos na fixação da alíquota de referência, mas não mencionou a noventena própria das contribuições sociais, categoria a que a CBS pertence”, avalia Jorge. Até agora, o relator não decidiu os pedidos de liminar, e o recesso do Judiciário se aproxima. Governo aposta em ajustes nas obrigações Pedro Bresciani , sócio do Utumi Advogados , reconhece que um pedido judicial pode se apoiar no prejuízo à atividade empresarial, na segurança jurídica e na razoabilidade. Ainda assim, ele recomenda que as empresas sigam o calendário em vigor e reúnam provas de boa-fé e diligência ao longo da transição. Enquanto Congresso e STF não se mexem, o governo usa outra ferramenta. As datas da reforma ficam onde estão, mas as obrigações do dia a dia podem mudar por ato normativo da Receita Federal e do Comitê Gestor do IBS. Foi assim que os dois órgãos alteraram, no início deste mês, as regras de validação das notas fiscais eletrônicas e deixaram para março de 2027 a obrigatoriedade de documentos fiscais de alguns setores. Segundo Bresciani, essa lista pode incluir ainda o preenchimento de novos campos nas notas e os prazos de recolhimento previstos nos regulamentos do IBS e da CBS. Para Anderson Rodeguer Silva , mestre em direito comercial e fundador do Rodeguer Silva Advocacia , a",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "BC fixa até 10 dias para apresentar duplicata escritural",
+          "url": "https://www.letsmoney.com.br/banco-central/bc-prazo-duplicata-escritural-sacado",
+          "dominio": "letsmoney.com.br",
+          "data": "Wed, 16 Dec 2026 11:02:56 GMT",
+          "trecho": "O Banco Central (BC) fixou um prazo para a duplicata escritural ser apresentada ao sacado, contra quem o título é emitido: a partir de 5/7/2027, a apresentação terá de ocorrer em até 10 dias corridos. A mesma norma limita, até 30/4/2027, a emissão a sacados já cadastrados em algum sistema de escrituração autorizado. [...] O que é a apresentação e quando o prazo corre Só o prazo de 10 dias tem vigência marcada para 5/7/2027. O restante da norma passa a valer na data da publicação. Assina o texto Gilneu Francisco Astolfi Vivan, diretor de Regulação do BC. Resolução BCB 622 · duplicata escritural A nova norma tem duas datas em 2027 Marcos da resolução que altera a Resolução BCB 339 Linha do tempo da Resolução BCB 622: a Diretoria Colegiada do Banco Central aprovou a resolução em 15 de dezembro de 2026. [...] Pela nova redação do artigo 40 da Resolução BCB 339, que vale desde a publicação, a",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Pix em 2027: quais são as novas regras e o que muda para os usuários",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbHlfT1VaRndHdWFzU0ctYmdKS1VTcWJjR2poM2tKaFJSOHN6Y21FRHh0czNLWlJ5Q0o3T0xub0hSYUVsZ0FmRERRdXROMk52VDlrYmZ4MXRYa2lETDlqZjlmMWwySXg4YUpnXzBvT1R1RExsNTgwXzFlbmNQWG00b1pPYkRESVQxOGlUWGhERy1yRGZINHRZMlpwVW5nQmlzakZONURvQWt2MmlhLVVVQU5OekdvZTZWd0ZSMVQ0QU5JS3FRbGtaX0xTOEtIYWRNTWgtMDVhZUFabmhWRExsZW00NklHZFU?oc=5",
+          "dominio": "gauchazh.clicrbs.com.br",
+          "data": "2026-12-18",
+          "trecho": "Pix em 2027: quais são as novas regras e o que muda para os usuários",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Pix em 2027: veja as novas regras do Banco Central e o que muda para os usuários",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWhITFBWVHgxNHRGMkJyaXZJRnJKMEU0Qmd4cXZqdnp1c2dIZVRmY1JxazFQN1JUejZhSS14MEhyQ3Q2eU5lRy1HTmtBVENhRDgtcWt1YXlGNGQwT2xqVXJzVk1WY2dhNk9zOXhzOElWNXYzWlJ5Y2cwTXlKdW8tWG4wWE4xZ01KWl95MVJpb3o4VEY3emRTWk9wb19OME1DMEJybkxqMUVuTDBfN29XQkduUng0UQ?oc=5",
+          "dominio": "veja.abril.com.br",
+          "data": "2026-12-18",
+          "trecho": "Pix em 2027: veja as novas regras do Banco Central e o que muda para os usuários",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Pix terá novas regras em 2027; veja o que muda para usuários",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTTZfSDBiTTA2OGszeWhjNUJCYUFqRnFKS3pleGRabnJTU1o3ekVjM0g4SDBpanN0b25rMVhxOG5kcGFDeW8wazQ0RGxZeVdTeXQ4ODg2TGR6TlBvY0t1UnlibFhnUkUtZWlVczZzSktQbzh3SURpY3VvSm9tTjB1emlFSlFtTW5hMFV2Smo4NWMwSzU2X1ZnQU5ZMy1IS25MWk1ObGVuSDBMQQ?oc=5",
+          "dominio": "thmais.com.br",
+          "data": "2026-12-18",
+          "trecho": "Pix terá novas regras em 2027; veja o que muda para usuários",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Pix em 2027: veja as novas regras, o que muda para os usuários e se haverá taxação",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVHFQWU52c1RlaElXNnB4TlhnYTNDLTFELW02SEpXTWRYa2hqSnFaTC1kR3V0Q1VHQnhPRHRzdmE2R2MxX19kN0lvQ2xycElJUjA1MVNCc0lPNGZibEdrRmx1NmNsbEZaaGpISnRXSXBkV2s0Z2phVXdQdjNLLTN0dkdMb1BIMzFyVzE4dGo2YkNYTWRqNjVKQjB1X3FHbkVKY213QTNMajRDVjFTVE16bk9kYWRGZXBRd050LXBn0gHDAUFVX3lxTE1lTmstbzZuTklHX1dfZmtkYVpHdGEwcjhxRWsyZGFTeEl2bXRadC1ndmExeXJLUlltN3BpVzJaUXc1d3NZRjd6cXA4VHZRS0JqVXltQ0x4MVdqQXM5NVhPWm1KSWdfdHNKSXd1MHBuZVM0REltVXNJQnVzNERKNHVqaFJ1TEpRVkVYS0d4VDc1cHBMQVQxVWNuMEd1TlA5R0I2UUJGbzd3TGMyQldGXzhoZUxieW85VktsU1VpUFdqSF94WQ?oc=5",
+          "dominio": "gmconline.com.br",
+          "data": "2026-12-18",
+          "trecho": "Pix em 2027: veja as novas regras, o que muda para os usuários e se haverá taxação",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Salário mínimo deve chegar a R$ 1.743 em 2027",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027",
+      "assunto": "Projeção indica salário mínimo de 1743 reais para 2027",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O salário mínimo de 2027 deve ficar em R$ 1.743, após o INPC acumulado de 4,89% em 12 meses até novembro e aplicação da regra de ganho real.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "soubrasilia.com",
+              "Agência Brasil",
+              "g1",
+              "UOL",
+              "Metrópoles"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "O valor definitivo do salário mínimo ainda depende de decreto presidencial a ser publicado no fim do ano.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "soubrasilia.com"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O salário mínimo de 2027 deverá chegar a R$ 1.743, segundo projeções e regras de reajuste baseadas na inflação do INPC e no crescimento do PIB.",
+        "ressalvas": "O valor é uma projeção baseada na regra de cálculo e ainda depende da publicação de decreto presidencial de formalização.",
+        "lados": "",
+        "data_do_fato": "11/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A projeção do salário mínimo está confirmada pelas matérias com base nos dados do INPC e regras oficiais.",
+        "ajustes": [
+          "rebaixei \"O valor definitivo do salário mínimo ainda depende…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Salário mínimo 2027: R$ 1.743 com INPC de 4,89%",
+          "url": "https://soubrasilia.com/salario-minimo-2027-r-1743-inpc-novembro",
+          "dominio": "soubrasilia.com",
+          "data": "Fri, 11 Dec 2026 19:04:40 GMT",
+          "trecho": "Salário mínimo de 2027 deve ir a R$ 1.743 após INPC de 4,89% em novembro O salário mínimo de 2027 deve ficar em R$ 1.743, R$ 122 acima dos R$ 1.621 de hoje, depois que o IBGE informou, nesta sexta-feira (11), que o INPC acumulou 4,89% em 12 meses até novembro. O valor é cálculo pela regra em vigor: o decreto que o fixa ainda não foi publicado. [...] Como chega a R$ 1.743? A regra soma a inflação do INPC de 12 meses ao ganho real igual ao crescimento do PIB de dois anos antes, limitado a 2,5%. A conta, conforme o Metrópoles: - R$ 1.621 corrigidos em 4,89% dão R$ 1.700,27. - Sobre esse valor entra o ganho real de 2,5%, que é o PIB de 2025: R$ 1.742,77. - O arredondamento leva ao piso de R$ 1.743, aumento de cerca de 7,5%. [...] O PIB de 2025 tinha sido calculado em 2,3% e foi revisado para 2,5% pelo IBGE, segundo o Istoé Dinheiro. A revisão elevou o reajuste: com 2,3%, o piso ficaria perto",
+          "completo": "Salário mínimo de 2027 deve ir a R$ 1.743 após INPC de 4,89% em novembro Com o INPC de 4,89% em 12 meses, o piso passa de R$ 1.621 para cerca de R$ 1.743, alta de R$ 122. O decreto ainda não saiu. Cédula de 20 reais com o mico-leão-dourado, do Banco Central do Brasil O salário mínimo de 2027 deve ficar em R$ 1.743, R$ 122 acima dos R$ 1.621 de hoje, depois que o IBGE informou, nesta sexta-feira (11), que o INPC acumulou 4,89% em 12 meses até novembro. O valor é cálculo pela regra em vigor: o decreto que o fixa ainda não foi publicado. O índice de novembro foi de 0,41%, segundo a Agência Brasil, e o acumulado subiu dos 4,49% de outubro. É esse número que corrige o piso. O IBGE define o INPC como a “correção do poder de compra dos salários, através da mensuração das variações de preços da cesta de consumo da população assalariada com mais baixo rendimento”. Como chega a R$ 1.743? A regra soma a inflação do INPC de 12 meses ao ganho real igual ao crescimento do PIB de dois anos antes, limitado a 2,5%. A conta, conforme o Metrópoles: - R$ 1.621 corrigidos em 4,89% dão R$ 1.700,27. - Sobre esse valor entra o ganho real de 2,5%, que é o PIB de 2025: R$ 1.742,77. - O arredondamento leva ao piso de R$ 1.743, aumento de cerca de 7,5%. O PIB de 2025 tinha sido calculado em 2,3% e foi revisado para 2,5% pelo IBGE, segundo o Istoé Dinheiro. A revisão elevou o reajuste: com 2,3%, o piso ficaria perto de R$ 1.739. Na proposta de Orçamento, o governo estimava R$ 1.741; na previsão de abril, R$ 1.717. No ano, a diferença para o trabalhador que recebe o piso é de R$ 1.464 (12 meses a R$ 122), sem contar o 13º. O que muda com o novo piso - Benefício de um salário mínimo: aposentadorias e pensões no piso do INSS e o BPC passam a R$ 1.743 em janeiro, se o valor se confirmar. - MEI: a contribuição ao INSS, de 5% do piso, sobe de R$ 81,05 para R$ 87,15 na guia do DAS, mais ICMS ou ISS quando houver. - O teto do INSS e os benefícios acima do piso seguem o INPC acumulado até dezembro, que o IBGE ainda vai divulgar. O valor definitivo depende do decreto presidencial, previsto para o fim do ano. Se ele sair com outro arredondamento, o número muda em poucos reais. O SouBrasília atualiza a página do salário mínimo de 2027 quando o decreto for publicado. As datas de pagamento dos benefícios do INSS no ano que vem estão no calendário de 2027. Mais em Economia Ver todas Notas de R$ 100 e moedas de R$ 1 espalhadas sobre a mesa Economia IPCA de setembro sobe 0,82%, maior alta desde março, e passa do teto da meta em 12 meses Cedula de 200 reais da Republica Federativa do Brasil sobre superficie clara Economia Salario minimo deve subir para R$ 1.741 em 2027, projeta o governo Mesa do Congresso Nacional em sessão de promulgação de emenda constitucional, com a bandeira do Brasil ao lado do… Trabalho EC 143 muda o BPC: pagamento vale só desde o pedido ao INSS e perícia judicial segue a do instituto Mais lidas da semana últimos 7 diasMega-Sena loterias Caixa Economia Resultado da Mega-Sena 3096: prêmio acumula em R$ 7 milhões Lotofácil loterias Caixa Economia Resultado da Lotofácil 3851: prêmio acumula em R$ 5 milhões Policiais militares do DF, de costas, em sessão solene no plenário do Senado em homenagem ao Dia da PMDF (foto de… Trabalho",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Salário mínimo deve chegar a R$ 1.743 em 2027",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNemVpQTNkT3FWWldwSnc2SjA1RDlwakVqMngzNTljRHVhMjU2WVpmNU51NGJnMVVNazZfeC1pZTAwN2hyQmFnVGhhTlBaQXFKZG9SMkFhUU5HOGZiZkNoWHVVS3B1Y3U5c3NDa21yQ0JPSDRPOHN5RDBaMkYxRXdQakRuNWRkMjR2M3RyNlJLRlJXUmNRaG9RT0t4WlBUOXlp?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2026-12-18",
+          "trecho": "Salário mínimo deve chegar a R$ 1.743 em 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Salário mínimo de R$ 1.743 em 2027: veja o que muda no INSS, PIS/Pasep e outros benefícios",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLThPbDZDOTNqRFZMcUtMd3FIdmR1TWVPSzNiWkNiaTBjT0h3Vm1yX1ByZVY1LXI2WnB3OEk4WXlhMzIwcExZdXpHRHhJSW1VMVVReloxdndyTXBKT2dWVVRsY2JZV2ZLcjlGeVFVSVMwX2hDaFZMenJiSjg0TGNpNEkxU2JOcDlDakUxSE1rSzZTZmpRUVNCMEpmX1d2V3AzdUdFY2lvSE5GVm5JLWREMVNvVjlKNUJ0YWZDc2NfUlVLNkdKM0NoamltY2RlNFB1NmExbTRHY9IB5gFBVV95cUxPVG9WOHhjNkFoTHY4VlA2VFZfcTctaGhCVk85bHIwS2JRaVIyaWpCY1hpYzVlNlN5TlB3eUd6MzJ6UTBJMmpkTnV1N2JsbFhZM3ZkUTgzTmtpS0xPUGhoNTUxZWVpYWcxODg1OHlFNDNDaDVMU1RsMFFQdWlvRG1uRnh3ODZrZmJJYURUOWlSNHprSnFHVTQ5UXdWaXJmNWVkNXhfZldlaXVyNDN5NDZFQXFQY1hWWkZZMXVRaEhKOEo2VUNHWjhiaFJrWnhVemZDcGE2c3FoQ1hhMjYyTDFqMHVqb0NpZw?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-18",
+          "trecho": "Salário mínimo de R$ 1.743 em 2027: veja o que muda no INSS, PIS/Pasep e outros benefícios",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Orçamento fixa salário mínimo em R$ 1.743: como ficam INSS e abono?",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeVRWS0ZhZmd1Z2lEMUtfVHpJWU1YakhnVHM1ZTlsUXd3VFdmejlHdldwVkRRcmhESDJOZHF4UFZCV2pqQlB0cVBLMkhuMXl4WG5kVFo3bXh5WktORUdPMlVSSFdjNnhLVW9EUW1jSXhDTFFKd1VuSkxWbnVYVUFVcUM1S3J4N2FmdGhJRVlweTNFLVROblZFc0p4TTM3ZFdfZkUyMjJ3ellOZzRTTk05dmVtbVBld3pWWGxxSVl3?oc=5",
+          "dominio": "economia.uol.com.br",
+          "data": "2026-12-18",
+          "trecho": "Orçamento fixa salário mínimo em R$ 1.743: como ficam INSS e abono?",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Salário mínimo será de R$ 1.743 em 2027, com reajuste de 7,52%, diz governo",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdmVBNGJickFGcGxWZXhZUU9HZFFWWVZXQlhISU80TExNdjlfcHctRHkxQTdVUEJzNlVCQ3Z2U0pwb2tiM2NaRTVjRkJXVk5CbFd4cDBXdjMzaDB0aGtoMkFENWQzQnVsbXRSY3VhZC1JODJWSFNWQ015cjczem02QmNUT2tadUxndDRhRnBKeHJvZnFxQjQ4?oc=5",
+          "dominio": "metropoles.com",
+          "data": "2026-12-18",
+          "trecho": "Salário mínimo será de R$ 1.743 em 2027, com reajuste de 7,52%, diz governo",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Mais Médicos abre 800 vagas em 588 cidades; bolsa é R$ 14,1 mil",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mais-medicos-abre-800-vagas-em-588-cidades-bolsa-e-r-141-mil",
+      "assunto": "Mais Médicos abre 800 vagas com bolsa de 14,1 mil reais",
+      "editoria": "saúde e ciência",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O programa Mais Médicos abriu vagas (quase 800 vagas) em centenas de cidades (588 cidades), oferecendo bolsa de R$ 14,1 mil.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "tododia.com.br",
+              "Agência Brasil",
+              "folhadoms.com.br",
+              "webtvparacatu.com.br",
+              "noticiatodahora.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O programa Mais Médicos abriu vagas em 121 cidades da Paraíba com bolsa-formação de R$ 14,1 mil.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O programa Mais Médicos abriu quase 800 vagas em 588 cidades, com bolsa de R$ 14,1 mil.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "18/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por várias fontes e matérias recentes do dia 18/12/2026.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Mais Médicos abre quase 800 vagas em 588 cidades, com bolsa de R$ 14,1 mil",
+          "url": "https://tododia.com.br/brasil-mundo/mais-medicos-abre-quase-800-vagas-em-588-cidades-com-bolsa-de-r-141-mil",
+          "dominio": "tododia.com.br",
+          "data": "Fri, 18 Dec 2026 18:00:00 GMT",
+          "trecho": "Mais Médicos abre quase 800 vagas em 588 cidades, com bolsa de R$ 14,1 mil",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Mais Médicos abre vagas em 121 cidades da Paraíba com bolsa-formação de R$ 14,1 mil",
+          "url": "https://g1.globo.com/pb/paraiba/noticia/2026/12/18/mais-medicos-abre-vagas-em-121-cidades-da-paraiba-com-bolsa-formacao-de-r-141-mil.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Fri, 18 Dec 2026 15:00:00 GMT",
+          "trecho": "Mais Médicos abre vagas em 121 cidades da Paraíba com bolsa-formação de R$ 14,1 mil",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Mais Médicos abre 800 vagas em 588 cidades; bolsa é R$ 14,1 mil",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOekxFZ2xwVDMzdlJ1eWprSnZqdHpXSTlMYnhuV3kxZTVJaVJuUUpWems0SWYzdXZqQXBVLVcyTXZzRWZ5MGZUQTN0T3I3dFpaV2ZQOWVfRDNZY2RsTzZDbkJFRGdmbExjYzZKRGdkaW5FWnZHWmxGbFZGbWVFZGJJS2V0VE16NGhjYXd2ZjJaNVRzYUJzdHBpU3hGaFlpOFVPYng3cE1tZWEzSHJidFVNM3B0Y1hZUQ?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2026-12-18",
+          "trecho": "Mais Médicos abre 800 vagas em 588 cidades; bolsa é R$ 14,1 mil",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Mais Médicos Abre 800 Vagas Em 588 Cidades; Bolsa é R$ 14,1 Mil",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcVhFVDlCVThMUE1VSEtXZENRZU8tRWc2Y1UxNUE3V0JUY3F3TXAxR0tHRjF2dG9zUl9Mak51alBZdWNMVGR5WTdNZzZ6N1hvRkNZLVZ1UllkMmdBUnhKUnA3WFVudDY5aHJaMWxZQ0d4Q1IwZ3NsbE8tdmNHVFY4akFvclhRYkFrR2hfb2pNVQ?oc=5",
+          "dominio": "folhadoms.com.br",
+          "data": "2026-12-18",
+          "trecho": "Mais Médicos Abre 800 Vagas Em 588 Cidades; Bolsa é R$ 14,1 Mil",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Mais Médicos abre seleção para quase 800 vagas em 588 municípios com bolsa de R$ 14,1 mil",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQnFFTjZUdUR6VXRPNC1FQk5CQ3M2ZXY0bkdCZ0hod0dNUFZGNkxIdzd3Xy1NYkNDY3IwYTVRT1J4ZXYwRmR6V1pGSXZaN1hOOWZzOTBCV1hxS1VFamYwTy1IRkVqcm9pdmxwcDlERGRiTzcxTUhYb2s3WkZZMEx1REdpYXJ3SEZ0ZjRILUdSMVdOTENjSDd5T1NfRk1Mc19vcEljWWVkUFZXSjZIdWFoMkpRRmlBQkhKcXdhcjdWcUJNcnBKNENxUUNR?oc=5",
+          "dominio": "webtvparacatu.com.br",
+          "data": "2026-12-18",
+          "trecho": "Mais Médicos abre seleção para quase 800 vagas em 588 municípios com bolsa de R$ 14,1 mil",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Mais Médicos abre 800 vagas em 588 cidades com bolsa de R$ 14,1 mil",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaFlFRVBFaHJiVXRzb0ZCTVlvM19YckVQekNmXy0yYlFibm14TTNJaVJHUnBCeHJlZDFCWTYxYWU0ME0wZFM4a09lODBxemp3SmI5Zy00aHdQSVYwbDV6WkExSEdxSVV4bG5lQ0dRclRkRXh3X2dVdXU4NUdmbmJnd2t4X0tQV1BYb3lrVE5XOUZIWlNSRE9vSzRSaEUwUQ?oc=5",
+          "dominio": "noticiatodahora.com.br",
+          "data": "2026-12-18",
+          "trecho": "Mais Médicos abre 800 vagas em 588 cidades com bolsa de R$ 14,1 mil",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Exército dos EUA traça plano para operação militar em Cuba, diz TV; Havana diz ter reforçado defesas",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWVJiTldXQ1BXTnZsc0ZhaW92d25KeWRET2ZwekJvUFBhcjB0SnhPXzdva0RNc0JPZE9pNEZLd2lMQ1hTbnZpZVZnMUVIc2lFZ3k5cU9RTkF2emF1ZFlwV19haE9JWTNKMGFSeElub0ttRGMtZjBzZ1pfaU1OYUtaLXpHMlllVjVDMVM4d0VWb3FkSEdWaTQzOWkzdnZVS1RDbnBJcmY5MjlnTmdlYUUxY1pxTHl3TDgtUFdUYnNvNkV5d9IB0AFBVV95cUxNNFlJczlqLXdUSUtpSTdJTGRHSUlLVFh3RWNOTG9VS3pxa1kzUC1oR1BObU5HNGUzMld3dHplZ0ZqTXQ4OV9RT3poOEVKclhHQXRWNm9FLXRURkstaGpsY2NNNG0zaUhnd1ZXZVZSWEx6MU9WaGF6YzhVdE8zYjNXMmJFMW9lZUtaMWxGekFJbk11N2xWcy1IY2RXVkJoQjU3MmItalpNbU5rV1BobEF1YThfdDZNWmpzbjBxM2xKV29xYW5JOFllaC1mZU1vSy0t?oc=5",
+      "assunto": "EUA traçam plano de ação militar em Cuba e Havana reforça defesas",
+      "editoria": "mundo",
+      "nota": 8,
+      "violencia": true,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Os Estados Unidos realizam planejamento militar para uma possível operação em Cuba.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "euronews.com"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Cuba reforçou sua defesa perante voos de reconhecimento dos Estados Unidos.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "euronews.com"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Os Estados Unidos traçam planos para uma possível operação militar em Cuba, enquanto o governo cubano reforça suas defesas.",
+        "ressalvas": "Detalhes exatos sobre o escopo da operação e a data de execução exata não foram totalmente especificados.",
+        "lados": "Washington impõe novas restrições e realiza planejamento militar; Havana reforça sua preparação militar diante da situação.",
+        "data_do_fato": "17/12/2026 e 18/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, com fontes confiáveis e fato central confirmado por ambas as matérias.",
+        "ajustes": [
+          "rebaixei \"Cuba reforçou sua defesa perante voos de reconheci…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "EUA realizam planejamento militar para possível operação em Cuba ...",
+          "url": "https://www.cnnbrasil.com.br/internacional/eua-realizam-planejamento-militar-para-possivel-operacao-em-cuba-diz-fonte",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Thu, 17 Dec 2026 23:00:00 GMT",
+          "trecho": "EUA planejam ação militar em Cuba até começo de janeiro, dizem fontes · Trump diz que \"algo provavelmente acontecerá em Cuba\" em um futuro próximo · EUA",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Cuba reforça defesa perante voos de reconhecimento dos Estados ...",
+          "url": "https://pt.euronews.com/2026/12/18/cuba-reforca-defesa-perante-voos-de-reconhecimento-dos-estados-unidos-e-ameaca-de-interven",
+          "dominio": "pt.euronews.com",
+          "data": "Fri, 18 Dec 2026 09:00:00 GMT",
+          "trecho": "O reforço da preparação militar coincide com novas restrições de Washington e a libertação de 709 presos, incluindo detidos por motivos políticos.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "STF bloqueia bens e contas do ex-governador Ibaneis Rocha e de Antonio Rueda",
+      "veiculo": "Correio Braziliense",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSFJ3YmwwUzZFaTJNcTExMEF0a2ZiWlphRmVRSS1IWnNEUTRCTWtpSmZ5bDRQaDRQT1htVkJQTGhwQk5IdGx1SGtmV014clVQY2VuRGRZU2NLUG5admYzLWVBbVNLY3dKMDFOZHVzWEhjSE44anB5QUp5T3VsREQxZ0E5UTBpUnpOWDRmclRiR1M3aV9tY0kwNDJVRVZkS1ZBR3pKMTUzWXRIOWhZb2tOaGdJaTR0UERMU25ueU9fZjdjMjdsNGhYbEFzV2N1SUVwemRsNTFNQWN0V3Jx0gHiAUFVX3lxTE9qSGExU25IajN6U1hoekt2XzFINVIxWDVlc1p4c1Bwdms2a0pqeGtsYTVDLXhxU3pNMnlsSjgzOUpVN0N3eFlQUTUwTE9SeFlwVmVZdzE1TjFjVG9CM3BnaW9uWlg2ajJfZTN6by12N3drcDZPWXUwZU5ja2RiYXpJUXNnWWRpZUpoWVdSTVJmMERQeVpueG5ES3pUMk1WNzBLV0t1UkRDaFVTLUxuaG1ZSXdaN0dNeWR0N0xWMFhETG5JVlN0ekJJNXBrVE13RG5ZSzFTeGFyLUpXV0s0Q1l6cnc?oc=5",
+      "assunto": "STF determina bloqueio de contas do ex-governador Ibaneis Rocha",
+      "editoria": "política",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O STF, por meio do ministro André Mendonça, determinou o bloqueio de bens do ex-governador Ibaneis Rocha e de Antonio Rueda.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "Poder360",
+              "Valor",
+              "cartacapital.com.br"
+            ],
+            "reconhecidos": 4
+          }
+        ],
+        "fato_central": "O STF determinou o bloqueio de bens de Ibaneis Rocha e Antonio Rueda, em decisão atribuída ao ministro André Mendonça.",
+        "ressalvas": "Detalhes adicionais sobre o caso Master ou valores exatos bloqueados não constam nas manchetes.",
+        "lados": "",
+        "data_do_fato": "18/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas manchetes de fontes confiáveis na data de hoje.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Caso Master: Mendonça determina o bloqueio de bens de Ibaneis e Rueda",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeTJsRkxuTHBXMDUtUmlsbVFVT29pWkV1cHpVcWhEV3NQcmJXYnpIdW5RQ2pxa3BRa20tREtTeG1qeG51ME1jZHZwVm16N3ZQVjF1em8zSXdkT3c5VllmSVNkQ2J5V21zUjhXWnN6azZrYzdNUzJqTDEtcmFVNjJaZjJnOVFXTVozci02NjU5cks5WUZfUzF5UmRIa0N4MjlUdTlqZnhLekpOb0VUTUZLSjA4aWFjMmt4dkFpaHBwX3BCQlE?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2026-12-18",
+          "trecho": "Caso Master: Mendonça determina o bloqueio de bens de Ibaneis e Rueda",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 2,
+          "titulo": "STF determina bloqueio de bens de Ibaneis Rocha e Antonio Rueda",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObXdEWXdxQXRDX1REZVJTWl9aYy1wOTcwX0dMNlRyaEdJU1czN1IzSFpaZmtOWDlxMUFIazBGT01jZndOUVIwb0N0eG1qNTZZQWNqTHZoM1NnalZkbmhyOGNtQ2pOVXRwamRqVjJyWmp0cjVqdE5pdFd4dkt4WllodTdGYXBqLWZTSUtiYlJ3TDZrcm55YktqYWxReHdya1RCaDBxYTloNEdvQQ?oc=5",
+          "dominio": "poder360.com.br",
+          "data": "2026-12-18",
+          "trecho": "STF determina bloqueio de bens de Ibaneis Rocha e Antonio Rueda",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Mendonça determina bloqueio de bens de Ibaneis Rocha e Antonio Rueda",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa2RRSmJIN1MyRGJRT0ZTaXJHY0dDSFVnbTZ3ZDh1cjJxcEY4aWZoVU5BeUNMVUJIaWtVcmJScElmUExCdUkyQjUtZU5ObjhmQ3NEckpXSG1HYXVQLU1WNk0zczh6NDFpQnVwUnVDbUpZZGR3QjhqMzlVRWtwbDFleFBiQjQ2ZjVHYm9jNEkxOE94Ym1WOWR6d1JWX2dWZUNkR3pTYm5MZjl5SlNDUVV2MXNCM09LUFU0UXpxVlMyS21QZmpx0gHTAUFVX3lxTE1QNk9TMEFHcUZyempGUC1LSndFRjgtN21lVk9rYnFKeWl0bnI3Y01EZjl6blRNd01iRFNjYVVFb0JTRlY2d0s0LUlkNHBlR0w0WEdwdjlaVjVCMi0zd1RDS2gyeW1lbEdSMlVpM3VManhSeVBKNWJtdzFmbDdSdnVIMm96V2NzQ0dJeGd0a2wwUEhWWHFsUzRSbHpDdEFzYTBjYS1SMEM4eHhNdGI0UkVCMnJwYUgtaVBWaG42MENab2hWTU1GZ25xRk1pVnFBZUVRSjg?oc=5",
+          "dominio": "valor.globo.com",
+          "data": "2026-12-18",
+          "trecho": "Mendonça determina bloqueio de bens de Ibaneis Rocha e Antonio Rueda",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "STF determina bloqueio de bens de Ibaneis Rocha e Antônio Rueda",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObjh3SlVYVzJIQU5mejNXSVNKem9VTWlLSWw4QU5Jc1duQkpYTkdWTnZmUlRmVk5fYlU0a1lIM21PNUZYZWxlV05DT2R0cVFLZXVZSURhQmY1VkRydXhmLVFIWnBEcnlKRGJKVUxvaU1JUnlvLUhCVi1UNGpRTjNIdE9MV2tYaUU3U2V4Ykt3RG8weVpGN3Z2TnJPTXRUTWF5YVRteGtuTms?oc=5",
+          "dominio": "cartacapital.com.br",
+          "data": "2026-12-18",
+          "trecho": "STF determina bloqueio de bens de Ibaneis Rocha e Antônio Rueda",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Comprovante do Pix vai mudar.",
+    "gancho_tela": "Mudança no Pix",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Atenção: a partir de primeiro de março de dois mil e vinte e sete, os comprovantes do Pix não terão mais anúncios nem links comerciais. A determinação é do Banco Central, e você continua podendo salvar o comprovante normalmente.",
+        "tela": "Fim dos anúncios nos comprovantes do Pix",
+        "editoria": "economia",
+        "destaque": "Fim de anúncios",
+        "imagens": [
+          "smartphone payment confirmation screen",
+          "mobile banking transaction"
+        ],
+        "imagem_ia": "A smartphone screen displaying a bank transfer confirmation graphic with a green checkmark, placed on a clean wooden table.",
+        "contexto": "nos comprovantes do Pix em 2027",
+        "imagem_prompt": "smartphone payment confirmation screen"
+      },
+      {
+        "noticia": 2,
+        "fala": "E tem mais: o salário mínimo de dois mil e vinte e sete deverá chegar a mil setecentos e quarenta e três reais. A projeção considera a inflação de quatro vírgula oitenta e nove por cento e o ganho real, dependendo ainda de decreto.",
+        "tela": "Salário mínimo projetado em R$ 1.743",
+        "editoria": "economia",
+        "destaque": "R$ 1.743",
+        "imagens": [
+          "brazilian real banknotes",
+          "calculator on financial document"
+        ],
+        "imagem_ia": "A wooden desk with a calculator, a notebook with financial notes, and Brazilian real currency notes spread neatly, sharp focus.",
+        "contexto": "projeção do salário mínimo para 2027",
+        "imagem_prompt": "brazilian real banknotes"
+      },
+      {
+        "noticia": 3,
+        "fala": "Na saúde, o programa Mais Médicos abriu quase oitocentas vagas em quinhentas e oitenta e oito cidades, com bolsa de quatorze mil e cem reais.",
+        "tela": "Mais Médicos abre quase 800 vagas",
+        "editoria": "saúde e ciência",
+        "destaque": "800 vagas",
+        "imagens": [
+          "stethoscope on doctor desk",
+          "modern hospital corridor blurred"
+        ],
+        "imagem_ia": "A clean modern medical stethoscope resting on a white desk next to a medical folder in a bright hospital room, blurred background.",
+        "contexto": "",
+        "imagem_prompt": "stethoscope on doctor desk"
+      },
+      {
+        "noticia": 4,
+        "fala": "No mundo: os Estados Unidos traçam planos para uma possível operação militar em Cuba. Em resposta, o governo cubano reforça as defesas do país.",
+        "tela": "EUA planejam possível operação em Cuba",
+        "editoria": "mundo",
+        "destaque": "Tensão EUA-Cuba",
+        "imagens": [
+          "havana malecon cuba street view"
+        ],
+        "imagem_ia": "havana malecon cuba street view",
+        "contexto": "",
+        "imagem_prompt": "havana malecon cuba street view"
+      }
+    ],
+    "titulo": "Comprovantes do Pix mudam em 2027 | Giro 60",
+    "descricao": "Confira as novas regras do Banco Central para os comprovantes do Pix a partir de 2027, as projeções para o salário mínimo e outras notícias do dia.",
+    "pergunta": "O que você acha da mudança nos comprovantes do Pix? 👇",
+    "hashtags": [
+      "pix",
+      "economia",
+      "bancocentral",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 63,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-18T18:37:24.722Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-18T18:52:52.377Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- impacto "
+    },
+    {
+      "ts": "2026-12-18T18:53:47.450Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-18T18:53:52.943Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-18T18:53:52.945Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-18T18:53:52.946Z",
+      "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-18T19:03:47.865Z",
+      "acao": "revisor: refazer vídeo (no vídeo: Aos 16 segundos, a imagem mostra um símbolo R$ enorme de fundo sem relação direta com a notícia sobre o valor exato do salário mínimo. · no )"
+    },
+    {
+      "ts": "2026-12-18T19:10:40.269Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-18T19:10:40.272Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-18T19:10:40.274Z",
+      "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-18T19:11:01.976Z",
+      "acao": "agendado para 2026-12-18T21:30:00.000Z"
+    },
+    {
+      "ts": "2026-12-18T19:11:05.362Z",
+      "acao": "tiktok agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-18T19:11:06.503Z",
+      "acao": "youtube agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-18T21:30:54.612Z",
+      "acao": "publicado no instagram"
+    },
+    {
+      "ts": "2026-12-18T21:31:03.811Z",
+      "acao": "publicado no facebook"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: abertura: Abertura é uma frase curta sobre um assunto em vez de trazer o fato mais forte do giro ou apresentar o panorama geral dos destaques."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: abertura: Abertura é uma frase curta sobre um assunto em vez de trazer o fato mais forte do giro ou apresentar o panorama geral dos destaques."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (2 problemas)",
+      "ajustar (2 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-18T18:53:52.943Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-18T18:53:52.945Z",
+  "producao_pedida": "2026-12-18T19:03:47.865Z",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: Aos 16 segundos, a imagem mostra um símbolo R$ enorme de fundo sem relação direta com a notícia sobre o valor exato do salário mínimo.",
+      "no vídeo: Aos 44 segundos, a imagem mostra um avião militar moderno genérico que não representa especificamente a tensão atual entre EUA e Cuba."
+    ],
+    "trocas": [
+      {
+        "cena": 4,
+        "termos": "havana malecon cuba street view"
+      }
+    ],
+    "sem_imagem": []
+  },
+  "imagens_recusadas": [
+    "openverse:4d49da91-3c63-4edf-aa85-bfc5c8b87bf7",
+    "pixabay:63211"
+  ],
+  "video": {
+    "produzido_em": "2026-12-18T19:10:40.269Z",
+    "duracao": 51.208333,
+    "tamanho_mb": 5.1,
+    "file_id": "BAACAgEAAxkDAAIBPGslhS9u8_HNYOxK3ifuU_8uy3xLAAJ6DwACYxgwRS1idIn-YRumPQQ",
+    "telegram_msg": 316,
+    "prompts": [
+      "stethoscope on doctor desk",
+      "modern hospital corridor blurred",
+      "havana malecon cuba street view",
+      "havana malecon cuba street view"
+    ],
+    "minutos_producao": 5.8,
+    "voz": "Kokoro (reserva: Gemini (voz): resposta sem áudio)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [
+        {
+          "id": "agencia:https://imagens.ebc.com.br/fBVRqkht4p75tGZWP6WZc1lDvwA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/04/24/_d6a1629.jpg?itok=ab3FgB4T",
+          "banco": "agencias",
+          "credito": "Foto: Fernando Frazão/Agência Brasil",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        },
+        {
+          "id": "openverse:93110fac-b96b-4335-8a05-14885709ac41",
+          "banco": "openverse",
+          "credito": "Carlos Ebert / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        }
+      ],
+      [
+        {
+          "id": "openverse:19fbeabe-a390-4e87-995c-e209f79a8297",
+          "banco": "openverse",
+          "credito": "Richard Hurd / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:baf193e0-c537-4076-a2c8-64192de39f09",
+          "banco": "openverse",
+          "credito": "Effervescing Elephant / CC BY-SA 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Foto: Fernando Frazão/Agência Brasil",
+      "Carlos Ebert / CC BY 2.0",
+      "Richard Hurd / CC BY 2.0",
+      "Effervescing Elephant / CC BY-SA 2.0"
+    ],
+    "aprovado_em": "2026-12-18T19:10:40.272Z"
+  },
+  "mensagens": [
+    316
+  ],
+  "buffer_auto": {
+    "tiktok": {
+      "id": "6b2585496fd6c774bcc37345",
+      "quando": "2026-12-18T21:30:00.000Z",
+      "conta": "canalgiro60",
+      "criado_em": "2026-12-18T19:11:05.362Z"
+    },
+    "youtube": {
+      "id": "6b25854ae7c97fdf6b2cf77d",
+      "quando": "2026-12-18T21:30:00.000Z",
+      "conta": "Giro 60",
+      "criado_em": "2026-12-18T19:11:06.503Z"
+    }
+  },
+  "redes": {
+    "instagram": {
+      "id": "17943072258125451",
+      "permalink": "https://www.instagram.com/reel/DhGuQnxRYYd/",
+      "quando": "2026-12-18T21:30:46+0000"
+    },
+    "facebook": {
+      "id": "2183298352311690",
+      "permalink": "https://www.facebook.com/reel/2183298352311690/",
+      "quando": "2026-12-18T21:31:03.811Z"
+    }
+  }
+}

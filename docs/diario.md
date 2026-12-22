@@ -108,3 +108,22 @@
 - A despedida tinha tela própria e parada (~5 s sem notícia) e o vídeo escurecia até o preto: no loop, corte seco. Agora (`fechamento.modo: junto`) a fala da despedida vai por cima da ÚLTIMA notícia: a imagem e o título continuam e a chamada (texto da tela da série + botão pulsando) entra no topo da área segura. A imagem não escurece mais no fim (o som segue com fade curto).
 - Para copiar: `animacao.juntarFechamento` (pura), `cena.chamada` na `linhaDoTempo`, `htmlChamada` em `visual.js` (vídeo e plano B), `video.filtroImagem` sem fade e a seção `fechamento` no config.yml (modo, botão, frase). `modo: tela` volta à tela própria. Resumo da semana (deitado) não muda.
 - Falas e textos das séries (SERIES, FECHAMENTO_FALA) não foram tocados. 129 testes.
+
+## 20/12/2026 — [motor] filmagem: FFmpeg que não abre não derruba mais o robô; push com 4 tentativas
+- O `robo/animacao.js` estava na versão antiga: se o FFmpeg não abrisse (`spawn ffmpeg ENOENT`) ou saísse no meio (`EPIPE`), o erro estourava solto e derrubava o robô sem o plano B (telas paradas). Veio a versão do VARzeiro (#10): erro volta para a produção e o FFmpeg só é morto se estiver vivo (o `kill(0)` que congelava a máquina). +1 teste (111).
+- 30 workflows dos 4 robôs (e-voce, giro60, sabia-nao, varzeiro) salvavam com `git pull --rebase && git push` UMA vez só: se outro robô salvasse no meio ou a rede do GitHub caísse (fafito, 18/12: "GnuTLS recv error"), o trabalho da rodada se perdia.
+- Agora são até 4 tentativas (espera 5, 10, 15, 20 s; desfaz rebase com conflito antes de tentar de novo). Se as 4 falharem, o aviso no Telegram sai como antes.
+
+## 21/12/2026 — feeds a mais e leitor do UOL
+- Pedido do Igor. Entraram: g1 Principais, UOL Notícias e UOL Economia (BBC e Google Notícias já estavam).
+- O UOL manda data em português e acento em ISO-8859-1: o leitor ignorava o feed inteiro sem avisar. Corrigido em `lerRss` e `lerFeed`.
+- Reuters ficou de fora: não consegui testar o feed direto, e pelo Google Notícias vieram 4 itens, o primeiro sem título. NewsAPI/GNews não entraram: pedem chave e o plano grátis tem restrições.
+
+## 21/12/2026 — [motor] proteções da fábrica no vídeo pronto (só avisam)
+- `robo/fabrica.js`, igual em todos os canais: primeiro/último quadro preto, imagem parada por 5 s ou mais, volume e pico medidos no MP4. ~10 s por vídeo.
+- Não barra nada: vira a linha "🏭 Só aviso" no Telegram e `avisos_fabrica` na pauta. Depois de uma semana de medidas, decidir o que passa a refazer o vídeo.
+- Calibrado com 6 Reels reais do Jararaca (nenhum alarme) e 3 vídeos com defeito de propósito (todos pegos); zoom lento não conta como parado.
+
+## 22/12/2026 — quadro 0, área segura e tela final entram no ar (pedido 3 aproveitado, OK do Igor)
+- Itens 1 a 5 da auditoria de 12/12 juntados à versão principal; o fundo da chamada final ficou opaco (o número da notícia aparecia por trás).
+- Para voltar à tela final antiga: `fechamento.modo: tela` no config.yml.

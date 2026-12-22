@@ -1,0 +1,415 @@
+{
+  "id": "G261219-5",
+  "criada_em": "2026-12-19T13:48:47.389Z",
+  "status": "video_aprovado",
+  "categoria": "viral",
+  "edicao": {
+    "nome": "checagem do viral",
+    "texto": "12:30",
+    "publicar_em": "2026-12-19T15:30:00.000Z",
+    "formato": "viral",
+    "largada": "2026-12-19T13:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-19T22:48:47.389Z",
+  "tema": "B3 vai pagar mais de R$ 900 milhões em juros sobre capital",
+  "noticias": [
+    {
+      "manchete": "B3 vai pagar mais de R$ 900 milhões em juros sobre capital em janeiro",
+      "veiculo": "UOL Economia",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVm0tNGFYWEd2aTNkLURfbnVLUlNpMjhKLVJXU1hNZERKbnJJRGRKMTF2b29qUXN3Qjd3QlFKaUFJQzI3aGhMdkxGUFVvZ3FodEVBeXkzYWJrcG80Ri1ma1Y3bnE1aFQ2OG5nYVdGWGdQYnpJMm1zUWQ0MWhmbWQ1SlRzM3ZyS0VFVXIyT0pZSVNRQ3N6VURsQXVRMFFkem1hbHhnbGNERC1nUQ?oc=5",
+      "assunto": "B3 vai pagar mais de R$ 900 milhões em juros sobre capital",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O conselho de administração da B3 aprovou pagamentos de juros sobre capital próprio em janeiro em valor superior a R$ 900 milhões.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "InfoMoney"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A aprovação do pagamento pela B3 ocorreu segundo informações divulgadas em 18 de dezembro de 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "InfoMoney"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O conselho de administração da B3 aprovou o pagamento de mais de R$ 900 milhões em juros sobre capital próprio (JCP) com previsão para janeiro.",
+        "ressalvas": "As matérias 1 e 2 apenas iniciam a frase sobre o valor total sem detalhar o valor exato por ação ou a data precisa de pagamento em janeiro no trecho disponível.",
+        "lados": "",
+        "data_do_fato": "18/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por duas fontes jornalísticas confiáveis e recentes da mesma data, sem extrapolações.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "B3 vai pagar mais de R$ 900 milhões em juros sobre capital em janeiro",
+          "url": "https://economia.uol.com.br/noticias/reuters/2026/12/18/b3-vai-pagar-mais-de-r900-mi-em-jcp-em-janeiro.htm",
+          "dominio": "economia.uol.com.br",
+          "data": "Sat, 19 Dec 2026 02:00:00 GMT",
+          "trecho": "SÃO PAULO, 18 Dez (Reuters) - O conselho de administração da B3 aprovou pagamentos de juros sobre capital próprio em janeiro que ficam perto de um valor",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "B3 (B3SA3) vai pagar mais de R$ 900 milhões em JCP em janeiro",
+          "url": "https://www.infomoney.com.br/mercados/b3-b3sa3-vai-pagar-mais-de-r-900-milhoes-em-jcp-em-janeiro",
+          "dominio": "infomoney.com.br",
+          "data": "Fri, 18 Dec 2026 21:00:00 GMT",
+          "trecho": "SÃO PAULO, ⁠18 Dez (Reuters) – ⁠O conselho de ‌administração da B3 (B3SA3) aprovou pagamentos de juros ‌sobre capital próprio em janeiro que ficam perto de",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Tempo real: Ibovespa acompanha recuperação de NY e fecha em alta; dólar sobe a R$ 5,77 – Money Times",
+          "url": "https://www.moneytimes.com.br/tempo-real-16-12-26-lils",
+          "dominio": "moneytimes.com.br",
+          "data": "Wed, 16 Dec 2026 09:00:00 GMT",
+          "trecho": "A Motiva (MOTV3) anunciou nesta quarta-feira (16) que seu conselho de administração aprovou a distribuição de R$ 279 milhões em juros sobre o capital próprio (JCP), em meio à turbulência envolvendo a concessão das linhas 8-Diamante e 9-Esmeralda de trens metropolitanos de São Paulo. [...] O valor corresponde a R$ 0,13889530415 por ação ordinária, considerando o montante bruto. Após os descontos tributários estimados pela companhia, o pagamento será de R$ 0,11958885688 por papel, totalizando R$ 240,2 milhões líquidos.",
+          "completo": "A Motiva (MOTV3) anunciou nesta quarta-feira (16) que seu conselho de administração aprovou a distribuição de R$ 279 milhões em juros sobre o capital próprio (JCP) , em meio à turbulência envolvendo a concessão das linhas 8-Diamante e 9-Esmeralda de trens metropolitanos de São Paulo. O valor corresponde a R$ 0,13889530415 por ação ordinária, considerando o montante bruto. Após os descontos tributários estimados pela companhia, o pagamento será de R$ 0,11958885688 por papel, totalizando R$ 240,2 milhões líquidos.",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Compra de eletrodomésticos e móveis não cancela Bolsa Família, ao contrário do que alega vídeo",
+      "veiculo": "Estadão Verifica",
+      "link": "https://www.estadao.com.br/estadao-verifica/compra-eletrodomesticos-moveis-nao-cancela-bolsa-familia/",
+      "assunto": "Compra de eletrodomésticos e móveis não cancela o benefício do Bolsa Família.",
+      "editoria": "Brasil",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A compra de eletrodomésticos e móveis por beneficiários não cancela o Bolsa Família por si só.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "mixvale.com.br",
+              "Estadão"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Um vídeo nas redes sociais alega incorretamente que tal aquisição cancelaria o benefício.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Estadão"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A compra de eletrodomésticos e móveis não cancela o benefício do Bolsa Família, ao contrário do que alega vídeo verificado.",
+        "ressalvas": "O limite de renda familiar por pessoa continua sendo o critério determinante para a manutenção no programa.",
+        "lados": "",
+        "data_do_fato": "18/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, confirmada pelas matérias fornecidas e desmente boatos disseminados em vídeos.",
+        "ajustes": [
+          "rebaixei \"Um vídeo nas redes sociais alega incorretamente qu…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Compra de móveis não cancela Bolsa Família por si só",
+          "url": "https://www.mixvale.com.br/2026/12/19/compra-de-moveis-nao-cancela-bolsa-familia-por-si-so",
+          "dominio": "mixvale.com.br",
+          "data": "Sat, 19 Dec 2026 13:00:00 GMT",
+          "trecho": "Beneficiários do Bolsa Família não perdem o benefício apenas por comprar eletrodomésticos ou móveis, segundo o entendimento divulgado em verificações sobre",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Compra de eletrodomésticos e móveis não cancela Bolsa Família, ao contrário do que alega vídeo",
+          "url": "https://www.estadao.com.br/estadao-verifica/compra-eletrodomesticos-moveis-nao-cancela-bolsa-familia",
+          "dominio": "estadao.com.br",
+          "data": "Fri, 18 Dec 2026 19:00:00 GMT",
+          "trecho": "Regras de concessão e manutenção do benefício não mencionam posse de bens; visita domiciliar de assistentes sociais tem objetivo de acompanhamento e",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "A B3 vai pagar mais de novecentos milhões de reais?",
+    "gancho_tela": "B3 vai pagar mais de *novecentos milhões*?",
+    "titulo": "B3 vai pagar mais de 900 milhões? | Giro 60",
+    "descricao": "O conselho de administração da B3 aprovou o pagamento de mais de R$ 900 milhões em juros sobre capital próprio para janeiro.",
+    "pergunta": "Você recebeu essa notícia sobre a B3? 👇",
+    "hashtags": [
+      "b3",
+      "economia",
+      "investimentos",
+      "mercado"
+    ],
+    "cenas": [
+      {
+        "fala": "O conselho de administração da B3 aprovou o pagamento de juros sobre capital próprio. O valor total supera novecentos milhões de reais segundo os dados oficiais da companhia.",
+        "tela": "Conselho da B3 aprova pagamento de *juros*.",
+        "destaque": "R$ 900 milhões",
+        "imagens": [
+          "stock market chart",
+          "financial building glass"
+        ],
+        "imagem_ia": "A modern glass corporate building exterior showing reflection of financial charts and city lights.",
+        "contexto": "Valor aprovado pelo conselho de administração",
+        "noticia": 2,
+        "editoria": "economia",
+        "capitulo": "O susto",
+        "imagem_prompt": "stock market chart"
+      },
+      {
+        "fala": "Segundo informações divulgadas em dezoito de dezembro de dois mil e vinte e seis, a aprovação ocorreu oficialmente. O montante superior a novecentos milhões de reais tem previsão de pagamento para o mês de janeiro.",
+        "tela": "Pagamento confirmado para o mês de *janeiro*.",
+        "destaque": "R$ 900 milhões",
+        "imagens": [
+          "business meeting room",
+          "calculator and money"
+        ],
+        "imagem_ia": "A close up of a wooden office desk with a calculator showing numbers and financial documents.",
+        "contexto": "Montante superior aprovado em dezembro",
+        "noticia": 2,
+        "editoria": "economia",
+        "capitulo": "A explicação",
+        "imagem_prompt": "business meeting room"
+      },
+      {
+        "fala": "A distribuição ocorre na forma de juros sobre capital próprio conforme a deliberação corporativa. O cronograma estabelece a previsão do repasse para o primeiro mês do ano.",
+        "tela": "Medida beneficia diretamente os *acionistas*.",
+        "destaque": "Janeiro",
+        "imagens": [
+          "calendar dates close up",
+          "digital tablet finance"
+        ],
+        "imagem_ia": "A digital calendar on a tablet screen showing the month of January with highlighted dates.",
+        "contexto": "Previsão oficial para o pagamento",
+        "noticia": 2,
+        "editoria": "economia",
+        "capitulo": "Até onde vai",
+        "imagem_prompt": "calendar dates close up"
+      },
+      {
+        "fala": "Para quem investe, a movimentação representa o recebimento de proventos previstos pela companhia. Acompanhe sempre os comunicados oficiais divulgados pela empresa. Manda esse vídeo pra quem recebeu essa história. E segue o Giro 60.",
+        "tela": "Acompanhe os comunicados *oficiais* da empresa.",
+        "destaque": "B3",
+        "imagens": [
+          "smartphone screen finance",
+          "investor checking app"
+        ],
+        "imagem_ia": "A person holding a smartphone showing financial graphs and investment portfolio applications.",
+        "contexto": "Empresa responsável pelo pagamento aprovado",
+        "noticia": 2,
+        "editoria": "economia",
+        "capitulo": "O que muda",
+        "imagem_prompt": "smartphone screen finance"
+      }
+    ],
+    "fechamento_fala": "Manda esse vídeo pra quem recebeu essa história. E segue o Giro 60.",
+    "fechamento_tela": "Manda pra quem *recebeu*",
+    "serie": "Checagem do viral",
+    "formato": "viral"
+  },
+  "duracao_estimada": 60,
+  "alertas": [
+    "duração estimada de 60 s, fora da faixa de 70 a 110 s",
+    "número em algarismo na fala (a voz precisa de número por extenso): \"A B3 vai pagar mais de novecentos milhões de reais?\""
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-19T13:48:47.389Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-19T13:51:10.346Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-19T13:51:25.442Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-19T13:52:04.830Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-19T13:52:04.832Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-19T13:52:04.833Z",
+      "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-19T13:54:22.441Z",
+      "acao": "revisor: refazer vídeo (curto demais: 52.2 s)"
+    },
+    {
+      "ts": "2026-12-19T13:57:58.477Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-19T13:57:58.480Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-19T13:57:58.481Z",
+      "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-19T13:58:19.445Z",
+      "acao": "agendado para 2026-12-19T15:30:00.000Z"
+    },
+    {
+      "ts": "2026-12-19T13:58:22.340Z",
+      "acao": "tiktok agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-19T13:58:23.008Z",
+      "acao": "youtube agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-19T15:31:32.814Z",
+      "acao": "publicado no instagram"
+    },
+    {
+      "ts": "2026-12-19T15:31:42.904Z",
+      "acao": "publicado no facebook"
+    }
+  ],
+  "descartes_edicao": 3,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: notícia 3: CENA 3 repete a mesma informação de pagamento de juros sobre capital próprio já abordada nas cenas anteriores; remova a cena ou traga um dado novo."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): duração estimada de 60 s, fora da faixa de 70 a 110 s",
+      "ficou assim (forma, não conteúdo): número em algarismo na fala (a voz precisa de número por extenso): \"A B3 vai pagar mais de novecentos milhões de reais?\"",
+      "ficou assim (forma, não conteúdo): revisor: notícia 3: CENA 3 repete a mesma informação de pagamento de juros sobre capital próprio já abordada nas cenas anteriores; remova a cena ou traga um dado novo."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (6 problemas)",
+      "ajustar (6 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-19T13:52:04.830Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-19T13:52:04.832Z",
+  "producao_pedida": "2026-12-19T13:54:22.441Z",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "curto demais: 52.2 s"
+    ],
+    "trocas": [],
+    "sem_imagem": []
+  },
+  "imagens_recusadas": [],
+  "video": {
+    "produzido_em": "2026-12-19T13:57:58.477Z",
+    "duracao": 51.458333,
+    "tamanho_mb": 3.5,
+    "file_id": "BAACAgEAAxkDAAIBPmsmjWXGcG22bVtQMTQ80BJsVvfjAAK1CQACJN4wRfqBmW2tEro0PQQ",
+    "telegram_msg": 318,
+    "prompts": [],
+    "minutos_producao": 1.6,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [
+      "curto demais: 51.5 s"
+    ],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "creditos": [],
+    "aprovado_em": "2026-12-19T13:57:58.480Z"
+  },
+  "mensagens": [
+    318
+  ],
+  "buffer_auto": {
+    "tiktok": {
+      "id": "6b268d7ebd21f8f7dd201181",
+      "quando": "2026-12-19T15:30:00.000Z",
+      "conta": "canalgiro60",
+      "criado_em": "2026-12-19T13:58:22.340Z"
+    },
+    "youtube": {
+      "id": "6b268d7ef5ecdd771cc8f26e",
+      "quando": "2026-12-19T15:30:00.000Z",
+      "conta": "Giro 60",
+      "criado_em": "2026-12-19T13:58:23.008Z"
+    }
+  },
+  "redes": {
+    "instagram": {
+      "id": "18445725211198612",
+      "permalink": "https://www.instagram.com/reel/DhIp7M9haQZ/",
+      "quando": "2026-12-19T15:31:26+0000"
+    },
+    "facebook": {
+      "id": "1701885151592983",
+      "permalink": "https://www.facebook.com/reel/1701885151592983/",
+      "quando": "2026-12-19T15:31:42.904Z"
+    }
+  }
+}

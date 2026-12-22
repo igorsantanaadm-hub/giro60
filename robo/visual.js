@@ -124,7 +124,7 @@ body{font-family:Archivo,'Liberation Sans',Arial,sans-serif;color:${COR.branco};
 .semfoto{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:230px;font-weight:900;opacity:.25}
 .legenda{position:absolute;left:${SEG.esquerda}px;right:${MARGEM_DIR}px;top:1010px;height:230px;display:flex;align-items:center;justify-content:center}
 .chamada{position:absolute;left:${SEG.esquerda}px;right:${MARGEM_DIR}px;top:${SEG.topo + 72}px;min-height:200px;z-index:6;
-  background:rgba(7,20,40,.95);border-left:10px solid ${COR.vermelho};border-radius:14px;padding:24px 28px;
+  background:#071426;border-left:10px solid ${COR.vermelho};border-radius:14px;padding:24px 28px;
   display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:18px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
 .chamada .ch-t{font-size:58px;font-weight:900;line-height:1.05;letter-spacing:-.5px}
 .chamada .ch-b{font-size:40px;font-weight:900;letter-spacing:2px;color:#fff;background:${COR.vermelho};padding:10px 30px;border-radius:60px}

@@ -1,0 +1,195 @@
+{
+  "id": "G261219-4",
+  "criada_em": "2026-12-19T13:45:53.990Z",
+  "status": "descartada",
+  "categoria": "viral",
+  "edicao": {
+    "nome": "checagem do viral",
+    "texto": "12:30",
+    "publicar_em": "2026-12-19T15:30:00.000Z",
+    "formato": "viral",
+    "largada": "2026-12-19T13:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-19T22:45:53.990Z",
+  "tema": "Simulação mostra quanto prêmio de R$ 1 bilhão da Mega da Virada rende na poupança e no Tesouro",
+  "noticias": [],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Ministério da Saúde entrega vacinas contra mpox em São Paulo.",
+    "gancho_tela": "Vacina contra *mpox* em SP",
+    "titulo": "Vacina mpox Sao Paulo frascos e doses | Giro 60",
+    "descricao": "Ministério da Saúde entrega três mil frascos de vacina contra mpox ao estado de São Paulo para ampliar imunização.",
+    "pergunta": "Você recebeu essa notícia? 👇",
+    "hashtags": [
+      "mpox",
+      "vacina",
+      "saude"
+    ],
+    "cenas": [
+      {
+        "fala": "Circula nas redes sociais a informação sobre a nova entrega de vacinas contra a mpox para o estado de São Paulo. Muita gente quer saber como vai funcionar a distribuição dos imunizantes na região. A repercussão gerou dúvidas sobre a quantidade e o destino exato do material enviado pelas autoridades federais.",
+        "tela": "Vacina contra *mpox* em SP",
+        "destaque": "",
+        "imagens": [
+          "medical supplies box",
+          "hospital corridor",
+          "vaccine vial"
+        ],
+        "imagem_ia": "A smartphone screen showing blurred social media messages about vaccine distribution.",
+        "contexto": "",
+        "noticia": 2,
+        "editoria": "saúde e ciência",
+        "capitulo": "O susto",
+        "imagem_prompt": "medical supplies box"
+      },
+      {
+        "fala": "Segundo o Ministério da Saúde, o estado de São Paulo recebeu três mil frascos de vacina contra a mpox. A entrega oficial ocorreu para permitir a ampliação da imunização no território paulista. A medida busca reforçar o estoque disponível para atender à demanda mapeada pelo governo.",
+        "tela": "Três mil *frascos* entregues",
+        "destaque": "",
+        "imagens": [
+          "science laboratory",
+          "medical refrigerator",
+          "health center"
+        ],
+        "imagem_ia": "A medical laboratory refrigerator with vaccine storage boxes inside.",
+        "contexto": "",
+        "noticia": 2,
+        "editoria": "saúde e ciência",
+        "capitulo": "A explicação",
+        "imagem_prompt": "science laboratory"
+      },
+      {
+        "fala": "As manchetes divergem na interpretação entre frascos e doses, já que cada frasco pode render múltiplas aplicações. Essa diferença técnica altera a contagem final de pessoas que podem ser atendidas com o lote enviado.",
+        "tela": "Frascos versus *doses*",
+        "destaque": "",
+        "imagens": [
+          "syringe and vial",
+          "doctor hands",
+          "medical chart"
+        ],
+        "imagem_ia": "A close-up of medical research documents and charts on a desk.",
+        "contexto": "",
+        "noticia": 2,
+        "editoria": "saúde e ciência",
+        "capitulo": "Até onde vai",
+        "imagem_prompt": "syringe and vial"
+      },
+      {
+        "fala": "O envio do material altera o planejamento logístico da saúde estadual com a chegada dos novos insumos. A definição sobre a aplicação segue as normas técnicas divulgadas pelos órgãos competentes.",
+        "tela": "O que muda na *distribuição*",
+        "destaque": "",
+        "imagens": [
+          "health clinic sign",
+          "calendar date",
+          "medical cross"
+        ],
+        "imagem_ia": "A calendar page with a highlighted date for medical immunization.",
+        "contexto": "",
+        "noticia": 2,
+        "editoria": "saúde e ciência",
+        "capitulo": "O que muda",
+        "imagem_prompt": "health clinic sign"
+      }
+    ],
+    "fechamento_fala": "Manda esse vídeo pra quem recebeu essa história. E segue o Giro 60.",
+    "fechamento_tela": "Manda pra quem *recebeu*",
+    "serie": "Checagem do viral",
+    "formato": "viral"
+  },
+  "duracao_estimada": 75,
+  "alertas": [
+    "detalhe sem fonte: notícia 2: a menção a que o envio do material altera o planejamento logístico da saúde estadual com a chegada dos novos insumos",
+    "impacto sem fonte: notícia 2: O envio do material altera o planejamento logístico da saúde estadual com a chegada dos novos insumos."
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-19T13:45:53.990Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-19T13:47:32.565Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-19T13:47:48.781Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- palavra "
+    },
+    {
+      "ts": "2026-12-19T13:47:54.482Z",
+      "acao": "revisor: cortou Simulação mostra quanto prêmio de R$ 1 bilhão da Mega da Virada rende na poupança e no Tesouro"
+    },
+    {
+      "ts": "2026-12-19T13:48:06.075Z",
+      "acao": "ajuste: Algumas notícias foram CORTADAS pelo editor e não existem mais. Monte o giro só com as notícias da lista, com abertura n"
+    },
+    {
+      "ts": "2026-12-19T13:48:22.113Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-19T13:48:26.671Z",
+      "acao": "revisor: cortou Ministério da Saúde distribui milhares de doses de vacina contra Mpox para São Paulo."
+    },
+    {
+      "ts": "2026-12-19T13:48:26.672Z",
+      "acao": "revisor: descartar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-19T13:48:26.672Z",
+      "acao": "descartada pelo editor"
+    }
+  ],
+  "descartes_edicao": 2,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: notícia 1: A CENA 1 trata o fato como um boato de rede social dizendo que circula nas redes sociais, quando é uma entrega oficial confirmada."
+    ],
+    "decisao": "descartar",
+    "motivos": [
+      "detalhe sem fonte: notícia 2: a menção a que o envio do material altera o planejamento logístico da saúde estadual com a chegada dos novos insumos",
+      "impacto sem fonte: notícia 2: O envio do material altera o planejamento logístico da saúde estadual com a chegada dos novos insumos.",
+      "depois do corte sobraram só 0 notícia(s)"
+    ],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (2 problemas)",
+      "ajustar (3 problemas)",
+      "cortar (2 problemas)",
+      "ajustar (4 problemas)",
+      "cortar (2 problemas)",
+      "descartar"
+    ],
+    "em": "2026-12-19T13:48:26.672Z"
+  },
+  "versao": 5,
+  "cortadas": [
+    {
+      "n": 1,
+      "assunto": "Simulação mostra quanto prêmio de R$ 1 bilhão da Mega da Virada rende na poupança e no Tesouro",
+      "manchete": "Mega da Virada: quanto R$ 1 bilhão rende todo mês na poupança e no Tesouro",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcE5zSWhkcG9aN2VwajdzQ2hTZ0dyTXAwd19TR2xFTFdjNzFTdGFodUtWM096bkg1cGJ4MVd4ZkhsczlvOW80Ujh2NlZwcjV0c0ctekhfMU81QUF5eE1CZkJTMkIyNGRUVTRjZGJYOHgwVjM5X0hJR29jNUZTUGViWEVjN1ljRmNJZ0lVbi1rcFFnRElpYS1OcHl4LS1QcXl0YmtaU0hRQUV1Zzg1SlRXb0dic2N4VHNSdHozOHFFcFBETTV2RmhvUHd3cS0ybjNlTDNtdA?oc=5",
+      "veiculo": "UOL Economia",
+      "editoria": "economia",
+      "motivos": [
+        "detalhe sem fonte: notícia 1: Na fala da CENA 2, a menção de que as simulações detalham o \"ganho mensal exato\" contrasta com as ressalvas de que se trata de uma simulação teórica com limites e tetos não totalmente contabilizados no ganho puro, mas não há contradição factual direta além do termo 'exato'.",
+        "opinião/adjetivo: notícia 1: Na fala da CENA 4, a frase \"Para quem planeja tentar a sorte na loteria, o estudo serve apenas como uma demonstração teórica de ganhos potenciais\" traz um juízo que extrapola os fatos checados."
+      ]
+    },
+    {
+      "n": 2,
+      "assunto": "Ministério da Saúde distribui milhares de doses de vacina contra Mpox para São Paulo.",
+      "manchete": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
+      "veiculo": "Agência Brasil",
+      "editoria": "saúde e ciência",
+      "motivos": [
+        "detalhe sem fonte: notícia 2: a menção a que o envio do material altera o planejamento logístico da saúde estadual com a chegada dos novos insumos",
+        "impacto sem fonte: notícia 2: O envio do material altera o planejamento logístico da saúde estadual com a chegada dos novos insumos."
+      ]
+    }
+  ],
+  "cortes": 2
+}

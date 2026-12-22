@@ -1,0 +1,725 @@
+{
+  "id": "G261220-1",
+  "criada_em": "2026-12-20T08:37:19.227Z",
+  "status": "video_aprovado",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2026-12-20T10:30:00.000Z",
+    "largada": "2026-12-20T08:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-20T17:37:19.227Z",
+  "tema": "LCI, LCA e outros perdem isenção de Imposto de Renda em 2027 · Novas regras do Pix em 2027 mudam transferências para usuários · Aproximação do Ebola de megacidade no Congo gera alerta global · Defesa Civil emite novo alerta de temporal com ventos fortes no Rio",
+  "noticias": [
+    {
+      "manchete": "LCI, LCA e outros perdem isenção de Imposto de Renda em 2027; veja o que muda nos investimentos",
+      "veiculo": "g1 Política",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/20/lci-lca-e-outros-perdem-isencao-de-imposto-de-renda-em-2027-veja-o-que-muda-nos-investimentos.ghtml",
+      "assunto": "LCI, LCA e outros perdem isenção de Imposto de Renda em 2027",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "LCI, LCA e outros títulos perdem a isenção de Imposto de Renda em 2027 conforme nova lei sancionada.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "investnews.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O governo federal estabeleceu a cobrança de 5% de Imposto de Renda sobre novos títulos.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Aplicações emitidas até o fim de 2026 seguem com a regra anterior.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "LCI, LCA e outros investimentos perdem a isenção de Imposto de Renda em 2027 devido a nova lei sancionada pelo governo federal.",
+        "ressalvas": "A cobrança de 5% e a manutenção das regras para aplicações emitidas até o fim de 2026 são citadas apenas pela matéria 1.",
+        "lados": "",
+        "data_do_fato": "20/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "LCI, LCA e outros perdem isenção de Imposto de Renda em 2027; veja o que muda nos investimentos",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/20/lci-lca-e-outros-perdem-isencao-de-imposto-de-renda-em-2027-veja-o-que-muda-nos-investimentos.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Sun, 20 Dec 2026 08:00:00 GMT",
+          "trecho": "Nova lei sancionada pelo governo federal estabelece cobrança de 5% de Imposto de Renda sobre novos títulos. Aplicações emitidas até o fim de 2026 seguem",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Bancos aproveitam corrida da isenção para cortar a rentabilidade de LCIs e LCAs. Quem perde é o investidor",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSVZVLWNQVm96MXVsYkRuVm5EZ1JhMFl2eU9tRFF6ZlVRRFhMalBUUTNsbFo2Rnl3RWRTaEhDVGxkTEh3Wm9mcktVUDBCWmhWRUxLNlhtQ05KVHlveS14XzBxZHZTWXJEemhjWTFWX01hd0tRUDFOaV90cEV3X0I3X2xjSnFqeVpZMFBTT3BYczVFNjVGNXZnUkw4N3hKUzNiUlJ0ell3UUl3UU9xekJLU2ViTDg4eW5VTDlVTl9rUnVscVBUVDhkT2lHMWlyLXNFcmdORWNjaktzNWlqQlUw0gHkAUFVX3lxTE43QzIyRWhiQjl3akc3T2dvaXhBbUJnTDRlZ2VxclJjRnAybHNDZXhIbzNJTUZmN21hWGZVcDRsbmxIRml1eUh0OEVpaUhOdzhlWHUzLVJNOC03VDRhNlB5NzUxN1VPM3FjWW5aTFF5b2lVRDl2NWQ5ZzA3OXRtbkRlYTZSVVRhTWV2bFBSRS1vZG9rdWNTQ1djRFlkNWtVcEgxd05RODVWdF9TSGctal95UmJJMEpsM0lUOEtSX0dEUDk3Q0xaM0FMVTlKMFRlRXRuSEFsdG9qVk5NUTRhMlJiUk9pRg?oc=5",
+          "dominio": "investnews.com.br",
+          "data": "2026-12-18",
+          "trecho": "Bancos aproveitam corrida da isenção para cortar a rentabilidade de LCIs e LCAs. Quem perde é o investidor",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Pix em 2027: quais são as novas regras e o que muda para os usuários",
+      "veiculo": "GZH",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbHlfT1VaRndHdWFzU0ctYmdKS1VTcWJjR2poM2tKaFJSOHN6Y21FRHh0czNLWlJ5Q0o3T0xub0hSYUVsZ0FmRERRdXROMk52VDlrYmZ4MXRYa2lETDlqZjlmMWwySXg4YUpnXzBvT1R1RExsNTgwXzFlbmNQWG00b1pPYkRESVQxOGlUWGhERy1yRGZINHRZMlpwVW5nQmlzakZONURvQWt2MmlhLVVVQU5OekdvZTZWd0ZSMVQ0QU5JS3FRbGtaX0xTOEtIYWRNTWgtMDVhZUFabmhWRExsZW00NklHZFU?oc=5",
+      "assunto": "Novas regras do Pix em 2027 mudam transferências para usuários",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Banco Central anunciou mudanças graduais para o Pix a partir de 2027 para reforçar a segurança e ampliar funcionalidades.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Veja",
+              "clicrbs.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A partir de 1º de fevereiro de 2027, entram em vigor regras para barrar pagamentos de boletos híbridos em duplicidade.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Veja"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A partir de 1º de março de 2027, os aplicativos bancários deverão oferecer novas funcionalidades no Mecanismo Especial de Devolução (MED).",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Veja",
+              "letsmoney.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A partir de 1º de julho de 2027, trabalhadores poderão utilizar o Pix Automático diretamente em contas-salário para pagamentos recorrentes.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Veja"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Banco Central aprovou novas regras para o Pix com implementação gradual ao longo de 2027, incluindo mudanças no combate a fraudes, devoluções, boletos e Pix Automático.",
+        "ressalvas": "Algumas ferramentas e cronogramas específicos dependem de regulamentações adicionais e desenvolvimento tecnológico.",
+        "lados": "",
+        "data_do_fato": "18/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central e as principais inovações regulatórias estão respaldados pelas matérias fornecidas, com datas e medidas claramente confirmadas.",
+        "ajustes": [
+          "rebaixei \"A partir de 1º de fevereiro de 2027, entram em vig…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"A partir de 1º de julho de 2027, trabalhadores pod…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Pix em 2027: veja as novas regras do Banco Central e o que muda para os usuários | VEJA",
+          "url": "https://veja.abril.com.br/economia/pix-em-2027-veja-as-novas-regras-do-banco-central-e-o-que-muda-para-os-usuarios",
+          "dominio": "veja.abril.com.br",
+          "data": "Fri, 18 Dec 2026 14:20:21 GMT",
+          "trecho": "Pix em 2027: veja as novas regras do Banco Central e o que muda para os usuários Medidas entram em vigor a partir de fevereiro e reforçam a proteção contra golpes Entre as novidades estão alterações nos comprovantes de transferências, mecanismos para evitar o pagamento de boletos em duplicidade, novas exigências para a oferta de crédito e a possibilidade de utilizar o Pix Automático em contas-salário. As medidas serão implementadas gradualmente, com mudanças previstas para fevereiro, março e julho de 2027. Outras funcionalidades ainda estão em desenvolvimento pelo Banco Central. [...] O que muda no Pix em 2027? Pix Automático em contas-salário A modalidade será a única opção de envio de Pix permitida nesse tipo de conta. As transferências convencionais continuarão indisponíveis. Novas exigências para o Pix no crédito Também em julho, as instituições financeiras passarão a precisar de aut",
+          "completo": "Pix em 2027: veja as novas regras do Banco Central e o que muda para os usuários Medidas entram em vigor a partir de fevereiro e reforçam a proteção contra golpes BRAZIL - 2023/05/22: In this photo illustration, the Pix powered by Banco Central logo is displayed on a smartphone screen. (Photo Illustration by Rafael Henrique/SOPA Images/LightRocket via Getty Images) - O Banco Central anunciou mudanças graduais para o Pix a partir de 2027. As medidas reforçam a segurança contra golpes, facilitam a devolução de valores, barram pagamentos de boletos em duplicidade e ampliam o Pix Automático. Conheça o cronograma completo e o que muda para o consumidor. - Este resumo foi útil? Resumo gerado por ferramenta de IA treinada pela redação da Editora Abril. O Pix passará por uma série de mudanças em 2027. O Banco Central (BC) aprovou novas regras para o sistema de pagamentos instantâneos que prometem ampliar a segurança das transações, facilitar a contestação de transferências fraudulentas e oferecer novas possibilidades de pagamento aos brasileiros. Entre as novidades estão alterações nos comprovantes de transferências, mecanismos para evitar o pagamento de boletos em duplicidade, novas exigências para a oferta de crédito e a possibilidade de utilizar o Pix Automático em contas-salário. As medidas serão implementadas gradualmente, com mudanças previstas para fevereiro, março e julho de 2027. Outras funcionalidades ainda estão em desenvolvimento pelo Banco Central. O que muda no Pix em 2027? Confira as principais alterações anunciadas pelo Banco Central e quando cada uma deverá entrar em vigor. Pagamento de boletos em duplicidade A partir de 1º de fevereiro , entram em vigor novas regras para os chamados boletos híbridos, que permitem o pagamento tanto pelo código de barras quanto pelo QR Code do Pix. As instituições financeiras deverão rejeitar uma transferência quando identificarem que o boleto já foi quitado. Caso uma falha operacional permita o pagamento em duplicidade, a instituição responsável deverá adotar medidas para corrigir a situação com recursos próprios. Avisos sobre suspeitas de fraude Também a partir de fevereiro, os bancos deverão comunicar aos clientes quando houver o registro de uma marcação de suspeita fundamentada de fraude no sistema de identificação de contas do Pix. O usuário deverá ser informado sobre a data do registro e a possibilidade de contestar a medida. As instituições já estão obrigadas a disponibilizar canais para pedidos de revisão e terão até sete dias para apresentar uma resposta. Mudanças na devolução de dinheiro em caso de golpe A partir de 1º de março , os aplicativos bancários deverão oferecer novas funcionalidades para facilitar a utilização do Mecanismo Especial de Devolução (MED), ferramenta destinada à recuperação de valores transferidos em situações de fraude. Entre as novidades estão: - Apresentação de exemplos de golpes para facilitar a identificação da fraude. - Campos para detalhar como o crime aconteceu. - Possibilidade de anexar documentos e comprovantes. - Orientações sobre situações que não permitem a utilização do mecanismo. O prazo para solicitar a devolução continuará sendo de até 80 dias após a transação. A recuperação do dinheiro dependerá da análise das instituições financeiras e da disponibilidade de recursos nas contas envolvidas. Novas regras para comprovantes e contatos favoritos Os comprovantes de pagamento do Pix também passarão por mudanças em março. O Banco Central proibirá a inclusão de propagandas, ofertas comerciais, links e conteúdos que não estejam relacionados à transação. Outra novidade será a obrigatoriedade de alertar o usuário quando houver uma mudança na identificação do destinatário associado a uma chave Pix salva entre os contatos favoritos. Pix Automático em contas-salário A partir de 1º de julho , os trabalhadores poderão utilizar o Pix Automático diretamente nas contas-salário para realizar pagamentos recorrentes, como mensalidades e assinaturas. A modalidade será a única opção de envio de Pix permitida nesse tipo de conta. As transferências convencionais continuarão indisponíveis. Novas exigências para o Pix no crédito Também em julho, as instituições financeiras passarão a precisar de autorização prévia do cliente para oferecer crédito durante a realização de uma transferência via Pix. A autorização produzirá efeito após 24 horas e poderá ser cancelada a qualquer momento, com efeito imediato. O Banco Central também proibirá a oferta de crédito nas seguintes situações: - Quando o valor oferecido for superior ao da transferência. - Em pagamentos agendados. - Em operações de Pix Saque e Pix Troco. Será possível recuperar um Pix enviado por engano? O Banco Central também prevê desenvolver uma ferramenta para facilitar a recuperação de valores transferidos por engano, como nos casos em que o usuário seleciona o destinatário errado. Atualmente, esse tipo de situação não está entre as hipóteses de utilização do Mecanismo Especial de Devoluçã",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Pix em 2027: quais são as novas regras e o que muda para os usuários",
+          "url": "https://gauchazh.clicrbs.com.br/viral/noticia/2026/12/pix-em-2027-quais-sao-as-novas-regras-e-o-que-muda-para-os-usuarios-cmxsvm5nm01ls018977sszlbq.html",
+          "dominio": "gauchazh.clicrbs.com.br",
+          "data": "Fri, 18 Dec 2026 11:17:12 GMT",
+          "trecho": "Bruno Peres/Agência Brasil/Divulgação O Banco Central (BC) prepara mudanças para 2027 no Pix, que incluem o aprimoramento do envio de valor automático, medidas para combater mensagens ofensivas enviadas junto às transferências e ferramentas para identificar fraudes e facilitar a devolução de dinheiro enviado por engano. Uma das prioridades será a regulamentação das mensagens enviadas junto às transferências Pix. [...] Atualmente, os usuários podem acrescentar textos ao realizar pagamentos. Entretanto, o recurso também pode ser utilizado para enviar ameaças, ofensas e mensagens intimidatórias. Para combater esse tipo de prática, o Banco Central desenvolverá regras e soluções tecnológicas. Entre as medidas previstas estão: [...] Mais proteção contra fraudes A proposta é identificar operações suspeitas antes que o dinheiro seja enviado, ampliando a prevenção contra golpes. Pix Automático Ou",
+          "completo": "Bruno Peres/Agência Brasil/Divulgação O Banco Central (BC) prepara mudanças para 2027 no Pix , que incluem o aprimoramento do envio de valor automático, medidas para combater mensagens ofensivas enviadas junto às transferências e ferramentas para identificar fraudes e facilitar a devolução de dinheiro enviado por engano. Uma das prioridades será a regulamentação das mensagens enviadas junto às transferências Pix. Atualmente, os usuários podem acrescentar textos ao realizar pagamentos . Entretanto, o recurso também pode ser utilizado para enviar ameaças, ofensas e mensagens intimidatórias. Para combater esse tipo de prática, o Banco Central desenvolverá regras e soluções tecnológicas. Entre as medidas previstas estão: - Campanhas educativas sobre o uso adequado do recurso - Ferramenta para mascarar mensagens consideradas inapropriadas nos aplicativos bancários - Possibilidade de cada usuário decidir se deseja utilizar o mascaramento A iniciativa foi discutida por um grupo de trabalho que reúne representantes do mercado financeiro e da sociedade civil. Mais proteção contra fraudes O BC pretende desenvolver um indicador de probabilidade de fraude , calculado em tempo real para cada transação. O resultado será compartilhado com bancos e instituições de pagamento, que poderão utilizar a informação para decidir se autorizam ou rejeitam uma transferência. A proposta é identificar operações suspeitas antes que o dinheiro seja enviado, ampliando a prevenção contra golpes. Pix Automático Outra novidade será o aprimoramento do envio de saldo de forma automática , modalidade que permite programar pagamentos recorrentes sem a necessidade de autorizar cada transação individualmente. O BC pretende melhorar o funcionamento da ferramenta, aumentar a efetividade dos pagamentos e incentivar novos modelos de negócios e cobrança. A expectativa é beneficiar consumidores e empresas que utilizam o sistema para receber mensalidades, assinaturas e outras cobranças periódicas. O Banco Central também prevê: - Gestão de chaves: criação de mecanismos para permitir uma atuação mais ativa do BC na gestão das chaves Pix - Bloqueios preventivos: definição de critérios mínimos para rejeitar transações e bloquear recursos cautelarmente - Medidas cautelares: ampliação dos instrumentos de fiscalização e atuação sobre as instituições participantes Devolução de Pix Outra mudança prevista é a criação de uma ferramenta para facilitar a recuperação de dinheiro enviado por engano pelo próprio pagador. A proposta é simplificar o processo de devolução dos valores. O BC, porém, ainda não detalhou como o recurso funcionará nem quando estará disponível.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "BC muda a contestação do MED no Pix a partir de 1º de março",
+          "url": "https://www.letsmoney.com.br/banco-central/pix-med-contestacao-triagem-marco-2027",
+          "dominio": "letsmoney.com.br",
+          "data": "Fri, 18 Dec 2026 09:58:29 GMT",
+          "trecho": "Quem contestar um Pix pelo aplicativo do banco vai passar por outra jornada no Mecanismo Especial de Devolução (MED) em março de 2027, a partir do dia 1º. O Banco Central (BC) reformulou o capítulo de autoatendimento do MED no manual do Pix sobre a experiência de quem usa o sistema e incluiu uma triagem para separar os casos que cabem no mecanismo dos que ficam fora. A mudança está na Instrução Normativa BCB 774, que entra em vigor nessa data. [...] O que muda na contestação Publicada pelo BC em setembro de 2026, a nova versão do manual, a 7.4, reorganiza o caminho da contestação e revê as orientações dadas ao usuário. Antes de abrir a recuperação de valores, entra uma análise de elegibilidade, e a forma de classificar e contextualizar as suspeitas de fraude foi aprimorada. A jornada para contestar Pix Automático também foi adequada. [...] A consulta e o cancelamento de contestações fora",
+          "completo": "Quem contestar um Pix pelo aplicativo do banco vai passar por outra jornada no Mecanismo Especial de Devolução (MED) em março de 2027, a partir do dia 1º. O Banco Central (BC) reformulou o capítulo de autoatendimento do MED no manual do Pix sobre a experiência de quem usa o sistema e incluiu uma triagem para separar os casos que cabem no mecanismo dos que ficam fora. A mudança está na Instrução Normativa BCB 774, que entra em vigor nessa data. Segundo a Exame, a tela de contestação passa a mostrar exemplos e a ter espaço para o cliente relatar o que aconteceu e juntar documentos ao pedido. O que muda na contestação Publicada pelo BC em setembro de 2026, a nova versão do manual, a 7.4, reorganiza o caminho da contestação e revê as orientações dadas ao usuário. Antes de abrir a recuperação de valores, entra uma análise de elegibilidade, e a forma de classificar e contextualizar as suspeitas de fraude foi aprimorada. A jornada para contestar Pix Automático também foi adequada. A consulta e o cancelamento de contestações foram aprimorados, com comprovantes das devoluções feitas pelo MED e notificações novas quando for cancelada uma contestação que teve devolução de recursos. As recomendações para acompanhar o andamento do pedido foram ajustadas. No extrato, a devolução pelo MED passa a ser identificada pelo identificador da contestação, no lugar do protocolo, e há requisitos novos para a devolução aparecer no extrato do usuário debitado. O MED já está disponível. Para a Exame, quem cair num golpe não precisa esperar março: o caminho é achar a transferência no extrato, abrir a contestação, guardar o protocolo e reunir comprovantes e mensagens trocadas que expliquem o caso. O mecanismo não serve para simples erro de digitação nem para disputa comercial e cobre casos de fraude e outras hipóteses que o regulamento prevê. Abrir a contestação não garante a devolução, diz o veículo.",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Ebola se aproxima de megacidade no Congo, e especialistas temem crise global",
+      "veiculo": "InfoMoney",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOajJjMDlyRkdhRHVxd2MtU2h4TEFSMVhxLVJra0pGMkh2U2Z2UlkwMHg3RndvZEE5M3EzVm53SkNCVmlROU5YQ0pVUjNCSng2OEFZTW1VYW0zTERTd05qVFhOb3VBSmRNeENyekx4dzltZjRBS1RMcjNXbVRQVDdCNGdqX3FIek1hN0pob1Itd1U3UXJfUFZxekR0d3FoNHA4U0MzTERGR3RPaW9peHdRbThjWHQ4d3UyM0oyN0x30gHDAUFVX3lxTE5fY1B5d2NnN2hjRmdmQ1pTZkE1VkZVVXBhVlRXYi1qY29tMkpqUkRtZy1ieHAwN2ZCemRocjJDbktrR2tKN0lheUh6eDJ1RWQ0NHdHNkVoNnBlaU15WlBJZkhUc19mYWNzMlRYSUJEWTlJbTMwTWJIVEItSy1tNWNfYTQ5VnR3NXdNYjRkYjJ6OFo4c1dPaG5RMXJSLTRfN0dSem4wN1J1dTczQUhXN2FOVEFKeFB3LTJSRHpadUNxVld4RQ?oc=5",
+      "assunto": "Aproximação do Ebola de megacidade no Congo gera alerta global",
+      "editoria": "saúde e ciência",
+      "nota": 9,
+      "violencia": true,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O surto de ebola no Congo está se aproximando da capital Kinshasa, uma megacidade com mais de 17 milhões de habitantes, gerando temor de uma crise global entre especialistas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "InfoMoney",
+              "Estadão"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Segundo o ministro da Saúde do Congo, Samuel Roger Kamba, proteger Kinshasa significa proteger o mundo inteiro.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "InfoMoney"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Quase 7 mil pessoas morreram de ebola em apenas sete meses, de acordo com dados apresentados na cobertura.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "InfoMoney"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O surto de ebola no Congo avança pelo rio rumo à capital Kinshasa, megacidade com mais de 17 milhões de habitantes, gerando temor de uma crise global entre autoridades e especialistas de saúde.",
+        "ressalvas": "O cenário de crise global e a chegada a Kinshasa são riscos e temores apontados por especialistas, e não um evento já concretizado.",
+        "lados": "",
+        "data_do_fato": "",
+        "veredito": "PASSA",
+        "motivo": "A notícia possui fontes confiáveis, o fato central está amplamente confirmado e trata de um alerta sanitário atual e relevante.",
+        "ajustes": [
+          "rebaixei \"Segundo o ministro da Saúde do Congo, Samuel Roger…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"Quase 7 mil pessoas morreram de ebola em apenas se…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Ebola se aproxima de megacidade no Congo, e especialistas temem crise global",
+          "url": "https://www.infomoney.com.br/business/global/ebola-se-aproxima-de-megacidade-no-congo-e-especialistas-temem-crise-global",
+          "dominio": "infomoney.com.br",
+          "data": "Sat, 19 Dec 2026 18:55:50 GMT",
+          "trecho": "Pesquisadores de saúde pública temem um cenário de pesadelo: que o vírus percorra 1.600 quilômetros rio abaixo até a capital, Kinshasa, uma megacidade de mais de 17 milhões de habitantes. Mesmo um surto pequeno ali poderia ser extremamente difícil de conter, com risco de ultrapassar as fronteiras do país e transformar a epidemia em uma crise global. [...] O surto já é o de crescimento mais rápido de que se tem registro e caminha para se tornar o mais letal desde que o vírus foi descoberto, há 50 anos, em um vilarejo congolês remoto, segundo especialistas. O pior até hoje, na África Ocidental, matou mais de 11 mil pessoas entre 2014 e 2016, em pouco mais de dois anos. Assim como naquela epidemia, muitas mortes no Congo não foram registradas, e especialistas dizem que o total real é provavelmente o dobro do oficial, ou mais. [...] Rio abaixo até Kinshasa Em Kisangani, 1.600 quilômetros rio",
+          "completo": "Publicidade Durante meses, o ebola avançou pelo Congo rumo ao oeste, de cidade em cidade, ao lado de garimpeiros, combatentes e caminhões gigantes que atravessam a floresta tropical. Agora, as autoridades de saúde lutam para eliminar o vírus em um importante porto do rio Congo. Pesquisadores de saúde pública temem um cenário de pesadelo: que o vírus percorra 1.600 quilômetros rio abaixo até a capital, Kinshasa, uma megacidade de mais de 17 milhões de habitantes. Mesmo um surto pequeno ali poderia ser extremamente difícil de conter, com risco de ultrapassar as fronteiras do país e transformar a epidemia em uma crise global. “Proteger Kinshasa significa proteger não só o povo de Kinshasa, os congoleses ou os africanos, mas o mundo inteiro”, disse na terça-feira (15) o ministro da Saúde do Congo, Samuel Roger Kamba. Quase 7 mil pessoas morreram de ebola em apenas sete meses, número comparável à soma das mortes registradas no Irã e no Líbano nos primeiros seis meses da guerra do Irã. O surto já é o de crescimento mais rápido de que se tem registro e caminha para se tornar o mais letal desde que o vírus foi descoberto, há 50 anos, em um vilarejo congolês remoto, segundo especialistas. O pior até hoje, na África Ocidental, matou mais de 11 mil pessoas entre 2014 e 2016, em pouco mais de dois anos. Assim como naquela epidemia, muitas mortes no Congo não foram registradas, e especialistas dizem que o total real é provavelmente o dobro do oficial, ou mais. A epidemia segue concentrada no leste do Congo, onde foi detectada em maio. Nas últimas semanas, porém, o aumento da violência prejudicou gravemente os esforços de contenção: rebeldes leais ao Estado Islâmico queimam clínicas, matam agentes humanitários e expulsam pacientes com ebola dos leitos. Continua depois da publicidade Agora, as autoridades de saúde estão cada vez mais preocupadas com o rio Congo. Os grandes rios do mundo, do Ganges ao Amazonas, há muito tempo servem de caminho para doenças. Cientistas acreditam que, há mais de um século, o vírus causador da Aids chegou de barco a Kinshasa pela rede fluvial do Congo. Em 2011, uma epidemia de cólera desceu o rio de Kisangani, principal cidade portuária, até a capital em apenas quatro meses. O ebola está agora em Kisangani, e as autoridades se preparam para a chegada do vírus à capital. Elas montaram um posto de controle no rio para examinar viajantes e um centro de tratamento com dez leitos em um dos maiores hospitais de Kinshasa. Rio acima, também tentam traçar uma linha de defesa contra o avanço para o oeste. Essa linha tem se mostrado muito difícil de manter. Com o fotógrafo Daniel Berehulak, viajei 400 quilômetros a leste de Kisangani, refazendo o caminho da epidemia por uma estrada de terra. Encontramos cidades tomadas pelo pânico, um hospital deserto e voluntários da Cruz Vermelha com medo das próprias pessoas que tentavam ajudar. Em alguns lugares, a resposta ganhava ritmo. Em outros, havia entrado em colapso. Em todos, o tempo estava se esgotando. Continua depois da publicidade Pacientes sem ter para onde ir Um hospital fantasma se erguia na entrada de uma cidade assustada. Os pacientes com ebola tinham fugido, assim como quase toda a equipe médica. Em um quarto imundo, Joseph Gbadi, 38, professor do ensino médio, gemia sobre a estrutura de uma cama sem colchão. A mãe estava sentada no chão, ao lado dele. Uma luz amarela entrava pelas janelas quebradas. No calor sufocante, o ventilador de teto estava parado. “As pessoas desta cidade estão com medo”, disse ela. “Começou com os boatos.” Os boatos levaram a um linchamento em Bafwasende, pequena cidade de caminhoneiros na estrada para Kisangani, em um episódio que ajuda a mostrar como é difícil conter o ebola. Dez dias antes, uma multidão havia atacado Gbadi e um amigo, o enfermeiro de saúde pública Constantin Zaloma, acusando os dois de contaminar um poço com ebola de propósito. Nenhum deles participava da resposta à epidemia. Zaloma foi espancado até a morte. Gbadi sobreviveu por pouco. Continua depois da publicidade Poucas horas depois do linchamento, em 24 de outubro, agentes humanitários e funcionários do hospital fugiram da cidade. Só um médico ficou para cuidar de Gbadi e de alguns outros pacientes. Uma semana depois, porém, jovens atearam fogo a parte do centro de ebola do hospital, financiado pelos Estados Unidos, dias antes da inauguração. O último médico também fugiu. Quando chegamos, duas mulheres se recuperavam de cesarianas. Uma menina recém-nascida, Pélagie, estava deitada em uma cama perto da mãe. O único profissional de saúde que restava era Domingo Magomba, estagiário de enfermagem que não se atrevia a voltar para casa. “Eles planejam me matar e queimar minha casa”, disse, referindo-se aos vizinhos. Magomba contou que, na semana anterior, havia mandado embora oito pessoas com suspeita de ebola, entre elas duas crianças. Várias morreram depois, segundo ele. Continua depois da publicidade Ninguém havia sido preso pela morte de Zaloma. Até",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Ebola se alastra lentamente rumo a uma megacidade, e um cenário catastrófico se aproxima da África",
+          "url": "https://www.estadao.com.br/internacional/ebola-se-alastra-lentamente-rumo-a-uma-megacidade-e-um-cenario-catastrofico-se-aproxima-da-africa",
+          "dominio": "estadao.com.br",
+          "data": "Sat, 19 Dec 2026 08:00:00 GMT",
+          "trecho": "Autoridades de saúde estão correndo contra o tempo para impedir que o vírus se espalhe pelo rio Congo até Kinshasa, uma cidade com 17 milhões de habitantes.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    },
+    {
+      "manchete": "Após dia de calor, temporal com granizo e ventos de 112 km/h, Defesa Civil emite segundo alerta de chuva forte no Rio",
+      "veiculo": "O GLOBO",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSm5GUDg0MWlrM081MUZheDVXTXlDRmJ6WUZsNXBxZmxNOS1lV0VNazh3WmJNdHJTTDBFS0VESFRMQW1nVFJ0U3ZZTmZhMlR2WXN4TE1weUw2RnBidnZTNkN0RkZOSElzZ3NUWGhpSFRqcUpLcV9GeXBfTUlxVzR2MWJlU2RKV0FNMUoxME1EalpxeUNnT25JaWc2YzV2SDRXYlprU2NNckxMYVN3NU1BcS1VNFhkZlRzOW8ya0pkYm94NkM2VWFyejlVekE1NEVhZnpuZkRpckRUSjRL0gHrAUFVX3lxTFBQUHNNRHpydXE3UEZkeUlBU2JlRG5ZUk5meWg3WHlXQmFLX0RMZ3VleG1DUHZvZU00TzQyd3pzei0yNEdtckphTHN6b1VKMGJpSmpzOXlfcldYenA2Y3BvMDluU2F3azVYeEdldWdFeHBkUVk5bWtTZUotMWVUSzlwS1dXMHNoUWpobVpJOGhXakFETnUxT2xMWTZuclIxTlBTV1ZCemtEUUdxekJ5Vy1uN2ZLUXQ1ZW1VTkU3UkNZVW94a0lubTc4MFRfYTBNdEdlQUxnV3dKUV9OQlhPMjRPcmpFRHJXdTh1Rlk?oc=5",
+      "assunto": "Defesa Civil emite novo alerta de temporal com ventos fortes no Rio",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Após dia de calor, a Defesa Civil do Rio emitiu alertas severos de temporal com chuva moderada a forte, ventos e granizo na capital e em outros municípios.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "O Globo",
+              "Agência Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Os ventos chegaram a 112,7 km/h na Estação Marambaia, na Zona Oeste, segundo os registros.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "O Globo"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A ventania causou transtornos como queda de estrutura de iluminação no estádio de São Januário e desabamento de teto de posto de gasolina em Bonsucesso.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "O Globo"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Após dia de calor, a Defesa Civil emitiu alerta de temporal com chuva forte e ventos no Rio.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "19/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, está diretamente apoiada pelas matérias fornecidas e atende a todos os critérios exigidos.",
+        "ajustes": [
+          "rebaixei \"Os ventos chegaram a 112,7 km/h na Estação Maramba…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"A ventania causou transtornos como queda de estrut…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Após dia de calor, Rio tem ventania e chuva com granizo e raios; Defesa Civil emitiu alerta severo na capital",
+          "url": "https://oglobo.globo.com/rio/noticia/2026/12/19/defesa-civil-emite-alerta-severo-para-chuva-moderada-a-forte-com-raios-no-rio-neste-sabado.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Sat, 19 Dec 2026 19:52:06 GMT",
+          "trecho": "Após dia de calor, Rio tem ventania e chuva com granizo e raios; Defesa Civil emitiu alerta severo na capital A Defesa Civil emitiu um alerta severo para previsão de chuva moderada a forte, acompanhada de raios, na cidade do Rio neste sábado. Os avisos foram enviados diretamente aos celulares da população e recomendaram que moradores evitassem áreas alagadas. No fim da tarde, houve registro de temporal em diferentes regiões. Em bairros como a Tijuca, a chuva veio acompanhada de granizo. Houve prejuízos também em outras cidades do estado. [...] — Em questão de segundos, começaram a cair pedras de gelo pela janela da área de serviço, que estava aberta. Depois, como um furacão, o vento saiu varrendo tudo o que estava na varanda. Com a mesma rapidez com que chegou, passou — contou Bruna. Na mesma região, onde funciona o restaurante F3, a força do vento chegou a derrubar os enormes vasos de p",
+          "completo": "Após dia de calor, Rio tem ventania e chuva com granizo e raios; Defesa Civil emitiu alerta severo na capital Aviso foi enviado aos celulares da população neste sábado; também há alerta de chuvas intensas em Niterói e previsão de chuva moderada a ocasionalmente forte em Petrópolis A chuva forte que atingiu diferentes pontos do estado do Rio de Janeiro na tarde desta quarta-feira (16) provocou relatos de transtornos no Grande Rio. Copacabana. A Defesa Civil emitiu um alerta severo para previsão de chuva moderada a forte, acompanhada de raios, na cidade do Rio neste sábado. Os avisos foram enviados diretamente aos celulares da população e recomendaram que moradores evitassem áreas alagadas. No fim da tarde, houve registro de temporal em diferentes regiões. Em bairros como a Tijuca, a chuva veio acompanhada de granizo. Houve prejuízos também em outras cidades do estado. Ao todo, a Defesa Civil Estadual enviou 45 alertas severos para 41 municípios. - Abraço de Ruas e Dr. Luizinho , quadro de Bolsonaro barrado e 'after' de deputados com chope e uísque: o que rolou nos bastidores da diplomação do TRE-RJ - Acidente: Aeronave de propaganda aérea cai próximo ao Forte de Copacabana e piloto nada até a praia A capital entrou em estágio 2 para chuvas, com risco de ocorrências de alto impacto, a partir das 17h. Perto das 20h30 ainda havia perigo de pancadas moderadas a fortes, com núcleos de chuva no Maciço da Tijuca e na Baía de Sepetiba. Os ventos chegaram a 112,7 km/h na Estação Marambaia, na Zona Oeste, às 19h. Na estação do Aeroporto do Galeão, alcançaram 64,8 km/h, às 17h. Na do Santos Dumont, foram a 59,2 km/h, às 18h. Moradores da Tijuca registram chuva forte no fim da tarde deste domingo Moradores da Tijuca registram chuva forte no fim da tarde deste domingo Na Tijuca, moradores da Rua Moraes e Silva registraram em vídeo a passagem da chuva granizo e ventos intensos. Da varanda de um prédio, a moradora Bruna Lemos filmou a ventania, que chegou a espalhar as cadeiras e mesa pelo espaço. Ela descreveu o episódio como \"desesperador\". — Em questão de segundos, começaram a cair pedras de gelo pela janela da área de serviço, que estava aberta. Depois, como um furacão, o vento saiu varrendo tudo o que estava na varanda. Com a mesma rapidez com que chegou, passou — contou Bruna. Na mesma região, onde funciona o restaurante F3, a força do vento chegou a derrubar os enormes vasos de plantas da entrada do estabelecimento, mesmo estando chumbados no chão. No estádio do Vasco da Gama, o São Januário, a ventania derrubou a estrutura de iluminação. Em Bonsucesso, na Zona Norte do Rio, o teto de um posto de gasolina desabou. Risco de alagamentos no estado Até 19h35, dos 45 alertas severos enviados pela Defesa Civil Estadual por meio da tecnologia Cell Broadcast, 31 foram devido a chuvas intensas, 12 relacionados ao risco de alagamentos, um de inundação e um de enxurrada. O sistema de sirenes com o aviso de chuva também foi acionado em três municípios: Duque de Caxias, com 17 sirenes; Teresópolis, com 24; e Magé, com nove. Às 20h20 deste sábado, o Corpo de Bombeiros já tinha contabilizou 206 registros relacionados às chuvas num período de 24 horas. Desse total, 127 ocorrências continuavam em andamento: 111 cortes de árvores, 15 casos de fogo em postes e um desabamento. Outros 79 eventos já tinham sido finalizados, sendo 45 cortes de árvores, cinco ocorrências de deslizamento/desabamento e 29 casos de fogo em postes. Na cidade de Niterói, por exemplo, o estágio de atenção foi acionado às 17h07. A Secretaria Municipal de Proteção e Defesa Civil orientou a população a redobrar a atenção durante o período de instabilidade, evitando áreas sujeitas a alagamentos e locais próximos a árvores, redes de energia elétrica e estruturas que pudessem oferecer riscos durante tempestades. Devido às condições meteorológicas, foram suspensas atrações festivas previstas para as 18h na Praça do Rádio Amador, no bairro de São Francisco, e no Campo de São Bento, em Icaraí. Já em Petrópolis, o alerta foi emitido às 13h. A Defesa Civil do município orientou os moradores a não trafegarem por áreas inundadas e a ficarem atentos a sinais de deslizamento. Em caso de emergência, os contatos são 199, da Defesa Civil, e 193, do Corpo de Bombeiros. Mais recente Próxima Repórter do SBT tem celular furtado por motociclista durante entrada ao vivo no Centro do Rio Notícias do Rio Recomendadas para você Foto da Recomendação Elizabeth Holmes: o que há nos 28 milhões de arquivos citados em pedido de liberdade Foto da Recomendação Após dia de calor intenso, Defesa Civil emite alerta de chuva com raios no Rio Foto da Recomendação Repórter do SBT tem celular furtado por motociclista durante entrada ao vivo no Centro do Rio Foto da Recomendação Polícia Civil prende suspeito de matar jovem encontrada carbonizada no Paraná Foto da Recomendação Braseiro da Gávea fecha às quartas-feiras para se adaptar à escala 5x2 Foto da Recomendação Família morre em acidente entre dois c",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Defesa Civil do Rio alerta para possível chuva forte na capital | Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-possivel-chuva-forte-na-capital",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Sat, 19 Dec 2026 23:05:00 GMT",
+          "trecho": "Meio Ambiente Defesa Civil do Rio alerta para possível chuva forte na capital Rio de Janeiro (RJ) 22/03/2024 – Temporal atinge o Rio de Janeiro e trabalhadores deixam a região central da cidade, que tem ponto facultativo decretado com previsão de chuvas extremas. Foto: Fernando Frazão/Agência Brasil [...] O tempo neste sábado será influenciado por áreas de instabilidades em diferentes níveis da atmosfera, em conjunto com o calor e umidade. Rajadas de vento moderado a forte podem ocorrer, com a possibilidade de serem pontualmente muito fortes no período da noite. [...] Recomendações da Defesa Civil Rio de Janeiro (RJ) 22/03/2024 – Temporal atinge o Rio de Janeiro e forma alagamentos na região central da cidade, que tem ponto facultativo decretado com previsão de chuvas extremas. Foto: Fernando Frazão/Agência Brasil Brasília (DF), 20/07/2026 - Pagamento por pix. Foto: Bruno Peres/Agência B",
+          "completo": "Meio Ambiente Defesa Civil do Rio alerta para possível chuva forte na capital Rio de Janeiro (RJ) 22/03/2024 – Temporal atinge o Rio de Janeiro e trabalhadores deixam a região central da cidade, que tem ponto facultativo decretado com previsão de chuvas extremas. Foto: Fernando Frazão/Agência Brasil A Defesa Civil da cidade do Rio de Janeiro enviou na tarde deste sábado (19) um alerta severo, via SMS, aos cidadãos, sobre a previsão de chuva moderada a forte com raios na capital fluminense. A recomendação também pede que a população evite áreas alagadas. Em um sábado abafado, o município do Rio de Janeiro teve o Nível 3 de Calor acionado às 13h, pelo Centro de Operações e Resiliência da prefeitura do Rio (COR-Rio).O patamar indica temperatura entre 36 graus Celsius (º C) e 40º C, com previsão de permanência ou aumento por, pelo menos, três dias seguidos. O tempo neste sábado será influenciado por áreas de instabilidades em diferentes níveis da atmosfera, em conjunto com o calor e umidade. Rajadas de vento moderado a forte podem ocorrer, com a possibilidade de serem pontualmente muito fortes no período da noite . No domingo (20), a previsão é de céu nublado a parcialmente nublado, com pancadas de chuva a partir da tarde, acompanhadas de raios e rajadas de vento moderado. As temperaturas estarão elevadas, variando entre a mínima de 24º C e a máxima de 38º C. A Defesa Civil de Petrópolis, na Região Serrana do estado Rio, também divulgou um alerta, às 13h deste sábado (19), para previsão de chuva moderada a ocasionalmente forte, com raios e rajadas de vento. Recomendações da Defesa Civil - Não trafegar em áreas inundadas; - Ficar atento aos sinais de deslizamento. - Em caso de raios: desligar aparelhos elétricos, ficar longe de tomadas e não ficar em áreas descampadas. - Em caso de rajadas de vento: evitar áreas abertas e ficar longe de árvores, estruturas metálicas ou objetos soltos. - Números de emergência: 199 (Defesa Civil) ou 193 (Corpo de Bombeiros). - Acompanhar os comunicados oficiais da Defesa Civil. São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas São Paulo (SP), 16/12/2026 - Pessoas aguardam transporte público após forte chuva. Foto: Paulo Pinto/Agência Brasil Defesa Civil alerta para temporais em Mogi, Piracicaba e Campinas Mapas dos níveis de alerta do SP Sempre Alerta – Operação El Niño 2026/2027, referentes ao período de 19 a 21 de dezembro. Foto: Defesa Civil SP/Divulgação Inmet emite alerta laranja para tempestades em quatro estados Rio de Janeiro (RJ) 22/03/2024 – Temporal atinge o Rio de Janeiro e forma alagamentos na região central da cidade, que tem ponto facultativo decretado com previsão de chuvas extremas. Foto: Fernando Frazão/Agência Brasil Brasília (DF), 20/07/2026 - Pagamento por pix. Foto: Bruno Peres/Agência Brasil Economia Setor produtivo elogia adiamento da reforma tributária pelo governo Brasília (DF), 19/12/2026 - Avião monomotor de propaganda cai no mar de Copacabana e piloto se salva nadando. Foto: Henrique Foca 10/07/2026 - Brasília - dinheiro, moeda, real, reais, cédula, cédulas, nota, notas, moeda brasileira, dinheiro brasileiro, inflação, inflação alta, deflação, economia, economia brasileira, mercado, mercado financeiro, finanças, finanças pessoais, orçamento, orçamento doméstico, renda, renda familiar, salário, salário mínimo, remuneração, vencimento, pagamento, poder de compra, custo de vida, custo dos alimentos, aumento de preços, alta dos preços, carestia, desvalorização, valorização, perda do poder de compra, crise econômica, recessão, crescimento econômico, consumo, consumidor, compras, supermercado, cesta básica, despesas, gastos, contas, contas a pagar, boletos, dívida, dívidas, endividamento, inadimplência, poupança, economia doméstica, investimento, investimentos, aplicações financeiras, juros, taxa de juros, taxa Selic, Banco Central, crédito, empréstimo, financiamento, cartão de crédito, débito, PIX, transferência bancária, banco, instituição financeira, orçamento familiar, planejamento financeiro, reserva de emergência, patrimônio, riqueza, patrimônio líquido, capital, capital financeiro, lucro, prejuízo, receita, despesa, balanço financeiro, impostos, tributos, tributação, imposto de renda, arrecadação, arrecadação fiscal, carga tributária, imposto, taxa, tarifas, câmbio, dólar, euro, cotação, câmbio flutuante, desvalorização cambial, valorização cambial, moeda estrangeira, inflação acumulada, índice de preços, IPCA, INPC, IGP-M, poder aquisitivo, renda per capita, desenvolvimento econômico, estabilidade econômica, política monetária, política fiscal, oferta, demanda, produtividade, consumo consciente, educação financeira, planejamento financeiro, equilíbrio financeiro, independência financeira, riqueza, prosperidade, orçamento público, gastos públicos, contas públicas, déficit, superávit, tesouro nacional, moeda forte, moeda fraca, liquidez, circulação de dinheiro, s Economia Fachin cria colegiado com poder de suspender pagamento de precatório",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Cuba promete 'inferno na Terra' em caso de invasão dos EUA após ameaças de Trump",
+      "veiculo": "g1 Mundo",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/20/cuba-promete-inferno-na-terra-em-caso-de-invasao-dos-eua-apos-ameacas-de-trump.ghtml",
+      "assunto": "Cuba promete inferno na Terra em caso de invasão dos EUA",
+      "editoria": "mundo",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O presidente de Cuba, Miguel Díaz-Canel, afirmou neste sábado (19) que o país está preparado para transformar uma eventual invasão dos Estados Unidos em um inferno na Terra.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "Exame"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A declaração ocorreu um dia depois de Donald Trump insinuar a possibilidade de derrubar o governo cubano e afirmar que algo muito dramático e positivo acontecerá em Cuba nos próximos dois anos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "Exame"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Díaz-Canel disse durante o encerramento da última sessão anual do Parlamento cubano que o país não deseja um confronto com os Estados Unidos, mas mantém a disposição de buscar soluções diplomáticas.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O presidente de Cuba, Miguel Díaz-Canel, afirmou que o país está preparado para transformar uma eventual invasão dos Estados Unidos em um inferno na Terra, após Donald Trump insinuar a possibilidade de derrubar o governo cubano.",
+        "ressalvas": "Trata-se de declaração política em meio a tensões diplomáticas e ameaças verbais, sem confirmação de invasão real em curso.",
+        "lados": "O governo cubano afirma que não há justificativa para agressão militar e acusa os EUA de promoverem uma guerra multidimensional; o governo americano, através de Donald Trump, sinaliza com a possibilidade de mudança de regime e afirma que algo dramático e positivo ocorrerá na ilha.",
+        "data_do_fato": "19/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias recentes do dia 19 e 20 de dezembro de 2026, com fontes jornalísticas sólidas.",
+        "ajustes": [
+          "rebaixei \"Díaz-Canel disse durante o encerramento da última …\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Cuba promete 'inferno na Terra' em caso de invasão dos EUA | G1",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/20/cuba-promete-inferno-na-terra-em-caso-de-invasao-dos-eua-apos-ameacas-de-trump.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Sun, 20 Dec 2026 04:06:21 GMT",
+          "trecho": "Jornal revela que EUA ofereceram exílio na Turquia para os líderes de Cuba Jornal revela que EUA ofereceram exílio na Turquia para os líderes de Cuba Adicione o g1 aos Favoritos do Google Adicionar O presidente de Cuba, Miguel Díaz-Canel, afirmou neste sábado (19) que o país está preparado para transformar uma eventual invasão dos Estados Unidos em um \"inferno na Terra\". A declaração ocorre um dia depois de Donald Trump voltar a insinuar a possibilidade de derrubar o governo cubano. [...] \"Cuba não deseja um confronto com os Estados Unidos\", afirmou Díaz-Canel durante o encerramento da última sessão anual do Parlamento cubano. O presidente, no entanto, disse que o país preparou o \"teatro de operações\" para que uma eventual invasão acabe \"se tornando um inferno na Terra para qualquer invasor\". Apesar do alerta, Díaz-Canel afirmou que Cuba mantém a disposição de buscar soluções diplomática",
+          "completo": "Jornal revela que EUA ofereceram exílio na Turquia para os líderes de Cuba Jornal revela que EUA ofereceram exílio na Turquia para os líderes de Cuba Adicione o g1 aos Favoritos do Google Adicionar O presidente de Cuba, Miguel Díaz-Canel, afirmou neste sábado (19) que o país está preparado para transformar uma eventual invasão dos Estados Unidos em um \"inferno na Terra\". A declaração ocorre um dia depois de Donald Trump voltar a insinuar a possibilidade de derrubar o governo cubano. \"Cuba não deseja um confronto com os Estados Unidos\", afirmou Díaz-Canel durante o encerramento da última sessão anual do Parlamento cubano. O presidente, no entanto, disse que o país preparou o \"teatro de operações\" para que uma eventual invasão acabe \"se tornando um inferno na Terra para qualquer invasor\". Apesar do alerta, Díaz-Canel afirmou que Cuba mantém a disposição de buscar soluções diplomáticas para as divergências com os Estados Unidos. Na sexta-feira (18), Trump afirmou que \"algo muito dramático e positivo\" acontecerá em Cuba nos próximos dois anos. \"Pode acontecer mais rápido\", disse o presidente americano a jornalistas na Flórida, ao ser questionado sobre a possibilidade de derrubar os dirigentes cubanos. Os Estados Unidos aumentaram a pressão sobre Cuba no início de 2026, após a captura do presidente venezuelano Nicolás Maduro, um dos principais aliados do governo cubano. Desde janeiro, Washington mantém um bloqueio de fato ao fornecimento de petróleo à ilha, o que paralisou setores importantes da economia, como o turismo e a mineração. O governo Trump também impôs novas sanções contra autoridades e entidades cubanas, com o objetivo de promover uma mudança de regime. Nos últimos meses, veículos da imprensa americana noticiaram que a Casa Branca pressionava dirigentes cubanos a deixar o país e se exilar. Uma das reportagens chegou a apontar a possibilidade de uma intervenção militar americana antes do fim do ano. Cuba alerta para risco de intervenção militar O presidente de Cuba, Miguel Díaz-Canel, em 16 de janeiro de 2026 — Foto: REUTERS/Norlys Perez As especulações sobre uma possível operação militar dos Estados Unidos contra Cuba ganharam força recentemente, mas não são novas. Trump já mencionou diversas vezes a possibilidade de \"tomar\" a ilha, localizada a cerca de 150 quilômetros da Flórida e considerada pelo governo americano uma ameaça à segurança nacional. Neste sábado, Díaz-Canel afirmou que não há justificativa para uma eventual intervenção militar americana. \"Não existe nenhum fundamento de natureza militar, de segurança ou de qualquer outra ordem que justifique uma agressão militar americana contra Cuba\", declarou. Segundo o presidente cubano, uma operação desse tipo seria considerada um \"crime contra a humanidade\". Díaz-Canel também alertou os Estados Unidos para que não subestimem a disposição dos cubanos de defender a soberania do país \"até as últimas consequências\". Segundo ele, esse erro poderia resultar em uma \"experiência sangrenta e lamentável\". Na quinta-feira (17), o Parlamento cubano divulgou uma declaração na qual acusou os Estados Unidos de promover uma \"guerra multidimensional\" contra a ilha. - O documento afirma que as ações americanas incluem operações psicológicas, desinformação e até a possibilidade de uma intervenção militar. - Durante a sessão, altos comandantes militares cubanos também denunciaram um aumento dos voos de reconhecimento dos Estados Unidos ao redor da ilha desde fevereiro. - Segundo os militares, drones e aviões de espionagem americanos estariam sendo utilizados para monitorar instalações militares e o tráfego marítimo cubano. O chefe do Estado-Maior de Cuba, Roberto Legrá Sotolongo, afirmou na quinta-feira que o objetivo de dos EUA é desestabilizar o governo cubano. A prioridade americana seria \"subverter a ordem interna e provocar uma convulsão social, sem descartar a possibilidade de empregar a força contra nosso país\", declarou. VÍDEOS: agora no g1 Agora no g1 Agora no g1",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Cuba não quer confronto com EUA, mas promete 'inferno' a qualquer invasor",
+          "url": "https://exame.com/mundo/cuba-nao-quer-confronto-com-eua-mas-promete-inferno-a-qualquer-invasor",
+          "dominio": "exame.com",
+          "data": "Sat, 19 Dec 2026 21:00:00 GMT",
+          "trecho": "Declaração veio um dia depois de Donald Trump afirmar que 'algo muito dramático e positivo' acontecerá em Cuba nos próximos dois anos.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Atenção: investimentos perdem a isenção de Imposto de Renda.",
+    "gancho_tela": "Imposto de Renda em 2027",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Investimentos como LCI, LCA e outros títulos vão perder a isenção de Imposto de Renda em dois mil e vinte e sete. A medida faz parte de uma nova lei sancionada pelo governo federal.",
+        "tela": "Fim da isenção de impostos",
+        "editoria": "economia",
+        "destaque": "2027",
+        "imagens": [
+          "brazilian money and calculator",
+          "financial investment documents"
+        ],
+        "imagem_ia": "a financial document on a wooden desk with a calculator and brazilian currency coins, soft indoor lighting",
+        "contexto": "para novas regras de Imposto de Renda",
+        "imagem_prompt": "brazilian money and calculator"
+      },
+      {
+        "noticia": 2,
+        "fala": "E tem mais: o Banco Central aprovou novas regras para o Pix. A implementação será gradual ao longo de dois mil e vinte e sete, com foco no combate a fraudes e novas funções no Mecanismo Especial de Devolução.",
+        "tela": "Novas regras para o Pix",
+        "editoria": "economia",
+        "destaque": "2027",
+        "imagens": [
+          "smartphone with payment app",
+          "qr code payment mobile"
+        ],
+        "imagem_ia": "a smartphone displaying a digital payment screen on a wooden table, modern interior lighting",
+        "contexto": "para a implementação gradual do Pix",
+        "imagem_prompt": "smartphone with payment app"
+      },
+      {
+        "noticia": 4,
+        "fala": "Na saúde, o surto de ebola no Congo avança pelo rio rumo à capital Kinshasa. A megacidade tem mais de dezessete milhões de habitantes, gerando temor de uma crise global entre especialistas.",
+        "tela": "Ebola avança no Congo",
+        "editoria": "saúde e ciência",
+        "destaque": "17 milhões",
+        "imagens": [
+          "congo river african landscape",
+          "medical research lab africa"
+        ],
+        "imagem_ia": "a wide river flowing through a dense african landscape under an overcast sky, with distant city skylines",
+        "contexto": "de habitantes na capital Kinshasa",
+        "imagem_prompt": "congo river african landscape"
+      },
+      {
+        "noticia": 3,
+        "fala": "No Brasil, após um dia de calor intenso, a Defesa Civil do Rio emitiu alertas severos de temporal com chuva forte, ventos e granizo na capital e em outros municípios.",
+        "tela": "Alerta de temporal no Rio",
+        "editoria": "Brasil",
+        "destaque": "Temporal no Rio",
+        "imagens": [
+          "dark storm clouds over city",
+          "heavy rain in urban street"
+        ],
+        "imagem_ia": "dark dramatic storm clouds rolling over a Brazilian coastal city with heavy rainfall and strong winds",
+        "contexto": "emitido pela Defesa Civil",
+        "imagem_prompt": "dark storm clouds over city"
+      }
+    ],
+    "titulo": "Imposto de Renda perde isenção em 2027 | Giro 60",
+    "descricao": "Novas regras de Imposto de Renda para investimentos e mudanças no Pix a partir de 2027. Confira as principais notícias no Giro 60.",
+    "pergunta": "Você vai mudar seus investimentos por causa da nova lei? 👇",
+    "hashtags": [
+      "imposto",
+      "economia",
+      "pix"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 66,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-20T08:37:19.227Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-20T08:40:26.009Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- cena 1 s"
+    },
+    {
+      "ts": "2026-12-20T08:40:30.546Z",
+      "acao": "revisor: aprovar depois de 1 correção(ões)"
+    },
+    {
+      "ts": "2026-12-20T08:40:30.549Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-20T08:40:30.550Z",
+      "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-20T08:45:23.008Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-20T08:45:23.011Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-20T08:45:23.012Z",
+      "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-20T08:45:47.817Z",
+      "acao": "agendado para 2026-12-20T10:30:00.000Z"
+    },
+    {
+      "ts": "2026-12-20T08:45:53.303Z",
+      "acao": "tiktok agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-20T08:45:54.142Z",
+      "acao": "youtube agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-20T10:31:03.137Z",
+      "acao": "publicado no instagram"
+    },
+    {
+      "ts": "2026-12-20T10:31:11.384Z",
+      "acao": "publicado no facebook"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 1,
+    "passos": [
+      "ajustar (3 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-20T08:40:30.546Z"
+  },
+  "versao": 2,
+  "aprovada_em": "2026-12-20T08:40:30.549Z",
+  "producao_pedida": "2026-12-20T08:40:30.549Z",
+  "video": {
+    "produzido_em": "2026-12-20T08:45:23.008Z",
+    "duracao": 55.791667,
+    "tamanho_mb": 9.7,
+    "file_id": "BAACAgEAAxkDAAIBQGsnlaJHu2KegImH4Pe-LJo5ktdcAAK1CgACJN44RdK8OI4qwjZKPQQ",
+    "telegram_msg": 320,
+    "prompts": [
+      "congo river african landscape",
+      "medical research lab africa",
+      "dark storm clouds over city",
+      "heavy rain in urban street"
+    ],
+    "minutos_producao": 3.9,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [
+        {
+          "id": "pixabayv:134761",
+          "banco": "video",
+          "credito": "Pixabay / Teshy",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:16b033d8-5d5e-431e-81b1-95a6ec65d37f",
+          "banco": "openverse",
+          "credito": "US Army Africa / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "agencia:https://imagens.ebc.com.br/0Z-ITwUmIwHjeG9oy1OSEdmx0BQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/03/22/temporalrj_1.jpg?itok=1VPH7zQa",
+          "banco": "agencias",
+          "credito": "Foto: Fernando Frazão/Agência Brasil",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:0a5c0ba9-a43f-4edb-b1e3-272f3feb83d2",
+          "banco": "openverse",
+          "credito": "moonjazz / domínio público",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / Teshy",
+      "US Army Africa / CC BY 2.0",
+      "Foto: Fernando Frazão/Agência Brasil",
+      "moonjazz / domínio público"
+    ],
+    "aprovado_em": "2026-12-20T08:45:23.011Z"
+  },
+  "mensagens": [
+    320
+  ],
+  "buffer_auto": {
+    "tiktok": {
+      "id": "6b2795c1cdca2b4c2a6fe195",
+      "quando": "2026-12-20T10:30:00.000Z",
+      "conta": "canalgiro60",
+      "criado_em": "2026-12-20T08:45:53.303Z"
+    },
+    "youtube": {
+      "id": "6b2795c2cdca2b4c2a6fe196",
+      "quando": "2026-12-20T10:30:00.000Z",
+      "conta": "Giro 60",
+      "criado_em": "2026-12-20T08:45:54.142Z"
+    }
+  },
+  "redes": {
+    "instagram": {
+      "id": "18139744192784956",
+      "permalink": "https://www.instagram.com/reel/DhKsVbQpRd7/",
+      "quando": "2026-12-20T10:30:57+0000"
+    },
+    "facebook": {
+      "id": "1952387272862391",
+      "permalink": "https://www.facebook.com/reel/1952387272862391/",
+      "quando": "2026-12-20T10:31:11.384Z"
+    }
+  }
+}

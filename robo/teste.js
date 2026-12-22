@@ -55,6 +55,17 @@ function pautaTeste() {
 }
 
 // ================================================================== configuração e datas
+t('fábrica: as medidas viram avisos em português; vídeo bom não avisa nada; falha na medição não atrapalha', () => {
+  const f = require('./fabrica');
+  const bom = { inicio: { medio: 90, max: 250 }, fim: { medio: 60, max: 250 }, parados: [], lufs: -14.3, pico: -2 };
+  assert.deepStrictEqual(f.frases(bom), []);
+  const ruim = f.frases({ inicio: { medio: 16, max: 31 }, fim: { medio: 16, max: 16 }, parados: [{ inicio: 3, duracao: 6.5 }], lufs: -20, pico: 0.5 }).join(' | ');
+  for (const t of ['começa com a tela preta', 'termina com a tela preta', 'parada por 6,5 s', '-20,0 LUFS', 'estourando']) assert.ok(ruim.includes(t), t);
+  // parado até o fim: o ffmpeg só escreve o começo
+  assert.deepStrictEqual(f.lerParados('freeze_start: 1\nfreeze_duration: 5.5\nfreeze_end: 6.5\nfreeze_start: 20', 27), [{ inicio: 1, duracao: 5.5 }, { inicio: 20, duracao: 7 }]);
+  assert.deepStrictEqual(f.lerParados('freeze_start: 24', 27), [], 'menos de 5 s não conta');
+  assert.deepStrictEqual(f.avisos('/nao/existe.mp4'), []);
+});
 t('config.yml: tem os campos que o robô precisa', () => {
   for (const campo of ['modelo', 'edicoes', 'validade_horas', 'noticias_por_giro', 'noticias_minimo', 'candidatas_checadas', 'editorias',
     'fontes', 'duracao_min_seg', 'duracao_max_seg', 'palavras_proibidas'])
@@ -222,6 +233,17 @@ t('agenda: próximo horário de edição livre pula o que já está agendado', (
 });
 
 // ================================================================== coleta e regras de checagem
+t('feed do UOL: data em português e acento em ISO-8859-1 (antes o feed inteiro era ignorado)', () => {
+  const rg = require('./regras');
+  const item = d => '<item><title><![CDATA[Preço à vista]]></title><link><![CDATA[https://noticias.uol.com.br/a.htm]]></link><pubDate>' + d + '</pubDate></item>';
+  const lido = d => (rg.lerRss(item(d), 'UOL Notícias')[0] || {}).data;
+  assert.strictEqual(lido('Seg, 21 Dez 2026 22:04:21 -0300'), Date.parse('2026-12-22T01:04:21Z'));
+  assert.strictEqual(lido('Sáb, 05 Set 2026 10:00:00 -0300'), Date.parse('2026-09-05T13:00:00Z'));
+  for (const m of ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez']) assert.ok(lido('Ter, 02 ' + m + ' 2026 10:00:00 -0300'), m);
+  assert.strictEqual(lido('Mon, 21 Dec 2026 22:04:21 GMT'), Date.parse('2026-12-21T22:04:21Z'), 'inglês continua igual');
+  assert.strictEqual(lido('2026-12-21T22:04:21Z'), Date.parse('2026-12-21T22:04:21Z'));
+  assert.strictEqual(lido('sem data'), undefined);
+});
 t('RSS: lê título, link, data e veículo; tira " - Veículo" do título e pula rede social', () => {
   const xml = '<rss><channel>' +
     '<item><title>Senado aprova reforma &amp; segue &#8220;rápido&#8221; - g1</title><link>https://g1.globo.com/a</link>' +
@@ -1533,8 +1555,25 @@ import('../cloudflare/largada.mjs').then(L => {
   });
   return testesConferencia().then(testesQuadroZero).then(testesAreaSegura);
 }).then(() => {
+  return filmagemComDefeito();
+}).then(() => {
   console.log('\n' + n + ' testes passaram.');
 }).catch(e => { console.error(e); process.exit(1); });
+
+// 20/12/2026 (veio do VARzeiro): se a filmagem animada falha (cena que não fica pronta, Chrome que não abre, FFmpeg que
+// não existe aqui no teste), o erro VOLTA para a produção, que monta com as telas paradas. Antes, o erro do FFmpeg
+// estourava solto e derrubava o robô (sem plano B).
+async function filmagemComDefeito() {
+  const anim = require('./animacao');
+  const cena = { tipo: 'gancho', duracao: 1, legendas: [], fotos: [], dados: { tela: 'x' }, inicioGlobal: 0 };
+  const destino = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'teste-filma-')), 'sem-som.mp4');
+  const naoFicaPronta = async () => ({ close: async () => {}, newPage: async () => ({
+    goto: async () => {}, waitForFunction: async () => { throw new Error('Timeout 20000ms exceeded'); } }) });
+  await assert.rejects(anim.filmar([cena], destino, 24, naoFicaPronta), /cena 1 \(gancho\) não ficou pronta/);
+  await assert.rejects(anim.filmar([cena], destino, 24, async () => { throw new Error('Chrome não encontrado'); }), /Chrome não encontrado/);
+  await new Promise(ok => setTimeout(ok, 300));   // dá tempo de um erro solto do FFmpeg aparecer (e derrubar o teste)
+  n++; console.log('✅ animação: filmagem com defeito devolve o erro de verdade (para voltar às telas paradas)');
+}
 
 // Conferência das imagens de IA (04/12/2026, veio do Sabia Não): gerador e conferente de mentira, sem internet.
 async function testesConferencia() {

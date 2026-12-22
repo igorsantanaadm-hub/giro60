@@ -1,0 +1,315 @@
+{
+  "id": "G261221-3",
+  "criada_em": "2026-12-21T18:51:54.628Z",
+  "status": "descartada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-12-21T21:30:00.000Z",
+    "largada": "2026-12-21T18:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-22T03:51:54.628Z",
+  "tema": "Operação policial deixa mortos em confronto em Salvador · Meteorologia alerta para calor extremo acima de 40ºC no início do verão · STF inicia julgamento sobre validade de decisões monocráticas",
+  "noticias": [
+    {
+      "manchete": "Gilmar vota para impedir ministros do STF de derrubar decisões de colegas",
+      "veiculo": "CNN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNDhHbnVwT1ZpYWt3NExGYzI0Y3dZMzJkbzZ0T0hxVlFId2YwWnJFRHRhdmstd0tQS2lqeHlqc1ZlMV8wdzZlbTFna2p6Q2MwT3o1YXJxUjNLUlhWajJWY0hvbmJYU1drOEYtQ0dpZTRIQ2UwY0t4NVVpbHZ6UTJwQUpVNFNWUnBzQTFMSEk0WU15ODR3YmNuQ2dZcmtWWmhfT3hUREJ5RjRKNi11MEt0dnpB?oc=5",
+      "assunto": "Ministros do STF votam para limitar derrubada de decisões de colegas",
+      "editoria": "política",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O ministro Gilmar Mendes votou nesta segunda-feira (21) para proibir que integrantes do STF suspendam ou derrubem, sozinhos, decisões tomadas por colegas em outros processos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "tribunadosertao.com.br",
+              "folhape.com.br",
+              "bznoticias.com.br",
+              "bpmoney.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O julgamento ocorre no plenário virtual, em sessão extraordinária convocada pelo presidente do Supremo, Edson Fachin, e está previsto para terminar às 12h de 8 de janeiro.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Gilmar criticou o ministro Luiz Fux, que usou um processo sobre a responsabilidade civil das plataformas digitais para suspender uma decisão de Flávio Dino que impedia a diplomação de Deltan Dallagnol.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O decano propõe que o plenário tenha competência exclusiva para analisar medidas que questionem decisões de ministros proferidas em outros processos.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O ministro do STF Gilmar Mendes votou para impedir que magistrados da corte derrubem ou suspendam individualmente decisões de colegas em outros processos.",
+        "ressalvas": "Trata-se de um voto em julgamento em andamento no plenário virtual, com previsão de término em 8 de janeiro.",
+        "lados": "",
+        "data_do_fato": "21/12/2026",
+        "veredito": "PASSA",
+        "motivo": "Fato recente, devidamente confirmado por matéria detalhada e múltiplas manchetes de apoio, sem extrapolações.",
+        "ajustes": [
+          "rebaixei \"O julgamento ocorre no plenário virtual, em sessão…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"Gilmar criticou o ministro Luiz Fux, que usou um p…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"O decano propõe que o plenário tenha competência e…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Gilmar vota para impedir ministros do STF de derrubar decisões de colegas | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/politica/gilmar-vota-para-impedir-ministros-do-stf-de-derrubar-decisoes-de-colegas",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Mon, 21 Dec 2026 15:36:06 GMT",
+          "trecho": "Gilmar vota para impedir ministros do STF de derrubar decisões de colegas Relator compara Supremo a “arquipélago de onze ilhas” e diz que não pode existir hierarquia entre magistrados Fernanda Fonseca, da CNN Brasil, Brasília O decano do STF, ministro Gilmar Mendes O ministro Gilmar Mendes, do STF (Supremo Tribunal Federal), votou nesta segunda-feira (21) para proibir que integrantes da corte suspendam ou derrubem, sozinhos, decisões tomadas por colegas em outros processos. [...] \"O Relator que elege, entre dois colegiados, justamente aquele que preside para referendar a própria decisão não se submete a controle algum. Escolhe o seu julgador\", afirmou. O que propõe Gilmar O decano defende que eventuais questionamentos às decisões dos ministros ocorram por meio dos recursos cabíveis nos próprios processos ou, excepcionalmente, em ações independentes admitidas pela jurisprudência do Suprem",
+          "completo": "Gilmar vota para impedir ministros do STF de derrubar decisões de colegas Relator compara Supremo a “arquipélago de onze ilhas” e diz que não pode existir hierarquia entre magistrados Fernanda Fonseca, da CNN Brasil, Brasília O decano do STF, ministro Gilmar Mendes O ministro Gilmar Mendes , do STF (Supremo Tribunal Federal), votou nesta segunda-feira (21) para proibir que integrantes da corte suspendam ou derrubem, sozinhos, decisões tomadas por colegas em outros processos . Decano do tribunal, Gilmar é o relator de uma questão de ordem que busca limitar a atuação individual dos ministros. O julgamento ocorre no plenário virtual, em sessão extraordinária convocada pelo presidente do Supremo, Edson Fachin , e está previsto para terminar às 12h de 8 de janeiro. \"Já se disse que este Tribunal seria um arquipélago de onze ilhas. A imagem, que sempre me pareceu injusta, corre o risco de se tornar benevolente. Ilhas, ao menos, não suspendem as decisões umas das outras\" , afirmou. No voto, Gilmar voltou a criticar o ministro Luiz Fux, que usou um processo sobre a responsabilidade civil das plataformas digitais para suspender uma decisão de Flávio Dino. A ordem de Dino impedia a diplomação do senador eleito Deltan Dallagnol (Novo-PR) . \"Não há, nem nunca houve, hierarquia entre membros do Supremo. Procedimentos dessa natureza desagregam a Corte e esvaziam a previsibilidade que se espera na aplicação de suas normas regimentais\", escreveu. O decano também questionou o fato de Fux ter enviado a própria liminar para referendo da Segunda Turma, presidida por ele, e não do plenário. \"O Relator que elege, entre dois colegiados, justamente aquele que preside para referendar a própria decisão não se submete a controle algum. Escolhe o seu julgador\", afirmou. O que propõe Gilmar O decano defende que eventuais questionamentos às decisões dos ministros ocorram por meio dos recursos cabíveis nos próprios processos ou, excepcionalmente, em ações independentes admitidas pela jurisprudência do Supremo. Gilmar também propõe que: - O plenário tenha competência exclusiva para analisar medidas que questionem decisões de ministros proferidas em outros processos; - Os relatores não possam escolher qual colegiado analisará suas próprias liminares; - Todas as medidas cautelares concedidas individualmente sejam submetidas imediatamente ao colegiado competente; - Liminares que suspendam atos do presidente da República, das Mesas da Câmara e do Senado ou de ministros do STF sejam submetidas imediatamente ao plenário. \"Guerra de liminares\" O julgamento ocorre em meio a uma sequência de decisões conflitantes no Supremo, a chamada guerra de liminares. Além do caso Dallagnol, Gilmar citou o impasse sobre o afastamento da cúpula da Polícia Federal nas investigações sobre o Banco Master . Na sexta-feira (18), Fachin pediu que os ministros não tomassem novas decisões individuais sobre o caso do senador eleito e apelou ao TSE (Tribunal Superior Eleitoral) para que concluísse o julgamento sobre a elegibilidade dele. Como o impasse persistiu, o presidente do STF convocou a sessão extraordinária durante o recesso.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Gilmar vota para impedir ministros do Supremo de derrubar decisões de colegas",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPREoyYXQ3SGpaajhjUEM0TEo2VEdFZUx5dGMwWnBDMnVNSVA1N3VFbTR1eHFNZk5FRjVsN0hNQk5iRm0tM2tlRDE0TGFKeWdySmxfV0otREI0TzlWYzJsUnUyM1ZuVXpHLVdGalJMR0FodzhpQThIaG5HUGpxX0ZWV3NDZEVSOFVYVFctN3h3YnpaOXkxOWV5NjF3UDZYbnJ1QVViQU5WSDRjNFhpUE92U0lKZGJIaW94ZEkwa2xoRzFuWlhUMHFYZkx3YmtVa0YzQXItZGN6cWdZTmY5QUJuRg?oc=5",
+          "dominio": "tribunadosertao.com.br",
+          "data": "2026-12-21",
+          "trecho": "Gilmar vota para impedir ministros do Supremo de derrubar decisões de colegas",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Gilmar vota a favor de questão de ordem para impedir 'guerra de liminares'",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQl9uUWtBLTJSQXVqNnBPdm5tMVU3b2huMGc5UmRQYk4wdUFKcFR5b1JPMFJpR3FseUxHNHlmaURzeFdhdjBQWW5qaEZoMHhtbVJHZzNrYS1wSzdxS3c1NlUybm4wSHJITGRid1RqYVNLeTdnamVkUmhZZGE0al9xT3QzZUZ6V2JwYURwd3NpbHctaGxyU3ROZlM5bG9oRGUwMWlwekZ2NGZlUdIBrgFBVV95cUxOcjFqSGVrLVRmTVAzdTRCcDVveVBHZ2tUZmtxZXF2dEpsODRXSm1HVmdNWFN6MmZDQ1RCOFEyaVptTGNRcVdBcmdmTG9nalE2eFQ5cWFicGlzVnRENTRLc3lBUVhRcnZBYkNibHIwNndROXNhQ1F2eVlVdWtmcGVNSTBEUXVFMFUtOTFSVjRzVWU1bTdsa0xrdkJITGRlTk1ZeVZKZGNKTFRpakNOd1E?oc=5",
+          "dominio": "folhape.com.br",
+          "data": "2026-12-21",
+          "trecho": "Gilmar vota a favor de questão de ordem para impedir 'guerra de liminares'",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Gilmar Mendes vota para proibir ministros do STF de derrubar decisões de colegas",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcDBhdFZvMjZsakJqVU80S180UU5VUXpPQU1pMTBQbERMdFlNRDZlUEMyeTRvMkpLVC1RN25hV2FTZjdsMzQzc1B6SzQzSHRrNXp4SG93eWtLLXQwMkxrMy14Sm1ENWNjdGpLMWJ5bEltdXVFUWVxNl8wUnUxLTZxY2tjcVpVa0R0NnR4VDNrWTFYYWo0cFhVeUsxelZQcUJEYW9KYWlnazRhVS1hbmxNSGd5cmY?oc=5",
+          "dominio": "bznoticias.com.br",
+          "data": "2026-12-21",
+          "trecho": "Gilmar Mendes vota para proibir ministros do STF de derrubar decisões de colegas",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Gilmar Mendes vota para impedir que ministro do STF suspenda decisão de colega",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcEo1RmlnRXY3cUd2SzhtbEdIRHpuS0kyWEMzbFVIcjdsb0Q5UUFHUWlpLXRrMlFzbHZzN0hMVnhIREFCVU1udmw2MUk0ZkZCNW92WUJ0aDZjYVFqYnBNYmFlR1J3NHFCdUt1VnJzbDZBTDRYNHhxM0xnQ1FRVWs4VjQ0TmcyQlNqYjJZWVp3?oc=5",
+          "dominio": "bpmoney.com.br",
+          "data": "2026-12-21",
+          "trecho": "Gilmar Mendes vota para impedir que ministro do STF suspenda decisão de colega",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Ataque a tiros em Salvador deixa oito mortos.",
+    "gancho_tela": "8 mortos em Salvador",
+    "cenas": [
+      {
+        "noticia": 2,
+        "fala": "Um ataque a tiros em uma festa no bairro Pirajá, em Salvador, deixou oito mortos e três feridos. A Secretaria da Segurança Pública da Bahia aponta confronto entre as facções Comando Vermelho e Bonde do Maluco. Até o momento, nenhum suspeito foi localizado ou preso.",
+        "tela": "Ataque deixa 8 mortos em Salvador",
+        "editoria": "Brasil",
+        "destaque": "8 mortos",
+        "imagens": [
+          "police tape crime scene",
+          "salvador bahia street night"
+        ],
+        "imagem_ia": "Police tape and flashing lights at a crime scene in a Brazilian neighborhood at night, dramatic blue and red lighting.",
+        "contexto": "em festa na Bahia",
+        "imagem_prompt": "police tape crime scene"
+      },
+      {
+        "noticia": 1,
+        "fala": "E tem mais: o verão começa com previsão de calor extremo e temperaturas acima de quarenta graus em vários estados, segundo alertas de meteorologia.",
+        "tela": "Calor extremo marca início do verão",
+        "editoria": "Brasil",
+        "destaque": "Acima de 40°C",
+        "imagens": [
+          "extreme heat summer sun brazil",
+          "thermometer high temperature"
+        ],
+        "imagem_ia": "A thermometer under the blazing sun in a crowded Brazilian city street, heat haze, bright daylight.",
+        "contexto": "previsto para vários estados",
+        "imagem_prompt": "extreme heat summer sun brazil"
+      },
+      {
+        "noticia": 3,
+        "fala": "No cenário político, o ministro Gilmar Mendes votou para impedir que integrantes do Supremo Tribunal Federal suspendam ou derrubem, sozinhos, decisões tomadas por colegas em outros processos. O julgamento acontece no plenário virtual.",
+        "tela": "STF debate decisões individuais",
+        "editoria": "Política",
+        "destaque": "Plenário Virtual",
+        "imagens": [
+          "stf building brasilia",
+          "supreme court gavel"
+        ],
+        "imagem_ia": "The Supreme Court building in Brasilia under a clear blue sky, modern architecture.",
+        "contexto": "para analisar regras da Corte",
+        "imagem_prompt": "stf building brasilia"
+      }
+    ],
+    "titulo": "Ataque deixa oito mortos em festa em Salvador | Giro 60",
+    "descricao": "Ataque a tiros em Salvador, início do verão com calor extremo e votação no STF. Resumo do dia no Giro 60.",
+    "pergunta": "Como está o calor na sua cidade hoje? 👇",
+    "hashtags": [
+      "salvador",
+      "verao",
+      "stf",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 52,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-21T18:51:54.628Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-21T19:04:18.768Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-21T19:05:24.942Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-21T19:05:29.707Z",
+      "acao": "revisor: cortou STF inicia julgamento sobre validade de decisões monocráticas"
+    },
+    {
+      "ts": "2026-12-21T19:05:45.822Z",
+      "acao": "ajuste: Algumas notícias foram CORTADAS pelo editor e não existem mais. Monte o giro só com as notícias da lista, com abertura n"
+    },
+    {
+      "ts": "2026-12-21T19:06:51.401Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-21T19:06:56.772Z",
+      "acao": "revisor: cortou Operação policial deixa mortos em confronto em Salvador · Meteorologia alerta para calor extremo acima de 40ºC no início do verão"
+    },
+    {
+      "ts": "2026-12-21T19:06:56.773Z",
+      "acao": "revisor: descartar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-21T19:06:56.773Z",
+      "acao": "descartada pelo editor"
+    }
+  ],
+  "descartes_edicao": 1,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: abertura: Troque para a notícia 1, pois a abertura deve trazer o fato mais forte do giro e não uma notícia de violência."
+    ],
+    "decisao": "descartar",
+    "motivos": [
+      "revisor: abertura: Troque para a notícia 1, pois a abertura deve trazer o fato mais forte do giro e não uma notícia de violência.",
+      "depois do corte sobraram só 1 notícia(s)"
+    ],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (1 problema)",
+      "ajustar (1 problema)",
+      "cortar (1 problema)",
+      "ajustar (1 problema)",
+      "cortar (1 problema)",
+      "descartar"
+    ],
+    "em": "2026-12-21T19:06:56.773Z"
+  },
+  "versao": 5,
+  "cortadas": [
+    {
+      "n": 4,
+      "assunto": "STF inicia julgamento sobre validade de decisões monocráticas",
+      "manchete": "Começa hoje julgamento sobre decisões monocráticas no STF",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/comeca-hoje-julgamento-sobre-decisoes-monocraticas-no-stf",
+      "veiculo": "Agência Brasil",
+      "editoria": "política",
+      "motivos": [
+        "detalhe sem fonte: notícia 4: O voto do ministro Gilmar Mendes busca impedir que magistrados suspendam sozinhos decisões de colegas."
+      ]
+    },
+    {
+      "n": 2,
+      "assunto": "Operação policial deixa mortos em confronto em Salvador",
+      "manchete": "Ataque a tiros deixa oito integrantes do Comando Vermelho mortos em Salvador",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONm1fbHRXemM2WE12QXZDN3VDUlRublpzSExhT2g5dFc0TWVCUnN0MWhKV2Y3X1ZCZnJraUJsWGc3dXQ1dlVmYThxWXJmbzA0UTgyMlZHSzhyd0g5ZGdVNkhOblZKNzJBVXd2bzRibUZHbEI5cF94WXBiUmJiQVJCaWFqdlVpeUp4LWdfWS0wRUJCYW5KdDdBb0hMbmFueC1SeEM4YndTTUZ1TXVUT1h0YUw4S2F1MW1CV3R6WF9aLUZNd1VFQXc?oc=5",
+      "veiculo": "CNN Brasil",
+      "editoria": "Brasil",
+      "motivos": [
+        "revisor: abertura: Troque para a notícia 1, pois a abertura deve trazer o fato mais forte do giro e não uma notícia de violência."
+      ]
+    },
+    {
+      "n": 1,
+      "assunto": "Meteorologia alerta para calor extremo acima de 40ºC no início do verão",
+      "manchete": "Calor extremo acima de 40ºC em vários estados no começo do verão",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DQTItUzZFZTN6QU9MU3FYaHNGMktFem0td01YWjdRSkZCc0prWTZXOUNvaTdPQWtKX2VsN0o5ejhKQXZpT3pua0xwVGpXcGxuTFZ1bXpuV0ZlT2VjR080?oc=5",
+      "veiculo": "MetSul Meteorologia",
+      "editoria": "Brasil",
+      "motivos": [
+        "revisor: abertura: Troque para a notícia 1, pois a abertura deve trazer o fato mais forte do giro e não uma notícia de violência."
+      ]
+    }
+  ],
+  "cortes": 2
+}

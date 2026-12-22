@@ -1,0 +1,709 @@
+{
+  "id": "G261219-6",
+  "criada_em": "2026-12-19T18:29:58.316Z",
+  "status": "video_aprovado",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-12-19T21:30:00.000Z",
+    "largada": "2026-12-19T18:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-20T03:29:58.316Z",
+  "tema": "Presidente Lula critica valor destinado a emendas parlamentares · Turistas estrangeiros gastam valor recorde no Brasil · Inmet emite alerta de tempestades para estados · Atleta desacelera para permitir que concorrente cruze linha com filhas",
+  "noticias": [
+    {
+      "manchete": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
+      "veiculo": "Brasil 247",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX2tyblJIdmpiRHpQWkRqZ3Y5OFJ3NVA0RlNYZjFFejBMQmpJbmU2ZmR5dk43OV9PRGxFZENtN2JDcVhEMll6TTlaM19LNDNZcEFZVkEzNFdFSGNBbHY1VXFoWi1TZVJLTlY2UGhfQXNZdjFYMVJQZ19qazVQOFQ3dkd0eTFTS0Z0WEwwQkN4TDF4RU1XVzZuQlB6dFNMZUk?oc=5",
+      "assunto": "Presidente Lula critica valor destinado a emendas parlamentares",
+      "editoria": "política",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O presidente Luiz Inácio Lula da Silva criticou o orçamento de R$ 68 bilhões destinado a emendas parlamentares aprovado pelo Congresso para 2027, chamando a situação de \"quase um assalto\".",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "Agência Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A declaração ocorreu durante um evento de filiação de novos membros ao PT realizado em São Bernardo do Campo, em São Paulo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "Agência Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Lula afirmou que conversará com lideranças do partido ao retornar a Brasília para entender o que aconteceu, ressaltando que o governo havia buscado cortar valores das emendas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "Agência Brasil"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O presidente Luiz Inácio Lula da Silva criticou nesta sexta-feira (18) o montante de R$ 68 bilhões destinado às emendas parlamentares no Orçamento de 2027 aprovado pelo Congresso Nacional, classificando o valor como \"quase um assalto\".",
+        "ressalvas": "O orçamento foi aprovado pelo Congresso, mas as declarações refletem a posição política do presidente contestando o montante.",
+        "lados": "",
+        "data_do_fato": "18/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato é recente, confirmado por fontes confiáveis e fidedignas às matérias apresentadas, sem extrapolações.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "'É quase um assalto', diz Lula sobre o valor de emendas parlamentares do Orçamento de 2027 | G1",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/18/essa-pode-ser-a-primeira-briga-nossa-no-primeiro-mandato-diz-lula-sobre-o-valor-de-emendas-parlamentares-do-orcamento-de-2027.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Sat, 19 Dec 2026 00:34:44 GMT",
+          "trecho": "Lula e parlamentares que eram do PSOL e se filiaram ao PT em evento no ABC Paulista — Foto: João de Mari/g1 Adicione o g1 aos Favoritos do Google Adicionar O presidente Luiz Inácio Lula da Silva (PT) criticou nesta sexta-feira (18) o montante destinado às emendas parlamentares no Orçamento da União de 2027, aprovado pelo Congresso Nacional. [...] O presidente fez a declaração no evento de filiação do ministro Guilherme Boulos e da deputada Erika Hilton ao Partido dos Trabalhadores (PT), em São Bernardo do Campo, na Grande São Paulo. \"Eu fiquei sabendo agora que o Congresso aprovou R$ 68 bilhões em emendas. Como é que é possível governar esse país? É o Congresso tendo mais dinheiro do que o governo. Essa é uma coisa que nós vamos ter que enfrentar. Quando voltar, vou conversar com as lideranças do PT para saber o que aconteceu. [...] A gente tinha votado para tirar 30% das emendas parlame",
+          "completo": "Lula e parlamentares que eram do PSOL e se filiaram ao PT em evento no ABC Paulista — Foto: João de Mari/g1 Adicione o g1 aos Favoritos do Google Adicionar O presidente Luiz Inácio Lula da Silva (PT) criticou nesta sexta-feira (18) o montante destinado às emendas parlamentares no Orçamento da União de 2027, aprovado pelo Congresso Nacional. O presidente fez a declaração no evento de filiação do ministro Guilherme Boulos e da deputada Erika Hilton ao Partido dos Trabalhadores (PT), em São Bernardo do Campo, na Grande São Paulo. \"Eu fiquei sabendo agora que o Congresso aprovou R$ 68 bilhões em emendas. Como é que é possível governar esse país? É o Congresso tendo mais dinheiro do que o governo. Essa é uma coisa que nós vamos ter que enfrentar. Quando voltar, vou conversar com as lideranças do PT para saber o que aconteceu. A gente tinha votado para tirar 30% das emendas parlamentares e foi aumentado pra R$ 68 bilhões. Enquanto a gente está levando o povo ao sacrifício, cortando algumas coisas para sobrar dinheiro para investir, eles aumentam para R$ 68 bilhões em emendas. É quase que um assalto\". Em 2025, o valor destinado ao pagamento dessa despesa foi de R$ 61 bilhões. Serão R$ 57,4 bilhões em emendas individuais, de comissão e de bancada para indicar, 28% mais do que a proposta inicial do governo, que era de R$ 44,8 bilhões. Além dos valores enviados diretamente para emendas, os parlamentares ainda poderão negociar verbas que totalizam R$ 11,3 bilhões do Orçamento. Pacote fiscal mirou emendas parlamentares A aprovação do Orçamento ocorreu depois de o governo aprovar no Congresso um pacote de medidas para reequilibrar as contas públicas. Com as mudanças, o governo terá novos mecanismos para reduzir despesas, como as emendas parlamentares. Em caso de aumento da dívida pública, a emenda constitucional do ajuste fiscal estabeleceu um corte de 10% nas emendas parlamentares. O governo chegou a propor uma redução de 30%. \"A gente não pode aceitar isso. Não pode aceitar. Essa pode ser a primeira briga nossa no novo mandato. Eu quero trabalhar bem com o Senado, quero trabalhar bem com a Câmara, mas eu quero ser presidente da República no regime presidencialista, onde quem governa é o governo, quem legisla é o Poder Legislativo e quem julga é o Judiciário\", afirmou Lula. Crítica ao Judiciário Sem dar detalhes sobre o que ou a quem se referia, o presidente Lula também fez críticas ao Poder Judiciário. \"O Judiciário também precisa dar um jeito na vida porque não pode continuar a bagunça que está acontecendo. Então, estou dizendo isso para vocês se prepararem, se prepararem porque vai ter muito combate neste país. Ou nós moralizamos o país. Ou nós ficamos desmoralizados. Ou nós estabelecemos regras para cada um fazer o seu papel. Ou nós ficaremos desmoralizados\".",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Lula critica orçamento de R$ 68 bilhões destinado a emendas parlamentaresa | Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Sat, 19 Dec 2026 04:59:00 GMT",
+          "trecho": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares \"Eu fiquei sabendo agora que o Congresso aprovou R$ 68 bilhões de emendas. Como é possível governar esse país? É o Congresso ter mais dinheiro do que o governo. Essa é uma coisa que nós vamos ter que enfrentar”, disse Lula ao discursar na sede do Sindicato dos Metalúrgicos de São Bernardo do Campo, em evento de filiação de novos membros do Partido dos Trabalhadores (PT). [...] “Eu tenho certeza que vocês, junto com o general \\[deputado federal André] Janones, vão fazer essa briga \\[contra o orçamento aprovado], que tem que ser feita. Eu, quando voltar \\[à Brasília], vou conversar com a liderança do PT para saber o que aconteceu. Porque a gente tinha votado para tirar 30% das emendas parlamentares e foi aumentado para R$ 68 bilhões”, acrescentou. [...] O presidente comparou os recursos destinados às emendas com as medidas ",
+          "completo": "Política Lula critica orçamento de R$ 68 bilhões para emendas parlamentares São Paulo (SP) - 18/12/2026 . Presidente Lula participa do Natal dos Catadores e Catadoras, no Expo Center Norte. Foto: Paulo Pinto/Agência Brasil O presidente Luiz Inácio Lula da Silva criticou na noite desta sexta-feira (18) o orçamento para 2027, aprovado ontem (17) pelo Congresso Nacional, que prevê verbas de R$ 68,7 bilhões destinadas aos próprios parlamentares. Desse total, R$ 57,4 bilhões são de emendas individuais e R$ 11,3 bilhões de recursos que poderão ser negociados pelos parlamentares. \"Eu fiquei sabendo agora que o Congresso aprovou R$ 68 bilhões de emendas. Como é possível governar esse país? É o Congresso ter mais dinheiro do que o governo. Essa é uma coisa que nós vamos ter que enfrentar”, disse Lula ao discursar na sede do Sindicato dos Metalúrgicos de São Bernardo do Campo, em evento de filiação de novos membros do Partido dos Trabalhadores (PT). “Eu tenho certeza que vocês, junto com o general \\[deputado federal André] Janones, vão fazer essa briga \\[contra o orçamento aprovado], que tem que ser feita. Eu, quando voltar \\[à Brasília], vou conversar com a liderança do PT para saber o que aconteceu. Porque a gente tinha votado para tirar 30% das emendas parlamentares e foi aumentado para R$ 68 bilhões”, acrescentou. O presidente comparou os recursos destinados às emendas com as medidas de contenção de gastos do governo e elevou o tom das críticas: “Enquanto a gente está levando o povo ao sacrifício, cortando algumas coisas, para sobrar dinheiro para investir, eles aumentam para R$ 68 bilhões de emendas. É quase que um assalto. E a gente não pode aceitar isso. Essa pode ser a primeira briga nossa no novo mandato”, disse. Lula disse também que pretende trabalhar em harmonia com o Senado e com a Câmara dos Deputados, mas que espera ser presidente em um regime presidencialista, “em que quem governa é o governo, quem legisla é o poder legislativo e quem julga é o judiciário”, disse. Fundos eleitoral e partidário O presidente criticou também os fundos partidário e eleitoral e disse ser contra os recursos públicos destinados aos partidos políticos. “Eu agora sou contra fundo partidário, eu agora sou contra fundo eleitoral, porque isso está promiscuindo os partidos. Quero que vocês saibam: não é esquerdismo da minha parte, é a gente não permitir que a gente tenha uma relação promíscua com dinheiro”, disse. Lula lembrou que no início do PT, os próprios membros do partido tinham de vender itens para financiar os comícios. “Eu tinha que subir no caminhão e vender camiseta, vender macacão, vender bola, vender fita métrica para arrumar dinheiro para ir fazer o comício em outra cidade. Eu tinha muito orgulho disso\", disse. “O dinheiro do fundo eleitoral fica a maior parte com os deputados que já têm gabinete, que já têm passagem de avião, que já ganham um bom salário. E o sindicalista ou uma associação de bairro ou o líder que quer entrar, não tem dinheiro. Então cadê a igualdade?”, questionou. Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões 17/12/2026 - Plenário - Sessão Conjunta do Congresso Nacional São Paulo (SP) - 18/12/2026 . Presidente Lula participa do Natal dos Catadores e Catadoras, no Expo Center Norte. Foto: Paulo Pinto/Agência Brasil Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox MGI firma parceria com UFC e CUFA para fortalecer a cidadania digital nas favelas Brasília (DF) 22/10/2024 Criança faz uso de celular, tablet e computador Foto: Fabio Rodrigues-Pozzebom/ Agência Brasil Brasília (DF) 15/11/2026 Candidatos chegam para o 2º dia de prova do Enem em faculdade da Asa Sul. Foto: Fabio Rodrigues-Pozzebom/ Agência Brasil Real Moeda brasileira Ver mais",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026",
+      "assunto": "Turistas estrangeiros gastam valor recorde no Brasil",
+      "editoria": "economia",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Turistas estrangeiros gastaram um recorde de R$ 55,5 bilhões no Brasil em 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "revistakdea360.com.br",
+              "Agência Brasil",
+              "amazonas1.com.br",
+              "portalnews.com.br",
+              "agendadopoder.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Com o resultado, o Brasil ultrapassou com um ano de antecedência as metas estipuladas pelo Plano Nacional de Turismo (PNT) para o período de 2024 a 2027.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "revistakdea360.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Turistas estrangeiros gastaram um valor recorde de R$ 55,5 bilhões no Brasil em 2026.",
+        "ressalvas": "O detalhe sobre ultrapassar as metas do PNT conta apenas com uma fonte.",
+        "lados": "",
+        "data_do_fato": "19/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas matérias e manchetes recentes de 19/12/2026.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
+          "url": "https://revistakdea360.com.br/noticia/111749/turistas-estrangeiros-gastaram-recorde-de-r-55-5-bi-no-brasil-em-2026",
+          "dominio": "revistakdea360.com.br",
+          "data": "Sat, 19 Dec 2026 17:00:00 GMT",
+          "trecho": "Com o resultado, o Brasil ultrapassou, com um ano de antecedência, as metas estipuladas pelo Plano Nacional de Turismo (PNT) para 2024 a 2027.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOT3ZPcG5vYjRaRkp2VDhXWTdpQXBjRUxaYVVWMy1BcmYtQWkxcThoay11UWVjd2EyWW1jN1JYaE44OVBoellKb1FXeWo2MDhKVnJNMFJXVzVBZVpzdV9MQm9yTjdxcU8tUVNhOVBONW5kaGc4QnZPSjBZU3JqZnhpS2xqYlN1bXB4Tkd6OTVlSzdQa1RiUkw2Sk9QLVVVcXZrTGpOVng2SFhYVGg1RUI1VGR6QTBBcjY5aS12QnI3aUxvQQ?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2026-12-19",
+          "trecho": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Turistas estrangeiros gastaram R$ 55,5 bi no Brasil em 2026",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWlpiVUpJaFlPUUNuUjNGb0MwMHBaSnA3NzMtaWVPNFFCakJ4U2h5YlctZ2xrb1FwUmpxOHJXdVY2RjJwQVNTdWZjTDdiNlBoZXozVFI5UWxIWGtidVNuV3ludVBUT2JWVlZHajNGR2Q0aFdiWU9VVmdOelRwa1NSRGs4eHJXY1BRQ3pN?oc=5",
+          "dominio": "amazonas1.com.br",
+          "data": "2026-12-19",
+          "trecho": "Turistas estrangeiros gastaram R$ 55,5 bi no Brasil em 2026",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQlBGQ29uQW9XU3puME81T0Q3WFVLTnhUZzBwenJoMkxQZENKV1ljbTJOVEE1dzJCRWo4Tjk5REhLWE10SE1mY2I1cVRYZmszWi1GSnVmamIwVHcxNlh3dDhhaVl3ZVR6Y3VTWWROWFhGU2x2V3lHR1hheGxkaWg0YkFvVkUwdVdMb3pOX1VTUTJUUlNodENocERpbFVPUW5ZVXc0SXVUQnhSX2lYc2Ywc0tfTTBablVTZnc?oc=5",
+          "dominio": "portalnews.com.br",
+          "data": "2026-12-19",
+          "trecho": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Turistas estrangeiros gastam R$ 55,5 bilhões no Brasil em 2026",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RNmNsUlNrTmh5UW1mMU9JaXBXWWtaQ1ZHWS1DTktYWnJ1SXViOTJkUUZ6MlZlaEZOaFZaRDVDN1NuR1ZDaFItd0Z0QVVhc0pLb2s5WWFFazhLQ3N4TDMybS1CMHVydVF3aGFpSTYxUmNPazVqMUVFUHpyYVFFZw?oc=5",
+          "dominio": "agendadopoder.com.br",
+          "data": "2026-12-19",
+          "trecho": "Turistas estrangeiros gastam R$ 55,5 bilhões no Brasil em 2026",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Inmet emite alerta laranja para tempestades em quatro estados",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/inmet-emite-alerta-laranja-para-tempestades-em-quatro-estados",
+      "assunto": "Inmet emite alerta de tempestades para estados",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Inmet emitiu um alerta laranja para tempestades afetando quatro estados.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "UOL",
+              "dol.com.br",
+              "metronews.com.br",
+              "gazetanewsguarulhos.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Os estados e regiões afetadas incluem o Paraná e partes de Santa Catarina, São Paulo e Mato Grosso do Sul.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Inmet emitiu um alerta laranja para tempestades em quatro estados brasileiros, segundo matérias publicadas em 19/12/2026.",
+        "ressalvas": "O alerta abrange partes específicas de alguns estados, conforme detalhado apenas pela fonte principal.",
+        "lados": "",
+        "data_do_fato": "19/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por várias fontes e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Inmet emite alerta laranja para tempestades em quatro ...",
+          "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/inmet-emite-alerta-laranja-para-tempestades-em-quatro-estados",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Sat, 19 Dec 2026 14:00:00 GMT",
+          "trecho": "quatro estados em alerta laranja para tempestades: Paraná e partes de Santa Catarina, São Paulo e Mato Grosso do Sul.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Inmet emite alerta laranja para tempestades no Paraná e em outros três estados",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVkpOZkxiakJubUhFUC1nd3FxeVZaTi1EQzhqY3BPZzdmVWJjUnZZOGZCT0JGVXQ3NkV3VDQwMXBkR0hfMHRKUUxwcXlOTmxRRi1OOEF2dWgwNllrX0V4c3NGc0JDanhrbHROU1pIYVg0dTdpUkZvRmUwRkZ2SDdDQkNiVFNUdC1oWlE0Rm1KXzMtRHdnbGlUaWlkTkVHczR0dDFkWWdWR0d0ZTNrNHNvM3BlTWU1X3F2aVEzckxJNV9PYVk2Qk1CUFFn0gHUAUFVX3lxTE8tRGhMRVYweFdwVlNyV29RYnFUUTJ1X0h1ZzBHY1ZHQm5OQ3FSOTY2TFRVVUdxeG41aDFsd2d6U3ZneE1qT2pvQUlJNE9ZMERUMkktU2I5cGdERGpRbDJzX285ODhVTDhyUU1aRnptdUJ1RF94Rmp5NUFNeVlFN3RIcFRTOHp0Z3h3djNkVXkzWU9FU1FRV0t6eHpSTm5ocUZTSkNMVzhxUzB5dHpsVS0taVFha29YQWUwanJsYXdZSkF0V0p4U1BxN3B1UHRuMkhrZ2dh?oc=5",
+          "dominio": "tnonline.uol.com.br",
+          "data": "2026-12-19",
+          "trecho": "Inmet emite alerta laranja para tempestades no Paraná e em outros três estados",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Inmet alerta para tempestades em quatro estados do Brasil",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc2FScHBoajl0U3pKQ1hMRHpaZHRDSElmbjE1SVJsUC1xRkJlcUFKeU0tQkpEd2d0MTRMdFM3V2IyOGh0VlNxTllnUnRXQnExTnBRdlpCaHpWRWFTT1pybDJWNFVhcXktb2J0ZnIzcnE1Zm5lU05NSHRJSlhQRnZUVE5Lc3BoM2Z3eXdrTWFUbFdOdFRuTk4tRGhEZ1FRczFs0gGoAUFVX3lxTE5hWl9LeHJTV216MWJ1LUJ2QURPc3dzOFg0endnc2xhRV93b0REQk1RamVhX04tRlZ4SDZzNFJQTW4zaF9JQlZrSzJpXzBwUkVtYmpfNDUxM3k0S1FaTHhwVXdMRTk5djRzNmZZSWxVZklmSlRtWm01Vm1aUVhhYzhfQWtLTDV0RWdXNHlOc3M4ekdVWUNscS14SGR6UnRzTmtfbkl2UFZpWQ?oc=5",
+          "dominio": "dol.com.br",
+          "data": "2026-12-19",
+          "trecho": "Inmet alerta para tempestades em quatro estados do Brasil",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Inmet emite alerta laranja para tempestades em quatro estados brasileiros",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZm9WNHE3ZkFEUkdLdFhkNjl4Wm5IQndyNUZaUXFDUVFSWDFuZmJLWnR2WU5hWDRLVC1OZDU0cGs2T05ERXRXdC1KRlFnU2hCMnVxdDhFYU5XRmI5Ynh6Q2VnRmJNR0xSU2xMZmdKUm1tMm1VYWUxWk1ManlGR3lHY2JvbEgtaC1scDktU0NqdENZTGZFcnZ5RDZrYjJVNDBL?oc=5",
+          "dominio": "metronews.com.br",
+          "data": "2026-12-19",
+          "trecho": "Inmet emite alerta laranja para tempestades em quatro estados brasileiros",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Inmet emite alerta laranja para tempestades em quatro estados |…",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOGtjZGVCem9FNldYMjZhRnI1cEI1cnpmNTZuWUxNb00zSGRBdWo1SEMtd0hYMkY0SkozZ210OEpldWFiUVVDZE1QSFp0LW9YbFZmSDVaaVo0UExSTGMtZlR6emJEaEtpZkJGT2V1N3VfVDgyaVJSVGR1VjZaNjh4ZzB1MXV2VFNaQ3VOMF9HcGQ3S0tBUGNtOGY4eF95Zw?oc=5",
+          "dominio": "gazetanewsguarulhos.com.br",
+          "data": "2026-12-19",
+          "trecho": "Inmet emite alerta laranja para tempestades em quatro estados |…",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Saiba quem é o triatleta que desacelerou para concorrente cruzar linha de chegada com as filhas",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNem9hWkZhdTBmd05wV08yRjVjNFpIR1VqMEItbWNuVFJXVk1KaU9weWJxNDl4dnJpTEk4eTBVTTZFY0ItOElnQm94NWhMSHpqT2staUhvNUV1YmdQcVhOR1FwcVlVUE16UTlZeTBiZFgyd3lzcEhDV3NfZ0diQ3RIbGFUUUVGV0hocnFRMTdUNnNBQWo5MGExd2pLTnpZNEp1Tl9rbkpEeHVJVHdWQzUwaFloNlJ1akZJRWIxbDJpaVh2blpoaDdmTDhPVEdjNlJHWHRBalVNeVNiT0dzcS1PSHZhcDBlZ29xekl5TV9oY9IB_gFBVV95cUxNQUhXWkUxdS1GTWhDc0VuT2RZNElVSHN2aGJNaHdKUFR3bzVneXRYZy1tVVIxaEJ1N2dJWFZUQ01iWlIwY3NvQUdBWmN6QU8welFKYUY1ajBFY3g4bGpVcXBZeFBuVDFRcjVRaFlqTC1oaUlHM2N5dkVMTmJhaGxYa3QtTHRqSnMzNDRvOUFCaE03VVpNX0F3UEpsSndpWXhEbG9rX1N6VFFTcGdJUmZCOWppQng0blFlRGwxX3dRMnBldDV4UWQ2d0swUnlBZzRLQVdLRlQwWVpvbmN2NXlCUDFLMTRNTkJodTFiSUVlb2NPMGNTSURTMWhHR283QQ?oc=5",
+      "assunto": "Atleta desacelera para permitir que concorrente cruze linha com filhas",
+      "editoria": "esportes",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O triatleta Kyllian Santos Almeida desacelerou na reta final de uma prova para que um concorrente cruzasse a linha de chegada junto com as filhas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "independentes": 6,
+            "oficial": false,
+            "veiculos": [
+              "antena10fm.com.br",
+              "g1",
+              "Terra",
+              "Gazeta do Povo",
+              "Metrópoles",
+              "arede.info"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "Kyllian Santos Almeida tem 33 anos, nasceu e mora em Santos, no litoral de São Paulo, e trabalha como assessor de investimentos e empresário.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O triatleta Kyllian Santos Almeida desacelerou na reta final de uma prova para permitir que um concorrente cruzasse a linha de chegada com as filhas, gerando um vídeo que viralizou.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "18/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente, amplamente confirmado por várias fontes e sem divergências.",
+        "ajustes": [
+          "rebaixei \"Kyllian Santos Almeida tem 33 anos, nasceu e mora …\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Antena 10 FM",
+          "url": "https://www.antena10fm.com.br/noticiaatual/geral_saiba-quem-e-o-triatleta-que-desacelerou-para-concorrente-cruzar-linha-de-chegada-com-as-filhas-",
+          "dominio": "antena10fm.com.br",
+          "data": "Sat, 19 Dec 2026 10:00:00 GMT",
+          "trecho": "Triatleta desacelera para concorrente cruzar linha de chegada com as filhas. Kyllian Santos Almeida, o triatleta que desacelerou na reta final de uma prova",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Saiba quem é o triatleta que desacelerou para concorrente cruzar linha de chegada com as filhas",
+          "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/19/saiba-quem-e-o-triatleta-que-desacelerou-para-concorrente-cruzar-linha-de-chegada-com-as-filhas.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Sat, 19 Dec 2026 09:00:00 GMT",
+          "trecho": "Kyllian Santos Almeida, de 33 anos, nasceu e mora em Santos, no litoral de São Paulo. Ele é assessor de investimentos e empresário.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Triatleta desacelera para concorrente cruzar linha de chegada com as filhas e vídeo viraliza; ASSISTA",
+          "url": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/18/triatleta-desacelera-para-concorrente-cruzar-linha-de-chegada-com-as-filhas-e-video-viraliza-assista.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Fri, 18 Dec 2026 18:00:00 GMT",
+          "trecho": "Após cair em prova em Santos, triatleta espera filhas para cruzar a linha de chegada e vídeo viraliza com gesto de empatia de concorrente que decidiu",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Triatleta que desacelerou para concorrente cruzar chegada com as filhas diz que atitude foi espontânea",
+          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOUGdOdUdkX1VfS3RzNC1zamVTS2dzbmRpbXBQTlVIVjVsM3N3amwwa2IxTjFGLS0tTXM0T05vS2IwXzNnOFRxLXJQZUI5Nm1CaGtUQ2tnd1JVT3JKeEVtcmVQM0d2MzNRWHlwcS0tWmVISkJHU1JtaC1DWWU3TWM4amV6aE1tcGJLOEJHSlh5R1JzZmxWMTBQcHhEQU5DZWlJRllZYUlEVG5oc2ZvXzhZOGl2YjBoLWVxVjdHLXQ2dkRvMW1nVllTN0tQU0QwTi1fTGhLTVF6QjM3T2N3d1d1dmZQSTQ3cGVpaVJmWDFGZGsxR0duQ2JFQkxfcUMtOVlhcEdINWhyRWFRa29mNFZFaVlvNmFrUWNEZFg3bmdWZnZzV1U?oc=5",
+          "dominio": "terra.com.br",
+          "data": "2026-12-19",
+          "trecho": "Triatleta que desacelerou para concorrente cruzar chegada com as filhas diz que atitude foi espontânea",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Triatleta desacelera para pai cruzar chegada com as filhas e viraliza",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR0IyOUlZUmFBTm1obzlleTVyanlrS0MwdEp2LTc2WEI0R0RRTE4tWU9IOEFZZUNvVnlEVk1lcUh5aXc5dHlYNFVLMTlxNWVxTFJpRjlVLUdOOUR1ZjYxT05qTURNWVd6ZnY0YUo1NlZlVWxEX2x0RFlObHRvekVDT0RCZzFUNkRNbm9XTWlwUUZDTGg2QmRoRE1RS0F4cl84RTR6R3RuZHBUQQ?oc=5",
+          "dominio": "gazetadopovo.com.br",
+          "data": "2026-12-19",
+          "trecho": "Triatleta desacelera para pai cruzar chegada com as filhas e viraliza",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Triatleta viraliza ao desacelerar para cruzar linha de chegada com filhas",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUG43NE9fYTM5NkxJMWFzV2NzaE5IRXBpcWFlZktwRmhmbElHMWFCUzRYbHRLZzhNTmhlRXpxZzdiX2o0VUl6YmVpZVhTdjZCSjZOaUQycWlWbTBvUHl0R0RGRnJjYmNTQWFNdHpjcWJRTTdpUWc2TEhXbmJrNGRSa3NUSWVIWlAwTnp4NHVtcm1FSEJYZ05mTktVWWVvaWtMY1pfRzlGVnVGX19zSHpR?oc=5",
+          "dominio": "metropoles.com",
+          "data": "2026-12-18",
+          "trecho": "Triatleta viraliza ao desacelerar para cruzar linha de chegada com filhas",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Triatleta desacelera para adversário cruzar linha de chegada com as filhas e viraliza - aRede",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUW81amlqcmxMdTZnMURYSHJKSzNxQnNXME5jdm5GUzJ3NGtLd1lnbXN6ODJINEFqYUNKUXVGOGJkSjUxNkQ1dFpZcGZvc2x6Z0F3VVpwUFVDdXZjU3dRSGRZUGxjRmZWcmlOeHFqdWxQenR4dXJsMkJqZlF6NTJsZ1BHWWtISmdVazV5RHNCckp3MkFseHhOczBVRVJZUUJyVHRoSUJ6WmVlZ09iQTJ1aGQ0QzhJOTlFbkJ4bTBmONIBxwFBVV95cUxOSFY3R0dCQVl4WktrZUZ6ZVJpSHNUYTVDNy1PSm14T3hQbDNCRUtFaExYV1RKSV9pSWpLclQ0SDBJc3BreXZ6WGJIS2N3cFY3a1VwalRnbVphcEE1MlRuc0dXb19KV2VIRlhLOUhHZzRrd1Bzc0lWbUhnM2Jqd29nZk9wd3I5Y082Znhmdi1weDNxX3ZtV3VYU3ZpdnBOTWg4VFJrMndPTWlYU2xXR1oyNnRoQ0haSTlSdjRFeWVIaktiSVNtbDU4?oc=5",
+          "dominio": "arede.info",
+          "data": "2026-12-18",
+          "trecho": "Triatleta desacelera para adversário cruzar linha de chegada com as filhas e viraliza - aRede",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Sessenta e oito bilhões de reais em emendas!",
+    "gancho_tela": "R$ 68 bilhões em emendas",
+    "cenas": [
+      {
+        "noticia": 3,
+        "fala": "O presidente Luiz Inácio Lula da Silva criticou o orçamento de sessenta e oito bilhões de reais destinado a emendas parlamentares aprovado pelo Congresso para dois mil e vinte e sete. Ele classificou o valor como quase um assalto, durante evento em São Bernardo do Campo. O governo tentou cortar os valores, e o presidente afirmou que conversará com líderes em Brasília.",
+        "tela": "Lula critica orçamento de emendas",
+        "editoria": "política",
+        "destaque": "R$ 68 bi",
+        "imagens": [
+          "brazilian national congress building",
+          "brasilia federal architecture"
+        ],
+        "imagem_ia": "modern government building in Brasilia with blue sky, architectural details, daytime lighting",
+        "contexto": "aprovados no orçamento para dois mil e vinte e sete",
+        "imagem_prompt": "brazilian national congress building"
+      },
+      {
+        "noticia": 2,
+        "fala": "E tem mais: turistas estrangeiros gastaram um valor recorde de cinquenta e cinco vírgula cinco bilhões de reais no Brasil ao longo deste ano.",
+        "tela": "Turistas gastam recorde de R$ 55,5 bi",
+        "editoria": "economia",
+        "destaque": "R$ 55,5 bi",
+        "imagens": [
+          "rio de janeiro tourist beach",
+          "foreign tourists in brazil"
+        ],
+        "imagem_ia": "copacabana beach in rio de janeiro with tourists walking along the promenade, sunny day, palm trees",
+        "contexto": "gasto por estrangeiros no Brasil em 2026",
+        "imagem_prompt": "rio de janeiro tourist beach"
+      },
+      {
+        "noticia": 1,
+        "fala": "No clima: o Instituto Nacional de Meteorologia emitiu alerta laranja para tempestades afetando partes de quatro estados brasileiros.",
+        "tela": "Alerta laranja para tempestades",
+        "editoria": "Brasil",
+        "destaque": "4 estados",
+        "imagens": [
+          "dark storm clouds over city",
+          "heavy rain falling in brazil"
+        ],
+        "imagem_ia": "dark storm clouds gathering over a highway in Brazil, heavy rain falling, dramatic lighting",
+        "contexto": "",
+        "imagem_prompt": "dark storm clouds over city"
+      },
+      {
+        "noticia": 4,
+        "fala": "E no esporte: o triatleta Kyllian Santos Almeida desacelerou na reta final de uma prova para deixar um concorrente cruzar a linha de chegada junto com as filhas.",
+        "tela": "Atleta desacelera e emociona",
+        "editoria": "esportes",
+        "destaque": "Gestos de apoio",
+        "imagens": [
+          "triathlon finish line crowd",
+          "athlete crossing finish line"
+        ],
+        "imagem_ia": "a triathlon finish line with a runner crossing it holding young children, sunny day, blurred crowd in the background",
+        "contexto": "",
+        "imagem_prompt": "triathlon finish line crowd"
+      }
+    ],
+    "titulo": "Emendas de R$ 68 bilhões são criticadas por Lula | Giro 60",
+    "descricao": "O presidente Lula criticou o orçamento de sessenta e oito bilhões de reais para emendas em 2027. Veja o resumo do dia no Giro 60.",
+    "pergunta": "Você costuma acompanhar as mudanças no orçamento federal? 👇",
+    "hashtags": [
+      "noticias",
+      "brasil",
+      "economia"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 64,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-19T18:29:58.316Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-19T18:34:01.409Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- cena 1 s"
+    },
+    {
+      "ts": "2026-12-19T18:34:16.788Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-19T18:34:21.622Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-19T18:34:21.624Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-19T18:34:21.625Z",
+      "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-19T18:38:50.654Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-19T18:38:50.657Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-19T18:38:50.659Z",
+      "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-19T18:39:13.695Z",
+      "acao": "agendado para 2026-12-19T21:30:00.000Z"
+    },
+    {
+      "ts": "2026-12-19T18:39:16.590Z",
+      "acao": "tiktok agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-19T18:39:17.487Z",
+      "acao": "youtube agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-19T21:31:33.552Z",
+      "acao": "publicado no instagram"
+    },
+    {
+      "ts": "2026-12-19T21:31:41.947Z",
+      "acao": "publicado no facebook"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: abertura: Troque a abertura por um resumo do fato mais importante em vez de começar repetindo um valor solto."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: abertura: Troque a abertura por um resumo do fato mais importante em vez de começar repetindo um valor solto."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (4 problemas)",
+      "ajustar (2 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-19T18:34:21.622Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-19T18:34:21.624Z",
+  "producao_pedida": "2026-12-19T18:34:21.624Z",
+  "video": {
+    "produzido_em": "2026-12-19T18:38:50.654Z",
+    "duracao": 54.541667,
+    "tamanho_mb": 6.5,
+    "file_id": "BAACAgEAAxkDAAIBP2smzzbv9O2xeqKk3npBGH7ZpYBRAALJCQACJN44RaM_PZ_POXCNPQQ",
+    "telegram_msg": 319,
+    "prompts": [
+      "dark storm clouds over city",
+      "heavy rain falling in brazil",
+      "triathlon finish line crowd",
+      "athlete crossing finish line"
+    ],
+    "minutos_producao": 3.5,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [
+        {
+          "id": "agencia:https://imagens.ebc.com.br/NiI4KALELCK-IpxJGu55SBoFqKA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/03/22/_mg_0086.jpg?itok=_t9rdoH6",
+          "banco": "agencias",
+          "credito": "Foto: Fernando Frazão/Agência Brasil",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:4d5e4b97-5803-4cf3-b035-ae5cbf1cc2f9",
+          "banco": "openverse",
+          "credito": "jurvetson / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:29661",
+          "banco": "video",
+          "credito": "Pixabay / Joyvideo123",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:e21d4cd1-5d8a-474c-8106-338f6cfeebb4",
+          "banco": "openverse",
+          "credito": "Peter Mooney / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Foto: Fernando Frazão/Agência Brasil",
+      "jurvetson / CC BY 2.0",
+      "Pixabay / Joyvideo123",
+      "Peter Mooney / CC BY 2.0"
+    ],
+    "aprovado_em": "2026-12-19T18:38:50.657Z"
+  },
+  "mensagens": [
+    319
+  ],
+  "buffer_auto": {
+    "tiktok": {
+      "id": "6b26cf54ba690c34a1f09aea",
+      "quando": "2026-12-19T21:30:00.000Z",
+      "conta": "canalgiro60",
+      "criado_em": "2026-12-19T18:39:16.590Z"
+    },
+    "youtube": {
+      "id": "6b26cf55c7a6e541bde09cd8",
+      "quando": "2026-12-19T21:30:00.000Z",
+      "conta": "Giro 60",
+      "criado_em": "2026-12-19T18:39:17.487Z"
+    }
+  },
+  "redes": {
+    "instagram": {
+      "id": "18111225536527722",
+      "permalink": "https://www.instagram.com/reel/DhJTICmB8ej/",
+      "quando": "2026-12-19T21:31:27+0000"
+    },
+    "facebook": {
+      "id": "2664424314030804",
+      "permalink": "https://www.facebook.com/reel/2664424314030804/",
+      "quando": "2026-12-19T21:31:41.947Z"
+    }
+  }
+}

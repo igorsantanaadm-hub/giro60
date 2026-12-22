@@ -1,0 +1,885 @@
+{
+  "id": "G261218-1",
+  "criada_em": "2026-12-18T08:37:20.294Z",
+  "status": "video_aprovado",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2026-12-18T10:30:00.000Z",
+    "largada": "2026-12-18T08:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-18T17:37:20.294Z",
+  "tema": "Prazo para pagamento da segunda parcela do 13º salário termina hoje · Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões · União Europeia multa TikTok em quase R$ 12 bilhões · Quase metade das cidades de SP tem primavera mais chuvosa em 29 anos",
+  "noticias": [
+    {
+      "manchete": "13º salário: prazo para pagamento da 2ª parcela termina hoje; calculadora mostra o valor a receber",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/18/13o-salario-pagamento-2a-parcela-calculadora.ghtml",
+      "assunto": "Prazo para pagamento da segunda parcela do 13º salário termina hoje",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Termina nesta sexta-feira (18) o prazo para o pagamento da segunda parcela do 13º salário aos trabalhadores com carteira assinada.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "brasildefato.com.br",
+              "g1",
+              "SBT News",
+              "istoedinheiro.com.br",
+              "cadernomercado.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O pagamento foi antecipado neste ano porque a data-limite prevista em lei (20 de dezembro) cai em um domingo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "brasildefato.com.br",
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Na segunda parcela incidem todos os descontos obrigatórios, como a contribuição ao INSS e, quando aplicável, o Imposto de Renda.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "brasildefato.com.br",
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Trabalhadores com renda mensal de até R$ 5 mil contam com isenção do Imposto de Renda em 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "brasildefato.com.br",
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Termina nesta sexta-feira (18 de dezembro de 2026) o prazo para que as empresas paguem a segunda parcela do 13º salário aos trabalhadores com carteira assinada, conforme apontam as matérias.",
+        "ressalvas": "O valor líquido pode variar conforme a faixa salarial de cada trabalhador e os descontos aplicáveis.",
+        "lados": "",
+        "data_do_fato": "18/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, amplamente confirmada por múltiplas fontes e está dentro do prazo atual sem conter inconsistências.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Prazo para pagamento da segunda parcela do 13º salário termina na sexta (18) e traz descontos | Brasil de Fato",
+          "url": "https://www.brasildefato.com.br/2026/12/14/prazo-para-pagamento-da-segunda-parcela-do-13o-salario-termina-na-sexta-18-e-traz-descontos",
+          "dominio": "brasildefato.com.br",
+          "data": "Mon, 14 Dec 2026 14:00:43 GMT",
+          "trecho": "Termina, na próxima sexta-feira (18), o prazo para que empresas depositem a segunda parcela do 13º salário aos trabalhadores com carteira assinada. Neste ano, o pagamento foi antecipado porque a data-limite prevista em lei, 20 de dezembro, cai em um domingo. O depósito não pode ficar para segunda-feira (21), pois ultrapassaria o prazo legal. [...] Diferentemente da primeira parcela — que deve ter sido paga até 30 de novembro e corresponde à metade do valor bruto sem deduções —, é na segunda cota que incidem todos os descontos obrigatórios calculados sobre o total do benefício. Por isso, o valor depositado nesta etapa é menor do que o recebido na primeira. Na segunda parcela, são descontadas de uma só vez a contribuição ao Instituto Nacional do Seguro Social (INSS) e, quando aplicável, a parcela do Imposto de Renda (IR). [...] A legislação proíbe o parcelamento do benefício em mais de dua",
+          "completo": "Termina, na próxima sexta-feira (18), o prazo para que empresas depositem a segunda parcela do 13º salário aos trabalhadores com carteira assinada. Neste ano, o pagamento foi antecipado porque a data-limite prevista em lei, 20 de dezembro, cai em um domingo. O depósito não pode ficar para segunda-feira (21), pois ultrapassaria o prazo legal. Diferentemente da primeira parcela — que deve ter sido paga até 30 de novembro e corresponde à metade do valor bruto sem deduções —, é na segunda cota que incidem todos os descontos obrigatórios calculados sobre o total do benefício. Por isso, o valor depositado nesta etapa é menor do que o recebido na primeira. Na segunda parcela, são descontadas de uma só vez a contribuição ao Instituto Nacional do Seguro Social (INSS) e, quando aplicável, a parcela do Imposto de Renda (IR). Em 2026, trabalhadores com renda mensal de até R$ 5 mil passaram a contar com isenção do IR e não terão esse tributo abatido do benefício. Quem ganha entre R$ 5 mil e R$ 7.350 segue sujeito à cobrança, mas com desconto menor em relação a 2025, enquanto o recolhimento para o INSS permanece para todas as faixas. Quem tem direito e regras do cálculo Garantido pela Constituição Federal e regulamentado pela lei nº 4.090, de 1962, o 13º salário é devido a trabalhadores contratados pelo regime da Consolidação das Leis do Trabalho (CLT), incluindo empregados urbanos, rurais, domésticos e avulsos, que tenham atuado por ao menos 15 dias no ano. Servidores públicos, aposentados e pensionistas do INSS ou de regimes próprios, além de trabalhadores afastados por questões de saúde (de forma proporcional), também recebem a gratificação. No caso dos segurados do INSS que já recebiam benefícios até abril, o abono anual foi antecipado em duas parcelas nas folhas de abril e maio; quem passou a receber depois disso teve o pagamento em cota única em novembro. Já trabalhadores informais, autônomos, estagiários, profissionais contratados como pessoa jurídica (PJ) e beneficiários do Bolsa Família ou do Benefício de Prestação Continuada (BPC) não têm direito ao 13º. Empregados demitidos por justa causa também perdem o benefício proporcional. O cálculo toma por base o salário bruto dividido por 12 e multiplicado pelo número de meses trabalhados no ano, considerando como mês integral aquele com pelo menos 15 dias de serviço. Integram a conta parcelas salariais habituais, como adicionais noturno, de insalubridade e de periculosidade, além da média de horas extras e comissões frequentes. Benefícios de natureza indenizatória ou de reembolso, como vale-transporte, vale-alimentação, ajuda de custo e auxílio-creche, ficam fora da base. A legislação proíbe o parcelamento do benefício em mais de duas vezes e, desde a reforma trabalhista de 2017 (artigo 611-B da CLT), impede que acordos ou convenções coletivas reduzam ou eliminem o 13º salário. Nos contratos intermitentes (artigo 452-A), o valor proporcional é pago junto com a remuneração do período trabalhado. O que fazer em caso de atraso ou erro Se o pagamento não cair até sexta-feira (18) ou apresentar divergência, a orientação de especialistas é procurar primeiro o empregador, preferencialmente por escrito junto ao setor de Recursos Humanos, e solicitar a memória de cálculo, guardando holerites e recibos como prova. Caso não haja solução, o trabalhador pode acionar o sindicato da categoria, registrar denúncia no Ministério do Trabalho e Emprego (MTE), recorrer ao Ministério Público do Trabalho (MPT) em situações coletivas ou ingressar com ação na Justiça do Trabalho. Empresas que atrasam ou deixam de quitar a gratificação estão sujeitas a multa administrativa de R$ 176,03 por empregado prejudicado — aplicada em dobro em caso de reincidência —, além de seguirem obrigadas a pagar o benefício com juros e correção monetária. Se o atraso provocar prejuízo concreto comprovado, como a negativação do nome do trabalhador, a Justiça pode fixar indenização. Segundo levantamento do Departamento Intersindical de Estatística e Estudos Socioeconômicos (Dieese), o 13º salário deve injetar R$ 399,1 bilhões na economia brasileira em 2026 — o equivalente a 2,9% do Produto Interno Bruto (PIB) —, alcançando 99,7 milhões de trabalhadores, aposentados e servidores, com valor médio de R$ 3.720.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "13º salário: prazo para pagamento da 2ª parcela termina nesta semana; calculadora mostra o valor a receber | G1",
+          "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/14/13o-salario-prazo-para-pagamento-da-2a-parcela-termina-nesta-semana-calculadora-mostra-o-valor-a-receber.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Mon, 14 Dec 2026 12:08:09 GMT",
+          "trecho": "Décimo terceiro: gastar, pagar dívidas ou guardar dinheiro? Décimo terceiro: gastar, pagar dívidas ou guardar dinheiro? Adicione o g1 como Fonte Preferida no Google Adicionar Termina nesta sexta-feira (18) o prazo para as empresas pagarem a segunda parcela do 13º salário aos trabalhadores com carteira assinada. Neste ano, o pagamento foi antecipado porque o prazo legal, 20 de dezembro, cai em um domingo. [...] Com isso, as empresas devem realizar o depósito até sexta-feira, último dia útil antes do prazo. O pagamento não poderá ficar para segunda-feira (21), pois ultrapassaria o limite previsto em lei. - ➡️ O 13º salário é um direito dos trabalhadores contratados pelo regime da Consolidação das Leis do Trabalho (CLT). A primeira parcela, ou o pagamento em parcela única nos casos em que a empresa optou por essa modalidade, já deveria ter sido depositada até 30 de novembro. [...] Quando o ",
+          "completo": "Décimo terceiro: gastar, pagar dívidas ou guardar dinheiro? Décimo terceiro: gastar, pagar dívidas ou guardar dinheiro? Adicione o g1 como Fonte Preferida no Google Adicionar Termina nesta sexta-feira (18) o prazo para as empresas pagarem a segunda parcela do 13º salário aos trabalhadores com carteira assinada. Neste ano, o pagamento foi antecipado porque o prazo legal, 20 de dezembro, cai em um domingo. Com isso, as empresas devem realizar o depósito até sexta-feira, último dia útil antes do prazo. O pagamento não poderá ficar para segunda-feira (21), pois ultrapassaria o limite previsto em lei. - ➡️ O 13º salário é um direito dos trabalhadores contratados pelo regime da Consolidação das Leis do Trabalho (CLT). A primeira parcela, ou o pagamento em parcela única nos casos em que a empresa optou por essa modalidade, já deveria ter sido depositada até 30 de novembro. A segunda parcela corresponde ao acerto final do benefício e é nela que incidem os descontos obrigatórios, como a contribuição ao INSS e o Imposto de Renda. Neste ano, porém, milhões de trabalhadores podem receber um valor líquido maior do que em anos anteriores. Isso porque as novas regras do Imposto de Renda passaram a isentar quem recebe até R$ 5 mil por mês e reduziram a tributação para parte dos contribuintes com rendimentos acima desse valor. A mudança pode fazer diferença justamente na segunda parcela do benefício, quando são aplicados os descontos legais. 🧮 Para ajudar os trabalhadores a conferir quanto devem receber, o g1 preparou uma calculadora que estima o valor líquido do 13º salário. A ferramenta considera o tempo trabalhado ao longo do ano, os descontos previdenciários e as novas regras do Imposto de Renda. A ferramenta calcula o valor proporcional do benefício, estima os descontos obrigatórios e mostra quanto deve ser pago em cada parcela. Trabalhadores com carteira assinada têm até esta sexta-feira (18) para receber a última parcela do benefício. Neste ano, novas regras do Imposto de Renda podem aumentar o valor líquido para parte dos contribuintes. 📌 Importante: a calculadora do g1 foi elaborada com base na legislação vigente e validada pelo Sindicato das Empresas de Serviços Contábeis e das Empresas de Assessoramento, Perícias, Informações e Pesquisas (Sescon) e por Vanderlei Goulart, fundador, CEO e diretor-presidente da Meta Assessoria Empresarial. Abaixo, entenda ainda: 13º salário — Foto: Marcello Casal Jr. Como o 13º salário é calculado? Apesar de ser conhecido como um salário extra, o 13º não corresponde necessariamente ao valor exato do salário mensal. - O benefício depende de dois fatores principais: o tempo trabalhado ao longo do ano e a remuneração recebida pelo empregado. A regra determina que o trabalhador tem direito a 1/12 do salário para cada mês trabalhado. Quem trabalhou durante os 12 meses do ano recebe o benefício integral. Já quem foi admitido ou desligado ao longo de 2026 recebe o valor de forma proporcional. \"O pagamento é proporcional ao tempo trabalhado. Ou seja, mesmo que o funcionário tenha sido contratado em julho, ele ainda receberá o valor referente aos meses em que esteve na empresa\", explica o advogado trabalhista Luís Gustavo Nicoli. Segundo Nicoli, a legislação exige que a empresa inclua no cálculo outras parcelas que tenham natureza salarial e sejam pagas com habitualidade. \"Na base de cálculo entram o salário-base, adicionais como insalubridade, periculosidade e adicional noturno, além da média de horas extras e comissões.\" 📎 Por isso, trabalhadores que recebem comissões regularmente ou fazem horas extras com frequência podem ter um 13º maior do que o salário-base. Em contrapartida, valores pagos a título de indenização ou reembolso normalmente não entram no cálculo. É o caso de benefícios como vale-transporte, vale-alimentação, ajuda de custo e auxílio-creche. Qual é o tempo mínimo de registro para ter direito? Uma dúvida comum surge entre trabalhadores que começaram em um emprego novo ou deixaram a empresa durante o ano. A regra estabelece que o mês só entra na conta quando o empregado trabalhou pelo menos 15 dias naquele período. \"Cada mês com mais de 15 dias de trabalho conta como um mês integral para o cálculo do 13º. Se o empregado trabalhou menos de 15 dias em determinado mês, aquele período não será considerado\", afirma Nicoli. Isso significa que uma contratação feita nos últimos dias do mês pode não gerar direito àquele avo do 13º. Já uma admissão realizada na primeira metade do mês normalmente permite que aquele período seja considerado integralmente. Como funcionam os descontos? Depois de definido o valor bruto do benefício, a empresa aplica os descontos obrigatórios. Os principais são: - contribuição para o INSS; - Imposto de Renda, quando houver cobrança. É justamente nesse momento que muitos trabalhadores percebem uma diferença entre o valor esperado e o valor efetivamente recebido, explica o professor de Direito Processual do Trabalho e ex-juiz do Tribunal Regional do Trabal",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "13º salário: prazo para pagar segunda parcela termina hoje",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaWhQQUxIZ1NlZV9fZy1ReU9WWmxMdFRQSGVGRGNPNVJGNVA5Mjlsek5meFh3b0JxVFZnQjhtMHRBUVdGQ2g2S0VnWUF5SnlBRXBMblZGUFoyV2c3M0poOGtoUWR0VjFiNldlYWVNZjNzZVZvcDRzcWVXMzBVNDFIMWVBZnE2TTlDUXBORG53Y0ZrWWNUajZfaGRYclNOX1ZkVUE?oc=5",
+          "dominio": "sbtnews.sbt.com.br",
+          "data": "2026-12-18",
+          "trecho": "13º salário: prazo para pagar segunda parcela termina hoje",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Segunda parcela do 13º salário 2026: prazo e cálculo do valor",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MVFJtczcxSzJfR3VNYjNva1hFU3ljZER6SE1FZ2tNZGJtbWI5RXBROXc0UEJFSzlrSXhzQzNVd0R6NmRZR196cDM0amVrcUwtalZHXzlMMDMtb0ZHZEFnaXBlZ19jQTA4ZVd5UW5Ob2kxdWMwUFVzRWdScE9YWW8?oc=5",
+          "dominio": "istoedinheiro.com.br",
+          "data": "2026-12-17",
+          "trecho": "Segunda parcela do 13º salário 2026: prazo e cálculo do valor",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Prazo final da segunda parcela do 13º salário e novas regras de imposto",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZnA3cllIZk05WllubW1wRE5pOUE0ZUc4UXlJU1puOUJpTlVYeG5CNVRua2VCcEFwRF9UZWVuYmo0YnZVNGVSTmo1LW1KMXZTeG9qakJkalk4dWZ4bnFubk9remtrMWhRb1R5emdOZmFZVHJVd3VZWDJLaTRkYzF3a1NSbGhaY3ZVckhnSGlPeE9HSzEyb28yVzBqa0ktQkZOc2s5VVF0TGpEa3hKX3B0YXd2d1NZcHVITXpfRjFZWlM3MGFUVXAxeXhwbEI0WEM3emc?oc=5",
+          "dominio": "cadernomercado.com.br",
+          "data": "2026-12-18",
+          "trecho": "Prazo final da segunda parcela do 13º salário e novas regras de imposto",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes",
+      "assunto": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
+      "editoria": "política",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Congresso Nacional aprovou o Orçamento para 2027 com despesas de R$ 7,5 trilhões.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3,
+              6
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "Agência Brasil",
+              "Senado",
+              "Poder360"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A proposta aprovada inclui recorde de emendas parlamentares.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              4,
+              6,
+              8,
+              9
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "platobr.com.br",
+              "Poder360",
+              "cartacapital.com.br",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "A Comissão Mista de Orçamento aprovou previamente o texto antes da votação pelo plenário do Congresso.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              5,
+              7
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "mundoba.com.br",
+              "Câmara",
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Congresso Nacional aprovou o Orçamento para 2027 com previsão de despesas de R$ 7,5 trilhões e recorde em emendas parlamentares, segundo veículos de imprensa e agências oficiais.",
+        "ressalvas": "Detalhes específicos sobre os valores exatos das emendas variam levemente entre as manchetes.",
+        "lados": "",
+        "data_do_fato": "18/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por fontes oficiais e agências de notícias de forma recente e consistente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Comissão da Câmara aprova Orçamento de 2027 com despesas de R$ 7,5 trilhões e salário mínimo de R$ 1.741",
+          "url": "https://mundoba.com.br/politica/comissao-da-camara-aprova-orcamento-de-2027-com-despesas-de-r-75-trilhoes-e-salario-minimo-de-r-1-741",
+          "dominio": "mundoba.com.br",
+          "data": "Thu, 17 Dec 2026 20:00:00 GMT",
+          "trecho": "Comissão da Câmara aprova Orçamento de 2027 com despesas de R$ 7,5 trilhões e salário mínimo de R$ 1.741",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
+          "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Fri, 18 Dec 2026 01:00:00 GMT",
+          "trecho": "Congresso aprova orçamento para 2027 com despesas de R$ 7,5 trilhões",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Congresso Nacional aprova Orçamento 2027",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-nacional-aprova-orcamento-2027",
+          "dominio": "senado.leg.br",
+          "data": "Fri, 18 Dec 2026 02:00:00 GMT",
+          "trecho": "Congresso Nacional aprova Orçamento 2027",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Congresso aprova Orçamento de 2027 com recorde de emendas parlamentares",
+          "url": "https://platobr.com.br/congresso-aprova-orcamento-de-2027-com-recorde-de-emendas-parlamentares",
+          "dominio": "platobr.com.br",
+          "data": "Fri, 18 Dec 2026 03:00:00 GMT",
+          "trecho": "Congresso aprova Orçamento de 2027 com recorde de emendas parlamentares",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Comissão Mista de Orçamento aprova Lei Orçamentária de 2027; texto será votado agora pelo Plenário do Congresso Nacional",
+          "url": "https://www.camara.leg.br/noticias/1331116-comissao-mista-de-orcamento-aprova-lei-orcamentaria-de-2027-texto-sera-votado-agora-pelo-plenario-do-congresso-nacional",
+          "dominio": "camara.leg.br",
+          "data": "Thu, 17 Dec 2026 18:00:00 GMT",
+          "trecho": "Comissão Mista de Orçamento aprova Lei Orçamentária de 2027; texto será votado agora pelo Plenário do Congresso Nacional",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Congresso aprova Orçamento de R$ 7,5 tri com recorde de emendas",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT2QwbmQ3Z2JrLVJoR0ZFYW9ScDFCcXNSU0V4U1E2MFdNcnNDS19mZ2Q2THNKN3VmYWR1NTBzSWN2QVROSmFoaHU1R2N3SjdhaFVHay1qbnVfXy1IcmZWcUEzRFk0dWNZMWdZQXEwV3U4NDZlWFI1aWtnRVNiX0R5QzV4NE9qUTJtMUFTai1UZ1FJeWxvT3ZPbTB6eGs1YkMwUHZLS2dDOHpWZw?oc=5",
+          "dominio": "poder360.com.br",
+          "data": "2026-12-18",
+          "trecho": "Congresso aprova Orçamento de R$ 7,5 tri com recorde de emendas",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Comissão do Congresso aprova Orçamento com recorde de quase R$ 69 bilhões em emendas parlamentares",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbGNLdXBfU3RqTTBudTFqMTlXbXVUcVpfbHU2T3B1ZDZuVndkRVMtV2stNkFoRTFOMENIVFFZczl0emRLWU84VDJvSGxaZ1N3R1Qyc0RQczN2QmctVDA2b09FV0F2SzVKSDd3NWZ4MzNZbTlPekd4SmhVai1rVV90M3FwYUVtSEtCQkZzOU9aQ3g4cGRWdFJLc2JLU1VzTF9RQlJVdE5uVzN6dDNTbENDc0NCMUVReHJZXzRBbEw2alNOLV9CQUZfWFVENXNPZkVLaDdXcjZFNzlqamRzelNVUl9GM1N4SlR6ZkZrUEZTeWfSAf8BQVVfeXFMTnJpQjhlazRTRExLOXJOWUxKOW5tVmdKeEtmclFVUG1DRnNoYkpzZFNVTWZ4aTUyRFZ0ZmE4OXpaejFQX1BBcl94RTBoNHlwLWxvNUpCc3JFTXFKTkxhaFVzNHNhMy1YcFRyR0ROWTRFVUFWdklxbkFCNHh6UnhrTDNZVEQ0bWlBQ09JZGVzVzJMcjJ6T3UyWkxEOV9VWkpDTUJKWTFOYWJmd3gteXpwUGJuQUVMRUo0cXJkOG53aUgwZ3J2a2Etal9Bd3FlUkhYalNTa2locW5vOEYzNndsVUVvZXJWdmlxaGY0dkw1b0NaS3pQWjIycDBhOWxIWmFR?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-18",
+          "trecho": "Comissão do Congresso aprova Orçamento com recorde de quase R$ 69 bilhões em emendas parlamentares",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Congresso aprova Orçamento de 2027 com recorde de R$ 68,7 bilhões em emendas",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOVdVZW5yTExEUkZCTjV2R3pYLUxoRWxIRmFpRDB6YXRYUUYwbkhFZ1JaUFpwNVpYQ01WOTRXR3lCRTR1VG80TVlXUC1Pb1loMHR3SFkzcjhKbWQ5SDhjclNVclpZemxBT1RMcVlISHNxcVo0SEV6UnRwRlBzaF94S1IwRl9qRHk0VkR6a3ZPanMzdTVhTWN1NjhmdnducmFwcXI0OGk4TXNYSEVzMERnMFBpelFJS2s?oc=5",
+          "dominio": "cartacapital.com.br",
+          "data": "2026-12-18",
+          "trecho": "Congresso aprova Orçamento de 2027 com recorde de R$ 68,7 bilhões em emendas",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Congresso aprova Orçamento de 2027 com recorde de R$ 68,7 bi em emendas",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYXptUEtMSlN5Qkc2eW9OZzhEbG1nb3YxMW5nZzlUTksyNTBuQl9PSlpsdkZHamlpRGNrRVZ3d1lYellFZWlPZjl3djVpbFU2N21aVGR6NkNoc0tqcjlYUy0ySU9xVUNXaWlNRjlLUm9ocWs0Tng1c3hPZU1hbmgyc1FMbm8tM0xCRnF2VFlNdzRDOEtJb0JFR1Nyb1JEUHUyc3RoRVdVU2hkbk1NVlJseU9FTHA0dnI2MS1qa0p4TXU2eGlCbnRnM3V3?oc=5",
+          "dominio": "cnnbrasil.com.br",
+          "data": "2026-12-18",
+          "trecho": "Congresso aprova Orçamento de 2027 com recorde de R$ 68,7 bi em emendas",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "UE multa TikTok em quase R$ 12 bilhões por design viciante",
+      "veiculo": "UOL Notícias",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcFNVUG9rOE91SkZtOWlwSndEWlFHS2dTXzVMYkxuWVFsR29mSTVQNkI3Z3NhQ1dGcmN5a2E2QTZUNGxkVGp4NVBDNWZQZ2tTdEtwaEgwM0N0SEZaNnM0WG5qUGtTMDVERVdPYVRxNFVIcE5iSVhGMEYzR0sxNmhocDMxSHBoZ2Q5UEpoQnVxQllVVGFMRmo2Q3lkYUMyWE9fM2dRSGVwRDE1NFlsYjVkWmFYek5jTmJ3Q1Q4NHl6czUzbmRkcC1vdmhlWDE?oc=5",
+      "assunto": "União Europeia multa TikTok em quase R$ 12 bilhões",
+      "editoria": "tecnologia",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A União Europeia aplicou uma multa de 1,91 bilhão de euros (cerca de R$ 11,8 bilhões) contra o TikTok por violações da Lei de Serviços Digitais.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "ansabrasil.com.br",
+              "UOL",
+              "Globo",
+              "ig.com.br",
+              "reporterpb.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Segundo a Comissão Europeia, a plataforma falhou em mitigar os riscos de recursos como rolagem infinita e reprodução automática, que afetam o bem-estar físico e mental de menores e adultos vulneráveis.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ansabrasil.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O TikTok afirmou que a multa tem motivações políticas e anunciou que vai recorrer da decisão nos tribunais da União Europeia.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ansabrasil.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "A União Europeia multou o TikTok em quase R$ 12 bilhões (1,91 bilhão de euros) por causa de recursos de design considerados viciantes e prejudiciais ao bem-estar dos usuários.",
+        "ressalvas": "O TikTok declarou que vai recorrer da decisão judicialmente.",
+        "lados": "Lado da União Europeia: acusa o TikTok de colocar lucros acima do bem-estar e de usar design que cria dependência e riscos à saúde dos usuários. Lado do TikTok: afirma que a decisão tem motivações políticas, carece de provas objetivas e ignora medidas de segurança já adotadas pela plataforma.",
+        "data_do_fato": "17/12/2026",
+        "veredito": "PASSA",
+        "motivo": "Fato recente, confirmado por múltiplas fontes e com cobertura consistente.",
+        "ajustes": [
+          "rebaixei \"Segundo a Comissão Europeia, a plataforma falhou e…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"O TikTok afirmou que a multa tem motivações políti…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "UE aplica megamulta de quase 2 bilhões de euros contra TikTok - União Europeia - Ansa.it",
+          "url": "https://ansabrasil.com.br/brasil/noticias/uniao_europeia/2026/12/17/ue-aplica-megamulta-de-quase-2-bilhoes-de-euros-contra-tiktok_8711157d-1ee7-4e80-b5cd-f716e73bfdef.html",
+          "dominio": "ansabrasil.com.br",
+          "data": "Thu, 17 Dec 2026 11:47:00 GMT",
+          "trecho": "O poder Executivo da União Europeia anunciou nesta quinta-feira (17) uma megamulta de 1,91 bilhão de euros (R$ 11,8 bilhões) contra a rede social chinesa TikTok por violações da Lei de Serviços Digitais (DSA) do bloco. A Comissão Europeia acusa a plataforma de não mitigar os riscos de recursos como a rolagem infinita, a reprodução automática de vídeos e os feeds personalizados para o bem-estar físico e mental dos usuários, sobretudo menores de idade e adultos vulneráveis. [...] Segundo Bruxelas, essas características favorecem o \"uso excessivo e compulsivo\" do TikTok, que terá de apresentar um plano de ação sobre as questões levantadas pela UE até o fim de maio de 2027. O Executivo europeu pede a desativação da rolagem infinita do feed, a introdução de pausas da tela e a criação de mecanismos para impedir a utilização noturna por menores de idade. [...] \"Não podemos aceitar que as plataf",
+          "completo": "O poder Executivo da União Europeia anunciou nesta quinta-feira (17) uma megamulta de 1,91 bilhão de euros (R$ 11,8 bilhões) contra a rede social chinesa TikTok por violações da Lei de Serviços Digitais (DSA) do bloco. A Comissão Europeia acusa a plataforma de não mitigar os riscos de recursos como a rolagem infinita, a reprodução automática de vídeos e os feeds personalizados para o bem-estar físico e mental dos usuários, sobretudo menores de idade e adultos vulneráveis. Segundo Bruxelas, essas características favorecem o \"uso excessivo e compulsivo\" do TikTok, que terá de apresentar um plano de ação sobre as questões levantadas pela UE até o fim de maio de 2027. O Executivo europeu pede a desativação da rolagem infinita do feed, a introdução de pausas da tela e a criação de mecanismos para impedir a utilização noturna por menores de idade. \"Não podemos aceitar que as plataformas de redes sociais coloquem os lucros acima do bem-estar, e a decisão de hoje demonstra isso\", disse a vice-presidente da Comissão Europeia, Henna Virkkunen, também comissária de Tecnologias Digitais do bloco. \"O design que cria dependência do TikTok representa sérios riscos para o bem-estar dos usuários\", salientou. Um porta-voz da plataforma chinesa, no entanto, afirmou que a multa imposta por Bruxelas tem \"motivações políticas\". \"Discordamos totalmente da decisão da Comissão e apresentaremos recurso aos tribunais da União Europeia. Agimos em boa fé e fizemos propostas concretas para responder às preocupações, mas a Comissão escolheu ignorá-las e emanar uma decisão baseada em motivações políticas, e não em provas objetivas\", ressaltou a empresa. O TikTok alegou que os riscos ligados ao design da plataforma não possuem fundamentação \"clínica\" e contestou a consideração do tempo de uso como indicador direto de dano para os internautas. Segundo a rede social, a abordagem de Bruxelas ignora a utilização para diferentes finalidades, como estudos e negócios. A plataforma também afirmou ter introduzido mecanismos para estimular um uso equilibrado, como limites diários de tempo transcorrido no aplicativo, lembretes de repouso noturno e programas dedicados ao bem-estar digital. Segundo o TikTok, as contas também preveem limite automático de 60 minutos para menores de 18 anos, restrições ao envio de mensagens diretas para pessoas entre 13 e 15 anos e o bloqueio de notificações durante o período noturno. A plataforma conta com 189 milhões de usuários na UE. TODOS OS DIREITOS RESERVADOS © Copyright ANSA",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "UE multa TikTok em quase R$ 12 bilhões por design viciante",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcFNVUG9rOE91SkZtOWlwSndEWlFHS2dTXzVMYkxuWVFsR29mSTVQNkI3Z3NhQ1dGcmN5a2E2QTZUNGxkVGp4NVBDNWZQZ2tTdEtwaEgwM0N0SEZaNnM0WG5qUGtTMDVERVdPYVRxNFVIcE5iSVhGMEYzR0sxNmhocDMxSHBoZ2Q5UEpoQnVxQllVVGFMRmo2Q3lkYUMyWE9fM2dRSGVwRDE1NFlsYjVkWmFYek5jTmJ3Q1Q4NHl6czUzbmRkcC1vdmhlWDE?oc=5",
+          "dominio": "noticias.uol.com.br",
+          "data": "2026-12-17",
+          "trecho": "UE multa TikTok em quase R$ 12 bilhões por design viciante",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "UE multa TikTok em mais de R$ 10 bilhões por design 'viciante' que viola bem-estar físico e mental de usuários",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUlczNF8wNkNwQTFkSkdLRzlnZm5GTklhZzJQcUZTVFl2ZmlySFpGNTY3X2g3dlRTclFHVFFDNFhzd2dKSzEzeDg5SUhNdnMyUEJZa1owS0Q3WGJHdHQ4bWNwZV9RRC14VjdvS25zeHVoZVdTdHVGcUdCNENrY3d6azFGWUp2VFZiYVZWME9iRzJLcnJBbnVBVHpGTGxGMzQ0ZV96alAwU1RnSGJSME9STTFSVzdIbklYelNOU1JZUlR3MTIySmkzN2lMUU1vTWVmZTd0aDB6VzhxQUJQYjVpYzNsZFlMc0h0LUZReUtMSTNuc1ZGME9VYdIBhwJBVV95cUxQWXhBdlNHdmlodnlhN1pVdHpSaVZVNmJzZ1Y1c2VORFpIQ0hVQUZoWEZabVRiUG9GV3RXNDQyT25hR0tyY3JzS3hmMEFfcDF0RVBKSElkWWEtenZQeXNLTWpJMy1LVGx4ZmNJVC1TMTlUaGRHVHAxUy12dmpLdHNYek9UQzI1eXJuSHZ2TXd0QmhBbXJMOFdxOUVIckxqN3VwQ25WQXkxSHdtYjRfYnl0dUgydjZzYUNPVDNDMGM1VWdOenMwYlhGcllNeVdqZWZieXVQWlRNSnZFckY5WWJiRHAxM2VEc2o3c04zcmJrRTZwekJKcFJkYXN2UVUwZnZuam5DaTdNcw?oc=5",
+          "dominio": "cbn.globo.com",
+          "data": "2026-12-17",
+          "trecho": "UE multa TikTok em mais de R$ 10 bilhões por design 'viciante' que viola bem-estar físico e mental de usuários",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "UE multa TikTok em R$ 12 bilhões por prejudicar usuários",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa2UwTW5RR3VtWWZqTlNwak93Nk1FbGQ1UWs3dEEyYU1MVDdsQ2YtVFI3TkRnUDNnVFYxbUo2NXdhYzk1YnBzYmFHWnhsVWxUTk5fcGtnUC1XR250cGlKRjZGdEFxY3hBLVdFajBaZkhlZmt6ME5FZTlUZk81aW1VT0lpM1kzbnZCeHlxeGFnVlFIdlhzTFhZTUkyYjU4dWvSAaQBQVVfeXFMTWpNamdVNU9sRDI4MHdJWFZaVklUSVBrM0VkWXJYMFFHOVphS3dla01UaG1PYUJvTy1vMWdxMHA5NUdTRG5UdEc4TkxwVndQbFRFMmpndlhiSktMVVlTOWoteGNEWkY2YWZoY182LTBpdklQMFVSVmlocGNQaWlaMXpIek5QdWNjZkVHYUNBVS1WWldkOWx1X1dIbGJKMmFPdlVoSTM?oc=5",
+          "dominio": "tecnologia.ig.com.br",
+          "data": "2026-12-17",
+          "trecho": "UE multa TikTok em R$ 12 bilhões por prejudicar usuários",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "UE multa TikTok em quase 2 bilhões de euros por design viciante e cobra mudanças",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN2J2cE9tM3dlUC0wVkNNaGlCTHowTGgzd3I5N0c4MXV0SGwybGllaFlRVU11N18tM0tHOVVjMW54YkI4UzZGaWx1YVo3aTVwRmtyMHFBOE5jU0VUajFqWHdrN1ZVb3J2ZXdpTmMycDdUSzBTVGxtTDlPaVNyZEd3WnBMRG9nanNWaEJwX1NZeFNXejZJRkozRXVaOEduUnBSQ0hWM002Q1pBa0kxcmlVbXZQc3VJQ3FCaDZHQl83N0hQcmNUdjVqTUVhNjU3RUZidlM5OFRaOEVNVk9EcDZ6eA?oc=5",
+          "dominio": "reporterpb.com.br",
+          "data": "2026-12-17",
+          "trecho": "UE multa TikTok em quase 2 bilhões de euros por design viciante e cobra mudanças",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Quase metade das cidades de SP tem a primavera mais chuvosa em 29 anos; veja situação na sua cidade",
+      "veiculo": "g1 Política",
+      "link": "https://g1.globo.com/meio-ambiente/noticia/2026/12/18/sp-primavera-recorde-chuvas-cemaden.ghtml",
+      "assunto": "Quase metade das cidades de SP tem primavera mais chuvosa em 29 anos",
+      "editoria": "Brasil",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Quase metade das cidades de São Paulo registraram a primavera de 2026 como a mais chuvosa em 29 anos, segundo levantamento do Cemaden.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "Estadão"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O levantamento do Cemaden aponta que 322 municípios paulistas tiveram recorde de chuva no período de setembro a novembro de 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "Estadão"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "Quase metade dos municípios do estado de São Paulo tiveram a primavera de 2026 como a mais chuvosa em 29 anos, totalizando 322 cidades segundo levantamento do Cemaden.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "17/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas matérias recentes baseadas em levantamento oficial do Cemaden.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Quase metade das cidades de SP tem a primavera mais chuvosa em 29 anos; veja situação na sua cidade",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/18/sp-primavera-recorde-chuvas-cemaden.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Fri, 18 Dec 2026 04:00:00 GMT",
+          "trecho": "Quase metade das cidades de SP tem a primavera mais chuvosa em 29 anos; veja situação na sua cidade",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Choveu mais ou menos que o normal na sua cidade? Consulte os dados da primavera de 2026 | G1",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/17/choveu-mais-ou-menos-que-o-normal-na-sua-cidade-consulte-os-dados-da-primavera.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Thu, 17 Dec 2026 09:32:28 GMT",
+          "trecho": "Um levantamento exclusivo do Centro Nacional de Monitoramento e Alertas de Desastres Naturais (Cemaden), feito a pedido do g1, reuniu dados de precipitação dos 5.570 municípios brasileiros entre setembro e novembro de 2026 e permite comparar os resultados com a média histórica desde 1998. LEIA TAMBÉM: Os números mostram um Brasil marcado por extremos: enquanto 971 municípios registraram a primavera mais chuvosa em 29 anos, outros 145 tiveram o período mais seco da série histórica. [...] - 🌧️ 971 municípios tiveram a primavera mais chuvosa em 29 anos; - ☀️ 145 municípios registraram o maior déficit de chuva do mesmo período; - 💧 256 cidades receberam pelo menos o dobro da chuva normalmente esperada; - 🏜️ 537 municípios registraram menos da metade da precipitação habitual; - 🌵 18 cidades receberam menos de 10% da chuva esperada. [...] 📍 São Paulo liderou os recordes de chuva, com 322 ",
+          "completo": "Brasil dividido: chuva recorde em quase mil cidades, seca histórica em 145 Brasil dividido: chuva recorde em quase mil cidades, seca histórica em 145 Adicione o g1 aos Favoritos do Google Adicionar Quanto choveu na sua cidade em 2026? O volume ficou acima ou abaixo do esperado? Foi um dos períodos mais chuvosos ou mais secos dos últimos 29 anos? Um levantamento exclusivo do Centro Nacional de Monitoramento e Alertas de Desastres Naturais (Cemaden), feito a pedido do g1 , reuniu dados de precipitação dos 5.570 municípios brasileiros entre setembro e novembro de 2026 e permite comparar os resultados com a média histórica desde 1998. LEIA TAMBÉM: Os números mostram um Brasil marcado por extremos: enquanto 971 municípios registraram a primavera mais chuvosa em 29 anos, outros 145 tiveram o período mais seco da série histórica. Secas antigem a cidade de Óbidos (PA), equanto cidade de Carmo (RJ) fica debaixo d'água após fortes chuvas. — Foto: Arquivo/Divulgação/ASCOM-PMO; Prefeitura de Carmo O levantamento mostra que: - 🌧️ 971 municípios tiveram a primavera mais chuvosa em 29 anos; - ☀️ 145 municípios registraram o maior déficit de chuva do mesmo período; - 💧 256 cidades receberam pelo menos o dobro da chuva normalmente esperada; - 🏜️ 537 municípios registraram menos da metade da precipitação habitual; - 🌵 18 cidades receberam menos de 10% da chuva esperada. 📍 São Paulo liderou os recordes de chuva, com 322 municípios, seguido por Minas Gerais (280) e Paraná (228). Na ferramenta do g1, o leitor pode pesquisar qualquer município brasileiro para descobrir o volume de chuva acumulado entre setembro e novembro de 2026, a média histórica para o mesmo período e a diferença entre os dois valores. ➡️ A comparação é importante porque uma cidade com grande volume acumulado de chuva não necessariamente registrou uma situação excepcional. Da mesma forma, municípios onde choveu pouco podem ter apresentado volumes próximos do esperado para a época do ano. Os dados consideram apenas os meses de setembro, outubro e novembro, que marcam a estação da primavera, período mais chuvoso do ano.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Sob El Niño, primavera foi a mais chuvosa na cidade de SP e em ...",
+          "url": "https://www.estadao.com.br/sao-paulo/sob-el-nino-primavera-foi-a-mais-chuvosa-na-cidade-de-sp-e-em-metade-do-estado-nos-ultimos-29-anos-npr",
+          "dominio": "estadao.com.br",
+          "data": "Thu, 17 Dec 2026 15:00:00 GMT",
+          "trecho": "A primavera de 2026 foi a mais chuvosa dos últimos 29 anos na capital e em outros 321 municípios de São Paulo, metade das cidades paulistas. O Estado foi o que",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Chuva em 2026: Veja quanto choveu na sua cidade e média histórica | G1",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/17/choveu-mais-ou-menos-que-o-normal-na-sua-cidade-consulte-os-dados-da-primavera-de-2026.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Thu, 17 Dec 2026 06:00:01 GMT",
+          "trecho": "Um levantamento exclusivo do Centro Nacional de Monitoramento e Alertas de Desastres Naturais (Cemaden), feito a pedido do g1, reuniu dados de precipitação dos 5.570 municípios brasileiros entre setembro e novembro de 2026 e permite comparar os resultados com a média histórica desde 1998. Os números mostram um Brasil marcado por extremos: enquanto 971 municípios registraram a primavera mais chuvosa em 29 anos, outros 145 tiveram o período mais seco da série histórica. [...] - 🌧️ 971 municípios tiveram a primavera mais chuvosa em 29 anos; - ☀️ 145 municípios registraram o maior déficit de chuva do mesmo período; - 💧 256 cidades receberam pelo menos o dobro da chuva normalmente esperada; - 🏜️ 537 municípios registraram menos da metade da precipitação habitual; - 🌵 18 cidades receberam menos de 10% da chuva esperada. [...] 📍 São Paulo liderou os recordes de chuva, com 322 municípios, s",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "El Niño: quase mil cidades tem recorde histórico de chuva e 145, seca | G1",
+          "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/17/exclusivo-brasil-extremos-1000-cidades-chuva-seca.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Thu, 17 Dec 2026 06:00:00 GMT",
+          "trecho": "Um levantamento do Centro Nacional de Monitoramento e Alertas de Desastres Naturais (Cemaden), feito exclusivamente a pedido do g1, mostra que 971 municípios tiveram, entre setembro e novembro, a primavera mais chuvosa dos últimos 29 anos. Isso significa que mais de 59 milhões de pessoas foram impactadas. Secas antigem a cidade de Óbidos (PA), equanto cidade de Carmo (RJ) fica debaixo d'água após fortes chuvas. — Foto: Arquivo/Divulgação/ASCOM-PMO; Prefeitura de Carmo [...] Os dados revelam um país de contrastes entre seca e chuva. São Paulo, Minas Gerais e Paraná concentram 85% dos 971 municípios que tiveram a primavera mais chuvosa desde 1998. Já os recordes de seca, registrados em 145 municípios, se concentram na Amazônia: quase dois terços estão na Região Norte, com destaque para o Pará. [...] Cidades enfrentaram mais que o dobro de chuva - Cada milímetro equivale a 1 litro de água s",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Congresso derruba veto de Lula e garante novos aumentos salariais a servidores do Judiciário",
+      "veiculo": "CartaCapital",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUmgxbUZqZGwwQUFUT2lFaFlsc3lDWGluUVhBYmtSMFFEVmRzeWFGQ1RIMnZ4ZnpfZDZ5bE1EVHVSZ0V3eFM0bU8wVnZsMTlCZ3UxZ1BRcGpPU1dvdE5icTFSMzFTY0VvRnNMYW9NZlcwUXIxYUFDSWRCeXR0Vk8wUVhzOWk5MUJtWWNDUHJZUW1KcmtPYnBLTXUwNUpxX2pvY2pjMHRfcUpFUy03RENKTld1SkxnYWRXZld6cTkxSzI0a3kzWmJkZlVYRy1ZeUU?oc=5",
+      "assunto": "Congresso derruba veto e garante aumento a servidores do Judiciário",
+      "editoria": "política",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Congresso Nacional derrubou vetos do presidente Lula a reajustes salariais de servidores.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 6,
+            "oficial": false,
+            "veiculos": [
+              "O Globo",
+              "sintrajufe.org.br",
+              "cartacapital.com.br",
+              "Folha",
+              "Agência Brasil",
+              "InfoMoney"
+            ],
+            "reconhecidos": 5
+          },
+          {
+            "texto": "A derrubada dos vetos ocorreu com aval do governo, seis dias após aprovar ajuste fiscal.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "O Globo"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Congresso Nacional derrubou vetos do presidente Lula e garantiu reajustes salariais a servidores do Judiciário e de outros órgãos.",
+        "ressalvas": "Detalhes específicos sobre todos os órgãos contemplados variam entre as manchetes e dependem do texto completo das matérias.",
+        "lados": "",
+        "data_do_fato": "17/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas matérias e fontes confiáveis, sendo recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Com aval do governo, Congresso derruba vetos de Lula a reajustes de servidores seis dias após aprovar ajuste fiscal",
+          "url": "https://oglobo.globo.com/economia/noticia/2026/12/17/congresso-derruba-vetos-de-lula-a-reajustes-de-servidores-seis-dias-apos-aprovar-ajuste-fiscal.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Thu, 17 Dec 2026 22:00:00 GMT",
+          "trecho": "Com aval do governo, Congresso derruba vetos de Lula a reajustes de servidores seis dias após aprovar ajuste fiscal",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Mobilização da categoria com o Sintrajufe/RS derruba vetos e garante reajuste; filie-se e fortaleça quem luta e conquista com você!",
+          "url": "https://sintrajufe.org.br/mobilizacao-da-categoria-com-o-sintrajufe-rs-derruba-vetos-e-garante-reajuste-filie-se-e-fortaleca-quem-luta-e-conquista-com-voce",
+          "dominio": "sintrajufe.org.br",
+          "data": "Thu, 17 Dec 2026 22:00:00 GMT",
+          "trecho": "Mobilização da categoria com o Sintrajufe/RS derruba vetos e garante reajuste; filie-se e fortaleça quem luta e conquista com você!",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Congresso derruba veto de Lula e garante novos aumentos salariais a servidores do Judiciário",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUmgxbUZqZGwwQUFUT2lFaFlsc3lDWGluUVhBYmtSMFFEVmRzeWFGQ1RIMnZ4ZnpfZDZ5bE1EVHVSZ0V3eFM0bU8wVnZsMTlCZ3UxZ1BRcGpPU1dvdE5icTFSMzFTY0VvRnNMYW9NZlcwUXIxYUFDSWRCeXR0Vk8wUVhzOWk5MUJtWWNDUHJZUW1KcmtPYnBLTXUwNUpxX2pvY2pjMHRfcUpFUy03RENKTld1SkxnYWRXZld6cTkxSzI0a3kzWmJkZlVYRy1ZeUU?oc=5",
+          "dominio": "cartacapital.com.br",
+          "data": "2026-12-17",
+          "trecho": "Congresso derruba veto de Lula e garante novos aumentos salariais a servidores do Judiciário",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Congresso derruba vetos de Lula e confirma aumento salarial a servidores do Judiciário, Senado, MP e TCU",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUW1EQTdkdTRlZ1YxUEdNdDJQMmozWHdsMmxPdzF3QzdpTGJ1cmpyNk1IbFdZbDN4ZUVtRHpad3o5VnRRazNiUERPam5LNllYNWxlQThRWWlhaktfcUxIWTBhN1dwcWZKdE1rMmdoakowSXNuSmZtcExLNzFILTE1S3RDd0hjWGloQWprVWpmbkJKZ1FaTXY5M1RSV0J2YUZRNXd6Vm1TNFlnb3RRNU1xbDdyalBHQ1lUb05Gc19QbVlnc2JlaWw5aXRtWDUzelN5R1ZsYUdIdVhYdHFjMTVhcGRQdTBJaVAtdHc?oc=5",
+          "dominio": "folha.uol.com.br",
+          "data": "2026-12-17",
+          "trecho": "Congresso derruba vetos de Lula e confirma aumento salarial a servidores do Judiciário, Senado, MP e TCU",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Congresso derruba 17 vetos e restabelece reajustes de servidores",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaGpzVElNOEd2enpsM3FhUUZKVkZFTFJNem80bG5ma2FVVlZJVnNLWVVXV1czbHBiWVY2d1RERXc0amJQVy1qbHI0TkRCNVlQVVpTaHVMd19DbV9XMk1hbWhfenpPN1IxcVpuS0pKTF9rYklpbzItOGo1OUNEaVJoa0JuUGlVa2xabTBmeFZhbUVodGN1SGt4MlEwVGlNTS1LMUtnd3BBYm5MV0cwU2IxQ1pzdkJDNzktdTVtVnVVbw?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2026-12-17",
+          "trecho": "Congresso derruba 17 vetos e restabelece reajustes de servidores",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Congresso derruba vetos de Lula a reajustes salariais de servidores",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWXdtRzdqRWFSN3h5cXRoTEF0Y2FBVXN1WHpCXzlRWHYxNzJHVlZ4MDRRa090OTdpd3Q5ZXJWVDExaFBsbFVfZDg4NVhCakFSYk1OdXhCTHowRzU0X1B0Vk5wbWY0c0t0dDhkVUttdVlseldpbjhsd1pxZ3FCUk5UUXN2WXpFVW5TWEo2ZGFic3R2QWdPTWJsOGItd3ZzSnIyVHYzVVFxamM5d9IBrwFBVV95cUxQOEg2M1RPU1ZiN19jWDBFb0p5dFRnU0l0dGR0OHRtdEJsNDd2MmdkNkZid3Y4T1lMWjdvemVMRktpX3pVTUVNMnoxdF9keE9DMUE0WnM4eml0NlRmWGJiRXFWdjBmbi1YZTloX3IxRndyaWp6S29PWmhVZFpRaWM1VmVaSGgxd2g0UU5telppV3Q5cnAtc2NoME9QdTlxRjhhOGFlU0t2LTJRdnU4X3VN?oc=5",
+          "dominio": "infomoney.com.br",
+          "data": "2026-12-17",
+          "trecho": "Congresso derruba vetos de Lula a reajustes salariais de servidores",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Termina hoje o prazo da segunda parcela do décimo terceiro.",
+    "gancho_tela": "Prazo do 13º termina hoje",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Atenção: termina nesta sexta-feira o prazo para o pagamento da segunda parcela do décimo terceiro salário. O pagamento foi antecipado porque a data limite cai em um domingo. Nesta parcela incidem todos os descontos obrigatórios, como o INSS e o Imposto de Renda.",
+        "tela": "Segunda parcela do 13º salário",
+        "editoria": "economia",
+        "destaque": "18 de dezembro",
+        "imagens": [
+          "brazilian real banknotes",
+          "calculator and money"
+        ],
+        "imagem_ia": "a calendar page showing december eighteenth on a wooden desk with a calculator and brazilian real bills, soft morning light",
+        "contexto": "limite para pagamento aos trabalhadores",
+        "imagem_prompt": "brazilian real banknotes"
+      },
+      {
+        "noticia": 3,
+        "fala": "E no Congresso: foi aprovado o Orçamento para dois mil e vinte e sete com previsão de despesas de sete trilhões e meio de reais. A proposta inclui um recorde em emendas parlamentares.",
+        "tela": "Orçamento de 2027 aprovado",
+        "editoria": "política",
+        "destaque": "R$ 7,5 trilhões",
+        "imagens": [
+          "brazilian congress building brasilia",
+          "government documents and pen"
+        ],
+        "imagem_ia": "the national congress building in brasilia under a clear blue sky, architectural view from below",
+        "contexto": "previstos para as despesas do país",
+        "imagem_prompt": "brazilian congress building brasilia"
+      },
+      {
+        "noticia": 4,
+        "fala": "No mundo: a União Europeia multou o TikTok em quase doze bilhões de reais por recursos considerados viciantes. O TikTok afirmou que vai recorrer da decisão judicialmente.",
+        "tela": "TikTok multado na União Europeia",
+        "editoria": "tecnologia",
+        "destaque": "R$ 11,8 bilhões",
+        "imagens": [
+          "smartphone screen showing social media app",
+          "digital technology concept"
+        ],
+        "imagem_ia": "a smartphone displaying a video feed on a dark surface with neon blue and purple ambient lighting, modern technology vibe",
+        "contexto": "",
+        "imagem_prompt": "smartphone screen showing social media app"
+      }
+    ],
+    "titulo": "Prazo do décimo terceiro termina hoje | Giro 60",
+    "descricao": "Termina nesta sexta-feira o prazo para o pagamento da segunda parcela do 13º salário. Confira as principais notícias do dia no Giro 60.",
+    "pergunta": "Você já recebeu a segunda parcela do seu décimo terceiro? 👇",
+    "hashtags": [
+      "decimoterceiro",
+      "economia",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 54,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-18T08:37:20.294Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-18T08:39:39.855Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-18T08:39:44.541Z",
+      "acao": "revisor: aprovar depois de 1 correção(ões)"
+    },
+    {
+      "ts": "2026-12-18T08:39:44.543Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-18T08:39:44.544Z",
+      "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-18T08:45:18.191Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-18T08:45:18.194Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-18T08:45:18.195Z",
+      "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-18T08:45:36.831Z",
+      "acao": "agendado para 2026-12-18T10:30:00.000Z"
+    },
+    {
+      "ts": "2026-12-18T08:45:40.480Z",
+      "acao": "tiktok agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-18T08:45:41.230Z",
+      "acao": "youtube agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-18T10:30:57.184Z",
+      "acao": "publicado no instagram"
+    },
+    {
+      "ts": "2026-12-18T10:31:06.794Z",
+      "acao": "publicado no facebook"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 1,
+    "passos": [
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-18T08:39:44.541Z"
+  },
+  "versao": 2,
+  "aprovada_em": "2026-12-18T08:39:44.543Z",
+  "producao_pedida": "2026-12-18T08:39:44.543Z",
+  "video": {
+    "produzido_em": "2026-12-18T08:45:18.191Z",
+    "duracao": 48.5,
+    "tamanho_mb": 5.2,
+    "file_id": "BAACAgEAAxkDAAIBO2sk8poYtoDxnVWBbt3UmOTdIP-GAAIkCwACYxgoRXmHmgpzTDSzPQQ",
+    "telegram_msg": 315,
+    "prompts": [
+      "smartphone screen showing social media app",
+      "digital technology concept"
+    ],
+    "minutos_producao": 4.1,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [
+        {
+          "id": "pixabayv:174003",
+          "banco": "video",
+          "credito": "Pixabay / Amorn_mimi",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:111bbc58-dd06-4395-9910-807f784b38bc",
+          "banco": "openverse",
+          "credito": "mastermindsro / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / Amorn_mimi",
+      "mastermindsro / CC BY 2.0"
+    ],
+    "aprovado_em": "2026-12-18T08:45:18.194Z"
+  },
+  "mensagens": [
+    315
+  ],
+  "buffer_auto": {
+    "tiktok": {
+      "id": "6b24f2b4081fd37b14b3e7f2",
+      "quando": "2026-12-18T10:30:00.000Z",
+      "conta": "canalgiro60",
+      "criado_em": "2026-12-18T08:45:40.480Z"
+    },
+    "youtube": {
+      "id": "6b24f2b587fe2d6a447b5427",
+      "quando": "2026-12-18T10:30:00.000Z",
+      "conta": "Giro 60",
+      "criado_em": "2026-12-18T08:45:41.230Z"
+    }
+  },
+  "redes": {
+    "instagram": {
+      "id": "18004598958011765",
+      "permalink": "https://www.instagram.com/reel/DhFivQrAOvo/",
+      "quando": "2026-12-18T10:30:51+0000"
+    },
+    "facebook": {
+      "id": "1193566919683472",
+      "permalink": "https://www.facebook.com/reel/1193566919683472/",
+      "quando": "2026-12-18T10:31:06.794Z"
+    }
+  }
+}

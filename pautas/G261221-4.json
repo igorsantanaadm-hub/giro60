@@ -1,0 +1,875 @@
+{
+  "id": "G261221-4",
+  "criada_em": "2026-12-21T19:28:07.943Z",
+  "status": "video_aprovado",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-12-21T21:30:00.000Z",
+    "largada": "2026-12-21T18:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-22T04:28:07.943Z",
+  "tema": "STF homologa adiamento do início da reforma tributária para março de 2027 · Brasil registra mais de 3 mil casos de mpox em 2026 · Helena é o nome mais registrado no Brasil em 2026 · Inep divulga resultados individuais das provas do Encceja 2026",
+  "noticias": [
+    {
+      "manchete": "Toffoli homologa adiamento da reforma tributária para 1º de março de 2027; decisão vai ao plenário do STF",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/21/ministro-dias-toffoli-homologa-adiamento-da-reforma-tributaria.ghtml",
+      "assunto": "STF homologa adiamento do início da reforma tributária para março de 2027",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou nesta segunda-feira (21) o acordo que adia o início da cobrança efetiva da reforma tributária para 1º de março de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "migalhas.com.br",
+              "g1"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A decisão possui efeito imediato, mas ainda será submetida à análise do plenário da Corte.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "migalhas.com.br",
+              "g1"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O acordo foi firmado entre o governo federal, confederações do setor produtivo e o Comitê Gestor do IBS devido a dificuldades operacionais e pendências na regulamentação.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": true,
+            "veiculos": [
+              "Agência Brasil",
+              "migalhas.com.br",
+              "g1",
+              "cgibs.gov.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Durante os dois meses de adiamento (janeiro e fevereiro de 2027), continuam valendo as regras tributárias vigentes, incluindo PIS/Pasep, Cofins, IPI, IOF-Seguros, ICMS e ISS.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "migalhas.com.br",
+              "g1"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O ministro Dias Toffoli, do STF, homologou nesta segunda-feira (21) o acordo que adia o início da cobrança da reforma tributária para 1º de março de 2027, com decisão de efeito imediato sujeita a análise do plenário.",
+        "ressalvas": "A decisão depende de referendo do plenário do STF, cuja sessão virtual foi convocada para ocorrer entre 21 e 22 de dezembro de 2026.",
+        "lados": "",
+        "data_do_fato": "21/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente, amplamente confirmado por múltiplas fontes oficiais e jornalísticas, e cumpre todas as diretrizes exigidas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Toffoli homologa acordo que adia reforma tributária em dois meses | Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Mon, 21 Dec 2026 17:00:00 GMT",
+          "trecho": "Toffoli homologa acordo que adia reforma tributária em dois meses O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou nesta segunda-feira (21) o acordo que adia de 1º de janeiro para 1º de março de 2027 o início da cobrança efetiva dos novos tributos da reforma tributária sobre o consumo. A decisão tem efeito imediato, mas ainda será submetida à análise do plenário da Corte. [...] Impacto nas contas A postergação poderá custar de R$ 8,8 bilhões a R$ 11,3 bilhões aos cofres federais em 2027, segundo documento enviado pela Advocacia-Geral da União ao STF. A estimativa considera a perda de arrecadação, compensada parcialmente pela diminuição de repasses para fundos criados pela reforma tributária. Em receitas adicionais que estavam previstas para janeiro e fevereiro, o adiamento fará o governo perder de R$ 14,4 bilhões a R$ 16,9 bilhões. [...] Mudança no STF Após o governo",
+          "completo": "Economia Toffoli homologa acordo que adia reforma tributária em dois meses Brasília (DF), 07.08.2024 - Ministro do STF Dias Toffoli durante evento do Conselho Nacional de Justiça (CNJ) da 18ª edição da Jornada Lei Maria da Penha. Foto: José Cruz/Agência Brasil O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou nesta segunda-feira (21) o acordo que adia de 1º de janeiro para 1º de março de 2027 o início da cobrança efetiva dos novos tributos da reforma tributária sobre o consumo. A decisão tem efeito imediato, mas ainda será submetida à análise do plenário da Corte. O acordo foi firmado entre o governo federal e confederações do setor produtivo, que apontaram dificuldades operacionais e pendências na regulamentação do novo sistema tributário. Com a mudança, o período de testes da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS) será prorrogado por dois meses. A cobrança do Imposto Seletivo (IS), conhecido como Imposto do Pecado, também começará em março. Por que houve adiamento? As entidades empresariais alegaram que parte dos contribuintes ainda não estava preparada para cumprir as exigências do novo modelo tributário. No sábado (19), após o governo propor o adiamento da reforma tributária, quatro confederações de setor produtivo elogiaram a medida. Na decisão, Toffoli citou levantamento apresentado pelas confederações indicando que, até 17 de dezembro, 43% dos contribuintes que não fazem parte do Simples Nacional ainda não destacavam a CBS em todos os documentos fiscais emitidos. O ministro também considerou que o reconhecimento, pelo próprio governo, dos riscos operacionais da implementação em janeiro representou um fato novo na análise do caso. O adiamento foi classificado como excepcional, único e improrrogável. Governo e entidades também se comprometeram a não apresentar novos pedidos com base nas mesmas circunstâncias. Impacto nas contas A postergação poderá custar de R$ 8,8 bilhões a R$ 11,3 bilhões aos cofres federais em 2027, segundo documento enviado pela Advocacia-Geral da União ao STF . A estimativa considera a perda de arrecadação, compensada parcialmente pela diminuição de repasses para fundos criados pela reforma tributária. Em receitas adicionais que estavam previstas para janeiro e fevereiro, o adiamento fará o governo perder de R$ 14,4 bilhões a R$ 16,9 bilhões. Para compensar parte desse impacto, o acordo prevê reduzir em aproximadamente R$ 10,2 bilhões os repasses a dois fundos criados pela reforma: • R$ 5,6 bilhões: Fundo de Compensação das Perdas com a substituição do Imposto sobre Produtos Industrializados (IPI) pelo Imposto Seletivo; • R$ 4,6 bilhões: Fundo de Compensação de Benefícios Fiscais do Imposto sobre Circulação de Mercadorias e Serviços. A Receita Federal e o Tesouro Nacional deverão calcular os efeitos definitivos da mudança e identificar os ajustes necessários no Orçamento de 2027. Impostos mantidos Durante os dois meses de adiamento, continuarão valendo as regras tributárias vigentes em 31 de dezembro de 2026. Isso significa que permanecerão as cobranças de: • Programa de Integração Social (PIS) e Programa de Formação do Patrimônio do Servidor Público (Pasep); • Contribuição para o Financiamento da Seguridade Social (Cofins); • Imposto sobre Produtos Industrializados (IPI); • Imposto sobre Operações Financeiras (IOF) sobre seguros; • Imposto sobre Circulação de Mercadorias e Serviços (ICMS), administrado pelos estados; • Imposto sobre Serviços (ISS), administrado pelos municípios. Como funciona a reforma? A reforma tributária, aprovada pelo Congresso em 2023, prevê a substituição gradual dos atuais impostos sobre o consumo por um modelo de Imposto sobre Valor Agregado (IVA) dual. O novo sistema será composto por dois tributos principais: • CBS: de competência federal, substituirá o PIS e a Cofins. • IBS: de competência compartilhada entre estados e municípios, substituirá o ICMS e o ISS. Também será criado o Imposto Seletivo, aplicado a produtos e serviços considerados prejudiciais à saúde ou ao meio ambiente. A transição para o novo modelo será gradual, com implementação integral prevista para 2033. Mudança no STF O adiamento representa uma mudança no entendimento anterior do Supremo. Na quarta-feira (16), Toffoli havia rejeitado pedidos de adiamento apresentados pelo setor produtivo. Na sexta-feira (18), a maioria dos ministros confirmou essa posição. Após o governo apresentar o novo acordo, por meio da Advocacia-Geral da União (AGU), o ministro homologou a proposta individualmente e pediu a convocação de nova sessão extraordinária do plenário virtual. A decisão busca evitar insegurança jurídica para empresas e contribuintes no início de 2027, enquanto as instituições ajustam os procedimentos necessários à implantação do novo sistema tributário. Setor produtivo elogia adiamento da reforma tributária pelo governo Brasília (DF), 20/07/2026 - Pagamento por pix. Foto: Bruno Peres/Agência Brasil Governo aceita aumentar per",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Toffoli homologa acordo e adia reforma tributária para março de 2027 - Migalhas",
+          "url": "https://www.migalhas.com.br/quentes/471035/toffoli-homologa-acordo-e-adia-reforma-tributaria-para-marco-de-2027",
+          "dominio": "migalhas.com.br",
+          "data": "Mon, 21 Dec 2026 17:39:18 GMT",
+          "trecho": "Toffoli homologa acordo e adia reforma tributária para março de 2027 O ministro Dias Toffoli, do STF, homologou acordo que adia para 1º de março de 2027 o início da cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo. A decisão, proferida nesta segunda-feira, 21, mantém o regime tributário vigente durante janeiro e fevereiro e tem eficácia imediata, sujeita a referendo do plenário. [...] O entendimento foi firmado nas ADIns 8.053 e 8.071, que discutem aspectos da implementação da reforma tributária do consumo. O acordo foi apresentado pela AGU após o Supremo rejeitar, por maioria, pedidos de liminar para postergar a cobrança. Toffoli estabeleceu que o adiamento é excepcional, único e improrrogável. Também solicitou à Presidência do STF a convocação de sessão virtual extraordinária para análise da decisão. Como fica a transição [...] A União poderá cobrar integralmente PIS/P",
+          "completo": "Toffoli homologa acordo e adia reforma tributária para março de 2027 Ministro homologou acordo entre União, Comitê Gestor e entidades empresariais; decisão tem efeito imediato e será submetida ao plenário. Da Redação segunda-feira, 21 de dezembro de 2026 Atualizado às 14:52 O ministro Dias Toffoli, do STF, homologou acordo que adia para 1º de março de 2027 o início da cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo. A decisão, proferida nesta segunda-feira, 21, mantém o regime tributário vigente durante janeiro e fevereiro e tem eficácia imediata, sujeita a referendo do plenário. O entendimento foi firmado nas ADIns 8.053 e 8.071, que discutem aspectos da implementação da reforma tributária do consumo. O acordo foi apresentado pela AGU após o Supremo rejeitar, por maioria, pedidos de liminar para postergar a cobrança. Toffoli estabeleceu que o adiamento é excepcional, único e improrrogável. Também solicitou à Presidência do STF a convocação de sessão virtual extraordinária para análise da decisão. Como fica a transição A medida suspende, entre 1º de janeiro e 28 de fevereiro de 2027, a eficácia das disposições constitucionais e legais que determinam a mudança dos regimes de tributação no início do ano, inclusive das respectivas regras de revogação. Nesse período, fica assegurada a continuidade do regime vigente em 31 de dezembro de 2026, abrangendo PIS/Pasep, Cofins, IPI, IOF-Seguros, ICMS e ISS. A União poderá cobrar integralmente PIS/Pasep, Cofins, IPI e IOF-Seguros sobre os fatos geradores ocorridos no bimestre. O intervalo será destinado à conclusão de providências operacionais, à edição de atos complementares e à adaptação dos sistemas das administrações tributárias e dos contribuintes. O marco de 1º de março não provoca a incidência ou a reabertura de novos prazos de anterioridade tributária, conforme estabelecido na decisão. (Imagem: Rosinei Coutinho/STF) Acordo após negativa A ADIn 8.053 foi ajuizada por CNA, CNC e CNT. Já a ADIn 8.071 foi proposta pela CNS — Confederação Nacional de Serviços. As entidades questionaram, entre outros pontos, o afastamento da anterioridade nonagesimal, garantia que exige intervalo de 90 dias entre a publicação de determinadas normas tributárias e a cobrança. Também apontaram pendências normativas e operacionais que dificultariam a implementação do novo sistema. Em 16 de dezembro, Toffoli negou as liminares. A decisão foi referendada por maioria pelo plenário em sessão virtual realizada entre os dias 17 e 18. No dia 19, porém, a AGU apresentou o acordo e pediu homologação urgente, argumentando que as administrações tributárias e os contribuintes precisavam conhecer com segurança o regime aplicável às primeiras operações de 2027. Participaram da composição a União, o Comitê Gestor do IBS e as confederações CNA, CNC, CNT e CNI. A decisão também registra a adesão da CNS. Segurança jurídica Ao homologar o instrumento, Toffoli manteve sua avaliação preliminar de que não havia impedimento constitucional à cobrança nos termos anteriormente examinados. Considerou, entretanto, que a solução consensual respondia às dificuldades concretas de adaptação reconhecidas pelos envolvidos. O ministro destacou que providências relevantes foram adotadas somente após o ajuizamento das ações, já próximo do início do exercício de 2027. Entre as preocupações estão mudanças em especificações técnicas, leiautes e validações de documentos fiscais, além da necessidade de regulamentação complementar e de ajustes nos sistemas. Para o relator, a proteção da confiança e a segurança jurídica justificam a manutenção temporária do regime anterior. A homologação não significa reconhecimento, pela União ou pelo Comitê Gestor, de inconstitucionalidade das normas, omissão inconstitucional ou responsabilidade por eventuais prejuízos. A análise da validade dos dispositivos permanece sob competência do STF. Adaptação e obrigações O acordo considera 2027 período prioritário de adaptação operacional e conformidade assistida, com preferência por orientação, prevenção e regularização de inconsistências decorrentes da implementação. Essa previsão não afasta a exigibilidade regular das obrigações tributárias principais. Também foram previstos compromissos de divulgação antecipada de mudanças operacionais relevantes, disponibilização de ambientes de testes quando tecnicamente possível e procedimentos de contingência para falhas nos sistemas oficiais. Toffoli determinou, ainda, a adoção das medidas orçamentárias e financeiras necessárias à adequação das contas públicas ao adiamento, respeitada a repartição constitucional das receitas. Sem nova prorrogação O ministro deixou de homologar a cláusula 7.2 do acordo e ressaltou que a postergação não comporta novos pedidos de extensão ou ressalvas por descumprimento de compromissos ou fatos supervenientes contemplados no instrumento. A decisão atribui ao acordo efeitos vinculantes e alcance geral. Receita Federal e Comitê Gestor do IBS deverão dar ampla publ",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Reforma Tributária: Toffoli adia início para 1º de março de 2027 | G1",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/21/ministro-dias-toffoli-homologa-adiamento-da-reforma-tributaria.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Mon, 21 Dec 2026 17:00:12 GMT",
+          "trecho": "Reforma tributária muda regras para renda com aluguel Reforma tributária muda regras para renda com aluguel Adicione o g1 aos Favoritos do Google Adicionar O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologu nesta segunda-feira (21) o acordo para adiar o início da reforma tributária para 1º de março de 2027. A prorrogação servirá para as empresas se adaptarem às novas normas e concluírem os ajustes nos seus sistemas operacionais, avaliou o Ministério da Fazenda. [...] O ministro pediu ao presidente do STF, ministro Edson Fachin, que marque uma sessão do plenário virtual para analisar a decisão. Fachin convocou uma sessão com início às 18h desta segunda até às 18h de terça-feira (22). [...] O Ministério da Fazenda informou no sábado (19) que, em conjunto com a Advocacia-Geral da União (AGU) e o Comitê Gestor do IBS, representante dos estados, acolheu pedido das Confederaç",
+          "completo": "Reforma tributária muda regras para renda com aluguel Reforma tributária muda regras para renda com aluguel Adicione o g1 aos Favoritos do Google Adicionar O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologu nesta segunda-feira (21) o acordo para adiar o início da reforma tributária para 1º de março de 2027. A prorrogação servirá para as empresas se adaptarem às novas normas e concluírem os ajustes nos seus sistemas operacionais, avaliou o Ministério da Fazenda. O ministro pediu ao presidente do STF, ministro Edson Fachin, que marque uma sessão do plenário virtual para analisar a decisão. Fachin convocou uma sessão com início às 18h desta segunda até às 18h de terça-feira (22). \"\\[Reconheço que fica] definitivamente fixado o dia 1º de março de 2027 como marco temporal excepcional, único e improrrogável para o início da cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo na sistemática dos arts. 126 e 127 do ADCT, sem que dessa continuidade ou diferimento decorra a incidência ou reabertura de novos prazos de anterioridade tributária\", escreveu. O Ministério da Fazenda informou no sábado (19) que, em conjunto com a Advocacia-Geral da União (AGU) e o Comitê Gestor do IBS, representante dos estados, acolheu pedido das Confederações Nacionais representativas de todos os setores econômicos brasileiros para propor ao STF o acordo de adiamento. O Ministério da Fazenda explicou que os testes permanecerão nos meses de janeiro e fevereiro, com PIS, Cofins, IPI e IOF-Seguros permanecendo em vigor até 28 de fevereiro de 2027. \"Ou seja, o acordo não suspende a exigibilidade de tributos\", explicou o governo federal. Toffoli determinou, ainda, a \"adoção, nas leis orçamentárias, das medidas orçamentárias e financeiras necessárias à adequação das finanças públicas e da Lei Orçamentária Anual de 2027 ao diferimento bimestral objeto do Acordo, respeitadas as normas relativas à repartição constitucional de receitas previstas\". Isso porque, pelos cálculos apresentados pelo governo no acordo, o adiamento da implementação dos novos tributos pode ter um impacto fiscal de até R$11,3 bilhões. A arrecadação adicional no período foi estimado de R$ 14,4 bilhões a R$ 16,9 bilhões nos dois primeiros meses de 2027. Máquina de cartão — Foto: Reprodução/JN 🔎 Criado pela reforma tributária sobre o consumo, o \"imposto do pecado\" começará a ser cobrado em 2027 e tem o objetivo de encarecer produtos ou atividades que causam danos à saúde ou ao meio ambiente. Entidades de representação do comércio e da indústria questionaram no STF o início da CBS, o futuro imposto federal sobre o consumo, com alíquota fixada em 10,5% pelo Senado Federal, no início do próximo ano. Após o anúncio da proposta de prorrogação do prazo, as entidades que representam as empresas disseram que a medida \"representa um avanço para assegurar uma transição mais organizada e segura para o novo sistema tributário\". - 🔎A CBS substituirá o PIS, a Contribuição para Financiamento da Seguridade Social (Cofins) e, também, uma parte do Imposto Sobre Produtos Industrializados (IPI). - 🔎 Se o acordo for aceito, o PIS e a Cofins serão extintas em fevereiro 2026, enquanto o IPI permanecerá somente para itens produzidos na Zona Franca de Manaus (ZFM) — mas com tributação efetiva somente no resto do país. - 🔎Caso o acordo seja firmado, o chamado imposto do pecado, antes previsto para começar em fevereiro, também terá início somente em março do próximo ano.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Comitê Gestor do IBS, Ministério da Fazenda e AGU preparam acordo para adiamento da Reforma Tributária - CGIBS - Comitê Gestor do IBS",
+          "url": "https://cgibs.gov.br/mni",
+          "dominio": "cgibs.gov.br",
+          "data": "Sat, 19 Dec 2026 19:04:00 GMT",
+          "trecho": "Comitê Gestor do IBS, Ministério da Fazenda e AGU preparam acordo para adiamento da Reforma Tributária Caso o Acordo seja acolhido pelo Supremo Tribunal Federal, o período de testes será prorrogado até 1º de março de 2027 Publicação: RFB e CGIBS [...] O Comitê Gestor do IBS, em conjunto com o Ministério da Fazenda e a Advocacia Geral da União, informam que acolheram pedido das Confederações Nacionais representativas de todos os setores econômicos brasileiros para proporem ao Supremo Tribunal Federal um Acordo Judicial nos processos que questionam o início da Reforma Tributária em 1º de janeiro de 2027. [...] Caso o Acordo seja acolhido pelo Supremo Tribunal Federal, o período de testes da Reforma será prorrogado até 1º de março de 2027, data em que começará plenamente a cobrança da CBS, do IBS e do Imposto Seletivo. Até que o Acordo seja eventualmente aprovado pelo Supremo Tribunal Feder",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    },
+    {
+      "manchete": "Casos de mpox quase triplicam no Brasil em 2026 e passam de 3 mil",
+      "veiculo": "Jovem Pan",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQmRzV0NFWkJKVk1wTTFfbU85WGhLSlQ2dndIZWRPVzI4OWpUR21IemhYbnY1VjhfaXdpeXc5V3daNloxY3d3Y0FaQWMtN1BOTjAzVjNyN0hGR2gxaGdGUVdPSVU0Xy1FeF9sRFVvZVllX2VrbWF3YzdPMnBBSHliOTRNZUtYOWJ1RWlRYmJ2QjdSYnpTcHhobEFnMHhqdw?oc=5",
+      "assunto": "Brasil registra mais de 3 mil casos de mpox em 2026",
+      "editoria": "saúde e ciência",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Brasil registrou 3.090 casos de mpox em 2026, segundo dados do Ministério da Saúde, o que representa quase o triplo dos 1.081 casos de 2025.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "blogdotoninho.com.br",
+              "jovempan.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O país somou cinco mortes provocadas pela doença em 2026, sendo três no Rio de Janeiro e duas em São Paulo.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Brasil registrou 3.090 casos de mpox em 2026, segundo o Ministério da Saúde, ultrapassando a marca de 3 mil e quase triplicando em relação ao ano anterior.",
+        "ressalvas": "A distribuição de mortes por estado é mencionada apenas em uma das fontes.",
+        "lados": "",
+        "data_do_fato": "2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias recentes de 21/12/2026 com dados oficiais do Ministério da Saúde.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Número de casos de mpox no Brasil passa de 3 mil e quase triplica em 2026; entenda sintomas e contágio | G1",
+          "url": "https://g1.globo.com/fantastico/noticia/2026/12/20/numero-de-casos-de-mpox-no-brasil-passa-de-3-mil-e-quase-triplica-em-2026-entenda-sintomas-e-contagio.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Mon, 21 Dec 2026 00:56:05 GMT",
+          "trecho": "Mpox: como evitar o contágio Mpox: como evitar o contágio Adicione o g1 aos Favoritos do Google Adicionar O Brasil registrou 3.090 casos de mpox em 2026, segundo dados do Ministério da Saúde. Embora o volume ainda seja bem inferior aos 10.500 registros notificados em 2022, o total deste ano representa quase o triplo dos 1.081 casos contabilizados em 2025 e colocou as autoridades sanitárias em alerta. [...] Em 2026, o país somou cinco mortes provocadas pela doença, sendo três no Rio de Janeiro e duas em São Paulo. Há casos confirmados em quase todo o território nacional e, desde 2022, quase todas as vítimas fatais apresentavam comprometimento do sistema imunológico. [...] Orientações e vacinação A vacina é a principal ferramenta de prevenção, mas, por enquanto, é voltada a públicos específicos — pessoas vivendo com HIV ou Aids, pessoas com condições determinadas de imunodeficiência e usuá",
+          "completo": "Mpox: como evitar o contágio Mpox: como evitar o contágio Adicione o g1 aos Favoritos do Google Adicionar O Brasil registrou 3.090 casos de mpox em 2026, segundo dados do Ministério da Saúde. Embora o volume ainda seja bem inferior aos 10.500 registros notificados em 2022, o total deste ano representa quase o triplo dos 1.081 casos contabilizados em 2025 e colocou as autoridades sanitárias em alerta. Em 2026, o país somou cinco mortes provocadas pela doença, sendo três no Rio de Janeiro e duas em São Paulo. Há casos confirmados em quase todo o território nacional e, desde 2022, quase todas as vítimas fatais apresentavam comprometimento do sistema imunológico. \"O Brasil já viveu momentos piores. Mas a gente viu essa ascensão com bastante atenção, porque a nossa preocupação é eventualmente a doença seguir aumentando. E a rede SUS segue alerta para buscar saídas de orientações e acolhimento para as pessoas, para que essa situação se mitigue\", afirma o diretor do Programa Nacional de Imunizações do Ministério da Saúde, Eder Gatti Fernandes. Nas redes sociais, pacientes têm compartilhado a rotina de tratamento e a evolução dos sintomas para combater o estigma. O empresário Josué Sanches grava vídeos sobre sua recuperação e promove campanhas de esclarecimento. \"Eu acho que o maior desafio que a gente tem é a desinformação, mas também o preconceito. Eu tenho recebido muitas pessoas — mulheres, principalmente — pedindo ajuda, mostrando feridas, dizendo que elas têm vergonha\", conta. A maior parte das internações envolve homens entre 30 e 35 anos, mas o vírus também atinge mulheres, crianças e bebês. Nesta semana, a Secretaria de Saúde do Piauí confirmou a internação de um bebê de oito meses com mpox. \"A gente sabe que mpox é um vírus que não escolhe orientação sexual, não escolhe gênero\", afirma o infectologista Bernardo Porto. Ele ressalta, porém, que o cenário não se compara ao de uma pandemia respiratória. \"Não é um vírus com o mesmo potencial pandêmico, tanto de transmissibilidade quanto de gravidade para a população geral, como a gente viu com o vírus da Covid-19, por exemplo\", explica. Casos de mpox no Brasil aumentam — Foto: Reprodução/Globo Sintomas e formas de transmissão A principal porta de entrada do vírus é o contato direto de pele com pele, além de mucosas e secreções respiratórias. Ao entrar na corrente sanguínea, a infecção provoca febre, dor de cabeça, dores no corpo e ínguas nas axilas, no pescoço e na virilha. A doença também causa bolhas e crostas nas regiões genital, anal e oral, além de extremidades como mãos, pés, braços e rosto. O risco de transmissão só termina quando as cascas das lesões caem completamente e uma nova camada de pele se forma. \"O que a gente tem visto é um número de casos mais focado na questão das relações sexuais, mas ela não é uma doença sexualmente transmissível por definição. Ela pode ser transmitida por outras vias\", detalha Bernardo Porto. A ciência ainda investiga por quanto tempo o vírus sobrevive em ambientes externos, mas já sabe que o contágio exige contato muito próximo e não ocorre pelo ar nem pelo simples toque em superfícies de academias ou transportes coletivos. Segundo especialistas, quem contrai a doença uma vez desenvolve imunidade, e quadros graves ocorrem apenas em pessoas com imunidade muito baixa. Testagem e vigilância genômica Referência nacional no diagnóstico de doenças infectocontagiosas, o Instituto Adolfo Lutz, em São Paulo, responde pela confirmação da maioria dos casos no Brasil. O laboratório recebe em média 80 amostras diárias retiradas de lesões de pacientes paulistas e de outros estados, com metade dos exames dando resultado positivo. A instituição também monitora eventuais variações do vírus por meio de sequenciamento genômico. \"O sequenciamento genômico, ele é feito pra a gente identificar mutações, se existe recombinação genética, se eventualmente o vírus está se tornando ou mais transmissível ou potencialmente causador de doença mais grave, o que não pode ser afirmado no momento\", afirma Adriano Abbud, do Instituto Adolfo Lutz. Orientações e vacinação A recomendação para quem apresentar febre ou feridas suspeitas é procurar imediatamente um posto de saúde ou uma UPA. Com o diagnóstico confirmado, o paciente deve permanecer isolado e separar roupas, lençóis, talheres e copos. O uso de preservativo segue indispensável, embora não impeça totalmente o contato pele a pele fora da região genital. A vacina é a principal ferramenta de prevenção, mas, por enquanto, é voltada a públicos específicos — pessoas vivendo com HIV ou Aids, pessoas com condições determinadas de imunodeficiência e usuários da profilaxia pré-exposição ao HIV (PrEP). No mundo, apenas um laboratório fabrica o imunizante contra a mpox. Desde o início de 2026, o Brasil distribuiu 23,3 mil doses, está enviando outras 125 mil aos estados e formalizou o pedido de mais 127 mil unidades. \"Começamos por aqueles que tinham maior risco — pessoas vivendo com HIV com imunidade muito ba",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Número de casos de mpox no Brasil passa de 3 mil e quase triplica em 2026;",
+          "url": "https://www.blogdotoninho.com.br/numero-de-casos-de-mpox-no-brasil-passa-de-3-mil-e-quase-triplica-em-2026",
+          "dominio": "blogdotoninho.com.br",
+          "data": "Mon, 21 Dec 2026 16:00:00 GMT",
+          "trecho": "O Brasil registrou 3.090 casos de mpox em 2026, segundo o Ministério da Saúde. O número representa quase o triplo das 1.081 ocorrências contabilizadas em",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Casos de mpox quase triplicam no Brasil em 2026 e passam de 3 mil",
+          "url": "https://jovempan.com.br/brasil/casos-de-mpox-quase-triplicam-no-brasil-em-2026-e-passam-de-3-mil",
+          "dominio": "jovempan.com.br",
+          "data": "Mon, 21 Dec 2026 10:00:00 GMT",
+          "trecho": "País contabiliza cinco mortes pela doença neste ano; Ministério da Saúde está distribuindo outras 125 mil doses da vacina aos estados.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 5
+    },
+    {
+      "manchete": "Helena é o nome mais registrado no Brasil pelo 3º ano seguido; veja o ranking de 2026",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTXQ3Q2hJNHl5YmdrNWI0SWxCNmVjWGxYMFBIUVhKN0dnZ1MxeUlZNTNzdnpvcF9BcTZYN0VrT3FRNmJjaVB6ckd3WGEtT1FZREhMbURMWGw5R29JNVh0d0RfbkgwR0U3WW80R2FoWk9FQ0xla29mSWJjOFhkM2kxaDR5MHpvSW14WlhrRTd0ZmpNTVB2R2lOQzVwUFFKM29WOTJvWXFpNHo0TnU0NHIyWUdaWHFLNHUxTVB5dDBxSGJHMkJMbGJNSWRMSHdISnJHTGfSAeABQVVfeXFMTXhEWkVsZEh4N0t2Q1Y0YjU5LXRYaE1vY3lvNGExUDQ5c21wNl9CVEI2bEo0SHJZODNOb20xS25WTHN1OC11VnFhbV9uQUozV1ozTVZsMzBMV0hSMmR2Q2VBSlctZEp5d2xtNmxYZUhVamhUQzJUNU41YmQzYVI1NzZfNmVRczlXbS1TbDFaTl9xc3FLOHlheVc2TndocUctM3RaTWl6Zk40Zkk3Tkw3VkFuTkRpeHcyby10ZlNzVkxKNFpPY1dFTEJtTGM2YlROREFKa3ZiTDNSSThabnlWZHM?oc=5",
+      "assunto": "Helena é o nome mais registrado no Brasil em 2026",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Helena foi o nome mais registrado para bebês no Brasil em 2026, ocupando a liderança pelo terceiro ano consecutivo com 28.430 registros.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "bnewsrn.com.br",
+              "g1",
+              "bnewsalagoas.com.br",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Miguel recuperou a liderança entre os nomes masculinos mais registrados no Brasil em 2026, somando 20.831 registros.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "bnewsrn.com.br",
+              "bnewsalagoas.com.br",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O levantamento foi realizado pela Associação Nacional dos Registradores de Pessoas Naturais (Arpen-Brasil) e contabilizou registros feitos até o dia 15 de dezembro.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "bnewsalagoas.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Helena permaneceu como o nome mais registrado no Brasil pelo terceiro ano consecutivo em 2026, enquanto Miguel recuperou a liderança entre os meninos, segundo levantamentos divulgados.",
+        "ressalvas": "O levantamento considerou os registros contabilizados até o dia 15 de dezembro de 2026.",
+        "lados": "",
+        "data_do_fato": "21/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, confirmada por multiplas fontes e dados oficiais do ranking de registros de nomes de bebês no Brasil para o ano de 2026.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Helena mantém liderança e Miguel supera Ravi entre nomes de bebês em 2026",
+          "url": "https://www.bnewsrn.com.br/noticias/geral/helena-mantem-lideranca-e-miguel-supera-ravi-entre-nomes-de-bebes-em-2026.html",
+          "dominio": "bnewsrn.com.br",
+          "data": "Mon, 21 Dec 2026 13:00:00 GMT",
+          "trecho": "Helena permanece como o nome mais registrado no Brasil pelo terceiro ano consecutivo, enquanto Miguel recuperou a liderança entre os meninos em 2026.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Helena é o nome mais registrado no Brasil pelo 3º ano seguido; veja o ranking de 2026",
+          "url": "https://g1.globo.com/saude/noticia/2026/12/21/helena-e-o-nome-mais-registrado-no-brasil-pelo-3o-ano-seguido-veja-o-ranking-de-2026.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Mon, 21 Dec 2026 17:00:00 GMT",
+          "trecho": "Helena foi o nome mais escolhido para registrar bebês no Brasil em 2026, pelo terceiro ano seguido. Foram 28.430 registros de nascimento,",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Levantamento aponta nomes de bebês mais registrados no Brasil em 2026",
+          "url": "https://www.bnewsalagoas.com.br/noticias/entretenimento/levantamento-aponta-nomes-de-bebes-mais-registrados-no-brasil-em-2026.html",
+          "dominio": "bnewsalagoas.com.br",
+          "data": "Mon, 21 Dec 2026 15:54:00 GMT",
+          "trecho": "Entretenimento por Natane Ramos Publicado em 21/12/2026, às 12h54 Os nomes Helena e Miguel lideram o ranking dos bebês mais registrados no Brasil em 2026. O levantamento, divulgado pela Folha de S.Paulo e realizado pela Associação Nacional dos Registradores de Pessoas Naturais (Arpen-Brasil), contabilizou os registros feitos até o dia 15 de dezembro. Clique aqui e inscreva-se no canal do Bnews no Youtube! [...] SBT planeja oferecer contrato vitalício de R$ 200 mil a Carlos Alberto de Nóbrega após crise Renan Filho e Isnaldo Bulhões serão ministros no 4º mandato de Lula, diz presidente do MDB Entre as meninas, Helena ocupa o primeiro lugar, com 28.430 registros. Já na categoria masculina, o nome Miguel recuperou a liderança, somando 20.831 registros em todo o país. [...] O levantamento também aponta a preferência das famílias por nomes tradicionais. Cecília, Maria Cecília e Aurora aparece",
+          "completo": "Entretenimento por Natane Ramos Publicado em 21/12/2026, às 12h54 Os nomes Helena e Miguel lideram o ranking dos bebês mais registrados no Brasil em 2026. O levantamento, divulgado pela Folha de S.Paulo e realizado pela Associação Nacional dos Registradores de Pessoas Naturais (Arpen-Brasil), contabilizou os registros feitos até o dia 15 de dezembro. Clique aqui e inscreva-se no canal do Bnews no Youtube! SBT planeja oferecer contrato vitalício de R$ 200 mil a Carlos Alberto de Nóbrega após crise Renan Filho e Isnaldo Bulhões serão ministros no 4º mandato de Lula, diz presidente do MDB Entre as meninas, Helena ocupa o primeiro lugar, com 28.430 registros. Já na categoria masculina, o nome Miguel recuperou a liderança, somando 20.831 registros em todo o país. O levantamento também aponta a preferência das famílias por nomes tradicionais. Cecília, Maria Cecília e Aurora aparecem entre os cinco nomes femininos mais registrados, reforçando a presença de escolhas clássicas entre os recém-nascidos brasileiros. Ver esse post no Instagram Classificação Indicativa: Livre ENTRETENIMENTO BATENDO DE FRENTE POSTOS DE TRABALHO Conflito na praia INCLUSÃO DIGITAL Imperdível Mercado imobiliário",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Helena, Cecília e Aurora: nomes clássicos dominam registros de 2026, e Miguel retoma liderança entre meninos; veja ranking",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNazRPZ1BtT3FrTGZQcGExWDhneXlMaVlmQUpKa0I5SC1nMDZRa3JKTVkzMXRjLUxmaUZWNkZTQ0ZkOGJJZWhxOUhmSkxSWXRKak1HVDl6LTg2YzVZZ2tZR3EyS3llMnd4YmpycUFEdVV6ZXBwaUs0ZlZ6THdwcHhPVF9WME44NnhrN0g1b0pUSk41WGVPbU5WcEltVVdrSFNlRmZEZ1ZQdFpRVGRpZUtNa2t5aDA5bWxtQ0YzTU93VWJ2RjdqTUJ5b1p2OVJwLXA4V1o2aS1oaFpmRnJ4MmU3OTdoamQwQjE1dUlERENubENWSFNWMVAw?oc=5",
+          "dominio": "cnnbrasil.com.br",
+          "data": "2026-12-21",
+          "trecho": "Helena, Cecília e Aurora: nomes clássicos dominam registros de 2026, e Miguel retoma liderança entre meninos; veja ranking",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Nomes de bebês mais registrados em 2026: veja o ranking no Brasil",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaERWWnNvWTJ4OGRtdGYtT3d4MXkxTWFqZUNNa3hsN0V0RzBhaXRvekZkQkR2bUlJM3Fsd3B5R0NrOGZxcGZlc0tYSEZkekR3Y0M5VEY0cEJwNVN6c2tpRXVNYWhNQzlUclBsQnUzczhMUF9vR1pLSElyM01qV2RnZEY4cnJIUXJWekROcmV5UWQwQldEa3RBZFlDOWE5NlptUF8yQzVmXzlKWlg4?oc=5",
+          "dominio": "otempo.com.br",
+          "data": "2026-12-21",
+          "trecho": "Nomes de bebês mais registrados em 2026: veja o ranking no Brasil",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Helena é o nome mais registrado em MG em 2026; Miguel lidera entre homens",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2tpYkpaSGNnVEpSaXZOd05MR0pNRzZyTEdGeW1odlU1UUxGRlYtVlpfcFhMY3J6M0VKNlh6UFAzenZ5OU5PcW1ma0RDeDUtZzlBYVBiZGpQV01jdVFqQ2FFWHpNRTJHbjk3clk2OE9ZVlZScnd2bTNFZFJOa2QyaHRoT3VVeXZGQmhxLWYxaGs4RmFXOWE4M2s3SHZzVVhyZV9qWndCTmhYOWlFUDJxVUJB?oc=5",
+          "dominio": "metropoles.com",
+          "data": "2026-12-21",
+          "trecho": "Helena é o nome mais registrado em MG em 2026; Miguel lidera entre homens",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Quais são os nomes de bebês mais registrados no Paraná em 2026? Veja ranking",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWFpfV2V1YmhYVXhIY3ozRDV1S2d2cXh2UEViZ1k0UnVObl9DakR2Z21SamhXMml1SHlzb0YxWmtUeHdTbVlNNUVKUXhjSEsxTDJhYWQzd3NJaVBmMjBDZ0xyVWsxcDZoX3h6QmZXbmZRRW12WGkzUWw5MHhRdkRsYzRwZG53bmNtcTA0aEJiNA?oc=5",
+          "dominio": "tribunapr.com.br",
+          "data": "2026-12-21",
+          "trecho": "Quais são os nomes de bebês mais registrados no Paraná em 2026? Veja ranking",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Inep divulga resultados individuais do Encceja 2026",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/inep-divulga-resultados-individuais-do-encceja-2026",
+      "assunto": "Inep divulga resultados individuais das provas do Encceja 2026",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Inep divulgou os resultados individuais do Encceja 2026 em 21 de dezembro de 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "acheconcursos.com.br",
+              "UOL",
+              "otempo.com.br",
+              "tribunadosertao.com.br",
+              "portaltanosite.com"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "Participantes que atingirem o mínimo de 100 pontos em cada área de conhecimento e nota igual ou superior a 5 na redação são considerados habilitados.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Inep divulgou os resultados individuais das provas do Encceja 2026 nesta segunda-feira, 21 de dezembro de 2026.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "21/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente, confirmado por várias fontes e o assunto é direto e oficial.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Inep divulga resultados individuais do Encceja 2026",
+          "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/inep-divulga-resultados-individuais-do-encceja-2026",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Mon, 21 Dec 2026 18:00:00 GMT",
+          "trecho": "Participantes que atingirem o mínimo de 100 pontos em cada área de conhecimento e nota igual ou superior a 5 na redação são considerados habilitados e",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Resultado do Encceja 2026 sai hoje (21) pelo INEP: veja notas e quem passa",
+          "url": "https://www.acheconcursos.com.br/noticias/resultado-do-encceja-2026-sai-hoje-21-pelo-inep-veja-notas-e-quem-passa-95517",
+          "dominio": "acheconcursos.com.br",
+          "data": "Mon, 21 Dec 2026 11:00:00 GMT",
+          "trecho": "Confira como consultar o resultado do Encceja 2026 hoje e o que fazer para pegar o certificado de aprovação.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Inep divulga resultados do Encceja 2026; veja como consultar",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTXB6a1phUEc2eUxYRWY3amh2bGVyZmJxaGNnSHE5UmJYN25fa2xCNUlsNVNybWdfcVliS0NybE1WRkUtNzViYkdrQkVYNkYySTBlVGM3bnJha0t0ZW90MDFGUFZWcEZlOGlIbTdIYW0yRXJ3aVJYUmdhY2V5SzQ2RjdzcDAyNUJHa0JPWF9qRXh0cXZBR09UZFE0dW80WThPTllmMnluQUtoQ2pIWlBIaWNn?oc=5",
+          "dominio": "educacao.uol.com.br",
+          "data": "2026-12-21",
+          "trecho": "Inep divulga resultados do Encceja 2026; veja como consultar",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Encceja 2026: Inep divulga notas; saiba como consultar o resultado",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNU95OEIzeDMzcnA3ckQ0cWJTQ296LUg5SDhfMlNyS1FhZUZUbkxKdnNaQTBadTNyaGNnUHNOR2RzMEFFd2RFZFNPM3hzcXJwR2xvMXZ3M1lrdXJqenVKX0J3RHluYmQtdkU1WHAtU2s1UkFTUDFMcDU3d25ZQ1FsNGNiUi1UU3ZCWHdkNHUtMUFTanlqWElTWGJyMUxVNUp0Z1A3S2c2U0dFRW9SNlFR?oc=5",
+          "dominio": "otempo.com.br",
+          "data": "2026-12-21",
+          "trecho": "Encceja 2026: Inep divulga notas; saiba como consultar o resultado",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Inep divulga resultados individuais do Encceja 2026",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbVhaUjFUeG5oR3NRN1cwcWt2OVBBdzNicDUya2JoMGZLQzh6RkQza3dqWGhuYnlwTGJjdm8wMENRU004Qy1oeTVRTFdsalZrcnVSU3FMVVNOOTdOZDBDN0R4WThCY2ROYmdUcGVDZkJ0NUYwRS1lWTJyXzZGMjJLSk9TdUxXLS04V01NTFNvRVlJVVFOX1JOMWJ2NWcxOXFNLVZFR0tlU0pzdnU1czcxWg?oc=5",
+          "dominio": "tribunadosertao.com.br",
+          "data": "2026-12-21",
+          "trecho": "Inep divulga resultados individuais do Encceja 2026",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Inep divulga resultados individuais do Encceja 2026",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNzVEWTlkNzJPNHp2RkFKMFdMUEFQQVBES3ZTU2lXTzd0Q0ptdGRURWl5Y2VoTEpDVUVGU2gzZmlMa3E0cUd6VkJXdDdUeTJmNXVIX0VGcHl1ZGNNS1E2b1ozVUh2OVdjQzgzTUN6WUNXYXpKY2RBTzQ5bmdVTG9qQWM2VVNCZFUxVWUzUGRwU29pM3hwS0RrT3BpYjZ4Zw?oc=5",
+          "dominio": "portaltanosite.com",
+          "data": "2026-12-21",
+          "trecho": "Inep divulga resultados individuais do Encceja 2026",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "13º salário: valor não caiu na conta ou veio errado? Veja o que fazer e quais são seus direitos",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/21/13o-salario-valor-nao-caiu-na-conta-ou-veio-errado-veja-o-que-fazer-e-quais-sao-seus-direitos.ghtml",
+      "assunto": "O que fazer e quais os direitos caso o décimo terceiro venha errado",
+      "editoria": "economia",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O prazo para as empresas pagarem a segunda parcela do 13º salário terminou em 18 de dezembro de 2026, e trabalhadores podem enfrentar dúvidas sobre valores incorretos ou falta de pagamento.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "contabeis.com.br",
+              "bpmoney.com.br",
+              "acidadeon.com",
+              "natalemfoco.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A segunda parcela do 13º salário costuma ser menor que a primeira devido aos descontos do INSS e do Imposto de Renda, que incidem apenas nessa parcela.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O cálculo do 13º salário deve incluir o salário-base, adicionais de insalubridade, periculosidade e noturno, além da média de horas extras e comissões recebidas habitualmente.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Caso o valor esteja incorreto ou não seja pago, a orientação inicial é procurar o empregador para esclarecimentos e demonstrativo de cálculo, podendo recorrer à fiscalização ou à Justiça do Trabalho em caso de impasse.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Com o término do prazo da segunda parcela do 13º salário em 18 de dezembro de 2026, trabalhadores recebem orientações sobre direitos, formas de identificar erros no cálculo e o que fazer caso o valor não tenha sido pago.",
+        "ressalvas": "O conteúdo é um guia de orientações e utilidade pública ao trabalhador, sem focar em um evento político ou declaração controversa específica.",
+        "lados": "",
+        "data_do_fato": "18/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é um guia utilitário atual, informativo e perfeitamente respaldado pelas matérias fornecidas, sem excessos ou dados inventados.",
+        "ajustes": [
+          "rebaixei \"A segunda parcela do 13º salário costuma ser menor…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"O cálculo do 13º salário deve incluir o salário-ba…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"Caso o valor esteja incorreto ou não seja pago, a …\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "13º salário: valor não caiu na conta ou veio errado? Veja o que fazer | G1",
+          "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/21/13o-salario-valor-nao-caiu-na-conta-ou-veio-errado-veja-o-que-fazer-e-quais-sao-seus-direitos.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Mon, 21 Dec 2026 06:00:01 GMT",
+          "trecho": "Décimo terceiro: gastar, pagar dívidas ou guardar dinheiro? Décimo terceiro: gastar, pagar dívidas ou guardar dinheiro? Adicione o g1 aos Favoritos do Google Adicionar O prazo para as empresas pagarem a segunda parcela do 13º salário terminou nesta sexta-feira (18), mas muitos trabalhadores ainda têm dúvidas sobre o benefício. O que fazer se o dinheiro não caiu na conta? E se o valor recebido for menor do que o esperado? [...] O que fazer se o valor estiver errado ou não for pago? \"Caso o trabalhador não receba o 13º salário dentro do prazo legal, é recomendável procurar inicialmente o empregador, especificamente o departamento de Recursos Humanos, para solicitar o pagamento ou a correção do valor. Convém que essa cobrança seja realizada por escrito para que haja registro documental.\" Quando houver suspeita de erro, o trabalhador deve pedir à empresa a memória de cálculo utilizada para c",
+          "completo": "Décimo terceiro: gastar, pagar dívidas ou guardar dinheiro? Décimo terceiro: gastar, pagar dívidas ou guardar dinheiro? Adicione o g1 aos Favoritos do Google Adicionar O prazo para as empresas pagarem a segunda parcela do 13º salário terminou nesta sexta-feira (18), mas muitos trabalhadores ainda têm dúvidas sobre o benefício. O que fazer se o dinheiro não caiu na conta? E se o valor recebido for menor do que o esperado? - ➡️ O 13º salário é um direito dos trabalhadores contratados pelo regime da Consolidação das Leis do Trabalho (CLT). A primeira parcela, ou o valor integral para quem recebeu o benefício de uma só vez, deveria ter sido paga até 30 de novembro. A segunda parcela costuma ser menor que a primeira por causa dos descontos do INSS e do Imposto de Renda. Mas especialistas alertam que também podem ocorrer erros no cálculo do benefício. O cálculo deve incluir, por exemplo, horas extras, comissões e adicionais recebidos habitualmente. Se esses valores não forem considerados, o trabalhador poderá ter direito ao pagamento da diferença. Há também situações em que a empresa não paga o benefício dentro do prazo legal. Nesses casos, a orientação é procurar primeiro o empregador para pedir esclarecimentos e solicitar o demonstrativo do cálculo do 13º salário. Se o problema não for resolvido, o trabalhador poderá denunciar a irregularidade aos órgãos de fiscalização ou recorrer à Justiça do Trabalho. Veja abaixo quando é possível contestar o valor recebido, como identificar erros no cálculo e o que fazer para cobrar o pagamento ou a correção do 13º salário. Abaixo, entenda ainda: 13º salário — Foto: Marcello Casal Jr. Como o 13º salário é calculado? Apesar de ser conhecido como um salário extra, o 13º não corresponde necessariamente ao valor exato do salário mensal. - O benefício depende de dois fatores principais: o tempo trabalhado ao longo do ano e a remuneração recebida pelo empregado. A regra determina que o trabalhador tem direito a 1/12 do salário para cada mês trabalhado. Quem trabalhou durante os 12 meses do ano recebe o benefício integral. Já quem foi admitido ou desligado ao longo de 2026 recebe o valor de forma proporcional. \"O pagamento é proporcional ao tempo trabalhado. Ou seja, mesmo que o funcionário tenha sido contratado em julho, ele ainda receberá o valor referente aos meses em que esteve na empresa\", explica o advogado trabalhista Luís Gustavo Nicoli. Segundo Nicoli, a legislação exige que a empresa inclua no cálculo outras parcelas que tenham natureza salarial e sejam pagas com habitualidade. \"Na base de cálculo entram o salário-base, adicionais como insalubridade, periculosidade e adicional noturno, além da média de horas extras e comissões.\" 📎 Por isso, trabalhadores que recebem comissões regularmente ou fazem horas extras com frequência podem ter um 13º maior do que o salário-base. Para quem quer conferir se os valores estão corretos, o g1 preparou uma calculadora que permite estimar quanto deveria ter sido pago de 13º salário. A ferramenta considera fatores como salário, tempo trabalhado ao longo do ano, descontos de INSS e as regras vigentes do Imposto de Renda, mostrando uma estimativa do valor líquido que o trabalhador teria direito a receber. Qual é o tempo mínimo de registro para ter direito? A regra estabelece que o mês só entra na conta quando o empregado trabalhou pelo menos 15 dias naquele período. \"Cada mês com mais de 15 dias de trabalho conta como um mês integral para o cálculo do 13º. Se o empregado trabalhou menos de 15 dias em determinado mês, aquele período não será considerado\", afirma Nicoli. Isso significa que uma contratação feita nos últimos dias do mês pode não gerar direito àquele avo do 13º. Já uma admissão realizada na primeira metade do mês normalmente permite que aquele período seja considerado integralmente. Como funcionam os descontos? Depois de definido o valor bruto do benefício, a empresa aplica os descontos obrigatórios. Os principais são: - contribuição para o INSS; - Imposto de Renda, quando houver cobrança. É justamente nesse momento que muitos trabalhadores percebem uma diferença entre o valor esperado e o valor efetivamente recebido, explica o professor de Direito Processual do Trabalho e ex-juiz do Tribunal Regional do Trabalho da 18ª Região (TRT-18). \"Vale lembrar que os descontos de INSS e Imposto de Renda incidem apenas na segunda parcela\", explica Platon Neto. O que muda com a nova regra do Imposto de Renda? As novas regras sancionadas pelo governo federal garantem isenção do Imposto de Renda para quem recebe até R$ 5 mil por mês. Na prática, muitos trabalhadores deixarão de ter qualquer desconto de IR sobre o benefício. - Quem recebe acima desse valor continuará sujeito à tributação. Dependendo da faixa de renda, porém, o desconto poderá ser menor do que o verificado em anos anteriores. Por isso, trabalhadores que mantiveram salários semelhantes aos do ano passado podem receber um valor líquido maior neste ano. Quando o dinheiro deve cai",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Não recebi o 13º salário em 2026: o que fazer após o prazo?",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZU03eFdJSlQ0WFdwOWVJUWt2Rm13dXhha2xpN0MtM0ZOMGhub2dUSTZkMUxzUUNFaXNNY0Y4TnF1T3N6Um5lMXhIc0FOU2oxajBRdWNLVV8zRFlSbU1heWk0OWoyNV9KeDhmVllPVzY1RzdCQmtkQUlDb1dJTGNreUpfMTdnMDhOUGFqaDV6VEZjS1l0TVp3b1pnc3dwZnhpTFA5MQ?oc=5",
+          "dominio": "contabeis.com.br",
+          "data": "2026-12-21",
+          "trecho": "Não recebi o 13º salário em 2026: o que fazer após o prazo?",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "13º salário veio errado ou não caiu na conta? Entenda seus direitos e o que fazer",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZzl3UHhMY2o4b1hwV1hkN0YzV0RTbXJxazZTMGx5VHJ4TFl6aXZjelYzZ3RkQU8wRGlyVkVrRmxnY1RnVmxMbTN5eEt2MkZ6RVJqaTdlQW05ZXBaaVdEYmxiZGNZODJVaWI2dHNpRlo1SllpT2pEeHF0em5vNEUwY2huQ3Nwalp1LWtzc0JWd1ExQWNxclBVYjl3?oc=5",
+          "dominio": "bpmoney.com.br",
+          "data": "2026-12-21",
+          "trecho": "13º salário veio errado ou não caiu na conta? Entenda seus direitos e o que fazer",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "13º salário: empresa pagou errado? Veja como cobrar",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WWUUwMVZGNGVZWmhpZU56Uk9YdjBWaXBIQ0hGSVJheUg4SWs1QmsyS0hpSkY4MnR3NDFqUkx5MzB0dFNfaDhlcnFsYWQtb1lPTl83NHFCejlRUkpwYlR2MHVrSzY0REIzMHB0OXR3Y0FXZ1VhbnNhUjRR0gF_QVVfeXFMTnV0Q0l3eFlsRmhBei1laUdzT1UtSFkyY2JnT2gwQi02ajBkWEtCM2FhbkpQN2hRbFBtbzQxc0xlYTd4NGpFdDh1dVZaN1J4aG94di04QjRMWXQ2amRtdTU5SUFJTlRyd3ZKb3FCTXRseE5HSDl3T3IzTVdwTHdSdw?oc=5",
+          "dominio": "acidadeon.com",
+          "data": "2026-12-21",
+          "trecho": "13º salário: empresa pagou errado? Veja como cobrar",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "13º salário: pagamento não caiu na conta ou veio com valor errado? Saiba quais são os direitos do trabalhador",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOLTc2V185TTNuOFk1RXIzU0d1Y0d0YVkyX3g2c3o0ZU1BdGYzQjg4QzdmWjNTTmc0V3ZyVG9YeXRrdmJ4bjN4aXhBN2U4ZW9KMWtqS0NxYlBwZUJNR3BLeDVDSU5tMHdCNThoOGhFY05SVWFBbklPOGlxYVB3dTJ2Wk9yY2VDNDZqVUtPTW5TUWdFZ282bWV6X3pYSFRwTWxNSXhwNHQzaWNzSDh4aUNKRGZPaHlhWm1JLTB3WWpqRFo3UG1iSkQycHVYMVlnT2JPOVR4NUl3S1UyQzlQX3VvbF9B?oc=5",
+          "dominio": "natalemfoco.com.br",
+          "data": "2026-12-21",
+          "trecho": "13º salário: pagamento não caiu na conta ou veio com valor errado? Saiba quais são os direitos do trabalhador",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Reforma tributária adiada para março.",
+    "gancho_tela": "Reforma tributária adiada",
+    "cenas": [
+      {
+        "noticia": 4,
+        "fala": "O ministro Dias Toffoli, do STF, homologou o acordo que adia o início da cobrança da reforma tributária para primeiro de março de dois mil e vinte e sete. A decisão tem efeito imediato e foi tomada após um acordo entre o governo e o setor produtivo. Nos primeiros dois meses do ano que vem, continuam valendo as regras tributárias atuais.",
+        "tela": "Reforma tributária adiada para março",
+        "editoria": "economia",
+        "destaque": "1º de março",
+        "imagens": [
+          "brazilian national congress building",
+          "financial market graphs"
+        ],
+        "imagem_ia": "a modern office building in brazil with glass facade reflecting sunlight, realistic urban scene",
+        "contexto": "de dois mil e vinte e sete para a cobrança",
+        "imagem_prompt": "brazilian national congress building"
+      },
+      {
+        "noticia": 5,
+        "fala": "E tem mais na saúde: o Brasil registrou três mil e noventa casos de mpox em dois mil e vinte e seis, segundo o Ministério da Saúde. O número quase triplicou em comparação com o ano anterior.",
+        "tela": "Casos de mpox no Brasil em 2026",
+        "editoria": "saúde e ciência",
+        "destaque": "3.090 casos",
+        "imagens": [
+          "hospital laboratory interior",
+          "medical research facility"
+        ],
+        "imagem_ia": "a modern medical laboratory with a microscope on a clean desk, soft lighting, scientific atmosphere",
+        "contexto": "registrados no país ao longo do ano",
+        "imagem_prompt": "hospital laboratory interior"
+      },
+      {
+        "noticia": 3,
+        "fala": "Nos nomes de bebês, Helena foi o mais registrado no Brasil pelo terceiro ano seguido. Entre os meninos, Miguel recuperou a liderança, segundo dados divulgados até dezembro.",
+        "tela": "Helena e Miguel são os nomes mais populares",
+        "editoria": "Brasil",
+        "destaque": "Helena e Miguel",
+        "imagens": [
+          "baby shoes on a blanket",
+          "newborn baby nursery"
+        ],
+        "imagem_ia": "a soft knitted baby blanket on a wooden crib with warm morning light",
+        "contexto": "nomes mais registrados no Brasil em 2026",
+        "imagem_prompt": "baby shoes on a blanket"
+      },
+      {
+        "noticia": 2,
+        "fala": "O Inep divulgou os resultados individuais das provas do Encceja dois mil e vinte e seis.",
+        "tela": "Resultados do Encceja divulgados",
+        "editoria": "Brasil",
+        "destaque": "Encceja 2026",
+        "imagens": [
+          "student studying at a desk",
+          "notebook and pen on table"
+        ],
+        "imagem_ia": "a student studying with an open notebook and a pen on a wooden desk, soft indoor light",
+        "contexto": "provas com resultados liberados pelo Inep",
+        "imagem_prompt": "student studying at a desk"
+      }
+    ],
+    "titulo": "Reforma tributária adiada para março de 2027 | Giro 60",
+    "descricao": "Reforma tributária é adiada para março de 2027 pelo STF. Confira os principais destaques do dia no Giro 60.",
+    "pergunta": "O que você achou das mudanças na economia? 👇",
+    "hashtags": [
+      "reformatributaria",
+      "economia",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 66,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-21T19:28:07.943Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-21T19:35:52.465Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-21T19:36:51.487Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- detalhe "
+    },
+    {
+      "ts": "2026-12-21T19:37:00.581Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-21T19:37:00.583Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-21T19:37:00.583Z",
+      "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-21T19:42:25.960Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-21T19:42:25.963Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-21T19:42:25.965Z",
+      "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-21T19:42:49.943Z",
+      "acao": "agendado para 2026-12-21T21:30:00.000Z"
+    },
+    {
+      "ts": "2026-12-21T21:30:54.023Z",
+      "acao": "publicado no instagram"
+    },
+    {
+      "ts": "2026-12-21T21:31:03.724Z",
+      "acao": "publicado no facebook"
+    }
+  ],
+  "descartes_edicao": 2,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (5 problemas)",
+      "ajustar (2 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-21T19:37:00.581Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-21T19:37:00.583Z",
+  "producao_pedida": "2026-12-21T19:37:00.583Z",
+  "video": {
+    "produzido_em": "2026-12-21T19:42:25.960Z",
+    "duracao": 50.958333,
+    "tamanho_mb": 7.1,
+    "file_id": "BAACAgEAAxkDAAIBTGspgSAVA8puKrk-c0SD4Y6NI6IcAAIbCQACo21RRZ90oelE7MtrPQQ",
+    "telegram_msg": 332,
+    "prompts": [
+      "hospital laboratory interior",
+      "medical research facility",
+      "baby shoes on a blanket",
+      "newborn baby nursery",
+      "student studying at a desk"
+    ],
+    "minutos_producao": 4.4,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [
+        {
+          "id": "pixabayv:40353",
+          "banco": "video",
+          "credito": "Pixabay / AlexKopeykin",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:6d115a13-42e9-43b1-8573-7248f85f2a76",
+          "banco": "openverse",
+          "credito": "DFID - UK Department for… / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabay:647400",
+          "banco": "pixabay",
+          "credito": "Pixabay / zephylwer0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:81de4f06-2bff-4cc7-9dfa-96fc5e49b89b",
+          "banco": "openverse",
+          "credito": "Children's Bureau Centennial / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:1028",
+          "banco": "video",
+          "credito": "Pixabay / Coverr-Free-Footage",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / AlexKopeykin",
+      "DFID - UK Department for… / CC BY 2.0",
+      "Pixabay / zephylwer0",
+      "Children's Bureau Centennial / CC BY 2.0",
+      "Pixabay / Coverr-Free-Footage"
+    ],
+    "aprovado_em": "2026-12-21T19:42:25.963Z"
+  },
+  "mensagens": [
+    332
+  ],
+  "redes": {
+    "instagram": {
+      "id": "18122353034043749",
+      "permalink": "https://www.instagram.com/reel/DhOco7OoWKn/",
+      "quando": "2026-12-21T21:30:46+0000"
+    },
+    "facebook": {
+      "id": "1906363297207245",
+      "permalink": "https://www.facebook.com/reel/1906363297207245/",
+      "quando": "2026-12-21T21:31:03.724Z"
+    }
+  }
+}

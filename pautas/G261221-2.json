@@ -1,0 +1,549 @@
+{
+  "id": "G261221-2",
+  "criada_em": "2026-12-21T18:37:17.935Z",
+  "status": "descartada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-12-21T21:30:00.000Z",
+    "largada": "2026-12-21T18:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-22T03:37:17.935Z",
+  "tema": "Pix bate recorde histórico e supera 331 milhões de transações em um só dia · Chuvas intensas provocam desabamentos e deixam vítimas em Juiz de Fora · Onda de calor extremo encerra 2026 com temperaturas acima da média no Brasil",
+  "noticias": [
+    {
+      "manchete": "Casas desabam após chuvas e deixam mortos e desaparecidos em Juiz de Fora, em MG; Bombeiros fazem buscas",
+      "veiculo": "CNN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaS04VFlDTEtiZ3M4MmN1ak9NZDRZd2lZd21SekVEeHRDLVpiNHFFSXE0ZGVpai1PWjB0aHRXVFREQW5yREFiM0VqVzd6UWpmRTJfVThGcm96eTM2U2REeUxxSUJPRldYZTlCeEJweE5oRWNOUUZLNmVEc0U3RERvNWxmUllfNVl5eGFxb08tS3c0V0xzX09Rc19PTDE4NWdndW5pNlFPY00wUmlFX1UxaGxnQ0ZsVlAzZHcxQnZkY0FWTTJrZWdTcXZyeHZBUXVuOEpKaUhoaW9YNmxLS0IwTkVOTUl4LW8?oc=5",
+      "assunto": "Chuvas intensas provocam desabamentos e deixam vítimas em Juiz de Fora",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": true,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Fortes chuvas provocaram desabamentos de imóveis e deixaram mortos e desaparecidos em Juiz de Fora, em Minas Gerais.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "bhaz.com.br",
+              "g1",
+              "sobralonline.com.br",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Duas pessoas morreram no desabamento de uma casa no bairro Granbery.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "bhaz.com.br",
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Uma criança de 10 anos e um homem continuam desaparecidos e bombeiros realizam buscas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "bhaz.com.br",
+              "g1",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A Prefeitura de Juiz de Fora decretou luto oficial de três dias.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Fortes chuvas provocaram desabamentos de imóveis que deixaram mortos e desaparecidos em Juiz de Fora, em Minas Gerais, segundo o Corpo de Bombeiros e veículos de imprensa.",
+        "ressalvas": "A idade de uma das vítimas fatais do bairro Granbery variou entre os relatos ou não foi detalhada com precisão absoluta de acordo com a matéria [1], mas o G1 confirmou que tinha 60 anos [2].",
+        "lados": "",
+        "data_do_fato": "20/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente, amplamente confirmado pelas matérias e pelas fontes oficiais citadas no texto.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Chuvas deixam mortos e desaparecidos após desabamentos em JF",
+          "url": "https://bhaz.com.br/noticias/minas-gerais/desabamentos-provocam-duas-mortes-em-juiz-de-fora-crianca-e-homem-seguem-desaparecidos",
+          "dominio": "bhaz.com.br",
+          "data": "Mon, 21 Dec 2026 13:35:47 GMT",
+          "trecho": "Duas pessoas morreram e outras duas continuam desaparecidas após desabamentos provocados pelas fortes chuvas em Juiz de Fora, na Zona da Mata mineira. As ocorrências foram registradas nesse domingo (20), nos bairros Granbery e Borboleta. No bairro Granbery, um homem de 58 anos e uma mulher, cuja idade não foi confirmada, morreram após o desabamento. Um jovem de 25 anos foi resgatado com vida, mas apresentava suspeita de fratura no pé. [...] Já no bairro Borboleta, um imóvel de dois pavimentos desabou. Seis pessoas foram retiradas dos escombros com vida e passam bem, segundo o Corpo de Bombeiros. Um homem e uma menina de 10 anos, no entanto, continuam desaparecidos. Mais lidas Abrigo para famílias A Prefeitura de Juiz de Fora disponibilizou um abrigo emergencial na rua Ibitiguaia, número 1.240, no bairro Santa Luzia, na região Sul da cidade. O espaço foi preparado para receber famílias af",
+          "completo": "Duas pessoas morreram e outras duas continuam desaparecidas após desabamentos provocados pelas fortes chuvas em Juiz de Fora, na Zona da Mata mineira. As ocorrências foram registradas nesse domingo (20), nos bairros Granbery e Borboleta. No bairro Granbery, um homem de 58 anos e uma mulher, cuja idade não foi confirmada, morreram após o desabamento. Um jovem de 25 anos foi resgatado com vida, mas apresentava suspeita de fratura no pé. Já no bairro Borboleta, um imóvel de dois pavimentos desabou. Seis pessoas foram retiradas dos escombros com vida e passam bem, segundo o Corpo de Bombeiros. Um homem e uma menina de 10 anos, no entanto, continuam desaparecidos. Mais lidas Abrigo para famílias A Prefeitura de Juiz de Fora disponibilizou um abrigo emergencial na rua Ibitiguaia, número 1.240, no bairro Santa Luzia, na região Sul da cidade. O espaço foi preparado para receber famílias afetadas pelas chuvas. ou alagamentos.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Sobe para duas o número de mortes após desabamentos em Juiz de Fora | G1",
+          "url": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/21/sobe-para-duas-o-numero-de-mortes-apos-desabamentos-em-juiz-de-fora-crianca-e-homem-seguem-desaparecidos.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Mon, 21 Dec 2026 10:50:46 GMT",
+          "trecho": "Adicionar O Serviço de Atendimento Móvel de Urgência (Samu) confirmou mais uma morte provocada pelos desabamentos de imóveis após as fortes chuvas em Juiz de Fora, neste domingo (20). Uma criança de 10 anos e um homem continuam desaparecidos. As ocorrências foram registradas nos bairros Granbery e Borboleta. [...] Juiz de Fora tem vivido os impactos das fortes chuvas ao longo deste ano. Em fevereiro, um temporal histórico registrado entre a noite de 23 e a madrugada de 24 de fevereiro deixou 66 mortos e provocou destruição em diferentes regiões. Desde então, a cidade enfrenta os desafios da reconstrução das áreas atingidas pela tragédia. No Granbery, uma casa desabou na Rua José Romão Guedes. Duas pessoas morreram no local: um homem de 58 anos e uma mulher de 60 anos. [...] Outro desabamento no Bairro Borboleta Equipes do Corpo de Bombeiros continuam as buscas pelos dois moradores desapa",
+          "completo": "Vídeo mostra poeira e destruição após desabamento de casa em Juiz de Fora, MG Vídeo mostra poeira e destruição após desabamento de casa em Juiz de Fora, MG Adicione o g1 aos Favoritos do Google Adicionar O Serviço de Atendimento Móvel de Urgência (Samu) confirmou mais uma morte provocada pelos desabamentos de imóveis após as fortes chuvas em Juiz de Fora, neste domingo (20). Uma criança de 10 anos e um homem continuam desaparecidos. As ocorrências foram registradas nos bairros Granbery e Borboleta. Juiz de Fora tem vivido os impactos das fortes chuvas ao longo deste ano. Em fevereiro, um temporal histórico registrado entre a noite de 23 e a madrugada de 24 de fevereiro deixou 66 mortos e provocou destruição em diferentes regiões. Desde então, a cidade enfrenta os desafios da reconstrução das áreas atingidas pela tragédia. No Granbery, uma casa desabou na Rua José Romão Guedes. Duas pessoas morreram no local: um homem de 58 anos e uma mulher de 60 anos. Desabamento de casa no Granbery, em Juiz de Fora — Foto: Assessoria Samu Uma jovem de 25 anos foi resgatada com vida. Ela sofreu uma fratura no tornozelo e foi encaminhada para o Hospital de Pronto-Socorro (HPS). Em seguida, ela foi transferida para o Hospital da Unimed Outro morador do imóvel, um adolescente de 16 anos, não estava na residência no momento do acidente. Outro desabamento no Bairro Borboleta Casa desabou na Rua José Lourenço, em Juiz de Fora — Foto: Letícia Damasceno/TV Integração Já no bairro Borboleta, outro imóvel de três andares desabou na Rua José Lourenço e deixou seis pessoas feridas . Uma criança de 10 anos e um homem, que não teve a idade divulgada, continuam desaparecidos. Entre os feridos estão: - Uma criança, encaminhada para o Hospital e Maternidade Therezinha de Jesus, com quadro de saúde estável; - Três mulheres, de 35, 58 e 63 anos, encaminhadas para uma Unidade de Pronto Atendimento (UPA). Duas tinham escoriações e uma relatou dor abdominal; - Um adolescente, de 16 anos, encaminhado para o Hospital de Pronto-Socorro (HPS), com suspeita de fratura na pelve; - Um homem, de 26 anos, encaminhado para o Hospital de Pronto-Socorro (HPS), com suspeita de fratura em membro inferior. Equipes do Corpo de Bombeiros continuam as buscas pelos dois moradores desaparecidos. Desabamentos aconteceram nas ruas José Romão Guedes e José Lourenço, em Juiz de Fora — Foto: g1 Abrigo emergencial Os desabamentos aconteceram depois que Juiz de Fora registrou 42,3 milímetros de chuva em uma hora, na tarde deste domingo. O volume da água causou pontos de alagamentos, enxurradas e queda de granizo em diferentes bairros. Diante do cenário, foi aberto um abrigo emergencial na Rua Ibitiguaia, no número 1.240, no Bairro Santa Luzia, na Zona Sul. Famílias que precisem deixar suas casas em razão do risco de deslizamentos e alagamentos poderão se dirigir até o local, informou a Prefeitura. Prefeitura decreta luto A Prefeitura de Juiz de Fora decretou, nesta segunda-feira (21), luto oficial de três dias em razão dos desabamentos. \"O município manifesta seu profundo pesar pelas vidas perdidas e expressa sua solidariedade aos familiares e amigos das vítimas, bem como a todas as pessoas atingidas pelas tragédias.\" LEIA TAMBÉM:",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Chuvas em Juiz de Fora provocam desabamentos com mortes e desaparecidos",
+          "url": "https://sobralonline.com.br/chuvas-juiz-de-fora-desabamentos",
+          "dominio": "sobralonline.com.br",
+          "data": "Mon, 21 Dec 2026 13:00:00 GMT",
+          "trecho": "Chuvas em Juiz de Fora provocam desabamentos com mortes e desaparecidos",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Casas desabam após chuvas e deixam mortos e desaparecidos em Juiz de Fora, em MG; Bombeiros fazem buscas",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaS04VFlDTEtiZ3M4MmN1ak9NZDRZd2lZd21SekVEeHRDLVpiNHFFSXE0ZGVpai1PWjB0aHRXVFREQW5yREFiM0VqVzd6UWpmRTJfVThGcm96eTM2U2REeUxxSUJPRldYZTlCeEJweE5oRWNOUUZLNmVEc0U3RERvNWxmUllfNVl5eGFxb08tS3c0V0xzX09Rc19PTDE4NWdndW5pNlFPY00wUmlFX1UxaGxnQ0ZsVlAzZHcxQnZkY0FWTTJrZWdTcXZyeHZBUXVuOEpKaUhoaW9YNmxLS0IwTkVOTUl4LW8?oc=5",
+          "dominio": "cnnbrasil.com.br",
+          "data": "2026-12-21",
+          "trecho": "Casas desabam após chuvas e deixam mortos e desaparecidos em Juiz de Fora, em MG; Bombeiros fazem buscas",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Casal morre em desabamento em Juiz de Fora; filha é salva pelos bombeiros",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOHhXZkZkWDFoM2prZ210SmdqczVWaHRtcS11VlJzcnZHNEkxVkZtVGtqOWJEcnRlaDBmT0pjUkppWmt4SkY0NjN2ZzAybnNFWU9ib19XNVRvMUlsYVM3dzh2di16R2tpaTdJVUVKb29RZ1RzVFBsZnVGM2RmREU5U29XQlNCelg2ZFJDWnVtY1d6Z1hrQVN1YlZrZkRRZllEbk8tdTEwc3gwZVA4S1lRNzBB?oc=5",
+          "dominio": "metropoles.com",
+          "data": "2026-12-21",
+          "trecho": "Casal morre em desabamento em Juiz de Fora; filha é salva pelos bombeiros",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "6 anos do PIX: sistema é o mais usado do país",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeVhaT3pQS1dnUVJQUExNSDZZSU1HNXY5NTEzVmZrOXozcDdzMklVeEdTX3BiN2JLQ0dLZ3dRWjhhdllBSHVScWZ4SkVVbTI1NXhGUFEzQzVVMTF2YXVxcUR4WUFzbms5Qi1VNEVQUTJHX0Rkbm5fSk9iWFRyYTFuUWU5X295c0tEdUZtNDRvTDV1RG1jSTZLQW10Z0dWeXlpN05tR09HTnpTVHdNR29yRlhmVXN1NHBZaDgyYWFVd0NPSXFJemwtdjdn0gHYAUFVX3lxTFBKaVBCeEtRb1pvVUcwVGUtZ0NVZ0hkQ2g1aDNjRGNYd0NqTEJtNEJtZVBxaHZOdk02UUU1ZHFEdzVqYVQ3ZjNXd19ETURGam1lSHFHbGVpdllWam01YmxLRjhQS055Q0pFdkIzLTBPMEVRZUZySlJrYzdpbUlZZGFiMVNJZjBiaFlpQkdDdjYtYXdsS05WMDY5d0dmSVM1enhROFQ5RWo3TUlOTUVTcVdtMEI0S1hXYmxKdm9OVlFvRnBUVHpuX3I5UzdpOWRtM3ZOQjlnbGdEbQ?oc=5",
+      "assunto": "Pix completa seis anos consolidado como meio de pagamento mais usado no Brasil",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Pix completou seis anos consolidado como o meio de pagamento mais usado no Brasil, segundo dados do Banco Central.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "imasters.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O volume diário de transações por Pix bateu um novo recorde na última sexta-feira (18), com 331,3 milhões de transações movimentando R$ 220,7 bilhões, segundo dados divulgados pelo Banco Central em 21 de dezembro de 2026.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Pix completou seis anos consolidado como o meio de pagamento mais usado do Brasil, registrando recorde de 331,3 milhões de transações em um único dia na última sexta-feira, segundo o Banco Central.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "21/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, o fato central está amplamente confirmado pelas fontes e dados oficiais do Banco Central.",
+        "ajustes": [
+          "rebaixei \"O volume diário de transações por Pix bateu um nov…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "PIX bate novo recorde e registra 331,3 milhões de transações em um único dia | G1",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/21/pix-bate-novo-recorde-e-registra-3313-milhoes-de-transacoes-em-um-unico-dia.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Mon, 21 Dec 2026 13:30:27 GMT",
+          "trecho": "De acordo com o BC, o resultado é \"mais uma demonstração da importância do Pix como infraestrutura digital pública, para o funcionamento da economia nacional\". 6 anos do PIX: sistema é o mais usado do país 6 anos do PIX: sistema é o mais usado do país PIX O PIX, sistema de pagamentos instantâneos do Banco Central do Brasil (BC), completou seis anos neste ano. [...] Em setembro, o Banco Central anunciou uma atualização nas diretrizes do PIX voltada a reforçar a segurança do sistema e aprimorar a experiência de quem é vítima de golpes. Entre as principais novidades, os aplicativos de bancos e instituições financeiras passarão a permitir que o cliente anexe documentos e comprovantes no momento de contestar uma transferência fraudulenta, facilitando a identificação dos criminosos e a análise dos casos. [...] As alterações estão na versão 7.4 do Manual de Requisitos Mínimos para a Experiência",
+          "completo": "O volume diário de transações por Pix bateu um novo recorde na última sexta-feira (18), com 331,3 milhões de transações, que movimentaram R$ 220,7 bilhões. Os dados foram divulgados nesta segunda-feira (21) pelo Banco Central (BC). Adicione o g1 aos Favoritos do Google Adicionar 🔎 Até então, o recorde era de 330,5 milhões de transações, registrado em 4 de dezembro. De acordo com o BC, o resultado é \"mais uma demonstração da importância do Pix como infraestrutura digital pública, para o funcionamento da economia nacional\". 6 anos do PIX: sistema é o mais usado do país 6 anos do PIX: sistema é o mais usado do país PIX O PIX, sistema de pagamentos instantâneos do Banco Central do Brasil (BC), completou seis anos neste ano. Em setembro, o Banco Central anunciou uma atualização nas diretrizes do PIX voltada a reforçar a segurança do sistema e aprimorar a experiência de quem é vítima de golpes. Entre as principais novidades, os aplicativos de bancos e instituições financeiras passarão a permitir que o cliente anexe documentos e comprovantes no momento de contestar uma transferência fraudulenta, facilitando a identificação dos criminosos e a análise dos casos. As alterações estão na versão 7.4 do Manual de Requisitos Mínimos para a Experiência do Usuário do PIX. Segundo o BC, as novas regras entrarão em vigor no dia 1º de março de 2027, prazo definido para que as instituições adequem os sistemas e interfaces de seus aplicativos.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Pix: como o Banco Central virou dono do meio de pagamento mais usado do Brasil | iMasters",
+          "url": "https://imasters.com.br/cases/pix-banco-central",
+          "dominio": "imasters.com.br",
+          "data": "Thu, 17 Dec 2026 17:42:57 GMT",
+          "trecho": "Em 30 segundos - Em novembro de 2020, o Banco Central lançou o Pix: instantâneo, 24 horas e grátis para a pessoa física. - O BC operou a infraestrutura e obrigou os grandes bancos a participar, o que deu escala no primeiro dia. - Em 2025, foram 79,8 bilhões de transações, mais da metade dos pagamentos do país. - Os golpes cresceram junto: do valor pedido de volta por fraude, só 8,2% foi recuperado. - Em 2026, os EUA julgaram o Pix desleal com empresas americanas e impuseram tarifa de 25% ao Brasil. [...] Resultados Em cinco anos, o Pix passou o cartão e virou o meio de pagamento mais usado do país. Os números são do próprio Banco Central. Transações de pagamento por meio em 2024bilhões de transações - Pix63 - Cartão de crédito20 - Cartão de débito16 - TED0,8 [...] O que mudou - Escala: 79,8 bilhões de transações em 2025 e recorde de 319,7 milhões em um dia (nov/2026). - Perfil: em 2020, ",
+          "completo": "Em 30 segundos - Em novembro de 2020, o Banco Central lançou o Pix: instantâneo, 24 horas e grátis para a pessoa física. - O BC operou a infraestrutura e obrigou os grandes bancos a participar, o que deu escala no primeiro dia. - Em 2025, foram 79,8 bilhões de transações, mais da metade dos pagamentos do país. - Os golpes cresceram junto: do valor pedido de volta por fraude, só 8,2% foi recuperado. - Em 2026, os EUA julgaram o Pix desleal com empresas americanas e impuseram tarifa de 25% ao Brasil. Contexto Até 2020, mandar dinheiro no Brasil era caro, lento ou dependia de dinheiro vivo. Quase três em cada dez brasileiros não tinham conta em banco. - Desbancarizados: cerca de 45 milhões de pessoas, 29% da população, numa pesquisa de 2019. - Cartão caro: a taxa média no crédito era de 2,2%, contra 0,3% na União Europeia. - TED e DOC: cobrados por tarifa e presos ao horário bancário. - Boleto: popular, mas leva dias para compensar. Por que o BC entrou Os bancos lucravam com tarifa e com o cartão. Esperar que o mercado criasse sozinho um meio barato e universal não tinha funcionado. O desafio Criar um pagamento instantâneo, 24 horas, quase grátis e aceito por todos , sem depender de que cada banco quisesse aderir. - Efeito de rede: um meio de pagamento só vale se o outro lado também usa. - Concorrência: bancos grandes perderiam tarifa; bandeiras de cartão perderiam volume. - Inclusão: precisava funcionar para quem nunca teve cartão de crédito. - Segurança: dinheiro que chega em segundos também some em segundos. O problema não era tecnológico. Era convencer quem ganhava com o sistema antigo a construir o novo. A ideia O Banco Central seria ao mesmo tempo o dono da infraestrutura e o autor das regras. E os grandes bancos seriam obrigados a participar. - Operador público: o BC roda a liquidação; bancos e fintechs criam a experiência no app. - Participação obrigatória: os grandes bancos entram por regra, o que dá escala no primeiro dia. - Chaves: CPF, celular, e-mail ou chave aleatória no lugar de agência e conta. - Grátis para a pessoa física: quem cobra tarifa baixa é o lojista. O Pix não compete por aplicativo: compete como trilho. Quem quer cliente disputa em cima dele. A execução Lançado em 16 de novembro de 2020 , o Pix ganhou funções a cada ano, e regras de segurança a cada onda de golpe. Ano O que entrou --- --- 2021 limite noturno de R$ 1 mil, Pix Saque e Pix Troco 2024 fim do DOC e da TEC 2025 Pix por aproximação (fev), Pix Automático (jun), botão de contestação (out) 2026 mais de 1 bilhão de chaves - Pix Automático: cobrança recorrente, grátis para quem paga, no lugar do débito automático. - Aproximação: paga com o celular na maquininha, via NFC. - MED: o mecanismo de devolução em caso de fraude ganhou autoatendimento no app. Teste de pagamento por Pix nas bilheterias do trem metropolitano de Porto Alegre, em 2023. Linha do tempo 1. Nov 2020 Lançamento O Banco Central põe o Pix no ar, com participação obrigatória dos grandes bancos e gratuidade para a pessoa física. 2. Out 2021 Limite noturno Entre 20h e 6h, Pix de pessoa física passa a ter limite de R$ 1 mil, para conter golpes e sequestros relâmpago. 3. Dez 2022 A crítica das bandeiras O CEO da Mastercard no Brasil diz que o BC não pode regular e competir ao mesmo tempo. 4. 2024 Fim do DOC DOC e TEC deixam de existir no 1º trimestre. O Pix fecha o ano com mais de 63 bilhões de transações. 5. Fev 2025 Pix por aproximação O pagamento com o celular na maquininha, via NFC, chega aos bancos. 6. Jun 2025 Pix Automático Cobrança recorrente via Pix, grátis para quem paga, entra em todos os bancos em 16 de junho. 7. Jul 2025 Investigação dos EUA O governo Trump abre investigação pela Seção 301 sobre práticas comerciais do Brasil, incluindo pagamentos eletrônicos. 8. Jun–Jul 2026 O tarifaço O USTR conclui que o Pix desfavorece empresas americanas. A tarifa de 25% é confirmada em 15 de julho e vale a partir de 22 de julho. 9. Nov 2026 Seis anos e nova pressão O Pix passa de 1 bilhão de chaves e bate 319,7 milhões de transações em um dia. O USTR recomenda novas tarifas, e o governo diz que o alvo é o Pix. Resultados Em cinco anos, o Pix passou o cartão e virou o meio de pagamento mais usado do país. Os números são do próprio Banco Central. Transações de pagamento por meio em 2024 bilhões de transações - Pix63 - Cartão de crédito20 - Cartão de débito16 - TED0,8 Ver os números em tabela Transações de pagamento por meio em 2024 bilhões de transações --- --- Pix 63 Cartão de crédito 20 Cartão de débito 16 TED 0,8 Dados do Banco Central compilados pelo InfoMoney. TED: 821,4 milhões de transações, mas R$ 43,1 trilhões em valor, por concentrar pagamentos grandes.fonte: infomoney.com.br ↗ Participação no número de transações de pagamento, 2º semestre de 2025 % das transações - Pix55 - Cartões (crédito, débito e pré-pago)30 - Outros meios15 Ver os números em tabela Participação no número de transações de pagamento, 2º semestre de 2025 % das transações --- --- Pix 55 Cartõ",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Brasil termina 2026 com onda de calor e temperaturas até 7°C acima da média",
+      "veiculo": "Climatempo",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNHNBb3hSeFZBQU5iQXl5UGxpbkFhemdvV3J1UlBBQ2dWWTV1bEhmdFJVUXlrZjB0c2pQbmtXWWRkOWk2YjZzYzF1bjFWVGU5RVpCN0NGNlhQanZzUE0yV2ktb29zNmlKemxuSC0zcGFvZXpleFhuN29teUVyd1JOR0kwRl9IRmlmSkhfMlk1cXhFczhXQlNXOUJXNU1WMzRGd242Yjk2SURKQWR6WEZkODBMYXUwd3doYnc?oc=5",
+      "assunto": "Onda de calor extremo encerra 2026 com temperaturas acima da média no Brasil",
+      "editoria": "saúde e ciência",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Brasil termina 2026 com uma onda de calor e temperaturas acima da média.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "g1",
+              "inmet.gov.br",
+              "climatempo.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Cinco estados brasileiros estão sob alerta vermelho para onda de calor, segundo o Inmet.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A onda de calor no oeste da Bahia e norte de Minas Gerais registrou anomalias de temperatura máxima de até 7,6°C e 8,6°C acima da média em estações do Inmet.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": true,
+            "veiculos": [
+              "inmet.gov.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Brasil enfrenta uma onda de calor no fim de 2026 com temperaturas acima da média e cinco estados sob alerta vermelho do Inmet.",
+        "ressalvas": "A manchete menciona até 7°C acima da média, enquanto dados específicos do Inmet apontam anomalias pontuais de até 7,6°C e 8,6°C em algumas estações.",
+        "lados": "",
+        "data_do_fato": "18/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias oficiais do Inmet e reportagens recentes de dezembro de 2026.",
+        "ajustes": [
+          "rebaixei \"Cinco estados brasileiros estão sob alerta vermelh…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Onda de calor: Inmet coloca cinco estados sob alerta vermelho | G1",
+          "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/15/cinco-estados-brasileiros-estao-sob-alerta-vermelho-para-onda-de-calor-diz-inmet.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Wed, 16 Dec 2026 00:53:04 GMT",
+          "trecho": "Cidade no Piauí registra mais de 60 dias com temperatura acima de 40ºC em 2026 Cidade no Piauí registra mais de 60 dias com temperatura acima de 40ºC em 2026 Adicione o g1 aos Favoritos do Google Adicionar Cinco estados brasileiros estão sob alerta vermelho para uma onda de calor. Entre eles, o Piauí. A cidade piauiense de Oeiras lidera o ranking de calor extremo no país. [...] Só em 2026, foram 63 dias com temperaturas de 40ºC ou mais em Oeiras. Em 2025, apenas 11. Outras três cidades do estado vêm na sequência, incluindo a capital, com 28 dias. Em Teresina, o calor intenso também vem acompanhado da falta de chuva. Em novembro, choveu 82% a menos com relação à média histórica e, desde 3 de dezembro, a capital não registra chuva significativa. Os termômetros passam dos 40ºC e a população redobrou os cuidados. [...] Cinco estados brasileiros estão sob alerta vermelho para onda de calor, d",
+          "completo": "Cidade no Piauí registra mais de 60 dias com temperatura acima de 40ºC em 2026 Cidade no Piauí registra mais de 60 dias com temperatura acima de 40ºC em 2026 Adicione o g1 aos Favoritos do Google Adicionar Cinco estados brasileiros estão sob alerta vermelho para uma onda de calor. Entre eles, o Piauí. A cidade piauiense de Oeiras lidera o ranking de calor extremo no país. Só em 2026, foram 63 dias com temperaturas de 40ºC ou mais em Oeiras. Em 2025, apenas 11. Outras três cidades do estado vêm na sequência, incluindo a capital, com 28 dias. Em Teresina, o calor intenso também vem acompanhado da falta de chuva. Em novembro, choveu 82% a menos com relação à média histórica e, desde 3 de dezembro, a capital não registra chuva significativa. Os termômetros passam dos 40ºC e a população redobrou os cuidados. \"Se alimentar bem, muita fruta, muita água de coco para suportar esse calor intenso da capital”, diz o entregador Francisco Júnior. \"Camisa longa, chapéu, para poder se proteger da luz solar”, diz o vendedor ambulante Ronaldo Jhonata. Em casa, os cuidados também aumentaram. \"Na hora que ela acorda, eu já dou direto um banho nela, porque ela corda muita suada. Então, eu já dou um banho nela”, conta a esteticista Ana Maria Lima. Cinco estados brasileiros estão sob alerta vermelho para onda de calor, diz Inmet — Foto: Jornal Nacional/ Reprodução O calor agrava a seca, acelerando a evaporação da água dos reservatórios. O governo federal decretou situação de emergência em 72 cidades. O especialista destaca que Teresina pode encerrar 2026 com um novo recorde de temperatura média anual. \"O parâmetro de temperaturas igual ou maiores que 41ºC tiveram um incremento de 500% em relação ao último El Niño. Então, esses padrões configuram ameaça real à saúde das pessoas”, afirma Werton Costa, coordenador do Comitê de Mudanças Climáticas do Consórcio Nordeste. O calor transforma a paisagem e muda até o jeito de circular pela cidade. Sombrinhas, garrafas de água e qualquer pedaço de sombra são aliados de quem precisa enfrentar o sol. Mas, para quem trabalha nas ruas, nem sempre é possível escolher a hora de sair ou encontrar um lugar mais fresco. A Prefeitura de Teresina antecipou em uma hora a jornada dos trabalhadores da limpeza pública. O Ministério Público do Trabalho investiga construtoras por expor funcionários ao calor extremo. \"O Ministério Público quer garantir que as empresas estabeleçam medidas para gerenciar esse risco, tais como mudanças de horário, se necessário, estabelecer pausas para hidratação e recuperação térmica da temperatura corporal”, afirma Maria Elena Rêgo, produtora do Ministério Público do Trabalho - PI. LEIA TAMBÉM - Calor extremo no Piauí: conheça a cidade que teve mais de 60 dias com temperaturas acima de 40°C em 2026 - Calor extremo em cidade do PI dobra conta de luz, triplica procura por climatizadores e muda rotina de moradores - Cidade mais quente do Piauí registrou máxima de 42,1°C em 2026 e teve mais de 60 dias acima dos 40°C",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Temperaturas elevadas no Nordeste e Sudeste. Onda de calor é confirmada em áreas da Bahia e de Minas Gerais",
+          "url": "https://portal.inmet.gov.br/noticias/temperaturas-elevadas-no-nordeste-e-sudeste-onda-de-calor-%C3%A9-confirmada-em-%C3%A1reas-da-bahia-e-de-minas-gerais",
+          "dominio": "portal.inmet.gov.br",
+          "data": "Fri, 18 Dec 2026 18:00:00 GMT",
+          "trecho": "Temperaturas elevadas no Nordeste e Sudeste. Onda de calor é confirmada em áreas da Bahia e de Minas Gerais Image 1 Figura 1 – Temperatura máxima registrada nas estações meteorológicas do INMET na quinta-feira, 17 de dezembro de 2026. Onda de calor Até quinta-feira (17), a onda de calor já havia sido confirmada em cinco estações meteorológicas do INMET, localizadas no oeste da Bahia e no norte de Minas Gerais. Em Barreiras (BA), o episódio já se estendia por 11 dias consecutivos, com anomalia de temperatura máxima de até 7,6 °C acima da média climatológica. [...] Fonte: INMET. Desde 9 de dezembro de 2026, o Instituto Nacional de Meteorologia (INMET) mantém aviso vermelho de onda de calor para áreas do extremo oeste da Bahia e municípios de Minas Gerais, Goiás, Tocantins e Piauí próximos à divisa com a Bahia. O aviso indica grande perigo à saúde em razão da persistência de temperaturas pe",
+          "completo": "Portal do Governo Brasileiro Ir para o conteúdo 1 Ir para o menu 2 Ir para o rodapé 3 Sobre o INMET Imprensa Mapa do Site Fale Conosco Webmail Instituto Nacional de MeteorologiaMinistério da Agricultura e Pecuária INMET TV Instagram Twitter Alert-AS RSS Flickr Tempo Previsão de Tempo Por Capital Por Email Análise Sinótica Boletim Técnico Condições de Tempo nas Capitais Mapas das Condições Mapa de Precipitação Acumulada Mapas de Anomalia Diárias Mapa de Geadas Valores Extremos Maiores Precipitações Registradas em 24h Maiores Temperaturas Registradas em 24h Menores Temperaturas Registradas em 24h Menores Umidades Registradas em 24h Radar Clima Previsão Climática Precipitação Temperatura Monitoramento Precipitação Temperatura Temperatura da Superfície do Mar Normais Climatológicas Mapas Variações Climáticas Gráficos Downloads Dados Meteorológicos Banco de Dados Meteorológicos Histórico Cartas Sinóticas Catálogo de Estações Estações Automáticas Estações Convencionais Históricos de Dados Meteorológicos Mapa de Estações Meteorológicas Tabela de Dados das Estações Gráficos Diários de Estações Gráficos Horários de Estações Automáticas Gráficos Anuais de Estações Automáticas Sondagem Satélites Risco de Incêndio Previsão Numérica Mapas Meteogramas Sisdagro Sobre Sisdagro Monitoramento Balanço Hídrico Balanço Hídrico de Cultivo Perda de Produtividade com Irrigação Balanço Hídrico Sequencial Mapas de BH - Diário Mapas de BH por período (Valor Acumulado) Mapas de BH por período (Média) Conforto Térmico Bovino Gráfico - CTB Mapa - CTB Graus Dia Climatologia B.H. Climatológico Decendial B.H. Climatológico Mensal Dias Aptos de Manejo de Solo CVEM Publicações Boletins Agroclimatológicos Prognóstico Climático INPE/INMET/FUNCEME Notas Técnicas Informativos Publicações Digitais Sobre Sobre o INMET Diretor do INMET Quem é quem Parceiros Transparência Pública Processos de Contas Anuais Acesso à Informação Planejamento Estratégico Informações Agendar Visitas Carta de Serviços ao Cidadão Acordo Cooperação Técnica Acordos Vigentes Acordos Encerrados Contratos Termos de Referência Contratos Encerrados Contratos Vigentes Galeria Glossário Manuais Notícias Ouvidoria Sobre Meteorologia Vídeos Fale Conosco Relatórios TCU Temperaturas elevadas no Nordeste e Sudeste. Onda de calor é confirmada em áreas da Bahia e de Minas Gerais Onda de calor já foi confirmada em cinco estações meteorológicas do INMET, enquanto o número de localidades com temperaturas iguais ou superiores a 40 °C subiu de 6 para 16 entre quarta (16) e quinta-feira (17). Publicado em 18/12/2026 12h08 . Última modificação 18/12/2026 12h15 . Tweet A onda de calor que atinge áreas do oeste da Bahia e do norte de Minas Gerais já foi confirmada em cinco estações meteorológicas do Instituto Nacional de Meteorologia (INMET). A intensidade e abrangência do calor extremo, aumentou bastante entre quarta-feira (16) e quinta-feira (17). Enquanto seis localidades haviam registrado temperaturas maiores ou iguais a 40 °C na quarta-feira, na quinta-feira esse número subiu para 16. Previsão indica que temperaturas seguirão elevadas. Temperaturas extremas As temperaturas observadas na quinta-feira (17) evidenciam a abrangência do calor extremo. Entre as localidades monitoradas por estações meteorológicas pelo INMET, 16 registraram temperaturas máximas iguais ou superiores a 40 °C. O maior valor foi observado em Oeiras (PI), com 41,5 °C, seguido por São João do Piauí (PI), com 41,2 °C. Também foram registrados 40,9 °C em Pão de Açúcar (AL), 40,6 °C em Jaguaribe (CE), 40,5 °C em Barra (BA), 40,4 °C em Picos (PI), Piranhas (AL) e Correntina (BA), 40,3 °C em Paulistana (PI), 40,2 °C em Barreiras (BA), Brumado (BA) e Nova Porteirinha (MG), e 40,1 °C em Cabrobó (PE) e Ribeira do Amparo (BA). Já em Castelo do Piauí (PI) e Salinas (MG), as máximas chegaram a 40,0 °C. A análise espacial, apresentada na Figura 1, mostra que os registros de temperaturas iguais ou superiores a 40 °C na quinta-feira (17) se concentraram principalmente ao longo do vale do rio São Francisco, desde o norte de Minas Gerais até o oeste e o norte da Bahia, além de áreas de Sergipe, Alagoas, Pernambuco e Ceará. Também se destaca uma área de ocorrência de temperaturas elevadas entre o centro e o sudeste do Piauí. Image 1 Figura 1 – Temperatura máxima registrada nas estações meteorológicas do INMET na quinta-feira, 17 de dezembro de 2026. Onda de calor Até quinta-feira (17), a onda de calor já havia sido confirmada em cinco estações meteorológicas do INMET, localizadas no oeste da Bahia e no norte de Minas Gerais. Em Barreiras (BA), o episódio já se estendia por 11 dias consecutivos, com anomalia de temperatura máxima de até 7,6 °C acima da média climatológica. Em Montes Claros (MG), duas estações registraram sete dias consecutivos nessa condição, assim como uma estação em Espinosa (MG). Já em Salinas (MG), foram contabilizados seis dias consecutivos, com a maior anomalia de temperatura máxima entre as estações analisadas: 8,6 °",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Brasil termina 2026 com onda de calor e temperaturas até 7°C acima da média",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNHNBb3hSeFZBQU5iQXl5UGxpbkFhemdvV3J1UlBBQ2dWWTV1bEhmdFJVUXlrZjB0c2pQbmtXWWRkOWk2YjZzYzF1bjFWVGU5RVpCN0NGNlhQanZzUE0yV2ktb29zNmlKemxuSC0zcGFvZXpleFhuN29teUVyd1JOR0kwRl9IRmlmSkhfMlk1cXhFczhXQlNXOUJXNU1WMzRGd242Yjk2SURKQWR6WEZkODBMYXUwd3doYnc?oc=5",
+          "dominio": "climatempo.com.br",
+          "data": "2026-12-21",
+          "trecho": "Brasil termina 2026 com onda de calor e temperaturas até 7°C acima da média",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Onda de calor: Natal deve ser mais quente que o normal em todo o país",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeEdPbFI1RHhvSHFaWDdhNDRiN1BZSHk2bWZ0aXdEVEVNMEJKcmxKdmN1dC0yc3ZrcG1ZRnk1R1VYdmpUellIaWNxdlF2Skt0c3F1TW5Ed3QxQ0o2c0tuQWR3VFVXLTBCd3pHOUtXWDlFSmFNWkxhX29wRzd2YnhBYmhmc3lUUDdhYzN3NHZBc1RkMFgwVkFuQXdROW9aRHRjcEhKaTdOOENMRERQR1hSRUh1Q2d3Q1hxTTBR?oc=5",
+          "dominio": "noticiasaominuto.com.br",
+          "data": "2026-12-21",
+          "trecho": "Onda de calor: Natal deve ser mais quente que o normal em todo o país",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Verão sob influência do El Niño pode ter chuvas até 200 mm acima da média, prevê Inmet",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONk13eEk0VzFYMklMdTlDV0Y2cGVTYktIR1JSVDNoOFR5T19Wam9oRXFMZXlSWmtkUFMwTlg4MzhDRXkzci1QNFByQ0NMektOeWRtREZLNV9GUmhCaXNocXU1M25MaWs0YTI4QklIbUE3WTRjOVNBMnk0emNYWGRGajZLRUxoVGFyWlpJZFVIWGdkYjhMa2NwX0F5NDlDNkRPaW93TkktYktsdTB1S2ZRQ0tZVXlQUkU5ZEFv?oc=5",
+          "dominio": "nsctotal.com.br",
+          "data": "2026-12-21",
+          "trecho": "Verão sob influência do El Niño pode ter chuvas até 200 mm acima da média, prevê Inmet",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Rio Preto tem chuvas acima da média e previsão de El Niño muito forte",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdmNlYnZvTHpwWFRJNF9FLVlMcVJYOGJoRm9TU1JSMTZnZHFqNVFHeEs4ZWgySV9SMEtQZzFfWkZHblhqT1VadDBORGVtVllPRV9DY0FrbnY3VUVud2FSd2NoZHhtbVY2bHVYdzRZelhxQjNHdFNVaHBMM0UxR0NYaVNycEZMNVVyVi1Ic3dTeTJCeGI3a2k0LXVvbHNhOHByZnV0M3ItUDg1Tk04ZV9DZ0FB?oc=5",
+          "dominio": "tanabinoticias.com.br",
+          "data": "2026-12-21",
+          "trecho": "Rio Preto tem chuvas acima da média e previsão de El Niño muito forte",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Vacina contra a mpox ainda é restrita a grupos específicos; entenda quem pode receber",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQblhONjJ4M3hmS1U2aTVVdEliMVMxS0o0dmpwbFBpNFlUMDBKemN3RXYzUnJ0UzNpcWRjZUxIWlhlbHJ4OFpoNVhob21xU3JBVGtoLUdoV3daV1FpbkRsRDkyYXJWX2h6bjJYeGtXbTZBVVdFVldPaEplVUxrMDJxRnk2V2JONDN3ckJIOURpWUZVWTQxTnc3bWtPZm5nVXRkMHFmYjBSSjhHUTZkTm43amZlcU9PYmRRUHRUU3dzaWE2ajlUd2NuTmZTUE9FLVlha1FLRm9kNXTSAecBQVVfeXFMTURYZk9MYnBGNjFVQ0Z0TTZKNzNaNVJEVW5NV1IweVJyTHBhYld4X3VCZFY1ajY0Yy1GOTl5Q2lqYUlwRmRLZXBuUThhUDFXMjRmQUtudzZpQ0s0UzdLMV9RUTVhbkphc0NqcGxaTzM3cUtYQkE3Q0JyRW9QWVc1VzIwMi1Ud3E2bENhcl9mV3Q0LXJpRnE3eHk3Tl8yTnFodkxhdUs0MzVMUnpQa2dmMXVzOHFmZk9aaXBSSHZIX0pyUUR6UExoQmdjQUM1S0J6MUhyWFBvc0RHaC13ZFp6SEVSVU55VUow?oc=5",
+      "assunto": "Vacina contra a mpox segue restrita a grupos específicos no país",
+      "editoria": "saúde e ciência",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A vacinação contra a mpox continua restrita a grupos específicos no Brasil.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "metro1.com.br",
+              "Veja",
+              "g1"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Entre os grupos prioritários estão pessoas vivendo com HIV ou aids.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "metro1.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "A vacina contra a mpox continua restrita a grupos específicos no Brasil.",
+        "ressalvas": "Detalhes completos sobre todos os grupos elegíveis não foram totalmente especificados em todas as fontes.",
+        "lados": "",
+        "data_do_fato": "21/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente e está devidamente confirmado por múltiplas matérias, incluindo manchete e fontes jornalísticas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Vacina contra mpox segue restrita a grupos prioritários no ...",
+          "url": "https://www.metro1.com.br/noticias/saude/193171,vacina-contra-mpox-segue-restrita-a-grupos-prioritarios-no-brasil-veja-quem-tem-direito",
+          "dominio": "metro1.com.br",
+          "data": "Mon, 21 Dec 2026 16:00:00 GMT",
+          "trecho": "A vacinação contra a mpox continua restrita a grupos específicos no Brasil. Entre eles estão pessoas vivendo com HIV ou aids, pacientes com determinadas condiç",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Vacina contra mpox: por que ela não está disponível para todos | Veja Saúde",
+          "url": "https://saude.abril.com.br/medicina/vacina-contra-mpox-por-que-ela-nao-esta-disponivel-para-todos",
+          "dominio": "saude.abril.com.br",
+          "data": "Thu, 17 Dec 2026 18:00:00 GMT",
+          "trecho": "Com escassez mundial de doses, a vacina segue restrita no SUS. Entenda quem pode tomar e onde encontrar.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Vacina contra a mpox ainda é restrita a grupos específicos; entenda quem pode receber",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQblhONjJ4M3hmS1U2aTVVdEliMVMxS0o0dmpwbFBpNFlUMDBKemN3RXYzUnJ0UzNpcWRjZUxIWlhlbHJ4OFpoNVhob21xU3JBVGtoLUdoV3daV1FpbkRsRDkyYXJWX2h6bjJYeGtXbTZBVVdFVldPaEplVUxrMDJxRnk2V2JONDN3ckJIOURpWUZVWTQxTnc3bWtPZm5nVXRkMHFmYjBSSjhHUTZkTm43amZlcU9PYmRRUHRUU3dzaWE2ajlUd2NuTmZTUE9FLVlha1FLRm9kNXTSAecBQVVfeXFMTURYZk9MYnBGNjFVQ0Z0TTZKNzNaNVJEVW5NV1IweVJyTHBhYld4X3VCZFY1ajY0Yy1GOTl5Q2lqYUlwRmRLZXBuUThhUDFXMjRmQUtudzZpQ0s0UzdLMV9RUTVhbkphc0NqcGxaTzM3cUtYQkE3Q0JyRW9QWVc1VzIwMi1Ud3E2bENhcl9mV3Q0LXJpRnE3eHk3Tl8yTnFodkxhdUs0MzVMUnpQa2dmMXVzOHFmZk9aaXBSSHZIX0pyUUR6UExoQmdjQUM1S0J6MUhyWFBvc0RHaC13ZFp6SEVSVU55VUow?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-21",
+          "trecho": "Vacina contra a mpox ainda é restrita a grupos específicos; entenda quem pode receber",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Chuva forte deixa mortos e desaparecidos em Minas Gerais.",
+    "gancho_tela": "Chuva forte em Minas Gerais",
+    "cenas": [
+      {
+        "noticia": 3,
+        "fala": "Fortes chuvas provocaram desabamentos de imóveis e deixaram mortos e desaparecidos em Juiz de Fora, em Minas Gerais. Duas pessoas morreram no desabamento de uma casa no bairro Granbery. Uma criança de dez anos e um homem continuam desaparecidos, e o Corpo de Bombeiros realiza buscas.",
+        "tela": "Chuva deixa mortos em Minas Gerais",
+        "editoria": "Brasil",
+        "destaque": "Juiz de Fora",
+        "imagens": [
+          "heavy rain in urban street brazil",
+          "firefighter rescue operation mudslide"
+        ],
+        "imagem_ia": "heavy rain pouring over a brazilian city street, blurred background, dramatic overcast weather, cinematic lighting",
+        "contexto": "",
+        "imagem_prompt": "heavy rain in urban street brazil"
+      },
+      {
+        "noticia": 2,
+        "fala": "E na economia, o Pix completou seis anos consolidado como o meio de pagamento mais usado do Brasil. A ferramenta registrou um recorde de trezentos e trinta e um milhões e trezentas mil transações em um único dia na última sexta-feira, segundo o Banco Central.",
+        "tela": "Recorde histórico no Pix",
+        "editoria": "economia",
+        "destaque": "331,3 mi",
+        "imagens": [
+          "smartphone screen showing pix app",
+          "brazilian real and mobile payment"
+        ],
+        "imagem_ia": "a smartphone displaying a mobile payment screen on a wooden table, bright indoor lighting, minimalist composition",
+        "contexto": "de transações em um único dia",
+        "imagem_prompt": "smartphone screen showing pix app"
+      },
+      {
+        "noticia": 5,
+        "fala": "E tem mais: o Brasil enfrenta uma forte onda de calor no fim de dois mil e vinte e seis. Cinco estados estão sob alerta vermelho do Inmet, com temperaturas muito acima da média.",
+        "tela": "Onda de calor atinge o Brasil",
+        "editoria": "saúde e ciência",
+        "destaque": "Alerta vermelho",
+        "imagens": [
+          "hot sunny day in brazil city",
+          "thermometer high temperature sun"
+        ],
+        "imagem_ia": "a thermometer under intense sunlight in a dry landscape, vibrant warm colors, realistic photo style",
+        "contexto": "",
+        "imagem_prompt": "hot sunny day in brazil city"
+      }
+    ],
+    "titulo": "Chuva deixa mortos e desaparecidos em Minas Gerais | Giro 60",
+    "descricao": "Fortes chuvas provocaram desabamentos em Juiz de Fora, em Minas Gerais. Confira o resumo do dia no Giro 60.",
+    "pergunta": "Como está o tempo na sua cidade hoje? 👇",
+    "hashtags": [
+      "chuva",
+      "minasgerais",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 62,
+  "alertas": [
+    "detalhe sem fonte: notícia 2: a ferramenta registrou um recorde de trezentos e trinta e um milhões e trezentas mil transações em um único dia na última sexta-feira, segundo o Banco Central."
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-21T18:37:17.935Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-21T18:43:16.493Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-21T18:45:55.720Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- detalhe "
+    },
+    {
+      "ts": "2026-12-21T18:46:00.466Z",
+      "acao": "revisor: cortou Pix bate recorde histórico e supera 331 milhões de transações em um só dia"
+    },
+    {
+      "ts": "2026-12-21T18:46:46.486Z",
+      "acao": "ajuste: Algumas notícias foram CORTADAS pelo editor e não existem mais. Monte o giro só com as notícias da lista, com abertura n"
+    },
+    {
+      "ts": "2026-12-21T18:51:14.932Z",
+      "acao": "descartada pelo editor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": []
+  },
+  "versao": 4,
+  "cortadas": [
+    {
+      "n": 1,
+      "assunto": "Pix bate recorde histórico e supera 331 milhões de transações em um só dia",
+      "manchete": "Pix bate recorde e supera 331 milhões de transações em um dia",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia",
+      "veiculo": "Agência Brasil",
+      "editoria": "economia",
+      "motivos": [
+        "detalhe sem fonte: notícia 1: trezentos e trinta e um milhões e trezentas mil (os fatos checados informam 331,3 milhões, o que equivale a 331 milhões e trezentos mil, mas a precisão exata da casa decimal foi alterada na fala)."
+      ]
+    }
+  ],
+  "cortes": 1
+}
