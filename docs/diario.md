@@ -138,3 +138,6 @@
 - O teste de área segura (#3) usava o FFmpeg, que só é instalado na produção; pautas, cliques e métricas falhavam no `npm test`. A edição das 7h30 não saiu.
 - A foto de teste agora sai do navegador. Regra: `npm test` tem de passar sem FFmpeg (conferir com o PATH sem ele antes de juntar).
 - Junto: no estoque de reserva, o destaque da tela tem de vir em algarismos (no VARzeiro saiu "mil novecentos e cinquenta e q").
+
+## 22/12/2026 — estoque de reserva com fotos
+- No estoque nenhuma editoria vira cartão: um tema de economia saía com as 4 partes iguais, sem foto (G261222-1).
