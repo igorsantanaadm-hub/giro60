@@ -424,12 +424,11 @@
         "editoria": "mundo",
         "destaque": "Dinheiro em espécie",
         "imagens": [
-          "canadian dollar banknotes",
-          "cybersecurity concept screen"
+          "canadian flag money banknotes"
         ],
-        "imagem_ia": "canadian banknotes on a wooden table with a smartphone showing a safety guide, soft indoor lighting",
+        "imagem_ia": "canadian flag money banknotes",
         "contexto": "",
-        "imagem_prompt": "canadian dollar banknotes"
+        "imagem_prompt": "canadian flag money banknotes"
       },
       {
         "noticia": 5,
@@ -496,6 +495,10 @@
     {
       "ts": "2026-12-22T18:47:44.658Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-22T18:57:45.928Z",
+      "acao": "revisor: refazer vídeo (no vídeo: 00:37 a imagem do Canada tem texto sobreposto ilegivel ao fundo.)"
     }
   ],
   "descartes_edicao": 0,
@@ -532,5 +535,26 @@
   ],
   "cortes": 1,
   "aprovada_em": "2026-12-22T18:47:44.657Z",
-  "producao_pedida": "2026-12-22T18:47:44.657Z"
+  "producao_pedida": "2026-12-22T18:57:45.928Z",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: 00:37 a imagem do Canada tem texto sobreposto ilegivel ao fundo."
+    ],
+    "trocas": [
+      {
+        "cena": 3,
+        "termos": "canadian flag money banknotes"
+      }
+    ],
+    "sem_imagem": []
+  },
+  "imagens_refazer": [
+    3
+  ],
+  "imagens_recusadas": [
+    "pixabayv:174006",
+    "openverse:88d7f5db-447e-4ecc-9618-4ef3519b7ade",
+    "openverse:6ead1f8e-e76b-4771-8da1-1da5df5cd6dc"
+  ]
 }
