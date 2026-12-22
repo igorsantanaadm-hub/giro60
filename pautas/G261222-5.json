@@ -1,0 +1,536 @@
+{
+  "id": "G261222-5",
+  "criada_em": "2026-12-22T18:37:32.815Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-12-22T21:30:00.000Z",
+    "largada": "2026-12-22T18:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-23T03:37:32.815Z",
+  "tema": "Deslizamento de terra no sul do Peru deixa dezenas de mortos · Cardiologistas alertam que dificuldade de ereção pode indicar risco cardíaco · Canadá pede que população guarde dinheiro em espécie · Rio de Janeiro entra em nível 4 de calor com termômetros perto dos 40°C",
+  "noticias": [
+    {
+      "manchete": "Dificuldade de ereção pode anunciar risco cardiovascular e vira alerta na cardiologia",
+      "veiculo": "Folha de S.Paulo",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOElHU0dtRGhWTG93THo3Q1kwY2lodzVhMkZxa050cEJFTzV6SkFHSWxBYUxCOVRfN056OVVNZ050NzJGTXl1Z29TempROXdGSHBoVlo2eVNQLThjLWlreS1wM2MxTEJXZWYwYmxJdmhhZ0dCYzlFQ1NtVFFZNXRZZXhDdDhUNk54cVEwUnhwdjlTaHNxNWlORGZoU3hzRGVWNnBYNTVMMTg4a0tDaDdWV1dtaWhTOXU3RlR1WXktNDVwX0w1bjlFcmF6ZjM5WklXalUyNnB2NUh3ZDNGM1pF?oc=5",
+      "assunto": "Cardiologistas alertam que dificuldade de ereção pode indicar risco cardíaco",
+      "editoria": "saúde e ciência",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A dificuldade de ereção pode indicar risco cardiovascular e virou alerta na cardiologia.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br",
+              "Folha",
+              "redeutv.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A recomendação consta nas diretrizes de prevenção primária da doença cardiovascular, atualizadas em setembro pela Associação Americana do Coração (AHA) e pelo Colégio Americano de Cardiologia (ACC).",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br",
+              "Folha"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Alterações eréteis costumam anteceder um infarto ou AVC em dois a cinco anos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br",
+              "Folha"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Segundo a cardiologia e novas diretrizes americanas, a dificuldade de ereção recorrente pode indicar risco cardiovascular e servir como um alerta precoce para problemas no coração, como infarto e AVC.",
+        "ressalvas": "O problema de ereção nem sempre decorre de doenças cardiovasculares, podendo ter outras causas como diabetes, obesidade, deficiência hormonal, uso de medicamentos e questões emocionais.",
+        "lados": "",
+        "data_do_fato": "22/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, amplamente confirmada por matérias sólidas e reflete diretrizes médicas oficiais.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Disfunção erétil pode indicar risco cardíaco até 5 anos antes",
+          "url": "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/12/22/disfuncao-eretil-pode-indicar-risco-cardiaco-5-anos-antes",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "Tue, 22 Dec 2026 07:00:00 GMT",
+          "trecho": "Novas diretrizes da cardiologia americana tratam o sintoma recorrente como alerta precoce de problema no coração. Médico realiza exame de ultrassom em",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Disfunção erétil pode ser alerta para doenças cardíacas - 22/12/2026 - Equilíbrio e Saúde - Folha",
+          "url": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/dificuldade-de-erecao-pode-anunciar-risco-cardiovascular-e-vira-alerta-na-cardiologia.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Tue, 22 Dec 2026 04:00:00 GMT",
+          "trecho": "Não conseguir uma ereção peniana durante o sexo pode revelar ao homem algo mais delicado que o constrangimento. A disfunção erétil, embora facilmente tratável com medicamentos, pode prenunciar problemas no sistema cardiovascular e sua reincidência pede investigação mais profunda a fim de evitar problemas graves, como AVC (acidente vascular cerebral) ou infarto do miocárdio. [...] Um consenso amplo na medicina incluiu a disfunção erétil como um sinal de risco cardiovascular. A recomendação consta nas diretrizes de prevenção primária da doença cardiovascular, atualizadas em setembro pela Associação Americana do Coração (AHA, na sigla em inglês) e o Colégio Americano de Cardiologia (ACC). [...] \"A relação entre disfunção erétil e doença cardiovascular é uma velha conhecida. Antes, a cardiologia interpretava a primeira como uma consequência da doença aterosclerótica; agora, o mecanismo é inv",
+          "completo": "Não conseguir uma ereção peniana durante o sexo pode revelar ao homem algo mais delicado que o constrangimento. A disfunção erétil, embora facilmente tratável com medicamentos, pode prenunciar problemas no sistema cardiovascular e sua reincidência pede investigação mais profunda a fim de evitar problemas graves, como AVC (acidente vascular cerebral) ou infarto do miocárdio. Um consenso amplo na medicina incluiu a disfunção erétil como um sinal de risco cardiovascular. A recomendação consta nas diretrizes de prevenção primária da doença cardiovascular, atualizadas em setembro pela Associação Americana do Coração (AHA, na sigla em inglês) e o Colégio Americano de Cardiologia (ACC). A atualização deve espelhar mudanças na prática clínica também no Brasil, segundo especialistas ouvidos pela Folha . Segundo eles, a medida era esperada e ajuda a evitar quadros graves que não só sobrecarregam o sistema de saúde como frequentemente resultam em desfecho ruim para o paciente. \"A relação entre disfunção erétil e doença cardiovascular é uma velha conhecida. Antes, a cardiologia interpretava a primeira como uma consequência da doença aterosclerótica; agora, o mecanismo é inverso. Se o paciente tem disfunção erétil sem qualquer outra manifestação no sistema circulatório, é necessário investigar\", afirma Silvio Giopatto, cardiologista do Hospital das Clínicas da Unicamp (Universidade Estadual de Campinas). Ele explica que a ereção tem um mecanismo dependente da chegada de sangue para ingurgitar os corpos cavernosos —ou seja, preencher com sangue o tecido peniano, que tem aspecto esponjoso. \"Você precisa de uma coordenação entre o sistema nervoso e o sistema circulatório. Então a disfunção pode ser uma deficiência de irrigação. Se existe uma disfunção hidráulica que não está relacionada ao sistema nervoso, então a alteração está no circulatório. É de se imaginar que alguma condição está comprometendo os vasos sanguíneos\", diz. Um levantamento da Sociedade Brasileira de Cardiologia estima que 16,3 milhões de brasileiros tenham alguma condição cardiovascular. Essas doenças são a principal causa de mortes decorrentes de patologias no Brasil. \"Agora é possível fazer um diagnóstico mais precoce e não restringir o problema de ereção ao urologista. É algo a ser observado também pelo clínico e pelo cardiologista\", afirma Giopatto. Um estudo citado pelas diretrizes americanas acompanhou homens com 45 anos de idade ou mais sem histórico cardiovascular prévio e identificou que a disfunção erétil grave associa-se a um maior risco de infarto e mortalidade por todas as causas. O problema de ereção nem sempre decorre de doenças cardiovasculares. Existem outras causas, como diabetes, obesidade, deficiência hormonal, uso de medicamentos e questões emocionais. A diretriz faz um alerta aos homens jovens. Como a idade é o fator que mais pesa no cálculo de risco cardíaco, o adulto jovem que recebe uma estimativa de risco baixo para os anos seguintes pode ter uma falsa sensação de segurança. Alterações eréteis costumam anteceder um infarto ou AVC em dois a cinco anos, e investigar o problema de forma precoce abre uma janela valiosa para proteger o coração antes que um evento grave aconteça. Segundo o cardiologista Daniel Petlik, do Einsten Hospital Israelita, a abordagem meramente sexual da disfunção erétil é mais frequente na juventude e retarda a procura por orientação médica. \"A mulher passa a ir ao ginecologista aos 14, 15 anos, que a acompanha pela vida toda. O homem sai do pediatra e só volta ao médico quando esbarra com alguma patologia. Tirar a disfunção erétil do centro da abordagem sexual é ampliar a chance de conter riscos cardiovasculares no futuro\", afirma. Petlik compara o risco cardíaco a um escore que reduz conforme a idade avança. Cada indivíduo tem um risco de ter problemas coronários. Os jovens, naturalmente, têm o risco menor. \"Daí a importância de olhar para isso. De forma pragmática, mostrar para o homem que um problema erétil não é uma questão que se resume ao pênis\", afirma. RISCOS DA TADALAFILA Popularizados para fins de performance sexual e física, medicamentos vasodilatadores, como a tadalafila e o citrato de sildenafila (Viagra), ganharam espaço entre homens mais jovens. Esses remédios dilatam os vasos sanguíneos do pênis, facilitando a circulação e, consequentemente, a ereção. Mas podem, segundo os especialistas, virar uma muleta para jovens e mascarar um problema circulatório potencialmente perigoso. \"Se você está usando esses remédios, seja com prescrição médica ou por decisão individual, pode passar anos sem perceber que existe uma doença mais grave por trás. É como tapar o sol com a peneira\", afirma Giopatto. \"A gente não pode simplesmente olhar a função erétil como algo em si e simplesmente tratar e acabou. Se não investigar, vai perder uma grande oportunidade. O uso recreativo, portanto, é uma estratégia centrada no pênis, que vai possivelmente terminar com um problema no coração\", diz Petlik. MENOPAUSA Assim ",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Dificuldade de ereção pode anunciar risco cardiovascular e vira alerta na cardiologia",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWnlMYzhiWTU4NlZfRmxCMVZqY0Fidnk5YkNkcWRwVnNuamVWSXNkWGE0Tzg2eDdmX0lObEU1MXdjTEhlMDVPLURvNUxVSkJnMGwwWC1aeVI5dVYtMHlSdFBub29scHJhRzI1Y1Z2eDVYaXpYRVpGYjdYNHF2TGxTSUl3TU1DOTZjTUhhOXZpM19LbjFyV0dhMlZaUmpjRU95TVYyU2VCMnMwR1hK?oc=5",
+          "dominio": "redeutv.com.br",
+          "data": "2026-12-22",
+          "trecho": "Dificuldade de ereção pode anunciar risco cardiovascular e vira alerta na cardiologia",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Rio de Janeiro entra em Calor 4, penúltimo nível da escala, e Defesa Civil dispara alerta severo para moradores da capital",
+      "veiculo": "CNN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPNjZvd1A0YURhNTN2VEFnWDFPZWZ2bWZNWXdZOHJ3RVJFS28zWi16NU1CcF9hWXFjVnBJUWVIVDNmbTJfVGt3eTh5ajF1ekhQUHJwSzByQ09PQ2F3ek55X1diaTNpT3AwSy13ZHQ2dGRlY0hKMGpJQm5YNEJuMDdnbi03T1hZcFB5eUtyN3lEYlkzZ3hHT0s2N3I0b3hsb2RfWnNFcmZRM0kyaTViOVJuQ0xSMnNnTGhZbVZ1bTVNX1htT0MyYWdmNkRrTmJ1RWpDVEN3TGpyVjFHd2lDWklJYzlYNi02bDlGdEE4Q3JZVFZLTHpnS2lBWFMxWmF1ems?oc=5",
+      "assunto": "Rio de Janeiro entra em nível 4 de calor com termômetros perto dos 40°C",
+      "editoria": "Brasil",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A cidade do Rio de Janeiro entrou no nível 4 de calor nesta terça-feira (22), penúltimo nível de uma escala de cinco.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A Defesa Civil Municipal disparou um alerta severo para moradores da capital.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "A cidade do Rio de Janeiro entrou no nível 4 de calor nesta terça-feira (22), com a Defesa Civil disparando um alerta severo para os moradores.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "22/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente, ocorreu hoje (22/12/2026) e está plenamente confirmado pelas matérias fornecidas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Rio entra no nível 4 de calor e tem previsão de temperaturas em torno dos 40°C até sábado | G1",
+          "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/22/rio-sistema-alerta-rio-calor.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Tue, 22 Dec 2026 16:37:22 GMT",
+          "trecho": "Rio entra no estágio de Calor 4 nesta terça-feira (22) — Foto: Rafael Nascimento / g1 Adicione o g1 aos Favoritos do Google Adicionar A cidade do Rio de Janeiro entrou no nível 4 de calor (Calor 4) às 13h30 desta terça-feira (22). O alerta é o penúltimo em uma escala de cinco níveis e é acionado quando a sensação térmica fica entre 40°C e 44°C, com previsão de manutenção ou aumento desses índices por pelo menos três dias consecutivos. [...] Pela primeira vez, a Defesa Civil Municipal enviou um \"alerta severo\" de calor pelos celulares no sistema Cellbradcast- anteriormente, ele só tinha sido emitido via SMS e Whatsapp. Segundo o Sistema Alerta Rio, a previsão é de temperatura máxima de 36°C nesta terça-feira. A partir de quarta-feira (23), o calor deve se intensificar, com máximas na casa dos 40°C até sábado (26), período que inclui a véspera e o dia de Natal. [...] Rio entrou no estágio ",
+          "completo": "Rio entra no estágio de Calor 4 nesta terça-feira (22) — Foto: Rafael Nascimento / g1 Adicione o g1 aos Favoritos do Google Adicionar A cidade do Rio de Janeiro entrou no nível 4 de calor (Calor 4) às 13h30 desta terça-feira (22). O alerta é o penúltimo em uma escala de cinco níveis e é acionado quando a sensação térmica fica entre 40°C e 44°C, com previsão de manutenção ou aumento desses índices por pelo menos três dias consecutivos. Pela primeira vez, a Defesa Civil Municipal enviou um \"alerta severo\" de calor pelos celulares no sistema Cellbradcast- anteriormente, ele só tinha sido emitido via SMS e Whatsapp. Segundo o Sistema Alerta Rio, a previsão é de temperatura máxima de 36°C nesta terça-feira. A partir de quarta-feira (23), o calor deve se intensificar, com máximas na casa dos 40°C até sábado (26), período que inclui a véspera e o dia de Natal. A Secretaria Municipal de Saúde informou que as 244 unidades de atenção primária da rede municipal estão preparadas para atender pessoas que apresentem sintomas provocados pelo calor intenso. Primeira onda de calor do verão deve atingir 15 estados e o DF a partir desta quarta-feira (23)\") Primeira onda de calor do verão deve atingir 15 estados e o DF a partir desta quarta-feira (23) Recomendações: - Beba água ou sucos naturais sem adição de açúcar, mesmo sem sentir sede; - Prefira alimentos leves, como frutas e saladas; - Use roupas leves e frescas; - Evite bebidas alcoólicas e com muito açúcar; - Evite a exposição direta ao sol, principalmente entre 10h e 16h; - Use protetor solar; - Proteja as crianças com chapéus de abas largas; - Em caso de mal-estar, tontura ou outros sintomas provocados pelo calor, procure uma unidade de saúde. Rio entrou no estágio de Calor 4 nesta terça-feira (22) — Foto: Reprodução Apesar da mudança no nível de calor, o Rio permanece no Estágio 1, que indica normalidade nas operações da cidade. As atualizações sobre as condições de calor serão divulgadas nos canais oficiais do Centro de Operações Rio e da Secretaria Municipal de Saúde. Rio atinge Estágio de Calor 4 nesta terça (22) — Foto: Thaís Espírito Santo / g1",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Rio de Janeiro entra em Calor 4, penúltimo nível da escala, e Defesa Civil dispara alerta severo para moradores da capital",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPNjZvd1A0YURhNTN2VEFnWDFPZWZ2bWZNWXdZOHJ3RVJFS28zWi16NU1CcF9hWXFjVnBJUWVIVDNmbTJfVGt3eTh5ajF1ekhQUHJwSzByQ09PQ2F3ek55X1diaTNpT3AwSy13ZHQ2dGRlY0hKMGpJQm5YNEJuMDdnbi03T1hZcFB5eUtyN3lEYlkzZ3hHT0s2N3I0b3hsb2RfWnNFcmZRM0kyaTViOVJuQ0xSMnNnTGhZbVZ1bTVNX1htT0MyYWdmNkRrTmJ1RWpDVEN3TGpyVjFHd2lDWklJYzlYNi02bDlGdEE4Q3JZVFZLTHpnS2lBWFMxWmF1ems?oc=5",
+          "dominio": "cnnbrasil.com.br",
+          "data": "2026-12-22",
+          "trecho": "Rio de Janeiro entra em Calor 4, penúltimo nível da escala, e Defesa Civil dispara alerta severo para moradores da capital",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    },
+    {
+      "manchete": "Por que o Canadá está pedindo à população que guarde dinheiro em espécie?",
+      "veiculo": "BBC News Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cr5yyjlj5d0po?at_medium=RSS&at_campaign=rss",
+      "assunto": "Canadá pede que população guarde dinheiro em espécie",
+      "editoria": "mundo",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Canadá orientou a população a manter dinheiro em espécie e se preparar para possíveis interrupções de serviços essenciais causadas por ataques cibernéticos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "painelpolitico.com",
+              "Exame",
+              "agazeta.com.br",
+              "BBC",
+              "maisminas.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O primeiro-ministro Mark Carney afirmou que os canadenses devem manter uma quantia modesta de dinheiro em espécie para o caso de interrupções digitais.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "painelpolitico.com",
+              "agazeta.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O Centro Canadense de Segurança Cibernética publicou um guia com orientações para antes, durante e depois de uma interrupção digital.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "painelpolitico.com",
+              "Exame"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O governo do Canadá orientou a população a guardar dinheiro em espécie e adotar medidas de preparação para eventuais interrupções de serviços essenciais causadas por ciberataques.",
+        "ressalvas": "Trata-se de uma recomendação preventiva de segurança e checklist de emergência, e não de um ataque iminente em andamento.",
+        "lados": "",
+        "data_do_fato": "15/12/2026 a 22/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas fontes oficiais e reportagens recentes, sem extrapolações.",
+        "ajustes": [
+          "rebaixei \"O primeiro-ministro Mark Carney afirmou que os can…\" (só 0 veículo reconhecido entre painelpolitico.com, agazeta.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Dinheiro vivo e mapa de papel: Canadá manda cidadão se preparar para ciberataque com IA",
+          "url": "https://painelpolitico.com/canada-dinheiro-vivo-mapa-papel-ciberataque-ia",
+          "dominio": "painelpolitico.com",
+          "data": "Fri, 18 Dec 2026 18:00:00 GMT",
+          "trecho": "Ottawa publicou checklist de emergência digital e Carney diz que não é ataque iminente. Avaliação oficial vê dano muito provável em dois anos.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Canadá e Nova Zelândia orientam população a estocar alimentos e dinheiro; entenda | Exame",
+          "url": "https://exame.com/mundo/canada-e-nova-zelandia-orientam-populacao-a-estocar-alimentos-e-dinheiro-entenda",
+          "dominio": "exame.com",
+          "data": "Thu, 17 Dec 2026 18:00:00 GMT",
+          "trecho": "O Canadá e a Nova Zelândia orientam a população a se preparar para possíveis interrupções de serviços essenciais causadas por ataques cibernéticos. As recomendações incluem estocar alimentos, dinheiro em espécie e documentos importantes fora da internet. As autoridades alertam que interrupções digitais podem ocorrer sem aviso, afetando bancos, comunicação e outros serviços. [...] Segundo a NEMA, a indisponibilidade de sistemas de pagamento eletrônico, caixas eletrônicos e serviços bancários pela internet pode impedir o acesso ao dinheiro e dificultar a compra de produtos básicos. Por isso, a agência recomenda manter uma quantia em espécie, de preferência em notas e moedas de menor valor. [...] O Canadá e a Nova Zelândia orientam os cidadãos a estocar alimentos e dinheiro em espécie, manter cópias de documentos importantes fora da internet, ter veículos abastecidos e listas de contatos em",
+          "completo": "Ciberataques: países se preparam para quedas em serviços essenciais (Magnific/Reprodução) Estagiária da Homepage Publicado em 17 de dezembro de 2026 às 11h35. O Canadá e a Nova Zelândia orientam a população a se preparar para possíveis interrupções de serviços essenciais causadas por ataques cibernéticos. As recomendações incluem estocar alimentos, dinheiro em espécie e documentos importantes fora da internet. As autoridades alertam que interrupções digitais podem ocorrer sem aviso, afetando bancos, comunicação e outros serviços. O Canadá e a Nova Zelândia recomendaram que suas populações se preparem para possíveis interrupções de serviços essenciais provocadas por ataques cibernéticos. Os alertas, divulgados na terça-feira, 15, e na quarta-feira, 16, orientam os cidadãos a adotar medidas para enfrentar situações em que sistemas bancários, redes de comunicação e outros serviços digitais fiquem indisponíveis. Na Nova Zelândia, a Agência Nacional de Gestão de Emergências (NEMA, na sigla em inglês) recomendou que os moradores mantenham em casa dinheiro em espécie e alimentos suficientes para pelo menos três dias. A orientação também inclui guardar cópias de documentos importantes fora da internet, manter os veículos abastecidos ou carregados e ter uma lista de contatos telefônicos disponível em papel. A agência alertou que um incidente cibernético ou uma falha tecnológica de grande escala pode interromper serviços essenciais sem aviso prévio. Entre os itens recomendados estão ainda um rádio que funcione com pilhas, carregadores portáteis e meios alternativos de comunicação. A população também foi orientada a considerar a abertura de contas em dois bancos diferentes. Segundo a NEMA, a indisponibilidade de sistemas de pagamento eletrônico, caixas eletrônicos e serviços bancários pela internet pode impedir o acesso ao dinheiro e dificultar a compra de produtos básicos. Por isso, a agência recomenda manter uma quantia em espécie, de preferência em notas e moedas de menor valor. No Canadá, o Centro Canadense de Segurança Cibernética publicou um guia com orientações para antes, durante e depois de uma interrupção digital. O documento considera possíveis impactos sobre serviços de comunicação, bancos, saúde, transporte, fornecimento de eletricidade e acesso à informação. O órgão afirma que as interrupções digitais podem se tornar mais frequentes, abrangentes e difíceis de administrar à medida que as ameaças cibernéticas evoluem. A inteligência artificial (IA) também amplia os riscos, ao permitir que ataques sejam realizados com mais rapidez e escala. A tecnologia pode ser usada para identificar vulnerabilidades, imitar fontes confiáveis, produzir golpes convincentes e automatizar invasões. Entre as recomendações às famílias estão preparar alternativas para situações em que serviços digitais deixem de funcionar, testar essas opções com antecedência e manter informações importantes acessíveis fora da internet. O guia também orienta os cidadãos a identificar fontes oficiais de informação e combinar formas de contato com familiares caso as redes de comunicação sejam afetadas. O alerta canadense ocorre após um ataque cibernético atingir redes do governo do país. Em dezembro, autoridades informaram que aproximadamente 125 mil documentos foram comprometidos em uma invasão ao sistema de emissão de licenças de exportação do Ministério das Relações Exteriores. Cerca de 4.600 pessoas e organizações foram identificadas como afetadas e notificadas pelo governo. O episódio também levou à interrupção temporária de alguns sites oficiais, incluindo uma página de recrutamento militar. Autoridades afirmaram que a atividade suspeita poderia ter envolvido ferramentas de inteligência artificial. O primeiro-ministro canadense, Mark Carney, advertiu que os avanços da IA devem ampliar as ameaças à segurança nacional. O governo investiga o incidente e trabalha para reforçar a proteção de suas redes e de serviços essenciais. O Canadá e a Nova Zelândia orientam os cidadãos a estocar alimentos e dinheiro em espécie, manter cópias de documentos importantes fora da internet, ter veículos abastecidos e listas de contatos em papel. A Agência Nacional de Gestão de Emergências da Nova Zelândia alerta que ataques cibernéticos podem interromper sistemas de pagamento eletrônico e caixas eletrônicos, dificultando o acesso ao dinheiro. O Centro Canadense de Segurança Cibernética afirma que a IA permite ataques mais rápidos e em maior escala, identificando vulnerabilidades, imitando fontes confiáveis e automatizando invasões. Em dezembro, um ataque comprometeu aproximadamente 125 mil documentos no sistema de licenças de exportação do Ministério das Relações Exteriores, afetando 4.600 pessoas e organizações. O guia menciona possíveis impactos sobre serviços de comunicação, bancos, saúde, transporte, fornecimento de eletricidade e acesso à informação. Glossário O que significa provocadas por ataques cibernéticos? Refere-se a interrupções ou problemas em servi",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Por que o Canadá está pedindo à população que guarde dinheiro em espécie?",
+          "url": "https://www.agazeta.com.br/mundo/por-que-o-canada-esta-pedindo-a-populacao-que-guarde-dinheiro-em-especie-1226",
+          "dominio": "agazeta.com.br",
+          "data": "Tue, 22 Dec 2026 17:00:00 GMT",
+          "trecho": "O primeiro-ministro Mark Carney afirma que os canadenses devem manter \"uma quantia modesta\" de dinheiro em espécie para o caso de interrupções digitais",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Por que o Canadá está pedindo à população que guarde dinheiro em espécie?",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zQ25yUXRMc1R3WktqQ1V4QWx6X05GeUExU19uSUIwbGxYb3J3UTg2ZTF2WmxrdkYtc19FaDZKazRvUjVxdmxqVFhhcW9BN2ZDVkpac3lEcHZHcFlVZjBhdFkzSdIBaEFVX3lxTE85YzhDTm1lMzZwN1hwSHkyQmVueWYtZVF2a0plVkxwdnFYVjdyWEFTMUliQUZUSWlYVVhmUUZaRXBpQTU1OWdmNjBBQzUtSHhqSlNaTEJLODBaUVNxbHk2cUx3dGw2bVBf?oc=5",
+          "dominio": "bbc.com",
+          "data": "2026-12-22",
+          "trecho": "Por que o Canadá está pedindo à população que guarde dinheiro em espécie?",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Canadá e Nova Zelândia alertam para ataques cibernéticos e pedem que a população estoque comida e dinheiro em casa",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZGNwbWR1RVJQOVJhYTROUWxwSmtPb0Y1VlY1LU42eHBkSUVBemU4bWgzd2JRWU81b3hVeTA0Wk9oYzczVXFTVXVWeExmcFh1eVBCcXk2ZWt0QmkzLXpuc01pekZhUGxaY2pGS1pUbmtqYTd5Um5hcGJHdnlKUlZ0TGxIMHhkMkNDMVRYRlNQN1hRTFd4WVNUdDd0bnQ3REU3UEU1RlJNbmhDZzNTZERGZEc3U21pcnEtcENTNEIxRXRsOFhSc3FKRnBhTHotOHF0OVhPSTd5eUNKQUVfNmlIcDIwMml0dw?oc=5",
+          "dominio": "maisminas.com.br",
+          "data": "2026-12-20",
+          "trecho": "Canadá e Nova Zelândia alertam para ataques cibernéticos e pedem que a população estoque comida e dinheiro em casa",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Ipsos-Ipec: preocupação com a inflação cresce, e otimismo pós-eleição perde força",
+      "veiculo": "g1 Política",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/22/ipsos-ipec-preocupacao-com-a-inflacao-cresce.ghtml",
+      "assunto": "Preocupação com inflação cresce e otimismo pós-eleição cai, aponta pesquisa",
+      "editoria": "política",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A preocupação com a inflação cresce no Brasil e o otimismo pós-eleição perde força, segundo pesquisa da Ipsos-Ipec.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "cadernomercado.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Diego Pagura, CEO da Ipsos no Brasil, avalia que os resultados dão sinais de que o otimismo pós-eleitoral começa a perder força.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A preocupação com a inflação cresce e o otimismo pós-eleição perde força, segundo pesquisa Ipsos-Ipec divulgada em dezembro de 2026.",
+        "ressalvas": "A matéria 2 não detalha a declaração do CEO da Ipsos, sendo confirmada apenas pela matéria 1.",
+        "lados": "",
+        "data_do_fato": "22/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas fontes recentes e data de hoje.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Ipsos-Ipec: preocupação com a inflação cresce - G1 - Globo",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/22/ipsos-ipec-preocupacao-com-a-inflacao-cresce.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Tue, 22 Dec 2026 15:00:00 GMT",
+          "trecho": "Na avaliação de Diego Pagura, CEO da Ipsos no Brasil, os resultados da pesquisa dão sinais de que o otimismo pós-eleitoral começa a perder força. Apesar da",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Alta da inflação no Brasil e queda no otimismo após eleições",
+          "url": "https://cadernomercado.com.br/noticias/ipsos-ipec-preocupacao-com-a-inflacao-cresce-e-otimismo-pos-eleicao-perde-forca",
+          "dominio": "cadernomercado.com.br",
+          "data": "Tue, 22 Dec 2026 15:00:00 GMT",
+          "trecho": "O custo de vida e a estabilidade financeira voltaram a assustar a população brasileira no final de 2026. A preocupação dos brasileiros com a inflação",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Dificuldade de ereção pode anteceder infarto.",
+    "gancho_tela": "Alerta para o coração",
+    "cenas": [
+      {
+        "noticia": 2,
+        "fala": "Problemas de ereção recorrentes podem ser um sinal de alerta para o coração. Segundo novas diretrizes da cardiologia americana, alterações eréteis podem anteceder um infarto ou AVC em dois a cinco anos. Especialistas lembram que o sintoma também pode ter outras causas, como diabetes, obesidade ou questões emocionais.",
+        "tela": "Dificuldade de ereção e risco cardíaco",
+        "editoria": "saúde e ciência",
+        "destaque": "dois a cinco anos",
+        "imagens": [
+          "cardiologist examining medical chart",
+          "heart health checkup"
+        ],
+        "imagem_ia": "a stethoscope resting on a medical clipboard with a heart diagram, bright hospital room, professional lighting",
+        "contexto": "antes de um infarto ou AVC",
+        "imagem_prompt": "cardiologist examining medical chart"
+      },
+      {
+        "noticia": 4,
+        "fala": "E no Rio de Janeiro: a cidade entrou no nível quatro de calor nesta terça-feira. A Defesa Civil Municipal disparou um alerta severo para os moradores devido às altas temperaturas.",
+        "tela": "Rio de Janeiro entra em nível 4 de calor",
+        "editoria": "Brasil",
+        "destaque": "Nível 4",
+        "imagens": [
+          "rio de janeiro sunny beach heat",
+          "thermometer high temperature sun"
+        ],
+        "imagem_ia": "a sunny beach in Rio de Janeiro with strong sunlight and people under umbrellas, bright day",
+        "contexto": "",
+        "imagem_prompt": "rio de janeiro sunny beach heat"
+      },
+      {
+        "noticia": 3,
+        "fala": "No mundo: o governo do Canadá orientou a população a manter dinheiro em espécie. A medida preventiva serve para preparar os moradores contra eventuais interrupções de serviços essenciais causadas por ciberataques.",
+        "tela": "Canadá orienta guardar dinheiro em espécie",
+        "editoria": "mundo",
+        "destaque": "Dinheiro em espécie",
+        "imagens": [
+          "canadian dollar banknotes",
+          "cybersecurity concept screen"
+        ],
+        "imagem_ia": "canadian banknotes on a wooden table with a smartphone showing a safety guide, soft indoor lighting",
+        "contexto": "",
+        "imagem_prompt": "canadian dollar banknotes"
+      },
+      {
+        "noticia": 5,
+        "fala": "Agora, política: a preocupação com a inflação cresce no Brasil e o otimismo pós-eleição perde força, segundo pesquisa da Ipsos-Ipec divulgada em dezembro.",
+        "tela": "Preocupação com inflação cresce no Brasil",
+        "editoria": "política",
+        "destaque": "Inflação",
+        "imagens": [
+          "brazan currency and calculator",
+          "economic news research"
+        ],
+        "imagem_ia": "a calculator and brazilian real banknotes on a desk with financial charts, indoor lighting",
+        "contexto": "segundo pesquisa Ipsos-Ipec",
+        "imagem_prompt": "brazan currency and calculator"
+      }
+    ],
+    "titulo": "Dificuldade de ereção alerta para risco cardíaco | Giro 60",
+    "descricao": "Resumo do dia traz alerta de saúde sobre ereção e coração, calor no Rio de Janeiro, orientações no Canadá e pesquisa de inflação.",
+    "pergunta": "Você sabia que problemas de ereção podem indicar risco cardíaco? 👇",
+    "hashtags": [
+      "saude",
+      "coracao",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 63,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-22T18:37:32.815Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-22T18:46:09.936Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- detalhe "
+    },
+    {
+      "ts": "2026-12-22T18:46:44.879Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-22T18:46:49.529Z",
+      "acao": "revisor: cortou Deslizamento de terra no sul do Peru deixa dezenas de mortos"
+    },
+    {
+      "ts": "2026-12-22T18:47:05.923Z",
+      "acao": "ajuste: Algumas notícias foram CORTADAS pelo editor e não existem mais. Monte o giro só com as notícias da lista, com abertura n"
+    },
+    {
+      "ts": "2026-12-22T18:47:34.049Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-22T18:47:44.654Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-22T18:47:44.657Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-22T18:47:44.658Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (2 problemas)",
+      "ajustar (1 problema)",
+      "cortar (2 problemas)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-22T18:47:44.654Z"
+  },
+  "versao": 5,
+  "cortadas": [
+    {
+      "n": 1,
+      "assunto": "Deslizamento de terra no sul do Peru deixa dezenas de mortos",
+      "manchete": "Deslizamento de terra no sul do Peru deixa ao menos 23 mortos",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/22/deslizamento-de-terra-no-sul-do-peru-deixa-mais-de-20-mortos.ghtml",
+      "veiculo": "g1 Mundo",
+      "editoria": "mundo",
+      "motivos": [
+        "detalhe sem fonte: notícia 1: As autoridades locais acompanham a situação na região afetada.",
+        "revisor: notícia 1: tom inadequado: piada, leveza ou empolgação em morte, tragédia ou violência; sensacionalismo ou medo sem base nos fatos;"
+      ]
+    }
+  ],
+  "cortes": 1,
+  "aprovada_em": "2026-12-22T18:47:44.657Z",
+  "producao_pedida": "2026-12-22T18:47:44.657Z"
+}
