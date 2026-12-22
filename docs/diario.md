@@ -89,3 +89,8 @@
 - O `robo/animacao.js` estava na versão antiga: se o FFmpeg não abrisse (`spawn ffmpeg ENOENT`) ou saísse no meio (`EPIPE`), o erro estourava solto e derrubava o robô sem o plano B (telas paradas). Veio a versão do VARzeiro (#10): erro volta para a produção e o FFmpeg só é morto se estiver vivo (o `kill(0)` que congelava a máquina). +1 teste (111).
 - 30 workflows dos 4 robôs (e-voce, giro60, sabia-nao, varzeiro) salvavam com `git pull --rebase && git push` UMA vez só: se outro robô salvasse no meio ou a rede do GitHub caísse (fafito, 18/12: "GnuTLS recv error"), o trabalho da rodada se perdia.
 - Agora são até 4 tentativas (espera 5, 10, 15, 20 s; desfaz rebase com conflito antes de tentar de novo). Se as 4 falharem, o aviso no Telegram sai como antes.
+
+## 21/12/2026 — feeds a mais e leitor do UOL
+- Pedido do Igor. Entraram: g1 Principais, UOL Notícias e UOL Economia (BBC e Google Notícias já estavam).
+- O UOL manda data em português e acento em ISO-8859-1: o leitor ignorava o feed inteiro sem avisar. Corrigido em `lerRss` e `lerFeed`.
+- Reuters ficou de fora: não consegui testar o feed direto, e pelo Google Notícias vieram 4 itens, o primeiro sem título. NewsAPI/GNews não entraram: pedem chave e o plano grátis tem restrições.
