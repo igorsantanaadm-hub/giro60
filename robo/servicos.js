@@ -202,7 +202,8 @@ async function pesquisar(consulta, cfg = {}, dominios) {
   USO.tavily += 1;
   const resp = await c.buscar('https://api.tavily.com/search', {
     method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + c.segredo('TAVILY_API_KEY') },
-    body: JSON.stringify({ query: q, topic: 'news', days: cfg.dias_busca || 2, search_depth: 'basic', max_results: 8,
+    body: JSON.stringify({ query: q, ...(cfg.atemporal ? { topic: 'general' } : { topic: 'news', days: cfg.dias_busca || 2 }),   // estoque: sem limite de data
+      search_depth: 'basic', max_results: 8,
       include_answer: false, include_raw_content: true, ...(dominios && dominios.length ? { include_domains: dominios } : {}) }),
   }, 90000);
   cotas.contar('tavily', 1, cotas.apelido('tavily', process.env.TAVILY_API_KEY));

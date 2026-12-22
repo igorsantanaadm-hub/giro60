@@ -27,6 +27,19 @@ largadas: ["05:37", "10:37", "15:37"]   # 10:37 = checagem do viral (só nos dia
 validade_horas: 9                 # giro não publicado X horas depois de criado vira notícia velha: o robô não publica
 pedido_validade_horas: 24         # notícia pedida pelo /pauta: se não entrar num giro em X horas desde o pedido, fica de fora
 
+# ---------------------------------------------------------------- estoque de reserva (22/12/2026)
+# Notícia não se guarda. O estoque é de vídeos que não envelhecem ("Giro explica", temas em reserva_temas.yml), checados e
+# aprovados pelo editor. Se 90 min depois do horário (7h30 e 18h30)
+# não saiu nem está agendado nada, sai a reserva mais antiga. Faz no máximo 1 por dia, até completar.
+reserva:
+  ativo: true                     # false = sem estoque e sem conferência
+  minimo: 3                       # quantas ficam guardadas
+  espera_min: 90                  # minutos depois do horário (a notícia atrasada ainda pode sair antes)
+  janela_horas: 4                 # passou disso, o horário fica sem post
+  validade_dias: 45
+  duracao_min_seg: 35
+  duracao_max_seg: 75
+
 # ---------------------------------------------------------------- agente revisor (30/11/2026)
 # Faz a revisão no seu lugar: aprova a pauta, confere e aprova o vídeo e agenda no horário da edição (as 4 redes).
 # Achou problema: corrige o roteiro sozinho. Não consertou? NA DÚVIDA, FICA DE FORA (01/12/2026): corta a notícia

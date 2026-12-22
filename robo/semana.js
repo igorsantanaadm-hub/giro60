@@ -53,7 +53,7 @@ const dentro = (p, agora, dias) => {
   return Number.isFinite(t) && t <= agora.getTime() && t >= agora.getTime() - dias * 86400000;
 };
 // só os giros de notícias (manhã e noite); a checagem do viral fica de fora
-const ehGiro = p => p.categoria !== 'viral' && (p.edicao || {}).formato !== 'viral';
+const ehGiro = p => p.categoria !== 'viral' && p.categoria !== 'atemporal' && (p.edicao || {}).formato !== 'viral';
 
 // Giros da semana que foram ao ar, do mais antigo ao mais novo
 function girosDaSemana(pautas, agora = new Date(), dias = 7) {

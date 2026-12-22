@@ -127,3 +127,9 @@
 ## 22/12/2026 — quadro 0, área segura e tela final entram no ar (pedido 3 aproveitado, OK do Igor)
 - Itens 1 a 5 da auditoria de 12/12 juntados à versão principal; o fundo da chamada final ficou opaco (o número da notícia aparecia por trás).
 - Para voltar à tela final antiga: `fechamento.modo: tela` no config.yml.
+
+## 22/12/2026 — estoque de reserva (pedido do Igor)
+- Notícia vence em horas, então a reserva é outro formato: "Giro explica", vídeo que não envelhece. Temas em `reserva_temas.yml`.
+- Mesma checagem (2 veículos ou fonte oficial), mesmo editor; trava nova barra "hoje", "este ano", 2026 etc. Na dúvida, troca de tema.
+- Sai só se o horário (7h30 e 18h30) ficou vazio 90 min depois. Máximo de 1 feita por dia, até 3 guardadas, validade de 45 dias.
+- Desligar: `reserva.ativo: false` no config.yml.
