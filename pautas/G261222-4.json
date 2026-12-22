@@ -1,0 +1,406 @@
+{
+  "id": "G261222-4",
+  "criada_em": "2026-12-22T14:18:19.473Z",
+  "status": "video_aprovado",
+  "categoria": "viral",
+  "edicao": {
+    "nome": "checagem do viral",
+    "texto": "12:30",
+    "publicar_em": "2026-12-22T15:30:00.000Z",
+    "formato": "viral",
+    "largada": "2026-12-22T13:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-22T23:18:19.473Z",
+  "tema": "Regras e direitos trabalhistas para quem atua no Natal e Réveillon",
+  "noticias": [
+    {
+      "manchete": "Escalado para trabalhar no Natal ou Réveillon? Veja quais são seus direitos",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/22/trabalhar-no-natal-ou-reveillon.ghtml",
+      "assunto": "Regras e direitos trabalhistas para quem atua no Natal e Réveillon",
+      "editoria": "economia",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Trabalhadores escalados para atuar nos feriados de Natal e Confraternização Universal têm direito a pagamento em dobro ou folga compensatória, segundo a legislação e especialistas ouvidos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "jb.com.br",
+              "g1",
+              "expressaorondonia.com.br",
+              "spacemoney.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Os dias 24 e 31 de dezembro não são feriados nacionais, sendo considerados pontos facultativos após as 13h na administração pública federal.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Profissionais escalados para trabalhar nos feriados de Natal (25 de dezembro) e Ano-Novo (1º de janeiro) têm direito assegurado ao pagamento em dobro ou à folga compensatória, conforme regras trabalhistas.",
+        "ressalvas": "A obrigatoriedade e as formas específicas de compensação podem variar conforme convenções coletivas de trabalho ou o setor de atuação.",
+        "lados": "",
+        "data_do_fato": "22/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, aborda direitos trabalhistas para os feriados de fim de ano de 2026 e está amplamente confirmada pelas matérias fornecidas.",
+        "ajustes": [
+          "rebaixei \"Os dias 24 e 31 de dezembro não são feriados nacio…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Empregada doméstica que trabalha no Natal ou no Ano-Novo: a lei manda pagar o dia em dobro, a não ser que o patrão dê outra folga no lugar",
+          "url": "https://www.jb.com.br/editorias/2026/12/20/empregada-domestica-natal-ano-novo-feriado-dobro-folga.html",
+          "dominio": "jb.com.br",
+          "data": "Mon, 21 Dec 2026 14:00:00 GMT",
+          "trecho": "Empregada doméstica no feriado de Natal ou Ano-Novo recebe o dia em dobro ou ganha outra folga. Veja o que diz a lei, a regra da 12x36 e o caso da diarista.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Vai trabalhar no Natal ou Réveillon? Veja quais são seus direitos | G1",
+          "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/22/trabalhar-no-natal-ou-reveillon.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Tue, 22 Dec 2026 06:00:01 GMT",
+          "trecho": "Mas nem todos poderão aproveitar a folga. Profissionais de setores que mantêm as atividades durante os feriados podem ser escalados para trabalhar, com direito a pagamento em dobro ou folga compensatória. Já os dias 24 e 31 de dezembro, vésperas de Natal e Ano Novo, não são feriados nacionais. Segundo o calendário divulgado pelo governo federal, as datas são consideradas pontos facultativos após as 13h, regra que vale para a administração pública federal. Veja como fica o calendário: [...] Veja os vídeos que estão em alta no g1 Veja os vídeos que estão em alta no g1 Mesmo com os dois feriados nacionais, muitos profissionais precisam trabalhar nessas datas. A legislação trabalhista permite o funcionamento de determinadas atividades, como os serviços essenciais. (veja abaixo como funciona) ⚠️ Mas atenção: quem for escalado para trabalhar nos feriados tem direitos garantidos, como pagamento",
+          "completo": "Decoração de Natal no Barra Shopping. — Foto: Reprodução Adicione o g1 aos Favoritos do Google Adicionar O Natal, último feriado nacional do ano , será celebrado na próxima sexta-feira (25). Uma semana depois, 2027 começa com outro feriado: o Dia da Confraternização Universal, em 1º de janeiro . Como as duas datas caem em uma sexta-feira, quem não trabalha aos sábados e domingos poderá aproveitar um fim de semana prolongado, com três dias consecutivos de descanso. Mas nem todos poderão aproveitar a folga. Profissionais de setores que mantêm as atividades durante os feriados podem ser escalados para trabalhar, com direito a pagamento em dobro ou folga compensatória. Já os dias 24 e 31 de dezembro, vésperas de Natal e Ano Novo, não são feriados nacionais . Segundo o calendário divulgado pelo governo federal, as datas são consideradas pontos facultativos após as 13h, regra que vale para a administração pública federal. Veja como fica o calendário: - 24 de dezembro (quinta-feira) : véspera de Natal, ponto facultativo após as 13h; - 25 de dezembro (sexta-feira) : Natal, feriado nacional; - 31 de dezembro (quinta-feira) : véspera de Ano Novo, ponto facultativo após as 13h; - 1º de janeiro (sexta-feira) : Confraternização Universal, feriado nacional. Veja os vídeos que estão em alta no g1 Veja os vídeos que estão em alta no g1 Mesmo com os dois feriados nacionais, muitos profissionais precisam trabalhar nessas datas. A legislação trabalhista permite o funcionamento de determinadas atividades, como os serviços essenciais. (veja abaixo como funciona) ⚠️ Mas atenção: quem for escalado para trabalhar nos feriados tem direitos garantidos, como pagamento em dobro ou folga compensatória. O g1 conversou com advogados especializados em direito do trabalho para esclarecer as principais dúvidas sobre as escalas de fim de ano, os direitos dos trabalhadores e os cuidados que devem ser observados. 1. 🤨 O que é ponto facultativo? 2. ➡️ É obrigatório trabalhar no Natal e Ano Novo? 3. 🤔 Meu chefe pode me obrigar a trabalhar durante o feriado? 4. ⚖️ Quais são os meus direitos? 5. 💰 Remuneração em dobro ou folga? Quem define? 6. ❌ Faltei ao trabalho, apesar de ter sido escalado. Posso ser demitido por justa causa? 7. ⚠️ As regras são diferentes para empregado fixo e temporário? 8. ✍🏼 Como funciona no caso do trabalhador intermitente? 1. O que é ponto facultativo? Em dias de ponto facultativo, funcionários públicos são dispensados do serviço sem prejuízo da remuneração. A medida é decretada em dias úteis, geralmente entre feriados e fins de semana. No ponto facultativo, benefícios como folga e pagamento em dobro se aplicam apenas aos servidores públicos. Já no setor privado, ao contrário do que ocorre nos feriados, os empregadores não são obrigados a pagar salário em dobro nem a conceder folga compensatória. 2. É obrigatório trabalhar no Natal e Ano Novo? Depende. Os dias 25 de dezembro e 1º de janeiro são feriados nacionais, mas alguns serviços continuam funcionando normalmente. Caso o trabalhador seja convocado para trabalhar nessas datas, terá direito ao pagamento em dobro ou a uma folga compensatória. “O empregador está obrigado a remunerar o empregado em dobro, conforme prevê a Súmula 146 do Tribunal Superior do Trabalho (TST). Essa remuneração adicional não exclui a compensação relativa ao repouso semanal”, explica Carolina Cabral, advogada trabalhista do escritório Ferraz dos Passos Advocacia. As regras também podem variar conforme a função exercida, destaca Bruno Minoru Okajima, pós-graduando em Direito do Trabalho na FGV, já que normas coletivas de cada categoria preveem condições e benefícios específicos para o trabalho em feriados. 3. Meu chefe pode me obrigar a trabalhar durante o feriado? Sim. Apesar de o artigo 70 da CLT proibir atividades profissionais durante feriados nacionais, a legislação prevê exceções para serviços considerados essenciais , como indústria, comércio, transportes, comunicações, serviços funerários e atividades ligadas à segurança, entre outros. Além disso, o empregador pode solicitar que o funcionário trabalhe no feriado quando houver Convenção Coletiva de Trabalho , acordo firmado entre empregadores e sindicatos. 4. Quais são os meus direitos? Para quem é convocado a trabalhar no feriado, a legislação garante o pagamento em dobro ou a compensação com folga em outro dia. “Havendo banco de horas, essas horas de trabalho também podem ser lançadas, conforme previsto em acordo individual ou coletivo”, explica Ana Gabriela Burlamaqui, advogada trabalhista e sócia do A. C. Burlamaqui Consultores. 5. Remuneração em dobro ou folga? Quem define? A definição do tipo de compensação — pagamento em dobro ou concessão de folga — costuma ser estabelecida em acordo firmado entre empregador e sindicato. Na ausência de Convenção Coletiva de Trabalho, a decisão pode ser negociada entre empregador e empregado, desde que haja concordância entre as partes e respeito à legislação. “O empregador não pode decidir de fo",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Escalado para trabalhar no Natal ou Réveillon? Veja quais são seus direitos",
+          "url": "https://expressaorondonia.com.br/escalado-para-trabalhar-no-natal-ou-reveillon-veja-quais-sao-seus-direitos",
+          "dominio": "expressaorondonia.com.br",
+          "data": "Tue, 22 Dec 2026 06:00:00 GMT",
+          "trecho": "Decoração de Natal no Barra Shopping. Reprodução O Natal, último feriado nacional do ano, será celebrado na próxima sexta-feira (25).",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Boletim Cambial (15/12): Euro e Dólar PTAX | TradeMap",
+          "url": "https://trademap.com.br/noticias/news-8714019",
+          "dominio": "trademap.com.br",
+          "data": "Tue, 15 Dec 2026 16:14:00 GMT",
+          "trecho": "das casas de análise e corretoras Carteira Seus investimentos em um só lugar Academy Cursos em vídeo sobre investimentos Mais buscadas Salário líquido INSS e IRRF 2026 Rescisão trabalhista (CLT) Verbas do desligamento Juros compostos Com conversor de taxa CDB/LCI/LCA × Poupança CDI ao vivo do portal Financiamento Price × SAC Parcelas e juros totais IRPF: simplificado × completo Qual modelo paga menos Categorias Finanças Pessoais Salário e direitos CLT · Decisões de consumo · Imposto de renda e [...] variável Ações Ações, ETFs e BDRs da B3 por setor e ranking Fundos imobiliários Dividendos, P/VP e segmentos dos FIIs Stocks Ações de NASDAQ e NYSE, em dólar Renda fixa e fundos Renda Fixa CDB, LCI, LCA, Tesouro e debêntures Fundos Busque, compare e acompanhe fundos Carteiras recomendadas As carteiras das casas de análise e corretoras Carteira Seus investimentos em um só lugar Loja Calculador",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Escala no Natal e no Réveillon: veja o que a lei garante",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0Uk5mN1R0Mkk1aVpTbEZDSExJRGgzU3BJaVpQUlRycjVBRkdBbThIZjBaS1FuV0pEdjdFX0JkQzVwN0VGalRaM3hUVEV0ZXNZcm5ZbUNOYVFvZUtvUzNoZ25pT0x1eUJ0UWc5OUJQS2l4cVRPYnlrVkw3bWJKVFU?oc=5",
+          "dominio": "spacemoney.com.br",
+          "data": "2026-12-22",
+          "trecho": "Escala no Natal e no Réveillon: veja o que a lei garante",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Viralizou: pistola de massagem pode causar AVC? Entenda o risco",
+      "veiculo": "UOL",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS1gwQVd0enFNWHJpeWM3NTdhRU02aGNwTGhKT3R1VDFCeDZlNEdCSFpTTlRlblM1dUk4Nk1uQ0xNVFBkM3ZkbjdHN196Q0kycWVLNXN1UzVVX3dTZVV6TF9uUF9RejVjaXZkalhRQmFyb0xpUElIU1ZGZHdFVlVmdmc0MFJfUndpSkFQZm5tTmVjaFd6a3EwWVBUMkxwdldWZ1RmYmNtU3dTZG9PNlVDOUJPOTIxOXJBc0xLcmxNV0lnZw?oc=5",
+      "assunto": "Médicos explicam riscos reais do uso de pistolas de massagem no pescoço",
+      "editoria": "saúde e ciência",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Especialistas explicam que o uso incorreto de pistolas de massagem na região do pescoço pode trazer riscos, embora não haja motivo para pânico.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles",
+              "g1"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Vídeos nas redes sociais associam o equipamento a casos de acidente vascular cerebral (AVC).",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O caso mais compartilhado na internet é um relato de caso de 2022 sobre uma única paciente de 27 anos que sofreu dissecção da artéria vertebral após usar o aparelho no pescoço.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Especialistas alertam que o uso incorreto de pistolas de massagem na região cervical e a pressão ou vibração excessiva no pescoço podem lesionar vasos, formar coágulos e levar a um AVC isquêmico.",
+        "ressalvas": "A relação de causa e consequência direta é difícil de estabelecer e baseia-se majoritariamente em relatos de caso isolados na literatura médica.",
+        "lados": "",
+        "data_do_fato": "22/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por matérias recentes e oficiais da grande mídia, sem extrapolações.",
+        "ajustes": [
+          "rebaixei \"Vídeos nas redes sociais associam o equipamento a …\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Pistolas massageadoras usadas na região cervical podem elevar risco de AVC",
+          "url": "https://www.metropoles.com/saude/pistolas-massageadoras-usadas-na-regiao-cervical-podem-elevar-risco-de-avc",
+          "dominio": "metropoles.com",
+          "data": "Thu, 17 Dec 2026 14:00:00 GMT",
+          "trecho": "Pressão ou vibração excessiva no pescoço com pistola de massagem pode lesionar vasos, formar coágulos e levar a AVC isquêmico.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Pistola de massagem: riscos de AVC e como usar com segurança | G1",
+          "url": "https://g1.globo.com/saude/noticia/2026/12/22/pistola-de-massagem-causa-avc-aparelho-e-aliado-contra-dor-muscular-mas-uso-incorreto-traz-riscos-saiba-como-usar.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Tue, 22 Dec 2026 08:00:01 GMT",
+          "trecho": "Adicionar Vídeos que circulam nas redes sociais têm associado as pistolas de massagem, populares entre quem faz musculação, corrida ou crossfit, a casos de acidente vascular cerebral (AVC). Especialistas ouvidos pelo g1 dizem que não há motivo para pânico, mas que é preciso cuidado com o uso, seguindo as orientações do fabricante, que pede para evitar tempo excessivo sobre uma mesma região e as áreas do pescoço e da cabeça. [...] Quais são os riscos? O que ela relata vai na contramão de muitos vídeos que circulam nas redes sociais e que ensinam o uso de forma equivocada: \"Saliências ósseas, como cotovelo e joelho, devem ser evitadas, assim como o rosto e a área perto dos olhos. O pescoço também fica de fora, sobretudo na lateral, por onde passam artérias que levam sangue ao cérebro\", afirma. O fisioterapeuta Luciano de Arruda Castelo, ainda alerta sobre a intensidade e pressão que as pes",
+          "completo": "Pistola de massagem pode causar AVC? Uso incorreto traz riscos Pistola de massagem pode causar AVC? Uso incorreto traz riscos Adicione o g1 aos Favoritos do Google Adicionar Vídeos que circulam nas redes sociais têm associado as pistolas de massagem, populares entre quem faz musculação, corrida ou crossfit, a casos de acidente vascular cerebral (AVC). Especialistas ouvidos pelo g1 dizem que não há motivo para pânico, mas que é preciso cuidado com o uso, seguindo as orientações do fabricante, que pede para evitar tempo excessivo sobre uma mesma região e as áreas do pescoço e da cabeça. Para dar peso ao alerta, muitos vídeos exibem a página do que seria um \"artigo\" publicado nos Estados Unidos. O documento existe, mas não é uma pesquisa. É um relato de caso, publicado em 2022 na revista Clinical Practice and Cases in Emergency Medicine , sobre uma única paciente. O caso tratava de uma mulher de 27 anos que procurou a emergência com tontura havia duas semanas e dor de cabeça e no pescoço havia quatro dias. Os exames mostraram uma dissecção da artéria vertebral, um rasgo na parede de um dos vasos que sobem pelo pescoço levando sangue ao cérebro. Ela contou que usava uma pistola de massagem na região cervical havia cerca de três semanas. Os próprios autores afirmam que é difícil estabelecer uma relação de causa. O g1 fez buscas em revistas científicas e encontrou outras publicações sobre o tema, mas todas são relatos de caso. Cada um descreve um único paciente, o que não permite avaliar a relação de causa e consequência corretamente. Eles servem mais como um alerta para o uso, do que como uma evidência de que algo pode ou não fazer mal. Veja: - Catarata após uso no olho: uma mulher de 38 anos, com alta miopia e fibromialgia, perdeu a visão do olho esquerdo de forma súbita e sem dor. Os médicos diagnosticaram uma catarata provocada por trauma. Durante semanas, ela tinha aplicado a pistola na têmpora e ao redor do olho, inclusive diretamente sobre ele, para aliviar dores de cabeça. O rosto e a região dos olhos estão entre as áreas que os fabricantes pedem para evitar. - Hematoma em paciente com anticoagulante: um homem de cerca de 50 anos, internado com Covid-19, recebia injeções de anticoagulante na barriga. Para aliviar a dor no local, um familiar levou uma pistola de massagem ao hospital e a aplicou repetidas vezes ali. O paciente desenvolveu um hematoma de 14 centímetros no abdômen. O uso de anticoagulantes e a aplicação sobre hematomas estão entre as contraindicações dos manuais. - AVC após massageador em potência alta: um homem de 65 anos teve vertigem e náusea de repente depois de usar no pescoço um massageador elétrico antigo para aliviar a tensão muscular, logo após pedalar na bicicleta ergométrica. Os exames mostraram dissecção da artéria vertebral e AVC no cerebelo. Além de ter sido usado no pescoço, o aparelho era bem mais potente que as pistolas atuais. ➡️ E o que você, que usa, pode fazer? Segundo especialistas, o uso não é proibido e nem exige acompanhamento profissional. Esse é mesmo um equipamento que pode ajudar com dores musculares pontuais. O cuidado está em respeitar os limites que os próprios fabricantes indicam e conhecer os quadros de saúde. \"Ele não é um recurso que precisa de supervisão, mas a pessoa que vai usar precisa de orientações. E, antes de tudo, a dor precia ser avaliada e tratada no motivo. Isso só vai aliviar momentaneamente se o seu problema for outro\", afirma a fisioterapeuta Viviane Nakaoka, supervisora de fisioterapia da BP. Quais são os riscos? O neurologista Bruno Hojo, do Hospital Nove de Julho, explica que a dissecção de artéria, problema descrito no caso mais compartilhado, pode acontecer, mas não é provocada só pelo equipamento. A dissecção acontece quando a parede de uma artéria, já fragilizada, se rompe por dentro. O sangue se acumula nesse rasgo, fica parado e coagula. Se um pedaço do coágulo se solta, ele segue até o cérebro e pode entupir um vaso, o que provoca o AVC. Isso pode acontecer em pessoas com predisposição, como tabagistas, pessoas com doenças vasculares e do colágeno, que deixam os vasos mais frágeis. Ele explica que se o paciente sabe que tem um desses quadros, não deve usar o equipamento sem avaliação médica. E o problema não é exclusivo da pistola. Hojo cita casos após o efeito chicote em acidentes de carro, sessões de quiropraxia, massagens, esportes como golfe e tênis e até brinquedos como montanha-russa e toboágua. \"Ele em si é excelente, é uma excelente ferramenta para melhorar a dor muscular. O grande problema é esse uso inadvertido\", explica o médico neurologista Bruno Hojo. A fisioterapeuta e supervisora de fisioterapia da BP, Viviane Nakaoka, explica que as pessoas podem usar em casa, mas que, não tendo contraindicações de quadros médicos, há outro cuidado: o local da massagem. O que ela relata vai na contramão de muitos vídeos que circulam nas redes sociais e que ensinam o uso de forma equivocada: \"Saliências ósseas, como cotovelo e joelho,",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Trabalhar no Natal e Ano-Novo garante direito.",
+    "gancho_tela": "Trabalho no *feriado* garante direito.",
+    "titulo": "Trabalhar no feriado dá pagamento em dobro? | Giro 60",
+    "descricao": "Entenda o que a legislação garante para quem trabalha nos feriados de Natal e Ano-Novo. Saiba como funciona o pagamento em dobro ou a folga compensatória.",
+    "pergunta": "Você vai trabalhar no Natal ou no Ano-Novo? 👇",
+    "hashtags": [
+      "trabalho",
+      "feriado",
+      "direitos"
+    ],
+    "cenas": [
+      {
+        "fala": "Muitas pessoas escaladas para trabalhar nos feriados do fim de ano ficaram com dúvidas sobre como funciona a remuneração nessa época. Afinal, trabalhar no dia vinte e cinco de dezembro ou no dia primeiro de janeiro exige alguma compensação especial? O assunto ganhou destaque com a aproximação das festas.",
+        "tela": "Dúvidas sobre *trabalho* no feriado",
+        "destaque": "fim de ano",
+        "imagens": [
+          "office calendar december",
+          "work schedule desk"
+        ],
+        "imagem_ia": "A smartphone lying on a wooden office desk showing blurred text messages about work schedules.",
+        "contexto": "duvidas sobre a escala de plantao",
+        "noticia": 1,
+        "editoria": "economia",
+        "capitulo": "O susto",
+        "imagem_prompt": "office calendar december"
+      },
+      {
+        "fala": "Segundo a legislação trabalhista e especialistas ouvidos, o profissional escalado para trabalhar nesses dois feriados nacionais tem direito assegurado. O trabalhador deve receber o pagamento em dobro pelo dia trabalhado ou ter uma folga compensatória garantida. Essa regra vale tanto para o dia vinte e cinco de dezembro quanto para o dia primeiro de janeiro.",
+        "tela": "Pagamento em *dobro* ou folga",
+        "destaque": "pagamento em dobro",
+        "imagens": [
+          "brazilian real money",
+          "calendar on desk"
+        ],
+        "imagem_ia": "A close-up of a calendar page on a wooden desk next to Brazilian bank notes and a pen.",
+        "contexto": "garantido pelas regras trabalhistas",
+        "noticia": 1,
+        "editoria": "economia",
+        "capitulo": "A explicação",
+        "imagem_prompt": "brazilian real money"
+      },
+      {
+        "fala": "Mas existe uma ressalva importante que você precisa saber. A obrigatoriedade e as formas específicas dessa compensação podem variar conforme as convenções coletivas de trabalho ou o setor de atuação. Por isso, a aplicação exata depende do acordo firmado pela sua categoria.",
+        "tela": "Regras variam por *categoria*",
+        "destaque": "convenções coletivas",
+        "imagens": [
+          "business contract paper",
+          "office desk documents"
+        ],
+        "imagem_ia": "A stack of printed contract documents with a pen placed on top of a dark wooden table.",
+        "contexto": "acordos especificos por setor",
+        "noticia": 1,
+        "editoria": "economia",
+        "capitulo": "Até onde vai",
+        "imagem_prompt": "business contract paper"
+      },
+      {
+        "fala": "Se você foi escalado para trabalhar no Natal ou no Ano-Novo, consulte a convenção da sua categoria profissional. Tire suas dúvidas com o sindicato ou com o setor de recursos humanos da sua empresa para conferir a sua escala.",
+        "tela": "Consulte o seu *sindicato*",
+        "destaque": "recursos humanos",
+        "imagens": [
+          "human resources office",
+          "modern office desk"
+        ],
+        "imagem_ia": "A modern desk in a bright office with a notebook and a coffee cup on it.",
+        "contexto": "orientacao para o trabalhador",
+        "noticia": 1,
+        "editoria": "economia",
+        "capitulo": "O que muda",
+        "imagem_prompt": "human resources office"
+      }
+    ],
+    "fechamento_fala": "Manda esse vídeo pra quem recebeu essa história. E segue o Giro 60.",
+    "fechamento_tela": "Manda pra quem *recebeu*",
+    "serie": "Checagem do viral",
+    "formato": "viral"
+  },
+  "duracao_estimada": 84,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-22T14:18:19.473Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-22T14:34:31.227Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-22T14:34:46.829Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-22T14:34:51.412Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-22T14:34:51.415Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-22T14:34:51.415Z",
+      "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-22T14:38:55.325Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-22T14:38:55.329Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-22T14:38:55.331Z",
+      "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-22T14:39:45.355Z",
+      "acao": "agendado para 2026-12-22T15:30:00.000Z"
+    },
+    {
+      "ts": "2026-12-22T15:31:55.783Z",
+      "acao": "publicado no instagram"
+    },
+    {
+      "ts": "2026-12-22T15:32:04.562Z",
+      "acao": "publicado no facebook"
+    }
+  ],
+  "descartes_edicao": 2,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (4 problemas)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-22T14:34:51.412Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-22T14:34:51.415Z",
+  "producao_pedida": "2026-12-22T14:34:51.415Z",
+  "video": {
+    "produzido_em": "2026-12-22T14:38:55.325Z",
+    "duracao": 77.458008,
+    "tamanho_mb": 4.2,
+    "file_id": "BAACAgEAAxkDAAIBUmsqi31tTZzN1oUrMF-rYDANhNIjAALTCAACxVFQRZ5oT3X-7uIIPQQ",
+    "telegram_msg": 338,
+    "prompts": [],
+    "minutos_producao": 2.5,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "creditos": [],
+    "aprovado_em": "2026-12-22T14:38:55.329Z"
+  },
+  "mensagens": [
+    338
+  ],
+  "redes": {
+    "instagram": {
+      "id": "17887872978627312",
+      "permalink": "https://www.instagram.com/reel/DhQYUnwB-mg/",
+      "quando": "2026-12-22T15:31:49+0000"
+    },
+    "facebook": {
+      "id": "2939054793146630",
+      "permalink": "https://www.facebook.com/reel/2939054793146630/",
+      "quando": "2026-12-22T15:32:04.562Z"
+    }
+  }
+}
