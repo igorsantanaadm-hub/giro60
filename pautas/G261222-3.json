@@ -1,0 +1,349 @@
+{
+  "id": "G261222-3",
+  "criada_em": "2026-12-22T13:48:02.163Z",
+  "status": "descartada",
+  "categoria": "viral",
+  "edicao": {
+    "nome": "checagem do viral",
+    "texto": "12:30",
+    "publicar_em": "2026-12-22T15:30:00.000Z",
+    "formato": "viral",
+    "largada": "2026-12-22T13:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-22T22:48:02.163Z",
+  "tema": "Bancos funcionam em horário reduzido no fim de ano e alteram pagamento de boletos",
+  "noticias": [
+    {
+      "manchete": "Bancos terão horários reduzidos no Natal e no Ano Novo; veja como ficam boletos e transferências",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/22/bancos-terao-horarios-reduzidos-no-natal-e-no-ano-novo-veja-como-ficam-boletos-e-transferencias.ghtml",
+      "assunto": "Bancos funcionam em horário reduzido no fim de ano e alteram pagamento de boletos",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Os bancos terão horários reduzidos na véspera de Natal e ficarão fechados nos dias 25 e 31 de dezembro e 1º de janeiro, segundo a Febraban.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "cadernomercado.com.br",
+              "gynnoticias.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O PIX continuará funcionando normalmente durante as festas de fim de ano, inclusive nos feriados.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "As transferências por TED e as compensações bancárias ficarão suspensas nos dias em que não houver expediente bancário.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Contas de consumo com vencimento nos feriados poderão ser pagas no próximo dia útil sem acréscimo, enquanto impostos devem ser pagos antecipadamente.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Segundo a Febraban, os bancos terão horários de atendimento reduzidos na véspera de Natal e fecharão no Natal e Ano Novo, alterando as regras para boletos, TED e compensações.",
+        "ressalvas": "O funcionamento de caixas eletrônicos e autoatendimento aos fins de semana depende de cada banco.",
+        "lados": "",
+        "data_do_fato": "22/12/2026",
+        "veredito": "PASSA",
+        "motivo": "Fato recente, confirmado pela matéria principal e apoiado pelas manchetes, com orientações claras sobre serviços bancários no fim de ano.",
+        "ajustes": [
+          "rebaixei \"O PIX continuará funcionando normalmente durante a…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"As transferências por TED e as compensações bancár…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"Contas de consumo com vencimento nos feriados pode…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Bancos terão horários reduzidos no Natal e no Ano Novo; veja como ficam boletos e transferências | G1",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/22/bancos-terao-horarios-reduzidos-no-natal-e-no-ano-novo-veja-como-ficam-boletos-e-transferencias.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Tue, 22 Dec 2026 08:00:01 GMT",
+          "trecho": "Milhões de brasileiros ainda não resgataram dinheiro esquecido em bancos — Foto: Jornal Nacional/ Reprodução Adicione o g1 aos Favoritos do Google Adicionar Os bancos terão horários de funcionamento diferentes durante as festas de fim de ano. As agências funcionarão por apenas duas horas na véspera de Natal (24) e ficarão fechadas nos dias 25 e 31 de dezembro e 1º de janeiro. [...] ➡️ O PIX continuará funcionando normalmente, inclusive nos feriados. Já as transferências por TED e as compensações bancárias ficarão suspensas nos dias em que não houver expediente bancário. A Febraban também orienta os consumidores a pagar antecipadamente os impostos que vencerem nesses dias para evitar juros e multas. Veja abaixo como funcionarão os bancos, os pagamentos e as transferências durante o Natal e o Ano Novo. Agora no g1 Agora no g1 [...] 💸 O PIX vai funcionar no Natal e no Ano Novo? Nos dias 25",
+          "completo": "Milhões de brasileiros ainda não resgataram dinheiro esquecido em bancos — Foto: Jornal Nacional/ Reprodução Adicione o g1 aos Favoritos do Google Adicionar Os bancos terão horários de funcionamento diferentes durante as festas de fim de ano. As agências funcionarão por apenas duas horas na véspera de Natal (24) e ficarão fechadas nos dias 25 e 31 de dezembro e 1º de janeiro. ➡️ O PIX continuará funcionando normalmente, inclusive nos feriados. Já as transferências por TED e as compensações bancárias ficarão suspensas nos dias em que não houver expediente bancário. A Febraban também orienta os consumidores a pagar antecipadamente os impostos que vencerem nesses dias para evitar juros e multas. Veja abaixo como funcionarão os bancos, os pagamentos e as transferências durante o Natal e o Ano Novo. Agora no g1 Agora no g1 🏦 Quando os bancos abrem no fim do ano? Veja os horários divulgados pela Febraban: - 24 de dezembro (quinta-feira): atendimento das 9h às 11h, no horário local, nos estados que seguem o horário de Brasília. Nas regiões com uma ou duas horas de diferença em relação à capital federal, as agências funcionarão das 8h às 10h, no horário local. - 25 de dezembro (sexta-feira): agências fechadas por causa do feriado de Natal. - 26 de dezembro (sábado): não haverá atendimento presencial, como de costume aos sábados. - 30 de dezembro (quarta-feira): último dia do ano com atendimento presencial normal nas agências. As operações bancárias e as compensações também funcionarão normalmente. - 31 de dezembro (quinta-feira): agências fechadas ao público e sem compensações bancárias. - 1º de janeiro (sexta-feira): agências fechadas por causa do feriado de Ano Novo. - 2 de janeiro (sábado): não haverá atendimento presencial, como de costume aos sábados. - 4 de janeiro (segunda-feira): retomada do atendimento presencial normal. Em algumas localidades, os espaços de autoatendimento poderão continuar funcionando aos sábados e domingos, dependendo de cada banco. 💸 O PIX vai funcionar no Natal e no Ano Novo? Sim. O PIX continuará funcionando normalmente durante as festas de fim de ano, mesmo nos dias em que as agências estiverem fechadas. O sistema permite fazer transferências e pagamentos 24 horas por dia, todos os dias da semana, inclusive nos feriados. Nos dias 25 e 31 de dezembro e 1º de janeiro, não haverá compensações bancárias nem transferências por TED. Em 30 de dezembro, as operações bancárias funcionarão normalmente. 📅 Quando pagar boletos e contas que vencem nos feriados? Segundo a Febraban, contas de água, luz e telefone com vencimento nos dias 25 e 31 de dezembro ou 1º de janeiro poderão ser pagas no próximo dia útil, sem cobrança de juros ou multas. Veja como ficam os prazos: - Contas com vencimento em 25 de dezembro: poderão ser pagas até segunda-feira (28), sem acréscimo. - Contas com vencimento em 31 de dezembro: poderão ser pagas até segunda-feira, 4 de janeiro, sem acréscimo. - Contas com vencimento em 1º de janeiro: também poderão ser pagas até 4 de janeiro, sem acréscimo. ⚠️ ATENÇÃO: essa regra vale para contas de consumo. Para outros tipos de pagamento, é necessário conferir as condições de vencimento. ⚠️ E os impostos? Posso pagar depois dos feriados? A recomendação é não deixar o pagamento de impostos para depois do vencimento. A Febraban orienta que os impostos com vencimento em dias sem compensação bancária sejam pagos antecipadamente para evitar a cobrança de juros e multas. 📱 Os aplicativos dos bancos também vão funcionar? Sim. Os aplicativos e o internet banking continuarão disponíveis durante as festas de fim de ano para serviços como: - Pagamentos: poderão ser feitos pelos canais digitais, conforme as regras e os prazos de processamento de cada operação. - Agendamentos: poderão ser feitos pelos aplicativos ou pelo internet banking. - Débito Direto Autorizado (DDA): segundo a Febraban, clientes cadastrados nesse serviço poderão consultar e pagar eletronicamente os boletos emitidos em seu nome.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Bancos alteram expediente no Natal e Ano Novo: veja o que muda",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVWJ5VGZkRFpJTWY3TlM4N1VjdU1UTzliMUh2Q19xVWRuZVVPQUVkY00tYzZ1VWlpc0ctdTF3UXdNdWl1N0sxRFhUT004WVM1d2VFNEhQc210Rm93VFZzdkNqVmJJT3UtODJKbkdmRURuLURzTXhSNDR1c0NoM2VhTjdSb2czekpaYl9uQ3V4dFRnd2VWTVNscUJWa1hBVmhNTDY3NzNsS2tTOHFtRmtyREU5YkdSeXVSR0R2NEQ4Z19FQmdFdi1UWGtYVWJtYU9k?oc=5",
+          "dominio": "cadernomercado.com.br",
+          "data": "2026-12-22",
+          "trecho": "Bancos alteram expediente no Natal e Ano Novo: veja o que muda",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Bancos mudam horários de atendimento no fim de ano; veja calendário",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOTJsNkh5MVFCd2RDZ0FJcWo1aF9VWjg3ZExvQm9CVWhHQXhxWFM0NjRZV0FzWjZYQmJZX1ZPcjlMZU9weDhFSGRDMHJWOTUxaTQ1bUZTMHpfeDFhRGNrZ1k5ZHhNVWtuNHNwMmU5N1VjMWhMZTUzMmlmTTI2RUsyUjJpNTQzNGdrLWYtQU9qOWVfQXRvaFBCNE0zaWJoempfdGYwR2thVE5abUhX?oc=5",
+          "dominio": "gynnoticias.com.br",
+          "data": "2026-12-22",
+          "trecho": "Bancos mudam horários de atendimento no fim de ano; veja calendário",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "São Paulo distribui 2.800 frascos de vacina contra vírus Mpox",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-distribui-2800-frascos-de-vacina-contra-virus-mpox",
+      "assunto": "São Paulo distribui vacinas contra Mpox para públicos prioritários",
+      "editoria": "saúde e ciência",
+      "nota": 6,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O estado de São Paulo está distribuindo 2.800 frascos de vacina contra o vírus Mpox para os municípios.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              4,
+              5,
+              7
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "istoe.com.br",
+              "metronews.com.br"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "São Paulo distribui 2.800 frascos de vacina contra vírus Mpox.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "22/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre a distribuição de 2.800 frascos de vacina contra o vírus Mpox em São Paulo está plenamente confirmado pelas manchetes oficiais recentes e materiais correspondentes do dia 22/12/2026.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Falta de vacina da mpox afeta grupos prioritários em SP - 17/12/2026 - Equilíbrio e Saúde - Folha",
+          "url": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/grupos-prioritarios-relatam-dificuldades-para-se-vacinar-contra-mpox-em-sp.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Thu, 17 Dec 2026 04:00:00 GMT",
+          "trecho": "O problema ocorre mesmo com a retomada da distribuição de doses neste ano. A SES-SP (Secretaria Estadual da Saúde) afirma ter recebido 4.530 doses da pasta em 2026. Desse total, 2.500 chegaram na última remessa, em novembro. Até o momento, 2.979 foram aplicadas no estado. [...] Entre novembro e dezembro, a SES-SP encaminhou mil doses ao estado: 600 à capital e 400 a diferentes regiões, com destaque para Campinas (57), Baixada Santista (34), São José do Rio Preto (30), Santo André (28) e Mogi das Cruzes (27). Após os envios, o estado mantinha outras 250 doses em estoque, segundo de Paula. [...] Diante da disponibilidade limitada, a secretaria solicitou mais 2.000 doses ao Ministério da Saúde e ainda aguarda resposta. A coordenadora descarta problemas de transporte ou distribuição entre o centro estadual de armazenamento e os municípios. \"O grande problema é ter o imunizante\", diz. Na capi",
+          "completo": "Pessoas dos grupos prioritários para a vacinação contra a mpox ouvidas pela reportagem relatam dificuldade para encontrar o imunizante em serviços de saúde de São Paulo. Há queixas de falta de doses e informações desencontradas sobre onde a vacina está disponível, em meio à oferta limitada no país. O estado confirmou duas mortes pela doença em 2026. A segunda, de um homem de 41 anos com doença autoimune preexistente, foi anunciada nesta quarta-feira (16). O país soma 2.932 casos confirmados e 97 prováveis, segundo o painel do Ministério da Saúde. O problema ocorre mesmo com a retomada da distribuição de doses neste ano. A SES-SP (Secretaria Estadual da Saúde) afirma ter recebido 4.530 doses da pasta em 2026. Desse total, 2.500 chegaram na última remessa, em novembro. Até o momento, 2.979 foram aplicadas no estado. A diferença de 1.551 doses entre o total recebido e o número de aplicações não representa necessariamente vacinas disponíveis para novos pacientes. Segundo Regiane de Paula, coordenadora estadual de Vigilância em Saúde, parte do estoque precisa ser reservada para a segunda aplicação, feita 28 dias após a primeira. Entre novembro e dezembro, a SES-SP encaminhou mil doses ao estado: 600 à capital e 400 a diferentes regiões, com destaque para Campinas (57), Baixada Santista (34), São José do Rio Preto (30), Santo André (28) e Mogi das Cruzes (27). Após os envios, o estado mantinha outras 250 doses em estoque, segundo de Paula. Diante da disponibilidade limitada, a secretaria solicitou mais 2.000 doses ao Ministério da Saúde e ainda aguarda resposta. A coordenadora descarta problemas de transporte ou distribuição entre o centro estadual de armazenamento e os municípios. \"O grande problema é ter o imunizante\", diz. Na capital, a vacinação está disponível em 21 serviços de saúde: 17 SAEs (Serviços de Atendimento Especializado), três CRIEs (Centros de Referência para Imunobiológicos Especiais) e o CRT DST/Aids-SP. Segundo a SMS-SP (Secretaria Municipal da Saúde), podem se vacinar pessoas que atendem aos critérios do PNI (Programa Nacional de Imunizações), como pessoas que vivem com HIV ou Aids, usuários de profilaxia pré-exposição ao HIV (PrEP), profissionais de laboratório que manipulam amostras do vírus e pessoas que tiveram contato de médio ou alto risco com casos suspeitos ou confirmados. A secretaria recomenda consultar os serviços para verificar a disponibilidade de doses. Lucas Dias, 27, analista de projetos que usa PrEP, tenta se imunizar desde novembro. Diz ter procurado 23 serviços de saúde da capital, entre SAEs e CRIEs, mas só conseguiu contato telefônico com o Instituto de Infectologia Emílio Ribas. Em uma das tentativas, recebeu a informação de que havia doses no hospital, mas, ao chegar no fim da tarde, soube que o estoque acabara pela manhã. Em novo contato, foi informado de que as 60 doses recebidas haviam sido aplicadas até a manhã de terça-feira, sem previsão de reposição. Outros usuários de PrEP relatam barreiras para se cadastrar. Lucas Fonseca, 31, gerente de Dados e IA, procurou o CRT DST/Aids, mas não conseguiu se inscrever porque não era acompanhado na unidade. O cadastro por e-mail exigia um número de identificação local. Victor Silva Paredes, 31, publicitário, enfrentou a mesma restrição. Ele retira PrEP na Estação Prevenção Jorge Beloqui, na estação República do metrô, mas o serviço não oferece a vacina. O CRT o orientou a procurar o local onde faz acompanhamento. Victor também foi ao Emílio Ribas e ao SAE Campos Elíseos, mas, segundo ele, não havia doses. A falta de imunizantes e de informações sobre a reposição também foi relatada por Gregory Kessey, 26, influenciador digital e usuário de PrEP. Em 4 de dezembro, ele foi ao CTA/SAE Campos Elíseos e soube que a vacinação para usuários de PrEP e lenacapavir começaria no dia 15. Ao voltar, foi informado de que as doses não haviam chegado. No CTA Ipiranga, também não encontrou vacina nem previsão. Em outros serviços, teve dificuldade para entender como entrar na fila de espera. Já Pedro Taipina, 24, maquiador e usuário de PrEP acompanhado no SAE Santana, encontrou doses na unidade, mas em quantidade insuficiente. Segundo ele, uma médica informou que metade das pessoas com senha não conseguiria se vacinar. Pessoas vivendo com HIV teriam prioridade, e os demais seriam atendidos se sobrassem doses. Pedro diz não ter entendido como a fila foi organizada e questiona a exposição da condição de saúde dos pacientes diante de outras pessoas. Oferta global restrita limita reposição de doses O Ministério da Saúde recebeu na última quinta-feira (10) um novo lote de 25 mil doses da vacina contra a mpox, adicional às remessas já distribuídas aos estados neste ano. Segundo a pasta, o volume corresponde a todo o quantitativo disponibilizado pelo fabricante para compra no mercado mundial destinado ao Brasil. Até a publicação deste texto, o ministério não havia informado à reportagem quando distribuiria o lote nem quantas doses seriam destinadas a",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Quem pode se vacinar contra mpox? Governo de SP mantém monitoramento contínuo da doença - Agência SP, a agência de notícias de São Paulo",
+          "url": "https://www.agenciasp.sp.gov.br/saude/quem-pode-se-vacinar-contra-mpox-governo-de-sp-mantem-monitoramento-continuo-da-doenca",
+          "dominio": "agenciasp.sp.gov.br",
+          "data": "Tue, 15 Dec 2026 21:48:39 GMT",
+          "trecho": "Quem pode se vacinar contra mpox? Governo de SP mantém monitoramento contínuo da doença Por esse motivo, as doses são direcionadas conforme critérios técnicos e disponibilidade, priorizando quem apresenta maior vulnerabilidade ou risco de exposição. “Embora a vacinação seja uma ferramenta importante para prevenir formas graves da mpox, ela não substitui os demais cuidados de prevenção. É fundamental evitar o contato direto com pessoas que apresentem lesões suspeitas, não compartilhar objetos de uso pessoal e procurar atendimento de saúde diante de sintomas. [...] A vacinação pré-exposição contempla pessoas vivendo com HIV/aids a partir dos 18 anos, com prioridade para aquelas que apresentam maior comprometimento do sistema imunológico, especialmente com contagem de linfócitos T-CD4 inferior a 100 células/mm³. A estratégia também contempla outros públicos elegíveis como pessoas vivendo co",
+          "completo": "Quem pode se vacinar contra mpox? Governo de SP mantém monitoramento contínuo da doença Quem pode se vacinar contra mpox? Governo de SP mantém monitoramento contínuo da doença A Secretaria de Estado da Saúde de São Paulo (SES-SP) orienta a população sobre os critérios para receber a vacina contra a mpox, doença que contabiliza 920 casos confirmados no estado e teve o primeiro óbito de 2026 registrado nesta segunda-feira (15/12). A imunização é destinada a grupos específicos, definidos pelo Ministério da Saúde, por meio do Programa Nacional de Imunizações (PNI), considerando o risco de exposição ao vírus e a possibilidade de evolução para formas graves. Entre os públicos elegíveis estão pessoas vivendo com HIV/aids, usuários da profilaxia pré-exposição ao HIV (PrEP), profissionais de laboratório que manipulam amostras do vírus e pessoas que tiveram contato de médio ou alto risco com casos suspeitos ou confirmados. A estratégia de vacinação segue as recomendações da Organização Mundial da Saúde (OMS), que não indicam a vacinação em massa contra a mpox, mas a priorização dos grupos com maior risco de agravamento da doença. Além disso, há escassez do imunizante no mercado mundial, cuja produção está concentrada em um único laboratório, com capacidade limitada. Por esse motivo, as doses são direcionadas conforme critérios técnicos e disponibilidade, priorizando quem apresenta maior vulnerabilidade ou risco de exposição. “Embora a vacinação seja uma ferramenta importante para prevenir formas graves da mpox, ela não substitui os demais cuidados de prevenção. É fundamental evitar o contato direto com pessoas que apresentem lesões suspeitas, não compartilhar objetos de uso pessoal e procurar atendimento de saúde diante de sintomas. A proteção depende da combinação entre vacinação dos grupos indicados, vigilância e cuidados individuais”, afirma Tatiana Lang, diretora do Centro de Vigilância Epidemiológica “Profº Alexandre Vranjac”. Quem pode receber a vacina? A vacinação pré-exposição contempla pessoas vivendo com HIV/aids a partir dos 18 anos, com prioridade para aquelas que apresentam maior comprometimento do sistema imunológico, especialmente com contagem de linfócitos T-CD4 inferior a 100 células/mm³. A estratégia também contempla outros públicos elegíveis como pessoas vivendo com HIV/aids com diferentes níveis de contagem de CD4, usuários de PrEP e profissionais de laboratório que manipulam amostras de mpox. Também podem receber o imunizante pessoas que tiveram contato direto de médio ou alto risco com casos suspeitos ou confirmados da doença. Nesses casos, a indicação depende de avaliação da vigilância em saúde, e a vacinação deve ocorrer preferencialmente nos primeiros quatro dias após a exposição, podendo ser considerada até 14 dias, desde que não existam sinais ou sintomas da doença. O esquema vacinal é composto por duas doses, com intervalo de 28 dias, para pessoas com indicação, conforme as orientações do PNI. Doses recebidas e vacinação em São Paulo Em 2026, o Estado de São Paulo recebeu do Ministério da Saúde 4.530 doses da vacina mpox, sendo 2.500 doses em novembro, que foram encaminhadas aos municípios conforme as diretrizes do Programa Nacional de Imunizações. Até o momento, foram aplicadas 2.979 doses no estado neste ano. Atualmente, a vacinação está disponível nos Serviços de Atenção Especializada (SAEs) – HIV/AIDs em todo o Estado, e na capital paulista, no Centro de Referência e Treinamento IST/AIDS-SP. A vacinação não é realizada indiscriminadamente em todas as Unidades Básicas de Saúde. As pessoas que integram os grupos elegíveis devem procurar o serviço de referência onde já realizam acompanhamento para verificar os critérios, fazer o cadastro e agendar a imunização. Quem teve contato de médio ou alto risco com uma pessoa suspeita ou confirmada deve procurar um serviço de saúde o mais rápido possível para avaliação médica. Transmissão e sintomas A mpox é uma doença causada pelo vírus MPXV e a transmissão ocorre principalmente pelo contato direto com lesões na pele, fluidos corporais, sangue ou mucosas de pessoas infectadas. Também pode acontecer pelo compartilhamento de objetos contaminados, como roupas de cama, toalhas e utensílios pessoais, além do contato próximo e prolongado com secreções respiratórias. Entre os sintomas estão lesões ou erupções na pele, febre, fraqueza, aumento dos linfonodos (ínguas), dores musculares, nas costas, de cabeça e de garganta, congestão nasal e tosse. Em caso de suspeita, a orientação é procurar uma unidade de saúde para avaliação. Se o diagnóstico for confirmado, é importante seguir as recomendações dos profissionais, manter o isolamento pelo período indicado e evitar o contato próximo com outras pessoas. Como se prevenir? A higienização frequente das mãos com água e sabão ou álcool em gel é uma das medidas recomendadas. Também é importante evitar contato físico próximo com pessoas que apresentem lesões suspeitas, não compartilhar roupas, toalhas, roupas de c",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Acre recebe doses de vacina contra a mpox destinadas a pacientes de grupos prioritários; entenda",
+          "url": "https://agencia.ac.gov.br/acre-recebe-doses-de-vacina-contra-a-mpox-destinadas-a-pacientes-de-grupos-prioritarios-entenda",
+          "dominio": "agencia.ac.gov.br",
+          "data": "Mon, 21 Dec 2026 22:00:00 GMT",
+          "trecho": "O Acre recebeu, ainda no sábado, 19, 50 frascos da vacina contra a mpox. A medida integra a estratégia de distribuição dos 25 mil frascos do imunizante,",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "São Paulo distribui 2.800 frascos de vacina contra vírus Mpox",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbWNaZnd4a0ZuY0RJZHNRSDVGNXhSeFpDa29iRGlyUHhZc2g2QWtOYVhaLVByMUJBOFJ5OTdIT2pUSXFVRkxfMGstRXRzYnBkb3c1M05BdjgxTlYwUEJwQW1JRlNYOEp3NnhxS3ZQSndGSVpoN0tTRXBJU2EyajQ4Z2phRVlXTXNielhOZ0dnMjQzVFBCMWNGU3dlT0JjUTZJdjB1WllfNlZvUHliMlpicHBKWmxxdw?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2026-12-22",
+          "trecho": "São Paulo distribui 2.800 frascos de vacina contra vírus Mpox",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "São Paulo distribui 2,8 mil frascos de vacina contra mpox a municípios",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IcTFUdmQ1aVF6eEg2TWlUUHRzMVFIWTMyeXExRzN5OV9ZZjJWSUM5ZTNMTXoyVnZIeTVpeC1oOFlhYXA0TWhpOTdyUFhsOU1kWTVhRWY2UEp3X3A2b3VBUDdISTMtckpCUlRNMERtZ29Cb2M?oc=5",
+          "dominio": "istoe.com.br",
+          "data": "2026-12-22",
+          "trecho": "São Paulo distribui 2,8 mil frascos de vacina contra mpox a municípios",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Baixada Santista recebe 68 frascos de vacina contra Mpox",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9leWhlNVRLS2JIb0gzZjQ5NlpGQ0hDRGE4ZTJDUG1POF9xVlhPUHBLc2lfbEtWWXhHdjRibV93QlVJY2FhTDg3dm5TOVNOLVlnSWlzdUQtWEg3Q2o3dUc0d1Z1NmRpVHh5SkxLYm9ZYUVjQ0MzdHZIOUtYcExsZDA?oc=5",
+          "dominio": "jornaldaorla.com.br",
+          "data": "2026-12-22",
+          "trecho": "Baixada Santista recebe 68 frascos de vacina contra Mpox",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "São Paulo distribui 2.800 frascos de vacina contra o vírus Mpox",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR2NHUFJmdUxjMENORWtJQ2gwandlS3dUWFBwS3VjbW83TXVKZjdUcnA0NmY0Y3FJeDR6d3JkTjBmNU0wdVJCaWIwS3d2UkpNdTBBLVlwZDJhLWZydVV0dTdtdlRUM28tS3BsQzFIQ2NISFA2R21Bc25qLVE1ZFByS3R0bTRBdk5tN2VVVkhZWXRtakk?oc=5",
+          "dominio": "metronews.com.br",
+          "data": "2026-12-22",
+          "trecho": "São Paulo distribui 2.800 frascos de vacina contra o vírus Mpox",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Os bancos terão horários reduzidos no fim de ano.",
+    "gancho_tela": "Bancos reduzem *horários* no fim do ano",
+    "titulo": "Bancos fechados no fim de ano? O que muda | Giro 60",
+    "descricao": "Segundo a Febraban, os bancos terão horários reduzidos na véspera de Natal e fecharão no Natal e Ano Novo, alterando as regras para boletos, TED e compensações.",
+    "pergunta": "Você vai precisar usar o banco no fim de ano? 👇",
+    "hashtags": [
+      "bancos",
+      "fimdeano",
+      "febraban",
+      "economia"
+    ],
+    "cenas": [
+      {
+        "fala": "A Febraban informou que os bancos terão horários de atendimento reduzidos na véspera de Natal. A medida altera as regras para boletos, TED e compensações.",
+        "tela": "Horários reduzidos na *véspera de Natal*",
+        "destaque": "Boletos e TED",
+        "imagens": [
+          "smartphone on table",
+          "blurred phone screen"
+        ],
+        "imagem_ia": "A smartphone lying on a wooden table displaying a blurry banking interface with notification icons.",
+        "contexto": "Alteração nas regras de compensação bancária",
+        "noticia": 1,
+        "editoria": "economia",
+        "capitulo": "O susto",
+        "imagem_prompt": "smartphone on table"
+      },
+      {
+        "fala": "Segundo a Febraban, as agências ficarão fechadas nos dias vinte e cinco e trinta e um de dezembro, além do dia primeiro de janeiro.",
+        "tela": "Fechado nos dias *25 e 31*",
+        "destaque": "25 e 31/12",
+        "imagens": [
+          "closed bank door",
+          "empty bank entrance"
+        ],
+        "imagem_ia": "A closed glass entrance of a modern bank building with a locked handle and quiet street reflections.",
+        "contexto": "Agências fechadas nos feriados de fim de ano",
+        "noticia": 1,
+        "editoria": "economia",
+        "capitulo": "A explicação",
+        "imagem_prompt": "closed bank door"
+      },
+      {
+        "fala": "O fechamento vale para o atendimento presencial em agências de todo o país. A ressalva é que o funcionamento de caixas eletrônicos e autoatendimento aos fins de semana depende de cada banco.",
+        "tela": "Autoatendimento *depende* de cada banco",
+        "destaque": "Caixas eletrônicos",
+        "imagens": [
+          "atm cash machine",
+          "bank lobby atm"
+        ],
+        "imagem_ia": "An automated teller machine standing in a quiet bank lobby illuminated by ambient interior light.",
+        "contexto": "Funcionamento de autoatendimento depende do banco",
+        "noticia": 1,
+        "editoria": "economia",
+        "capitulo": "Até onde vai",
+        "imagem_prompt": "atm cash machine"
+      },
+      {
+        "fala": "O atendimento presencial muda na véspera de Natal e os bancos fecham nos feriados indicados pela Febraban. Verifique sempre as regras da sua instituição financeira.",
+        "tela": "Confira regras da sua *instituição*",
+        "destaque": "Horário reduzido",
+        "imagens": [
+          "desk calendar pen",
+          "financial planning calendar"
+        ],
+        "imagem_ia": "A desk calendar lying flat on a wooden office table next to a pen.",
+        "contexto": "Atendimento presencial na véspera de Natal",
+        "noticia": 1,
+        "editoria": "economia",
+        "capitulo": "O que muda",
+        "imagem_prompt": "desk calendar pen"
+      }
+    ],
+    "fechamento_fala": "Manda esse vídeo pra quem recebeu essa história. E segue o Giro 60.",
+    "fechamento_tela": "Manda pra quem *recebeu*",
+    "serie": "Checagem do viral",
+    "formato": "viral"
+  },
+  "duracao_estimada": 53,
+  "alertas": [
+    "duração estimada de 53 s, fora da faixa de 70 a 110 s",
+    "detalhe sem fonte: cena 3: O fechamento vale para o atendimento presencial em agências de todo o país"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-22T13:48:02.163Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-22T14:13:23.710Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- detalhe "
+    },
+    {
+      "ts": "2026-12-22T14:17:31.052Z",
+      "acao": "descartada pelo editor"
+    }
+  ],
+  "descartes_edicao": 1,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: cena 4: A cena repete a informação da cena 1 e da cena 2 sem acrescentar dados novos."
+    ]
+  },
+  "versao": 2
+}
