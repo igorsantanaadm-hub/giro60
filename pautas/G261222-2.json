@@ -1,0 +1,201 @@
+{
+  "id": "G261222-2",
+  "criada_em": "2026-12-22T13:37:39.248Z",
+  "status": "descartada",
+  "categoria": "viral",
+  "edicao": {
+    "nome": "checagem do viral",
+    "texto": "12:30",
+    "publicar_em": "2026-12-22T15:30:00.000Z",
+    "formato": "viral",
+    "largada": "2026-12-22T13:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-22T22:37:39.248Z",
+  "tema": "Receita Federal libera consulta a novo lote de restituição do Imposto de Renda.",
+  "noticias": [],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Alerta de temporais em São Paulo neste verão.",
+    "gancho_tela": "Alerta de *temporais* em São Paulo",
+    "titulo": "Alerta de temporais em São Paulo | Giro 60",
+    "descricao": "A Defesa Civil emitiu alerta para pancadas de chuva e temporais isolados em São Paulo nos primeiros dias de verão.",
+    "pergunta": "Você viu esse alerta de chuva? 👇",
+    "hashtags": [
+      "saopaulo",
+      "chuva",
+      "defesacivil",
+      "clima"
+    ],
+    "cenas": [
+      {
+        "fala": "A Defesa Civil emitiu um alerta oficial para o estado de São Paulo. A mensagem informa sobre a chegada de pancadas de chuva forte e temporais isolados. O aviso foi publicado para os primeiros dias da nova estação.",
+        "tela": "Alerta da *Defesa Civil* emitido",
+        "destaque": "Estado de SP",
+        "imagens": [
+          "dark rainy clouds over city",
+          "weather alert smartphone screen"
+        ],
+        "imagem_ia": "A dark rainy cloudscape over a sprawling city skyline.",
+        "contexto": "Área abrangida pelo aviso",
+        "noticia": 2,
+        "editoria": "Brasil",
+        "capitulo": "O susto",
+        "imagem_prompt": "dark rainy clouds over city"
+      },
+      {
+        "fala": "Segundo o UOL Notícias, a ocorrência vale para o início do verão, na data de vinte e dois de dezembro de dois mil e vinte e seis. A previsão indica pancadas de chuva e temporais isolados.",
+        "tela": "Início do *verão* com chuva",
+        "destaque": "22/12/2026",
+        "imagens": [
+          "heavy rain on city street",
+          "calendar showing december date"
+        ],
+        "imagem_ia": "A calendar page showing the month of December on a wooden desk.",
+        "contexto": "Data do início do alerta",
+        "noticia": 2,
+        "editoria": "Brasil",
+        "capitulo": "A explicação",
+        "imagem_prompt": "heavy rain on city street"
+      },
+      {
+        "fala": "As matérias divulgadas não detalham horários específicos para cada cidade. Os temporais previstos são isolados, o que significa que podem atingir diferentes localidades de maneira pontual no estado.",
+        "tela": "Temporais *isolados* previstos",
+        "destaque": "Sem horário exato",
+        "imagens": [
+          "radar weather map on screen",
+          "umbrella in rainy street"
+        ],
+        "imagem_ia": "A weather radar screen displaying storm zones and precipitation maps.",
+        "contexto": "Previsão sem horários fixos",
+        "noticia": 2,
+        "editoria": "Brasil",
+        "capitulo": "Até onde vai",
+        "imagem_prompt": "radar weather map on screen"
+      },
+      {
+        "fala": "Para quem está em São Paulo, o comunicado traz a informação oficial sobre o clima. A Defesa Civil divulgou os dados sobre as pancadas de chuva e os temporais isolados para a região.",
+        "tela": "Acompanhe os *avisos* oficiais",
+        "destaque": "Defesa Civil",
+        "imagens": [
+          "emergency broadcast notification",
+          "person checking weather app"
+        ],
+        "imagem_ia": "A person checking a weather forecast application on a modern smartphone.",
+        "contexto": "Fonte oficial de segurança",
+        "noticia": 2,
+        "editoria": "Brasil",
+        "capitulo": "O que muda",
+        "imagem_prompt": "emergency broadcast notification"
+      }
+    ],
+    "fechamento_fala": "Manda esse vídeo pra quem recebeu essa história. E segue o Giro 60.",
+    "fechamento_tela": "Manda pra quem *recebeu*",
+    "serie": "Checagem do viral",
+    "formato": "viral"
+  },
+  "duracao_estimada": 64,
+  "alertas": [
+    "duração estimada de 64 s, fora da faixa de 70 a 110 s",
+    "detalhe sem fonte: cena 1: A Defesa Civil emitiu um alerta oficial",
+    "detalhe sem fonte: cena 1: chegada de pancadas de chuva forte",
+    "detalhe sem fonte: cena 3: o que significa que podem atingir diferentes localidades de maneira pontual no estado",
+    "impacto sem fonte: cena 4: Para quem está em São Paulo, o comunicado traz a informação oficial sobre o clima"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-22T13:37:39.248Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-22T13:44:07.367Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- detalhe "
+    },
+    {
+      "ts": "2026-12-22T13:44:26.510Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-22T13:45:11.330Z",
+      "acao": "revisor: cortou Receita Federal libera consulta a novo lote de restituição do Imposto de Renda."
+    },
+    {
+      "ts": "2026-12-22T13:46:00.212Z",
+      "acao": "ajuste: Algumas notícias foram CORTADAS pelo editor e não existem mais. Monte o giro só com as notícias da lista, com abertura n"
+    },
+    {
+      "ts": "2026-12-22T13:47:01.099Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-22T13:47:06.167Z",
+      "acao": "revisor: cortou Defesa Civil emite alerta para tempestades severas no início do verão em São Paulo."
+    },
+    {
+      "ts": "2026-12-22T13:47:06.167Z",
+      "acao": "revisor: descartar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-22T13:47:06.168Z",
+      "acao": "descartada pelo editor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: CENA 2 (notícia 2): na CENA 2, remova a menção à data exacta e à fonte para evitar repetição e manter a fluidez do roteiro.",
+      "revisor: CENA 3 (notícia 2): na CENA 3, reescreva a explicação sobre os temporais isolados para evitar repetição da CENA 1.",
+      "revisor: CENA 4 (notícia 2): na CENA 4, elimine esta cena pois repete informações já ditas nas cenas anteriores sobre o mesmo assunto."
+    ],
+    "decisao": "descartar",
+    "motivos": [
+      "detalhe sem fonte: cena 1: A Defesa Civil emitiu um alerta oficial",
+      "detalhe sem fonte: cena 1: chegada de pancadas de chuva forte",
+      "detalhe sem fonte: cena 3: o que significa que podem atingir diferentes localidades de maneira pontual no estado",
+      "impacto sem fonte: cena 4: Para quem está em São Paulo, o comunicado traz a informação oficial sobre o clima",
+      "depois do corte sobraram só 0 notícia(s)"
+    ],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (3 problemas)",
+      "ajustar (1 problema)",
+      "cortar (2 problemas)",
+      "ajustar (4 problemas)",
+      "cortar (4 problemas)",
+      "descartar"
+    ],
+    "em": "2026-12-22T13:47:06.167Z"
+  },
+  "versao": 5,
+  "cortadas": [
+    {
+      "n": 1,
+      "assunto": "Receita Federal libera consulta a novo lote de restituição do Imposto de Renda.",
+      "manchete": "Receita abre consulta a lote da malha fina do Imposto de renda",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda",
+      "veiculo": "Agência Brasil",
+      "editoria": "economia",
+      "motivos": [
+        "detalhe sem fonte: notícia 1: O valor total somado chega a quatrocentos e noventa e oito milhões e quinhentos mil reais.",
+        "impacto sem fonte: notícia 1: Vale lembrar que este é um lote residual para acertar pendências."
+      ]
+    },
+    {
+      "n": 2,
+      "assunto": "Defesa Civil emite alerta para tempestades severas no início do verão em São Paulo.",
+      "manchete": "Defesa Civil emite alerta para temporais nos primeiros dias de verão em SP",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWmxSOHNRcDZVdzZVN05LZGZkVTVFbXQ1dHpYVnI1TWV6bE00YzRLejJYbUd0RS1wU2xtTmk1b3ZLd19VWnJYQjJ1T3BmS3F6SFRMTlJWcENDQjdRT2YwVVc4a3B6Y1N2VVNTRnQ1c19VRFB0cTV2eVlyRlp1aHBCcHhZU2tEbC11azBZWGZweUMxa0N3Y0U3MHRuUlkzdi16dF9KN1J2TUlBV3RhU2VJcEhxRldEeHV0amUzb1dHdGMtUkY3Q096cktSYVJISFo4YXdiWDlGV2JSNHAyanc?oc=5",
+      "veiculo": "UOL Notícias",
+      "editoria": "Brasil",
+      "motivos": [
+        "detalhe sem fonte: cena 1: A Defesa Civil emitiu um alerta oficial",
+        "detalhe sem fonte: cena 1: chegada de pancadas de chuva forte",
+        "detalhe sem fonte: cena 3: o que significa que podem atingir diferentes localidades de maneira pontual no estado",
+        "impacto sem fonte: cena 4: Para quem está em São Paulo, o comunicado traz a informação oficial sobre o clima"
+      ]
+    }
+  ],
+  "cortes": 2
+}
