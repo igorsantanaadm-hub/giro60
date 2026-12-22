@@ -141,3 +141,7 @@
 
 ## 22/12/2026 — estoque de reserva com fotos
 - No estoque nenhuma editoria vira cartão: um tema de economia saía com as 4 partes iguais, sem foto (G261222-1).
+
+## 22/12/2026 — reserva: intervalo de tempo inventado não passa
+- V261222-4 disse que a taça foi achada "meses depois" do roubo; os fatos só diziam "meses antes da Copa". O editor (IA) não viu.
+- Agora o código compara "dias/meses/anos depois ou antes" com os fatos checados; sem base, manda corrigir ou troca de tema. Vale só no estoque.
