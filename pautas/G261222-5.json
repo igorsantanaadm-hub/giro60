@@ -1,7 +1,7 @@
 {
   "id": "G261222-5",
   "criada_em": "2026-12-22T18:37:32.815Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -499,6 +499,18 @@
     {
       "ts": "2026-12-22T18:57:45.928Z",
       "acao": "revisor: refazer vídeo (no vídeo: 00:37 a imagem do Canada tem texto sobreposto ilegivel ao fundo.)"
+    },
+    {
+      "ts": "2026-12-22T19:06:19.421Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-22T19:06:19.424Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-22T19:06:19.426Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -549,12 +561,106 @@
     ],
     "sem_imagem": []
   },
-  "imagens_refazer": [
-    3
-  ],
   "imagens_recusadas": [
     "pixabayv:174006",
     "openverse:88d7f5db-447e-4ecc-9618-4ef3519b7ade",
     "openverse:6ead1f8e-e76b-4771-8da1-1da5df5cd6dc"
-  ]
+  ],
+  "video": {
+    "produzido_em": "2026-12-22T19:06:19.421Z",
+    "duracao": 64.75,
+    "tamanho_mb": 9.5,
+    "file_id": "BAACAgEAAxkDAAIBVmsqyijhPmGE_p3g_dgYCCPQGSlwAAIUCQACxVFQRcOOWpEgSHH9PQQ",
+    "telegram_msg": 342,
+    "prompts": [
+      "cardiologist examining medical chart",
+      "heart health checkup",
+      "cardiologist examining medical chart",
+      "canadian flag money banknotes",
+      "canadian flag money banknotes",
+      "canadian flag money banknotes"
+    ],
+    "minutos_producao": 5.2,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "pixabayv:144001",
+          "banco": "video",
+          "credito": "Pixabay / blackmarketmusic",
+          "ia": false,
+          "video": true,
+          "do_acervo": true
+        },
+        {
+          "id": "pixabay:4820535",
+          "banco": "pixabay",
+          "credito": "Pixabay / Myriams-Fotos",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        },
+        {
+          "id": "pixabay:1953179",
+          "banco": "pixabay",
+          "credito": "Pixabay / Myriams-Fotos",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        }
+      ],
+      [],
+      [
+        {
+          "id": "pixabayv:174007",
+          "banco": "video",
+          "credito": "Pixabay / Amorn_mimi",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:d50ed88f-90c5-4e86-ab6f-1fe6c536aa56",
+          "banco": "openverse",
+          "credito": "matt.boman / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:57d9abf8-cec2-4013-bdc2-c0211f0131d6",
+          "banco": "openverse",
+          "credito": "Christopher Policarpio / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      []
+    ],
+    "creditos": [
+      "Pixabay / blackmarketmusic",
+      "Pixabay / Myriams-Fotos",
+      "Pixabay / Amorn_mimi",
+      "matt.boman / CC BY 2.0",
+      "Christopher Policarpio / CC BY 2.0"
+    ],
+    "aprovado_em": "2026-12-22T19:06:19.424Z"
+  },
+  "mensagens": [
+    342
+  ],
+  "revisor_agendar": "2026-12-22T19:06:19.426Z"
 }
