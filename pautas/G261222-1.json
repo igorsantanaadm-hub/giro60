@@ -1,13 +1,12 @@
 {
   "id": "G261222-1",
   "criada_em": "2026-12-22T12:53:25.853Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "atemporal",
-  "reserva": true,
   "edicao": {
     "nome": "reserva",
     "texto": "reserva",
-    "publicar_em": null,
+    "publicar_em": "2026-12-22T10:30:00.000Z",
     "formato": "atemporal"
   },
   "vence_em": "2027-02-05T12:53:25.853Z",
@@ -319,6 +318,38 @@
     {
       "ts": "2026-12-22T12:54:03.875Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-22T12:56:20.520Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-22T12:56:20.523Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-22T12:56:20.525Z",
+      "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-22T12:56:48.813Z",
+      "acao": "reserva usada no horário de 2026-12-22T10:30:00.000Z"
+    },
+    {
+      "ts": "2026-12-22T12:57:03.315Z",
+      "acao": "tiktok agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-22T12:57:06.369Z",
+      "acao": "youtube agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-22T12:57:42.457Z",
+      "acao": "publicado no instagram"
+    },
+    {
+      "ts": "2026-12-22T12:57:50.507Z",
+      "acao": "publicado no facebook"
     }
   ],
   "revisor": {
@@ -336,5 +367,65 @@
   },
   "versao": 2,
   "aprovada_em": "2026-12-22T12:53:25.853Z",
-  "producao_pedida": "2026-12-22T12:53:25.853Z"
+  "producao_pedida": "2026-12-22T12:53:25.853Z",
+  "video": {
+    "produzido_em": "2026-12-22T12:56:20.520Z",
+    "duracao": 39.875,
+    "tamanho_mb": 2.4,
+    "file_id": "BAACAgEAAxkDAAIBUGsqc3PxCxk6r14QSTfBfS97bJmMAAKwCAACxVFQRUmRYpUTae1ZPQQ",
+    "telegram_msg": 336,
+    "prompts": [],
+    "minutos_producao": 1.1,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "creditos": [],
+    "aprovado_em": "2026-12-22T12:56:20.523Z"
+  },
+  "mensagens": [
+    336
+  ],
+  "usada_no_lugar": "2026-12-22T10:30:00.000Z",
+  "buffer_auto": {
+    "tiktok": {
+      "id": "6b2a73957e85aa5318d61daf",
+      "quando": null,
+      "conta": "canalgiro60",
+      "criado_em": "2026-12-22T12:57:03.315Z"
+    },
+    "youtube": {
+      "id": "6b2a73a07e85aa5318d62241",
+      "quando": null,
+      "conta": "Giro 60",
+      "criado_em": "2026-12-22T12:57:06.369Z"
+    }
+  },
+  "redes": {
+    "instagram": {
+      "id": "18080267723477738",
+      "permalink": "https://www.instagram.com/reel/DhQGtjchSlU/",
+      "quando": "2026-12-22T12:57:35+0000"
+    },
+    "facebook": {
+      "id": "1914699602856509",
+      "permalink": "https://www.facebook.com/reel/1914699602856509/",
+      "quando": "2026-12-22T12:57:50.507Z"
+    }
+  }
 }
