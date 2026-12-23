@@ -1,27 +1,27 @@
 {
-  "atualizado_em": "2026-12-23T07:35:01.614Z",
+  "atualizado_em": "2026-12-23T08:45:51.501Z",
   "cotas": [
     {
       "nome": "Texto (Gemini)",
-      "usado": 145,
+      "usado": 15,
       "limite": null,
       "unidade": "pedidos",
-      "zera_em": "2026-12-23T08:00:00.000Z",
+      "zera_em": "2026-12-24T08:00:00.000Z",
       "esgotada_em": null,
       "conta": "gemini-3364c6"
     },
     {
       "nome": "Voz (Gemini TTS)",
-      "usado": 7,
+      "usado": 0,
       "limite": null,
       "unidade": "pedidos",
-      "zera_em": "2026-12-23T08:00:00.000Z",
+      "zera_em": "2026-12-24T08:00:00.000Z",
       "esgotada_em": null,
       "conta": "gemini-3364c6"
     },
     {
       "nome": "Busca (Tavily)",
-      "usado": 328,
+      "usado": 348,
       "limite": 1000,
       "unidade": "créditos",
       "zera_em": "2027-01-01T00:00:00.000Z",

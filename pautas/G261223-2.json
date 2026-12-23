@@ -1,0 +1,680 @@
+{
+  "id": "G261223-2",
+  "criada_em": "2026-12-23T08:37:30.622Z",
+  "status": "descartada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2026-12-23T10:30:00.000Z",
+    "largada": "2026-12-23T08:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-23T17:37:30.622Z",
+  "tema": "Ator e diretor Clint Eastwood morre aos anos · Brasil termina 2026 com onda de calor extremo e temperaturas acima da média · Goiás confirma a primeira morte por mpox e total chega a seis no Brasil · Brasil e Estados Unidos chegam a acordo e encerram impasse diplomático",
+  "noticias": [
+    {
+      "manchete": "Morre Clint Eastwood, titã da história do cinema",
+      "veiculo": "UOL Notícias",
+      "link": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/23/morre-clint-eastwood-tita-da-historia-do-cinema.htm",
+      "assunto": "Ator e diretor Clint Eastwood morre aos anos",
+      "editoria": "cultura",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O ator e diretor Clint Eastwood morreu aos 96 anos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7
+            ],
+            "independentes": 6,
+            "oficial": false,
+            "veiculos": [
+              "hypebeast.com",
+              "folhadematogrosso.com.br",
+              "Exame",
+              "ig.com.br",
+              "pagina1.com.br",
+              "passandoaregua.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A morte ocorreu na terça-feira, 22 de dezembro de 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "folhadematogrosso.com.br",
+              "Exame"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O falecimento aconteceu em Carmel, na Califórnia.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Exame"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Clint Eastwood foi vencedor de quatro prêmios Oscar.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              4,
+              7
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "hypebeast.com",
+              "Terra",
+              "passandoaregua.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O ator, diretor e produtor norte-americano Clint Eastwood morreu aos 96 anos.",
+        "ressalvas": "Nenhuma ressalva relevante.",
+        "lados": "",
+        "data_do_fato": "22/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato é recente, amplamente confirmado por múltiplas fontes e sem contradições.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Clint Eastwood, lendário ator e diretor de 'Dirty Harry' e 'Unforgiven', morre aos 96 anos",
+          "url": "https://hypebeast.com/pt/2026/12/clint-eastwood-legendary-movie-actor-director-dies-at-96",
+          "dominio": "hypebeast.com",
+          "data": "Wed, 23 Dec 2026 04:00:00 GMT",
+          "trecho": "Clint Eastwood, lendário ator e diretor de 'Dirty Harry' e 'Unforgiven', morre aos 96 anos: Vencedor de quatro prêmios Oscar, o cineasta e ícone das telonas",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Morre Clint Eastwood, lenda de Hollywood e maior ícone do faroeste, aos 96 anos",
+          "url": "https://folhadematogrosso.com.br/famosos/morre-clint-eastwood-lenda-de-hollywood-e-maior-icone-do-faroeste-aos-96-anos",
+          "dominio": "folhadematogrosso.com.br",
+          "data": "Wed, 23 Dec 2026 04:00:00 GMT",
+          "trecho": "O cinema mundial perdeu um de seus maiores representantes. O ator, diretor e produtor norte-americano Clint Eastwood morreu nesta terça-feira (22 de",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Clint Eastwood morre aos 96 anos; conheça a trajetória do ...",
+          "url": "https://exame.com/pop/clint-eastwood-morre-aos-96-anos-conheca-a-trajetoria-do-astro-de-hollywood",
+          "dominio": "exame.com",
+          "data": "Wed, 23 Dec 2026 02:00:00 GMT",
+          "trecho": "Clint Eastwood, um dos nomes mais conhecidos de Hollywood, morreu na terça-feira, 22, em Carmel, na Califórnia, aos 96 anos. A informação foi confirmada por",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Clint Eastwood soma quatro estatuetas competitivas do Oscar e tributo por conjunto da obra",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUWZydnRvY3kyQ2dUYnZUaHNqelg3QlZXc3lCRHpBVW84LWlRZ09HUzVSVFFYc3dWV2FDUjdKM3o2R2FxckFsaUZMdndPaXRHaU5qdHV4eFFMZDB1Nk5McTZSOGYwaV8zSUxDdWJOSklJWG04bEdyX0FsVkZod0QwVy1TaW5jOWg1cldiRUpfV1h4anJ5bEtKNWVvd0l2WWNJZFBKQjY4azZkZzFGMjhIa1EyWWw1dEhlTGRyYk9kQ3hrUHdMQU12LVIzM1lLMVdDYmJqNnBpSWlzWlUzRGt2ejZkWFU2cVRSd0xQajk2eWZiaVVKaHp4RE13aEhZZkU?oc=5",
+          "dominio": "terra.com.br",
+          "data": "2026-12-23",
+          "trecho": "Clint Eastwood soma quatro estatuetas competitivas do Oscar e tributo por conjunto da obra",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Morre Clint Eastwood, titã da história do cinema",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMUNGbTM0d1YtRlJoSzRBcUVWRGFXYzlMV2Y1eTVRNUdOQ1FJcFk2T1RTTEsxT0VvZ1hkTVI3ZnpuOXVFRzJRT2RORzZVV0pDOGljSGJ6Wm04eDBaZU4xdVQzeVpZZUNKbDZOOUYzSkdNaDZ4SGNsSURnSTdFcjR1eUhyNk9mUzdIeUktLV8xeTluRjhtU2RMdTIxQzlOSVhDWDZOY244UVhmWHZT?oc=5",
+          "dominio": "ultimosegundo.ig.com.br",
+          "data": "2026-12-23",
+          "trecho": "Morre Clint Eastwood, titã da história do cinema",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Ator e diretor Clint Eastwood morre aos 96 anos e deixa legado no cinema",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOHY1MHVWOS0wdnc1blFzcUhsSm1zV2dNMlQ5TXhXTW12MmZZdmJXNjBqZjREVi1pb1lPRjBYYWJiNzR2c3JKY21wbTEyMjhFc2U1R0h5V3ZHQnhBeTNSWnFOMXFSV2VSNF85SGNmM20wOTFoRUR6bENTX1AyeTFfRHloZjJ4amNNRFA5bS05Z3N2ZFBTVXNpbzR5MWZCUVMtVnhXYjU3ZEtEM3M?oc=5",
+          "dominio": "pagina1.com.br",
+          "data": "2026-12-23",
+          "trecho": "Ator e diretor Clint Eastwood morre aos 96 anos e deixa legado no cinema",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Morre Clint Eastwood, ator e diretor vencedor de quatro Oscars, aos 96 anos, segundo jornal",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOR3hhMXZtS0kxQmhGelFodndSdWtGQnJUeEhaMXlnZDctdVUzMnJhaVVwNXZuTVQwdXplUTk3MWZ5YkV2NnNrVmNmbzZwZE5CYl9PRG5xcGF5THNObTVONnVtRzNGT09sMHNmU2NQQWhCNlBNMnFyY3JqY3BTX05zQWZCTUQwOVpfRTFrT0F6M293SDVhb3hDVHBEc1VMZ2RfbHRVNV9uQkJzTEN2LVJQUFVQeU52Z3ViQnZ6UDFuNXU1dVBKWGM4VmNJdkprSWdsdlE?oc=5",
+          "dominio": "passandoaregua.com.br",
+          "data": "2026-12-23",
+          "trecho": "Morre Clint Eastwood, ator e diretor vencedor de quatro Oscars, aos 96 anos, segundo jornal",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Brasil termina 2026 com onda de calor e temperaturas até 7°C acima da média",
+      "veiculo": "Climatempo",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNHNBb3hSeFZBQU5iQXl5UGxpbkFhemdvV3J1UlBBQ2dWWTV1bEhmdFJVUXlrZjB0c2pQbmtXWWRkOWk2YjZzYzF1bjFWVGU5RVpCN0NGNlhQanZzUE0yV2ktb29zNmlKemxuSC0zcGFvZXpleFhuN29teUVyd1JOR0kwRl9IRmlmSkhfMlk1cXhFczhXQlNXOUJXNU1WMzRGd242Yjk2SURKQWR6WEZkODBMYXUwd3doYnc?oc=5",
+      "assunto": "Brasil termina 2026 com onda de calor extremo e temperaturas acima da média",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Brasil termina 2026 com uma onda de calor e temperaturas até 7°C acima da média, segundo o Climatempo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              5
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "mundoba.com.br",
+              "inmet.gov.br",
+              "climatempo.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Em Barreiras (BA), as temperaturas máximas chegaram a ficar 7,6°C acima da média climatológica durante onda de calor.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "mundoba.com.br",
+              "inmet.gov.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Em Salinas (MG), a diferença de temperatura máxima alcançou 8,6°C acima da média.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "mundoba.com.br",
+              "inmet.gov.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Brasil enfrenta uma onda de calor com temperaturas ficando até 7°C acima da média no final de 2026, conforme previsões e dados meteorológicos.",
+        "ressalvas": "O valor exato da anomalia varia conforme a localidade monitorada.",
+        "lados": "",
+        "data_do_fato": "23/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente, apoiado por dados oficiais do Inmet e reportado por múltiplos veículos de imprensa.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Barra e Correntina registram 40,4°C e estão entre as cidades mais quentes do Brasil",
+          "url": "https://mundoba.com.br/bahia/barra-e-correntina-registram-404c-e-estao-entre-as-cidades-mais-quentes-do-brasil",
+          "dominio": "mundoba.com.br",
+          "data": "Mon, 21 Dec 2026 08:00:00 GMT",
+          "trecho": "Barra e Correntina registram 40,4°C e estão entre as cidades mais quentes do Brasil Onda de calor atinge o interior da Bahia, enquanto previsão aponta temperaturas acima da média em todo o Nordeste durante o verão. Foto: Alexandre Santos/MundoBA [...] Segundo o Inmet, uma onda de calor é caracterizada pela ocorrência de temperaturas máximas pelo menos 5°C acima da média climatológica durante cinco dias consecutivos ou mais. [...] Verão deve ter temperaturas acima da média O verão no Hemisfério Sul começa nesta segunda-feira (21), às 17h50, e termina em 20 de março de 2027. A previsão climática para janeiro, fevereiro e março, elaborada pelo Inmet, pelo Centro de Previsão de Tempo e Estudos Climáticos (CPTEC/Inpe) e pela Fundação Cearense de Meteorologia e Recursos Hídricos (Funceme), indica temperaturas acima da média em quase todo o Brasil.",
+          "completo": "Barra e Correntina registram 40,4°C e estão entre as cidades mais quentes do Brasil Onda de calor atinge o interior da Bahia, enquanto previsão aponta temperaturas acima da média em todo o Nordeste durante o verão. Foto: Alexandre Santos/MundoBA Barra e Correntina, no interior da Bahia, registraram 40,4°C neste sábado (19) e ficaram entre as cidades com as maiores temperaturas do Brasil. Os dois municípios baianos aparecem empatados na segunda posição do ranking nacional divulgado pelo Instituto Nacional de Meteorologia (Inmet). O primeiro lugar ficou com Santa Rosa, no Rio Grande do Sul, onde os termômetros marcaram 41,5°C, segundo o jornal Correio. Calor extremo atinge o interior da Bahia A onda de calor ganhou intensidade entre os dias 16 e 17 de dezembro. Na quarta-feira (16), seis localidades monitoradas pelo Inmet registraram temperaturas iguais ou superiores a 40°C. No dia seguinte, o número subiu para 16. Entre os municípios baianos que ultrapassaram essa marca na quinta-feira (17), Barra registrou 40,5°C, enquanto Correntina chegou a 40,4°C. Barreiras também enfrentou calor intenso, com 40,2°C. Brumado e Ribeira do Amparo completaram a lista de cidades que superaram os 40°C. Em Barreiras, o fenômeno já durava 11 dias consecutivos até quinta-feira (17). No período, as temperaturas máximas chegaram a ficar 7,6°C acima da média climatológica. Em Salinas, Minas Gerais, a diferença alcançou 8,6°C. Segundo o Inmet, uma onda de calor é caracterizada pela ocorrência de temperaturas máximas pelo menos 5°C acima da média climatológica durante cinco dias consecutivos ou mais. Verão deve ter temperaturas acima da média O verão no Hemisfério Sul começa nesta segunda-feira (21), às 17h50, e termina em 20 de março de 2027. A previsão climática para janeiro, fevereiro e março, elaborada pelo Inmet, pelo Centro de Previsão de Tempo e Estudos Climáticos (CPTEC/Inpe) e pela Fundação Cearense de Meteorologia e Recursos Hídricos (Funceme), indica temperaturas acima da média em quase todo o Brasil. No Nordeste, a expectativa é de calor acima do normal em todos os estados. Os desvios podem ultrapassar 2°C no Maranhão, Piauí, Ceará, oeste da Paraíba, Pernambuco e norte da Bahia. No centro do Maranhão, as temperaturas podem ficar até 3°C acima da média. A previsão de chuvas apresenta diferenças dentro da região. Os volumes devem ficar abaixo da média no norte do Nordeste e acima do esperado na parte sul. No sul da Bahia, o acumulado pode superar a média histórica em até 200 milímetros. O prognóstico também aponta influência do El Niño durante a estação. Em novembro, a temperatura da superfície do mar na região Niño 3.4, utilizada para monitorar o fenômeno, ficou 2,29°C acima da média pelo índice relativo. A expectativa é que o El Niño alcance sua maior intensidade durante o verão.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Temperaturas elevadas no Nordeste e Sudeste. Onda de calor é confirmada em áreas da Bahia e de Minas Gerais",
+          "url": "https://portal.inmet.gov.br/noticias/temperaturas-elevadas-no-nordeste-e-sudeste-onda-de-calor-%C3%A9-confirmada-em-%C3%A1reas-da-bahia-e-de-minas-gerais",
+          "dominio": "portal.inmet.gov.br",
+          "data": "Sat, 19 Dec 2026 08:00:00 GMT",
+          "trecho": "Temperaturas elevadas no Nordeste e Sudeste. Onda de calor é confirmada em áreas da Bahia e de Minas Gerais Image 1 Figura 1 – Temperatura máxima registrada nas estações meteorológicas do INMET na quinta-feira, 17 de dezembro de 2026. Onda de calor Até quinta-feira (17), a onda de calor já havia sido confirmada em cinco estações meteorológicas do INMET, localizadas no oeste da Bahia e no norte de Minas Gerais. Em Barreiras (BA), o episódio já se estendia por 11 dias consecutivos, com anomalia de temperatura máxima de até 7,6 °C acima da média climatológica. [...] Fonte: INMET. Desde 9 de dezembro de 2026, o Instituto Nacional de Meteorologia (INMET) mantém aviso vermelho de onda de calor para áreas do extremo oeste da Bahia e municípios de Minas Gerais, Goiás, Tocantins e Piauí próximos à divisa com a Bahia. O aviso indica grande perigo à saúde em razão da persistência de temperaturas pe",
+          "completo": "Portal do Governo Brasileiro Ir para o conteúdo 1 Ir para o menu 2 Ir para o rodapé 3 Sobre o INMET Imprensa Mapa do Site Fale Conosco Webmail Instituto Nacional de MeteorologiaMinistério da Agricultura e Pecuária INMET TV Instagram Twitter Alert-AS RSS Flickr Tempo Previsão de Tempo Por Capital Por Email Análise Sinótica Boletim Técnico Condições de Tempo nas Capitais Mapas das Condições Mapa de Precipitação Acumulada Mapas de Anomalia Diárias Mapa de Geadas Valores Extremos Maiores Precipitações Registradas em 24h Maiores Temperaturas Registradas em 24h Menores Temperaturas Registradas em 24h Menores Umidades Registradas em 24h Radar Clima Previsão Climática Precipitação Temperatura Monitoramento Precipitação Temperatura Temperatura da Superfície do Mar Normais Climatológicas Mapas Variações Climáticas Gráficos Downloads Dados Meteorológicos Banco de Dados Meteorológicos Histórico Cartas Sinóticas Catálogo de Estações Estações Automáticas Estações Convencionais Históricos de Dados Meteorológicos Mapa de Estações Meteorológicas Tabela de Dados das Estações Gráficos Diários de Estações Gráficos Horários de Estações Automáticas Gráficos Anuais de Estações Automáticas Sondagem Satélites Risco de Incêndio Previsão Numérica Mapas Meteogramas Sisdagro Sobre Sisdagro Monitoramento Balanço Hídrico Balanço Hídrico de Cultivo Perda de Produtividade com Irrigação Balanço Hídrico Sequencial Mapas de BH - Diário Mapas de BH por período (Valor Acumulado) Mapas de BH por período (Média) Conforto Térmico Bovino Gráfico - CTB Mapa - CTB Graus Dia Climatologia B.H. Climatológico Decendial B.H. Climatológico Mensal Dias Aptos de Manejo de Solo CVEM Publicações Boletins Agroclimatológicos Prognóstico Climático INPE/INMET/FUNCEME Notas Técnicas Informativos Publicações Digitais Sobre Sobre o INMET Diretor do INMET Quem é quem Parceiros Transparência Pública Processos de Contas Anuais Acesso à Informação Planejamento Estratégico Informações Agendar Visitas Carta de Serviços ao Cidadão Acordo Cooperação Técnica Acordos Vigentes Acordos Encerrados Contratos Termos de Referência Contratos Encerrados Contratos Vigentes Galeria Glossário Manuais Notícias Ouvidoria Sobre Meteorologia Vídeos Fale Conosco Relatórios TCU Temperaturas elevadas no Nordeste e Sudeste. Onda de calor é confirmada em áreas da Bahia e de Minas Gerais Onda de calor já foi confirmada em cinco estações meteorológicas do INMET, enquanto o número de localidades com temperaturas iguais ou superiores a 40 °C subiu de 6 para 16 entre quarta (16) e quinta-feira (17). Publicado em 18/12/2026 12h08 . Última modificação 18/12/2026 12h15 . Tweet A onda de calor que atinge áreas do oeste da Bahia e do norte de Minas Gerais já foi confirmada em cinco estações meteorológicas do Instituto Nacional de Meteorologia (INMET). A intensidade e abrangência do calor extremo, aumentou bastante entre quarta-feira (16) e quinta-feira (17). Enquanto seis localidades haviam registrado temperaturas maiores ou iguais a 40 °C na quarta-feira, na quinta-feira esse número subiu para 16. Previsão indica que temperaturas seguirão elevadas. Temperaturas extremas As temperaturas observadas na quinta-feira (17) evidenciam a abrangência do calor extremo. Entre as localidades monitoradas por estações meteorológicas pelo INMET, 16 registraram temperaturas máximas iguais ou superiores a 40 °C. O maior valor foi observado em Oeiras (PI), com 41,5 °C, seguido por São João do Piauí (PI), com 41,2 °C. Também foram registrados 40,9 °C em Pão de Açúcar (AL), 40,6 °C em Jaguaribe (CE), 40,5 °C em Barra (BA), 40,4 °C em Picos (PI), Piranhas (AL) e Correntina (BA), 40,3 °C em Paulistana (PI), 40,2 °C em Barreiras (BA), Brumado (BA) e Nova Porteirinha (MG), e 40,1 °C em Cabrobó (PE) e Ribeira do Amparo (BA). Já em Castelo do Piauí (PI) e Salinas (MG), as máximas chegaram a 40,0 °C. A análise espacial, apresentada na Figura 1, mostra que os registros de temperaturas iguais ou superiores a 40 °C na quinta-feira (17) se concentraram principalmente ao longo do vale do rio São Francisco, desde o norte de Minas Gerais até o oeste e o norte da Bahia, além de áreas de Sergipe, Alagoas, Pernambuco e Ceará. Também se destaca uma área de ocorrência de temperaturas elevadas entre o centro e o sudeste do Piauí. Image 1 Figura 1 – Temperatura máxima registrada nas estações meteorológicas do INMET na quinta-feira, 17 de dezembro de 2026. Onda de calor Até quinta-feira (17), a onda de calor já havia sido confirmada em cinco estações meteorológicas do INMET, localizadas no oeste da Bahia e no norte de Minas Gerais. Em Barreiras (BA), o episódio já se estendia por 11 dias consecutivos, com anomalia de temperatura máxima de até 7,6 °C acima da média climatológica. Em Montes Claros (MG), duas estações registraram sete dias consecutivos nessa condição, assim como uma estação em Espinosa (MG). Já em Salinas (MG), foram contabilizados seis dias consecutivos, com a maior anomalia de temperatura máxima entre as estações analisadas: 8,6 °",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "'Ápice do El Niño': Verão começa com onda de calor e previsão de temporais; veja o que esperar da estação em cada região",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPcjd1bDk4OFFxdDdiaG5YVjdrdDFDbk80aldJckNjYnZIN0pJSnZjV1g5VHlJUm1IY3UyQzgyOVdYaVJSQTh3c1ZqdVVweU5VZDE1M1k0ZTRILTJ4dFVVWTBiLXJscHN2NzFnVmoyZ3hwMjBidk1XZ2hibHd3TmRnUTUwX21tS2M4Tmk1bG85dDBOelRjcExiQm91ZndleHVkbnU2aXV5dkpnQm1RaERITXVvZmxYUDdwZWh6WjVlTE56ZTF0UXlTLW53YVRXUlZ2eUcxSXRVdUF3X3M4X3RYRWhFcjgxdDItcV8xMV9VQ0JsMWIzLUQyNzVwN2pkTTlhdnMydmxSR3NHdHQt0gGbAkFVX3lxTFBMTWUzOUxaMjk2WUR6dWg4ZXlrQ0tzR0N6SGtCbEJCSkdnMnNyYVJMMmYyT3RIR1c1TjZpdWo4UzJ2TnJudEwwYVJXMXdoOTdhaUg3bTBUOHp5YWc0WjdBZXNsU3JBQUQ2cmdQbm16RmZvMjEwS0tySTZiSTdnRk5vbGh6bmh3S0Y4bkJxNFdtMWFrSkotOTA0ZzNHSVA1ay1NUmhwWHNMTjdWRWM2WWdMMk5zTWlGd0lzTTJEOU1WMzFMLXlWZ3NWdHd2T1phbGlWWDRzRjltck04bEVvWk1NZzVKM2tfbXRlOGF1ZXRXeFVvVFZsVzZpYW51NjU2QV9lVnNKc2QxckdpLTlHbDlyLU11SVVKTzFzaEk?oc=5",
+          "dominio": "oglobo.globo.com",
+          "data": "2026-12-22",
+          "trecho": "'Ápice do El Niño': Verão começa com onda de calor e previsão de temporais; veja o que esperar da estação em cada região",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Onda de calor atinge 15 estados e o DF com máximas até 7°C acima da média",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOR3NUMHN1dV9HY3pIYjlIZTlveXE5M0ZueWwyZmhFT2N4b0VKZVMyZGtWalNIcjlIajRsY0tuM3lTazRDVGN0MTZZMzVQbG1aYmZMNzR1VnhvTjBlQjZJUVhQLVI3R21yVjBIV3YxdnVhanFSRkJFd2oxTVZ6dUpVTExrb0JNZlBJZnR4bkxNMFA3U2dFYnhUdXVMbWtWTHRaY3VFbVM0THotY2ZqN0FqaWc1TzhzQjhpYXdPVW1Oc3NEei1lSTB4QlFYdWZFZmUzY3VQVU9aMlphcGh5cVd5NW5VaUpIUFcxZE8wRGpTUEhJY1BYVjRLU2JjOA?oc=5",
+          "dominio": "terra.com.br",
+          "data": "2026-12-22",
+          "trecho": "Onda de calor atinge 15 estados e o DF com máximas até 7°C acima da média",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Brasil termina 2026 com onda de calor e temperaturas até 7°C acima da média",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNHNBb3hSeFZBQU5iQXl5UGxpbkFhemdvV3J1UlBBQ2dWWTV1bEhmdFJVUXlrZjB0c2pQbmtXWWRkOWk2YjZzYzF1bjFWVGU5RVpCN0NGNlhQanZzUE0yV2ktb29zNmlKemxuSC0zcGFvZXpleFhuN29teUVyd1JOR0kwRl9IRmlmSkhfMlk1cXhFczhXQlNXOUJXNU1WMzRGd242Yjk2SURKQWR6WEZkODBMYXUwd3doYnc?oc=5",
+          "dominio": "climatempo.com.br",
+          "data": "2026-12-23",
+          "trecho": "Brasil termina 2026 com onda de calor e temperaturas até 7°C acima da média",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Onda de calor pode levar temperaturas a quase 40°C no Natal e no Réveillon; veja regiões afetadas",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMW9jbE5DMDhibXM0cEVRVm1EeEhRS1hGbl9lZ3hjOGxRZWZla2pycWk1Z2ZZazlHNllucG90eGxUVjFQeFlycGNYWG5TUWh0dEJfZ21hZmhMbTMzcTdkcTh4MzNGWVpJOGIxS3NwLXVINjBpcjF0Y2ZDU0RYTWVvU2ZmcUh1OFQwSXpOVmR0U2F0dEZsYmhjZVNYdnJhOHVLa0F0aWFELXVVRF9kX2FKd2N0WG5fd1NLZGNDYUlQZ0VtMWQxSEZTeDRnYkpweVB6SlBz?oc=5",
+          "dominio": "canalmynews.com.br",
+          "data": "2026-12-22",
+          "trecho": "Onda de calor pode levar temperaturas a quase 40°C no Natal e no Réveillon; veja regiões afetadas",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Goiás confirma a primeira morte por Mpox e Brasil já chega a 6 óbitos",
+      "veiculo": "CNN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaVhlZGVhRk9Od1IxR0l1T0ZtTVdUN3RaeDVrS1BpMWVITFR6S05ybXhJejZya1ZidVdvUHRiN29GdE1zYlVnOWxTSy1CSG5LOEhOYzhoRHdoeXo3RGlNUENycWQxU2dQREVidzZ4ZHQyU2NqanNrZ0FMalZ4dTBjR2U0dmFQSUFDdFNYTy1pTnZkS0Vab0U4aUhmbEtsenJQWDk1bHBITFY?oc=5",
+      "assunto": "Goiás confirma a primeira morte por mpox e total chega a seis no Brasil",
+      "editoria": "saúde e ciência",
+      "nota": 9,
+      "violencia": true,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O estado de Goiás confirmou a primeira morte por mpox.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "SBT News",
+              "g1",
+              "clicrbs.com.br"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "Com este óbito, o Brasil chega a um total de 6 mortes pela doença.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "SBT News"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "Goiás confirmou a primeira morte por mpox e o total de óbitos no Brasil chegou a seis.",
+        "ressalvas": "Matérias fornecidas são apenas manchetes e não detalham o perfil do paciente ou data exata do óbito.",
+        "lados": "",
+        "data_do_fato": "22/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas manchetes de diferentes veículos de imprensa e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Goiás confirma a primeira morte por Mpox e Brasil já chega a 6 óbitos",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaVhlZGVhRk9Od1IxR0l1T0ZtTVdUN3RaeDVrS1BpMWVITFR6S05ybXhJejZya1ZidVdvUHRiN29GdE1zYlVnOWxTSy1CSG5LOEhOYzhoRHdoeXo3RGlNUENycWQxU2dQREVidzZ4ZHQyU2NqanNrZ0FMalZ4dTBjR2U0dmFQSUFDdFNYTy1pTnZkS0Vab0U4aUhmbEtsenJQWDk1bHBITFY?oc=5",
+          "dominio": "cnnbrasil.com.br",
+          "data": "2026-12-22",
+          "trecho": "Goiás confirma a primeira morte por Mpox e Brasil já chega a 6 óbitos",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 2,
+          "titulo": "Goiás confirma primeira morte por Mpox; Brasil soma 6 óbitos",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSm1peS1aN1liam1maG5SdWp6SVY0aGg4SWwxNGVwM19SYkJaOVBXamdrMkd4TDRRaERpMmJjSHNZbjZPcV9LUldRUk1MejFoaUJ4NXNhNHBRVDZfcFd6N053dmYtbWI4SDVTUV9GV3J2U29LbWtVTmtWcWhoei16b0xHNlMzRndzTmJsNnVIcUhDLWNmTHB1ZEhyVnF6SXJESDh3?oc=5",
+          "dominio": "sbtnews.sbt.com.br",
+          "data": "2026-12-22",
+          "trecho": "Goiás confirma primeira morte por Mpox; Brasil soma 6 óbitos",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Goiás registra a primeira morte por mpox no estado",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT1NiYUhVdEM1MERneUxTdXdzejk5U21ob3d1ekNRTGJHcGRhZ0Iwb0tzem95c0NhWGlqMExFLU1UWTY1REpQZFZnZ0JrLVBVbzA2MUxOdG1EcjlFWDdaV25OT3puWlNVWVJJdXR6NHgzdWNIVmF4LVRfWTNrOVFaY3NWc1psZFJjdjU0MWR5MU1lTjlxN29oYdIBpwFBVV95cUxNcl9qbkdmSDZpZktPMGVTbktVMWcxcWZxa0c1TFZ0NGJGMTdNWko3UVJZMThTWk1EbVp5aFF6dnhFdVdtUkpZckJWUUM5bFhFVnVwclljbTl5Mm5wNjRoLUhERmdVbUdZYm9xSU0taERVS1o3Q3BvQ1BiT3dRMEJYamNOTV9NRTBwRFJjZVRQM090ZGQyRHdrZ3dSamxjUGlHQ3lOSndJSQ?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-22",
+          "trecho": "Goiás registra a primeira morte por mpox no estado",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Goiás confirma primeira morte por mpox no Estado",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWmluLVlEWlZGa3pfYjU4S0FQMDN3NkFQS2JOWlEzeTVxSGd5V1RlUDNJdUpnbU1SNlFKYU5VMm5NUFFXdm1uTVkwdHJudy10WXU1LW5pWXYwZ3BaWk5ZN1p2RGJqWEFXUUM5SUZJRWxMdW4tTzdWTmx1Ny15U09PVXdabExiZUJjekFFa1g3QU5HR1dvdUFna1BOZzR0OW12OF8wS1RDYkgxXzRxdXpHbndMU1p4d2dLb1M3cmMxbjhJSjNEcmU5SDNDVHJfQQ?oc=5",
+          "dominio": "gauchazh.clicrbs.com.br",
+          "data": "2026-12-22",
+          "trecho": "Goiás confirma primeira morte por mpox no Estado",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Brasil e EUA chegam a acordo sobre embaixadores e dão fim a 'guerra fria diplomática' que já durava 4 meses",
+      "veiculo": "BBC News Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/c6r775j8v8y0o?at_medium=RSS&at_campaign=rss",
+      "assunto": "Brasil e Estados Unidos chegam a acordo e encerram impasse diplomático",
+      "editoria": "política",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Brasil e Estados Unidos anunciaram um acordo para resolver um impasse diplomático em torno dos embaixadores dos dois países.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "BBC"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O acordo foi alcançado após conversa telefônica nesta terça-feira entre o secretário de Estado americano, Marco Rubio, e o ministro Mauro Vieira.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Brasil dará o agrément para Daniel Perez, indicado a embaixador dos EUA, e o governo americano restabelecerá o visto diplomático da embaixadora do Brasil em Washington, Maria Luiza Viotti.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Brasil e Estados Unidos anunciaram um acordo diplomático nesta terça-feira (22) para encerrar o impasse envolvendo a indicação de embaixadores e a situação de vistos.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "22/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por matéria recente e jornalística de veículo confiável.",
+        "ajustes": [
+          "rebaixei \"O acordo foi alcançado após conversa telefônica ne…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"O Brasil dará o agrément para Daniel Perez, indica…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Brasil e EUA: acordo sobre embaixadores encerra impasse diplomático | G1",
+          "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/22/brasil-e-eua-anunciam-acordo-para-resolver-impasse-diplomatico-em-torno-dos-embaixadores-dos-dois-paises.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Wed, 23 Dec 2026 00:19:00 GMT",
+          "trecho": "Brasil e Estados Unidos anunciam acordo para acabar com impasse diplomático Brasil e Estados Unidos anunciam acordo para acabar com impasse diplomático Adicione o g1 aos Favoritos do Google Adicionar Brasil e Estados Unidos anunciaram nesta terça-feira (22) um acordo para resolver um impasse diplomático em torno dos embaixadores dos dois países. Em Brasília, a repórter Zileide Silva tem as informações. [...] O secretário de Estado americano, Marco Rubio, e o ministro Mauro Vieira conversaram nesta terça-feira (22) por telefone. Eles concordaram que o Brasil vai dar o chamado agrément, autorização formal do Brasil para receber Daniel Perez, o novo embaixador indicado pelos Estados Unidos, e o governo americano vai restabelecer o visto diplomático da embaixadora do Brasil em Washington, Maria Luiza Viotti. [...] As autoridades americanas ameaçaram ainda medidas mais severas se o governo br",
+          "completo": "Brasil e Estados Unidos anunciam acordo para acabar com impasse diplomático Brasil e Estados Unidos anunciam acordo para acabar com impasse diplomático Adicione o g1 aos Favoritos do Google Adicionar Brasil e Estados Unidos anunciaram nesta terça-feira (22) um acordo para resolver um impasse diplomático em torno dos embaixadores dos dois países. Em Brasília, a repórter Zileide Silva tem as informações. O secretário de Estado americano, Marco Rubio, e o ministro Mauro Vieira conversaram nesta terça-feira (22) por telefone. Eles concordaram que o Brasil vai dar o chamado agrément , autorização formal do Brasil para receber Daniel Perez, o novo embaixador indicado pelos Estados Unidos, e o governo americano vai restabelecer o visto diplomático da embaixadora do Brasil em Washington, Maria Luiza Viotti. O posto de embaixador americano em Brasília está vago desde o início do segundo mandato de Trump, em janeiro de 2025. Em agosto, o Departamento de Estado americano revogou o visto da embaixadora brasileira em Washington, Maria Luiza Viotti, e condicionou o restabelecimento do visto à concessão do agrément para Daniel Perez. O Brasil não tinha concedido o agrément por entender que o governo americano havia desrespeitado o protocolo ao anunciar o nome de Perez antes de consultar o Brasil. As autoridades americanas ameaçaram ainda medidas mais severas se o governo brasileiro continuasse a adiar ou se recusasse a conceder o agrément . Na época, o Palácio do Planalto repudiou a revogação do visto da embaixadora brasileira e classificou a decisão como parte de uma escalada deliberada de medidas hostis ao Brasil, motivadas por razões ideológicas incompatíveis com uma parceria bilateral que sempre foi pautada pelo respeito mútuo. Na noite desta terça-feira (22), o Itamaraty afirmou que, com a chegada do embaixador Daniel Perez ao Brasil, serão iniciadas tratativas para regularizar a situação de vistos de outras autoridades brasileiras, além de retomar as negociações em áreas de interesse mútuo, como comércio e cooperação para o combate ao crime organizado transnacional. LEIA TAMBÉM",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Brasil e EUA chegam a acordo sobre embaixadores e dão fim a 'guerra fria diplomática' que já durava 4 meses",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40V3FucDIxdmdKQTlkQTdMMl9pZkFwTE5vcUNWTG9COThjMFFVQTJPd3FIZUNWRVVjemRPN1Rpb0tZcVY4eXEycF9lNHR3aXpzbk5wbkVMMjJnanc2UFlEbU5BONIBaEFVX3lxTE9OYVdRODNIdFF1M1FQUlJqT0FPQzB4RDJGdGxZckdGOHF1b2hkOGU1b1FQVEdjZW5ZRkRjNGozcHNvZC0xM0wzM2w2eGpLR0dzekp4YTBUalhPZ0VjVXBlVWxOVmVVbkFR?oc=5",
+          "dominio": "bbc.com",
+          "data": "2026-12-23",
+          "trecho": "Brasil e EUA chegam a acordo sobre embaixadores e dão fim a 'guerra fria diplomática' que já durava 4 meses",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Julgamento pela morte de Maradona chega ao fim na Argentina",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU1JEQW1udFhmaWhIbVZQZ0VLYjFveW16ekp5cFhSZHN1OUY2dmI0bTBUN29BMFRSM00tUDlIRTZxa2p1Y2ZkOEdaWlRoaGNXZ2h5cG9RcUhLWnp2WThySEZJc040NnRwRFNqT01oYW8yc25TY0ZUa2hxdXFpUlFVYTVFd21pWE5ub1FuNVNmVzJEb3hFT00tX3ZFZGxuakFEZW1ZVEZXNDJXQ05YNXl2M3c3NzQxclBNc3c2MW9VMGhSS1JrUUHSAcsBQVVfeXFMTjFKRWZRZXktaTJreUx4ZThpQU9lWTFZanhLb2Rwc1NhQ0JLWHg2Mko2dkhabW5OZTZaQm1JS3lhcEE4M2FTQk56RWFXZHZfQVNaXzA4bml3elc5WlR0eFc3clNTdlZzaUtaTmJHSmJFaENjTWFPcGlwbHlWZlNCQU5wclBaV05GRFJRSVczRV9aU0lJaVA5OEEzdjdJR0dGNXV0M2pHalVCWDBRVUd0SzNXTzdvZUdWcTlyZG5LQ09JQmljTTEtZllPajg?oc=5",
+          "dominio": "correiobraziliense.com.br",
+          "data": "2026-12-22",
+          "trecho": "Julgamento pela morte de Maradona chega ao fim na Argentina",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Quênia declara o fim do surto de Ebola após contagem regressiva de 42 dias",
+      "veiculo": "g1 Mundo",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/23/quenia-declara-o-fim-do-surto-de-ebola-apos-contagem-regressiva-de-42-dias.ghtml",
+      "assunto": "Quênia declara o fim do surto de Ebola após contagem de 42 dias",
+      "editoria": "saúde e ciência",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Quênia declarou o fim do surto de Ebola após 42 dias sem novos casos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "rr.pt",
+              "g1",
+              "cadernomercado.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O país africano registrou nove casos confirmados e duas mortes relacionadas ao vírus da espécie Bundibugyo.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "rr.pt"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Quênia declarou o fim do surto de Ebola após 42 dias sem o registro de novos casos.",
+        "ressalvas": "Detalhes sobre o número de casos e mortes foram informados apenas por um dos veículos.",
+        "lados": "",
+        "data_do_fato": "23/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente, amplamente confirmado pelas manchetes e detalhado por fonte confiável.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Quénia declara fim do surto de Ébola após 42 dias sem novos casos",
+          "url": "https://rr.pt/noticia/mundo/2026/12/23/quenia-declara-fim-do-surto-de-ebola-apos-42-dias-sem-novos-casos/498691",
+          "dominio": "rr.pt",
+          "data": "Wed, 23 Dec 2026 05:00:00 GMT",
+          "trecho": "País africano registou nove casos confirmados e duas mortes relacionadas com o vírus da espécie Bundibugyo. O surto foi contido a um único grupo de",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Quênia declara o fim do surto de Ebola após contagem regressiva de 42 dias",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcmFVRGl2eFVCNElHcERnVWxnNzJRUjZQeDNmMVFKZV9DSnl0cE4weWVhZUZqNDgyRzhJc0hMMnBxb1ZoNGJKZmFGWUhKMUlmeUhfa1NFd0lRRFd5ZVhaZktRSW1YZmZIWDhxNk15NUVBckpFZThEc3ZVYWtHYXJLNEFJa2xwYVg2VnUzRmxvZmFXSEdSNXNVQS1MdGJfeFl3azdmeTkyV0FIRUFRcDhyOWdPcFgzNk16RzhJM2pobHJ0V0R60gHTAUFVX3lxTE5HUzhQOXNiaE9VY19uSVJ1Q3lBUkVlbmxGdmxsdTZsWUdSSkpPemRvNVh6WXdXdjdmVzlhTVV5ZzN4LWZrcWhCa1FCdm1qSzQtaVBzVFBiWnFWS0VRX1J0MC13a21IUGpaLVBtaS1oMWNjSWFib0JVSzVJQ3JBeEpITkhtMzl5cUQ1SUpLU1loS1c3N1RwZ1JRc3A2cG5jOE11VnR4VVdkMTNOQXBTTWxWVm5qZ1o5OF9QeHR3LXVOMEx4X3pFNTluanVBYjBlcldMSHc?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-23",
+          "trecho": "Quênia declara o fim do surto de Ebola após contagem regressiva de 42 dias",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Quênia anuncia fim do surto de Ebola após 42 dias sem novos casos",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVjVCMFJXX0s1bDUzWjl2MEI2dU9xTkN4bGY1TmI4Z2d4ZkpWV05zN2ZtVEtTMEh3b0RiVFRXQ2R2Qlp2Wko4OTFMbHM3UnpLTl9JNGcybGM1X1V4ekk2VlB4NF9RVVFUSmoxeEROMVNKNGdmZG5NOEUtaktsd1EtSWVmRmExdmVEbVZRQTRKZHdsbWhRTU8wQmxPa1BPSE9VM3JCdC1GbmdoeEoxaDhJMDhTTFBKVVFJM1Jn?oc=5",
+          "dominio": "cadernomercado.com.br",
+          "data": "2026-12-23",
+          "trecho": "Quênia anuncia fim do surto de Ebola após 42 dias sem novos casos",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Clint Eastwood morre aos noventa e seis anos.",
+    "gancho_tela": "Clint Eastwood morre aos 96",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "O ator e diretor Clint Eastwood morreu aos noventa e seis anos na terça-feira. Vencedor de quatro prêmios Oscar, ele deixa um legado gigante no cinema mundial com dezenas de filmes marcantes.",
+        "tela": "Clint Eastwood morre aos 96 anos",
+        "editoria": "cultura",
+        "destaque": "96 anos",
+        "imagens": [
+          "vintage cinema reel and filmstrip",
+          "classic hollywood old camera"
+        ],
+        "imagem_ia": "a vintage cinema clapperboard on a wooden table in a dimly lit room with soft warm light",
+        "contexto": "idade do ator e diretor vencedor do Oscar",
+        "imagem_prompt": "vintage cinema reel and filmstrip"
+      },
+      {
+        "noticia": 2,
+        "fala": "E tem mais: o Brasil enfrenta uma forte onda de calor no final do ano. Segundo o Climatempo, as temperaturas ficam até sete graus acima da média em várias regiões.",
+        "tela": "Calor extremo no fim do ano",
+        "editoria": "Brasil",
+        "destaque": "+7°C",
+        "imagens": [
+          "sunny day brazillian landscape dry grass",
+          "thermometer high temperature sun icon"
+        ],
+        "imagem_ia": "a bright sunny day over a dry Brazilian landscape with a clear blue sky and intense sunlight",
+        "contexto": "acima da média em várias regiões",
+        "imagem_prompt": "sunny day brazillian landscape dry grass"
+      },
+      {
+        "noticia": 3,
+        "fala": "Na saúde, Goiás confirmou a primeira morte por mpox. Com este óbito, o Brasil chega a um total de seis mortes pela doença.",
+        "tela": "Goiás confirma 1ª morte por mpox",
+        "editoria": "saúde e ciência",
+        "destaque": "6 mortes",
+        "imagens": [
+          "hospital building exterior day",
+          "medical research laboratory equipment"
+        ],
+        "imagem_ia": "a modern hospital building exterior under a cloudy sky with green trees around",
+        "contexto": "total de óbitos registrados no Brasil",
+        "imagem_prompt": "hospital building exterior day"
+      },
+      {
+        "noticia": 5,
+        "fala": "No cenário político, Brasil e Estados Unidos anunciaram um acordo diplomático para encerrar o impasse envolvendo a indicação de embaixadores.",
+        "tela": "Acordo entre Brasil e EUA",
+        "editoria": "política",
+        "destaque": "Acordo",
+        "imagens": [
+          "brazil and united states flags",
+          "diplomatic meeting room wooden table"
+        ],
+        "imagem_ia": "a wooden negotiation table in a bright modern diplomatic conference room with flags in the background",
+        "contexto": "para resolver impasse de embaixadores",
+        "imagem_prompt": "brazil and united states flags"
+      }
+    ],
+    "titulo": "Clint Eastwood morre aos 96 anos | Giro 60",
+    "descricao": "O ator e diretor Clint Eastwood morre aos noventa e seis anos. Veja também a onda de calor no Brasil e outras notícias.",
+    "pergunta": "Você gosta dos filmes de Clint Eastwood? 👇",
+    "hashtags": [
+      "clinteastwood",
+      "cinema",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 54,
+  "alertas": [
+    "cena 3: o número 1 da tela não aparece nas matérias: confira",
+    "detalhe sem fonte: notícia 1: ele deixa um legado gigante no cinema mundial com dezenas de filmes marcantes."
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-23T08:37:30.622Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-23T08:45:50.301Z",
+      "acao": "descartada pelo editor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": []
+  }
+}
