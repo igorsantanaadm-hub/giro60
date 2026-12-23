@@ -224,14 +224,12 @@
         "destaque": "Congresso Nacional",
         "contexto": "Conversão definitiva em lei depende dos parlamentares.",
         "imagens": [
-          "brazilian congress building",
-          "government architecture",
-          "politicians meeting hall"
+          "brazilian national congress building brasilia"
         ],
-        "imagem_ia": "A wide shot of a large modern government building with a dome under a clear blue sky.",
+        "imagem_ia": "brazilian national congress building brasilia",
         "noticia": 1,
         "editoria": "política",
-        "imagem_prompt": "brazilian congress building"
+        "imagem_prompt": "brazilian national congress building brasilia"
       },
       {
         "fala": "O prazo de vigência inicial é de sessenta dias. Esse período pode ser prorrogado uma única vez por igual período.",
@@ -287,6 +285,10 @@
     {
       "ts": "2026-12-23T07:09:25.335Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-23T07:18:57.557Z",
+      "acao": "revisor: refazer vídeo (no vídeo: A imagem da cena 2 mostra o prédio do Reichstag em Berlim, Alemanha, em vez do Congresso Nacional do Brasil aos 14 segundos.)"
     }
   ],
   "revisor": {
@@ -302,5 +304,27 @@
     "em": "2026-12-23T07:09:25.333Z"
   },
   "aprovada_em": "2026-12-23T07:08:52.431Z",
-  "producao_pedida": "2026-12-23T07:08:52.431Z"
+  "producao_pedida": "2026-12-23T07:18:57.557Z",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: A imagem da cena 2 mostra o prédio do Reichstag em Berlim, Alemanha, em vez do Congresso Nacional do Brasil aos 14 segundos."
+    ],
+    "trocas": [
+      {
+        "cena": 2,
+        "termos": "brazilian national congress building brasilia"
+      }
+    ],
+    "sem_imagem": []
+  },
+  "imagens_refazer": [
+    1
+  ],
+  "imagens_recusadas": [
+    "pixabay:51058",
+    "pixabay:637999",
+    "wikimedia:File:Presidential Desk President Garfield Home.jpg",
+    "wikimedia:File:Reagan and Gorbachev signing.jpg"
+  ]
 }
