@@ -1,0 +1,442 @@
+{
+  "id": "G261223-1",
+  "criada_em": "2026-12-23T07:08:52.431Z",
+  "status": "video_aprovado",
+  "categoria": "atemporal",
+  "reserva": true,
+  "edicao": {
+    "nome": "reserva",
+    "texto": "reserva",
+    "publicar_em": null,
+    "formato": "atemporal"
+  },
+  "vence_em": "2027-02-06T07:08:52.431Z",
+  "tema": "O que é uma medida provisória?",
+  "noticias": [
+    {
+      "manchete": "O que é uma medida provisória?",
+      "veiculo": "todapolitica.com",
+      "link": "https://www.todapolitica.com/medida-provisoria",
+      "assunto": "o que é medida provisória prazo Congresso explicação",
+      "editoria": "política",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A medida provisória é um ato normativo com força de lei adotado pelo presidente da República em situações de relevância e urgência.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "todapolitica.com",
+              "revistaoeste.com",
+              "Estadão",
+              "estrategia.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A medida provisória passa a produzir efeitos imediatamente após a sua publicação, mas depende de aprovação do Congresso Nacional para se converter definitivamente em lei.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "todapolitica.com",
+              "revistaoeste.com",
+              "Estadão",
+              "estrategia.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O prazo de vigência de uma medida provisória é de 60 dias, podendo ser prorrogado uma única vez por igual período.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": true,
+            "veiculos": [
+              "todapolitica.com",
+              "Estadão",
+              "Senado",
+              "estrategia.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Se a medida provisória não for apreciada em 45 dias, ela entra em regime de urgência, sobrestando as demais deliberações da Casa em que estiver tramitando.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              4
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "todapolitica.com",
+              "Senado"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "A Constituição Federal veda a edição de medidas provisórias sobre matérias como nacionalidade, cidadania, direito penal, processual penal e eleitoral, entre outras.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "todapolitica.com",
+              "revistaoeste.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Governadores e prefeitos também podem adotar medidas provisórias caso essa possibilidade esteja prevista na Constituição Estadual ou na Lei Orgânica Municipal.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "todapolitica.com"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "A medida provisória é um ato com força de lei editado pelo presidente da República em casos de relevância e urgência, com vigência inicial de 60 dias e eficácia imediata, dependendo de posterior aprovação do Congresso Nacional para se tornar lei definitiva.",
+        "ressalvas": "O texto depende do cumprimento de exigências constitucionais e do crivo do Congresso e do Poder Judiciário.",
+        "lados": "",
+        "data_do_fato": "",
+        "veredito": "PASSA",
+        "motivo": "O tema aborda conceitos constitucionais consolidados e perenes sobre o funcionamento e o prazo das medidas provisórias no direito brasileiro, amplamente respaldados pelas fontes normativas e informativas.",
+        "ajustes": [
+          "rebaixei \"A Constituição Federal veda a edição de medidas pr…\" (só 0 veículo reconhecido entre todapolitica.com, revistaoeste.com)",
+          "rebaixei \"Governadores e prefeitos também podem adotar medid…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Medida provisória: o que é uma medida provisória e como funciona - Toda Política",
+          "url": "https://www.todapolitica.com/medida-provisoria",
+          "dominio": "todapolitica.com",
+          "data": "",
+          "trecho": "Medida provisória Como funciona a medida provisória A medida provisória é prevista no art. 62 da Constituição Federal. Caso ocorra uma situação de urgência que precise de uma solução emergencial, o presidente da República pode adotar uma MP, que passa a ter efeitos imediatamente. A medida tem prazo de vigência de no máximo 60 dias e pode ser prorrogada uma vez pelo mesmo tempo. [...] Para que a MP possa se tornar uma lei e siga produzindo efeitos, ela deve ser aprovada pelo Congresso Nacional, primeiro na Cmara dos deputados e depois no Senado Federal. O prazo para aprovação é o mesmo prazo de duração da medida. Se em 45 dias ainda não tiver sido discutida e votada, ela entra em regime de urgência, se tornando prioridade de votação no Congresso. Se não houver aprovação da medida pelo Congresso até o final do prazo, ela deixa de existir e não produz mais efeitos jurídicos.",
+          "completo": "![Toda Política Toda Política](/) 1. Toda Política 2. Guia do Eleitor Medida provisória Tié Lenzi Tié Lenzi Mestre em Ciências Jurídico-Políticas A medida provisória (MP) é um ato com força de lei, adotado pelo presidente da República. Essa medida é usada em situações de urgência ou de grande importncia, em que não é possível esperar pelo processo legislativo comum. Após a adoção da medida, o poder legislativo discute e vota a lei. Como funciona a medida provisória A medida provisória é prevista no art. 62 da Constituição Federal. Caso ocorra uma situação de urgência que precise de uma solução emergencial, o presidente da República pode adotar uma MP, que passa a ter efeitos imediatamente. A medida tem prazo de vigência de no máximo 60 dias e pode ser prorrogada uma vez pelo mesmo tempo. Para que a MP possa se tornar uma lei e siga produzindo efeitos, ela deve ser aprovada pelo Congresso Nacional, primeiro na Cmara dos deputados e depois no Senado Federal. O prazo para aprovação é o mesmo prazo de duração da medida. Se em 45 dias ainda não tiver sido discutida e votada, ela entra em regime de urgência, se tornando prioridade de votação no Congresso. Se não houver aprovação da medida pelo Congresso até o final do prazo, ela deixa de existir e não produz mais efeitos jurídicos. Se for aprovada, a MP é enviada ao presidente da República para sanção. Se discordar do texto aprovado, o presidente pode vetá-lo. Se aprovar, o presidente sanciona e a medida provisória passa a ser uma lei. Matérias que não podem ser tratadas por medida provisória A Constituição definiu que são vedadas medidas provisórias sobre as seguintes matérias: nacionalidade, cidadania, direitos políticos, partidos políticos e direito eleitoral; direito penal, processual penal e processual civil; organização do Poder Judiciário e do Ministério Público; planos plurianuais, diretrizes orçamentárias, orçamento e créditos (com exceção de crédito extraordinário para atender a despesas imprevistas e urgentes, como em caso de guerra ou calamidade pública); sequestro de bens, de poupança ou outros ativos financeiros; questões reservadas à lei complementar, já que uma lei desse tipo só pode ser aprovada por maioria absoluta no Congresso (o que não acontece com a medida provisória); assuntos que tenham sido definidos em projeto de lei já aprovado pelo Congresso e que estejam pendentes de sanção ou veto do presidente da República. Medida provisória nos estados e nos municípios O governador de um estado e o prefeito de um município também podem adotar medidas provisórias. Para que isso aconteça, é preciso que essa possibilidade esteja prevista na Constituição Estadual ou na Lei Orgnica Municipal. Para a adoção da MP devem ser seguidas as mesmas regras previstas na Constituição Federal. Medida provisória e reforma do ensino médio A medida provisória nº 746/2016, conhecida como reforma do ensino médio, foi aprovada pelo Congresso Nacional e se tornou a lei nº 13.415/2017. São os principais destaques da reforma: divisão das disciplinas em cinco áreas de conhecimento: linguagens, matemática, ciências da natureza, ciências humanas/sociais e formação técnica/profissional; implantação gradativa do ensino integral (7 horas de aulas por dia ou 1400 horas por ano); no início do ensino médio os alunos poderão escolher em qual área querem aprofundar o conhecimento; são obrigatórias as disciplinas de educação física, arte, sociologia e filosofia; pelo período de 10 anos o Ministério da Educação deve fazer um repasse financeiro aos estados para ajudar na implementação da escola em período integral. Veja também O que é uma PEC? Políticas públicas Poder Legislativo Estadual Tié Lenzi Tié Lenzi Licenciada em Direito e Mestre em Ciências Jurídico-Políticas pela Universidade do Porto, Portugal. Recomendados ![Como funciona o Poder Executivo Como funciona o Poder Executivo](/poder-executivo/) ![O que é uma PEC? O que é uma PEC?](/o-que-e-uma-pec/) ![Atualidades 2019: saiba quais são os assuntos mais comentados do ano Atualidades 2019: saiba quais são os assuntos mais comentados do ano](/atualidades/) ![Saiba o que é PPA, LDO e LOA Saiba o que é PPA, LDO e LOA](/ppa-ldo-loa/) ![Ministérios do Brasil Ministérios do Brasil](/ministerios-brasil/) ![Mulheres importantes na história do Brasil e do Mundo Mulheres importantes na história do Brasil e do Mundo](/mulheres-importantes/) ![O que são os Três Poderes? O que são os Três Poderes?](/tres-poderes/) ![Lei das Eleições (Lei nº 9.504/1997) - Principais pontos explicados Lei das Eleições (Lei nº 9.504/1997) - Principais pontos explicados](/lei-da-eleicoes/) Página publicada em 12 de Outubro de 2017 e última atualização em 12 de Outubro de 2017 às 10:10. Aviso: Este site não está relacionado a nenhum órgão de governo, autoridade pública, empresa pública ou sociedade econômica mista.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Entenda o que é medida provisória, seus prazos e efeitos legais",
+          "url": "https://revistaoeste.com/politica/o-que-e-medida-provisoria",
+          "dominio": "revistaoeste.com",
+          "data": "",
+          "trecho": "O que é medida provisória, como funciona e quando entra em vigor? Quem pode editar uma medida provisória? Limites constitucionais para edição Além das restrições materiais, existem limites formais e temporais. Assim, ela possui prazo de vigência e perde eficácia se não for apreciada pelo Congresso Nacional dentro do período constitucionalmente previsto, preservando-se, assim, o equilíbrio entre os Poderes. Em quais situações a medida provisória se enquadra? Em termos constitucionais, esse instrumento existe para responder a cenários que demandam rapidez incompatível com o tempo do processo legislativo comum. [...] Como funciona a tramitação de uma medida provisória no Congresso? Votação na Cmara dos Deputados e no Senado Com aprovação nas duas Casas, a medida provisória se converte em lei. Caso tenha rejeição ou não apreciada dentro do prazo constitucional, perde sua eficácia, encerrando",
+          "completo": "![Logo Revista Oeste](https://revistaoeste.com) ![Logo Revista Oeste](https://revistaoeste.com) Olá, Entrar ![Logo Revista Oeste](https://revistaoeste.com) Sair da conta Copyright © 2026 Revista Oeste. Todos os direitos reservados. CNPJ 19.608.677/0001-35 Política O que é medida provisória, como funciona e quando entra em vigor? Política O que é medida provisória, como funciona e quando entra em vigor? Ela é um ato normativo com força de lei editado pelo presidente da República em situações de relevncia e urgência ![Foto do autor Redação Oeste Redação Oeste 9min de leitura Esse perfil é dedicado ao grupo de redatores da Revista Oeste. Eles são os responsáveis pela produção dos textos que vão ao ar. Veja mais](https://revistaoeste.com/autor/redacao01/ \"Redação Oeste\") Autoridades do governo federal seguram documento oficial assinado durante cerimônia solene, com bandeiras do Brasil ao fundo e público acompanhando o ato. Compreender o que é medida provisória é fundamental para entender como o Poder Executivo atua em situações urgentes e relevantes. Esse mecanismo permite respostas rápidas do governo, mas está cercado de regras constitucionais que buscam evitar abusos e preservar o equilíbrio entre os Poderes. O que é medida provisória no ordenamento jurídico brasileiro? Ela é um ato normativo com força de lei editado pelo presidente da República em situações de relevncia e urgência. Ela produz efeitos imediatos desde sua publicação, mas depende da análise e aprovação do Congresso Nacional para se converter definitivamente em lei. Receba nossas atualizações INSCREVA-SE INSCREVA-SE A medida provisória é prevista na Constituição Federal e funciona como um instrumento excepcional, criado para permitir resposta rápida do Poder Executivo a circunstncias que não comportam a demora do processo legislativo ordinário. Finalidade da medida provisória A finalidade da medida provisória é permitir que o Estado atue de forma imediata diante de situações que exijam resposta rápida e que não possam aguardar a tramitação regular de um projeto de lei no Congresso Nacional. Esse instrumento busca equilibrar a necessidade de eficiência governamental com o controle democrático, já que sua continuidade depende da aprovação dos representantes eleitos. Na prática institucional, então, serve para enfrentar emergências econômicas, administrativas ou sociais, sempre sob critérios constitucionais estritos. Quem pode editar uma medida provisória? O presidente da República exerce papel central na edição da medida provisória, sendo responsável por avaliar a existência dos requisitos constitucionais de relevncia e urgência. Cabe ao chefe do Poder Executivo decidir se a situação concreta justifica o uso desse instrumento excepcional. Além disso, o presidente assume responsabilidade política e institucional pelo conteúdo da medida, já que ela será submetida ao crivo do Congresso Nacional e ao controle de constitucionalidade pelo Poder Judiciário. Limites constitucionais para edição A Constituição Federal impõe limites claros à edição de medidas provisórias. Em termos constitucionais, há matérias que não podem ser objeto desse tipo de ato normativo, como temas relacionados a: Direito penal; Direito eleitoral; organização do Judiciário; planos orçamentários específicos. Além das restrições materiais, existem limites formais e temporais. Assim, ela possui prazo de vigência e perde eficácia se não for apreciada pelo Congresso Nacional dentro do período constitucionalmente previsto, preservando-se, assim, o equilíbrio entre os Poderes. Em quais situações a medida provisória se enquadra? Em termos constitucionais, esse instrumento existe para responder a cenários que demandam rapidez incompatível com o tempo do processo legislativo comum. Na prática institucional, a utilização da medida provisória está condicionada à demonstração objetiva de que a situação concreta não pode aguardar a tramitação regular de um projeto de lei no Brasil, sob pena de prejuízo relevante à ordem pública, econômica ou administrativa. Requisitos de relevncia e urgência Os requisitos de relevncia e urgência são pressupostos constitucionais indispensáveis para a edição de uma medida provisória. A relevncia está relacionada à importncia material do tema para o interesse público, enquanto a urgência diz respeito à necessidade de resposta normativa imediata. Esses requisitos não são meramente formais. Eles podem ser analisados pelo Congresso Nacional e, em determinadas circunstncias, juridicamente pelo Poder Judiciário, especialmente quando há indícios de abuso ou desvio de finalidade na edição do ato. Casos em que a medida provisória recebe veto A Constituição Federal estabelece hipóteses expressas em que a medida provisória não se enquadra. Essas vedações existem para preservar matérias sensíveis do uso de um instrumento excepcional e concentrado no Poder Executivo. O veto acontece, por exemplo, sobre Direito penal, Direito processual penal, Direito eleitoral, organização do P",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "O que são medidas provisórias e como funcionam no Brasil? - Estadão",
+          "url": "https://www.estadao.com.br/amp/politica/o-que-sao-medidas-provisorias-e-como-funcionam-no-brasil",
+          "dominio": "estadao.com.br",
+          "data": "",
+          "trecho": "O que são medidas provisórias e como funcionam no Brasil? Como são criadas medidas provisórias? continua após a publicidade As medidas provisórias são criadas e publicadas pela Presidência da República e devem ser submetidas de imediato ao Congresso Nacional, que, atualmente, tem o prazo de 60 dias, prorrogáveis por mais 60 dias, para apreciar o mérito da medida. Os efeitos de uma MP, no entanto, já passam a valer assim que são criadas pelo presidente e só perdem a validade se não forem aprovadas pelo Congresso neste prazo. [...] Como funcionam? continua após a publicidade Assim que é publicada pelo presidente da República, a Medida Provisória passa a vigorar imediatamente com força de lei em todo território nacional. A MP deve ser aprovada pelos plenários da Cmara e do Senado para ser transformada em lei de forma definitiva. Caso não seja votada dentro do prazo ou seja rejeitada por uma",
+          "completo": "O que são medidas provisórias e como funcionam no Brasil? Medidas importantes do governo Bolsonaro foram editadas via MPs, como a reforma administrativa e a lei antifraude do INSS; Senado teve que correr contra o tempo para aprová-las no prazo Por Vinícius Passarelli Atualização: A medida provisória é um dispositivo presente na Constituição Federal, em seu artigo 62, que permite ao presidente da República a utilização de um instrumento com força de lei em casos de “relevncia e urgência”, já que as determinações de uma MP passam a valer no momento em que a medida é publicada e devem ser apreciadas posteriormente pelo Legislativo. O Congresso aprovou recentemente a medida provisória da reforma administrativa, que reestrutura o governo e seus ministérios, e também a MP que prevê um pente fino sobre os beneficiários da Previdência Social, conhecida como MP antifraude do INSS. Os textos passaram primeiro pela Cmara e depois pelo Senado, que aprovou as mudanças promovidas pelos deputados. Leia também Cabral, Cunha e Dirceu: relembre outros presos pela Lava Jato As votações foram feitas às pressas e o governo teve que ceder em pontos importantes, como a transferência do Conselho de Controle de Atividades Financeiras (Coaf) para o Ministério da Justiça e Segurança Pública, sob o comando de Sérgio Moro , para que as medidas não perdessem a validade, uma vez que a regra atual estabelece um prazo máximo de 120 dias para uma MP ser aprovada. Caso contrário, a medida caduca. continua após a publicidade Na quarta-feira, 5, o Cmara aprovou uma proposta de emenda à Constituição (PEC) que altera as regras de tramitação das medidas provisórias. O texto estabelece prazos para cada etapa de tramitação e não mais um prazo total. Isso, em tese, tende a dificultar a aprovação das medidas, já que o governo terá menos tempo para negociar no Congresso a aprovação em cada degrau da tramitação. O presidente da Cmara dos Deputados, Rodrigo Maia (DEM-RJ) Foto: Dida Sampaio/Estadão Como são criadas medidas provisórias? continua após a publicidade As medidas provisórias são criadas e publicadas pela Presidência da República e devem ser submetidas de imediato ao Congresso Nacional, que, atualmente, tem o prazo de 60 dias, prorrogáveis por mais 60 dias, para apreciar o mérito da medida. Os efeitos de uma MP, no entanto, já passam a valer assim que são criadas pelo presidente e só perdem a validade se não forem aprovadas pelo Congresso neste prazo. Como funcionam? continua após a publicidade Assim que é publicada pelo presidente da República, a Medida Provisória passa a vigorar imediatamente com força de lei em todo território nacional. A MP deve ser aprovada pelos plenários da Cmara e do Senado para ser transformada em lei de forma definitiva. Caso não seja votada dentro do prazo ou seja rejeitada por uma das casas, a MP caduca e perde sua validade, voltando a valer o status anterior à publicação da medida. Qual a função e importncia da MP? continua após a publicidade A Constituição prevê a possibilidade de um presidente adotar uma medida provisória, com força de lei , em caso de “relevncia e urgência”. Ou seja, o Executivo edita uma MP para assuntos que ele considera de alta importncia e que não podem esperar toda a tramitação de um Projeto de Lei, por exemplo. Quem define se determinado assunto é relevante e urgente é o próprio presidente. Um exemplo claro disso foi a MP nº 870, conhecida como MP dos ministérios , proposta pelo governo Bolsonaro e aprovada pelo Senado no dia 28 de maio, após passar pela Cmara. A matéria promoveu a reforma administrativa do governo e reestruturou seus ministérios, reduzindo de 29 para 22 o número de pastas. “De maneira simples, a função da Medida Provisória é atribuir ao Executivo o poder de legislar com efeito imediato, em casos de relevncia e urgência. Em tese, é um instrumento excepcional, que a Constituição criou, em substituição ao Decreto-Lei, que permite que o Poder Executivo possa editar algumas medidas com força de lei imediata até que o Congresso sobre elas legisle”, explica Paula Ramos, coordenadora da Consultoria Legislativa da Cmara dos Deputados. continua após a publicidade Segundo o cientista político e professor da USP, José Álvaro Moisés, o intuito de uma MP é servir como um recurso para o Executivo lançar mão em casos de paralisia de suas pautas no Congresso. No entanto, ele acredita que há um uso indiscriminado desse dispositivo. Para ele, o recurso vem sendo usado pelos presidentes para driblar o desgaste da negociação com parlamentares que é inerente às tramitações de um projeto de lei ou de uma PEC. “A meu ver, deveria haver uma limitação no número de medidas provisórias que um presidente pode editar por ano, assim o governo usaria para temas realmente considerados relevantes e urgentes, e não para qualquer tema”, avalia. O presidente Jair Bolsonaro Foto: Evaristo Sá/AFP continua após a publicidade Qual a diferença entre MPs, decretos e projetos de lei? A primeira grande diferença ent",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Quais são os prazos para apreciação de uma medida provisória nas Casas do Congresso Nacional? — Perguntas Frequentes",
+          "url": "https://www12.senado.leg.br/perguntas-frequentes/canais-de-atendimento/atividade-legislativa/quais-sao-os-prazos-para-apreciacao-de-uma-medida-provisoria-nas-casas-do-congresso-nacional",
+          "dominio": "senado.leg.br",
+          "data": "",
+          "trecho": "Quais são os prazos para apreciação de uma medida provisória nas Casas do Congresso Nacional? A medida provisória tem vigência de 60 dias, sendo esse prazo prorrogado, pelo Presidente da Mesa do Congresso Nacional, por igual período, caso não tenha sido apreciada. Tais prazos não são contados durante o recesso parlamentar. Cabe observar que se a medida provisória não for apreciada em 45 dias, entra em regime de urgência, sobrestando todas as demais deliberações legislativas da Casa em que estiver tramitando.",
+          "completo": "Quais são os prazos para apreciação de uma medida provisória nas Casas do Congresso Nacional? 04/12/2017 18h20 A medida provisória tem vigência de 60 dias, sendo esse prazo prorrogado, pelo Presidente da Mesa do Congresso Nacional, por igual período, caso não tenha sido apreciada. Tais prazos não são contados durante o recesso parlamentar. Cabe observar que se a medida provisória não for apreciada em 45 dias, entra em regime de urgência, sobrestando todas as demais deliberações legislativas da Casa em que estiver tramitando.",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Como funciona a tramitação das Medidas Provisórias? Parte 1",
+          "url": "https://concursos.estrategia.com/portal/como-funciona-a-tramitacao-das-medidas-provisorias-parte-1",
+          "dominio": "concursos.estrategia.com",
+          "data": "",
+          "trecho": "Como funciona a tramitação das Medidas Provisórias? Parte 1 Tramitação das Medidas Provisórias na Constituição Federal Prazos da tramitação das medidas provisórias § 3º As medidas provisórias, ressalvado o disposto nos §§ 11 e 12 perderão eficácia, desde a edição, se não forem convertidas em lei no prazo de sessenta dias, prorrogável, nos termos do § 7º, uma vez por igual período, devendo o Congresso Nacional disciplinar, por decreto legislativo, as relações jurídicas delas decorrentes. [...] A Constituição determina que a Medida Provisória deve ser apreciada no prazo de 60 dias, prorrogável, uma vez, por igual período. É importante compreendermos aqui que a MP possui eficácia imediata, embora ainda tenha que ser apreciada pelas duas Casas do Congresso Nacional. Isso significa que ela passa a produzir efeitos imediatamente após a sua edição, ou seja: quando ela tramita no Congresso, já e",
+          "completo": "Como funciona a tramitação das Medidas Provisórias? Parte 1 Nesse artigo, iremos abordar o processo de tramitação das Medidas Provisórias, espécies legislativas de grande importância e frequentemente utilizadas. Olá, Estrategista! Se você estuda para concursos públicos ou se acompanha as notícias do país, já deve ter ouvido falar das medidas Provisórias. Dentro do Direito Constitucional, o processo legislativo, definido como a produção das leis e outros atos normativos primários, ganha destaque. Com alta frequência de cobrança em provas, o processo legislativo abrange, entre outros, a edição de medidas provisórias, altamente relevante para a sua aprovação. As Medidas Provisórias são atos normativos primários, ou seja, que extraem seu fundamento de validade diretamente da Constituição Federal. Além disso, elas possuem força de lei, possuindo, portanto, a mesma hierarquia dos atos legais. A Constituição Federal aborda, através de uma perspectiva mais geral, algumas informações acerca das Medidas Provisórias. As normas mais específicas são encontradas na Resolução nº1/2002 do Congresso Nacional. No presente artigo, estudaremos as MPs conforme a Constituição. Posteriormente, abordaremos, em outro artigo, os dispositivos constantes da Resolução do Congresso, que integra o Regimento Comum. Tramitação das Medidas Provisórias na Constituição Federal Pressupostos Art. 62. Em caso de relevância e urgência, o Presidente da República poderá adotar medidas provisórias, com força de lei, devendo submetê-las de imediato ao Congresso Nacional. § 5º A deliberação de cada uma das Casas do Congresso Nacional sobre o mérito das medidas provisórias dependerá de juízo prévio sobre o atendimento de seus pressupostos constitucionais. A Medida Provisória não é uma espécie legislativa corriqueira. Deve ser um mecanismo excepcional, adotado pelo Presidente na presença de 2 pressupostos: relevância e urgência. O Presidente fará um juízo desses pressupostos e, no caso de os considerar existentes, irá editar a MP e enviá-la, de imediato, para o Congresso Nacional, titular do processo legislativo. Discussão e votação § 9º Caberá à comissão mista de Deputados e Senadores examinar as medidas provisórias e sobre elas emitir parecer, antes de serem apreciadas, em sessão separada, pelo plenário de cada uma das Casas do Congresso Nacional. Normalmente, no processo legislativo, recebida a mensagem contendo o projeto de lei, ele é discutido e votado em uma Casa Legislativa, e depois, na outra. Porém, quando falamos da tramitação das Medidas Provisórias, haverá uma deliberação prévia, feita por uma comissão mista de Deputados e Senadores. Essa comissão irá produzir um parecer, que tem caráter opinativo. Após a emissão do parecer, a MP tramitará em cada Casa, sucessivamente. No início da tramitação das medidas provisórias, uma comissão mista do Congresso Nacional irá emitir um parecer, opinando pela aprovação ou pela rejeição da MP § 8º As medidas provisórias terão sua votação iniciada na Câmara dos Deputados. O Congresso Nacional é composto por duas Casas legislativas, a Câmara dos Deputados e o Senado Federal. No processo legislativo, uma das Casas funciona como Casa iniciadora e a outra, como Casa revisora. A tramitação das medidas provisórias segue a regra geral, segundo a qual a Câmara dos Deputados é a Casa iniciadora. Assim, a após o juízo de admissibilidade dos pressupostos constitucionais de urgência e relevância pela comissão mista do Congresso, a medida provisória será encaminhada à Câmara. Após ser discutida e votada em turno único na Câmara, a medida provisória será encaminhada ao Senado Federal, sendo novamente discutida e votada, mas dessa vez, pelos senadores. Tanto os deputados quanto os senadores podem apresentar emendas ao texto original da MP. Caso isso ocorra no Senado, que é a Casa iniciadora, a proposição terá que retornar à Casa iniciadora, que irá analisar as emendas, concluindo pela apresentação ou pela rejeição das mesmas. Prazos da tramitação das medidas provisórias § 3º As medidas provisórias, ressalvado o disposto nos §§ 11 e 12 perderão eficácia, desde a edição, se não forem convertidas em lei no prazo de sessenta dias, prorrogável, nos termos do § 7º, uma vez por igual período, devendo o Congresso Nacional disciplinar, por decreto legislativo, as relações jurídicas delas decorrentes. § 7º Prorrogar-se-á uma única vez por igual período a vigência de medida provisória que, no prazo de sessenta dias, contado de sua publicação, não tiver a sua votação encerrada nas duas Casas do Congresso Nacional. A Constituição determina que a Medida Provisória deve ser apreciada no prazo de 60 dias, prorrogável, uma vez, por igual período. É importante compreendermos aqui que a MP possui eficácia imediata, embora ainda tenha que ser apreciada pelas duas Casas do Congresso Nacional. Isso significa que ela passa a produzir efeitos imediatamente após a sua edição, ou seja: quando ela tramita no Congresso, já está produzindo efeitos e já",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "A medida provisória tem força de lei imediata.",
+    "gancho_tela": "O que é uma *medida provisória*?",
+    "titulo": "O que é uma medida provisória? | Giro 60",
+    "descricao": "Entenda o que é a medida provisória, como ela funciona e o seu impacto no processo legislativo.",
+    "pergunta": "Você já sabia disso? 👇",
+    "hashtags": [
+      "medidaprovisoria",
+      "politica",
+      "governo"
+    ],
+    "cenas": [
+      {
+        "fala": "Uma medida provisória é um ato com força de lei assinado pelo presidente da República. Ela serve para resolver situações consideradas de relevância e urgência.",
+        "tela": "Força de lei *imediata*",
+        "destaque": "Força de lei",
+        "contexto": "Ato normativo adotado pelo presidente da República.",
+        "imagens": [
+          "presidential desk",
+          "signing official document",
+          "government office interior"
+        ],
+        "imagem_ia": "A close up of a presidential desk with a golden pen signing an official government document.",
+        "noticia": 1,
+        "editoria": "política",
+        "imagem_prompt": "presidential desk",
+        "sem_imagem": true
+      },
+      {
+        "fala": "O texto começa a valer logo após a publicação. Mas ele precisa passar pelo Congresso Nacional para virar lei definitiva.",
+        "tela": "Aprovação do *Congresso*",
+        "destaque": "Congresso Nacional",
+        "contexto": "Conversão definitiva em lei depende dos parlamentares.",
+        "imagens": [
+          "brazilian national congress building brasilia"
+        ],
+        "imagem_ia": "brazilian national congress building brasilia",
+        "noticia": 1,
+        "editoria": "política",
+        "imagem_prompt": "brazilian national congress building brasilia"
+      },
+      {
+        "fala": "O prazo de vigência inicial é de sessenta dias. Esse período pode ser prorrogado uma única vez por igual período.",
+        "tela": "Validade de *sessenta* dias",
+        "destaque": "60 dias",
+        "contexto": "Prazo inicial de vigência do ato normativo.",
+        "imagens": [
+          "hourglass on table",
+          "calendar pages",
+          "clock ticking timer"
+        ],
+        "imagem_ia": "A cinematic shot of a classic hourglass resting on a wooden table with soft lighting.",
+        "noticia": 1,
+        "editoria": "política",
+        "imagem_prompt": "hourglass on table"
+      },
+      {
+        "fala": "Se a proposta não for votada em quarenta e cinco dias, ela tranca a pauta. Isso significa que as outras deliberações da casa param até a votação.",
+        "tela": "Tranca a *pauta*",
+        "destaque": "45 dias",
+        "contexto": "Prazo que coloca a matéria em regime de urgência.",
+        "imagens": [
+          "empty assembly hall",
+          "parliament seats",
+          "voting buttons panel"
+        ],
+        "imagem_ia": "An interior shot of an empty legislative assembly hall with rows of wooden desks.",
+        "noticia": 1,
+        "editoria": "política",
+        "imagem_prompt": "empty assembly hall"
+      }
+    ],
+    "fechamento_fala": "Curtiu a explicação? Segue o Giro 60.",
+    "fechamento_tela": "Segue o *Giro 60*",
+    "serie": "Giro explica",
+    "formato": "atemporal"
+  },
+  "duracao_estimada": 44,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-23T07:08:52.431Z",
+      "acao": "criada para o estoque de reserva"
+    },
+    {
+      "ts": "2026-12-23T07:09:25.333Z",
+      "acao": "revisor: aprovar"
+    },
+    {
+      "ts": "2026-12-23T07:08:52.431Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-23T07:09:25.335Z",
+      "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-23T07:18:57.557Z",
+      "acao": "revisor: refazer vídeo (no vídeo: A imagem da cena 2 mostra o prédio do Reichstag em Berlim, Alemanha, em vez do Congresso Nacional do Brasil aos 14 segundos.)"
+    },
+    {
+      "ts": "2026-12-23T07:26:48.155Z",
+      "acao": "revisor: refazer vídeo (no vídeo: 0s: Imagem da Casa Branca (EUA) para explicar medida provisória no Brasil.)"
+    },
+    {
+      "ts": "2026-12-23T07:35:00.443Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-23T07:35:00.446Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-23T07:35:00.448Z",
+      "acao": "vídeo aprovado pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 0,
+    "passos": [
+      "aprovar"
+    ],
+    "em": "2026-12-23T07:09:25.333Z"
+  },
+  "aprovada_em": "2026-12-23T07:08:52.431Z",
+  "producao_pedida": "2026-12-23T07:26:48.155Z",
+  "revisor_video": {
+    "refeitos": 2,
+    "motivos": [
+      "no vídeo: 0s: Imagem da Casa Branca (EUA) para explicar medida provisória no Brasil."
+    ],
+    "trocas": [],
+    "sem_imagem": [
+      1
+    ]
+  },
+  "imagens_recusadas": [
+    "pixabay:51058",
+    "pixabay:637999",
+    "wikimedia:File:Presidential Desk President Garfield Home.jpg",
+    "wikimedia:File:Reagan and Gorbachev signing.jpg",
+    "pixabayv:239282",
+    "openverse:13fe3f28-650b-416e-b2ab-5e63fca1c82e"
+  ],
+  "video": {
+    "produzido_em": "2026-12-23T07:35:00.443Z",
+    "duracao": 41.666667,
+    "tamanho_mb": 7.8,
+    "file_id": "BAACAgEAAxkDAAIBWmsreaNk3Gne3MEKZzcRtOpAxN2gAAJHCgACxVFYRZH69pbQROhpPQQ",
+    "telegram_msg": 346,
+    "prompts": [
+      "brazilian national congress building brasilia",
+      "brazilian national congress building brasilia",
+      "hourglass on table",
+      "empty assembly hall",
+      "parliament seats"
+    ],
+    "minutos_producao": 7,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "openverse:e8107d94-1950-43b7-8810-55157b290142",
+          "banco": "openverse",
+          "credito": "archer10 (Dennis) / CC BY-SA 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "openverse:bcf0df70-a345-4f37-9ce0-aae70bd58c17",
+          "banco": "openverse",
+          "credito": "seier+seier / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:ab728143-d3f0-4187-965e-a06348757b08",
+          "banco": "openverse",
+          "credito": "BKM_BR / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:152183",
+          "banco": "video",
+          "credito": "Pixabay / Bellahu123",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabay:7692052",
+          "banco": "pixabay",
+          "credito": "Pixabay / NguyenHoangThach",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:670c0963-b8a0-4dcd-a237-2191d27516a5",
+          "banco": "openverse",
+          "credito": "Daveybot / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "archer10 (Dennis) / CC BY-SA 2.0",
+      "seier+seier / CC BY 2.0",
+      "BKM_BR / CC BY 2.0",
+      "Pixabay / Bellahu123",
+      "Pixabay / NguyenHoangThach",
+      "Daveybot / CC BY 2.0"
+    ],
+    "aprovado_em": "2026-12-23T07:35:00.446Z"
+  },
+  "mensagens": [
+    346
+  ],
+  "revisor_agendar": "2026-12-23T07:35:00.448Z"
+}

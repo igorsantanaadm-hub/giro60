@@ -1,0 +1,761 @@
+{
+  "id": "G261223-4",
+  "criada_em": "2026-12-23T18:37:24.813Z",
+  "status": "video_aprovado",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-12-23T21:30:00.000Z",
+    "largada": "2026-12-23T18:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-24T03:37:24.813Z",
+  "tema": "IPCA-15 fecha 2026 acima do teto da inflação · PF conclui que Paulo Guedes cometeu crimes contra sistema financeiro · Rússia faz mega-ataque a Kiev horas antes de cessar-fogo",
+  "noticias": [
+    {
+      "manchete": "IPCA-15 fecha 2026 acima do teto e leva pressões sobre preços para 2027",
+      "veiculo": "UOL Economia",
+      "link": "https://economia.uol.com.br/colunas/jose-paulo-kupfer/2026/12/23/ipca-15-fecha-2026-acima-do-teto-e-transbordando-pressoes-para-2027.htm",
+      "assunto": "IPCA-15 fecha 2026 acima do teto da inflação",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O IPCA-15 subiu 0,67% em dezembro e encerrou o ano de 2026 com alta acumulada de 5,08%, ficando acima do teto da meta de inflação, segundo dados do IBGE divulgados nesta quarta-feira (23).",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7
+            ],
+            "independentes": 6,
+            "oficial": false,
+            "veiculos": [
+              "brasildefato.com.br",
+              "timesbrasil.com.br",
+              "g1",
+              "UOL",
+              "Terra",
+              "correiodobrasil.com.br"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "A variação de dezembro acelerou 0,45 ponto percentual em relação a novembro, quando o índice havia subido 0,22%.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "brasildefato.com.br",
+              "timesbrasil.com.br",
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Os grupos de Alimentação e bebidas, Transportes e Habitação responderam por cerca de 82% da inflação de dezembro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "brasildefato.com.br",
+              "timesbrasil.com.br",
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A meta de inflação estabelecida pelo Conselho Monetário Nacional (CMN) para 2026 tem centro de 3% e limite máximo de 4,5%.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "brasildefato.com.br",
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O IPCA-15 subiu 0,67% em dezembro e fechou 2026 com alta acumulada de 5,08%, ficando acima do teto da meta de inflação, conforme dados divulgados nesta quarta-feira (23) pelo IBGE.",
+        "ressalvas": "O IPCA-15 é considerado a prévia da inflação oficial do país, sendo que o cumprimento oficial da meta é medido pelo IPCA fechado.",
+        "lados": "",
+        "data_do_fato": "23/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, amplamente confirmada por múltiplas fontes confiáveis com dados idênticos e oficiais do IBGE.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "IPCA-15 sobe 0,67% em dezembro e fecha 2026 em 5,08%, acima do teto da meta | Brasil de Fato",
+          "url": "https://www.brasildefato.com.br/2026/12/23/ipca-15-sobe-067-em-dezembro-e-fecha-2026-em-508-acima-do-teto-da-meta",
+          "dominio": "brasildefato.com.br",
+          "data": "Wed, 23 Dec 2026 13:47:21 GMT",
+          "trecho": "O Índice Nacional de Preços ao Consumidor Amplo-15 (IPCA-15), considerado a prévia da inflação oficial do país, subiu 0,67% em dezembro e encerrou 2026 com alta acumulada de 5,08%. Os dados foram divulgados nesta quarta-feira (23) pelo Instituto Brasileiro de Geografia e Estatística (IBGE). [...] No acumulado de 12 meses, a alta de 5,08% superou os 4,64% registrados até novembro e atingiu o maior nível desde setembro de 2025 (5,32%), além de marcar o maior avanço anual em quatro anos, desde 2022 (5,9%). Com isso, o indicador fechou o ano acima do teto da meta de inflação estabelecida pelo Conselho Monetário Nacional (CMN), que tem centro de 3% e limite máximo de 4,5%. Já o IPCA-E, que mede o IPCA-15 acumulado no trimestre, ficou em 1,21%. [...] Na última reunião do ano, o Banco Central (BC) manteve a taxa básica de juros (Selic) em 13,75% ao ano. Pelas regras vigentes, a meta de inflação",
+          "completo": "O Índice Nacional de Preços ao Consumidor Amplo-15 (IPCA-15), considerado a prévia da inflação oficial do país, subiu 0,67% em dezembro e encerrou 2026 com alta acumulada de 5,08%. Os dados foram divulgados nesta quarta-feira (23) pelo Instituto Brasileiro de Geografia e Estatística (IBGE). O resultado mensal acelerou 0,45 ponto percentual em relação a novembro, quando o índice havia subido 0,22%, e ficou acima da taxa de dezembro de 2025 (0,25%). Trata-se da maior variação para meses de dezembro em cinco anos, desde 2021 (0,78%). No acumulado de 12 meses, a alta de 5,08% superou os 4,64% registrados até novembro e atingiu o maior nível desde setembro de 2025 (5,32%), além de marcar o maior avanço anual em quatro anos, desde 2022 (5,9%). Com isso, o indicador fechou o ano acima do teto da meta de inflação estabelecida pelo Conselho Monetário Nacional (CMN), que tem centro de 3% e limite máximo de 4,5%. Já o IPCA-E, que mede o IPCA-15 acumulado no trimestre, ficou em 1,21%. Alimentos, transportes e habitação puxam o índice Entre os nove grupos pesquisados pelo IBGE, Alimentação e bebidas, Transportes e Habitação responderam por cerca de 82% da inflação de dezembro. Apenas Artigos de residência apresentou queda (-0,35%). Alimentação e bebidas registrou a maior alta (1,34%) e o maior impacto sobre o índice do mês (0,30 ponto percentual), embora tenha desacelerado frente a novembro (1,51%). A alimentação no domicílio avançou 1,43%, puxada por tomate (16,52%), cebola (15,76%), batata-inglesa (11,81%) e carnes (2,47%), enquanto leite longa vida (-2,11%) e café moído (-0,99%) recuaram. Fora de casa, os preços passaram de 0,28% em novembro para 1,10% em dezembro, com altas nos lanches (1,34%) e nas refeições (1,07%). Em Transportes, o aumento foi de 0,78%, pressionado principalmente pelas passagens aéreas (12,47%), que tiveram o maior impacto individual positivo do mês (0,09 ponto percentual). Os combustíveis passaram de queda de 0,95% em novembro para alta de 0,38% em dezembro, com avanços no etanol (4,03%), no gás veicular (3,44%) e no óleo diesel (0,12%), e recuo de 0,09% na gasolina. O grupo Habitação subiu 0,65%, influenciado pela energia elétrica residencial (1,39%), que incorporou reajustes tarifários em Porto Alegre, São Paulo, Goiânia e Brasília, além de aumentos no gás encanado (2,19%) e na taxa de água e esgoto (0,43%). Os demais grupos que registraram alta foram em Vestuário (0,69%), Despesas pessoais (0,47%), Saúde e cuidados pessoais (0,30%), Comunicação (0,15%) e Educação (0,01%). Recorte regional e cenário para o IPCA Entre as regiões pesquisadas pelo IBGE, Porto Alegre registrou a maior alta em dezembro (1,28%), pressionada por tomate (15,30%), energia elétrica residencial (11,18%) e refeições (2,49%). A menor variação ocorreu em Recife (0,42%), com quedas no frango inteiro (-3,45%) e na gasolina (-2,19%). A coleta do IPCA-15 de dezembro foi feita entre 17 de novembro e 15 de dezembro. O resultado fechado do IPCA oficial de dezembro será divulgado em 12 de janeiro de 2027. Na última reunião do ano, o Banco Central (BC) manteve a taxa básica de juros (Selic) em 13,75% ao ano. Pelas regras vigentes, a meta de inflação é considerada descumprida quando o acumulado permanece por seis meses consecutivos fora da margem de tolerância (de 1,5% a 4,5%), e o IPCA oficial soma três divulgações seguidas acima do teto. No boletim Focus mais recente, a mediana das projeções do mercado financeiro indica IPCA de 5,20% em 2026 e de 5,38% em 2027, sob riscos associados a fatores como o El Niño e a alta do dólar.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "IPCA-15 fecha o ano em 5,08% e leva prévia da inflação acima do teto da meta após alta de 0,67% em dezembro - Times Brasil | CNBC",
+          "url": "https://timesbrasil.com.br/brasil/indicadores/ipca-15-dezembro-2026-previa-inflacao",
+          "dominio": "timesbrasil.com.br",
+          "data": "Wed, 23 Dec 2026 12:30:00 GMT",
+          "trecho": "Siga o Times Brasil - Licenciado Exclusivo CNBC no Indicadores IPCA-15 fecha o ano em 5,08% e leva prévia da inflação acima do teto da meta após alta de 0,67% em dezembro Publicado 23/12/2026 • 09:30 Atualizado há 2 minutos KEY POINTS Foto: Magnific O que é IPCA Entenda como funciona o índice que mede a inflação brasileira (4) [...] A prévia da inflação medida pelo IPCA-15 encerrou 2026 em 5,08%, acima de 4,5%, o teto da meta, depois de subir 0,67% em dezembro, informou o Instituto Brasileiro de Geografia e Estatística (IBGE) nesta quarta-feira (23). Em relação a novembro, quando o índice foi de 0,22%, houve aceleração de 0,45 ponto percentual. Em dezembro de 2025, a alta havia sido de 0,25%. O resultado veio um pouco acima da expectativa em pesquisa da Reuters, que apontava 0,66% no mês e 5,07% no ano. [...] Entre os nove grupos pesquisados, Alimentação e bebidas exerceu o maior impacto",
+          "completo": "Siga o Times Brasil - Licenciado Exclusivo CNBC no Indicadores IPCA-15 fecha o ano em 5,08% e leva prévia da inflação acima do teto da meta após alta de 0,67% em dezembro Publicado 23/12/2026 • 09:30 Atualizado há 2 minutos KEY POINTS Foto: Magnific O que é IPCA Entenda como funciona o índice que mede a inflação brasileira (4) A prévia da inflação medida pelo IPCA-15 encerrou 2026 em 5,08%, acima de 4,5%, o teto da meta, depois de subir 0,67% em dezembro, informou o Instituto Brasileiro de Geografia e Estatística (IBGE) nesta quarta-feira (23). Em relação a novembro, quando o índice foi de 0,22%, houve aceleração de 0,45 ponto percentual. Em dezembro de 2025, a alta havia sido de 0,25%. O resultado veio um pouco acima da expectativa em pesquisa da Reuters, que apontava 0,66% no mês e 5,07% no ano. 🔍 O IPCA-15 usa a mesma metodologia do IPCA, índice oficial de inflação, mas tem outro período de coleta e outra abrangência geográfica. Por isso, o número serve como prévia. O cumprimento da meta, de 3% com tolerância de 1,5 ponto percentual, é medido pelo IPCA. Leia também: Escolha de Trabuco para a Fazenda tem aprovação de 34% dos brasileiros, diz Datafolha Entre os nove grupos pesquisados, Alimentação e bebidas exerceu o maior impacto no mês, de 0,30 ponto percentual, com alta de 1,34%. Em 2026, o avanço chegou a 8,13%. Dentro de casa, a alimentação ficou 1,43% mais cara, puxada por tomate (16,52%), cebola (15,76%), batata-inglesa (11,81%) e carnes (2,47%). Na direção contrária, caíram os preços do leite longa vida (2,11%) e do café moído (0,99%). Já a alimentação fora do domicílio passou de 0,28% em novembro para 1,10% em dezembro. A refeição subiu 1,07%, e o lanche, 1,34%. Siga o Times CNBC no Google e receba as principais notícias do Brasil e do Mundo. Região Dezembro 12 meses --- --- --- Porto Alegre 1,28% 5,74% Goiânia 1,14% 6,29% Salvador 0,76% 5,36% Belo Horizonte 0,71% 5,38% Brasília 0,63% 4,90% Belém 0,62% 5,29% Rio de Janeiro 0,59% 5,38% Curitiba 0,54% 2,54% São Paulo 0,52% 5,05% Fortaleza 0,52% 5,53% Recife 0,42% 5,16% Brasil 0,67% 5,08% No grupo Transportes, que avançou 0,78%, as passagens aéreas aumentaram 12,47% e tiveram o maior impacto individual no índice, de 0,09 ponto percentual. Além disso, os combustíveis passaram de queda de 0,95% para alta de 0,38%. O etanol subiu 4,03%, o gás veicular, 3,44%, e o óleo diesel, 0,12%, enquanto a gasolina recuou 0,09%. A Habitação, por sua vez, subiu 0,65%, com a principal contribuição da energia elétrica residencial, que ficou 1,39% mais cara após reajustes tarifários. O gás encanado avançou 2,19%, e a taxa de água e esgoto, 0,43%. Somados, Alimentação, Transportes e Habitação responderam por cerca de 82% do resultado de dezembro. Apenas Artigos de residência teve queda, de 0,35%. Entre as regiões pesquisadas, Porto Alegre registrou a maior variação, de 1,28%, com as altas do tomate, da energia elétrica e da refeição. A menor taxa foi a do Recife, de 0,42%, onde houve recuo do frango inteiro e da gasolina. No acumulado do ano, Goiânia teve o maior índice, de 6,29%, e Curitiba, o menor, de 2,54%. Em São Paulo, região com maior peso no cálculo, a alta foi de 5,05%. Para chegar ao resultado, o IBGE coletou preços entre 17 de novembro e 15 de dezembro e os comparou com os vigentes de 16 de outubro a 16 de novembro. O indicador abrange famílias com renda de um a 40 salários mínimos. 🔷 Canal 562 ClaroTV+ Canal 562 Sky Canal 592 Vivo Canal 187 Oi Operadoras regionais 🔷 TV SINAL ABERTO: parabólicas canal 562 🔷 ONLINE: www.timesbrasil.com.br YouTube 🔷 FAST Channels: Samsung TV Plus, LG Channels, TCL Channels, Pluto TV, Roku, Zapping Novos Streamings Maiores Audiências Mega-Sena já distribuiu mais de R$ 3,7 bilhões em prêmios em 2026; 26 apostas levaram a bolada principal Quer parar de usar o Muse no WhatsApp? Veja passo a passo para desativar o agente ‘Dunesday’ quebrou recordes de bilheteria nos Estados Unidos, mas não correspondeu às expectativas dos analistas Governadora do DF se reúne com servidores do BRB nesta quarta-feira (23) para detalhar plano de recuperação STF encerra 2026 sem decisões sobre diretor da PF e vínculos de ministros com o Banco Master",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "IPCA-15: prévia da inflação sobe 0,67% em dezembro | G1",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/23/ipca-15-previa-da-inflacao-sobe-067percent-em-dezembro.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Wed, 23 Dec 2026 12:00:32 GMT",
+          "trecho": "Adicione o g1 aos Favoritos do Google Adicionar O resultado representa uma alta de 0,45 ponto percentual (p.p.) em relação à taxa de novembro, quando a prévia da inflação foi de 0,22%. Com o resultado, o IPCA-15 encerrou 2026 com alta acumulada de 5,08%. - 🎯 Com isso, o indicador segue acima do teto da meta de inflação estabelecida pelo Conselho Monetário Nacional (CMN). Para 2026, a meta central é de 3%, com limite máximo de 4,5%. [...] Já o IPCA-E, que corresponde ao IPCA-15 acumulado no trimestre, ficou em 1,21%. Em dezembro de 2025, a prévia da inflação havia sido de 0,25%. Alimentação e bebidas registrou a maior alta de preços em dezembro (1,34%). Dos nove grupos pesquisados, apenas Artigos de residência apresentou queda (-0,35%). Juntos, Alimentação e bebidas, Transportes e Habitação responderam por cerca de 82% da inflação do mês. Veja a variação mensal dos preços por grupos: [..",
+          "completo": "Adicione o g1 aos Favoritos do Google Adicionar O resultado representa uma alta de 0,45 ponto percentual (p.p.) em relação à taxa de novembro, quando a prévia da inflação foi de 0,22%. Com o resultado, o IPCA-15 encerrou 2026 com alta acumulada de 5,08%. - 🎯 Com isso, o indicador segue acima do teto da meta de inflação estabelecida pelo Conselho Monetário Nacional (CMN). Para 2026, a meta central é de 3%, com limite máximo de 4,5%. Já o IPCA-E, que corresponde ao IPCA-15 acumulado no trimestre, ficou em 1,21%. Em dezembro de 2025, a prévia da inflação havia sido de 0,25%. Alimentação e bebidas registrou a maior alta de preços em dezembro (1,34%). Dos nove grupos pesquisados, apenas Artigos de residência apresentou queda (-0,35%). Juntos, Alimentação e bebidas, Transportes e Habitação responderam por cerca de 82% da inflação do mês. Veja a variação mensal dos preços por grupos: - Alimentação e bebidas: 1,34% - Habitação: 0,65% - Artigos de residência: -0,35% - Vestuário: 0,69% - Transportes: 0,78% - Saúde e cuidados pessoais: 0,30% - Despesas pessoais: 0,47% - Educação: 0,01% - Comunicação: 0,15% \\ Reportagem em atualização Preço do tomate dispara no Brasil — Foto: Reprodução/TV Globo",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "José Paulo Kupfer: IPCA-15 fecha 2026 acima do teto e leva pressões sobre preços para 2027",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPU04xN1pOdUdtcGNVc25iVlg2dDlKWDVkRkhnWEw4Uy16VE11dG54eEhLV2o3Ym5ncWxZa1RwY1Zja0g0R2hjOGlEWGI2Y3BnUk4tY2wxWFBxQ1J2MU9KWFUwbWxNd2pWM1pLaFRFMno4eU5qU2VVRTY4VFZObHR6a0JRYXo2cjdyaWptejRMTVkwejN6bzdJNHA0WU5JdlJiN0ZzalBfR0dKNVFDOTFGN21qRENSMHhTd3Z0RFduNWpwRzFRTTMzWjFUOHY5QkUxM3c?oc=5",
+          "dominio": "economia.uol.com.br",
+          "data": "2026-12-23",
+          "trecho": "José Paulo Kupfer: IPCA-15 fecha 2026 acima do teto e leva pressões sobre preços para 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "IPCA-15 anualizado é o mais alto em 4 anos e pressão deve continuar em 2027",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTzNFUVV5N3hsLWN2Q1ZMaHdTTGI0bmFuN2NteFZDc0lxZWJtSjB2R3Iwb21sYVlZQzZkOC1pMmRibDltbEtxT0p6VUNxY0FWVFVVRDd6cUVWM092aV9Nd3U3eXoxVDZ6NDh6ZkJDaXluQ1pzcG4zdHFfM2JsV1VxUHlDNTVNV2tHSFNnYkJnTXg1czd3ckphQlNMNzhGWE5ET1dhU0t2cWRZbXpfOEs1d0hWV3XSAboBQVVfeXFMTWtRN2tLdEk3aVNDUVdod2xrUkdUbE0wVElkNXlSckhLaUhnZUZtSURvWE5VM3d6ckRiZGhNel9IRHdYTFU4N2FsMjgxOEIxT1RZTUIxeUlaLWdGNGxvR0c2ZXFaVUFxbkpHdWxWNk1SR2dsNTBLSHRqeWZ1Y3J4WWYzTkZPVkFFeGlsVFFtWXhkQmZIc2R5UExXRTBoU3lzQ2U1el94T1RJLU9vcXVERzBKSzJEQjIwOTdR?oc=5",
+          "dominio": "infomoney.com.br",
+          "data": "2026-12-23",
+          "trecho": "IPCA-15 anualizado é o mais alto em 4 anos e pressão deve continuar em 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Alimentos pressionam em dezembro e IPCA-15 em 12 meses fecha 2026 em 5,08%",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPX1hkcWhpTVg0a1BRNlF0SWFYbFRQb282M2kxZ1ZRLWprb2I5V1BhUlprX3FpZl9DOC1TaEM2bHR1SGRveXFId3lwbGVOR0dGeG1vTXRmTXRYUm9qdC1XREZmLVVmYVZ6clBuMHhHdldTNUxaWnZ0c2xqNlFDUXdSQVBSMmxzM0J1d2Y5U2RjMXAzUFQ5WWpEMzFkcGNQYjNYX18xLTRNajJ3aUVtX2ZWWldzTVpyRXhkS0c3Wml6TE9Fcm5TYzlDY3ZteDRNaW1WZmRSZGNaaHFhRkJMNmgtZ1QwbE5PVmM?oc=5",
+          "dominio": "terra.com.br",
+          "data": "2026-12-23",
+          "trecho": "Alimentos pressionam em dezembro e IPCA-15 em 12 meses fecha 2026 em 5,08%",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Inflação sobe e fecha o ano acima do teto definido pelo BC",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTjBIakVpb0NNb3NSc2pwWE9RMDBZdFFmRGd6QnJjQ0xLQnFocnoxZGtTdDFXcEZmZXFsNkRPd3FXSk8wTGxhb1dPMklYbTdIWW94MGJ1NURfZnNrS3NDZmUwSEYwX0I1dzZYQU9QNnJPckR3RFdZV29hdHpwNFlVaTRmeEZFUQ?oc=5",
+          "dominio": "correiodobrasil.com.br",
+          "data": "2026-12-23",
+          "trecho": "Inflação sobe e fecha o ano acima do teto definido pelo BC",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Rússia faz mega-ataque a Kiev e sul da Ucrânia horas antes de cessar-fogo de Natal; 19 morrem",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONE00YUdFTlU2U1lfZGR5cW1QTlZPNVU1dmNmQkxnQ0NVaWY3NWFCeWdyYzk4NXFHWFF4LU51YjdZd1ROLUFWOENJX2xWZEcwZ0hxTGJOMzh5dk9EaXg2NnJUVF9IcU40Vk82QWVEY3REXzBfNzVHMnRKYldvVU1LVjhnQVlIVUlBWWEtWWNncGF2SHB1STRITV95M1hpWmVQd1RybTlMRFFkb1pSQlpRRHBmSzFkMWRMSHZVSnl5SW56cVJfRTVlb9IB1wFBVV95cUxPRHo0Tk50ckFaSjJoSXgwdXpzellSRDBRX19sZ0dqbWpjbzBhQzB3WG56Wi1UVjd4bHhNU0lnbnNha25XeDFXQmRuRkQwd3hnTGZua1ZJczFrUmFiWnBlTGM5dUNDbkRRUmxvVG9TbWY4WjZfVGo3RDNpalhxV2lpaHB2RTlRTGJoTzBuQWFUaDh6ZnF1amZHak5pOTIwc1pHRS1jeDlGUldUNFQtUjI4bXNmT2lRcjBhYXd1cjd0RFhRSFZXX0FIZ01ieXYxZEEwU05PQVZiWQ?oc=5",
+      "assunto": "Rússia faz mega-ataque a Kiev horas antes de cessar-fogo",
+      "editoria": "mundo",
+      "nota": 9,
+      "violencia": true,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Rússia realizou ataques com mísseis e drones contra a Ucrânia horas antes de um cessar-fogo de Natal, resultando em mortes e danos à infraestrutura de energia.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "Folha"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Cinco pessoas morreram em Kiev e quatro no sul do país, segundo o G1.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O total de mortes chegou a ao menos 19, segundo a Folha de S.Paulo.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Folha"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O presidente ucraniano Volodimir Zelensky criticou os ataques e afirmou que a Rússia lançou mais de 30 mísseis e mais de 140 drones.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A Rússia realizou bombardeios contra a Ucrânia horas antes do início de uma trégua de Natal mediada pelos Estados Unidos, causando mortes e interrupções no fornecimento de energia elétrica.",
+        "ressalvas": "Há divergência no número total de vítimas relatado pelas fontes (5 em Kiev e 4 no sul, totalizando 9 segundo uma fonte; ao menos 19 no total segundo outra).",
+        "lados": "",
+        "data_do_fato": "23/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas matérias recentes e oficiais sobre o conflito na Ucrânia.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Rússia ataca Kiev com mísseis horas antes do início de trégua de Natal; 5 morrem | G1",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/23/russia-ataca-kiev-com-misseis-poucas-horas-antes-do-inicio-de-tregua-de-natal.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Wed, 23 Dec 2026 13:15:55 GMT",
+          "trecho": "Mulher recolhe destroços que atingiram área de sonecas de uma creche em Kiev durante um bombardeio da Rússia à capital ucraniana, em 23 de dezembro de 2026. — Foto: Thomas Peter/ Reuters Adicione o g1 aos Favoritos do Google Adicionar A poucas horas de um breve cessar-fogo de Natal, a Rússia atacou a Ucrânia na madrugada de quarta-feira (23), bombardeios que provocaram cinco mortes em Kiev e quatro no sul do país, além de importantes interrupções no fornecimento de energia elétrica. [...] As autoridades da capital relataram um \"ataque de mísseis em larga escala\". \"Na véspera do cessar-fogo acordado para o Natal, a Rússia demonstra uma crueldade absolutamente insana e uma disposição de destruir vidas\", criticou o presidente ucraniano, Volodimir Zelensky. O chefe de Estado afirmou que a Rússia lançou mais de 30 mísseis balísticos e de cruzeiro e mais de 140 drones contra várias cidades do ",
+          "completo": "Mulher recolhe destroços que atingiram área de sonecas de uma creche em Kiev durante um bombardeio da Rússia à capital ucraniana, em 23 de dezembro de 2026. — Foto: Thomas Peter/ Reuters Adicione o g1 aos Favoritos do Google Adicionar A poucas horas de um breve cessar-fogo de Natal, a Rússia atacou a Ucrânia na madrugada de quarta-feira (23), bombardeios que provocaram cinco mortes em Kiev e quatro no sul do país, além de importantes interrupções no fornecimento de energia elétrica. A breve trégua, que deve começar na noite de quarta-feira, é a primeira das três estabelecidas entre Moscou, Kiev e Washington por ocasião das festas de fim de ano, quase cinco anos após o início da invasão russa. Após mais uma noite de bombardeios, as equipes de resgate anunciaram que encontraram dois corpos entre os escombros em Kiev. Vinte pessoas ficaram feridas na onda de ataques, que começou na noite de terça-feira. As autoridades da capital relataram um \"ataque de mísseis em larga escala\". \"Na véspera do cessar-fogo acordado para o Natal, a Rússia demonstra uma crueldade absolutamente insana e uma disposição de destruir vidas\", criticou o presidente ucraniano, Volodimir Zelensky. O chefe de Estado afirmou que a Rússia lançou mais de 30 mísseis balísticos e de cruzeiro e mais de 140 drones contra várias cidades do país. \"Os bombardeios inimigos danificaram a infraestrutura energética em Kiev. Neste momento, há cortes emergenciais de energia em toda a capital\", informou a operadora privada DTEK no Facebook. Segundo a empresa, 330.000 residências ficaram sem energia elétrica na capital ucraniana. \\- Tréguas - A Ucrânia, por sua vez, lançou centenas de drones contra a Rússia durante a noite. O Ministério da Defesa russo afirmou que derrubou 852 drones ucranianos em quase 20 regiões. O ministério russo afirmou que as forças de Moscou atacaram \"empresas do complexo militar-industrial\" da Ucrânia, assim como instalações de energia e \"embarcações usadas em benefício das Forças Armadas ucranianas\". Com a mediação dos Estados Unidos, Rússia e Ucrânia aceitaram três breves tréguas por ocasião das festas de fim de ano: de 24 a 26 de dezembro para o Natal, de 31 de dezembro a 2 de janeiro para o Ano-Novo e de 6 a 8 de janeiro para o Natal ortodoxo, que segue outro calendário. A primeira das três tréguas deve começar nesta quarta-feira, às 21h01 GMT (18h01 de Brasília). Zelensky enfatizou que \"é muito importante que tudo corra bem\", após conversar por telefone com o presidente americano Donald Trump. \\- Zaporizhzhia bombardeada - O Exército russo intensificou nas últimas semanas os bombardeios contra Zaporizhzhia, cidade ucraniana de 700.000 habitantes, que fica a 20 km do flanco sul da linha de frente. Na manhã desta quarta-feira, uma mulher e as duas filhas, de 11 e 13 anos, morreram na cidade em um ataque de drone, informou a polícia. Uma quarta pessoa faleceu em um posto de gasolina em Zaporizhzhia, segundo o governador, Mykhailo Semikin. Volodimir Zelensky disse na segunda-feira que a Rússia pretende \"dividir Zaporizhzhia em duas\", destruindo todas as pontes da cidade à margem do rio Dniepre. Segundo o Comando Sul do Exército ucraniano, a Rússia quintuplicou nos últimos meses os ataques com drones e mísseis contra a cidade. Em uma reunião exibida na televisão no início de dezembro, o chefe do Estado-Maior do Exército russo, general Valery Gerasimov, apresentou ao presidente Vladimir Putin um plano para tomar Zaporizhzhia nos próximos meses. bur-pop/avl/pb/fp",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Rússia aumenta ataques à Ucrânia e mata ao menos 19 antes de trégua de Natal",
+          "url": "https://www1.folha.uol.com.br/mundo/2026/12/russia-intensifica-ataques-a-ucrania-e-mata-ao-menos-14-antes-de-tregua-de-natal.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Wed, 23 Dec 2026 11:00:00 GMT",
+          "trecho": "Ofensiva contra instalações energéticas e logísticas deixa moradores da capital Kiev sem acesso a água e luz.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Brasileiro recebe prótese de mama feminina por erro em cirurgia na Turquia; veja o vídeo",
+      "veiculo": "UOL Notícias",
+      "link": "https://mais.uol.com.br/v/17435056",
+      "assunto": "Brasileiro recebe prótese errada em cirurgia plástica na Turquia",
+      "editoria": "saúde e ciência",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Brasileiro denuncia erro médico e negligência após receber prótese de silicone feminina em cirurgia na Turquia.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "itatiaia.com.br",
+              "dgabc.com.br",
+              "UOL",
+              "R7"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O paciente é Reciel Xarson, de 35 anos, que é influenciador digital.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "itatiaia.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Xarson detalhou as falhas no atendimento e a postura do cirurgião em entrevista concedida ao perfil de Brunno Rêgo, do Irlanda Talk Show.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "dgabc.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Brasileiro denuncia erro médico e negligência após receber prótese de mama feminina em cirurgia plástica realizada na Turquia.",
+        "ressalvas": "Trata-se de denúncia feita pelo paciente; a versão do hospital ou do cirurgião turco não foi detalhada nas matérias.",
+        "lados": "",
+        "data_do_fato": "23/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas matérias e manchetes recentes de fontes confiáveis, sendo um caso atual.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Brasileiro denuncia negligência médica após receber prótese de silicone de tamanho errado em cirurgia na Turquia",
+          "url": "https://www.itatiaia.com.br/mundo/brasileiro-denuncia-negligencia-medica-apos-receber-protese-de-silicone-de-tamanho-errado-em-cirurgia-na-turquia",
+          "dominio": "itatiaia.com.br",
+          "data": "Wed, 23 Dec 2026 10:00:00 GMT",
+          "trecho": "Reciel Xarson, de 35 anos, é influenciador digital e afirma que a cirurgia era um sonho antigo, mas que o resultado das próteses foi uma surpresa negativa.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Brasileiro denuncia erro médico após receber prótese feminina na Turquia",
+          "url": "https://www.dgabc.com.br/Noticia/4375888/brasileiro-denuncia-erro-medico-apos-receber-protese-feminina-na-turquia",
+          "dominio": "dgabc.com.br",
+          "data": "Tue, 22 Dec 2026 18:00:00 GMT",
+          "trecho": "Em entrevista concedida ao perfil de Brunno Rêgo (do Irlanda Talk Show), Xarson detalhou falhas no atendimento e a postura do cirurgião diante da",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Brasileiro recebe prótese de mama feminina por erro em cirurgia na Turquia",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObHFUOWlRUHJnbHZ3c0puaC1aNGdsRzM4WVBkOHpqMnJtcHFadDdhRmsya1YxTExMcFZSbWRiWkMtWnRaSXNXV0xYUTA4MC1Bd1FJdnRJLWtVeFNoTGE5THlFOFNRX1BMcVpNd1pjU3ZDR3Bxa2xYUVVua0xFZFdRSWFheC1uTk5DTTRxdFBGaTlSMEU?oc=5",
+          "dominio": "noticias.uol.com.br",
+          "data": "2026-12-23",
+          "trecho": "Brasileiro recebe prótese de mama feminina por erro em cirurgia na Turquia",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Erro médico: brasileiro vai à Turquia definir peitoral e recebe silicone feminino",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbmpEdHlHb1cxVHZpTFB1N2h6blVQaGk1M2ludUdwY2RXV0ppbW9GZ1padlFNSC1EaVl3VjN2Y3NHOFUwU1QzRmVWTkI1eFN2cHdhWWhSWmNGNWVvQ1hlVGVMazVpN2N5N0xvSjlSeXZTeUtqajZjOVB5X1JJeGJGd2FQRnFQTDFTeVpYNjBfLVlsTEt1clV1YTN0ZGdrUlBLY1RDcXFWbWE1dllzNDQxN3dvRWRZRW1ZZXlrS0Q2NmVXOHBSUGE2c1Jn?oc=5",
+          "dominio": "record.r7.com",
+          "data": "2026-12-22",
+          "trecho": "Erro médico: brasileiro vai à Turquia definir peitoral e recebe silicone feminino",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Preço dos alimentos: o que ficou mais caro e o que barateou em 2026",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/23/preco-dos-alimentos-o-que-ficou-mais-caro-e-o-que-barateou-em-2026.ghtml",
+      "assunto": "O que ficou mais caro e o que barateou nos alimentos em 2026",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O preço dos alimentos variou em 2026, com altas e baixas registradas na prévia da inflação oficial.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "tmc.com.br",
+              "avozdocampo.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O tomate e a cebola impulsionaram a alta, enquanto abacate e café registraram quedas.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Grupo de Alimentação e Bebidas registrou alta de 1,34% no IPCA-15/12, com destaque para hortaliças e refeições fora de casa.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "tmc.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "A prévia da inflação oficial aponta variações nos preços dos alimentos em 2026, com altas e quedas em diferentes produtos.",
+        "ressalvas": "Os dados referem-se à prévia da inflação oficial (IPCA-15).",
+        "lados": "",
+        "data_do_fato": "23/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, sustentada pelas matérias fornecidas e baseia-se em dados oficiais da prévia da inflação.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Preço dos alimentos: o que ficou mais caro e o que barateou em 2026",
+          "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/23/preco-dos-alimentos-o-que-ficou-mais-caro-e-o-que-barateou-em-2026.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Wed, 23 Dec 2026 13:00:00 GMT",
+          "trecho": "A prévia da inflação oficial aponta que o preço dos alimentos subiu em 2026, impulsionado pelo tomate e cebola, enquanto abacate e café registraram quedas.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Quais alimentos ficaram mais caros e mais baratos em 2026?",
+          "url": "https://tmc.com.br/economia/ipca-15-dezembro-sobe-0-67-alimentos-pressionando-indice",
+          "dominio": "tmc.com.br",
+          "data": "Wed, 23 Dec 2026 15:00:00 GMT",
+          "trecho": "Grupo de Alimentação e Bebidas registrou alta de 1,34% no IPCA-15/12, com destaque para hortaliças e refeições fora de casa.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Preço dos alimentos: o que ficou mais caro e o que barateou em 2026",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLW03MFp4YUZWSFRYOWM1YllDVnl1aExDUlBZSENVdXFXX1NnY1pWdFhnNGtXUFROaGVpRkl3c2JuSlhxNEMwNjRFQ3NDV2tPaHluWS02Sl8tR0hXVUdoRDNPckhndEl4VHk3d3dHOS0wNUcwX1p6TkxkVnl4MEU2a0QyQlhxemU5dHktMWUtQlcwZWI4Zy1FWU1iWFE4bWV4TXc?oc=5",
+          "dominio": "avozdocampo.com",
+          "data": "2026-12-23",
+          "trecho": "Preço dos alimentos: o que ficou mais caro e o que barateou em 2026",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Inflação fecha dois mil e vinte e seis acima da meta.",
+    "gancho_tela": "Inflação acima da meta",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "A prévia da inflação oficial, o IPCA-quinze, subiu zero vírgula sessenta e sete por cento em dezembro e fechou dois mil e vinte e seis com alta acumulada de cinco vírgula zero oito por cento, ficando acima do teto da meta. Segundo o IBGE, alimentação, transportes e habitação responderam por oitenta e dois por cento da alta.",
+        "tela": "IPCA-15 fecha ano acima da meta",
+        "editoria": "economia",
+        "destaque": "5,08%",
+        "imagens": [
+          "brazilian real banknotes",
+          "supermarket price tags"
+        ],
+        "imagem_ia": "a close up of brazilian real banknotes on a wooden table with a blurred shopping cart in the background, warm light",
+        "contexto": "de alta acumulada na inflação de 2026",
+        "imagem_prompt": "brazilian real banknotes"
+      },
+      {
+        "noticia": 3,
+        "fala": "No mundo: a Rússia realizou bombardeios contra a Ucrânia horas antes de um cessar-fogo de Natal mediado pelos Estados Unidos. Os ataques causaram mortes e interrupções no fornecimento de energia elétrica.",
+        "tela": "Bombardeios na Ucrânia antes de trégua",
+        "editoria": "mundo",
+        "destaque": "Ataques russos",
+        "imagens": [
+          "damaged building by explosion",
+          "smoke rising in city skyline"
+        ],
+        "imagem_ia": "a city street in ukraine with damaged buildings under a cloudy sky, dramatic daylight",
+        "contexto": "",
+        "imagem_prompt": "damaged building by explosion"
+      },
+      {
+        "noticia": 4,
+        "fala": "E na saúde: um brasileiro denunciou erro médico e negligência após receber prótese de silicone feminina em uma cirurgia plástica realizada na Turquia.",
+        "tela": "Brasileiro denuncia erro médico na Turquia",
+        "editoria": "saúde e ciência",
+        "destaque": "Erro em cirurgia",
+        "imagens": [
+          "medical clinic hallway",
+          "plastic surgery consultation room"
+        ],
+        "imagem_ia": "a modern hospital corridor in turkey with soft lighting and blurred background",
+        "contexto": "",
+        "imagem_prompt": "medical clinic hallway"
+      }
+    ],
+    "titulo": "IPCA-15 fecha 2026 acima do teto da meta | Giro 60",
+    "descricao": "A prévia da inflação oficial encerrou dois mil e vinte e seis em alta de cinco vírgula zero oito por cento, ficando acima do teto da meta.",
+    "pergunta": "Você sentiu os preços subirem muito este ano? 👇",
+    "hashtags": [
+      "economia",
+      "inflacao",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 57,
+  "alertas": [
+    "abertura longa (11 palavras; o ideal é até 9)"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-23T18:37:24.813Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-23T18:43:13.216Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- número e"
+    },
+    {
+      "ts": "2026-12-23T18:44:17.319Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- número e"
+    },
+    {
+      "ts": "2026-12-23T18:44:28.118Z",
+      "acao": "revisor: cortou PF conclui que Paulo Guedes cometeu crimes contra sistema financeiro"
+    },
+    {
+      "ts": "2026-12-23T18:44:38.809Z",
+      "acao": "ajuste: Algumas notícias foram CORTADAS pelo editor e não existem mais. Monte o giro só com as notícias da lista, com abertura n"
+    },
+    {
+      "ts": "2026-12-23T18:45:05.079Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-23T18:45:14.624Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-23T18:45:14.626Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-23T18:45:14.627Z",
+      "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-23T18:52:35.866Z",
+      "acao": "revisor: refazer vídeo (no vídeo: Abertura em 00:00 diz dois mil e vinte e seis mas os fatos são de 2026, porém o ano falado no roteiro da abertura bate com o áudio mas o inf)"
+    },
+    {
+      "ts": "2026-12-23T18:57:52.702Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-23T18:57:52.704Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-23T18:57:52.706Z",
+      "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-23T18:58:21.821Z",
+      "acao": "agendado para 2026-12-23T21:30:00.000Z"
+    },
+    {
+      "ts": "2026-12-23T18:58:26.266Z",
+      "acao": "tiktok agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-23T18:58:27.209Z",
+      "acao": "youtube agendado pelo Buffer"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): abertura longa (11 palavras; o ideal é até 9)"
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (2 problemas)",
+      "ajustar (2 problemas)",
+      "cortar (2 problemas)",
+      "ajustar (2 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-23T18:45:14.624Z"
+  },
+  "versao": 5,
+  "cortadas": [
+    {
+      "n": 5,
+      "assunto": "PF conclui que Paulo Guedes cometeu crimes contra sistema financeiro",
+      "manchete": "Paulo Guedes cometeu crimes contra o sistema financeiro em parceria com Fabio Lino, dono do grupo Onil, conclui Polícia Federal",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM3N0V25mdmhVOFZDN0FMSXhZZjctdXpYNWt0NlJLSnVaUEJxajZDeDZ1OS1HTEoweWRUYjYyYlRmVVRJVW9mNnl1RGprNjZpU25IRk14Zm1faDNETGt4WWhJSVFqM011cnJtZWU3Mmt1eGJOc0oxWVUzeDRvb1Q5MXVhYzh2T1FXLU93WnJVTmRzQVJ6VkVB0gGmAUFVX3lxTE5FcUhHSlRWM3JLcWs3azlDdEpXUlFZOUlnSG9SZWw4M2NOSThjT2JpcEI0bU5XRlg3NzI4QldlbHFGNnV1MzA5NjBlSEdYamFWak5HLVFDcUlnRFQ3OU1DQ1dqcGRMUzdFTW53NWFXRmhXSGp4UmstdjREeGo4Ml8tSEsyU1J6cjNVN0x3bGFUOG1PWktUQXFFRDRyZTROdHpnLUZob3c?oc=5",
+      "veiculo": "G1",
+      "editoria": "política",
+      "motivos": [
+        "detalhe sem fonte: notícia 2: A tela menciona \"PF conclui inquérito de Paulo Guedes\", mas o roteiro diz \"é investigado por crimes\" em vez de \"cometeu crimes\" conforme os fatos checados.",
+        "revisor: notícia 2: A Polícia Federal concluiu o inquérito apontando que o ex-ministro da Economia Paulo Guedes cometeu crimes, e não que ele é investigado."
+      ]
+    }
+  ],
+  "cortes": 1,
+  "aprovada_em": "2026-12-23T18:45:14.626Z",
+  "producao_pedida": "2026-12-23T18:52:35.866Z",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: Abertura em 00:00 diz dois mil e vinte e seis mas os fatos são de 2026, porém o ano falado no roteiro da abertura bate com o áudio mas o infográfico mostra 2020."
+    ],
+    "trocas": [],
+    "sem_imagem": []
+  },
+  "imagens_recusadas": [],
+  "video": {
+    "produzido_em": "2026-12-23T18:57:52.702Z",
+    "duracao": 48.958333,
+    "tamanho_mb": 6.4,
+    "file_id": "BAACAgEAAxkDAAIBXGssGa9vgwpC8PRBaNnXc-mfXGwQAALgCQACcoNhRXEaZhSsf5eUPQQ",
+    "telegram_msg": 348,
+    "prompts": [
+      "damaged building by explosion",
+      "smoke rising in city skyline",
+      "damaged building by explosion",
+      "medical clinic hallway",
+      "plastic surgery consultation room"
+    ],
+    "minutos_producao": 3.2,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [
+        {
+          "id": "pixabayv:20275",
+          "banco": "video",
+          "credito": "Pixabay / Matthias_Groeneveld",
+          "ia": false,
+          "video": true,
+          "do_acervo": true
+        },
+        {
+          "id": "openverse:97b15bd5-856a-4c34-858c-1c6e1b7c61e0",
+          "banco": "openverse",
+          "credito": "Horia Varlan / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:e601449e-7b7a-4dbc-96d4-76acbc82d392",
+          "banco": "openverse",
+          "credito": "B℮n / domínio público",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:49808",
+          "banco": "video",
+          "credito": "Pixabay / Hassas_Arts",
+          "ia": false,
+          "video": true,
+          "do_acervo": true
+        },
+        {
+          "id": "openverse:19ecf9a5-05b5-40f6-bebc-d83869812e4f",
+          "banco": "openverse",
+          "credito": "tedeytan / CC BY-SA 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / Matthias_Groeneveld",
+      "Horia Varlan / CC BY 2.0",
+      "B℮n / domínio público",
+      "Pixabay / Hassas_Arts",
+      "tedeytan / CC BY-SA 2.0"
+    ],
+    "aprovado_em": "2026-12-23T18:57:52.704Z"
+  },
+  "mensagens": [
+    348
+  ],
+  "agendado": "2026-12-23T21:30:00.000Z",
+  "buffer_auto": {
+    "tiktok": {
+      "id": "6b2c19d22669aa4e037d34da",
+      "quando": "2026-12-23T21:30:00.000Z",
+      "conta": "canalgiro60",
+      "criado_em": "2026-12-23T18:58:26.266Z"
+    },
+    "youtube": {
+      "id": "6b2c19d3071dcb71b371dbe3",
+      "quando": "2026-12-23T21:30:00.000Z",
+      "conta": "Giro 60",
+      "criado_em": "2026-12-23T18:58:27.209Z"
+    }
+  }
+}

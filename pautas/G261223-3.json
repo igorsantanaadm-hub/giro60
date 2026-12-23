@@ -1,0 +1,754 @@
+{
+  "id": "G261223-3",
+  "criada_em": "2026-12-23T08:46:20.885Z",
+  "status": "video_aprovado",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2026-12-23T10:30:00.000Z",
+    "largada": "2026-12-23T08:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-23T17:46:20.885Z",
+  "tema": "Banco Central comunica vazamento de dados de chaves Pix · São Paulo tem previsão de dia abafado e recorde de calor · Cuidados com impostos para apostar na Mega da Virada",
+  "noticias": [
+    {
+      "manchete": "BC comunica exposição de dados de 471 mil chaves Pix",
+      "veiculo": "Agência Brasil",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbFhIeUNEbUJheGFOYkpnMEpkMmx0YzQtQXA2dk1iX0g0TlNidTNfM29sZ3BrTHc5RXZwLWIwXzc3eDdlSEdJaEk4UlR6c3k0dzEwOHlNVjNCNFdlaS10bjI2UWdZNU15N181Ym16b2JZaG9nV3Y3dWR5bWlhRUx4alh1N0JFaWdONjFUNjlPVVFtd2YzdzFzX2dPcjR1S2xHcDd4NmQtU3c0M285aWJR?oc=5",
+      "assunto": "Banco Central comunica vazamento de dados de chaves Pix",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Banco Central comunicou a exposição de dados cadastrais vinculados a 471.843 chaves Pix de clientes da fintech Neon.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "O Globo",
+              "Agência Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Segundo o BC, o incidente ocorreu devido a falhas pontuais nos sistemas da Neon entre 1 de agosto e 27 de novembro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "O Globo",
+              "Agência Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O Banco Central afirmou que dados sensíveis como senhas, saldos e informações de movimentações financeiras não foram expostos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "O Globo",
+              "Agência Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Os clientes afetados serão notificados exclusivamente por meio do aplicativo ou internet banking da instituição.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "O Globo",
+              "Agência Brasil"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O Banco Central comunicou nesta terça-feira (22) a exposição de dados cadastrais de 471.843 chaves Pix de clientes da fintech Neon, decorrente de falhas pontuais ocorridas entre 1 de agosto e 27 de novembro.",
+        "ressalvas": "A Neon informou em nota que identificou um padrão incomum de consultas, mas descartou vazamento e uso de dados por terceiros.",
+        "lados": "",
+        "data_do_fato": "22/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central e os detalhes estão rigorosamente confirmados pelas matérias fornecidas, com fontes confiáveis e dados recentes.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Banco Central comunica vazamento de dados cadastrais de chaves Pix da Neon",
+          "url": "https://oglobo.globo.com/economia/noticia/2026/12/22/banco-central-comunica-vazamento-de-dados-cadastrais-de-chaves-pix-da-neon.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Tue, 22 Dec 2026 21:00:00 GMT",
+          "trecho": "Banco Central comunica vazamento de dados cadastrais de chaves Pix da Neon Segundo o órgão, 471 mil chaves foram potencialmente expostas com o incidente O Banco Central (BC) comunicou nesta terça-feira um incidente de vazamento de dados de clientes da fintech Neon. Segundo o Banco Central, as informações potencialmente expostas incluem dados cadastrais vinculados a 471.843 chaves Pix, além de nomes de usuário, CPF, instituição de relacionamento, número da agência, número e tipo de conta e, por fim, estatísticas de fraude. [...] \"Não identificamos vazamento de dados ou exposição de dados sensíveis ou protegidos por sigilo bancário, como senhas, saldos, extratos ou informações de movimentações financeiras. A instituição está adotando as medidas corretivas necessárias e atua em conformidade com a regulação do Banco Central (BC) e da ANPD\", afirmou a Neon. [...] A fintech destacou ainda que ",
+          "completo": "Banco Central comunica vazamento de dados cadastrais de chaves Pix da Neon Segundo o órgão, 471 mil chaves foram potencialmente expostas com o incidente Fachada do Banco Central, em Brasília O Banco Central (BC) comunicou nesta terça-feira um incidente de vazamento de dados de clientes da fintech Neon. Segundo o Banco Central, as informações potencialmente expostas incluem dados cadastrais vinculados a 471.843 chaves Pix, além de nomes de usuário, CPF, instituição de relacionamento, número da agência, número e tipo de conta e, por fim, estatísticas de fraude. Segundo o registro de incidentes mantido pelo BC, o caso teria ocorrido entre 1º de agosto e 27 de novembro deste ano. Na nota publicada nesta terça-feira, o Banco Central atribui o episódio a \"falhas pontuais\" nos sistemas da Neon e diz que dados sensíveis que poderiam permitir movimentação nas contas não foram afetados. \"Não foram expostos dados sensíveis, tais como senhas, informações de movimentações ou saldos financeiros em contas transacionais, ou quaisquer outras informações sob sigilo bancário. As informações obtidas são de natureza cadastral, que não permitem movimentação de recursos, nem acesso às contas ou a outras informações financeiras\", afirmou o comunicado. Em nota, a Neon afirmou que identificou um padrão incomum de consultas a chaves Pix, envolvendo exclusivamente dados cadastrais no contexto do Diretório de Identificadores de Contas Transacionais (DICT). Esses dados, por si só, não permitem acesso às contas nem a realização de transações. \"Não identificamos vazamento de dados ou exposição de dados sensíveis ou protegidos por sigilo bancário, como senhas, saldos, extratos ou informações de movimentações financeiras. A instituição está adotando as medidas corretivas necessárias e atua em conformidade com a regulação do Banco Central (BC) e da ANPD\", afirmou a Neon. A fintech destacou ainda que a proteção dos dados dos clientes é uma prioridade, que mantém processos rigorosos de monitoramento e segurança e segue revisando seus controles. Esse é o sétimo incidente com chaves Pix comunicado pelo BC em 2026 e o maior deste ano. Em 2025, o Conselho Nacional de Justiça foi alvo de um incidente que atingiu 46,9 milhões de chaves Pix. Clientes serão comunicados por aplicativo Segundo o BC, os clientes afetados serão notificados exclusivamente pelo aplicativo da instituição em que têm conta. No comunicado, o órgão alertou que nem o BC e nem as instituições farão contato por aplicativos de mensagem, telefone, SMS ou e-mail. O BC afirma que adotou as medidas necessárias para apurar o caso e que aplicará as sanções previstas na regulação. A autarquia diz ainda que a legislação não exigia a divulgação em razão do baixo impacto potencial aos usuários. \"Mesmo não sendo exigido pela legislação vigente, por conta do baixo impacto potencial para os usuários, o BC decidiu comunicar o evento à sociedade, à vista do compromisso com a transparência que rege sua atuação\", afirmou. Mais recente Próxima Reforma Tributária: adiamento autorizado pelo STF levanta debate sobre o papel dos Poderes. Entenda Economia de Cada Dia Recomendadas para você Foto da Recomendação O nó que impediu a votação da PEC da reeleição Foto da Recomendação Fux vota contra proposta de Gilmar sobre 'guerra de liminares', critica papel de decano e defende análise do plenário Foto da Recomendação De Virgínia e Vini Jr a Ariana Grande e Ethan Slater: relembre casais de famosos separados em 2026 Foto da Recomendação Governo vai rever regras para elevar tarifas e limitar a entrada de produtos estrangeiros no Brasil Foto da Recomendação Em meio à crise no STF, Fachin diz a ministros que exercerá 'plenamente' autoridade da Presidência Foto da Recomendação SAF do Flu? Ainda demora Foto da Recomendação Adiamento da Reforma Tributária pode custar quase um terço da folga da meta fiscal de 2027 Foto da Recomendação",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "BC comunica exposição de dados de 471 mil chaves Pix | Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Tue, 22 Dec 2026 22:00:00 GMT",
+          "trecho": "Economia BC comunica exposição de dados de 471 mil chaves Pix Brasília (DF), 20/07/2026 - Pagamento por pix. Foto: Bruno Peres/Agência Brasil Um total de 471.843 chaves Pix de clientes da Neon Pagamentos S.A. tiveram dados expostos, informou nesta terça-feira (22) o Banco Central (BC). Esse foi o sétimo incidente com o Pix em 2026 e o 27º desde o lançamento do sistema instantâneo de pagamentos, em novembro de 2020. [...] Todas as pessoas que tiveram informações expostas serão avisadas por meio do aplicativo ou do internet banking da instituição. O Banco Central ressaltou que esses serão os únicos meios de aviso para a exposição das chaves Pix e pediu para os clientes desconsiderarem comunicações como chamadas telefônicas, SMS e avisos por aplicativos de mensagens e por e-mail. [...] Investigação A exposição de dados não significa necessariamente que todas as informações tenham vazado, ma",
+          "completo": "Economia BC comunica exposição de dados de 471 mil chaves Pix Brasília (DF), 20/07/2026 - Pagamento por pix. Foto: Bruno Peres/Agência Brasil Um total de 471.843 chaves Pix de clientes da Neon Pagamentos S.A. tiveram dados expostos, informou nesta terça-feira (22) o Banco Central (BC). Esse foi o sétimo incidente com o Pix em 2026 e o 27º desde o lançamento do sistema instantâneo de pagamentos, em novembro de 2020. Segundo o BC, a exposição ocorreu de 1º de agosto a 27 de novembro e abrangeu as seguintes informações: - nome do usuário; - CPF; - instituição de relacionamento; - número da agência; - número e tipo da conta; - estatísticas de fraude do usuário; - chave Pix. O incidente, apontou o BC, ocorreu por causa de falhas pontuais em sistemas da instituição de pagamento. A exposição ocorreu em dados cadastrais, que não afetam a movimentação de dinheiro. Dados protegidos pelo sigilo bancário, como saldos, senhas e extratos, não foram expostos. Embora o caso não precisasse ser comunicado por causa do baixo impacto potencial para os clientes, a autarquia esclareceu que decidiu divulgar o incidente em nome do “compromisso com a transparência”. Todas as pessoas que tiveram informações expostas serão avisadas por meio do aplicativo ou do internet banking da instituição. O Banco Central ressaltou que esses serão os únicos meios de aviso para a exposição das chaves Pix e pediu para os clientes desconsiderarem comunicações como chamadas telefônicas, SMS e avisos por aplicativos de mensagens e por e-mail. Investigação A exposição de dados não significa necessariamente que todas as informações tenham vazado, mas que ficaram visíveis para terceiros durante algum tempo e podem ter sido capturadas. O BC informou que o caso será investigado e que sanções poderão ser aplicadas. A legislação prevê multa, suspensão ou até exclusão do sistema do Pix, dependendo da gravidade do caso. Em todos os 27 incidentes com chaves Pix registrados até agora, foram expostas informações cadastrais, sem a exposição de senhas e de saldos bancários. Por determinação da Lei Geral de Proteção de Dados, a autoridade monetária mantém uma página em que os cidadãos podem acompanhar incidentes relacionados com a chave Pix ou demais dados pessoais em poder do BC. Com 27 milhões de clientes em novembro, a Neon Pagamentos S.A. atua como banco digital e é classificada pelo BC como instituição de pagamento. A fintech oferece serviços como conta digital, cartões de pagamento, transferências e Pix. Neon Em nota, a Neon informou ter identificado um padrão incomum de consultas a dados cadastrais do Pix, mas descartou vazamento e uso de dados por terceiro. Segundo a instituição, a proteção dos dados dos clientes é uma prioridade, com revisão contínua dos protocolos de segurança e de monitoramento. \"Não identificamos vazamento de dados ou exposição de dados sensíveis ou protegidos por sigilo bancário, como senhas, saldos, extratos ou informações de movimentações financeiras. A instituição está adotando as medidas corretivas necessárias e atua em conformidade com a regulação do Banco Central e da Agência Nacional de Proteção de Dados\", informou a Neon. Celina envia à Câmara projeto para executar reestruturação do BRB 11/12/2026 - Brasília (DF) - Fachada do Prédio do Banco de Brasília , BRB , em Brasília Foto: Rafa Neddermeyer/Agência Brasil Bancos terão horários especiais de funcionamento no fim do ano Agências da Caixa abrirão neste sábado para saque do FGTS Receita abre consulta a lote da malha fina do Imposto de renda Brasília (DF), 24/03/2026 - Tira-Dúvidas do IRPF 2026 - Imposto de Renda Pessoa Física. Foto: Bruno Peres/Agência Brasil Brasília (DF), 14.09.2023-Ministro Cristiano Zanin em sessão extraordinária que prossegue com o julgamento de Aécio Lúcio Costa Pereira, acusado de participação nos atos antidemocráticos de 8 de janeiro. Foto: Rosinei Coutinho/SCO/STF Justiça Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais Brasília (DF), 17/03/2026 – Movimentação de passageiros no Aeroporto de Brasília durante operações de embarque e desembarque. Pessoas circulam pelos terminais com bagagens enquanto aviões realizam pousos e decolagens, refletindo o fluxo intenso de viagens na capital federal. Foto: Rafa Neddermeyer/Agência Brasil Rio de Janeiro (RJ) 20/02/2025 – Pessoas se hidratam na região central da cidade durante onda de calor. Foto: Fernando Frazão/Agência Brasil Meio Ambiente Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos Brasília (DF), 20/07/2026 - Pagamento por pix. Foto: Bruno Peres/Agência Brasil Natal (RN), 04/11/2026 – Vista aérea da região da Via Costeira de Natal, que abriga em sua encosta resorts em frente ao mar com hotelaria de alto padrão para turismo e o Parque das Dunas. Foto: Fernando Frazão/Agência Brasil Rio de Janeiro (RJ), 22/12/2026 - Apresentação do plano operacional da Prefeitura do Rio para festas de fim de ano. Foto: Alexandre Macieira/Prefeitura do Rio Economia Rio espera receber 1",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Quarta (23) deve ser mais um dia abafado em SP, com possível recorde de calor",
+      "veiculo": "UOL Notícias",
+      "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/quarta-23-deve-ser-mais-um-dia-abafado-em-sp-com-possivel-recorde-de-calor.shtml",
+      "assunto": "São Paulo tem previsão de dia abafado e recorde de calor",
+      "editoria": "Brasil",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A quarta-feira (23) deve ser um dia abafado em São Paulo, com possível recorde de calor segundo a previsão meteorológica.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "reporterpb.com.br",
+              "Folha",
+              "jornaldigitaldaregiaooeste.com.br",
+              "g1"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A temperatura chegou a 34,9°C nesta terça-feira (22) no Mirante de Santana, superando os 34,6°C de 10 de janeiro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Folha",
+              "g1"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A quarta-feira (23) poderá registrar termômetros chegando aos 35°C na cidade de São Paulo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Folha",
+              "g1"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "A quarta-feira (23) deve ser mais um dia abafado em São Paulo, com previsão de calor intenso e possível recorde de temperaturas.",
+        "ressalvas": "Trata-se de previsão meteorológica.",
+        "lados": "",
+        "data_do_fato": "23/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, o fato central está amplamente confirmado pelas fontes e não há divergências nos dados essenciais.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Quarta (23) deve ser mais um dia abafado em SP, com possível ...",
+          "url": "https://www.reporterpb.com.br/noticia-extra/2026/12/23/quarta-23-deve-ser-mais-um-dia-abafado-em-sp-com-possivel-recorde-de-calor/152891.html",
+          "dominio": "reporterpb.com.br",
+          "data": "Wed, 23 Dec 2026 00:00:00 GMT",
+          "trecho": "Os institutos de meteorologia preveem uma onda de calor na região Sudeste até pelo menos o próximo domingo (27), com as temperaturas 5°C ou mais acima da média que devem superar os recordes do ano. Leia mais (12/23/2026 - 05h00",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Quarta (23) deve ser mais um dia abafado em SP, com possível recorde de calor",
+          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/quarta-23-deve-ser-mais-um-dia-abafado-em-sp-com-possivel-recorde-de-calor.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Wed, 23 Dec 2026 08:00:00 GMT",
+          "trecho": "Temperatura chegou a 34,9°C nesta terça no Mirante de Santana e deve superar os 35°C.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Calor intenso e abafamento marcam a quarta-feira (23) no ...",
+          "url": "https://jornaldigitaldaregiaooeste.com.br/calor-intenso-e-abafamento-marcam-a-quarta-feira-23-no-estado-de-sao-paulo",
+          "dominio": "jornaldigitaldaregiaooeste.com.br",
+          "data": "Tue, 22 Dec 2026 08:00:00 GMT",
+          "trecho": "A quarta-feira, dia 23, será marcada por temperaturas elevadas e forte sensação de abafamento em grande parte do território paulista. A circulação de umidade, aliada ao calor persistente desde as primeiras horas do dia, cria um cenário propício para mudanças bruscas nas condições",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "SP chega a 34,4ºC no primeiro dia do verão e termômetros podem bater 36ºC nesta semana | G1",
+          "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/21/sp-chega-a-344oc-no-primeiro-dia-do-verao-e-termometros-podem-bater-36oc-nesta-semana.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Mon, 21 Dec 2026 23:22:29 GMT",
+          "trecho": "A previsão indica que, a partir de quarta-feira (23) e até 1º de janeiro, as temperaturas poderão ficar até 7ºC acima da média histórica de dezembro em todo o estado de São Paulo. O período também deve ser marcado pela possibilidade de chuva forte diariamente, principalmente no fim da tarde. [...] Primeira onda de calor do verão A previsão é de que a capital tenha mínima de 20ºC e máxima de 34ºC nesta terça-feira (22). A mínima ficará um grau acima da média para dezembro, de 19ºC. Já a máxima será 6ºC superior à média histórica para o mês, de 28ºC. Na quarta-feira (23), os termômetros podem chegar aos 35ºC na cidade de São Paulo. Até sábado (26), a máxima pode alcançar os 36ºC. [...] A tendência para o verão é de temperaturas acima da média na maior parte da estação, com possibilidade de novos episódios de calor extremo. Além das altas temperaturas, a previsão aponta para índices de radi",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Com calor recorde, capital registra alagamentos, e 480 mil imóveis ficam sem luz na Grande SP | G1",
+          "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/22/cidade-de-sp-recorde-calor-estado-de-atencao-alagamentos.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Tue, 22 Dec 2026 18:38:51 GMT",
+          "trecho": "Rua em Santo André, Grande SP — Foto: Reprodução Adicione o g1 aos Favoritos do Google Adicionar A cidade de São Paulo registrou, às 15h desta terça-feira (22), a maior temperatura máxima do ano. Os termômetros chegaram a 34,9°C no Mirante de Santana, principal estação meteorológica do Instituto Nacional de Meteorologia (Inmet). A marca superou os 34,6°C registrados em 10 de janeiro. [...] Após o forte calor durante boa parte do dia, a capital foi atingida por áreas de instabilidade. Às 16h05, todas as regiões da cidade entraram em estado de atenção para alagamentos, segundo o Centro de Gerenciamento de Emergências Climáticas (CGE). A chuva provocou alagamentos, queda de árvores e interrupções no fornecimento de energia elétrica na capital e na Grande São Paulo. [...] Balanço dos bombeiros De acordo com o Corpo de Bombeiros, entre a meia-noite e as 16h20 desta terça-feira, foram registra",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Como fazer bolão na Mega da Virada 2026? Veja cuidados com imposto",
+      "veiculo": "UOL Notícias",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcWJ5bTJ0T25pckFPR1FORTFHRUd3NDRzdWRINFBqN2FoMlFCcldWRk4zVDExd0xCUG0wMmpsZ2V6ZTQzcUVTeU5hcy1aMjFuMFFUQXhIeGpXSHcxaGhDeHhUOHdPUjlNSDlSUE1KNFZyWFV2aC1TTmR2emphTEUtOWo3LVBUT3FLOHRPYmEwbHZ0MjVTZGo3azUwcGctZk9oenBzclVDckpqelJNRUxwSlNhaC1vTmpjWVExbk9zd01zeURJVDFoeXEyZk03UTdQT1E?oc=5",
+      "assunto": "Cuidados com impostos para apostar na Mega da Virada",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Quem aposta em bolão na Mega da Virada precisa organizar a participação para evitar problemas com o Imposto de Renda e riscos de tributação indevida se a aposta for informal.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "Veja"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O prêmio da Mega da Virada tem retenção de tributos na fonte antes do pagamento, mas bolões informais exigem comprovação idônea da aposta conjunta para evitar cobranças adicionais da Receita Federal.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "UOL"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Fazer bolão na Mega da Virada 2026 exige cuidados para evitar problemas com o Imposto de Renda, segundo matérias publicadas em dezembro de 2026.",
+        "ressalvas": "Regras detalhadas dependem da modalidade do bolão (formal ou informal).",
+        "lados": "",
+        "data_do_fato": "17/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato é recente e está confirmado pelas matérias fornecidas.",
+        "ajustes": [
+          "rebaixei \"O prêmio da Mega da Virada tem retenção de tributo…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Bolão da Mega da Virada: saiba como fazer e não pagar imposto",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/12/17/bolao-da-mega-da-virada-como-fazer-e-nao-pagar-imposto.ghtm",
+          "dominio": "economia.uol.com.br",
+          "data": "Thu, 17 Dec 2026 11:37:00 GMT",
+          "trecho": "Bolão da Mega da Virada: como fazer aposta conjunta e não pagar imposto O que você precisa saber Prêmio da Mega da Virada não exige pagamento extra de imposto pelo ganhador. 30% do valor total já é descontado diretamente na fonte para pagar o tributo, o que deixa o beneficiado livre dessa obrigação. [...] Bolão \"informal\", no entanto, é o que mais gera risco de cobrança de imposto e de malha fina. Nessa modalidade, uma pessoa recebe o prêmio e repassa a parte de cada participante por transferência bancária, o que pode levantar questionamentos se não houver comprovação da aposta conjunta. [...] Receita Federal orienta que todos os beneficiários tenham meios idôneos para provar a aposta em grupo. Se não for possível confirmar a origem e a natureza do dinheiro, a cobrança pode chegar a 27,5% sobre o valor recebido. Para não serem tributados, participantes devem declarar a própria parte do p",
+          "completo": "Bolão da Mega da Virada: como fazer aposta conjunta e não pagar imposto Mega da Virada Quem aposta em bolão na Mega da Virada precisa organizar a participação do grupo para não ter dor de cabeça com o Imposto de Renda. Recentemente, as buscas pelo concurso no Google Trends ganharam bastante relevância em razão da proximidade do sorteio. Interesse de busca em 'Mega da Virada' por volta do dia 17 de dezembro de 2026 O que você precisa saber Prêmio da Mega da Virada não exige pagamento extra de imposto pelo ganhador. 30% do valor total já é descontado diretamente na fonte para pagar o tributo, o que deixa o beneficiado livre dessa obrigação. Bolão \"informal\", no entanto, é o que mais gera risco de cobrança de imposto e de malha fina. Nessa modalidade, uma pessoa recebe o prêmio e repassa a parte de cada participante por transferência bancária, o que pode levantar questionamentos se não houver comprovação da aposta conjunta. Receita Federal orienta que todos os beneficiários tenham meios idôneos para provar a aposta em grupo. Se não for possível confirmar a origem e a natureza do dinheiro, a cobrança pode chegar a 27,5% sobre o valor recebido. Para não serem tributados, participantes devem declarar a própria parte do prêmio no Imposto de Renda. \"Para que os ganhadores não sejam tributados, cada membro do grupo deve informar ao Fisco a sua parte do prêmio por meio da declaração de imposto de renda. No programa da Receita Federal, os prêmios precisam ser informados em uma ficha específica, apontando se o valor é do titular ou dependente, o nome dele, CNPJ da fonte pagadora, bem como uma descrição como 'ganhos com loteria', e o valor\", diz Rubney L. Belloni, CEO da BLN Contabilidade. Bolão \"formal\" é o feito na lotérica ou comprado em cotas de bolões organizados pela própria lotérica. Esse modelo dá recibo individual para resgate do prêmio e é apontado como o caminho mais seguro para quem quer dividir a aposta. Lotéricas podem cobrar tarifa de serviço adicional de até 35% sobre o valor da cota do bolão. A taxa vale para bolões montados pelas lotéricas e vendidos a quem prefere não apostar sozinho. Até quando dá para apostar na Mega da Virada 2026 Apostas individuais podem ser feitas até as 22h de 31 de dezembro. O jogo pode ser registrado em lotéricas, pelo Internet Banking, no app Loterias Caixa ou no portal Loterias Caixa. Bolões digitais podem ser comprados até as 9h do dia do sorteio. A compra é feita pelo site loteriaisonline.caixa.gov.br. Jogo simples (seis números) custa R$ 6 na Mega da Virada 2026. A premiação principal do concurso está estimada em R$ 1 bilhão, com sorteio marcado para 1º de janeiro de 2027. Com informações de reportagens publicadas em 23/12/2023, 23/12/2022 e 15/12/2026.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Como fazer bolão na Mega da Virada 2026? Veja cuidados com imposto",
+          "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/22/como-fazer-bolao-na-mega-da-virada-2026-veja-cuidados-com-imposto.ghtm",
+          "dominio": "noticias.uol.com.br",
+          "data": "Tue, 22 Dec 2026 20:00:00 GMT",
+          "trecho": "Fazer bolão na Mega da Virada 2026 pode reduzir o custo da aposta, mas exige organização para evitar problemas com o Imposto de Renda.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Mega da Virada: quem ganha no bolão precisa pagar imposto? Entenda as regras",
+          "url": "https://veja.abril.com.br/economia/mega-da-virada-quem-ganha-no-bolao-precisa-pagar-imposto-entenda-as-regras",
+          "dominio": "veja.abril.com.br",
+          "data": "Fri, 18 Dec 2026 08:00:00 GMT",
+          "trecho": "Com prêmio que deve superar R$ 1 bilhão, concurso especial exige atenção na hora de dividir e declarar o dinheiro recebido.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Chips da Nvidia foram usados em drones do Irã que atacaram militares dos EUA no Oriente Médio",
+      "veiculo": "O GLOBO",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbTZNSHg1d1ZlTVdKb2pNT1NpWVNpT0hrd2VHNXJXZ3VjU2JUQzRtb1Y1aVEtQk5YaS03RmM4TzhKZnRtUWQ2TER4VFhvQm5BSW11c1hXSDZ2anpXMHpxWS1kamRBckxNZHhSMVV5RE9wUXVEMTNfcU1fSkp4dFdCUUw5VkNyb25DQlhXZmJWQzM3cmZLajBOUmdOWjlTc25ON083VlM0Z1VxUXlkXzFnOUdXWjRTdVhtakFYclNOaDM5dlMweUpkUUpZQVpZOGZCRHhqSXZTVkUwTGp1SjJnblpnWdIB8gFBVV95cUxPTTJpLUJ0SUYtQmlVN1o1LTNkMi1RT3lTNHhFTHBUOGxfWG4tbk8tdkJsNXh1bGtWM3hDZ2hLb1B5R1hQT0dKOWVfYmkycUtheGh2ajNnWFRMUEwtczdVVVVGRV93Sjh0WUh2VDFHWGdNLUtUd1MtRWlVMnlkcWpvSVdKNXNGUnhtLVEySnZPaFpfTnY1YW1ES1BlYnU1d0FISWJTOHF5Tzk4aFo3d0RxS1NkeER0NFNYTTJFNGJ5Vm4tc1BHV0pzeTZ3U3hKcjJpcVFRaGE5bzNqSVVvV3pyQ1c5NjVWOEVsVWNUNmxZTUI2UQ?oc=5",
+      "assunto": "Chips da Nvidia são encontrados em drones usados em ataques no Oriente Médio",
+      "editoria": "tecnologia",
+      "nota": 8,
+      "violencia": true,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Chips da Nvidia foram encontrados em drones de fabricação iraniana utilizados em ataques contra forças dos Estados Unidos e de aliados no Oriente Médio, segundo fontes de inteligência e autoridades de defesa americanas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "O Globo",
+              "correiodopovo-al.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Os componentes chegaram ao Irã por meio de contrabando, passando por redes de intermediários no Sudeste Asiático e na China.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "O Globo"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Irã adquiriu os modelos Jetson Orin e Jetson Thor da Nvidia.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "O Globo"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Chips da Nvidia foram encontrados em drones do Irã utilizados em ataques contra militares dos EUA no Oriente Médio, segundo autoridades de inteligência e de defesa americanas.",
+        "ressalvas": "As informações baseiam-se em avaliações de inteligência e fontes não autorizadas a falar publicamente.",
+        "lados": "",
+        "data_do_fato": "22/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, o fato central está amplamente confirmado pelas matérias com base em investigações de inteligência e fontes de defesa.",
+        "ajustes": [
+          "rebaixei \"Os componentes chegaram ao Irã por meio de contrab…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"O Irã adquiriu os modelos Jetson Orin e Jetson Tho…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Chips da Nvidia foram usados em drones do Irã que atacaram militares dos EUA no Oriente Médio",
+          "url": "https://oglobo.globo.com/mundo/noticia/2026/12/22/chips-da-nvidia-foram-usados-em-drones-do-ira-que-atacaram-militares-dos-eua-no-oriente-medio.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Tue, 22 Dec 2026 23:00:00 GMT",
+          "trecho": "Chips da Nvidia foram usados em drones do Irã que atacaram militares dos EUA no Oriente Médio Autoridades de defesa americanas e aliados rastrearam os componentes até redes de intermediários que transportaram os chips para o Irã neste ano, passando pelo Sudeste Asiático e pela China, de acordo com autoridades que não estavam autorizadas a discutir publicamente informações sobre as tecnologias sensíveis. Essas pessoas afirmaram que o Irã havia adquirido chips Jetson Orin e Jetson Thor, da Nvidia, lançados em 2022 e 2025 e capazes de alimentar sistemas robóticos e máquinas autônomas. [...] Mais Sobre Irã É o que fez o Irã. Chips americanos obtidos por Teerã foram empregados em ataques contra forças americanas e de seus aliados em instalações militares no Oriente Médio, segundo as fontes de defesa. Alguns dos drones tinham como modelo os aparelhos russos Molniya, aeronaves de asa fixa guiad",
+          "completo": "Chips da Nvidia foram usados em drones do Irã que atacaram militares dos EUA no Oriente Médio Fontes de inteligência americanas afirmaram que os componentes de alto valor chegaram a países sob sanções por meio de contrabando, sobretudo por rotas no Sudeste Asiático TOPO Atualizado Módulo Nvidia Jetson Orin usado em um drone russo com IA na Ucrânia Quando agências de inteligência dos EUA examinaram recentemente drones de fabricação iraniana interceptados no Oriente Médio, fizeram uma descoberta surpreendente. Dentro dos aparelhos, havia chips da Nvidia. Washington proibiu a venda de chips à nação persa em 1995. Como, então, Teerã obteve essa tecnologia avançada para seus equipamentos não-tripulados? - Sinalização: Brasil concede aval a embaixador dos EUA seis meses após anúncio de Trump - O GLOBO no Mundo: Receba as notícias internacionais direto no seu celular - Pensa em morar fora? Guia interativo do GLOBO reúne informações sobre 36 países Autoridades de defesa americanas e aliados rastrearam os componentes até redes de intermediários que transportaram os chips para o Irã neste ano, passando pelo Sudeste Asiático e pela China, de acordo com autoridades que não estavam autorizadas a discutir publicamente informações sobre as tecnologias sensíveis. Essas pessoas afirmaram que o Irã havia adquirido chips Jetson Orin e Jetson Thor, da Nvidia, lançados em 2022 e 2025 e capazes de alimentar sistemas robóticos e máquinas autônomas. Mais Sobre Irã Ouro exposto em uma loja no bazar de Kuyumcukent, em Istambul, que reúne mais de 800 comerciantes do metal - Emin Ozmen/The New York Times Como o ouro virou a ‘tábua de salvação’ do Irã para escapar do ‘estrangulamento’ financeiro de Trump Praça com decoração de Natal nos arredores da Igreja da Natividade, em Belém - Hazem Bader/AFP Conflitos do Oriente Médio afastam visitantes estrangeiros de Belém e forçam cidade histórica a recorrer a turistas locais A Rússia e a China também obtiveram chips fabricados pela empresa americana AMD por meio do Sudeste Asiático e de outras regiões, disseram as fontes de defesa. As descobertas demonstraram a dimensão que o contrabando de chips alcançou. Nas últimas semanas, a Nvidia e seu diretor-presidente, Jensen Huang, foram alvos de questionamentos sobre como os valiosos chips de inteligência artificial da empresa acabaram em Pequim, violando leis comerciais americanas. Depois de entrarem na China, os componentes podem continuar sua trajetória até países como o Irã, que estão submetidos a restrições comerciais ainda mais rigorosas. Segundo avaliações de inteligência compartilhadas com o New York Times, eles são utilizados para alimentar sistemas militares que atacam forças americanas, ao menos em alguns casos. É o que fez o Irã. Chips americanos obtidos por Teerã foram empregados em ataques contra forças americanas e de seus aliados em instalações militares no Oriente Médio, segundo as fontes de defesa. Alguns dos drones tinham como modelo os aparelhos russos Molniya, aeronaves de asa fixa guiadas por inteligência artificial. A dimensão global do contrabando de chips ficou mais evidente nas últimas semanas, quando parlamentares republicanos e democratas questionaram Huang sobre os mecanismos de controle da Nvidia para monitorar o destino de seus componentes — que alimentam o desenvolvimento da inteligência artificial. Huang reconheceu que existe contrabando de chips e afirmou que deveria ter sido \"mais cuidadoso\" com as vendas dos produtos para o exterior. O secretário de Comércio americano, Howard Lutnick, cuja pasta é responsável pelos controles de exportação, também foi questionado sobre como os chips da Nvidia foram parar na China. Em uma audiência no Congresso na semana passada, Lutnick afirmou que \"o contrabando acontece\" e disse que não participou das decisões que permitiram que os componentes chegassem a Pequim ou que essas decisões fizeram parte de um processo de deliberação em equipe. CEO da Nvidia, Jensen Huang, chega para uma reunião informativa a portas fechadas com o Comitê de Inteligência da Câmara dos Representantes dos Estados Unidos, no Capitólio — Foto: Eric Lee / Photographer: Eric Lee/Bloomberg Na segunda-feira, a Câmara dos Representantes aprovou, por 331 votos a zero, a aprovação final de um projeto de lei destinado a endurecer os controles americanos de exportação de semicondutores. — O contrabando existe desde que esses chips começaram a ser fabricados — disse Daniel Newman, diretor-presidente do Futurum Group, empresa de análise do setor de tecnologia, acrescentado: — As consequências são maiores em razão do que esse tipo de tecnologia pode ser utilizado atualmente. Newman afirmou que os chips frequentemente passam por diversos países antes de chegar aos destinos finais, o que dificulta o controle, por parte de empresas ou governos, sobre seu destino definitivo. Isso \"abre brechas para o desvio, porque todos esses países têm regras e regulamentações diferentes sobre os locais para os quais podem enviar ou come",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Drones iranianos usaram chips da Nvidia em ataques aos EUA",
+          "url": "https://correiodopovo-al.com.br/noticia/2026/12/23/drones-iranianos-usaram-chips-da-nvidia-em-ataques-aos-eua",
+          "dominio": "correiodopovo-al.com.br",
+          "data": "Wed, 23 Dec 2026 08:00:00 GMT",
+          "trecho": "Chips da Nvidia foram encontrados em drones iranianos utilizados em ataques contra forças dos Estados Unidos e de aliados no Oriente Médio.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    },
+    {
+      "manchete": "RS tem 53 casos confirmados de mpox; tire suas dúvidas sobre transmissão, prevenção e vacinação",
+      "veiculo": "GZH",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQTlpvLTVRSk51ZmZnbGZTRVFWNVFxakRFei1PZ2Q0NGdxeWE5QldPdThPZ0dJZjRuVFZOQzh5YVJ2Y3lEelBmdXczZG5EcXRPdG1NRHRZd25lc3YzaUFIenllRFJ1aWlpMlFvV04ySk1GZ1FNZ24zRF8zZ2N5Z2pJZkFHRVZKeG5JT2dkN25DTDVLMXpOUWVfa0JFbnkyMHpwdVE3ZzFpSEdFTzhGTFVtSGRQOXpGOWZXaTJiVDZsYWtGSHZLYlM5X05NdkhCTHhFNVFyV3BmWF8tR2cxdEhQZTA0R2tuSG5CWFFlSkxsVkg4aUU5Wm9LcDRDM095QklMeFhPTGYyOHNBZw?oc=5",
+      "assunto": "Rio Grande do Sul registra casos confirmados de mpox e reforça prevenção",
+      "editoria": "saúde e ciência",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Rio Grande do Sul registrou 53 casos confirmados de mpox em 2026, segundo a Secretaria Estadual da Saúde.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              4,
+              6,
+              7
+            ],
+            "independentes": 4,
+            "oficial": true,
+            "veiculos": [
+              "rs.gov.br",
+              "radiofandango.com.br",
+              "grupochiru.com",
+              "clicportela.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "A Secretaria Estadual da Saúde do Rio Grande do Sul reforçou a vigilância epidemiológica e o monitoramento da doença.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              4,
+              6,
+              7
+            ],
+            "independentes": 4,
+            "oficial": true,
+            "veiculos": [
+              "rs.gov.br",
+              "radiofandango.com.br",
+              "grupochiru.com",
+              "clicportela.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "A vigilância genômica identificou o predomínio do subclado Ib nas amostras processadas entre janeiro e dezembro de 2026.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": true,
+            "veiculos": [
+              "rs.gov.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Rio Grande do Sul registrou 53 casos confirmados de mpox em 2026 e reforçou a vigilância epidemiológica, segundo informe da Secretaria Estadual da Saúde.",
+        "ressalvas": "A matéria da GZH mencionada na manchete não está integralmente no texto de apoio, mas o dado principal é confirmado por boletim oficial da Secretaria da Saúde do RS.",
+        "lados": "",
+        "data_do_fato": "21/12/2026",
+        "veredito": "PASSA",
+        "motivo": "Fato recente, confirmado por fontes oficiais do governo estadual e corroborado por múltiplos registros de imprensa.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Mpox: Ministério da Saúde reforça prevenção e assistência para festas de fim de ano e Carnaval",
+          "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mpox-ministerio-da-saude-reforca-prevencao-e-assistencia-para-festas-de-fim-de-ano-e-carnaval",
+          "dominio": "gov.br",
+          "data": "Tue, 22 Dec 2026 17:00:00 GMT",
+          "trecho": "Pasta amplia orientações à população, reforça distribuição de testes e vacinas e lança painel para monitorar internações. Mesmo com queda de casos em cinco",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Rio Grande do Sul registra 53 casos de mpox em 2026 e reforça monitoramento da doença - Secretaria da Saúde",
+          "url": "https://saude.rs.gov.br/rio-grande-do-sul-registra-53-casos-de-mpox-em-2026-e-reforca-monitoramento-da-doenca",
+          "dominio": "saude.rs.gov.br",
+          "data": "Mon, 21 Dec 2026 21:05:00 GMT",
+          "trecho": "Rio Grande do Sul registra 53 casos de mpox em 2026 e reforça monitoramento da doença A maioria dos casos apresenta evolução favorável, mas pessoas com imunossupressão, crianças pequenas e gestantes merecem atenção especial devido ao maior risco de complicações. Vacinação direcionada a grupos elegíveis A vacinação contra a mpox tem como objetivo principal reduzir o risco de evolução para formas graves da doença em populações de maior vulnerabilidade, não sendo indicada indiscriminadamente para toda a população. [...] A estratégia nacional contempla a vacinação pré-exposição para grupos elegíveis, com prioridade inicial para pessoas vivendo com HIV/aids com contagem de linfócitos T-CD4 inferior a 200 células/mm³. A oferta pode ser ampliada para outros grupos previstos nas recomendações do Ministério da Saúde, incluindo pessoas vivendo com HIV/aids, independentemente da contagem de CD4, us",
+          "completo": "Rio Grande do Sul registra 53 casos de mpox em 2026 e reforça monitoramento da doença Informe epidemiológico alerta para a identificação precoce de casos, notificação imediata e monitoramento de contatos Publicação: A imagem apresenta um fundo branco com o texto \"VIGILÂNCIA EM SAÚDE\", acompanhado por ícones de frascos de laboratório. No canto inferior direito, estão os logotipos da Secretaria da Saúde e do Governo do Estado do Rio Grande do Sul, junto à frase \"O futuro nos une.\" A Secretaria Estadual da Saúde do Rio Grande do Sul (SES/RS), por meio do Centro Estadual de Vigilância em Saúde (Cevs), reforça a vigilância epidemiológica da mpox em todo o território gaúcho, diante da identificação de casos da doença e da predominância do subclado Ib nas amostras analisadas pela vigilância genômica estadual. Conforme o Informe Epidemiológico atualizado nesta segunda-feira (21/12), o Rio Grande do Sul registrou, neste ano, 53 casos confirmados de mpox. Desde 2022, foram contabilizados 434 casos confirmados e 27 prováveis. A distribuição dos casos confirmados concentra-se principalmente na Região Metropolitana de Porto Alegre, que reúne 83% dos registros, sendo 57% na capital. A vigilância genômica realizada pelo Centro de Desenvolvimento Científico e Tecnológico, vinculado ao CEVS, identificou o predomínio da subclado Ib nas amostras processadas entre janeiro e dezembro de 2026, especialmente naquelas recebidas e analisadas a partir de setembro. A caracterização genômica é fundamental para acompanhar a circulação do vírus e identificar mudanças em sua distribuição. No cenário nacional, até 21 de dezembro de 2026, foram registrados 3.291 casos confirmados ou prováveis, com maior concentração nos estados de São Paulo e Rio de Janeiro. Em novembro, a Organização Pan-Americana da Saúde (OPAS) emitiu alerta epidemiológico diante do aumento da detecção e da disseminação geográfica da mpox em diferentes países, recomendando o fortalecimento das vigilâncias epidemiológica e genômica. Identificação precoce e atenção dos serviços de saúde A SES/RS orienta que todos os serviços de saúde, públicos e privados, mantenham atenção aos sinais e sintomas sugestivos da doença, independentemente do nível de atenção. A recomendação abrange desde a Atenção Primária à Saúde e unidades de pronto atendimento até consultórios e serviços especializados em dermatologia, infectologia, odontologia, urologia e emergência. A mpox é uma doença viral cuja transmissão ocorre principalmente pelo contato físico próximo com lesões, mucosas e fluidos corporais de pessoas infectadas. Também pode ocorrer pelo contato com objetos e materiais contaminados. A doença não é exclusivamente uma infecção sexualmente transmissível, e qualquer pessoa pode contraí-la quando exposta ao vírus. Entre os principais sinais estão lesões na pele ou nas mucosas, que podem ser únicas ou múltiplas e aparecer em diferentes regiões do corpo, incluindo boca, região genital e perianal. Também podem ocorrer febre, dor de cabeça, dores musculares, aumento dos gânglios e cansaço. As lesões podem evoluir de manchas para bolhas, pústulas e crostas. Diante de suspeita, é fundamental procurar atendimento em um serviço de saúde para avaliação e diagnóstico. A confirmação é realizada por teste molecular (PCR), a partir de amostras coletadas das lesões. Os casos suspeitos devem ser notificados imediatamente, em até 24 horas, no sistema e-SUS SINAN, para permitir a investigação epidemiológica e o rastreamento e monitoramento dos contatos. Medidas de prevenção e controle Entre as medidas recomendadas aos serviços de saúde estão o acolhimento imediato do paciente, a adoção de medidas de isolamento de contato e gotículas, a coleta adequada de amostras para diagnóstico laboratorial e o monitoramento dos contatos por até 21 dias, período máximo de incubação da doença. Pessoas com suspeita ou confirmação de mpox devem permanecer em isolamento até a cicatrização completa de todas as lesões, incluindo a queda das crostas e a formação de pele íntegra. A maioria dos casos apresenta evolução favorável, mas pessoas com imunossupressão, crianças pequenas e gestantes merecem atenção especial devido ao maior risco de complicações. Vacinação direcionada a grupos elegíveis A vacinação contra a mpox tem como objetivo principal reduzir o risco de evolução para formas graves da doença em populações de maior vulnerabilidade, não sendo indicada indiscriminadamente para toda a população. A estratégia nacional contempla a vacinação pré-exposição para grupos elegíveis, com prioridade inicial para pessoas vivendo com HIV/aids com contagem de linfócitos T-CD4 inferior a 200 células/mm³. A oferta pode ser ampliada para outros grupos previstos nas recomendações do Ministério da Saúde, incluindo pessoas vivendo com HIV/aids, independentemente da contagem de CD4, usuários de profilaxia pré-exposição ao HIV (PrEP) e técnicos de laboratório que manipulam amostras de mpox. Também está prevista a vacinação pós-exposição par",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Goiás confirma primeira morte por mpox no Estado",
+          "url": "https://gauchazh.clicrbs.com.br/saude/noticia/2026/12/goias-confirma-primeira-morte-por-mpox-no-estado-cmxz601q100ny017mpjnals47.html",
+          "dominio": "gauchazh.clicrbs.com.br",
+          "data": "Tue, 22 Dec 2026 23:00:00 GMT",
+          "trecho": "Vítima era um homem jovem que vivia com HIV e não havia sido vacinado; outros 26 casos estão sob investigação.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "RS registra 53 casos de mpox neste ano e reforça o monitoramento da doença",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYjE1M0tQN25RQ2tCVkxIRnktUzd4TkFSSjVPNURfN19yeEYxdE83ODhCT2FvTkJkWDhraEpsVUV4YVhLQnhaWGtEREFDUmNlanpLR0ViXzAzRFJ4TTBOVU9yN0RzREdOcWFfNlVXZ1hIRGxYSFQzOGh6OElzZFRaRUtIaUh0Q1dRU3hOUnJIMkV0bmpjckRZQTR6TVRiNEZYRUZaMmhiU2ZaeE12bWFDendQdWhKYzdYeXVV?oc=5",
+          "dominio": "radiofandango.com.br",
+          "data": "2026-12-22",
+          "trecho": "RS registra 53 casos de mpox neste ano e reforça o monitoramento da doença",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Mpox: tire suas dúvidas sobre vacinação, sintomas e prevenção",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc3RnOXJKczJycjhOaGEySkRBNTFib1RDRFEzanVuWm4tNmlsdmYxZVdYTTJBbkJjQkRrbjlodEIzcU10Rjd2MGhyNlc0ZER0Rm1NMlloMGtDQ0lzTm44WldXQW5iRHlJNkllNFF2TjRDa1otbGRMRFY5LVZQWjZZSWpsZXhuWHlWcE9IdV9yWjZyTXFxOGVZMUlSREljSms?oc=5",
+          "dominio": "portalvv8.com.br",
+          "data": "2026-12-22",
+          "trecho": "Mpox: tire suas dúvidas sobre vacinação, sintomas e prevenção",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "RS registra 53 casos de mpox em 2026 e reforça vigilância epidemiológica",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSjVhYWtVWEw5Z1hod0U0ZE1HRWJTLXduMTZKSDBGc3J6NXVhOVdCVUxaUHUyeHNWOGdSZkVuczgzR3BKYUF3dUVBRmdqOGs2czVWNG51RmlXSmlMYVp1ZUFyOUdGcEx4b0lWXzJtb0xTOFpEczVYSWprZmd6Mk0tM0xhNDlCRWxJVUdPYlpiekdJX192R25iSXVvNFp1NXRySGJiM0ZvcG8wVTFEVlE?oc=5",
+          "dominio": "grupochiru.com",
+          "data": "2026-12-22",
+          "trecho": "RS registra 53 casos de mpox em 2026 e reforça vigilância epidemiológica",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "RS confirma 53 casos de mpox em 2026 e reforça vigilância da doença",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVEx3MHNfaU9lUGpTVTluYVg1c0ZGX1ZKVm9uaHNta0czV3NveGVZTVIyRGdwU0lDbkMwRndBMHUzeWZ2M2pmbGYyVFc0cEliTWtsdEhVdnItdm9rVVFPSGZYLTI2VG8xZ29kd2k2T0FTcmh5cW4xZXJtZndjNzUtc1Y3alI3Yzg1N2taeDhkZ0dZdG0yS21ya2d0TUVmRTJRNEVCUDB3dDlZZ2pRd2tkSnR5OA?oc=5",
+          "dominio": "clicportela.com.br",
+          "data": "2026-12-22",
+          "trecho": "RS confirma 53 casos de mpox em 2026 e reforça vigilância da doença",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Quatrocentas mil chaves Pix da Neon foram expostas.",
+    "gancho_tela": "471 mil chaves Pix expostas",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Atenção: o Banco Central confirmou a exposição de dados cadastrais ligados a quatrocentos e setenta e um mil oitocentos e quarenta e três chaves Pix de clientes da fintech Neon. O problema aconteceu por falhas nos sistemas entre agosto e novembro. Segundo o Banco Central, senhas e saldos não foram expostos. A Neon informou que identificou consultas incomuns, mas descartou vazamento.",
+        "tela": "Chaves Pix expostas na Neon",
+        "editoria": "economia",
+        "destaque": "471 mil",
+        "imagens": [
+          "smartphone screen with pix logo",
+          "banking app interface close up"
+        ],
+        "imagem_ia": "a smartphone screen displaying a banking app with a digital padlock icon, soft blue lighting in a modern room",
+        "contexto": "chaves Pix expostas de clientes da Neon",
+        "imagem_prompt": "smartphone screen with pix logo"
+      },
+      {
+        "noticia": 3,
+        "fala": "E no tempo: São Paulo pode bater recorde de calor nesta quarta-feira. A temperatura pode chegar a trinta e cinco graus na capital.",
+        "tela": "Calor intenso em São Paulo",
+        "editoria": "Brasil",
+        "destaque": "35°C",
+        "imagens": [
+          "sunny day in sao paulo skyline",
+          "thermometer showing high temperature"
+        ],
+        "imagem_ia": "a sunny day in the city of sao paulo with clear blue sky and bright sunlight reflecting on skyscrapers",
+        "contexto": "previsão de temperatura máxima para quarta",
+        "imagem_prompt": "sunny day in sao paulo skyline"
+      },
+      {
+        "noticia": 2,
+        "fala": "E tem mais: vai fazer bolão na Mega da Virada? Cuidado. Apostas informais podem gerar problemas com o Imposto de Renda.",
+        "tela": "Cuidados com bolão da Mega",
+        "editoria": "economia",
+        "destaque": "Risco no IR",
+        "imagens": [
+          "lottery tickets and calculator",
+          "money and lottery form"
+        ],
+        "imagem_ia": "lottery betting forms on a wooden table with a pen and calculator under warm lighting",
+        "contexto": "evitar problemas com o Imposto de Renda",
+        "imagem_prompt": "lottery tickets and calculator"
+      }
+    ],
+    "titulo": "Chaves Pix da Neon expostas | Giro 60",
+    "descricao": "Banco Central confirma exposição de chaves Pix de clientes da Neon e São Paulo registra calor intenso.",
+    "pergunta": "Você vai participar de bolão na Mega da Virada? 👇",
+    "hashtags": [
+      "pix",
+      "economia",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 54,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-23T08:46:20.885Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-23T08:51:35.335Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-23T08:51:53.250Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-23T08:51:58.477Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-23T08:51:58.480Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-23T08:51:58.480Z",
+      "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-23T08:54:53.674Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-23T08:54:53.677Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-23T08:54:53.679Z",
+      "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-23T08:55:23.679Z",
+      "acao": "agendado para 2026-12-23T10:30:00.000Z"
+    },
+    {
+      "ts": "2026-12-23T08:55:27.835Z",
+      "acao": "tiktok agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-23T08:55:29.006Z",
+      "acao": "youtube agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-23T10:30:59.389Z",
+      "acao": "publicado no instagram"
+    },
+    {
+      "ts": "2026-12-23T10:31:12.206Z",
+      "acao": "publicado no facebook"
+    }
+  ],
+  "descartes_edicao": 1,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (2 problemas)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-23T08:51:58.477Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-23T08:51:58.480Z",
+  "producao_pedida": "2026-12-23T08:51:58.480Z",
+  "video": {
+    "produzido_em": "2026-12-23T08:54:53.674Z",
+    "duracao": 49.5,
+    "tamanho_mb": 3,
+    "file_id": "BAACAgEAAxkDAAIBW2srjFxOt9fSzxWfU5ooD1lv-iYOAAJVCgACxVFYRfDukzr604erPQQ",
+    "telegram_msg": 347,
+    "prompts": [],
+    "minutos_producao": 1.5,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      []
+    ],
+    "creditos": [],
+    "aprovado_em": "2026-12-23T08:54:53.677Z"
+  },
+  "mensagens": [
+    347
+  ],
+  "buffer_auto": {
+    "tiktok": {
+      "id": "6b2b8c7fbb9e79a598ddfadd",
+      "quando": "2026-12-23T10:30:00.000Z",
+      "conta": "canalgiro60",
+      "criado_em": "2026-12-23T08:55:27.835Z"
+    },
+    "youtube": {
+      "id": "6b2b8c8017fd51e0afc712f4",
+      "quando": "2026-12-23T10:30:00.000Z",
+      "conta": "Giro 60",
+      "criado_em": "2026-12-23T08:55:29.005Z"
+    }
+  },
+  "redes": {
+    "instagram": {
+      "id": "18028029440952428",
+      "permalink": "https://www.instagram.com/reel/DhSatefI_re/",
+      "quando": "2026-12-23T10:30:53+0000"
+    },
+    "facebook": {
+      "id": "1182629290823281",
+      "permalink": "https://www.facebook.com/reel/1182629290823281/",
+      "quando": "2026-12-23T10:31:12.206Z"
+    }
+  }
+}
