@@ -216,7 +216,8 @@
         "imagem_ia": "A close up of a presidential desk with a golden pen signing an official government document.",
         "noticia": 1,
         "editoria": "política",
-        "imagem_prompt": "presidential desk"
+        "imagem_prompt": "presidential desk",
+        "sem_imagem": true
       },
       {
         "fala": "O texto começa a valer logo após a publicação. Mas ele precisa passar pelo Congresso Nacional para virar lei definitiva.",
@@ -289,6 +290,10 @@
     {
       "ts": "2026-12-23T07:18:57.557Z",
       "acao": "revisor: refazer vídeo (no vídeo: A imagem da cena 2 mostra o prédio do Reichstag em Berlim, Alemanha, em vez do Congresso Nacional do Brasil aos 14 segundos.)"
+    },
+    {
+      "ts": "2026-12-23T07:26:48.155Z",
+      "acao": "revisor: refazer vídeo (no vídeo: 0s: Imagem da Casa Branca (EUA) para explicar medida provisória no Brasil.)"
     }
   ],
   "revisor": {
@@ -304,19 +309,16 @@
     "em": "2026-12-23T07:09:25.333Z"
   },
   "aprovada_em": "2026-12-23T07:08:52.431Z",
-  "producao_pedida": "2026-12-23T07:18:57.557Z",
+  "producao_pedida": "2026-12-23T07:26:48.155Z",
   "revisor_video": {
-    "refeitos": 1,
+    "refeitos": 2,
     "motivos": [
-      "no vídeo: A imagem da cena 2 mostra o prédio do Reichstag em Berlim, Alemanha, em vez do Congresso Nacional do Brasil aos 14 segundos."
+      "no vídeo: 0s: Imagem da Casa Branca (EUA) para explicar medida provisória no Brasil."
     ],
-    "trocas": [
-      {
-        "cena": 2,
-        "termos": "brazilian national congress building brasilia"
-      }
-    ],
-    "sem_imagem": []
+    "trocas": [],
+    "sem_imagem": [
+      1
+    ]
   },
   "imagens_refazer": [
     1
@@ -325,6 +327,8 @@
     "pixabay:51058",
     "pixabay:637999",
     "wikimedia:File:Presidential Desk President Garfield Home.jpg",
-    "wikimedia:File:Reagan and Gorbachev signing.jpg"
+    "wikimedia:File:Reagan and Gorbachev signing.jpg",
+    "pixabayv:239282",
+    "openverse:13fe3f28-650b-416e-b2ab-5e63fca1c82e"
   ]
 }
