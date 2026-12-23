@@ -581,6 +581,10 @@
     {
       "ts": "2026-12-23T18:45:14.627Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-23T18:52:35.866Z",
+      "acao": "revisor: refazer vídeo (no vídeo: Abertura em 00:00 diz dois mil e vinte e seis mas os fatos são de 2026, porém o ano falado no roteiro da abertura bate com o áudio mas o inf)"
     }
   ],
   "descartes_edicao": 0,
@@ -619,5 +623,15 @@
   ],
   "cortes": 1,
   "aprovada_em": "2026-12-23T18:45:14.626Z",
-  "producao_pedida": "2026-12-23T18:45:14.626Z"
+  "producao_pedida": "2026-12-23T18:52:35.866Z",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: Abertura em 00:00 diz dois mil e vinte e seis mas os fatos são de 2026, porém o ano falado no roteiro da abertura bate com o áudio mas o infográfico mostra 2020."
+    ],
+    "trocas": [],
+    "sem_imagem": []
+  },
+  "imagens_refazer": [],
+  "imagens_recusadas": []
 }
