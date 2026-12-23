@@ -1,7 +1,7 @@
 {
   "id": "G261223-4",
   "criada_em": "2026-12-23T18:37:24.813Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -585,6 +585,18 @@
     {
       "ts": "2026-12-23T18:52:35.866Z",
       "acao": "revisor: refazer vídeo (no vídeo: Abertura em 00:00 diz dois mil e vinte e seis mas os fatos são de 2026, porém o ano falado no roteiro da abertura bate com o áudio mas o inf)"
+    },
+    {
+      "ts": "2026-12-23T18:57:52.702Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-23T18:57:52.704Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-23T18:57:52.706Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -632,6 +644,92 @@
     "trocas": [],
     "sem_imagem": []
   },
-  "imagens_refazer": [],
-  "imagens_recusadas": []
+  "imagens_recusadas": [],
+  "video": {
+    "produzido_em": "2026-12-23T18:57:52.702Z",
+    "duracao": 48.958333,
+    "tamanho_mb": 6.4,
+    "file_id": "BAACAgEAAxkDAAIBXGssGa9vgwpC8PRBaNnXc-mfXGwQAALgCQACcoNhRXEaZhSsf5eUPQQ",
+    "telegram_msg": 348,
+    "prompts": [
+      "damaged building by explosion",
+      "smoke rising in city skyline",
+      "damaged building by explosion",
+      "medical clinic hallway",
+      "plastic surgery consultation room"
+    ],
+    "minutos_producao": 3.2,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [
+        {
+          "id": "pixabayv:20275",
+          "banco": "video",
+          "credito": "Pixabay / Matthias_Groeneveld",
+          "ia": false,
+          "video": true,
+          "do_acervo": true
+        },
+        {
+          "id": "openverse:97b15bd5-856a-4c34-858c-1c6e1b7c61e0",
+          "banco": "openverse",
+          "credito": "Horia Varlan / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:e601449e-7b7a-4dbc-96d4-76acbc82d392",
+          "banco": "openverse",
+          "credito": "B℮n / domínio público",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:49808",
+          "banco": "video",
+          "credito": "Pixabay / Hassas_Arts",
+          "ia": false,
+          "video": true,
+          "do_acervo": true
+        },
+        {
+          "id": "openverse:19ecf9a5-05b5-40f6-bebc-d83869812e4f",
+          "banco": "openverse",
+          "credito": "tedeytan / CC BY-SA 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / Matthias_Groeneveld",
+      "Horia Varlan / CC BY 2.0",
+      "B℮n / domínio público",
+      "Pixabay / Hassas_Arts",
+      "tedeytan / CC BY-SA 2.0"
+    ],
+    "aprovado_em": "2026-12-23T18:57:52.704Z"
+  },
+  "mensagens": [
+    348
+  ],
+  "revisor_agendar": "2026-12-23T18:57:52.706Z"
 }
