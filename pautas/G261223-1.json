@@ -1,7 +1,7 @@
 {
   "id": "G261223-1",
   "criada_em": "2026-12-23T07:08:52.431Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "atemporal",
   "reserva": true,
   "edicao": {
@@ -294,6 +294,18 @@
     {
       "ts": "2026-12-23T07:26:48.155Z",
       "acao": "revisor: refazer vídeo (no vídeo: 0s: Imagem da Casa Branca (EUA) para explicar medida provisória no Brasil.)"
+    },
+    {
+      "ts": "2026-12-23T07:35:00.443Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-23T07:35:00.446Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-23T07:35:00.448Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -320,9 +332,6 @@
       1
     ]
   },
-  "imagens_refazer": [
-    1
-  ],
   "imagens_recusadas": [
     "pixabay:51058",
     "pixabay:637999",
@@ -330,5 +339,104 @@
     "wikimedia:File:Reagan and Gorbachev signing.jpg",
     "pixabayv:239282",
     "openverse:13fe3f28-650b-416e-b2ab-5e63fca1c82e"
-  ]
+  ],
+  "video": {
+    "produzido_em": "2026-12-23T07:35:00.443Z",
+    "duracao": 41.666667,
+    "tamanho_mb": 7.8,
+    "file_id": "BAACAgEAAxkDAAIBWmsreaNk3Gne3MEKZzcRtOpAxN2gAAJHCgACxVFYRZH69pbQROhpPQQ",
+    "telegram_msg": 346,
+    "prompts": [
+      "brazilian national congress building brasilia",
+      "brazilian national congress building brasilia",
+      "hourglass on table",
+      "empty assembly hall",
+      "parliament seats"
+    ],
+    "minutos_producao": 7,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "openverse:e8107d94-1950-43b7-8810-55157b290142",
+          "banco": "openverse",
+          "credito": "archer10 (Dennis) / CC BY-SA 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "openverse:bcf0df70-a345-4f37-9ce0-aae70bd58c17",
+          "banco": "openverse",
+          "credito": "seier+seier / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:ab728143-d3f0-4187-965e-a06348757b08",
+          "banco": "openverse",
+          "credito": "BKM_BR / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:152183",
+          "banco": "video",
+          "credito": "Pixabay / Bellahu123",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabay:7692052",
+          "banco": "pixabay",
+          "credito": "Pixabay / NguyenHoangThach",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:670c0963-b8a0-4dcd-a237-2191d27516a5",
+          "banco": "openverse",
+          "credito": "Daveybot / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "archer10 (Dennis) / CC BY-SA 2.0",
+      "seier+seier / CC BY 2.0",
+      "BKM_BR / CC BY 2.0",
+      "Pixabay / Bellahu123",
+      "Pixabay / NguyenHoangThach",
+      "Daveybot / CC BY 2.0"
+    ],
+    "aprovado_em": "2026-12-23T07:35:00.446Z"
+  },
+  "mensagens": [
+    346
+  ],
+  "revisor_agendar": "2026-12-23T07:35:00.448Z"
 }
