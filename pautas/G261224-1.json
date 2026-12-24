@@ -1,0 +1,375 @@
+{
+  "id": "G261224-1",
+  "criada_em": "2026-12-24T07:20:45.667Z",
+  "status": "aprovada",
+  "categoria": "atemporal",
+  "reserva": true,
+  "edicao": {
+    "nome": "reserva",
+    "texto": "reserva",
+    "publicar_em": null,
+    "formato": "atemporal"
+  },
+  "vence_em": "2027-02-07T07:20:45.667Z",
+  "tema": "Por que a conta de luz tem bandeira verde, amarela e vermelha?",
+  "noticias": [
+    {
+      "manchete": "Por que a conta de luz tem bandeira verde, amarela e vermelha?",
+      "veiculo": "centralwatt.com.br",
+      "link": "https://www.centralwatt.com.br/blog/conta-de-luz/bandeira-tarifaria",
+      "assunto": "bandeiras tarifárias conta de luz como funcionam Aneel",
+      "editoria": "economia",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "As bandeiras tarifárias são um mecanismo criado pela Agência Nacional de Energia Elétrica (ANEEL) para sinalizar ao consumidor o custo real da geração de energia no país.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "centralwatt.com.br",
+              "Exame",
+              "acusticafm.com.br",
+              "aldo.com.br",
+              "santander.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O sistema funciona como um semáforo com as cores verde, amarela e vermelha para indicar se a produção de eletricidade está mais barata ou mais cara.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "centralwatt.com.br",
+              "Exame",
+              "acusticafm.com.br",
+              "aldo.com.br",
+              "santander.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Na bandeira verde, as condições de geração de energia são favoráveis e não há cobrança de acréscimo na conta de luz.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "centralwatt.com.br",
+              "Exame",
+              "acusticafm.com.br",
+              "aldo.com.br",
+              "santander.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "As bandeiras amarela e vermelha indicam custos mais elevados de geração, frequentemente associados a períodos de seca e à necessidade de acionar usinas termelétricas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "centralwatt.com.br",
+              "Exame",
+              "acusticafm.com.br",
+              "aldo.com.br",
+              "santander.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O acréscimo financeiro aplicado pelas bandeiras tarifárias é proporcional ao consumo de energia em quilowatts-hora (kWh) do consumidor.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "centralwatt.com.br",
+              "Exame",
+              "acusticafm.com.br",
+              "aldo.com.br",
+              "santander.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A definição da bandeira aplicável a cada mês é realizada e divulgada mensalmente pela ANEEL.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "centralwatt.com.br",
+              "Exame",
+              "acusticafm.com.br",
+              "aldo.com.br",
+              "santander.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "As bandeiras tarifárias criadas pela ANEEL funcionam como um indicador visual (cores verde, amarela e vermelha) na conta de luz para sinalizar o custo real da geração de energia elétrica no país e aplicar acréscimos proporcionais ao consumo quando a produção se torna mais cara.",
+        "ressalvas": "Os valores em dinheiro cobrados a cada 100 kWh podem sofrer reajustes definidos periodicamente pela ANEEL, e as bandeiras aplicam-se apenas aos consumidores do mercado cativo.",
+        "lados": "",
+        "data_do_fato": "",
+        "veredito": "PASSA",
+        "motivo": "O tema explica de forma consistente e com base em fontes regulatórias e jornalísticas sólidas o conceito, o funcionamento e o objetivo das bandeiras tarifárias da conta de luz.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Bandeiras tarifárias: valores ANEEL e impacto na conta de luz",
+          "url": "https://www.centralwatt.com.br/blog/conta-de-luz/bandeira-tarifaria",
+          "dominio": "centralwatt.com.br",
+          "data": "",
+          "trecho": "Bandeiras tarifarias ANEEL: o que são, valores e como impactam sua conta de luz Como funcionam as bandeiras tarifárias na conta de luz A aplicação das bandeiras ocorre de forma simples: a distribuidora calcula o total de energia consumida em kWh no período de faturamento e, se a bandeira vigente não for verde, multiplica esse consumo pelo valor adicional definido para aquela cor. O resultado é somado ao valor base da tarifa. [...] Por exemplo, um consumidor que utilize 180 kWh em um mês com bandeira vermelha patamar 2 terá um acréscimo de 180 × R$ 0,07877 = R$ 14,18, além da tarifa normal. Se esse mesmo consumo ocorresse em bandeira verde, o adicional seria zero. Na prática, cada 100 kWh consumidos em bandeira vermelha patamar 2 acrescentam cerca de R$ 7,88 na fatura . [...] É importante observar que as bandeiras não alteram a estrutura da conta nem substituem impostos ou encargos. Elas ",
+          "completo": "Bandeiras tarifarias ANEEL: o que são, valores e como impactam sua conta de luz Guia prático das bandeiras tarifárias: valores oficiais, quando se aplicam, como aparecem na fatura e como reduzir o impacto na sua conta de luz. Ilustração de semáforo com luz vermelha representando as bandeiras tarifárias de energia elétrica O que são as bandeiras tarifárias de energia elétrica As bandeiras tarifárias são um mecanismo criado pela Agência Nacional de Energia Elétrica (ANEEL) para sinalizar ao consumidor o custo real da geração de energia no país em determinado período. Elas não representam uma taxa separada ou um item extra arbitrário, mas um ajuste aplicado diretamente sobre a tarifa de energia sempre que as condições de produção se tornam mais caras. O objetivo é dar transparência : quando a geração está em condições favoráveis, com reservatórios cheios e menor dependência de usinas térmicas, aplica-se a bandeira verde , sem cobrança adicional. Já quando o cenário é de maior custo (seja por seca, necessidade de ativar usinas térmicas ou aumento no preço dos combustíveis) entram em vigor as bandeiras amarela ou vermelhas , que adicionam um valor por kWh consumido. Esse sistema permite que o consumidor compreenda a relação direta entre condições do setor elétrico e sua fatura de energia , incentivando o uso mais consciente em períodos de maior escassez ou custo. Importante: as bandeiras tarifárias só se aplicam a consumidores do mercado cativo . Quem migra para o mercado livre de energia não paga bandeiras, pois negocia seus contratos diretamente com fornecedores. Nesse caso, a variação de preço ocorre de outra forma, por meio de condições contratuais e de mercado. Valores atualizados das bandeiras tarifárias (verde, amarela, vermelha patamar 1 e patamar 2) Os valores das bandeiras tarifárias são definidos pela ANEEL e válidos para consumidores do Grupo B (cativos de baixa tensão). A cobrança é um acréscimo por kWh consumido, e não uma taxa fixa aplicada apenas quando a bandeira não é verde. Abaixo, os valores oficiais por kWh: Gráfico interativo não disponível Fontes: Sobre Bandeiras Tarifárias Agência Nacional de Energia Elétrica Esses valores não mudam todo mês . A ANEEL define os patamares por meio de resoluções específicas e só altera quando há revisão regulatória ou atualização oficial, geralmente uma vez por ano. O que varia mensalmente é a aplicação da bandeira : dependendo das condições de geração, a ANEEL anuncia se no próximo mês será verde, amarela ou vermelha. Essa definição é publicada no fim de cada mês em comunicados oficiais. Notas rápidas - Os valores acima são nacionais e se aplicam aos consumidores cativos. - O montante exibido na sua fatura pode diferir porque incidem tributos (ICMS, PIS/COFINS) sobre o adicional. - A ANEEL divulga a bandeira do mês próximo ao fim de cada mês; confira o calendário e os comunicados recentes. Como funcionam as bandeiras tarifárias na conta de luz A aplicação das bandeiras ocorre de forma simples: a distribuidora calcula o total de energia consumida em kWh no período de faturamento e, se a bandeira vigente não for verde, multiplica esse consumo pelo valor adicional definido para aquela cor. O resultado é somado ao valor base da tarifa. Na prática, isso significa que o impacto da bandeira é proporcional ao consumo: quanto maior o uso de energia em um mês de bandeira amarela ou vermelha, maior será o acréscimo financeiro. Por isso, consumidores que monitoram seu consumo conseguem reduzir a exposição a esse custo extra. Gráfico interativo não disponível Por exemplo, um consumidor que utilize 180 kWh em um mês com bandeira vermelha patamar 2 terá um acréscimo de 180 × R$ 0,07877 = R$ 14,18, além da tarifa normal. Se esse mesmo consumo ocorresse em bandeira verde, o adicional seria zero. Na prática, cada 100 kWh consumidos em bandeira vermelha patamar 2 acrescentam cerca de R$ 7,88 na fatura . É importante observar que as bandeiras não alteram a estrutura da conta nem substituem impostos ou encargos. Elas funcionam apenas como um sinal de preço temporário, refletindo as condições do sistema elétrico em determinado mês. Quem define as bandeiras tarifárias e o papel da ANEEL A definição das bandeiras tarifárias é uma responsabilidade exclusiva da Agência Nacional de Energia Elétrica (ANEEL). Cabe à agência estabelecer os valores de cada patamar por meio de resoluções e determinar, mês a mês, qual bandeira estará em vigor. Essa decisão é tomada a partir de análises técnicas que consideram fatores como nível dos reservatórios, custo de operação das usinas térmicas, preço dos combustíveis e previsões de demanda de energia. O papel da ANEEL é garantir que os custos adicionais do sistema sejam repassados de forma transparente e proporcional , evitando aumentos súbitos nas tarifas e permitindo que os consumidores compreendam o motivo de cada ajuste. Além disso, a agência publica comunicados oficiais que informam qual bandeira será aplicada no mês seguinte, sempre com base ",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Aneel mantém bandeira verde: entenda o que isso muda na sua conta de luz | Exame",
+          "url": "https://exame.com/economia/aneel-mantem-bandeira-verde-entenda-o-que-isso-muda-na-sua-conta-de-luz",
+          "dominio": "exame.com",
+          "data": "",
+          "trecho": "Aneel mantém bandeira verde: entenda o que isso muda na sua conta de luz Como funciona o sistema de bandeiras tarifárias? Criado pela Aneel em 2015, o sistema de bandeiras tarifárias indica os custos de geração de energia elétrica no Sistema Interligado Nacional (SIN). A classificação é definida mensalmente e considera as condições de produção de energia no país. Na bandeira verde, não há cobrança adicional. Já as bandeiras amarela e vermelha representam custos extras na conta de luz, calculados a cada 100 kWh consumidos. Os valores adicionais são: [...] Bandeira amarela: acréscimo de R$ 1,88 a cada 100 kWh consumidos; Bandeira vermelha – Patamar 1: acréscimo de R$ 4,46 a cada 100 kWh; Bandeira vermelha – Patamar 2: acréscimo de R$ 7,87 a cada 100 kWh. [...] 'Perguntas frequentes' Como funciona o sistema de bandeiras tarifárias? ＋ O sistema indica os custos de geração de energia elétrica",
+          "completo": "Mais pesquisados: EXAME - Negócios, Economia, Tecnologia e Carreira Entrar Economia Macro em Pauta Aneel mantém bandeira verde: entenda o que isso muda na sua conta de luz Com a decisão, consumidores não terão valores adicionais na conta de luz pelo segundo mês consecutivo Quanto mais custosa a geração de energia, maior é o valor cobrado dos consumidores. (Marcos Santos/USP Imagens) Naty Falla Repórter Publicado em 30 de outubro de 2026 às19h33. Priorizar nos meus resultados Google RESUMO ＋ A Agência Nacional de Energia Elétrica (Aneel), responsável pelo sistema de bandeiras tarifárias, manteve nesta sexta-feira, 30, a bandeira verde para novembro, sem cobrança adicional na conta de luz. Segundo a Aneel, o aumento das chuvas elevou o nível dos reservatórios e reduziu a necessidade de usinas termelétricas. --- A Aneel ( Agência Nacional de Energia Elétrica) manteve a bandeira tarifária verde para novembro. Com a decisão, publicada nesta sexta-feira, 30, os consumidores não terão valores adicionais na conta de luz pelo segundo mês consecutivo. Segundo a agência, a manutenção da bandeira reflete as condições favoráveis de geração de energia. O aumento das chuvas nas regiões das principais usinas hidrelétricas contribuiu para melhorar o nível dos reservatórios e reduzir a necessidade de acionar usinas termelétricas, que têm custos mais elevados. Aneel: o que são as agências reguladoras e como funcionam A bandeira verde voltou a valer em outubro, depois de cinco meses de bandeira amarela. Durante esse período, os consumidores tiveram um acréscimo de R$ 1,885 a cada 100 quilowatts-hora (kWh) consumidos. Como funciona o sistema de bandeiras tarifárias? Criado pela Aneel em 2015, o sistema de bandeiras tarifárias indica os custos de geração de energia elétrica no Sistema Interligado Nacional (SIN). A classificação é definida mensalmente e considera as condições de produção de energia no país. Na bandeira verde, não há cobrança adicional. Já as bandeiras amarela e vermelha representam custos extras na conta de luz, calculados a cada 100 kWh consumidos. Os valores adicionais são: Bandeira amarela: acréscimo de R$ 1,88 a cada 100 kWh consumidos; Bandeira vermelha – Patamar 1: acréscimo de R$ 4,46 a cada 100 kWh; Bandeira vermelha – Patamar 2: acréscimo de R$ 7,87 a cada 100 kWh. Quanto mais custosa a geração de energia, maior é o valor cobrado dos consumidores. (Com Agência Brasil) --- 'Perguntas frequentes' A conta de luz terá cobrança adicional em novembro? ＋ Não. A bandeira tarifária verde foi mantida para novembro, e os consumidores não terão cobrança adicional na conta de luz pelo segundo mês consecutivo. Por que a Aneel manteve a bandeira verde em novembro? ＋ A bandeira verde foi mantida devido às condições favoráveis de geração de energia, segundo a Aneel. O aumento das chuvas melhorou o nível dos reservatórios e reduziu a necessidade de acionar usinas termelétricas, que têm custos mais altos. Quando a bandeira verde voltou a valer? ＋ A bandeira verde voltou a valer em outubro, após cinco meses de bandeira amarela. Nesse período, os consumidores pagaram um acréscimo de R$ 1,885 a cada 100 kWh consumidos. Como funciona o sistema de bandeiras tarifárias? ＋ O sistema indica os custos de geração de energia elétrica no Sistema Interligado Nacional e tem classificação mensal. Criado pela Aneel em 2015, o modelo aplica cobranças adicionais quando a produção de energia fica mais cara. Quais são os valores das bandeiras amarela e vermelha? ＋ A bandeira amarela acrescenta R$ 1,88 a cada 100 kWh consumidos. A bandeira vermelha cobra R$ 4,46 no Patamar 1 e R$ 7,87 no Patamar 2 para o mesmo consumo. Acompanhe tudo sobre:Aneel Mais de Economia Desemprego cai a 5,2% no Brasil, menor taxa para um 3º trimestre desde 2012 Taxa recuou de 5,4% para 5,2% no trimestre encerrado em setembro; população ocupada atingiu recorde de 103,6 milhões de pessoas, segundo o IBGE CBS de 11,3% surpreende e acende alerta para IVA de 30%, dizem tributaristas Percentual calculado pelo TCU supera estimativa anterior de 9,21% e aumenta preocupação com custos e preços; especialistas alertam que a carga final dependerá das regras de transição e dos créditos tributários Gasolina, diesel e gás de cozinha mais caro em 2027; veja qual será a alta e impacto no IPCA Confaz aprova alta do ICMS: gasolina sobe R$ 0,07, diesel R$ 0,13 e gás de cozinha R$ 0,07 por quilo em 2027. Acordo Mercosul-UE eleva exportações em 21%; veja produtos que mais cresceram Dados do MDIC mostram avanço nas vendas de produtos beneficiados pela redução de tarifas entre maio e setembro; mel e óleo de milho também se destacaram Mais na Exame Future of Money Bitget e mais empresas pedem licença cripto ao BC na data final; veja a lista completa Ciência James Webb revela possível 'protetor solar' gigante em planeta de lava Apresentado por ARQ FINANCE Diversificação internacional ganha espaço com oscilações da Bolsa e do dólar, avalia ARQ Mercados Raízen aprova recuperação extrajudicial e p",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Brasileiro vai pagar mais caro na conta de luz em setembro",
+          "url": "https://acusticafm.com.br/brasileiro-vai-pagar-mais-caro-na-conta-de-luz",
+          "dominio": "acusticafm.com.br",
+          "data": "",
+          "trecho": "Brasileiro vai pagar mais caro na conta de luz em setembro Como funciona o sistema de bandeiras tarifárias da Aneel na conta de luz? Criado em 2015, o mecanismo de bandeiras tarifárias na conta de luz tem como objetivo dar transparência sobre os custos reais da geração de energia no Brasil. O sistema funciona como um sinalizador para que comércios, indústrias e residências adaptem seus hábitos de consumo conforme a variação de custos: [...] Bandeira Verde: Condições favoráveis de geração. A conta não sofre nenhum acréscimo. Bandeira Amarela: Condições menos favoráveis. Adicional de R$ 1,885 a cada 100 kWh consumidos. Bandeira Vermelha – Patamar 1: Condições custosas. Taxa extra de R$ 4,46 a cada 100 kWh consumidos. Bandeira Vermelha – Patamar 2: Condições críticas de geração. Cobrança adicional de R$ 7,87 a cada 100 kWh consumidos.",
+          "completo": "Ir para o conteúdo Facebook-f Twitter Instagram Whatsapp Youtube Telegram-plane Envelope ![](https://acusticafm.com.br) Ao vivo ![](https://contratar.osirnet.com.br/telefonia) Economia Brasileiro vai pagar mais caro na conta de luz em setembro Saiba como será a cobrança adicional no próximo mês Publicado em: - Atualizado em: 29/08/2026 - 10:18 ![Picture of Gil Martins](https://acusticafm.com.br/author/gilmartins/) Gil Martins ![Picture of Gil Martins](https://acusticafm.com.br/author/gilmartins/) Gil Martins Gil Martins - O bolso dos brasileiros continuará sob pressão no próximo mês. A Agência Nacional de Energia Elétrica (Aneel) confirmou a manutenção da bandeira tarifária amarela na conta de luz para setembro de 2026. Com a medida, os consumidores atendidos pelo Sistema Interligado Nacional (SIN) terão uma cobrança adicional de R$ 1,885 a cada 100 kilowatt-hora (kWh) consumidos na fatura. Bandeira vermelha deixa conta de luz fica mais cara em outubro Foto: Fernando Frazão/Agência Brasil Este é o quinto mês consecutivo em que a tarifa extra é aplicada. O principal fator para a permanência da bandeira amarela é o rigoroso período de estiagem que atinge o país. A escassez de chuvas reduz os níveis dos reservatórios das hidrelétricas, exigindo o acionamento de usinas termelétricas — uma fonte de geração com custo consideravelmente mais elevado. Em nota oficial, o órgão regulador destacou que a sinalização reflete as dificuldades operacionais no setor elétrico nacional. Para mitigar os impactos no orçamento doméstico, a Aneel reforça a importncia do consumo consciente, ressaltando que pequenos ajustes na rotina podem evitar surpresas desagradáveis no final do mês. Receba todas as notícias da Acústica no seu WhatsApp tocando aqui! Como funciona o sistema de bandeiras tarifárias da Aneel na conta de luz? Criado em 2015, o mecanismo de bandeiras tarifárias na conta de luz tem como objetivo dar transparência sobre os custos reais da geração de energia no Brasil. O sistema funciona como um sinalizador para que comércios, indústrias e residências adaptem seus hábitos de consumo conforme a variação de custos: Bandeira Verde: Condições favoráveis de geração. A conta não sofre nenhum acréscimo. Bandeira Amarela: Condições menos favoráveis. Adicional de R$ 1,885 a cada 100 kWh consumidos. Bandeira Vermelha – Patamar 1: Condições custosas. Taxa extra de R$ 4,46 a cada 100 kWh consumidos. Bandeira Vermelha – Patamar 2: Condições críticas de geração. Cobrança adicional de R$ 7,87 a cada 100 kWh consumidos. Picture of Gil Martins Gil Martins Com mais de duas décadas de trajetória na comunicação, Gil Martins tem formação profissional no curso técnico de radialista (apresentador de rádio e TV) do Senac, um pilar que consolidou técnicas apuradas para o exercício da profissão. Tags: ANEEL, aumento da conta de luz, bandeira amarela setembro 2026, bandeira tarifária, conta de luz, economia de energia, sistema interligado nacional, tarifa de energia elétrica, taxa extra energia eletrica, valor da conta de luz Notícias relacionadas ![Caminhão carregado com tijolos tomba na Freeway e deixa motorista morto](https://acusticafm.com.br/caminhao-carregado-com-tijolos-tomba-na-freeway-e-deixa-motorista-morto/) Caminhão carregado com tijolos tomba na Freeway e deixa motorista morto 1 de setembro de 2026 ![Caminhão pega fogo na BR-116, em Pelotas](https://acusticafm.com.br/caminhao-pega-fogo-na-br-116-em-pelotas/) Caminhão pega fogo na BR-116, em Pelotas 1 de setembro de 2026 ![Tamanho da próstata não indica presença de cncer, explica Dr. Rafael Fraga](https://acusticafm.com.br/tamanho-da-prostata-nao-indica-presenca-de-cancer-explica-dr-rafael-fraga/) Tamanho da próstata não indica presença de cncer, explica Dr. Rafael Fraga 1 de setembro de 2026 ![Setembro chegou! One Day 2026 promove imersão de aprendizado em Camaquã](https://acusticafm.com.br/setembro-chegou-one-day-2026-promove-imersao-de-aprendizado-em-camaqua/) Setembro chegou! One Day 2026 promove imersão de aprendizado em Camaquã 1 de setembro de 2026 Ultimas publicações ![Caminhão carregado com tijolos tomba na Freeway e deixa motorista morto](https://acusticafm.com.br/caminhao-carregado-com-tijolos-tomba-na-freeway-e-deixa-motorista-morto/) Caminhão carregado com tijolos tomba na Freeway e deixa motorista morto 1 de setembro de 2026 ![Caminhão pega fogo na BR-116, em Pelotas](https://acusticafm.com.br/caminhao-pega-fogo-na-br-116-em-pelotas/) Caminhão pega fogo na BR-116, em Pelotas 1 de setembro de 2026 ![Tamanho da próstata não indica presença de cncer, explica Dr. Rafael Fraga](https://acusticafm.com.br/tamanho-da-prostata-nao-indica-presenca-de-cancer-explica-dr-rafael-fraga/) Tamanho da próstata não indica presença de cncer, explica Dr. Rafael Fraga 1 de setembro de 2026 ![Setembro chegou! One Day 2026 promove imersão de aprendizado em Camaquã](https://acusticafm.com.br/setembro-chegou-one-day-2026-promove-imersao-de-aprendizado-em-camaqua/) Setembro chegou! One Day 2026 pro",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Bandeiras tarifárias: o que são e impactos na conta de luz",
+          "url": "https://aldo.com.br/blog/reajustes-nas-bandeiras-tarifarias",
+          "dominio": "aldo.com.br",
+          "data": "",
+          "trecho": "As bandeiras tarifárias são um sistema criado pela ANEEL (Agência Nacional de Energia Elétrica) para indicar mensalmente se haverá ou não acréscimos na conta de luz, dependendo das condições de geração de energia no Brasil. O objetivo é sinalizar para o consumidor, de forma transparente, os custos reais da produção de eletricidade, incentivando o uso consciente e a economia de energia. [...] Como funcionam as bandeiras tarifárias? O sistema de bandeiras tarifárias da ANEEL funcionam como um indicador mensal que informa se o custo da geração de energia elétrica será maior ou menor, dependendo das condições de oferta no sistema. Elas não alteram a tarifa-base da energia, mas, sim, adicionam um valor extra ao consumo de energia em kWh quando necessário. Assim sendo, a cor da bandeira sinaliza o seguinte: [...] Como é feito o cálculo de energia conforme a bandeira tarifária? Entenda como cal",
+          "completo": "As bandeiras tarifárias são um sistema criado pela ANEEL (Agência Nacional de Energia Elétrica) para indicar mensalmente se haverá ou não acréscimos na conta de luz, dependendo das condições de geração de energia no Brasil. O objetivo é sinalizar para o consumidor, de forma transparente, os custos reais da produção de eletricidade, incentivando o uso consciente e a economia de energia. Esse modelo funciona como um “semáforo” que informa, por meio de cores (verde, amarela e vermelha), o custo da energia no período. Quanto pior as condições de geração, mais cara a energia — e, consequentemente, mais atenção o consumidor precisa ter com o consumo. Neste conteúdo, você entenderá como essas bandeiras funcionam, quais são seus impactos financeiros, como calcular o valor na sua fatura e de que forma é possível economizar ou até se proteger dessas variações. Como funcionam as bandeiras tarifárias? O sistema de bandeiras tarifárias da ANEEL funcionam como um indicador mensal que informa se o custo da geração de energia elétrica será maior ou menor, dependendo das condições de oferta no sistema. Elas não alteram a tarifa-base da energia , mas, sim, adicionam um valor extra ao consumo de energia em kWh quando necessário. Assim sendo, a cor da bandeira sinaliza o seguinte: - verde — condições favoráveis de geração, sem cobrança adicional; - amarela e vermelha — acionadas quando as condições ficam mais caras, como em períodos de seca, quando o uso das usinas térmicas se intensifica para compensar a baixa produção das hidrelétricas. Dessa forma, o consumidor é alertado com antecedência sobre possíveis aumentos, podendo ajustar o consumo e evitar surpresas no final do mês. Quais são as cores das bandeiras tarifárias e seus valores atuais? As bandeiras tarifárias foram criadas para tornar mais clara a relação entre o custo da geração de energia elétrica e o valor pago pelo consumidor final. Em vez de reajustar as tarifas constantemente, a ANEEL adotou esse sistema como uma forma de comunicar ao usuário, de maneira visual e simples , quando a energia está mais barata ou mais cara de ser produzida — e, portanto, consumida. Esse modelo é baseado em três cores principais: verde, amarela e vermelha (com dois patamares na vermelha). Cada cor indica o nível de custo da geração de energia elétrica no país naquele mês. Se o nível dos reservatórios das hidrelétricas estiver elevado e não for necessário acionar usinas térmicas, a bandeira é verde . Porém, se houver necessidade de fontes mais caras e poluentes, como as termelétricas, a cor muda — sinalizando aumento no custo que será repassado para a conta de luz. A seguir, explicamos o que representa cada cor e quanto custa para o consumidor final, com base nos valores das bandeiras tarifárias mais recentes divulgados pela ANEEL em 2025. Bandeira tarifária verde A bandeira verde representa o cenário ideal para o consumidor. Significa que as condições de geração de energia no país estão boas: - volume de água satisfatório nos reservatórios das hidrelétricas; - boa previsão climática; - baixa necessidade de acionar termelétricas, que têm custos elevados e maior impacto ambiental. Quando a bandeira está verde, não há cobrança adicional na conta de luz. Isso não significa que a energia é gratuita , mas que o valor pago será somente o da tarifa-base definida pela distribuidora da sua região, sem qualquer acréscimo por dificuldade de geração. Bandeira tarifária amarela A bandeira amarela é acionada quando as condições de geração começam a se tornar menos favoráveis . É um sinal de alerta: os reservatórios estão em níveis intermediários ou há previsão de redução das chuvas, exigindo o uso parcial de usinas térmicas ou outras fontes mais caras de energia. Quando está em vigor, a bandeira amarela adiciona R$ 1,885 a cada 100 kWh consumido ao valor da conta, conforme os dados atualizados da ANEEL para 2025. Portanto, a bandeira amarela serve também como um lembrete para o consumidor começar a rever hábitos de consumo e evitar desperdícios . Bandeira tarifária vermelha A bandeira vermelha é dividida em dois patamares e indica que a geração de energia elétrica está em um cenário crítico, com custos operacionais muito elevados. Isso geralmente acontece em períodos de estiagem prolongada , quando os níveis dos reservatórios estão baixos e há necessidade urgente de acionar em grande escala usinas térmicas, que além de mais caras, também são mais poluentes. Nesses casos, o consumidor paga um valor extra mais alto por cada kWh consumido, e o impacto da bandeira tarifária na conta de luz pode ser bastante significativo. Patamar 1 É adotado quando os custos de geração aumentam significativamente, mas ainda é possível manter o fornecimento com certo equilíbrio. Valor adicional: R$ 4,46 a cada 100 kWh . Patamar 2 Essa é a condição mais crítica do sistema elétrico nacional. É adotada quando há necessidade de acionar praticamente todas as fontes térmicas disponíveis, e o custo de geração atinge patamares m",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Como funcionam as bandeiras tarifárias? - Blog Santander",
+          "url": "http://www.santander.com.br/blog/bandeiras-tarifarias-como-funcionam",
+          "dominio": "santander.com.br",
+          "data": "",
+          "trecho": "Bandeiras tarifárias: entenda como funcionam e o impacto na sua conta de luz O que são as bandeiras tarifárias? Criado pela Agência Nacional de Energia Elétrica (ANEEL), esse sistema tem como objetivo oferecer mais transparência ao consumidor, alertando sobre os custos adicionais que podem impactar a conta de luz. Por exemplo, quando a bandeira está vermelha, significa que o custo de produção de energia aumentou, resultando em uma conta de luz mais cara. Esse mecanismo ajuda o consumidor a entender melhor o momento econômico do sistema elétrico nacional e como isso reflete em seu consumo diário.",
+          "completo": "Como funcionam as bandeiras tarifárias? - Blog Santander ![Image 1](http://www.santander.com.br/blog) Para Você Seus Negócios Educação Financeira Aqui Tem FastCo Nosso siteAbra sua conta ![Image 2](http://www.santander.com.br/blog) Soluções para Você![Image 3.svg)](http://www.santander.com.br/blog/solucoes-para-voce)Seus Negócios![Image 4.svg)](http://www.santander.com.br/blog/seus-negocios)Educar![Image 5.svg)](http://www.santander.com.br/blog/educar)Aqui Tem![Image 6.svg)](http://www.santander.com.br/blog/aqui-tem)Webstories![Image 7.svg)](http://www.santander.com.br/blog/webstories)Abra sua contaNosso site InícioEducação FinanceiraBandeiras tarifárias: entenda como funcionam e o impacto na sua conta de luz Bandeiras tarifárias: entenda como funcionam e o impacto na sua conta de luz Image 8 Você sabe qual é a diferença entre a bandeira verde, amarela ou vermelha que aparece no extrato da sua conta de luz? Descubra o que cada uma significa para o seu bolso. Atualizado em 07-02-2025 por Equipe Santander Acessibilidade Modo escuro - [x] Artigos Salvos Finanças pessoais Image 9: Na imagem temos um texto à esquerda com a frase 'Evite surpresas na conta de luz!'. Já à direita, temos uma ilustração que representa um homem ao lado de uma lâmpada. ![Image 10: Imagem do logo do Whatsapp](https://api.whatsapp.com/send?text=https://www.santander.com.br/blog/bandeiras-tarifarias-como-funcionam) ![Image 11: Imagem do logo do X](https://twitter.com/intent/tweet?url=https://www.santander.com.br/blog/bandeiras-tarifarias-como-funcionam) ![Image 12: Imagem do logo do LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https://www.santander.com.br/blog/bandeiras-tarifarias-como-funcionam) ![Image 13: Imagem do logo do Facebook](https://www.facebook.com/sharer/sharer.php?u=https://www.santander.com.br/blog/bandeiras-tarifarias-como-funcionam) Você já abriu sua conta de luz, viu um valor inesperado e pensou: “O que aconteceu este mês?”. Ou talvez tenha reparado em uma bandeirinha vermelha, amarela ou verde e se perguntado o que isso significa na prática? As bandeiras tarifárias são como um semáforo para o consumo de energia, sinalizando quando o custo da produção de eletricidade está mais alto ou mais baixo. E, assim como planejamos o uso do ar-condicionado nos dias quentes ou escolhemos desligar aparelhos desnecessários para economizar, entender o significado dessas bandeiras pode ajudar você a tomar decisões mais inteligentes e reduzir o impacto no seu bolso. Neste artigo, vamos explicar de forma simples e prática como funcionam as bandeiras tarifárias, com exemplos do cotidiano e dicas para otimizar seu consumo de energia. Boa leitura! O que são as bandeiras tarifárias? As bandeiras tarifárias funcionam como um sistema de identificação na sua conta de energia elétrica. Elas indicam o custo de geração de energia e o valor adicional que será cobrado, refletindo as condições do fornecimento no momento. De maneira simples, as bandeiras mostram como está a situação da geração de energia no país — se está mais cara ou mais barata, dependendo das circunstâncias. Criado pela Agência Nacional de Energia Elétrica (ANEEL), esse sistema tem como objetivo oferecer mais transparência ao consumidor, alertando sobre os custos adicionais que podem impactar a conta de luz. Por exemplo, quando a bandeira está vermelha, significa que o custo de produção de energia aumentou, resultando em uma conta de luz mais cara. Esse mecanismo ajuda o consumidor a entender melhor o momento econômico do sistema elétrico nacional e como isso reflete em seu consumo diário. Como funciona o sistema de bandeiras? As bandeiras tarifárias são classificadas em quatro cores (verde, amarela, vermelha 1 e vermelha 2), e cada uma delas tem um impacto diferente no valor final da sua conta de luz. Entenda como funciona cada uma delas: 1. Bandeira verde : significa que as condições de geração de energia estão favoráveis e não há custos adicionais. Quando sua conta vem com a bandeira verde, isso indica que o custo de geração está baixo, ou seja, você paga o valor normal pela energia consumida. 2. Bandeira amarela: neste caso, o custo de geração aumentou um pouco. Embora o aumento não seja tão significativo quanto na bandeira vermelha, o valor da conta pode subir um pouco, indicando que as condições do fornecimento estão mais desafiadoras. 3. Bandeira vermelha 1 e vermelha 2: quando a bandeira vermelha aparece, isso significa que o custo de geração de energia está mais alto, devido a condições adversas como períodos de seca ou o uso de termelétricas, que são mais caras. Na bandeira vermelha 2, o custo é ainda maior, refletindo uma situação mais crítica do sistema elétrico. Como a bandeira tarifária afeta sua conta de energia? As bandeiras tarifárias indicam quando a geração de energia está mais cara e, com isso, acrescentam um valor extra na sua conta de luz. Esse sistema foi criado para refletir os custos reais de produção de energia, que podem variar dependendo ",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMVl1SXF5VHdUcXJtd0JNNUIySlJFdE9xQndaRHJndDMyNElsM3NUaklRTlAxUGNUWDFFT0hvWUVrYWxBMDVvOXhZVE1OdjZHQlNXWlo1V2JGQS1oRTJVRzBXVl9acnROSmhfU293dU16ZHQ1dWszTU53T2doUGl0ZU56QXZUaGFFOTF0MG1qUDZtWWZIZHJXbDd5dzh1NkRnOXFHZUFqY2M0UVNRREhNaVV0dEF2Smx6NlB3VjZaMDRvZWFi?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2026-12-24",
+          "trecho": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Sem taxa extra: Aneel mantém bandeira verde para janeiro",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdUtfM0ZBZ2p2VGF5UDczeEM1UzlzOS1RZU03UDNFYWdpYlBPelNBSVVHVHI0elNoVUM3MEhnbXZERnJjbllOcDkxSnJrd2NEQkt3T2lBck1kQjFacUpzWnMyMzBKeGJWM2JaRW52d2V5dzlJdGtGRzRCT084V0ZUdzFWV1I2RFBnRnd1ZTUzeHpkSkVndU5aVkx6TWM1WUFE?oc=5",
+          "dominio": "sbtnews.sbt.com.br",
+          "data": "2026-12-24",
+          "trecho": "Sem taxa extra: Aneel mantém bandeira verde para janeiro",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Conta de luz: Aneel anuncia bandeira tarifária verde para janeiro",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWVlBNTFibWE2OWNNLUlwZzRGRW41THdnMklvRzdqdkJoSTN6SFdhZjlBYlN3bFB6ZjdfTjRURFBLUHk3a1R6OXdCOWo4cTU5bzdNdVdZRHg3OTdDY3Bjc2JidmlrNDVJbWhuSWVULWF6LWtkUWpzNXdaci1rWlM5dW5qaHNhN01WdzI1bmlDLVhMWHRwRlVtY2xIRTZuQ2s?oc=5",
+          "dominio": "metropoles.com",
+          "data": "2026-12-24",
+          "trecho": "Conta de luz: Aneel anuncia bandeira tarifária verde para janeiro",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Conta de luz: Aneel mantém bandeira tarifária verde em janeiro",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONU1NNEt4NG5QeUJIZ2NpQzEtYXVNdVpwbFlQY245aVgzRnBNREV3Ylh1WTRleWVBRU9TX1JiNjBCSm9RcnB2SXUweWhYd3NNUVk0QkZvZVp1Z3JFRnQ0cVNxT0diVEx1X2FCYW5WemhEUW1weDlBY3R1RDNQd0VXUVVhWWFGcGxaZ1BRWTgtNkNTQUh4UV9fcGh4NHRXOE5CT2VZeXBCNUpwRkplUTF5ZG9SYlZrcUHSAcYBQVVfeXFMUEQtZ0dIN2hTT1NjVHhWaEE1UHpIaWVuQ0FONkM1cC1INktYU2VLMzVZdkQwVnRmVjJ4ZC1PSTRidGtXdlRBeUhQX2pFbl9mc2kzWHFqaXNpdGhRTTZTcnNIUm1IUUcydllqZlE1TXdqNXRnUUhILVk0c0VUUGhtdjlKcHlYNzc4OFRNTnNneE5tbkZ4cFRCQXFSZldIRFhIYXBlc2hsRU1MMndmbEV3MW5vT1J6UzJhWk1GTW8zZkRYdmdlVGNR?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-23",
+          "trecho": "Conta de luz: Aneel mantém bandeira tarifária verde em janeiro",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "A conta de luz muda de cor por um motivo.",
+    "gancho_tela": "Sua *conta de luz* colorida",
+    "titulo": "Por que a conta de luz tem bandeiras? | Giro 60",
+    "descricao": "Entenda o significado das cores verde, amarela e vermelha na sua conta de luz.",
+    "pergunta": "Qual bandeira costuma vir na sua conta? 👇",
+    "hashtags": [
+      "conta",
+      "luz",
+      "energia"
+    ],
+    "cenas": [
+      {
+        "fala": "As bandeiras tarifárias mostram o custo real da geração de energia elétrica no país. O sistema foi criado pela Agência Nacional de Energia Elétrica.",
+        "tela": "O que é a *bandeira tarifária*?",
+        "destaque": "Agência Nacional",
+        "contexto": "Sistema criado pela agência reguladora do setor",
+        "imagens": [
+          "electricity bill paper",
+          "power plant infrastructure",
+          "energy meter device"
+        ],
+        "imagem_ia": "A close up of a household electricity meter on a wall with soft ambient lighting.",
+        "noticia": 1,
+        "editoria": "economia",
+        "imagem_prompt": "electricity bill paper"
+      },
+      {
+        "fala": "O mecanismo funciona como um semáforo com cores verde, amarela e vermelha. Cada cor indica se a produção de eletricidade está barata ou cara.",
+        "tela": "Cores de um *semáforo* na conta",
+        "destaque": "Verde, amarela e vermelha",
+        "contexto": "Cores que indicam o custo da geração",
+        "imagens": [
+          "traffic light colors",
+          "electric wires poles",
+          "control room screens"
+        ],
+        "imagem_ia": "An abstract minimalist traffic light showing green yellow and red glowing lights.",
+        "noticia": 1,
+        "editoria": "economia",
+        "imagem_prompt": "traffic light colors"
+      },
+      {
+        "fala": "Na bandeira verde não há cobrança extra na conta. Já as bandeiras amarela e vermelha indicam custos mais altos de geração.",
+        "tela": "Cobrança *extra* na fatura",
+        "destaque": "Bandeira vermelha",
+        "contexto": "Indica custos elevados de geração de energia",
+        "imagens": [
+          "money bills pile",
+          "household budget planning",
+          "calculator and paper"
+        ],
+        "imagem_ia": "A calculator resting on top of a household electricity bill with a pen.",
+        "noticia": 1,
+        "editoria": "economia",
+        "imagem_prompt": "money bills pile"
+      },
+      {
+        "fala": "Esses custos maiores aparecem em períodos de seca, quando usinas termelétricas precisam ser acionadas. O acréscimo é proporcional ao consumo de cada casa.",
+        "tela": "Usinas *termelétricas* e seca",
+        "destaque": "Períodos de seca",
+        "contexto": "Momento que exige acionar usinas termelétricas",
+        "imagens": [
+          "thermal power plant",
+          "dry cracked earth",
+          "smoke stacks industrial"
+        ],
+        "imagem_ia": "A large industrial power plant emitting steam against a dry sunny sky.",
+        "noticia": 1,
+        "editoria": "economia",
+        "imagem_prompt": "thermal power plant"
+      }
+    ],
+    "fechamento_fala": "Curtiu a explicação? Segue o Giro 60.",
+    "fechamento_tela": "Segue o *Giro 60*",
+    "serie": "Giro explica",
+    "formato": "atemporal"
+  },
+  "duracao_estimada": 45,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-24T07:20:45.667Z",
+      "acao": "criada para o estoque de reserva"
+    },
+    {
+      "ts": "2026-12-24T07:21:34.662Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- palavra "
+    },
+    {
+      "ts": "2026-12-24T07:21:39.259Z",
+      "acao": "revisor: aprovar depois de 1 correção(ões)"
+    },
+    {
+      "ts": "2026-12-24T07:20:45.667Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-24T07:21:39.261Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 1,
+    "passos": [
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-24T07:21:39.259Z"
+  },
+  "versao": 2,
+  "aprovada_em": "2026-12-24T07:20:45.667Z",
+  "producao_pedida": "2026-12-24T07:20:45.667Z"
+}

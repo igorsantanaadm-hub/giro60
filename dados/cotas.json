@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-23T18:57:54.014Z",
+  "atualizado_em": "2026-12-24T07:21:40.360Z",
   "cotas": [
     {
       "nome": "Texto (Gemini)",
-      "usado": 76,
+      "usado": 83,
       "limite": null,
       "unidade": "pedidos",
       "zera_em": "2026-12-24T08:00:00.000Z",
@@ -21,7 +21,7 @@
     },
     {
       "nome": "Busca (Tavily)",
-      "usado": 371,
+      "usado": 372,
       "limite": 1000,
       "unidade": "créditos",
       "zera_em": "2027-01-01T00:00:00.000Z",
@@ -30,7 +30,7 @@
     },
     {
       "nome": "Fotos (Pixabay)",
-      "usado": 26,
+      "usado": 0,
       "limite": null,
       "unidade": "pedidos",
       "zera_em": null,
