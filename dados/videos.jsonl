@@ -269,3 +269,5 @@
 {"video_id":"G261224-1","data":"2026-12-24T07:28:30.295Z","status":"aprovado","titulo":"Por que a conta de luz tem bandeiras? | Giro 60","duracao":40.791667,"edicao":"reserva"}
 {"video_id":"G261224-2","data":"2026-12-24T08:48:08.453Z","status":"aguardando_aprovacao","categoria":"giro","duracao":55.583333,"gancho":"Mais de dois mil desalojados após temporais em São Paulo.","titulo":"Temporais em São Paulo e prazo do PIS | Giro 60","cenas":3,"imagens":1,"minutos_producao":3.8,"trilha":"propria-pulso.mp3"}
 {"video_id":"G261224-2","data":"2026-12-24T08:48:08.455Z","status":"aprovado","titulo":"Temporais em São Paulo e prazo do PIS | Giro 60","duracao":55.583333,"edicao":"manhã"}
+{"video_id":"G261224-2","data":"2026-12-24T08:48:50.080Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-24T10:30:00.000Z","titulo":"Temporais em São Paulo e prazo do PIS | Giro 60"}
+{"video_id":"G261224-2","data":"2026-12-24T08:48:51.196Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-24T10:30:00.000Z","titulo":"Temporais em São Paulo e prazo do PIS | Giro 60"}
