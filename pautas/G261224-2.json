@@ -1,7 +1,7 @@
 {
   "id": "G261224-2",
   "criada_em": "2026-12-24T08:37:25.356Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -841,6 +841,18 @@
     {
       "ts": "2026-12-24T08:43:17.324Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-24T08:48:08.451Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-24T08:48:08.455Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-24T08:48:08.457Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -860,5 +872,52 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-24T08:43:17.324Z",
-  "producao_pedida": "2026-12-24T08:43:17.324Z"
+  "producao_pedida": "2026-12-24T08:43:17.324Z",
+  "video": {
+    "produzido_em": "2026-12-24T08:48:08.451Z",
+    "duracao": 55.583333,
+    "tamanho_mb": 5.8,
+    "file_id": "BAACAgEAAxkDAAIBXmss3EeTAm3Rn02ZVqrTjWBSwZAlAAKzBwACcoNpRSXk6dQkUXnxPQQ",
+    "telegram_msg": 350,
+    "prompts": [
+      "hospital exterior brazil",
+      "medical research laboratory"
+    ],
+    "minutos_producao": 3.8,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [
+        {
+          "id": "pixabayv:66598",
+          "banco": "video",
+          "credito": "Pixabay / AlexKopeykin",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / AlexKopeykin"
+    ],
+    "aprovado_em": "2026-12-24T08:48:08.455Z"
+  },
+  "mensagens": [
+    350
+  ],
+  "revisor_agendar": "2026-12-24T08:48:08.457Z"
 }
