@@ -1,0 +1,192 @@
+{
+  "id": "G261224-3",
+  "criada_em": "2026-12-24T13:37:27.634Z",
+  "status": "descartada",
+  "categoria": "viral",
+  "edicao": {
+    "nome": "checagem do viral",
+    "texto": "12:30",
+    "publicar_em": "2026-12-24T15:30:00.000Z",
+    "formato": "viral",
+    "largada": "2026-12-24T13:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-24T22:37:27.634Z",
+  "tema": "Conta de luz não terá cobrança extra com bandeira tarifária verde em janeiro",
+  "noticias": [],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Vai comprar ar-condicionado? Veja o que importa.",
+    "gancho_tela": "Escolher ar-condicionado *ideal* para casa",
+    "titulo": "Como escolher o ar-condicionado ideal | Giro 60",
+    "descricao": "Saiba quais critérios considerar na hora de escolher um ar-condicionado para residências, segundo orientações de consumo.",
+    "pergunta": "Você tem dúvidas na hora de comprar um eletrodoméstico? 👇",
+    "hashtags": [
+      "arcondicionado",
+      "consumidor",
+      "dicas"
+    ],
+    "cenas": [
+      {
+        "fala": "Muita gente tem dúvidas sobre como escolher o modelo ideal de ar-condicionado para residências. O processo exige atenção a critérios como a capacidade de refrigeração para evitar maior consumo de energia na sua casa.",
+        "tela": "Como escolher o *modelo* ideal",
+        "destaque": "BTUs",
+        "imagens": [
+          "air conditioner unit",
+          "modern living room",
+          "remote control"
+        ],
+        "imagem_ia": "A close up photo of a modern white air conditioner mounted on a clean living room wall.",
+        "contexto": "Capacidade de refrigeração do aparelho",
+        "noticia": 1,
+        "editoria": "Brasil",
+        "capitulo": "O susto",
+        "imagem_prompt": "air conditioner unit"
+      },
+      {
+        "fala": "Segundo as orientações práticas de consumo divulgadas, a eficiência energética é o ponto central da escolha. Avaliar esse fator evita surpresas na conta de luz ao final do mês.",
+        "tela": "Atenção à *eficiência* energética",
+        "destaque": "eficiência energética",
+        "imagens": [
+          "electric meter",
+          "energy saving bulb",
+          "home appliance"
+        ],
+        "imagem_ia": "A 3D rendering of an energy efficiency rating label on a minimalist background.",
+        "contexto": "Critério essencial para evitar alto consumo",
+        "noticia": 1,
+        "editoria": "Brasil",
+        "capitulo": "A explicação",
+        "imagem_prompt": "electric meter"
+      },
+      {
+        "fala": "Além disso, o guia de utilidade pública destaca os custos e os cuidados fundamentais com a instalação correta do equipamento. Esses detalhes garantem o funcionamento adequado do aparelho em qualquer ambiente residencial.",
+        "tela": "Guia de *utilidade* pública",
+        "destaque": "instalação",
+        "imagens": [
+          "toolbox on floor",
+          "home renovation",
+          "instruction manual"
+        ],
+        "imagem_ia": "A flat lay photo of a toolbox and an instruction manual on a wooden floor.",
+        "contexto": "Cuidados essenciais com o processo",
+        "noticia": 1,
+        "editoria": "Brasil",
+        "capitulo": "Até onde vai",
+        "imagem_prompt": "toolbox on floor"
+      },
+      {
+        "fala": "Para quem pretende comprar o aparelho, a recomendação geral é verificar todos esses pontos técnicos antes de decidir. Fique atento às orientações para fazer a melhor escolha possível para o seu espaço.",
+        "tela": "Faça a *melhor* escolha",
+        "destaque": "orientações gerais",
+        "imagens": [
+          "shopping checklist",
+          "digital tablet",
+          "home interior"
+        ],
+        "imagem_ia": "A close up photo of a digital tablet showing a shopping checklist on a wooden table.",
+        "contexto": "Recomendações técnicas para o consumidor",
+        "noticia": 1,
+        "editoria": "Brasil",
+        "capitulo": "O que muda",
+        "imagem_prompt": "shopping checklist"
+      }
+    ],
+    "fechamento_fala": "Manda esse vídeo pra quem recebeu essa história. E segue o Giro 60.",
+    "fechamento_tela": "Manda pra quem *recebeu*",
+    "serie": "Checagem do viral",
+    "formato": "viral"
+  },
+  "duracao_estimada": 60,
+  "alertas": [
+    "duração estimada de 60 s, fora da faixa de 70 a 110 s",
+    "detalhe sem fonte: cena 2: Segundo as orientações práticas de consumo divulgadas"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-24T13:37:27.634Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-24T13:41:56.553Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-24T13:42:15.792Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- detalhe "
+    },
+    {
+      "ts": "2026-12-24T13:42:20.952Z",
+      "acao": "revisor: cortou Conta de luz não terá cobrança extra com bandeira tarifária verde em janeiro"
+    },
+    {
+      "ts": "2026-12-24T13:43:07.956Z",
+      "acao": "ajuste: Algumas notícias foram CORTADAS pelo editor e não existem mais. Monte o giro só com as notícias da lista, com abertura n"
+    },
+    {
+      "ts": "2026-12-24T13:43:26.611Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-24T13:43:31.405Z",
+      "acao": "revisor: cortou Dicas práticas de como escolher o ar-condicionado ideal para casa"
+    },
+    {
+      "ts": "2026-12-24T13:43:31.405Z",
+      "acao": "revisor: descartar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-24T13:43:31.405Z",
+      "acao": "descartada pelo editor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: cena 4 (notícia 1): Na cena 4, remova o trecho repetitivo e vá direto ao ponto técnico final."
+    ],
+    "decisao": "descartar",
+    "motivos": [
+      "detalhe sem fonte: cena 2: Segundo as orientações práticas de consumo divulgadas",
+      "depois do corte sobraram só 0 notícia(s)"
+    ],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (7 problemas)",
+      "ajustar (6 problemas)",
+      "cortar (1 problema)",
+      "ajustar (3 problemas)",
+      "cortar (1 problema)",
+      "descartar"
+    ],
+    "em": "2026-12-24T13:43:31.405Z"
+  },
+  "versao": 5,
+  "cortadas": [
+    {
+      "n": 2,
+      "assunto": "Conta de luz não terá cobrança extra com bandeira tarifária verde em janeiro",
+      "manchete": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
+      "veiculo": "Agência Brasil",
+      "editoria": "economia",
+      "motivos": [
+        "detalhe sem fonte: cena 2: O órgão federal"
+      ]
+    },
+    {
+      "n": 1,
+      "assunto": "Dicas práticas de como escolher o ar-condicionado ideal para casa",
+      "manchete": "Sofrendo com o calorão? Saiba como escolher ar-condicionado para sua casa",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcVZsY2N3MWp2SGpYX2lJcUVCYXRWdVBXVGw1REhPZ3FzUEVUNGRFdWV0c09ycVMyTk80WWtHcXVSSWpRWUlRM2l2dFFRczVtR1dkc3VOZGxjamNyZVFBLXdEb3JuWmZyVjExUTlTdnpSS3VzOGY3X192b2xpdFEwRVFMc3VqYU02ZF95VUkyX01iNC1ubC1uWWU4SExseUVBUjJaYWdFN2dUVUx0VUV1aUtRWmRFTFlMNXZnanFMOUg3MkhEZFEyYVpfR3k?oc=5",
+      "veiculo": "UOL",
+      "editoria": "Brasil",
+      "motivos": [
+        "detalhe sem fonte: cena 2: Segundo as orientações práticas de consumo divulgadas"
+      ]
+    }
+  ],
+  "cortes": 2
+}
