@@ -1,7 +1,7 @@
 {
   "id": "G261224-4",
   "criada_em": "2026-12-24T13:44:10.714Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "viral",
   "edicao": {
     "nome": "checagem do viral",
@@ -270,6 +270,18 @@
     {
       "ts": "2026-12-24T13:59:22.299Z",
       "acao": "revisor: refazer vídeo (curto demais: 59.5 s)"
+    },
+    {
+      "ts": "2026-12-24T14:08:50.005Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-24T14:08:50.008Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-24T14:08:50.009Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 1,
@@ -318,6 +330,160 @@
     "trocas": [],
     "sem_imagem": []
   },
-  "imagens_refazer": [],
-  "imagens_recusadas": []
+  "imagens_recusadas": [],
+  "video": {
+    "produzido_em": "2026-12-24T14:08:50.005Z",
+    "duracao": 60.125,
+    "tamanho_mb": 11.3,
+    "file_id": "BAACAgEAAxkDAAIBYGstJ3HyIfLCp8dSbw1ndTWxHqmfAALPBwACcoNpRQABy2E3BAE99D0E",
+    "telegram_msg": 352,
+    "prompts": [
+      "hot summer sun",
+      "thermometer high temperature",
+      "hot summer sun",
+      "air conditioner unit",
+      "home air conditioning",
+      "air conditioner unit",
+      "electricity meter",
+      "electric bill payment",
+      "electricity meter",
+      "shopping guide catalog",
+      "retail store appliance",
+      "shopping guide catalog"
+    ],
+    "minutos_producao": 8.2,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [
+      "curto demais: 60.1 s"
+    ],
+    "avisos_fabrica": [
+      "volume em -15,2 LUFS (o certo é -14)"
+    ],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "pixabayv:47126",
+          "banco": "video",
+          "credito": "Pixabay / directordeyon",
+          "ia": false,
+          "video": true,
+          "do_acervo": true
+        },
+        {
+          "id": "openverse:3392d467-8bb6-4583-a7d7-c6e6d38988e8",
+          "banco": "openverse",
+          "credito": "Muffet / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        },
+        {
+          "id": "openverse:9e4cd130-bfce-46d5-9233-d70edbe01278",
+          "banco": "openverse",
+          "credito": "roland / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:235032",
+          "banco": "video",
+          "credito": "Pixabay / phlyingdoctor",
+          "ia": false,
+          "video": true,
+          "do_acervo": true
+        },
+        {
+          "id": "wikimedia:File:A man`s hand holding a remote control adjusting air conditioner temperature at home.jpg",
+          "banco": "wikimedia",
+          "credito": "Shixart1985 / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        },
+        {
+          "id": "openverse:5e1922e8-8006-4f0c-ace1-29caac3f60ee",
+          "banco": "openverse",
+          "credito": "MTA C&D - EAST SIDE ACCESS / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:2151",
+          "banco": "video",
+          "credito": "Pixabay / FindingFootage",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:a4474ebb-af7c-492f-9f20-f5b91ab2a6c2",
+          "banco": "openverse",
+          "credito": "Maestro_AU / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:bf584a92-2866-4e96-a55c-e099256d5a6b",
+          "banco": "openverse",
+          "credito": "kevin dooley / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:6387",
+          "banco": "video",
+          "credito": "Pixabay / Coverr-Free-Footage",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:fb1dc827-da6d-4ce4-91f9-40111a12d097",
+          "banco": "openverse",
+          "credito": "Random Retail / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / directordeyon",
+      "Muffet / CC BY 2.0",
+      "roland / CC BY 2.0",
+      "Pixabay / phlyingdoctor",
+      "Shixart1985 / CC BY 2.0",
+      "MTA C&D - EAST SIDE ACCESS / CC BY 2.0",
+      "Pixabay / FindingFootage",
+      "Maestro_AU / CC BY 2.0",
+      "kevin dooley / CC BY 2.0",
+      "Pixabay / Coverr-Free-Footage",
+      "Random Retail / CC BY 2.0"
+    ],
+    "aprovado_em": "2026-12-24T14:08:50.008Z"
+  },
+  "mensagens": [
+    352
+  ],
+  "revisor_agendar": "2026-12-24T14:08:50.009Z"
 }
