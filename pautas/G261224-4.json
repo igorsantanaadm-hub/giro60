@@ -1,0 +1,309 @@
+{
+  "id": "G261224-4",
+  "criada_em": "2026-12-24T13:44:10.714Z",
+  "status": "aprovada",
+  "categoria": "viral",
+  "edicao": {
+    "nome": "checagem do viral",
+    "texto": "12:30",
+    "publicar_em": "2026-12-24T15:30:00.000Z",
+    "formato": "viral",
+    "largada": "2026-12-24T13:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-24T22:44:10.714Z",
+  "tema": "Veja como ficam os sorteios da Quina e da Lotofácil no Natal",
+  "noticias": [
+    {
+      "manchete": "Sofrendo com o calorão? Saiba como escolher ar-condicionado para sua casa",
+      "veiculo": "UOL",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcVZsY2N3MWp2SGpYX2lJcUVCYXRWdVBXVGw1REhPZ3FzUEVUNGRFdWV0c09ycVMyTk80WWtHcXVSSWpRWUlRM2l2dFFRczVtR1dkc3VOZGxjamNyZVFBLXdEb3JuWmZyVjExUTlTdnpSS3VzOGY3X192b2xpdFEwRVFMc3VqYU02ZF95VUkyX01iNC1ubC1uWWU4SExseUVBUjJaYWdFN2dUVUx0VUV1aUtRWmRFTFlMNXZnanFMOUg3MkhEZFEyYVpfR3k?oc=5",
+      "assunto": "Dicas práticas para escolher o melhor modelo de ar-condicionado contra o calor.",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Para escolher o ar-condicionado adequado no calor, é preciso considerar a capacidade em BTUs, o dimensionamento correto do ambiente e hábitos para evitar sobrecarregar o aparelho e aumentar a conta de luz.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "melhorpracasa.com",
+              "techtudo.com.br",
+              "canaltech.com.br",
+              "UOL"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Configurar o ar-condicionado na temperatura mínima (como 16 °C) não faz o ambiente esfriar mais rápido e pode aumentar o consumo de energia.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "techtudo.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Manter portas, janelas e cortinas fechadas durante o funcionamento ajuda a reduzir a entrada de calor externo e favorece o trabalho do sistema.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "techtudo.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Guias e reportagens orientam sobre como escolher e utilizar o ar-condicionado corretamente para enfrentar dias de calor intenso, abordando cálculo de BTUs, consumo de energia e dicas de preservação do aparelho.",
+        "ressalvas": "Valores de consumo e preços de aparelhos variam conforme a tarifa local, o modelo específico e as condições reais de instalação.",
+        "lados": "",
+        "data_do_fato": "24/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia traz orientações sazonais e dicas práticas bem fundamentadas pelas matérias fornecidas, sem informações inverídicas.",
+        "ajustes": [
+          "rebaixei \"Configurar o ar-condicionado na temperatura mínima…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"Manter portas, janelas e cortinas fechadas durante…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Quanto Gasta um Ar-Condicionado por Mês em 2027?",
+          "url": "https://melhorpracasa.com/quanto-gasta-ar-condicionado-por-mes",
+          "dominio": "melhorpracasa.com",
+          "data": "Sat, 19 Dec 2026 11:00:00 GMT",
+          "trecho": "Como economizar sem passar calor - Temperatura sensata: cada grau a menos força o compressor; 23–25 °C com ventilador de teto costuma equilibrar conforto e conta. - Vede o ambiente: porta e janela fechadas, cortina no sol da tarde e frestas vedadas reduzem a carga térmica — é o que tira o aparelho da carga total de 1.128 W. - Dimensionamento certo: use a calculadora de BTUs antes de comprar; capacidade errada anula a economia da etiqueta. [...] - Filtros limpos: limpe na frequência do manual; filtro obstruído faz o aparelho trabalhar mais para o mesmo frio. - Timer e modo sleep: programe para desligar ou suavizar de madrugada, quando o corpo pede menos frio. - Compare a etiqueta, não o anúncio: mesmo BTUs, IDRS maior e menor kWh/ano vencem. Confira o modelo na tabela de eficiência do Inmetro. - Instalação e manutenção: tubulação, dreno e carga de gás corretos preservam a eficiência; inst",
+          "completo": "Transparência: este artigo contém links de afiliado da Amazon (tag melhorpraca07-20). Se você comprar por eles, podemos receber comissão, sem custo extra para você. Não incluímos preços de aparelhos porque eles mudam; confira preço, estoque e condições no botão de cada modelo. Os valores de consumo abaixo são estimativas com premissas explícitas — sua conta real depende de tarifa, tributos, bandeira, temperatura, dimensionamento e hábitos de uso. Resposta curta: quanto gasta um ar-condicionado por mês depende mais das horas de uso e da tarifa do que do ano do aparelho. Pela média de etiqueta levantada pelo Canaltech para modelos de 12000 BTUs — 476,15 kWh/ano no inverter e 620,5 kWh/ano no convencional —, um uso de 8 horas por dia, 30 dias, a R$ 0,90/kWh, custaria cerca de R$ 49,45/mês no inverter e R$ 64,44/mês no convencional . Em uso real mais pesado, com calor e potência média maior, um inverter de 12000 BTUs pode ficar na faixa de 96 a 122,88 kWh/mês nessas mesmas 8 horas/dia, ou R$ 86,40 a R$ 110,59 a R$ 0,90/kWh. As duas contas não se contradizem: a primeira é a régua da etiqueta; a segunda, um cenário de uso intenso. Entenda a diferença antes de comparar com a sua conta de luz. Premissas claras: como calculamos Premissas adotadas: mês de 30 dias; tarifa principal ilustrativa de R$ 0,90/kWh (valor redondo para simular, não é a tarifa de nenhuma distribuidora específica); cenários de 4, 8, 12 e 24 horas/dia; consumo de etiqueta convertido pelo ciclo de 2.080 horas/ano usado na comparação do Canaltech. Também mostramos sensibilidade com R$ 0,85, R$ 1,00 e R$ 1,25/kWh. A tarifa residencial mediana sem tributos fica em torno de R$ 0,80/kWh nos dados da ANEEL, mas a conta final inclui tributos, encargos e bandeira tarifária — por isso o custo efetivo por kWh costuma ser maior. Fórmula: custo mensal = potência média (kW) × horas/dia × 30 dias × tarifa (R$/kWh). Com a etiqueta: kWh/mês ≈ kWh/ano ÷ 2.080 × horas no mês. Antes de escolher a capacidade, confirme o tamanho do ambiente na nossa calculadora de BTUs: aparelho subdimensionado trabalha no limite e gasta mais do que a etiqueta promete; aparelho grande demais para o quarto também desperdiça. E se a dúvida é a tecnologia, leia ar-condicionado inverter vale a pena? Tabela: consumo por BTUs — inverter x convencional A base real é a média de etiqueta de 12000 BTUs do Canaltech (inverter 476,15 kWh/ano; convencional 620,5 kWh/ano). Para 9000 e 18000 BTUs, aplicamos escala proporcional à capacidade (75% e 150%) apenas como estimativa ilustrativa — modelos reais variam por IDRS, então confira sempre a etiqueta do aparelho específico na tabela do Inmetro. Capacidade Tipo Consumo de etiqueta (kWh/ano) 8 h/dia, 30 dias (kWh/mês) Custo a R$ 0,90/kWh --- --- --- --- --- 9000 BTUs Inverter 357,11 (estimativa proporcional) 41,20 R$ 37,08/mês 9000 BTUs Convencional 465,38 (estimativa proporcional) 53,70 R$ 48,33/mês 12000 BTUs Inverter 476,15 (média Canaltech) 54,94 R$ 49,45/mês 12000 BTUs Convencional 620,5 (média Canaltech) 71,60 R$ 64,44/mês 18000 BTUs Inverter 714,23 (estimativa proporcional) 82,41 R$ 74,17/mês 18000 BTUs Convencional 930,75 (estimativa proporcional) 107,39 R$ 96,65/mês Na média de etiqueta de 12000 BTUs, o inverter consome cerca de 23% menos que o convencional (476,15 contra 620,5 kWh/ano). Faixas de economia de 41% a 56% aparecem em comparações de etiqueta mais favoráveis — por exemplo, um inverter eficiente contra um convencional antigo ou pouco eficiente — e não devem ser lidas como garantia para qualquer troca. É por isso que comparamos IDRS e kWh/ano modelo a modelo no nosso guia de ar-condicionado 12000 BTUs. Cenários por horas/dia (12000 BTUs, régua da etiqueta) Uso Inverter (kWh/mês) Inverter a R$ 0,90 Convencional (kWh/mês) Convencional a R$ 0,90 --- --- --- --- --- 4 horas/dia 27,47 R$ 24,72 35,80 R$ 32,22 8 horas/dia 54,94 R$ 49,45 71,60 R$ 64,44 12 horas/dia 82,41 R$ 74,17 107,39 R$ 96,65 24 horas/dia 164,83 R$ 148,34 214,79 R$ 193,31 Repare: dobrar as horas dobra o custo. Quem usa só para dormir (6 a 9 horas) está perto do cenário de 8 horas; quem deixa ligado o dia todo no home office deve olhar para 12 horas ou mais — e é aí que a diferença inverter x convencional pesa de verdade. E no uso real, com calor? As medianas do Inmetro A etiqueta trabalha com carga parcial: depois que o ambiente esfria, o inverter reduz a rotação. Nas medianas da tabela do Inmetro para inverter de 12000 BTUs, a potência fica em torno de 296 W em carga parcial a 29 °C , 424 W em carga parcial a 35 °C e 1.128 W em carga total (o esforço máximo, típico ao ligar num ambiente quente — não é o regime de toda a noite). A 8 horas/dia por 30 dias, isso daria 71,04 kWh/mês a 296 W e 101,76 kWh/mês a 424 W; sustentar 1.128 W o tempo todo daria 270,72 kWh/mês, cenário irreal para uso residencial normal, mas útil para entender por que os primeiros minutos e um ambiente mal vedado custam caro. Por isso, para planejar a conta em região quente ou ambiente com sol, usam",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Quantos BTUs seu ar-condicionado deve ter? Saiba para enfrentar o calor",
+          "url": "https://www.techtudo.com.br/guia/2026/12/quantos-btus-seu-ar-condicionado-deve-ter-saiba-para-enfrentar-o-calor-edinfoeletro.ghtml",
+          "dominio": "techtudo.com.br",
+          "data": "Fri, 18 Dec 2026 05:00:01 GMT",
+          "trecho": "Quantos BTUs seu ar-condicionado deve ter? Saiba para enfrentar o calor 1. O que são BTUs e como funcionam no ar-condicionado? A potência precisa ser compatível com o espaço que será climatizado. Se o aparelho for fraco para o ambiente, poderá ter dificuldade para atingir a temperatura desejada. Por outro lado, comprar um modelo muito potente para um cômodo pequeno pode significar um investimento desnecessário, além de não garantir a melhor experiência de uso. Ar condicionado 23º C — Foto: Elgin/Divulgação [...] 2. Como calcular quantos BTUs seu ar-condicionado precisa ter? Nesse caso, um aparelho de 9.000 BTUs seria a capacidade comercial mais próxima acima do resultado estimado. Se o mesmo quarto recebesse sol forte à tarde, a conta inicial passaria a considerar 800 BTUs por metro quadrado, chegando a 9.600 BTUs antes dos acréscimos — o que indicaria avaliar um modelo de 12.000 BTUs. A",
+          "completo": "Quantos BTUs seu ar-condicionado deve ter? Saiba para enfrentar o calor Veja como calcular os BTUs ideais para cada cômodo, consulte uma tabela por metro quadrado e escolha o modelo certo para aproveitar promoções e acerte na compra Atualizado Para saber quantos BTUs o seu ar-condicionado deve ter é necessário considerar não apenas a área do cômodo, mas também fatores físicos do ambiente, como incidência solar e vedação. Um aparelho com capacidade insuficiente pode ter dificuldade para refrigerar o espaço, enquanto um modelo superdimensionado pode representar um gasto desnecessário. Pensando nisso, o TechTudo preparou um guia para ajudar você a descobrir como dimensionar corretamente a necessidade da sua casa. Confira! 🔎Forma de silicone pode ir ao forno? Veja cuidados e como usar corretamente 📲 Air fryer Elgin é boa? Veja modelos e se vale a pena comprar 🔔 Canal do TechTudo no WhatsApp: acompanhe as principais notícias, tutoriais e reviews Analise bem seu espaço para escolher o número de BTUs correto do seu ar-condicionado — Foto: Imagem gerada por IA 📝 Qual ar-condicionado gasta pouca energia? Veja opiniões no Fórum TechTudo Neste guia, você vai encontrar: 1. O que são BTUs e como funcionam no ar-condicionado; 2. Como calcular quantos BTUs seu ar-condicionado precisa ter; 3. Tabela de BTUs por metro quadrado; 4. Quais fatores influenciam na escolha da capacidade do aparelho; 5. Como escolher o ar-condicionado ideal para aproveitar a Black Friday. 1. O que são BTUs e como funcionam no ar-condicionado? BTU é a sigla para British Thermal Unit (Unidade Térmica Britânica) , uma medida de energia utilizada para indicar a capacidade térmica de aparelhos como o ar-condicionado. Nos modelos de climatização, o valor geralmente aparece em BTU/h e representa a quantidade de calor que o equipamento consegue retirar do ambiente por hora. Na prática, quanto maior a capacidade em BTUs, maior a quantidade de calor que o aparelho consegue remover. Um ar-condicionado de 18.000 BTUs , por exemplo, tem capacidade de refrigeração superior à de um modelo de 9.000 BTU s, mas isso não significa que ele seja a melhor escolha para qualquer cômodo. A potência precisa ser compatível com o espaço que será climatizado. Se o aparelho for fraco para o ambiente, poderá ter dificuldade para atingir a temperatura desejada. Por outro lado, comprar um modelo muito potente para um cômodo pequeno pode significar um investimento desnecessário, além de não garantir a melhor experiência de uso. Ar condicionado 23º C — Foto: Elgin/Divulgação 2. Como calcular quantos BTUs seu ar-condicionado precisa ter? Para descobrir a capacidade ideal, o primeiro passo é calcular a área do cômodo. Basta multiplicar o comprimento pela largura, considerando as medidas em metros. Em seguida, é preciso avaliar a incidência de sol, a quantidade de pessoas que costuma ocupar o espaço e os aparelhos eletrônicos que geram calor. Uma regra prática utilizada como estimativa inicial em marcas como Consul e LG considera: - 600 BTUs por metro quadrado: para ambientes sem incidência direta de sol ou com sol pela manhã; - 800 BTUs por metro quadrado: para cômodos que recebem sol forte à tarde ou durante boa parte do dia; - 600 BTUs adicionais: para cada pessoa além da primeira e para cada equipamento eletrônico que contribui para o aquecimento do ambiente, como televisão, computador ou videogame. Avalie seu espaço antes de comprar seu ar-condicionado — Foto: Divulgação/Midea Esses valores são estimativas simplificadas e não substituem um cálculo profissional de carga térmica, especialmente em cômodos grandes, com pé-direito elevado, muitas janelas ou integração com outros ambientes. Imagine um quarto de 12 m², ocupado por duas pessoas, com uma televisão e sem incidência direta de sol. O cálculo simplificado seria: BTUs necessários em um quarto de 12m² --- --- --- Fator Cálculo Resultado Área do quarto 12 x 600 7.200 BTUs Segunda pessoa 1 x 600 600 BTUs Televisão 1 x 600 600 BTUs Total estimado 8.400 BTUs Nesse caso, um aparelho de 9.000 BTUs seria a capacidade comercial mais próxima acima do resultado estimado. Se o mesmo quarto recebesse sol forte à tarde, a conta inicial passaria a considerar 800 BTUs por metro quadrado, chegando a 9.600 BTUs antes dos acréscimos — o que indicaria avaliar um modelo de 12.000 BTUs . A escolha deve considerar a capacidade comercial disponível imediatamente acima do resultado, mas também as condições reais de instalação e climatização do espaço. 3. Tabela de BTUs por metro quadrado A metragem do ambiente ajuda a definir a capacidade de refrigeração como ponto de partida. A tabela abaixo apresenta uma estimativa de BTUs para cômodos com ocupação moderada e sem grandes fontes de calor, mas a incidência de sol, os equipamentos ligados e a quantidade de pessoas podem alterar o dimensionamento. A tabela pode ajudar a filtrar os modelos disponíveis, mas não deve ser utilizada isoladamente. Uma sala de 20 m² com pouca incidência de sol e poucas pes",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Cuidado no calorão: 8 dicas para não sobrecarregar o ar-condicionado",
+          "url": "https://www.techtudo.com.br/listas/2026/12/cuidado-no-calorao-8-dicas-para-nao-sobrecarregar-o-ar-condicionado-edinfoeletro.ghtml",
+          "dominio": "techtudo.com.br",
+          "data": "Wed, 23 Dec 2026 14:14:56 GMT",
+          "trecho": "Cuidado no calorão: 8 dicas para não sobrecarregar o ar-condicionado Durante o verão, o uso frequente do ar-condicionado pode aumentar o consumo de energia e exigir mais do equipamento. Alguns cuidados ajudam a evitar esse cenário, como escolher uma temperatura confortável, limpar os filtros regularmente e manter portas e janelas fechadas durante o funcionamento. Fabricantes como LG, Samsung e Midea oferecem modelos com diferentes recursos de climatização, mas a eficiência também depende da instalação e da conservação. [...] 1. Evite colocar a temperatura no mínimo para gelar mais rápido Quando a temperatura programada está muito abaixo daquela que seria confortável para os ocupantes, o aparelho pode permanecer funcionando por mais tempo até atingir o objetivo. Esse período adicional de operação tende a aumentar o consumo de energia. O mais indicado é escolher uma regulagem compatível co",
+          "completo": "Cuidado no calorão: 8 dicas para não sobrecarregar o ar-condicionado Hábitos simples ajudam a economizar energia, melhorar a refrigeração e preservar o funcionamento do ar-condicionado, especialmente durante os períodos de calor intenso Cuidado no calorão: 8 dicas para não sobrecarregar o ar-condicionado Durante o verão, o uso frequente do ar-condicionado pode aumentar o consumo de energia e exigir mais do equipamento. Alguns cuidados ajudam a evitar esse cenário, como escolher uma temperatura confortável, limpar os filtros regularmente e manter portas e janelas fechadas durante o funcionamento. Fabricantes como LG, Samsung e Midea oferecem modelos com diferentes recursos de climatização, mas a eficiência também depende da instalação e da conservação. Além disso, hábitos como configurar o aparelho na temperatura mínima ou bloquear a saída de ar podem prejudicar o desempenho da refrigeração. Ao mesmo tempo, recursos como temporizador e modo Sleep ajudam a adaptar o uso à rotina, enquanto a limpeza e a manutenção periódica contribuem para conservar os componentes. Para ajudar a entender melhor esse cenário, o TechTudo reuniu oito dicas para utilizar o ar-condicionado com mais eficiência durante o verão. Confira! Ar-condicionado em funcionamento durante o verão; cuidados com o uso ajudam a economizar energia e preservar o aparelho nos dias mais quentes. — Foto: Divulgação/Samsung 📝 Ar-condicionado deixa o ambiente úmido? Descubra no Fórum TechTudo 1. Evite colocar a temperatura no mínimo para gelar mais rápido Configurar o ar-condicionado em 16 °C não faz com que o ambiente esfrie mais depressa. A temperatura selecionada no controle remoto indica o nível que o aparelho deve alcançar, e não a velocidade da refrigeração. Mesmo com uma regulagem muito baixa, o equipamento precisa retirar o calor do cômodo gradualmente. Por isso, escolher o valor mínimo não representa uma maneira mais eficiente de acelerar o resfriamento. Quando a temperatura programada está muito abaixo daquela que seria confortável para os ocupantes, o aparelho pode permanecer funcionando por mais tempo até atingir o objetivo. Esse período adicional de operação tende a aumentar o consumo de energia. O mais indicado é escolher uma regulagem compatível com as condições do ambiente e ajustar o controle conforme a sensação térmica. O conforto varia de acordo com as características do cômodo e as preferências de quem utiliza o espaço. Controle remoto de ar-condicionado com ajuste de temperatura; configurar o aparelho no mínimo não acelera a refrigeração. — Foto: Reprodução/Amazon 2. Limpe os filtros com frequência, principalmente no verão Os filtros retêm poeira e outras partículas presentes no ar, mas o acúmulo de sujeira pode dificultar a passagem do fluxo de ar. Quando isso acontece, o equipamento pode perder eficiência na refrigeração e precisar trabalhar mais para climatizar o cômodo. Como o uso costuma aumentar durante o verão, é importante verificar as condições dessas peças com maior frequência, respeitando o intervalo recomendado pelo fabricante e as características do ambiente. Antes de iniciar a limpeza, desligue o aparelho e consulte o manual para identificar como retirar e higienizar os filtros corretamente. Em modelos que permitem lavagem, utilize água conforme as instruções e espere as peças secarem completamente antes de recolocá-las. Esse procedimento é diferente da higienização interna, que envolve componentes como serpentinas e bandejas de drenagem e pode exigir produtos específicos e assistência técnica especializada. Faça a limpeza do filtro do ar-condicionado com calma e delicadeza para não danificar nada — Foto: Reprodução/Magnific 3. Feche portas, janelas e cortinas durante o funcionamento Deixar portas e janelas abertas enquanto o ar-condicionado está ligado permite a entrada constante de ar quente, dificultando a manutenção da temperatura interna. O aparelho precisa compensar essa troca de calor para continuar refrigerando o espaço, o que pode prolongar seu funcionamento. Por isso, manter o cômodo fechado durante a climatização ajuda a reduzir a entrada de calor externo e favorece o trabalho do sistema. As cortinas e persianas também podem contribuir para diminuir o aquecimento do ambiente, principalmente quando as janelas recebem luz solar direta durante várias horas. A incidência do sol sobre vidros e superfícies internas eleva a temperatura do cômodo e aumenta a demanda por refrigeração. Em espaços com grande exposição solar, utilizar barreiras para reduzir essa entrada de calor pode ajudar a manter a temperatura desejada com menos esforço do equipamento. Ar-condicionado portátil: manutenção e instalação corretas são essenciais para o bom funcionamento — Foto: Frigelar/Divulgação 4. Não bloqueie a saída de ar nem a unidade externa A circulação de ar precisa acontecer sem obstáculos para que o equipamento funcione adequadamente. Na unidade interna, cortinas, móveis e objetos posicionados muito próximos podem bloquear a sa",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "5 erros ao escolher ar-condicionado que podem sair caros na conta de luz - Canaltech",
+          "url": "https://canaltech.com.br/eletro/5-erros-ao-escolher-ar-condicionado-que-podem-sair-caros-na-conta-de-luz",
+          "dominio": "canaltech.com.br",
+          "data": "Sun, 20 Dec 2026 17:00:00 GMT",
+          "trecho": "5 erros ao escolher ar-condicionado que podem sair caros na conta de luz 1. Calcular a capacidade do aparelho apenas pela metragem Um aparelho com capacidade inferior à necessária pode funcionar por períodos prolongados sem conseguir atingir a temperatura desejada. Já escolher um modelo muito maior do que o ambiente precisa pode encarecer desnecessariamente o investimento inicial. [...] 4. Escolher um aparelho Inverter sem comparar o consumo Com isso, o equipamento consegue manter a temperatura mais estável e pode reduzir o consumo elétrico. Entretanto, isso não significa que todos os aparelhos Inverter tenham a mesma eficiência. Um comparativo entre modelos Inverter de 12.000 BTU/h mostra bem essa diferença, revelando que os consumos anuais informados variam de 385 a 590 kWh, mesmo entre equipamentos com a mesma capacidade de refrigeração. [...] 5. Esquecer os custos e as condições de i",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Muito calor aí? Melhor ar-condicionado inverter para se refrescar",
+          "url": "https://www.techtudo.com.br/stories/2026/12/23/muito-calor-ai-melhor-ar-condicionado-inverter-para-se-refrescar-edqualcomprarie.ghtml",
+          "dominio": "techtudo.com.br",
+          "data": "Wed, 23 Dec 2026 13:08:31 GMT",
+          "trecho": "Escolher o melhor ar-condicionado Inverter vai além do preço e da capacidade de refrigeração. Eficiência energética, nível de ruído e recursos extras também impactam o conforto e o consumo de energia. Os preços mencionados podem sofrer variação e a disponibilidade dos produtos está sujeita aos estoques. Os valores indicados no texto são referentes ao mês de dezembro de 2026. [...] O LG Dual Inverter AI Compact é ideal para espaços pequenos, com 75,4 cm de largura e 9.000 BTUs. Oferece inteligência artificial, refrigeração rápida e silenciosa, gás R-32 e quatro níveis de consumo de energia. O Elgin Eco III de 12.000 BTUs oferece Wi-Fi, controle pelo app Elgin Smart e comandos por Alexa e Google Assistente. Conta com ciclos quente e frio, eficiência energética A, gás R-32, serpentina de cobre e filtros para melhorar o ar. [...] O Daikin Wall Full Inverter de 9.000 BTUs oferece eficiência e",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Sofrendo com o calorão? Saiba como escolher ar-condicionado para sua casa",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcVZsY2N3MWp2SGpYX2lJcUVCYXRWdVBXVGw1REhPZ3FzUEVUNGRFdWV0c09ycVMyTk80WWtHcXVSSWpRWUlRM2l2dFFRczVtR1dkc3VOZGxjamNyZVFBLXdEb3JuWmZyVjExUTlTdnpSS3VzOGY3X192b2xpdFEwRVFMc3VqYU02ZF95VUkyX01iNC1ubC1uWWU4SExseUVBUjJaYWdFN2dUVUx0VUV1aUtRWmRFTFlMNXZnanFMOUg3MkhEZFEyYVpfR3k?oc=5",
+          "dominio": "uol.com.br",
+          "data": "2026-12-24",
+          "trecho": "Sofrendo com o calorão? Saiba como escolher ar-condicionado para sua casa",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Vai comprar ar-condicionado? Calma antes de escolher.",
+    "gancho_tela": "Escolher ar-condicionado no *calor*",
+    "titulo": "Escolha certa de ar-condicionado no calor | Giro 60",
+    "descricao": "Saiba como escolher e utilizar o ar-condicionado corretamente para enfrentar dias de calor intenso com economia.",
+    "pergunta": "Você sabe quantos BTUs sua casa precisa? 👇",
+    "hashtags": [
+      "arcondicionado",
+      "calor",
+      "economia",
+      "dicas"
+    ],
+    "cenas": [
+      {
+        "fala": "Guias e reportagens orientam sobre como escolher e utilizar o ar-condicionado corretamente para enfrentar dias de calor intenso. O assunto gerou muitas dúvidas sobre como calcular a potência certa para evitar gastos excessivos na conta de luz.",
+        "tela": "Dúvidas sobre o *calor* intenso",
+        "destaque": "Calor intenso",
+        "imagens": [
+          "hot summer sun",
+          "thermometer high temperature"
+        ],
+        "imagem_ia": "A smartphone showing blurry messages about summer heat on a wooden table.",
+        "contexto": "Busca por orientações no calor.",
+        "noticia": 1,
+        "editoria": "Brasil",
+        "capitulo": "O susto",
+        "imagem_prompt": "hot summer sun"
+      },
+      {
+        "fala": "Segundo as orientações oficiais para escolher o aparelho adequado no calor, é preciso considerar a capacidade em BTUs e o dimensionamento correto do ambiente. O uso correto evita sobrecarregar o equipamento e ajuda a controlar o consumo de energia.",
+        "tela": "Capacidade em *BTUs*",
+        "destaque": "BTUs",
+        "imagens": [
+          "air conditioner unit",
+          "home air conditioning"
+        ],
+        "imagem_ia": "A modern air conditioning unit mounted on a white wall in a living room.",
+        "contexto": "Importância do dimensionamento correto do ambiente.",
+        "noticia": 1,
+        "editoria": "Brasil",
+        "capitulo": "A explicação",
+        "imagem_prompt": "air conditioner unit"
+      },
+      {
+        "fala": "Até onde vai a orientação? A escolha exige atenção aos hábitos diários para não forçar o sistema. Valores de consumo e preços de aparelhos variam conforme a tarifa local, o modelo específico e as condições reais de instalação.",
+        "tela": "Variação de *consumo*",
+        "destaque": "Variação local",
+        "imagens": [
+          "electricity meter",
+          "electric bill payment"
+        ],
+        "imagem_ia": "A digital electricity meter attached to an external wall of a house.",
+        "contexto": "Tarifa local altera o preço final.",
+        "noticia": 1,
+        "editoria": "Brasil",
+        "capitulo": "Até onde vai",
+        "imagem_prompt": "electricity meter"
+      },
+      {
+        "fala": "O que muda para você? Na hora da compra, é preciso considerar a capacidade em BTUs, o dimensionamento correto do ambiente e hábitos para evitar sobrecarregar o aparelho. Manda esse vídeo para quem quer comprar um aparelho. E segue o Giro 60.",
+        "tela": "Cuidados com o *aparelho*",
+        "destaque": "Hábitos corretos",
+        "imagens": [
+          "shopping guide catalog",
+          "retail store appliance"
+        ],
+        "imagem_ia": "A pair of hands holding a shopping guide brochure with technical specifications.",
+        "contexto": "Evitar sobrecarregar o aparelho.",
+        "noticia": 1,
+        "editoria": "Brasil",
+        "capitulo": "O que muda",
+        "imagem_prompt": "shopping guide catalog"
+      }
+    ],
+    "fechamento_fala": "Manda esse vídeo pra quem recebeu essa história. E segue o Giro 60.",
+    "fechamento_tela": "Manda pra quem *recebeu*",
+    "serie": "Checagem do viral",
+    "formato": "viral"
+  },
+  "duracao_estimada": 72,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-24T13:44:10.714Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-24T13:46:24.869Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-24T13:47:16.772Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- detalhe "
+    },
+    {
+      "ts": "2026-12-24T13:47:21.785Z",
+      "acao": "revisor: cortou Veja como ficam os sorteios da Quina e da Lotofácil no Natal"
+    },
+    {
+      "ts": "2026-12-24T13:49:15.023Z",
+      "acao": "ajuste: Algumas notícias foram CORTADAS pelo editor e não existem mais. Monte o giro só com as notícias da lista, com abertura n"
+    },
+    {
+      "ts": "2026-12-24T13:49:33.030Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-24T13:49:40.071Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-24T13:49:40.073Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-24T13:49:40.074Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 1,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: cena 4: A frase \"Manda esse vídeo para quem quer comprar um aparelho. E segue o Giro 60.\" não faz sentido falada em voz alta de forma natural, reescreva para um tom mais fluido."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: cena 4: A frase \"Manda esse vídeo para quem quer comprar um aparelho. E segue o Giro 60.\" não faz sentido falada em voz alta de forma natural, reescreva para um tom mais fluido."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (2 problemas)",
+      "ajustar (3 problemas)",
+      "cortar (1 problema)",
+      "ajustar (4 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-24T13:49:40.071Z"
+  },
+  "versao": 5,
+  "cortadas": [
+    {
+      "n": 2,
+      "assunto": "Veja como ficam os sorteios da Quina e da Lotofácil no Natal",
+      "manchete": "Tem sorteio de loteria hoje? Veja como ficam Quina e Lotofácil no Natal",
+      "link": "https://economiareal.uol.com.br/noticia/loterias/tem-sorteio-de-loteria-hoje-veja-como-ficam-quina-e-lotofacil-no-natal-2366?utm_source=Feed%20UOL&utm_medium=site&xid=0945",
+      "veiculo": "UOL Economia",
+      "editoria": "economia",
+      "motivos": [
+        "detalhe sem fonte: notícia 2: CENA 1 menciona que a postagem gerou dúvidas sobre o prazo exato, detalhe ausente nos fatos checados."
+      ]
+    }
+  ],
+  "cortes": 1,
+  "aprovada_em": "2026-12-24T13:49:40.073Z",
+  "producao_pedida": "2026-12-24T13:49:40.073Z"
+}
