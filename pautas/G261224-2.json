@@ -1,0 +1,864 @@
+{
+  "id": "G261224-2",
+  "criada_em": "2026-12-24T08:37:25.356Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2026-12-24T10:30:00.000Z",
+    "largada": "2026-12-24T08:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-24T17:37:25.356Z",
+  "tema": "Trabalhadores têm prazo até dia 30 para realizar saque do abono PIS/Pasep · Temporais causam estragos, buracos e desabamentos em São Paulo no fim de ano · Novas bombas de combustível terão proteção contra fraude para motoristas · Fiocruz aponta alta de casos graves de covid em 13 estados",
+  "noticias": [
+    {
+      "manchete": "Buracos, desabamentos e estruturas que cedem: sequência de problemas marca fim de ano em SP após temporais",
+      "veiculo": "g1 – Principais",
+      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/24/buracos-desabamentos-e-estruturas-que-cedem-sequencia-de-problemas-marca-fim-de-ano-em-sp-apos-temporais.ghtml",
+      "assunto": "Temporais causam estragos, buracos e desabamentos em São Paulo no fim de ano",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Fortes temporais atingiram o estado de São Paulo, causando alagamentos, deslizamentos, queda de árvores e transtornos no trânsito, segundo a Defesa Civil e o governo estadual.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "francesnews.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "As chuvas deixaram mais de 2 mil pessoas desalojadas e dezenas de desabrigadas em municípios paulistas após os temporais de quarta-feira.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "francesnews.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A Marginal Tietê teve trechos interditados na capital após o transbordamento do rio.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "francesnews.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Temporais e fortes chuvas provocaram alagamentos, interdições em vias e deixaram milhares de desalojados no estado de São Paulo.",
+        "ressalvas": "Dados de desalojados e desabrigados são parciais e podem variar conforme novas atualizações da Defesa Civil.",
+        "lados": "",
+        "data_do_fato": "16/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias recentes sobre os temporais em São Paulo.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Quando vai parar a chuva em São Paulo? Veja previsão nos próximos dias",
+          "url": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/17/quando-vai-parar-a-chuva-em-sao-paulo-veja-previsao-nos-proximos-dias.ghtm",
+          "dominio": "noticias.uol.com.br",
+          "data": "Thu, 17 Dec 2026 18:34:02 GMT",
+          "trecho": "Quando vai parar a chuva em São Paulo? Veja previsão nos próximos dias Chuvas provocaram estragos em São Paulo O temporal de quarta-feira (16) causou transtornos na capital e na Grande São Paulo. A cidade registrou dezenas de pontos de alagamento, quedas de árvores e interrupções no trânsito. A Marginal Tietê também teve trechos interditados após o transbordamento do rio. [...] Os bombeiros receberam mais de uma centena de chamados relacionados a enchentes. Foram 115 ocorrências desse tipo, além de 54 chamados para quedas de árvores e galhos, segundo os balanços divulgados sobre o temporal. Os estragos também atingiram outros municípios paulistas. Um balanço do governo estadual divulgado nesta quinta-feira (17) apontou mais de 2 mil pessoas desalojadas e 49 desabrigadas em pelo menos 17 cidades do estado.",
+          "completo": "Quando vai parar a chuva em São Paulo? Veja previsão nos próximos dias Chuva deve continuar em São Paulo nos próximos dias Depois de provocar alagamentos, quedas de árvores e transtornos no trânsito, a chuva deve continuar em São Paulo nos próximos dias. A previsão indica pancadas principalmente durante as tardes e noites, com possibilidade de temporais e novos pontos de alagamento. Como fica o tempo nos próximos dias A instabilidade deve persistir até o Natal. Segundo a Defesa Civil do Estado de São Paulo, a previsão para os próximos sete dias indica pancadas de chuva diárias na capital, mesmo com períodos de sol e temperaturas que podem chegar a 32°C. O fim de semana deve concentrar os maiores volumes de chuva. A sexta-feira (18) e o sábado (19) têm previsão de pancadas à tarde e à noite. No sábado, o volume estimado é de 45 mm, o maior entre os dias apresentados pela Defesa Civil. A chuva pode voltar a provocar transtornos. A MetSul Meteorologia também aponta risco de precipitação localmente forte a intensa na sexta-feira e durante o fim de semana, com temporais típicos de verão. Segundo a empresa, os episódios podem provocar novos alagamentos. Veja a previsão do tempo completa para São Paulo - Quinta-feira (17): O dia começa com céu nublado e possibilidade de garoa pela manhã. À tarde, o sol aparece, mas há previsão de pancadas de chuva durante a tarde e a noite. A temperatura máxima prevista é de 24°C, com volume de chuva estimado em 25 mm. - Sexta-feira (18): O sol aparece pela manhã, com aumento de nuvens ao longo do período. As pancadas de chuva devem ocorrer à tarde e à noite. A máxima pode chegar a 30°C, com previsão de 25 mm de chuva. - Sábado (19): O dia começa com sol, mas a chuva deve ganhar força à tarde. À noite, o céu fica com muitas nuvens e há previsão de novas pancadas. A temperatura pode chegar a 32°C, e o volume estimado é de 45 mm. - Domingo (20): O sol aparece entre muitas nuvens, mas há possibilidade de pancadas de chuva à tarde e à noite. A máxima prevista é de 28°C, com volume estimado de 4 mm. - Segunda-feira (21): A previsão indica sol entre muitas nuvens e pancadas de chuva durante a tarde e a noite. Os termômetros podem marcar até 31°C, com volume de chuva estimado em 4 mm. - Terça-feira (22): O cenário deve ser semelhante, com sol entre muitas nuvens e pancadas de chuva à tarde e à noite. A temperatura máxima prevista é de 31°C, e o volume estimado é de 1 mm. - Quarta-feira (23): O sol aparece entre muitas nuvens, mas a chuva ainda pode ocorrer à tarde e à noite. A máxima prevista é de 32°C, com volume estimado de 4 mm. - Quinta-feira (24), véspera de Natal: O sol deve aparecer durante o dia, mas há previsão de muitas nuvens e pancadas de chuva pela manhã e à noite. A temperatura pode chegar a 32°C, com volume estimado de 5 mm. Chuvas provocaram estragos em São Paulo O temporal de quarta-feira (16) causou transtornos na capital e na Grande São Paulo. A cidade registrou dezenas de pontos de alagamento, quedas de árvores e interrupções no trânsito. A Marginal Tietê também teve trechos interditados após o transbordamento do rio. Os bombeiros receberam mais de uma centena de chamados relacionados a enchentes. Foram 115 ocorrências desse tipo, além de 54 chamados para quedas de árvores e galhos, segundo os balanços divulgados sobre o temporal. Os estragos também atingiram outros municípios paulistas. Um balanço do governo estadual divulgado nesta quinta-feira (17) apontou mais de 2 mil pessoas desalojadas e 49 desabrigadas em pelo menos 17 cidades do estado.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Chuvas deixam mais de 2,1 mil pessoas desalojadas em São Paulo | Francês News",
+          "url": "https://francesnews.com.br/post/2026/12/17/49897-chuvas-deixam-mais-de-21-mil-pessoas-desalojadas-em-sao-paulo",
+          "dominio": "francesnews.com.br",
+          "data": "Thu, 17 Dec 2026 11:54:00 GMT",
+          "trecho": "Chuvas deixam mais de 2,1 mil pessoas desalojadas em São Paulo Temporais provocaram alagamentos, deslizamentos e danos em imóveis em diversas cidades paulistas; Marginal Tietê teve trechos interditados na capital Por Redação Francês News Publicado em Chuvas provocaram vários pontos de alagamento [...] Somente na quarta-feira (16), diversos municípios paulistas registraram ocorrências relacionadas aos temporais, incluindo alagamentos, deslizamentos de terra e danos em imóveis. Em São Caetano do Sul, na Grande São Paulo, uma pessoa ficou ferida após o desabamento do forro do teto de um restaurante. O estabelecimento precisou ser interditado. Em Itapevi, também na região metropolitana, um cachorro ficou soterrado após um deslizamento de terra. O animal foi resgatado pelo Corpo de Bombeiros.",
+          "completo": "Chuvas deixam mais de 2,1 mil pessoas desalojadas em São Paulo Temporais provocaram alagamentos, deslizamentos e danos em imóveis em diversas cidades paulistas; Marginal Tietê teve trechos interditados na capital Por Redação Francês News Publicado em Chuvas provocaram vários pontos de alagamento As fortes chuvas que atingem o estado de São Paulo deixaram cerca de 2,1 mil pessoas desalojadas e mais de 80 desabrigadas, segundo informações da Defesa Civil estadual. Os desalojados precisaram sair de suas casas e buscar abrigo temporário em residências de familiares e amigos. Já as pessoas desabrigadas dependem de estruturas públicas para permanecer em segurança. Somente na quarta-feira (16), diversos municípios paulistas registraram ocorrências relacionadas aos temporais, incluindo alagamentos, deslizamentos de terra e danos em imóveis. Em São Caetano do Sul, na Grande São Paulo, uma pessoa ficou ferida após o desabamento do forro do teto de um restaurante. O estabelecimento precisou ser interditado. Em Itapevi, também na região metropolitana, um cachorro ficou soterrado após um deslizamento de terra. O animal foi resgatado pelo Corpo de Bombeiros. Na capital paulista, o volume de chuva provocou dezenas de pontos de alagamento. O Centro de Gerenciamento de Emergências (CGE) decretou estado de atenção para toda a cidade na manhã de quarta-feira. Ao todo, foram identificados 80 pontos de alagamento, dos quais 50 ficaram intransitáveis, incluindo trechos da pista expressa da Marginal Tietê, no sentido Castello Branco. Veja as cidades com mais pessoas fora de casa Entre os municípios mais afetados pelo deslocamento de moradores estão Monte Mor, Mogi das Cruzes, Itaquaquecetuba, Cajamar e Guarulhos. Em Mogi das Cruzes, 60 famílias precisaram deixar suas residências, sendo que dez foram encaminhadas para abrigos públicos. Em Itaquaquecetuba, 50 pessoas estão acolhidas em uma escola municipal. Monte Mor contabilizou 96 pessoas desalojadas. Em Guarulhos, foram 80 moradores fora de casa, enquanto Cajamar registrou 44 pessoas nessa situação. Caieiras registra inundações e deslizamentos A situação também preocupa em Caieiras, onde foram registradas 48 inundações em residências após o transbordamento do Rio Juquery. O município também teve ocorrências de deslizamento de terra, desabamento e alagamento de vias. Segundo a Defesa Civil Estadual, pelo menos nove pessoas precisaram deixar suas casas. Para atender os moradores afetados, a prefeitura abriu dois abrigos públicos. Outras cidades paulistas também registraram moradores desalojados ou desabrigados em decorrência das chuvas. Entre elas estão Hortolândia, Itupeva, Franco da Rocha, Boituva e Tietê. 📲 Quer saber tudo o que acontece no Brasil e no mundo? Siga o canal do Francês News no WhatsApp.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Após semana caótica de alagamentos, veja como fica o tempo em SP no final de semana",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/18/apos-semana-caotica-de-alagamentos-veja-como-fica-o-tempo-em-sp-no-final-de-semana.htm",
+          "dominio": "noticias.uol.com.br",
+          "data": "Fri, 18 Dec 2026 18:27:00 GMT",
+          "trecho": "Após semana caótica de alagamentos, veja como fica o tempo em SP no final de semana A chuva deve voltar a atingir diferentes regiões do Estado de São Paulo neste fim de semana, após os temporais que provocaram alagamentos e transtornos nos últimos dias. Entre sábado, 19, e domingo, 20, a previsão é de pancadas isoladas, mas o solo ainda encharcado mantém o risco de alagamentos, enxurradas e deslizamentos em áreas vulneráveis, segundo a Defesa Civil. [...] O alerta para o fim de semana ocorre em meio aos impactos das chuvas registradas nos últimos dias. Na quarta-feira, 16, a capital paulista acumulou 123 milímetros de chuva em 72 horas, volume equivalente a cerca de 20 dias de precipitação em dezembro. O temporal provocou o transbordamento do rio Tietê, alagou vias e levou à interdição de trechos da Marginal Tietê. Diante do cenário, a Defesa Civil enviou um alerta extremo aos celulares ",
+          "completo": "Após semana caótica de alagamentos, veja como fica o tempo em SP no final de semana A chuva deve voltar a atingir diferentes regiões do Estado de São Paulo neste fim de semana, após os temporais que provocaram alagamentos e transtornos nos últimos dias. Entre sábado, 19, e domingo, 20, a previsão é de pancadas isoladas, mas o solo ainda encharcado mantém o risco de alagamentos, enxurradas e deslizamentos em áreas vulneráveis, segundo a Defesa Civil. O período também será marcado pela elevação das temperaturas, com períodos de sol e sensação de abafamento. A combinação de calor e umidade favorece a formação de temporais localizados, que podem vir acompanhados de raios e rajadas de vento. No sábado, o sol aparece entre nuvens em todo o Estado. As temperaturas sobem ao longo do dia, favorecendo a ocorrência de pancadas isoladas, que podem ser fortes em alguns pontos. Apesar da possibilidade de temporais, não há previsão de volumes expressivos de chuva de forma generalizada. No domingo, a instabilidade aumenta em algumas regiões. Pode chover já pela manhã no noroeste e nordeste paulista. Nas demais áreas, as pancadas devem se concentrar entre a tarde e a noite. Os maiores acumulados são esperados em Itapeva, Sorocaba e Registro, sob influência de um sistema de baixa pressão que avança pela costa. O alerta para o fim de semana ocorre em meio aos impactos das chuvas registradas nos últimos dias. Na quarta-feira, 16, a capital paulista acumulou 123 milímetros de chuva em 72 horas, volume equivalente a cerca de 20 dias de precipitação em dezembro. O temporal provocou o transbordamento do rio Tietê, alagou vias e levou à interdição de trechos da Marginal Tietê. Diante do cenário, a Defesa Civil enviou um alerta extremo aos celulares dos moradores da cidade. Com a umidade acumulada no solo, novas pancadas, mesmo que localizadas, podem agravar a situação em áreas suscetíveis a alagamentos e deslizamentos. Entre os sinais de movimentação de terra estão rachaduras em paredes e terrenos, inclinação de árvores e postes e estalos na estrutura de imóveis. Ao identificar esses indícios, a orientação é deixar o local e procurar abrigo em uma área segura. Durante temporais, a população também deve evitar atravessar ruas alagadas, não se abrigar debaixo de árvores e manter distância de postes, placas e outras estruturas que possam ser atingidas pelo vento. A Defesa Civil recomenda ainda evitar áreas abertas durante a ocorrência de raios.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "São Paulo tem ano marcado por desabamentos e mortes em diferentes regiões",
+          "url": "https://jovempan.com.br/brasil/sao-paulo-tem-ano-marcado-por-desabamentos-e-mortes-em-diferentes-regioes",
+          "dominio": "jovempan.com.br",
+          "data": "Fri, 18 Dec 2026 12:11:31 GMT",
+          "trecho": "São Paulo tem ano marcado por desabamentos e mortes em diferentes regiões Brás Em novembro, um prédio de quatro andares desabou na Rua Maria Joaquina, no Brás, região central da cidade. O imóvel, onde funcionava uma loja de roupas, cedeu no início da noite de 6 de novembro. Ao todo, 35 pessoas deixaram o edifício. Quatro ficaram feridas e foram encaminhadas à Unidade de Pronto Atendimento (UPA) da Mooca. [...] Vila Maria Em 24 de novembro, outro desabamento atingiu uma residência na Vila Maria, na zona norte. Uma mulher de 30 anos ficou ferida após a estrutura ceder na Rua do Imperador. Ela foi encontrada sob os escombros, com uma fratura exposta na perna, e encaminhada ao Hospital Mandaqui. [...] Penha As buscas foram encerradas após a localização da sexta vítima. A investigação apontou irregularidades na construção. Um engenheiro que vistoriou a obra relatou ter identificado falhas est",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Temporais no Brasil fazem três mortos. São Paulo e Rio de Janeiro sob fortes chuvas - CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/temporais-no-brasil/chuvas-fortes/temporais-no-brasil-fazem-tres-mortos-sao-paulo-e-rio-de-janeiro-sob-fortes-chuvas/20261217/6b24507e0cf29f111c0f73b2",
+          "dominio": "cnnportugal.iol.pt",
+          "data": "Thu, 17 Dec 2026 22:01:40 GMT",
+          "trecho": "Temporais no Brasil fazem três mortos. São Paulo e Rio de Janeiro sob fortes chuvas A força da chuva voltou a fazer vítimas no Brasil. Três mulheres morreram nos últimos dias, arrastadas pela correnteza ou soterradas na sequência de deslizamentos de terras. Os temporais estão a atingir sobretudo os estados de São Paulo e do Rio de Janeiro, onde se multiplicam os alagamentos, os transbordamentos de rios e os estragos provocados pelo vento. [...] O cenário na capital paulista é de ruas inundadas, trânsito condicionado e transportes afetados. As chuvas fizeram transbordar pelo menos 12 rios e ribeiros em diferentes pontos do estado. Na cidade de São Paulo, o congestionamento chegou a ultrapassar os 1.200 quilómetros, levando a autarquia a suspender o sistema de rotação de matrículas, uma medida habitualmente utilizada para reduzir o trânsito. [...] Os números da Defesa Civil paulista revela",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Trabalhadores podem sacar R$ 263 mi do abono do PIS/Pasep até dia 30; veja quem tem direito",
+      "veiculo": "UOL Notícias",
+      "link": "https://www1.folha.uol.com.br/mercado/2026/12/trabalhadores-podem-sacar-r-263-mi-do-abono-do-pispasep-ate-dia-30-veja-quem-tem-direito.shtml",
+      "assunto": "Trabalhadores têm prazo até dia 30 para realizar saque do abono PIS/Pasep",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Trabalhadores têm até o dia 30 de dezembro para sacar o abono salarial do PIS/Pasep de 2026, referente ao ano-base 2024.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "SBT News",
+              "Veja",
+              "brasileirotrabalhador.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Segundo levantamento do Ministério do Trabalho e Emprego, 265.180 trabalhadores ainda não retiraram o benefício, somando R$ 291,1 milhões disponíveis.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "SBT News",
+              "Veja"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O valor máximo do abono salarial de 2026 é de R$ 1.621, equivalente a um salário mínimo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "SBT News",
+              "Veja"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O prazo para os trabalhadores sacarem o abono salarial do PIS/Pasep de 2026 termina em 30 de dezembro, restando centenas de milhares de beneficiários sem retirar os valores.",
+        "ressalvas": "O trabalhador que perder o prazo de 30 de dezembro não perde imediatamente o direito definitivo, podendo reivindicar os valores posteriormente conforme regras do Codefat.",
+        "lados": "",
+        "data_do_fato": "24/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, o fato central está amplamente confirmado pelas fontes e trata de um prazo que se encerra iminentemente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "PIS/Pasep: prazo para sacar abono salarial de 2026 termina no dia 30 | SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/economia/pis-pasep-prazo-para-sacar-abono-salarial-de-2026-termina-no-dia-30",
+          "dominio": "sbtnews.sbt.com.br",
+          "data": "Sun, 20 Dec 2026 19:01:56 GMT",
+          "trecho": "PIS/Pasep: prazo para sacar abono salarial de 2026 termina no dia 30 Os trabalhadores que ainda não sacaram o abono salarial PIS/Pasep de 2026 têm até 30 de dezembro para retirar os valores. O benefício é referente ao ano-base 2024 e pode chegar a R$ 1.621, o equivalente a um salário mínimo. Segundo o Ministério do Trabalho e Emprego (MTE), em levantamento atualizado no dia 12 de dezembro, 265.180 trabalhadores ainda não haviam retirado o benefício. Ao todo, R$ 291,1 milhões permaneciam disponíveis para saque. [...] Como consultar o PIS/Pasep? Os trabalhadores podem verificar se têm direito ao abono salarial, o valor do benefício e o banco responsável pelo pagamento pelo aplicativo Carteira de Trabalho Digital. Para realizar a consulta, é necessário acessar a plataforma com a conta gov.br, selecionar a opção \"Benefícios\" e, em seguida, \"Abono Salarial\". Também é possível obter informaçõe",
+          "completo": "PIS/Pasep: prazo para sacar abono salarial de 2026 termina no dia 30 Mais de 265 mil trabalhadores ainda não retiraram o benefício, segundo levantamento do governo; R$ 291,1 milhões estão disponíveis Avatar de Emanuelle Menezes, do SBT NewsCédulas de R$ 100 Rafa Neddermeyer/Agência Brasil Cédulas de R$ 100 Rafa Neddermeyer/Agência Brasil Os trabalhadores que ainda não sacaram o abono salarial PIS/Pasep de 2026 têm até 30 de dezembro para retirar os valores. O benefício é referente ao ano-base 2024 e pode chegar a R$ 1.621, o equivalente a um salário mínimo. Segundo o Ministério do Trabalho e Emprego (MTE), em levantamento atualizado no dia 12 de dezembro, 265.180 trabalhadores ainda não haviam retirado o benefício. Ao todo, R$ 291,1 milhões permaneciam disponíveis para saque. O calendário regular de pagamentos deste ano começou em fevereiro e contemplou os trabalhadores de forma escalonada, conforme o mês de nascimento. Todos os grupos já tiveram suas datas de liberação. Os pagamentos do Programa de Integração Social (PIS), destinado aos trabalhadores da iniciativa privada, são realizados pela Caixa Econômica Federal. Já os do Programa de Formação do Patrimônio do Servidor Público (Pasep) são feitos pelo Banco do Brasil. Quem tem direito ao abono salarial de 2026? Para receber o benefício, o trabalhador deve atender aos seguintes requisitos: - Estar cadastrado no PIS/Pasep há pelo menos cinco anos; - Ter recebido remuneração média mensal de até R$ 2.766 em 2024; - Ter exercido atividade remunerada por pelo menos 30 dias, consecutivos ou não, durante o ano-base; - Ter os dados informados corretamente pelo empregador nos sistemas oficiais, como a Rais ou o eSocial, conforme o caso. Qual o valor do abono salarial? O valor do benefício é proporcional à quantidade de meses trabalhados em 2024. Em 2026, os pagamentos variam de R$ 136 a R$ 1.621. Confira os valores: - 1 mês: R$ 136; - 2 meses: R$ 271; - 3 meses: R$ 406; - 4 meses: R$ 541; - 5 meses: R$ 675; - 6 meses: R$ 811; - 7 meses: R$ 946; - 8 meses: R$ 1.081; - 9 meses: R$ 1.216; - 10 meses: R$ 1.351; - 11 meses: R$ 1.486; - 12 meses: R$ 1.621. Como consultar o PIS/Pasep? Os trabalhadores podem verificar se têm direito ao abono salarial, o valor do benefício e o banco responsável pelo pagamento pelo aplicativo Carteira de Trabalho Digital. Para realizar a consulta, é necessário acessar a plataforma com a conta gov.br, selecionar a opção \"Benefícios\" e, em seguida, \"Abono Salarial\". Também é possível obter informações pelo portal gov.br ou pela Central Alô Trabalho, no telefone 158. Os trabalhadores da iniciativa privada podem consultar os pagamentos pelos aplicativos Caixa Tem e Benefícios Sociais Caixa. Os servidores públicos podem buscar informações pelos canais de atendimento do Banco do Brasil. Quando começa o pagamento do PIS/Pasep de 2027? O Ministério do Trabalho e Emprego já divulgou o calendário de pagamentos do abono salarial de 2027, referente ao ano-base 2025. Os depósitos começam em 15 de fevereiro, pelos trabalhadores nascidos em janeiro. A consulta ao benefício estará disponível a partir de 5 de fevereiro. A expectativa do governo federal é beneficiar 25,4 milhões de trabalhadores, com o pagamento de R$ 33,3 bilhões. Terão direito ao abono de 2027 os trabalhadores que receberam remuneração média mensal de até R$ 2.874 em 2025 e atendam aos demais requisitos do programa.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "PIS/Pasep: o que acontece com quem perder o prazo de saque em dezembro? | VEJA",
+          "url": "https://veja.abril.com.br/economia/pis-pasep-o-que-acontece-com-quem-perder-o-prazo-de-saque-em-dezembro",
+          "dominio": "veja.abril.com.br",
+          "data": "Mon, 21 Dec 2026 20:00:46 GMT",
+          "trecho": "PIS/Pasep: o que acontece com quem perder o prazo de saque em dezembro? Prazo para retirar o abono salarial de até R$ 1.621 termina no dia 30 Dinheiro - reais - moeda - notas Os trabalhadores que ainda não sacaram o abono salarial do PIS/Pasep de 2026 têm até a próxima quarta-feira, 30 de dezembro, para retirar o benefício, que pode chegar a R$ 1.621. O pagamento é referente ao ano-base de 2024. [...] Segundo dados do Ministério do Trabalho e Emprego (MTE), 265.180 trabalhadores ainda não sacaram o abono salarial de 2026, referente ao ano-base de 2024. Ao todo, R$ 291,1 milhões permanecem disponíveis para retirada na Caixa Econômica Federal e no Banco do Brasil. Neste ano, os pagamentos do benefício já somam R$ 33,1 bilhões. [...] Com a proximidade do encerramento do calendário, uma dúvida surge entre os beneficiários: quem deixar de sacar o dinheiro até o fim do mês perderá o direito ao",
+          "completo": "PIS/Pasep: o que acontece com quem perder o prazo de saque em dezembro? Prazo para retirar o abono salarial de até R$ 1.621 termina no dia 30 Dinheiro - reais - moeda - notas Os trabalhadores que ainda não sacaram o abono salarial do PIS/Pasep de 2026 têm até a próxima quarta-feira, 30 de dezembro, para retirar o benefício, que pode chegar a R$ 1.621. O pagamento é referente ao ano-base de 2024. Segundo dados do Ministério do Trabalho e Emprego (MTE) , 265.180 trabalhadores ainda não sacaram o abono salarial de 2026, referente ao ano-base de 2024. Ao todo, R$ 291,1 milhões permanecem disponíveis para retirada na Caixa Econômica Federal e no Banco do Brasil. Neste ano, os pagamentos do benefício já somam R$ 33,1 bilhões. Com a proximidade do encerramento do calendário, uma dúvida surge entre os beneficiários: quem deixar de sacar o dinheiro até o fim do mês perderá o direito ao pagamento? O que acontece com quem perder o prazo de saque do PIS/Pasep? O trabalhador que não realizar o saque até 30 de dezembro não perderá imediatamente o direito ao benefício. Entretanto, o dinheiro deixará de estar disponível para retirada pelos canais regulares de pagamento daquele calendário. Após o encerramento do período, as instituições financeiras responsáveis pelos depósitos terão até 30 dias para devolver as ordens de pagamento que não foram efetivadas. De acordo com a Resolução nº 1.032, de 16 de dezembro de 2025, do Conselho Deliberativo do Fundo de Amparo ao Trabalhador (Codefat), o trabalhador tem até cinco anos para reivindicar o abono salarial , contados a partir da data em que o benefício foi disponibilizado pela primeira vez. Como recuperar o abono salarial após o prazo? Caso o trabalhador perca o prazo de saque, a orientação é procurar o Ministério do Trabalho e Emprego para verificar a situação do benefício e obter informações sobre a liberação dos valores pendentes. O atendimento pode ser realizado pelos seguintes canais: - Aplicativo Carteira de Trabalho Digital. - Portal Gov.br. - Central Alô Trabalho, pelo telefone 158. - Unidades das Superintendências Regionais do Trabalho e Emprego. O atendimento telefônico é gratuito e funciona de segunda-feira a sábado, das 7h às 22h, exceto em feriados nacionais. Quem tem direito ao PIS/Pasep em 2026? Para receber o abono salarial referente ao ano-base de 2024, o trabalhador precisa atender aos seguintes requisitos: - Estar cadastrado no PIS/Pasep há pelo menos cinco anos. - Ter trabalhado com carteira assinada ou em vínculo público elegível por pelo menos 30 dias, consecutivos ou não, em 2024. - Ter recebido remuneração média mensal de até R$ 2.766 naquele ano. - Ter os dados profissionais informados corretamente pelo empregador no eSocial. Quanto o trabalhador pode receber? O valor do abono salarial é proporcional ao número de meses trabalhados durante o ano-base de 2024. O cálculo considera o salário mínimo vigente em 2026, de R$ 1.621, dividido por 12 e multiplicado pela quantidade de meses trabalhados. Confira os valores: - 1 mês: R$ 136 - 2 meses: R$ 271 - 3 meses: R$ 406 - 4 meses: R$ 541 - 5 meses: R$ 676 - 6 meses: R$ 811 - 7 meses: R$ 946 - 8 meses: R$ 1.081 - 9 meses: R$ 1.216 - 10 meses: R$ 1.351 - 11 meses: R$ 1.486 - 12 meses: R$ 1.621. Como consultar se há dinheiro disponível para saque? A consulta pode ser realizada gratuitamente pelo aplicativo Carteira de Trabalho Digital. Confira o passo a passo: - Acesse o aplicativo Carteira de Trabalho Digital. - Faça login com CPF e senha da conta Gov.br. - Selecione a opção “Benefícios”. - Clique em “Abono Salarial”. - Consulte o ano-base de 2024 e verifique a situação do pagamento. O PIS é pago pela Caixa Econômica Federal aos trabalhadores da iniciativa privada, enquanto o Pasep é depositado pelo Banco do Brasil aos servidores públicos que atendem aos requisitos do programa. Quando começam os pagamentos do PIS/Pasep de 2027? O próximo calendário do abono salarial terá início em 15 de fevereiro de 2027 , com o pagamento aos trabalhadores nascidos em janeiro. A expectativa do Ministério do Trabalho é de que 25,4 milhões de pessoas sejam beneficiadas, com a distribuição de R$ 33,3 bilhões. A consulta aos valores e às datas de pagamento estará disponível a partir de 5 de fevereiro.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "PIS/Pasep 2027 pode pagar até R$ 1.743 com novo salário mínimo, R$ 122 a mais, e 25,4 milhões de trabalhadores devem receber a partir de fevereiro - Gazeta de São Paulo",
+          "url": "https://www.gazetasp.com.br/economia/pis-pasep-2027-pode-pagar-ate-r-1-743-com-novo-salario-minimo-r-122-a-mais-e-254-milhoes-de-trabalhadores-devem-receber-a-partir-de-fevereiro",
+          "dominio": "gazetasp.com.br",
+          "data": "Sat, 19 Dec 2026 18:00:00 GMT",
+          "trecho": "Quanto cada trabalhador vai receber Os valores são estimativas calculadas com o novo piso. O valor exato aparece na consulta oficial. Quem tem direito ao abono do PIS/Pasep 2027 O trabalhador precisa cumprir quatro regras ao mesmo tempo: - Estar inscrito no PIS/Pasep há pelo menos cinco anos; - Ter trabalhado ao menos 30 dias em 2025, seguidos ou não, com carteira assinada; - Ter recebido média de até R$ 2.874 por mês em 2025; - Ter os dados informados corretamente pelo empregador no eSocial. [...] Se o empregador errou ou atrasou a informação, o trabalhador pode ficar de fora. Quando o abono será pago? A consulta ao direito e ao valor será liberada em 5 de fevereiro. Ela estará no aplicativo Carteira de Trabalho Digital e no portal gov.br. O pagamento segue o mês de nascimento do trabalhador: [...] Trabalhadores da iniciativa privada recebem o PIS pela Caixa. Servidores públicos recebem",
+          "completo": "O abono salarial do PIS/Pasep 2027 vai pagar até R$ 1.743 . Isso representa R$ 122 a mais que o valor máximo atual, de R$ 1.621. O aumento acompanha o novo salário mínimo , confirmado nesta sexta-feira (18/12) pelo Ministério do Planejamento e Orçamento. O decreto oficial deve sair antes do Natal. Os pagamentos começam em 15 de fevereiro . O governo estima pagar R$ 33,3 bilhões a 25,4 milhões de trabalhadores . O que muda no PIS/Pasep com o novo salário mínimo? O valor máximo do abono sobe de R$ 1.621 para R$ 1.743 . Ele vale para quem trabalhou os 12 meses de 2025 e cumpre as regras do programa. A lei diz que o abono é calculado pelo salário mínimo vigente na data do pagamento. Como os depósitos acontecem em 2027, o novo piso já vale para todos. Quem trabalhou só parte do ano recebe menos. O valor é proporcional aos meses de carteira assinada em 2025. O limite de renda para ter direito, porém, não acompanha o salário mínimo . Por uma regra de 2024, ele é corrigido só pela inflação, até chegar a 1,5 salário mínimo. Quanto cada trabalhador vai receber Cada mês trabalhado em 2025 vale R$ 145,25 . É 1/12 do novo salário mínimo. Períodos de 15 dias ou mais contam como um mês inteiro. Veja a tabela com o valor estimado: Meses trabalhados em 2025 Valor do abono --- --- 1 mês R$ 145,25 2 meses R$ 290,50 3 meses R$ 435,75 4 meses R$ 581,00 5 meses R$ 726,25 6 meses R$ 871,50 7 meses R$ 1.016,75 8 meses R$ 1.162,00 9 meses R$ 1.307,25 10 meses R$ 1.452,50 11 meses R$ 1.597,75 12 meses R$ 1.743,00 Os valores são estimativas calculadas com o novo piso. O valor exato aparece na consulta oficial. Quem tem direito ao abono do PIS/Pasep 2027 O trabalhador precisa cumprir quatro regras ao mesmo tempo: - Estar inscrito no PIS/Pasep há pelo menos cinco anos ; - Ter trabalhado ao menos 30 dias em 2025 , seguidos ou não, com carteira assinada; - Ter recebido média de até R$ 2.874 por mês em 2025; - Ter os dados informados corretamente pelo empregador no eSocial . Se o empregador errou ou atrasou a informação, o trabalhador pode ficar de fora. Quando o abono será pago? A consulta ao direito e ao valor será liberada em 5 de fevereiro . Ela estará no aplicativo Carteira de Trabalho Digital e no portal gov.br . O pagamento segue o mês de nascimento do trabalhador: - Nascidos em janeiro: 15 de fevereiro; - Nascidos em fevereiro: 15 de março; - Nascidos em março e abril: 15 de abril; - Nascidos em maio e junho: 17 de maio; - Nascidos em julho e agosto: 15 de junho; - Nascidos em setembro e outubro: 15 de julho; - Nascidos em novembro e dezembro: 16 de agosto. Trabalhadores da iniciativa privada recebem o PIS pela Caixa. Servidores públicos recebem o Pasep pelo Banco do Brasil. O prazo para sacar vai até 30 de dezembro de 2027 . O que é o fundo PIS/Pasep Criado na década de 1970, o fundo reunia recursos para complementar a renda de trabalhadores e servidores. Em 1988, ele foi substituído pelo modelo atual de abono salarial. Os valores não sacados foram transferidos em 2020 para o Fundo de Garantia do Tempo de Serviço (FGTS) e, depois, ao Tesouro Nacional. Agora, o governo permite o resgate mediante pedido. O que mais muda com o salário mínimo de R$ 1.743? O novo piso também reajusta outros benefícios. As aposentadorias e pensões do INSS que pagam um salário mínimo passam a R$ 1.743. O BPC e o piso do seguro-desemprego sobem para o mesmo valor. No BPC, o limite de renda por pessoa na família vai de R$ 405,25 para R$ 435,75. Quem recebe acima do mínimo no INSS não ganha o mesmo reajuste. Esses benefícios são corrigidos pelo INPC, e o percentual só sai com a inflação de dezembro. O INSS paga os primeiros benefícios com o novo valor entre 25 de janeiro e 5 de fevereiro . Quem ganha até um salário mínimo recebe primeiro.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Prazo do PIS/Pasep de 2026 acaba em 30 de dezembro: como sacar antes de perder o dinheiro?",
+          "url": "https://brasileirotrabalhador.com.br/prazo-do-pis-pasep-de-2026-acaba-em-30-de-dezembro-como-sacar-antes-de-perder-o-dinheiro",
+          "dominio": "brasileirotrabalhador.com.br",
+          "data": "Fri, 18 Dec 2026 12:45:55 GMT",
+          "trecho": "Prazo do PIS/Pasep de 2026 acaba em 30 de dezembro: como sacar antes de perder o dinheiro? Os trabalhadores habilitados a receber o abono salarial PIS/Pasep de 2026, referente ao ano-base de 2024, têm até 30 de dezembro para retirar os valores disponíveis no calendário regular. Quem ainda não movimentou o benefício deve consultar os canais oficiais para identificar o banco responsável pelo pagamento. O abono varia de R$ 136 a R$ 1.621, conforme a quantidade de meses trabalhados em 2024. [...] O encerramento do calendário não significa necessariamente a perda definitiva do direito, mas pode exigir um procedimento adicional para recuperar o dinheiro. PIS/Pasep: como saber se ainda existe saldo disponível? A consulta pode ser realizada pelo aplicativo Carteira de Trabalho Digital, na área de benefícios, ou pelo serviço de abono salarial no portal Gov.br. Também é possível obter informações ",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Governo confirma salário mínimo de R$ 1.743 para 2027 e muda pagamentos do INSS, BPC, PIS/Pasep e seguro-desemprego",
+          "url": "https://ndmais.com.br/economia/salario-minimo-2027-novo-valor-inss-bpc-pis-pasep-seguro-desemprego",
+          "dominio": "ndmais.com.br",
+          "data": "Sun, 20 Dec 2026 17:00:54 GMT",
+          "trecho": "Abono salarial PIS/Pasep poderá chegar a R$ 1.743 em 2027 A consulta ao abono salarial de 2027 estará disponível a partir de 5 de fevereiro, por meio da Carteira de Trabalho Digital e do portal Gov.br. Os valores poderão ser sacados até 30 de dezembro de 2027. Segundo o Ministério do Trabalho e Emprego, a expectativa é de que 25,4 milhões de trabalhadores sejam contemplados, com a liberação de R$ 33,3 bilhões ao longo do ano.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Casos graves de covid avançam no país, com alta em 13 estados, diz Fiocruz",
+      "veiculo": "UOL Notícias",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUUVSSENPSGtyWFhzb1I4d19oUTJzcjFFQUVzYlZLV05YMzRIQ0Z3VUc0SkhNa2VpeTVLZ2NSWUs4QmxJWmtjaDZsR1A1NXpjWnR5WDA1NXgtNUtNZnBWMzlzbXMwY2NLVXViM3lXM1lMRDFsVnlDOGpXMFlCVDN2WWd4WnhxLWw4ZWRtbmdjY1JRUEo4VW93TXZkTjZnZ1VmQU9kbFhrRExyM0Ntbk5nV0pzSUZiZjljN2pxQm1iYU5IeXA5dHlYU1Eybw?oc=5",
+      "assunto": "Fiocruz aponta alta de casos graves de covid em 13 estados",
+      "editoria": "saúde e ciência",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Os casos de Síndrome Respiratória Aguda Grave (SRAG) associados à covid-19 continuam aumentando no Brasil, com alta em 13 estados e no Distrito Federal, segundo o boletim InfoGripe da Fiocruz.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              6,
+              7,
+              9
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "amadomundo.com",
+              "UOL",
+              "diariodocentrodomundo.com.br",
+              "plantaobrasil.net"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O crescimento dos casos graves de covid-19 concentra-se principalmente na região Centro-Sul e em parte do Nordeste.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "fiocruz.br",
+              "francesnews.com.br",
+              "clicportela.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Seis unidades federativas (Distrito Federal, Espírito Santo, Mato Grosso do Sul, Minas Gerais, Paraná e Rio de Janeiro) apresentam níveis de incidência de moderados a altos para SRAG por covid-19.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "fiocruz.br",
+              "francesnews.com.br",
+              "meon.com.br",
+              "clicportela.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Cinco estados (Maranhão, Mato Grosso do Sul, Minas Gerais, Rio de Janeiro e Tocantins) apresentam incidência geral de SRAG em nível de alerta, risco ou alto risco, com sinal de crescimento na tendência de longo prazo.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "fiocruz.br",
+              "clicportela.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O boletim da Fiocruz aponta que o cenário atual não indica risco de um panorama similar ao período de pandemia.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "fiocruz.br",
+              "francesnews.com.br",
+              "meon.com.br",
+              "clicportela.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Segundo o boletim InfoGripe da Fiocruz divulgado em dezembro de 2026, os casos graves de covid-19 registram alta no Brasil, com crescimento em 13 estados e no Distrito Federal, concentrando-se principalmente na região Centro-Sul e em parte do Nordeste.",
+        "ressalvas": "O boletim destaca que o avanço atual não aponta risco de um cenário similar ao período de pandemia.",
+        "lados": "",
+        "data_do_fato": "17/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias e boletins oficiais da Fiocruz citados, com referências diretas à alta de casos graves em 13 estados e no Distrito Federal.",
+        "ajustes": [
+          "rebaixei \"O crescimento dos casos graves de covid-19 concent…\" (só 0 veículo reconhecido entre fiocruz.br, francesnews.com.br, clicportela.com.br)",
+          "rebaixei \"Seis unidades federativas (Distrito Federal, Espír…\" (só 0 veículo reconhecido entre fiocruz.br, francesnews.com.br, meon.com.br, clicportela.com.br)",
+          "rebaixei \"Cinco estados (Maranhão, Mato Grosso do Sul, Minas…\" (só 0 veículo reconhecido entre fiocruz.br, clicportela.com.br)",
+          "rebaixei \"O boletim da Fiocruz aponta que o cenário atual nã…\" (só 0 veículo reconhecido entre fiocruz.br, francesnews.com.br, meon.com.br, clicportela.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Nova variante de covid avança e casos graves aumentam",
+          "url": "https://amadomundo.com/nova-variante-de-covid-avanca-estados-alerta",
+          "dominio": "amadomundo.com",
+          "data": "Fri, 18 Dec 2026 08:00:00 GMT",
+          "trecho": "Nova variante de covid avança e casos graves aumentam; 3 estados e o DF entram em alerta Dados de vigilância genômica da Fundação Oswaldo Cruz (Fiocruz) mostram que, embora represente 5% das amostras sequenciadas no país ao longo de 2026, a linhagem já responde por 58% das análises recentes realizadas na capital fluminense. [...] O avanço da nova variante de covid ocorre em meio a uma escalada nacional dos casos graves, que mais que quadruplicaram em seis semanas — passando de 78 registros semanais no início de outubro para 361 na terceira semana de novembro, uma alta de 363%, segundo o Boletim InfoGripe, divulgado pela Fiocruz em 10 de dezembro. No mesmo intervalo, as mortes semanais pela doença subiram de nove para 32, com sinais de crescimento distribuídos por 13 estados e pelo Distrito Federal. [...] Evolução semanal da covid-19 grave no Brasil De acordo com o monitoramento epidemiol",
+          "completo": "Nova variante de covid avança e casos graves aumentam; 3 estados e o DF entram em alerta Linhagem PJ.2.1 já soma 58% das amostras no Rio e puxa alta no Sudeste e no DF; pneumologista Margareth Dalcolmo recomenda vacinação antes das festas Luiza Barufi Nova variante de covid avança no Sudeste e coloca quatro unidades do país em alerta sanitário Uma nova variante de covid, identificada como PJ.2.1, ganhou espaço principalmente no Sudeste, avançou ao Centro-Oeste e impulsionou o recrudescimento da doença em quatro unidades da Federação, que atingiram nível de alerta para Síndrome Respiratória Aguda Grave (SRAG): Rio de Janeiro, Espírito Santo, Minas Gerais e Distrito Federal. Dados de vigilância genômica da Fundação Oswaldo Cruz (Fiocruz) mostram que, embora represente 5% das amostras sequenciadas no país ao longo de 2026, a linhagem já responde por 58% das análises recentes realizadas na capital fluminense. O avanço da nova variante de covid ocorre em meio a uma escalada nacional dos casos graves, que mais que quadruplicaram em seis semanas — passando de 78 registros semanais no início de outubro para 361 na terceira semana de novembro, uma alta de 363%, segundo o Boletim InfoGripe, divulgado pela Fiocruz em 10 de dezembro. No mesmo intervalo, as mortes semanais pela doença subiram de nove para 32, com sinais de crescimento distribuídos por 13 estados e pelo Distrito Federal. Para a médica pneumologista e pesquisadora da Fiocruz Margareth Dalcolmo, o cenário exige atenção redobrada das autoridades sanitárias e da população às vésperas das aglomerações de fim de ano, especialmente nas unidades federativas que concentram a curva de ascensão. “O momento epidemiológico que estamos vivendo é de especial importância, pelo recrudescimento das infecções comunitárias pela covid-19, sobretudo nos quatro estados citados como aqueles que têm registrado maior número de casos”, afirma a especialista. Leia também: Casos de Covid-19 crescem às vésperas das festas: o que esperar e quem precisa se vacinar O que se sabe sobre a nova variante de covid Identificada inicialmente em maio de 2026 no Canadá, a variante PJ.2.1 foi incluída recentemente na lista de linhagens sob monitoramento da Organização Mundial da Saúde (OMS). A classificação indica que os cientistas acompanham mudanças no comportamento do vírus — como maior capacidade de transmissão ou escape parcial de anticorpos —, mas não significa, até o momento, que a cepa cause quadros clinicamente mais agressivos. Ao longo de 2026, o Ministério da Saúde identificou 148 linhagens do Sars-CoV-2 no Brasil, com predomínio nacional da XFG (conhecida como ‘Stratus’) e suas descendentes, responsáveis por 76% dos sequenciamentos do ano. No recorte mais recente do Sudeste, porém, essa nova variante de covid assumiu protagonismo — como apontou o levantamento da Fiocruz com 167 amostras coletadas na cidade do Rio de Janeiro entre 17 de outubro e 6 de novembro. Margareth Dalcolmo destaca que a velocidade de expansão da linhagem torna indispensável a continuidade dos testes genéticos para garantir que os imunizantes disponíveis sigam oferecendo proteção adequada contra formas graves. “A cepa circulante hoje — que é a chamada cepa PJ.2.1 — tem exigido de nós todos, das autoridades e dos pesquisadores, reforçar a importância do monitoramento genômico, que tem que ser feito para que tenhamos certeza de que a vacina hoje utilizada, que é uma vacina de RNA mensageiro, protege contra a cepa predominantemente circulando hoje no Brasil”, explica a pneumologista. “Essa cepa foi descoberta em primeiro lugar em maio deste ano no Canadá e ela hoje é, de acordo com o monitoramento e a vigilância epidemiológica e genômica feita no Brasil, a mais prevalente e com incidência em curva de ascensão nos quatro estados — sobretudo Rio de Janeiro, Espírito Santo, São Paulo e Minas Gerais —, onde nós temos detectado um número de casos sem dúvida alto.” Internações atingem sobretudo não vacinados Apesar da aceleração das últimas semanas, o balanço acumulado de 2026 segue muito distante dos picos observados nos primeiros anos da emergência sanitária. Entre janeiro e a primeira quinzena de novembro, o Brasil contabilizou 4.178 casos graves de covid-19 e 494 mortes — redução superior a 80% frente ao mesmo período de 2023, quando foram registrados 22.776 casos graves e 4.086 óbitos. Em declaração recente, o ministro da Saúde, Alexandre Padilha, descartou o risco de uma nova onda nos moldes pandêmicos, mas ressaltou que o quadro exige vigilância. “Até agora, nenhum dado, seja do Brasil ou do mundo, aponta que uma nova variante possa causar aquelas ondas que nós tivemos durante a pandemia. Mas isso não é motivo para baixar a guarda”, afirmou o ministro. Na prática hospitalar, Margareth Dalcolmo chama atenção para o perfil dos pacientes que ainda evoluem para complicações graves — incluindo desdobramentos cardiovasculares associados à infecção. “Temos verificado uma severidade, uma gravidade menor de casos em relação",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "InfoGripe: SRAG por Covid-19 mantém crescimento no cenário nacional | Portal Fiocruz",
+          "url": "https://fiocruz.br/noticia/2026/12/infogripe-srag-por-covid-19-mantem-crescimento-no-cenario-nacional",
+          "dominio": "fiocruz.br",
+          "data": "Thu, 17 Dec 2026 13:29:00 GMT",
+          "trecho": "Segundo a análise da Fiocruz, realizada no âmbito do Programa de Computação Científica (Procc/Fiocruz) e referente à Semana Epidemiológica (SE) 49 (6 a 12/12), o crescimento de casos de SRAG por Covid-19 segue em toda a região Centro-Sul (Goiás, Mato Grosso, Mato Grosso do Sul, Distrito Federal - DF, Minas Gerais, São Paulo, Rio de Janeiro, Espírito Santo, Paraná, Santa Catarina e Rio Grande do Sul) e em parte da região Nordeste (Bahia, Pernambuco, Sergipe, Pará, Bahia e Ceará). [...] O Boletim assinala que cinco estados (Maranhão, Mato Grosso do Sul, Minas Gerais, Rio de Janeiro e Tocantins) apresentam incidência de SRAG em nível de alerta, risco ou alto risco, com sinal de crescimento na tendência de longo prazo. Com relação a SRAG por Covid-19, seis unidades federativas apresentam níveis moderados a altos de incidência (DF, Espírito Santo, Mato Grosso do Sul, Minas Gerais, Paraná e Ri",
+          "completo": "A nova atualização do Boletim do InfoGripe da Fiocruz destaca (17/12) a manutenção do crescimento de Síndrome Respiratória Aguda Grave (SRAG) no agregado nacional. A análise aponta aumento dos casos de SRAG por Covid-19 e um leve aumento dos casos de SRAG por influenza A, impulsionado principalmente pela crescimento das hospitalizações pela doença no Rio de Janeiro. Os demais vírus respiratórios, como influenza B, vírus sincicial respiratório (VSR), rinovírus e metapneumovírus, apresentam tendência de queda ou estabilidade em níveis muito baixos. Segundo a análise da Fiocruz, realizada no âmbito do Programa de Computação Científica (Procc/Fiocruz) e referente à Semana Epidemiológica (SE) 49 (6 a 12/12), o crescimento de casos de SRAG por Covid-19 segue em toda a região Centro-Sul (Goiás, Mato Grosso, Mato Grosso do Sul, Distrito Federal - DF, Minas Gerais, São Paulo, Rio de Janeiro, Espírito Santo, Paraná, Santa Catarina e Rio Grande do Sul) e em parte da região Nordeste (Bahia, Pernambuco, Sergipe, Pará, Bahia e Ceará). Alerta do Boletim não aponta risco de cenário similar ao período de pandemia, mas reforça cuidados e a importância de crianças, idosos e gestantes se vacinarem. O Boletim assinala que cinco estados (Maranhão, Mato Grosso do Sul, Minas Gerais, Rio de Janeiro e Tocantins) apresentam incidência de SRAG em nível de alerta, risco ou alto risco, com sinal de crescimento na tendência de longo prazo. Com relação a SRAG por Covid-19, seis unidades federativas apresentam níveis moderados a altos de incidência (DF, Espírito Santo, Mato Grosso do Sul, Minas Gerais, Paraná e Rio de Janeiro). O aumento de SRAG em Minas Gerais, Mato Grosso do Sul e Rio de Janeiro continua sendo impulsionado pela Covid-19. No entanto, a pesquisadora do Boletim InfoGripe , Tatiana Portella, chama atenção que, no Rio de Janeiro, a influenza A e o metapneumovírus também têm contribuído para o aumento de SRAG. “No Maranhão, o aumento de SRAG concentra-se principalmente em crianças e adolescentes de até 14 anos. Contudo, ainda não há dados laboratoriais suficientes para determinar o vírus responsável por esse aumento. O sinal de aumento de SRAG em Tocantins parece refletir uma oscilação pontual das estimativas, e não uma tendência sustentada de crescimento”, pontua a pesquisadora. Gráficos do InfoGripe. A incidência e mortalidade semanal média, nas últimas oito semanas epidemiológicas, mantêm o cenário típico de maior impacto nos extremos das faixas etárias analisadas. Enquanto a incidência de SRAG apresenta impacto mais elevado nas crianças até 2 anos, em termos de mortalidade ocorre o inverso, com a população a partir de 65 anos sendo a mais impactada. Nas crianças, está associada principalmente ao rinovírus e metapneumovírus. Já nos idosos, a principal causa é a Covid-19. Até a SE 49, seis das 27 capitais (Aracaju \\[SE], Belo Horizonte \\[MG], Campo Grande \\[MS], Cuiabá \\[MT], Rio de Janeiro \\[RJ] e Vitória \\[ES]) apresentam nível de atividade de SRAG em alerta, risco ou alto risco (últimas duas semanas) com sinal de crescimento de SRAG na tendência de longo prazo (últimas seis semanas). “Com o avanço da Covid-19 no país, é essencial que toda as pessoas dos grupos especiais estejam em dia com as doses periódicas da vacina contra a Covid-19. Os grupos especiais abrangem não só idosos e pessoas com comorbidade, mas também população indígena, ribeirinha, profissionais da saúde, pessoas privadas de liberdade, entre outros\", explica Tatiana. \"Na dúvida se você é elegível ou não a tomar as doses de reforço, é importante consultar os guias do Ministério da Saúde ou se informar em uma Unidade Básica de Saúde \\[UBS]”. “Em idosos e imunocomprometidos, a recomendação é tomar uma dose da vacina a cada seis meses, e os demais grupos, uma vez ao ano. Gestantes também devem tomar uma dose da vacina a cada gestação”, ressalta. Portella orienta ainda que crianças entre seis meses e menores de cinco anos também devem tomar três doses da vacina. “Estamos observando uma incidência muito importante de hospitalizações pelo vírus em crianças pequenas. É essencial que os pais levem seus filhos para se vacinar”, destaca. Dados epidemiológicos e mortalidade O Sistema de Informação da Vigilância Epidemiológica da Gripe (Sivep-Gripe) registra casos e óbitos de SRAG no Brasil e alimenta as análises semanais do Boletim InfoGripe da Fiocruz . No ano epidemiológico de 2026, já foram notificados 189.694 casos de SRAG, sendo 99.988 (52,7%) com resultado laboratorial positivo para algum vírus respiratório, 71.115 (37,5%) negativos e ao menos 8.135 (4,3%) aguardando resultado laboratorial. Dentre os casos positivos do ano corrente, observou-se 36,3% de VSR; 34,1% de rinovírus; 14,7% de influenza A; 5,6% de Sars-CoV-2 (Covid-19); e 5,3% de influenza B. Referente aos óbitos de SRAG em 2026, já foram registrados 8.546 óbitos de SRAG, sendo 3.824 (44,7%) com resultado laboratorial positivo para algum vírus respiratório, 3.872 (45,3%) negativos e ao menos 144 (1,7%)",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Casos graves de covid-19 avançam no país, aponta Fiocruz | Francês News",
+          "url": "https://francesnews.com.br/post/2026/12/18/50179-casos-graves-de-covid-19-avancam-no-pais-aponta-fiocruz",
+          "dominio": "francesnews.com.br",
+          "data": "Sat, 19 Dec 2026 00:20:00 GMT",
+          "trecho": "Casos graves de covid-19 avançam no país, aponta Fiocruz Alta se concentra no Centro-Sul e em parte do Nordeste; crianças pequenas e idosos estão entre os mais afetados. Os casos de Síndrome Respiratória Aguda Grave (SRAG) associados à covid-19 continuam aumentando no Brasil, principalmente no Centro-Sul e em parte do Nordeste. O cenário consta no boletim InfoGripe, divulgado pela Fundação Oswaldo Cruz (Fiocruz) nesta quinta-feira (17), com dados referentes ao período de 6 a 12 de dezembro. [...] Distrito Federal, Espírito Santo, Mato Grosso do Sul, Minas Gerais, Paraná e Rio de Janeiro apresentam incidência de moderada a alta de casos graves pela doença. Apesar do crescimento, o boletim não indica um cenário semelhante ao observado durante a pandemia. Receba as principais notícias no WhatsApp do Francês News [...] Também houve um aumento discreto dos casos graves por influenza A, influe",
+          "completo": "Casos graves de covid-19 avançam no país, aponta Fiocruz Alta se concentra no Centro-Sul e em parte do Nordeste; crianças pequenas e idosos estão entre os mais afetados. Por Redação Francês News Publicado em Boletim da Fiocruz aponta crescimento dos casos graves de covid-19 no Centro-Sul e em parte do Nordeste Os casos de Síndrome Respiratória Aguda Grave (SRAG) associados à covid-19 continuam aumentando no Brasil, principalmente no Centro-Sul e em parte do Nordeste. O cenário consta no boletim InfoGripe, divulgado pela Fundação Oswaldo Cruz (Fiocruz) nesta quinta-feira (17), com dados referentes ao período de 6 a 12 de dezembro. Distrito Federal, Espírito Santo, Mato Grosso do Sul, Minas Gerais, Paraná e Rio de Janeiro apresentam incidência de moderada a alta de casos graves pela doença. Apesar do crescimento, o boletim não indica um cenário semelhante ao observado durante a pandemia. Receba as principais notícias no WhatsApp do Francês News Também houve um aumento discreto dos casos graves por influenza A, influenciado pelas hospitalizações no Rio de Janeiro. Os demais vírus respiratórios monitorados apresentam queda ou estabilidade em níveis muito baixos. Crianças têm maior incidência; idosos concentram mortes Considerando a SRAG causada pelo conjunto dos vírus respiratórios, a incidência é maior entre crianças de até 2 anos, com participação importante do rinovírus e do metapneumovírus. Já a mortalidade é mais elevada entre pessoas a partir dos 65 anos, faixa em que a covid-19 se destaca. O avanço dos quadros graves de covid também preocupa entre os pequenos. A pesquisadora Tatiana Portella, do InfoGripe, reforçou a necessidade de vacinação. “Estamos observando uma incidência muito importante de hospitalizações pelo vírus em crianças pequenas. É essencial que os pais levem seus filhos para se vacinar”, afirmou. Em atualização publicada nesta sexta-feira (18), o Ministério da Saúde informou que idosos e crianças menores de 5 anos representaram cerca de 73% das hospitalizações por SRAG associada à covid-19 nas últimas oito semanas epidemiológicas. Os dados são preliminares e podem ser atualizados. Fiocruz reforça importância das doses em dia A orientação é que os públicos contemplados pela vacinação mantenham o esquema atualizado. Além de crianças e idosos, as recomendações abrangem gestantes, pessoas com comorbidades e outros grupos especiais. As doses são oferecidas gratuitamente pelo Sistema Único de Saúde (SUS). A unidade de saúde pode orientar sobre o esquema indicado para cada pessoa, conforme a idade, as condições de saúde e o histórico de vacinação. Brasil registra mais de 189 mil casos de SRAG no ano Em 2026, foram notificados 189.694 casos de SRAG , dos quais 99.988 tiveram resultado positivo para algum vírus respiratório. Outros 71.115 apresentaram resultado negativo, e pelo menos 8.135 aguardavam análise laboratorial. O país também contabilizou 8.546 mortes por SRAG . Desse total, 3.824 tiveram identificação de vírus respiratório. Entre os óbitos com resultado positivo no acumulado do ano, a influenza A respondeu por 31%, seguida pelo rinovírus, com 24,2%; coronavírus, com 16,8%; vírus sincicial respiratório, com 15,4%; e influenza B, com 9,2%.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Fiocruz aponta alta de casos graves de covid-19 em todo o país e reforça vacinação de idosos e crianças | MEON",
+          "url": "https://www.meon.com.br/noticias/brasil/fiocruz-alta-srag-covid-19-todo-pais-infogripe-dezembro",
+          "dominio": "meon.com.br",
+          "data": "Fri, 18 Dec 2026 19:30:26 GMT",
+          "trecho": "Fiocruz aponta alta de casos graves de covid-19 em todo o país e reforça vacinação de idosos e crianças Os casos de Síndrome Respiratória Aguda Grave (SRAG) causados pela covid-19 estão em alta em todo o Brasil, segundo o boletim InfoGripe divulgado pela Fundação Oswaldo Cruz (Fiocruz) nesta quinta-feira (17). O levantamento também registra um leve crescimento das internações por influenza A, puxado principalmente pelo Rio de Janeiro. Segundo a Fiocruz, o boletim não indica risco de um cenário parecido com o da pandemia, mas reforça a importância de manter a vacinação em dia. [...] Onde a covid-19 mais cresce Seis unidades da federação têm incidência de SRAG por covid-19 em nível moderado a alto: Distrito Federal, Espírito Santo, Mato Grosso do Sul, Minas Gerais, Paraná e Rio de Janeiro. Em Minas Gerais, Mato Grosso do Sul e Rio de Janeiro, o crescimento dos casos graves continua sendo i",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Casos graves de covid-19 voltam a crescer no país, aponta Fiocruz",
+          "url": "https://www.clicportela.com.br/noticia/185945/casos-graves-de-covid-19-voltam-a-crescer-no-pais-aponta-fiocruz",
+          "dominio": "clicportela.com.br",
+          "data": "Mon, 21 Dec 2026 17:38:32 GMT",
+          "trecho": "Os casos de Síndrome Respiratória Aguda Grave (SRAG) provocados pela covid-19 estão em crescimento no Brasil, conforme o mais recente boletim InfoGripe, divulgado pela Fundação Oswaldo Cruz (Fiocruz). Os dados, referentes à semana epidemiológica de 6 a 12 de dezembro, indicam que a alta segue principalmente na região Centro-Sul e em parte do Nordeste. Apesar do crescimento recente, a Fiocruz ressalta que os dados atuais não indicam um cenário semelhante ao observado durante a pandemia. [...] Maranhão, Mato Grosso do Sul, Minas Gerais, Rio de Janeiro e Tocantins apresentam incidência geral de SRAG em níveis de alerta, risco ou alto risco, acompanhada de tendência de crescimento. Considerando especificamente os casos graves por covid-19, Distrito Federal, Espírito Santo, Mato Grosso do Sul, Minas Gerais, Paraná e Rio de Janeiro apresentam níveis de incidência entre moderados e altos.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Casos graves de covid avançam no país, com alta em 13 estados, diz Fiocruz",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUUVSSENPSGtyWFhzb1I4d19oUTJzcjFFQUVzYlZLV05YMzRIQ0Z3VUc0SkhNa2VpeTVLZ2NSWUs4QmxJWmtjaDZsR1A1NXpjWnR5WDA1NXgtNUtNZnBWMzlzbXMwY2NLVXViM3lXM1lMRDFsVnlDOGpXMFlCVDN2WWd4WnhxLWw4ZWRtbmdjY1JRUEo4VW93TXZkTjZnZ1VmQU9kbFhrRExyM0Ntbk5nV0pzSUZiZjljN2pxQm1iYU5IeXA5dHlYU1Eybw?oc=5",
+          "dominio": "noticias.uol.com.br",
+          "data": "2026-12-23",
+          "trecho": "Casos graves de covid avançam no país, com alta em 13 estados, diz Fiocruz",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Covid-19 volta a avançar no Brasil e casos graves sobem em 13 estados",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd193c2VBM21ELUlfd2taRHpGVXkyRWk2eHZpUEtpTWJQUXFzVkFCSWQ4VkNWRUhrSVZrbkkzeEs0N3FlYkZfY2c2YW5sQ0tjSmRpcmxXNG9WUTFmcVBWQkx2N2thQU5kdlhYeWdaa09wZ1R5cXMxbHQzWVdZYnNFR1A5aGdTRFc2YThtUzVrUHc?oc=5",
+          "dominio": "diariodocentrodomundo.com.br",
+          "data": "2026-12-23",
+          "trecho": "Covid-19 volta a avançar no Brasil e casos graves sobem em 13 estados",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Covid-19: casos graves avançam em SP, aponta Fiocruz",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOERVWktlTEdvYmRlQjV6SWZqV2RSZFlvM1ludVJHSnFvQlNtQWx6aVMyQ0xRSzlLbmdxeXpGRTV0TDhHSFM5ZjJ3M1pyR1g4bGVnNVBhdFE0UDRHcG1jczczZnJGaW1WOWt0RnFaOW16RmZlakFqMVZpb183Q1Vac0RHQS1jV2dEZm1xVU1SMUpFcVo3ekprQzN3?oc=5",
+          "dominio": "guairanews.com",
+          "data": "2026-12-23",
+          "trecho": "Covid-19: casos graves avançam em SP, aponta Fiocruz",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Alerta da Fiocruz: casos graves de Covid-19 crescem em 13 estados brasileiros",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOd051LWlVTm5rdGRhcDVlQm5TY0FSMHo2b0lXb1k4V3dubE1iOWM3UXplVmhDaW1Pbmh2U3JKWDZ4UWxNZ01OQXFFUV94SmZFcGhTek56TlhDNHdwaG1POGh4SGl1bUJFWDg4R2pLTTRxbHNDUERlbEswdkxHUXh4NjNEU05xbEpEYjZ4QV9FQWg2X0pySWpYQVJIa3FyNUt3SGRLdjR4UTBQX3pNTXlkZDZmaTVmVkZwX0h0MHZUTQ?oc=5",
+          "dominio": "plantaobrasil.net",
+          "data": "2026-12-23",
+          "trecho": "Alerta da Fiocruz: casos graves de Covid-19 crescem em 13 estados brasileiros",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Postos terão bombas de combustível com proteção contra fraude; veja o que muda para o motorista",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTFE5UGowY3ByVmhGSWNiWFY3SXlzSGkwV29YRDk5elQtOVlPOUdyb0NMZG9tYkg3VnBVeEZTMUh0d1pRZ0psUlcxb3AtMk5MZjhjOHBqUkhoNllkQnVISkZuSGh2d1dISEhZTGl2RTlNaEotS2pNdkZBTTBzQlFLanBFWjVzaFFsOW5zZGtDQ2hpN1FLVFU5Sko0elpIdnhnemt1QlhnLXdoT3ZXSHBqcGxUUGtiVEtRVXY4WENzYWVmWkpfVmRYTHI1UWVYR1hiTGNZd3RzcjVuMTU3SUdCTdIB7wFBVV95cUxNcWc1R1VCOUQ4eFR1X2N6V1hBRzZqb1V4cHlteTk0VlBmaEFqX2ptMXBBQ0lyT2ZjT1lmZUd4STJfRno1ZTVxWmctT1RlVU1xdkNwUTBfN1RpcXFla21YZzlSM01fZ3FWaTVWQUdnS3RDLTRQbDBLem9EODBWV2EtdmZ4VmVzYkJ0eDgyak1lZGZWS1V5Z2szcVY5c2NYZlNBYm9BeHkxTnpzY1ZGcWM1c0ZCekM4SV9UdFl3N2s5cGh4VmtnU1g5Y3NjTFhzaVljX1BFaDlrT1RBaWRvaC1YeFlvaENidmJ1VmF3SjFRQQ?oc=5",
+      "assunto": "Novas bombas de combustível terão proteção contra fraude para motoristas",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Conselho Nacional de Metrologia, Normalização e Qualidade Industrial (Conmetro) aprovou regras para a modernização gradual das bombas de combustível no Brasil com exigência de segurança criptográfica para dificultar fraudes, estabelecendo 2031 como prazo final para a substituição dos equipamentos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              6,
+              9
+            ],
+            "independentes": 4,
+            "oficial": true,
+            "veiculos": [
+              "gov.br",
+              "UOL",
+              "g1",
+              "redeondadigital.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Segundo o governo, cerca de 96% das aproximadamente 130 mil bombas de combustíveis existentes no país precisam ser modernizadas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "gov.br",
+              "UOL"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Postos que iniciarem atividades a partir de 180 dias após a publicação da portaria deverão instalar bombas que atendam aos novos padrões, e novos modelos fabricados precisarão cumprir os requisitos de segurança criptográfica a partir de dezembro de 2027.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "UOL"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Conmetro aprovou normas para a modernização gradual das bombas de combustíveis no Brasil até 2031, incorporando mecanismos de segurança criptográfica para combater fraudes, conforme anunciado pelo Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC).",
+        "ressalvas": "A substituição dos equipamentos ocorre de forma gradual até o prazo limite de 2031.",
+        "lados": "",
+        "data_do_fato": "18/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas fontes oficiais e noticiosas recentes, cumprindo todas as diretrizes do checador.",
+        "ajustes": [
+          "rebaixei \"Postos que iniciarem atividades a partir de 180 di…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Modernização das bombas de combustíveis vai ampliar a segurança dos consumidores e dificultar fraudes — Ministério do Desenvolvimento, Indústria, Comércio e Serviços",
+          "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/dezembro/modernizacao-das-bombas-de-combustiveis-vai-ampliar-a-seguranca-dos-consumidores-e-dificultar-fraudes",
+          "dominio": "gov.br",
+          "data": "Tue, 22 Dec 2026 12:02:35 GMT",
+          "trecho": "Modernização das bombas de combustíveis vai ampliar a segurança dos consumidores e dificultar fraudes A partir de agora, teremos um processo acelerado de modernização das bombas de combustível, com a intensificação da fiscalização integrada entre diferentes órgãos e controle das fraudes e das práticas ilegais no mercado. O uso de segurança criptográfica nesses equipamentos promoverá a concorrência leal, o combate à sonegação e a defesa dos consumidores de forma efetiva”, afirmou o secretário de Competitividade e Política Regulatória (SCPR) do MDIC, Pedro Ivo. [...] Ao dificultar essa fraude, a modernização das bombas protege não só o consumidor, mas também o posto que trabalha corretamente e precisa competir com quem pratica concorrência desleal”, disse o secretário nacional de Petróleo, Gás Natural e Biocombustíveis, Renato Dutra. [...] Para as bombas já instaladas, a modernização será ",
+          "completo": "Notícias INFRAESTRUTURA DE QUALIDADE Modernização das bombas de combustíveis vai ampliar a segurança dos consumidores e dificultar fraudes A modernização das bombas medidoras de combustíveis líquidos no Brasil busca garantir que o consumidor receba efetivamente a quantidade de combustível indicada na bomba, ampliar a segurança nas operações de abastecimento e combater irregularidades no setor. A iniciativa atualiza a tecnologia dos equipamentos, reduz vulnerabilidades a fraudes eletrônicas e fortalece o controle e a fiscalização do mercado, com atuação integrada dos órgãos responsáveis e aprimoramento do compartilhamento de informações. “As recentes medidas aprovadas demonstram a sensibilidade do governo para a importância e urgência do tema dos combustíveis. A partir de agora, teremos um processo acelerado de modernização das bombas de combustível, com a intensificação da fiscalização integrada entre diferentes órgãos e controle das fraudes e das práticas ilegais no mercado. O uso de segurança criptográfica nesses equipamentos promoverá a concorrência leal, o combate à sonegação e a defesa dos consumidores de forma efetiva”, afirmou o secretário de Competitividade e Política Regulatória (SCPR) do MDIC, Pedro Ivo. A proposta foi aprovada pelo Conselho Nacional de Metrologia, Normalização e Qualidade Industrial (Conmetro), em reunião ordinária realizada na última sexta-feira (18/12). As novas regras foram publicadas no Diário Oficial da União nesta segunda-feira (21/12). A iniciativa foi coordenada pelo Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), em parceria com o Instituto Nacional de Metrologia, Qualidade e Tecnologia (Inmetro), e integrou as ações de fortalecimento da infraestrutura da qualidade no país. Com a implementação das novas regras, a medida ampliará a capacidade de identificar irregularidades e tornará a fiscalização dos postos revendedores mais efetiva. As medidas aprovadas pelo Conmetro e pelo Inmetro estão alinhadas às diretrizes de combate a fraudes e adulterações no mercado de combustíveis estabelecidas pelo Conselho Nacional de Política Energética (CNPE), presidido pelo Ministério de Minas e Energia. A Resolução CNPE nº 10, de 14 de julho de 2026, prevê o uso de tecnologia e de análise de risco para orientar a fiscalização da ANP e incentiva a atuação conjunta com o Inmetro e outros órgãos de controle. “Estamos cada vez mais avançando no combate às fraudes no setor de combustíveis no país. Essa nova ação é fundamental, quem abastece tem o direito de receber cada litro pelo qual pagou. Quando a bomba registra mais combustível do que entrega, o consumidor perde dinheiro. Ao dificultar essa fraude, a modernização das bombas protege não só o consumidor, mas também o posto que trabalha corretamente e precisa competir com quem pratica concorrência desleal”, disse o secretário nacional de Petróleo, Gás Natural e Biocombustíveis, Renato Dutra. Como medida complementar à resolução, o Inmetro atualizou a Portaria Inmetro nº 227/2022, que estabelece os requisitos técnicos e metrológicos aplicáveis às bombas medidoras de combustíveis líquidos. A atualização detalha os procedimentos para adequar os equipamentos às exigências de segurança e alinha o cronograma de modernização à diretriz aprovada pelo Conmetro, que estabelece 2031 como prazo final para a substituição dos equipamentos abrangidos pela medida. A portaria também estabelece critérios para o enquadramento de infrações relacionadas a irregularidades e fraudes em bombas medidoras, com classificação conforme a gravidade das condutas e aplicação das penalidades correspondentes. “O consumidor precisa ter a segurança de que está recebendo a quantidade de combustível pela qual efetivamente pagou. A modernização das bombas medidoras, com a incorporação de mecanismos de segurança criptográfica, dificultará a manipulação dos sistemas de medição e ampliará a capacidade de atuação da fiscalização. Essa iniciativa representa um avanço na proteção do consumidor e também na valorização dos estabelecimentos que trabalham de forma regular”, destacou o presidente do Inmetro, Márcio André Brito. Ao suspeitar de irregularidades, o consumidor pode registrar manifestação na Ouvidoria do Inmetro pelo endereço eletrônico gov.br/inmetro/ouvidoria ou pelo telefone 0800 285 1818, ligação gratuita de telefone fixo, de segunda a sexta-feira, das 8 h às 16 h 30. O Brasil conta com aproximadamente 45 mil postos revendedores e 130 mil bombas medidoras de combustíveis. Desse total, cerca de 96% ainda precisam ser modernizadas para incorporar os requisitos de segurança eletrônica previstos na regulamentação mais recente. Aproximadamente 5,2 mil bombas já atendem às exigências estabelecidas pela Portaria Inmetro nº 227/2022. A atualização tecnológica permitirá ampliar a proteção dos sistemas, reduzir vulnerabilidades a fraudes e fortalecer a segurança nas operações de abastecimento. Fraudes provocam bilhões em prejuízos A dimensão do problema foi demon",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Bombas de combustível: novas regras preveem troca até 2031",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/12/22/bombas-de-combustivel-terao-troca-gradual-ate-2031-para-reduzir-fraudes.ghtm",
+          "dominio": "economia.uol.com.br",
+          "data": "Tue, 22 Dec 2026 12:37:53 GMT",
+          "trecho": "Bombas de combustível terão troca gradual até 2031 para reduzir fraudes Bombas de combustível terão novos padrões de segurança e prazo de troca até 2031; veja o cronograma e como denunciar irregularidades Novas regras preveem a modernização gradual das bombas de combustível até 2031 para dificultar fraudes, segundo o Mdic ( Ministério do Desenvolvimento, Indústria, Comércio e Serviços). [...] O que aconteceu Equipamentos que não atendem aos requisitos tecnológicos mais recentes serão substituídos gradualmente. As normas incluem mecanismos de segurança criptográfica para dificultar a manipulação dos sistemas de medição. Postos que iniciarem atividades a partir de 180 dias após a publicação da portaria deverão instalar bombas que atendam aos novos padrões. A partir de dezembro de 2027, só poderão ser fabricados modelos novos que cumpram os requisitos de segurança criptográfica. [...] Subst",
+          "completo": "Bombas de combustível terão troca gradual até 2031 para reduzir fraudes Bombas de combustível terão novos padrões de segurança e prazo de troca até 2031; veja o cronograma e como denunciar irregularidades Novas regras preveem a modernização gradual das bombas de combustível até 2031 para dificultar fraudes, segundo o Mdic ( Ministério do Desenvolvimento, Indústria, Comércio e Serviços). O que aconteceu Equipamentos que não atendem aos requisitos tecnológicos mais recentes serão substituídos gradualmente. As normas incluem mecanismos de segurança criptográfica para dificultar a manipulação dos sistemas de medição. Postos que iniciarem atividades a partir de 180 dias após a publicação da portaria deverão instalar bombas que atendam aos novos padrões. A partir de dezembro de 2027, só poderão ser fabricados modelos novos que cumpram os requisitos de segurança criptográfica. O Conselho Nacional de Metrologia, Normalização e Qualidade Industrial aprovou a proposta em 18 de dezembro. As regras foram publicadas no Diário Oficial da União em 21 de dezembro de 2026. O Inmetro (Instituto Nacional de Metrologia, Qualidade e Tecnologia) também atualizou a portaria que estabelece os requisitos técnicos para as bombas. O texto detalha a adequação dos equipamentos e estabelece critérios para classificar infrações e aplicar penalidades. Substituir uma bomba com fraude comprovada não elimina as demais sanções previstas em lei. Cerca de 96% das aproximadamente 130 mil bombas existentes no país ainda precisam ser modernizadas. Fiscalização e denúncias O Inmetro e a ANP (Agência Nacional do Petróleo, Gás Natural e Biocombustíveis) devem atuar de forma coordenada e trocar dados. As ações incluem a verificação das bombas, de possíveis manipulações eletrônicas e da qualidade dos combustíveis. Consumidores podem denunciar suspeitas à Ouvidoria do Inmetro pelo endereço gov.br/inmetro/ouvidoria. O telefone é 0800 285 1818, com ligação gratuita de telefone fixo, de segunda a sexta-feira, das 8h às 16h30. Prejuízos estimados Um levantamento da FGV (Fundação Getulio Vargas) Energia, feito a pedido do Instituto Combustível Legal, estimou perdas com fraudes de quantidade nas bombas. Os valores foram de R$ 970 milhões em 2019 e R$ 899 milhões em 2020. O mesmo estudo estimou perdas tributárias de R$ 13,8 bilhões no setor em 2020. Também calculou R$ 9,5 bilhões em prejuízos operacionais naquele ano, incluindo perdas relacionadas a outras irregularidades.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Visor nas bombas: comissão da Câmara rejeita projeto de lei",
+          "url": "https://www.brasilpostos.com.br/noticias/equipamentos-operacao/visor-nas-bombas-de-combustivel-comissao-rejeita-2026",
+          "dominio": "brasilpostos.com.br",
+          "data": "Thu, 17 Dec 2026 09:53:37 GMT",
+          "trecho": "Visor nas bombas de combustível: comissão da Câmara rejeita projeto Segundo a Agência iNFRA, o parecer do relator, deputado Julio Lopes (PP-RJ), foi aprovado pela comissão nesta terça-feira, 15. A proposta é da deputada Erika Kokay (PT-DF) e busca prevenir fraudes metrológicas e práticas abusivas, como o golpe da bomba baixa, em que o mostrador indica um volume maior do que o entregue ao veículo. O projeto também determina a substituição das bombas fraudadas e cria um mapa público da ANP, atualizado com os resultados das fiscalizações nos postos. [...] Equipamentos e produtos para o seu posto Resumo Toggle Por que o visor nas bombas foi rejeitado? O visor nas bombas foi rejeitado porque o relator considerou a medida “ineficaz, tecnicamente inviável, insegura e redundante” diante das regras que já existem. Julio Lopes citou a migração para bombas medidoras criptografadas de nova geração, ",
+          "completo": "Visor nas bombas de combustível: comissão da Câmara rejeita projeto Foto de Redação Brasil Postos Redação Brasil Postos O visor nas bombas de combustível, que deixaria o fluxo do produto visível para o motorista durante o abastecimento, foi rejeitado pela Comissão de Indústria, Comércio e Serviços da Câmara em 15 de dezembro. O PL 2.578/2026 ainda passa por outras três comissões. Para o posto, o recado é que o combate à bomba baixa segue apoiado na bomba criptografada, na selagem digital e na aferição. Segundo a Agência iNFRA, o parecer do relator, deputado Julio Lopes (PP-RJ), foi aprovado pela comissão nesta terça-feira, 15. A proposta é da deputada Erika Kokay (PT-DF) e busca prevenir fraudes metrológicas e práticas abusivas, como o golpe da bomba baixa, em que o mostrador indica um volume maior do que o entregue ao veículo. O projeto também determina a substituição das bombas fraudadas e cria um mapa público da ANP, atualizado com os resultados das fiscalizações nos postos. Lista da Brasil Postos para provar que a bomba está certa: Loja Virtual Brasil Postos Equipamentos e produtos para o seu posto Encontre soluções especializadas para abastecimento, armazenamento, medição, segurança e operação. Acessar a Loja Virtual → Compre online ou solicite uma cotação. - Aferição com a medida padrão de 20 litros em cada bico, com data, hora e resultado anotados. - Lacres e selos do Inmetro conferidos, sem sinal de violação. - Última verificação do Inmetro ou do Ipem guardada e fácil de mostrar ao fiscal. - Frentista treinado para fazer o teste na frente do cliente quando ele pedir. Resumo Toggle Por que o visor nas bombas foi rejeitado? O visor nas bombas foi rejeitado porque o relator considerou a medida “ineficaz, tecnicamente inviável, insegura e redundante” diante das regras que já existem. Julio Lopes citou a migração para bombas medidoras criptografadas de nova geração, a certificação e a selagem digital dos equipamentos, a obrigação já vigente de substituir as bombas fraudadas e a fiscalização integrada entre ANP, Inmetro, Procons e órgãos fazendários. Na avaliação do relator, o visor não acrescenta proteção a esse conjunto. O projeto do visor nas bombas foi arquivado? Não, o projeto não foi arquivado. Depois da Comissão de Indústria, Comércio e Serviços, o PL 2.578/2026 ainda deve passar pela Comissão de Minas e Energia, pela Comissão de Defesa do Consumidor e pela Comissão de Constituição e Justiça e de Cidadania. A rejeição em uma comissão pesa no debate, mas o texto continua em tramitação, e a ideia do mapa público das fiscalizações também segue em discussão dentro dele. O que o posto deve fazer na pista? O posto deve tratar a aferição como prova a seu favor. A campanha contra a bomba baixa na TV leva o cliente a pedir o teste do balde, e as fiscalizações seguem ativas: o Ipem/RN barrou 172 equipamentos, como o blog mostrou ao noticiar as bombas de combustível reprovadas em fiscalização. Registro de aferição em dia, lacres íntegros e equipe preparada reduzem o risco de autuação e de reclamação. As placas e informações obrigatórias da pista estão resumidas na Cartilha ANP. Se a bomba do posto já passou da hora de trocar, compare modelos e preços de fábrica em bombas de combustível para postos na Brasil Postos. Perguntas frequentes O que propõe o PL 2.578/2026? Exigir que o fluxo de combustível fique visível e transparente para o motorista durante o abastecimento, substituir as bombas fraudadas e criar um mapa público da ANP com os resultados das fiscalizações. Por que a comissão rejeitou o visor nas bombas? O relator, Julio Lopes, considerou a medida ineficaz, tecnicamente inviável, insegura e redundante diante das bombas criptografadas, da selagem digital e da fiscalização integrada já existentes. O projeto foi arquivado? Não. Ele ainda passa pelas comissões de Minas e Energia, de Defesa do Consumidor e de Constituição e Justiça da Câmara. Como o posto prova que a bomba está certa? Com aferição regular usando a medida padrão de 20 litros, registro dos resultados, lacres do Inmetro íntegros e frentista pronto para fazer o teste diante do cliente. Fonte: Agência iNFRA, Ana Luísa Egues e Gabriel Vasconcelos, 15/12/2026 — Comissão reprova ideia de visor nas bombas de combustível Leia também: Alta abusiva de combustível: Senacon multa 18 postos em R$ 3,1 milhões e Assalto a posto no Piauí: grupo armado faz dois roubos em 30 minutos na BR-316. Imagem ilustrativa gerada por inteligência artificial para Brasil Postos. Ecobrasil Tanques e Reservatórios Direto do fabricante Armazenamento para sua operação Faça a cotação de tanques aéreos e subterrâneos Encontre a configuração adequada para armazenar combustível e solicite sua cotação diretamente com o fabricante. Direto do fabricante Calibrador digital para o seu posto Faça a cotação do Calibrador Digital de Pneus PNT 5 Modelo indicado para postos de combustíveis, com operação rápida, segura e precisa. Consulte as condições para equipar o seu posto. Cotar calibra",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Cerco ao uso do setor de combustveis pelo crime organizado desloca crime para etanol hidratado - Federao Nacional do Comrcio de Combustveis e de Lubrificantes",
+          "url": "https://www.fecombustiveis.org.br/noticia/cerco-ao-uso-do-setor-de-combustiveis-pelo-crime-organizado-desloca-crime-para-etanol-hidratado/266692",
+          "dominio": "fecombustiveis.org.br",
+          "data": "Thu, 17 Dec 2026 10:00:00 GMT",
+          "trecho": "Cerco ao uso do setor de combustveis pelo crime organizado desloca crime para etanol hidratado Mais de um ano depois da Operao Carbono Oculto, que revelou a dimenso do uso do setor de combustveis pelo crime organizado, entidades e levantamentos internos da indstria apontam recuo das fraudes em gasolina e diesel e forte alta na arrecadao nos estados. Segundo representantes do setor, porm, o cerco deslocou parte da ilegalidade para o etanol hidratado, e h cobrana pela aprovao de projetos importantes no Congresso para 2027. [...] O n do etanol Se a ofensiva avanou sobre gasolina e diesel, reforada pela monofasia do ICMS aprovada em 2022, que cortou em mais de um tero a sonegao nos dois derivados, segundo o ICL, o mercado ilcito migrou para novas brechas. Mrcio Couto aponta que, com o fim do “passeio do combustvel” entre estados, quadrilhas intensificaram fraudes operacionais e a aquisio de ",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Formulação de combustível: comissão aprova proibição em lei",
+          "url": "https://www.brasilpostos.com.br/noticias/fiscalizacao-legislacao/formulacao-de-combustivel-proibicao-camara-2026",
+          "dominio": "brasilpostos.com.br",
+          "data": "Thu, 17 Dec 2026 09:53:36 GMT",
+          "trecho": "Formulação de combustível: comissão da Câmara aprova proibição em lei Redação Brasil Postos A formulação de combustível, que produz gasolina e diesel só pela mistura de correntes de derivados de petróleo, pode ser proibida em lei. A Comissão de Minas e Energia da Câmara aprovou em 16 de dezembro o PL 4257/2024, que leva a proibição para a Lei do Petróleo. Para o posto, o tema é a origem do produto que chega ao tanque: a ANP associou a atividade a fraude fiscal, adulteração e combustível fora de especificação. [...] Por que as refinarias entraram na discussão? O parecer anterior do relator, de 8 de dezembro, deixava as refinarias misturar correntes sem que isso contasse como formulação. O Instituto Combustível Legal, que reúne distribuidoras, viu brecha para fraude; a RefinaBrasil, das refinarias privadas, defendeu aquele texto. A versão aprovada saiu sem essa exceção. [...] Perguntas fre",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Postos terão bombas de combustível com proteção contra fraude; veja o que muda para o motorista",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTFE5UGowY3ByVmhGSWNiWFY3SXlzSGkwV29YRDk5elQtOVlPOUdyb0NMZG9tYkg3VnBVeEZTMUh0d1pRZ0psUlcxb3AtMk5MZjhjOHBqUkhoNllkQnVISkZuSGh2d1dISEhZTGl2RTlNaEotS2pNdkZBTTBzQlFLanBFWjVzaFFsOW5zZGtDQ2hpN1FLVFU5Sko0elpIdnhnemt1QlhnLXdoT3ZXSHBqcGxUUGtiVEtRVXY4WENzYWVmWkpfVmRYTHI1UWVYR1hiTGNZd3RzcjVuMTU3SUdCTdIB7wFBVV95cUxNcWc1R1VCOUQ4eFR1X2N6V1hBRzZqb1V4cHlteTk0VlBmaEFqX2ptMXBBQ0lyT2ZjT1lmZUd4STJfRno1ZTVxWmctT1RlVU1xdkNwUTBfN1RpcXFla21YZzlSM01fZ3FWaTVWQUdnS3RDLTRQbDBLem9EODBWV2EtdmZ4VmVzYkJ0eDgyak1lZGZWS1V5Z2szcVY5c2NYZlNBYm9BeHkxTnpzY1ZGcWM1c0ZCekM4SV9UdFl3N2s5cGh4VmtnU1g5Y3NjTFhzaVljX1BFaDlrT1RBaWRvaC1YeFlvaENidmJ1VmF3SjFRQQ?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-24",
+          "trecho": "Postos terão bombas de combustível com proteção contra fraude; veja o que muda para o motorista",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Fraude na bomba de combustível pode custar R$ 1,5 milhão ao posto; veja o que muda",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY1pOaGN1ZWxQZlB3eGhaRmhTcTNnNmh2aE1qNmQ0RnlGSTdFU3Jxb2FiNmN4bmF2RXJGeEFkTThGREZDMWxrZ0NLeHNpTWJoWVZBQk1wUEhydTNDVGFmdWthZFl1MXQzSE1ReFVmZ1dxSGd5Z3VEREZqV0ZpYm12S1ZQcnU2akRpbkVKUi1XdHRKNGpWeU9LMVBLUWhocDQ4ZEVzRWpPOWN4azcwX1RGTzFlVFF0bkNSRVZuMA?oc=5",
+          "dominio": "gurudoscarros.com.br",
+          "data": "2026-12-22",
+          "trecho": "Fraude na bomba de combustível pode custar R$ 1,5 milhão ao posto; veja o que muda",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Bombas de combustível terão proteção contra fraude; veja como o motorista poderá conferir",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOWdOUWtkTjVYbUJmRWh5cnAxRGZNT0F4b3FjRWhUS2V5bjVJNG1fTGZmdjI2WElaSjRMMDhGR0duMWtOdHQxc3gzRFludm16Y2JLZHE0dm5WMmUta2ZIdlFWT1BlUUl0MUxSNG5pYkoybzhSa1NuT05aR2hlcEVJcVBTX1lmSEhLNEtEQkVOTHJtVk5rNWl6b0NMLTJVeGo0UlJxNQ?oc=5",
+          "dominio": "diariodenoticias.com.br",
+          "data": "2026-12-24",
+          "trecho": "Bombas de combustível terão proteção contra fraude; veja como o motorista poderá conferir",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Bombas de combustível terão novas regras contra fraudes até 2031; veja o que muda",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYXlWbHJPeFdqNEdrQkY4YXM1MXVGYnVkU2lWZEMtS2hSaHJqaVZSLW1ENXNQSzNqMXFGdXc1Und3WWR0eUJSMU81XzFSREFjYmZDVC0ySUhVWnAzcnpRVC14eTU1Nl9QRWNsVC1nQnNuWmVzemJla2VmNXFPMXdTLW1fQXRyU2c0RVlQdHEzaHBHdGJhUmlYbjNQLWZsRGhQbGpQaTlxRW4tNjdRT2NweTBSaS1fVXhfeFE?oc=5",
+          "dominio": "redeondadigital.com.br",
+          "data": "2026-12-24",
+          "trecho": "Bombas de combustível terão novas regras contra fraudes até 2031; veja o que muda",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Remédio de alto custo contra 5 tipos de câncer pode chegar ao SUS",
+      "veiculo": "Agência Brasil",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRUFSY1NaQ1F5VGk2d2NzRHdCYTV1RTIyMXBiLXZTLUdkWnQtWFEzMTVHNWM5eEdtMExXOTFsbFBxUC1scUEtODJnRDYxLUZSMVJOTGllS3Y0akUwbm9kdV9zN0I4anNWVnpwamlTRHpNNE4wUDBqdWsyV0FsVTVBdEJQVWl0ZVh1WEVhaHZOR3JlYlBLUUE0Vm44TWVjeGR2M2tDSXBNbHVKRlV3WFhLb2pJMFlldnFFTlVQSQ?oc=5",
+      "assunto": "Remédio de alto custo contra câncer pode ser integrado ao SUS",
+      "editoria": "saúde e ciência",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Ministério da Saúde incorporou ao SUS o succinato de ribociclibe, comprimido usado depois da cirurgia para reduzir o risco de o câncer de mama voltar.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "otempo.com.br",
+              "Veja"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A decisão está formalizada na Portaria SCTIE/MS nº 79/2026, publicada na terça-feira (15).",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O medicamento é destinado a adultos com câncer de mama inicial do tipo receptor hormonal positivo e HER2 negativo (RH+/HER2-), com linfonodo positivo e alto risco de recorrência.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Pelo Decreto 7.646/2011, o SUS tem até 180 dias, contados a partir da publicação, para efetivar a oferta da tecnologia incorporada.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Ministério da Saúde incorporou ao SUS o medicamento succinato de ribociclibe para o tratamento pós-cirúrgico de pacientes com subtipo específico de câncer de mama, conforme portaria publicada em dezembro de 2026.",
+        "ressalvas": "A incorporação não é imediata na farmácia do hospital, havendo um prazo legal de até 180 dias para a efetivação da oferta pelo SUS.",
+        "lados": "",
+        "data_do_fato": "15/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, está plenamente respaldada pelas fontes primárias e oficiais citadas, e atende a todos os critérios de checagem do Giro 60.",
+        "ajustes": [
+          "rebaixei \"A decisão está formalizada na Portaria SCTIE/MS nº…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"O medicamento é destinado a adultos com câncer de …\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"Pelo Decreto 7.646/2011, o SUS tem até 180 dias, c…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "SUS aprova 2º remédio contra a volta do câncer de mama, mas parte das pacientes que a bula cobre fica de fora",
+          "url": "https://www.otempo.com.br/saude-e-bem-estar/2026/12/18/sus-aprova-2o-remedio-contra-a-volta-do-cancer-de-mama-mas-parte-das-pacientes-que-a-bula",
+          "dominio": "otempo.com.br",
+          "data": "Fri, 18 Dec 2026 11:47:04 GMT",
+          "trecho": "O Ministério da Saúde incorporou ao SUS o succinato de ribociclibe, comprimido usado depois da cirurgia para reduzir o risco de o câncer de mama voltar. A decisão está na Portaria SCTIE/MS nº 79/2026, de terça-feira (15), e chega um ano depois de o SUS ter aprovado um remédio da mesma família, o abemaciclibe, para o mesmo grupo de pacientes. [...] O que muda em relação ao remédio que já existia O comprimido é tomado uma vez por dia, por 21 dias seguidos, com sete dias de pausa, conforme descrito no relatório. A conta do governo também pesou: na análise apresentada à comissão antes da consulta pública, a incorporação geraria economia ao SUS, de R$ 27,7 milhões a R$ 49,4 milhões em cinco anos, conforme o quanto o remédio fosse usado. [...] O ribociclibe não é novo no SUS: desde 2021 ele é oferecido para o câncer de mama avançado ou metastático do mesmo subtipo. A novidade é o uso logo depo",
+          "completo": "O Ministério da Saúde incorporou ao SUS o succinato de ribociclibe, comprimido usado depois da cirurgia para reduzir o risco de o câncer de mama voltar. A decisão está na Portaria SCTIE/MS nº 79/2026, de terça-feira (15), e chega um ano depois de o SUS ter aprovado um remédio da mesma família, o abemaciclibe, para o mesmo grupo de pacientes. Em novembro, o ministério já tinha atualizado o tratamento do câncer de mama HER2 positivo, outro subtipo da doença; nos EUA, a novidade do mês foi uma terapia hormonal para a doença em estágio inicial. A incorporação, porém, não vale para todas as pacientes que a bula do remédio cobre, e o comprimido não chega aos hospitais no dia seguinte à portaria. Seguir no Google Quem tem direito e quem fica de fora Pela decisão do SUS, o ribociclibe, associado a um inibidor de aromatase não esteroide (como anastrozol ou letrozol), é para adultos com câncer de mama inicial do tipo receptor hormonal positivo e HER2 negativo (RH+/HER2-), com linfonodo positivo, ou seja, quando a doença já atingiu os gânglios da axila, e com alto risco de recorrência. Esse subtipo RH+/HER2- responde por cerca de 70% dos casos de câncer de mama, segundo o relatório da Conitec, a comissão que avalia o que entra no SUS. A bula aprovada pela Anvisa em setembro de 2025 é mais ampla: fala em câncer de mama precoce em estágio II e III com alto risco de recorrência, sem exigir que os linfonodos estejam comprometidos. A diferença existe porque a Conitec só avalia a indicação pedida pelo fabricante, e a Novartis pediu a incorporação apenas para os casos com linfonodo positivo. Quem tem alto risco mas linfonodo negativo continua sem o remédio pelo SUS para esse uso. Para mulheres na pré ou perimenopausa, a bula determina que o inibidor de aromatase seja combinado com um medicamento que bloqueia a produção de hormônios pelos ovários (agonista de LHRH). Os critérios de acesso exatos ainda serão definidos no protocolo clínico do Ministério da Saúde para o câncer de mama. Do \"não\" ao \"sim\" em seis meses Em 17 de junho, na 152ª reunião da Conitec, a comissão tinha recomendado a não incorporação. O motivo, segundo o relatório: a comparação com o abemaciclibe, que já estava aprovado no SUS, era indireta, com incertezas metodológicas e alto risco de viés, e o modelo econômico tratava o ribociclibe só como substituto, não como opção a mais. Na mesma discussão, um especialista ouvido pela comissão defendeu as duas opções para que o tratamento possa ser ajustado ao perfil e à tolerância de cada paciente. O tema passou pela consulta pública nº 61, de 29 de julho a 17 de agosto, e voltou à comissão. A recomendação final (relatório nº 1171) foi favorável, e a portaria de incorporação saiu nesta semana, segundo a lista de recomendações da Conitec. O que muda em relação ao remédio que já existia Na análise da Conitec, ribociclibe com inibidor de aromatase e abemaciclibe com terapia hormonal tiveram benefício parecido em tempo de vida sem piora da doença e sem metástase. O ribociclibe teve menos risco de diarreia e de queda das células de defesa, e mais risco de toxicidade no fígado. A própria comissão ressalva que os dados não bastam para dizer que um é superior ao outro. Na prática, a paciente que não tolera um passa a ter outro caminho. O comprimido é tomado uma vez por dia, por 21 dias seguidos, com sete dias de pausa, conforme descrito no relatório. A conta do governo também pesou: na análise apresentada à comissão antes da consulta pública, a incorporação geraria economia ao SUS, de R$ 27,7 milhões a R$ 49,4 milhões em cinco anos, conforme o quanto o remédio fosse usado. O ribociclibe não é novo no SUS: desde 2021 ele é oferecido para o câncer de mama avançado ou metastático do mesmo subtipo. A novidade é o uso logo depois da cirurgia, para evitar que a doença volte. Quando chega A incorporação não é imediata na farmácia do hospital. Pelo Decreto 7.646/2011, o SUS tem até 180 dias, a contar da publicação, para efetivar a oferta de uma tecnologia incorporada. No caso do ribociclibe, o prazo vai até meados de junho de 2027. O que fazer Quem trata câncer de mama RH+/HER2- com linfonodo positivo no SUS deve conversar com o oncologista do centro de tratamento (Unacon ou Cacon) sobre a indicação. O remédio é dado junto com a hormonioterapia, e a escolha entre ribociclibe e abemaciclibe depende do perfil e da tolerância de cada paciente.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Avanços na saúde em 2026: Brasil reduz infecções e soma cirurgias - Boa Notícia Brasil",
+          "url": "https://boanoticiabrasil.com.br/empreendedorismo/avancos-na-saude-brasil-2026",
+          "dominio": "boanoticiabrasil.com.br",
+          "data": "Fri, 18 Dec 2026 22:22:18 GMT",
+          "trecho": "Novos medicamentos contra o câncer chegam ao SUS O acesso a tratamentos oncológicos ganhou novas alternativas em outubro, quando o Ministério da Saúde iniciou a oferta de nove medicamentos contra o câncer pelo SUS em todas as regiões brasileiras. Os produtos atendem diferentes tipos de câncer, incluindo tumores de mama, próstata e pulmão, além de linfomas. [...] Parte desses medicamentos já havia passado pelo processo de incorporação ao SUS, mas ainda não estava disponível nos serviços de saúde. O início da oferta representa, portanto, uma etapa importante para o acesso efetivo aos tratamentos. Em dezembro, uma nota técnica do Ministério da Saúde também estabeleceu novas ofertas e indicações terapêuticas para medicamentos destinados ao tratamento de câncer de mama, rim, estômago e outras doenças oncológicas. [...] Outro marco ocorreu em outubro, quando a radioterapia pelo SUS chegou a to",
+          "completo": "A redução dos casos de dengue, o crescimento do número de cirurgias eletivas e a oferta de novos medicamentos contra o câncer estão entre os principais avanços na saúde registrados pelo Brasil em 2026. O ano também foi marcado por conquistas na proteção infantil e no desenvolvimento de tecnologias nacionais. Entre janeiro e outubro, os casos prováveis de dengue diminuíram 67% em relação ao mesmo período de 2025, consolidando dois anos consecutivos de tendência de redução da doença. Na assistência médica, o Sistema Único de Saúde (SUS) realizou mais de 7,5 milhões de cirurgias eletivas somente no primeiro semestre, com crescimento de 8% na comparação anual. A saúde brasileira também ganhou novas alternativas de tratamento e prevenção, enquanto pesquisadores avançaram no desenvolvimento de vacinas produzidas integralmente no país. Avanços na saúde em 2026 incluem redução de doenças infecciosas O Brasil passou de 1,5 milhão de casos prováveis de dengue entre janeiro e outubro de 2025 para 489,1 mil no mesmo período de 2026, segundo o Ministério da Saúde. A redução também alcançou outras doenças transmitidas pelo mosquito Aedes aegypti. Até 26 de setembro, os registros de chikungunya diminuíram 43%, enquanto os de Zika recuaram 35%, na comparação com o mesmo período do ano anterior. Outro resultado importante ocorreu no combate à malária. Até 8 de dezembro, o país contabilizou 95,6 mil casos da doença. O balanço divulgado pelo Ministério da Saúde aponta a possibilidade de 2026 terminar com o menor número de registros dos últimos 48 anos. Entre as estratégias adotadas estão o acesso a testes rápidos, a busca ativa de pacientes e a utilização da tafenoquina, medicamento que ajuda a prevenir novas manifestações da malária. Vacinação e prevenção fortalecem a saúde infantil A proteção dos bebês contra infecções respiratórias está entre os destaques da saúde pública em 2026. O Brasil registrou uma redução de 44,2% nos casos graves associados ao vírus sincicial respiratório (VSR) entre crianças menores de seis meses. As mortes relacionadas ao vírus nessa faixa etária também diminuíram 38,6%, na comparação entre 2025 e 2026. Em dezembro, a vacinação de gestantes contra o VSR completou um ano de oferta pelo SUS, superando a marca de dois milhões de mulheres imunizadas.Saúde O país também avançou na prevenção de infecções transmitidas de mães para filhos. Em dezembro, 104 municípios, 12 estados e o Distrito Federal receberam reconhecimento pelos resultados alcançados nessa área. Segundo a Organização Pan-Americana da Saúde (OPAS), os territórios que possuem certificação de eliminação ou selos de boas práticas reúnem atualmente 180,8 milhões de habitantes. A prevenção do câncer também ganhou reforço em dezembro, quando o SUS retirou o limite máximo de idade para a vacinação contra HPV em pessoas que vivem com HIV e usuários da PrEP. SUS registra crescimento no atendimento especializado O crescimento das cirurgias pelo SUS representou 608 mil procedimentos a mais no primeiro semestre de 2026, em comparação com os seis primeiros meses de 2025. O aumento ocorreu em 19 estados e no Distrito Federal. Entre os maiores crescimentos estão Ceará (29%), Piauí (25%), Rondônia (23%) e Mato Grosso (23%). O atendimento especializado também passou a contar com novos formatos de assistência. Até agosto, o SUS realizou mais de 1,31 milhão de Ofertas de Cuidados Integrados , modelo que reúne consultas, exames e outras etapas do atendimento em um mesmo fluxo assistencial. As unidades móveis de atendimento contribuíram para atender demandas específicas em municípios brasileiros. Em Ribeirão Preto (SP), por exemplo, as carretas atenderam a fila de cirurgias de catarata . Em Atibaia (SP), atenderam a demanda por tomografias. Novos medicamentos contra o câncer chegam ao SUS O acesso a tratamentos oncológicos ganhou novas alternativas em outubro, quando o Ministério da Saúde iniciou a oferta de nove medicamentos contra o câncer pelo SUS em todas as regiões brasileiras. Os produtos atendem diferentes tipos de câncer , incluindo tumores de mama, próstata e pulmão, além de linfomas. Parte desses medicamentos já havia passado pelo processo de incorporação ao SUS, mas ainda não estava disponível nos serviços de saúde. O início da oferta representa, portanto, uma etapa importante para o acesso efetivo aos tratamentos. Em dezembro, uma nota técnica do Ministério da Saúde também estabeleceu novas ofertas e indicações terapêuticas para medicamentos destinados ao tratamento de câncer de mama, rim, estômago e outras doenças oncológicas. Outro marco ocorreu em outubro, quando a radioterapia pelo SUS chegou a todas as unidades da federação, após o início dos atendimentos no primeiro serviço público de radioterapia de Roraima. Ciência brasileira avança no desenvolvimento de vacinas O desenvolvimento de tecnologias nacionais também marcou os avanços da medicina brasileira em 2026. A Fundação Oswaldo Cruz (Fiocruz) avançou no desenvolvimento da primeira vacina ",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Família coloca terrenos à venda e faz vaquinha para custear tratamento contra câncer avançado de dona de loja em Brusque",
+          "url": "https://omunicipio.com.br/saude/familia-coloca-terrenos-a-venda-e-faz-vaquinha-para-custear-tratamento-contra-cancer-avancado-de-dona-de-loja-em-brusque",
+          "dominio": "omunicipio.com.br",
+          "data": "Fri, 18 Dec 2026 14:33:37 GMT",
+          "trecho": "Família coloca terrenos à venda e faz vaquinha para custear tratamento contra câncer avançado de dona de loja em Brusque Valor total das quatro primeiras doses da medicação ultrapassa R$ 600 mil O orçamento apresentado à família é de R$ 156.130,31 por aplicação. Para os quatro primeiros ciclos, o custo estimado chega a R$ 624.521,24. Diante da rápida evolução da doença, a família iniciou a campanha para arrecadar recursos enquanto busca alternativas para obter o tratamento pelo Sistema Único de Saúde (SUS), inclusive pela via judicial.",
+          "completo": "Família coloca terrenos à venda e faz vaquinha para custear tratamento contra câncer avançado de dona de loja em Brusque Valor total das quatro primeiras doses da medicação ultrapassa R$ 600 mil Brusque Uma família de Brusque organiza uma vaquinha para ajudar a custear o tratamento oncológico de Adriana Pavesi Klein, de 49 anos, diagnosticada com melanoma metastático em estágio 4. A doença já atingiu diferentes regiões do corpo, incluindo parede abdominal, linfonodos e pulmões. Mais recentemente, também foram identificadas metástases no cérebro. A mobilização foi organizada pelo filho dela, Felipe Klein, diante da necessidade de iniciar a imunoterapia com urgência. Ele conversou com o jornal O Município na manhã desta sexta-feira, 18. O tratamento indicado pela equipe médica combina os medicamentos ipilimumabe e nivolumabe. O orçamento apresentado à família é de R$ 156.130,31 por aplicação. Para os quatro primeiros ciclos, o custo estimado chega a R$ 624.521,24. Diante da rápida evolução da doença, a família iniciou a campanha para arrecadar recursos enquanto busca alternativas para obter o tratamento pelo Sistema Único de Saúde (SUS), inclusive pela via judicial. Além da vaquinha, os familiares também colocaram terrenos à venda por valores abaixo do mercado, na tentativa de reunir o dinheiro necessário para custear as medicações. Primeira aplicação já foi paga Segundo Felipe, a família conseguiu custear a primeira aplicação da imunoterapia utilizando cartões de crédito. A vaquinha tem como objetivo arrecadar dinheiro para as próximas doses e ajudar a reorganizar as finanças após o primeiro pagamento. Adriana já deu entrada no SUS e tem uma consulta prevista com uma médica oncologista do Hospital Azambuja para quarta-feira, 23. Enquanto você lê isso, uma notícia está chegando no grupo de WhatsApp do jornal. Entre agora e não perca nenhum conteúdo. Não fique de fora! A expectativa é conseguir a indicação do tratamento pelo serviço público. Paralelamente, a família conversa com um advogado sobre a possibilidade de recorrer à Justiça para garantir o acesso à medicação. O receio é que a espera pelos trâmites administrativos e judiciais comprometa o início e a continuidade do tratamento. Conforme Felipe, esse processo pode levar meses, enquanto a doença apresenta progressão acelerada. Diagnóstico e evolução da doença De acordo com o relatório médico encaminhado ao jornal, Adriana começou a investigar um nódulo na região abdominal em junho deste ano. Inicialmente, a alteração foi tratada como uma possível lesão benigna. No entanto, após o crescimento da massa, novos exames e biópsias foram realizados. Em dezembro, os exames anatomopatológicos confirmaram melanoma na parede abdominal e em um linfonodo da axila esquerda. Tomografias também identificaram múltiplos nódulos pulmonares compatíveis com metástases. A ressonância magnética do encéfalo foi solicitada para complementar o estadiamento da doença. Segundo informações repassadas pela família, também foram identificadas metástases cerebrais. O relatório médico classifica o quadro como melanoma metastático em estágio 4 e destaca a progressão acelerada da doença, com comprometimento da musculatura abdominal. O documento recomenda prioridade na avaliação e na viabilização do tratamento sistêmico. Além da imunoterapia, Adriana poderá precisar de outros procedimentos, como radioterapia ou terapia-alvo, dependendo da evolução clínica e dos resultados dos exames que ainda estão pendentes. Como ajudar A vaquinha foi criada por Felipe Klein para reunir recursos destinados ao tratamento da mãe. A família disponibilizou laudos médicos, exames e orçamentos para comprovar a situação e apresentar os custos envolvidos. Quem puder contribuir pode realizar uma doação de qualquer valor por meio da campanha organizada pela família ( link da vaquinha aqui ). Já para saber mais sobre os valores que a família possui para vender basta entrar em contato com Modestino, esposo de Adriana, através do telefone: (47) 99192-9153. Também é possível ajudar com valores doados diretamente para o pix de Adriana. A chave é aleatória: 03dcfb95-db94-43e4-9162-50bf8a765fa4 A família também pede que a campanha seja compartilhada para alcançar mais pessoas e ampliar a arrecadação. Adriana é natural de Timbó e proprietária da loja Móveis Modesto, localizada no bairro Águas Claras, em Brusque.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Tecvayli, Talvey e Elrexfio no mieloma: o plano paga?",
+          "url": "https://bemadv.com/blog/tecvayli-talvey-elrexfio-mieloma-multiplo-plano-de-saude",
+          "dominio": "bemadv.com",
+          "data": "Fri, 18 Dec 2026 00:00:00 GMT",
+          "trecho": "A resposta curta Segundo parecer técnico da Agência Nacional de Saúde Suplementar (ANS) de 2024, a quimioterapia ambulatorial abrange o remédio contra o câncer aplicado sob supervisão de profissional, em estabelecimento de saúde, qualquer que seja a via ou a classe. Por isso, a nosso ver, dentro da bula, a negativa por \"fora do rol\" ou \"uso domiciliar\" não se sustenta. A briga difícil é a do uso fora da bula. Nada disso garante resultado. [...] Por que a cobertura vem da quimioterapia A nosso ver, o rol não precisa citar pelo nome cada remédio contra o câncer aplicado em clínica ou hospital. O Parecer Técnico nº 21/GCITS/GGRAS/DIPRO/2024, da ANS, diz que o plano ambulatorial garante a quimioterapia oncológica ambulatorial: remédios para o câncer administrados sob supervisão direta de profissionais em estabelecimento de saúde, qualquer que seja a via e a classe, e os remédios para os efei",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Saúde | VEJA",
+          "url": "https://veja.abril.com.br/saude",
+          "dominio": "veja.abril.com.br",
+          "data": "Thu, 17 Dec 2026 18:00:00 GMT",
+          "trecho": "Saúde As frutas e legumes que lideram o ranking de irregularidades no uso de agrotóxicos no Brasil ‘Me sinto privilegiada’, diz paciente que usa remédio contra volta do câncer de mama incorporado pelo SUS ‘Me sinto privilegiada’, diz paciente que usa remédio contra volta do câncer de mama incorporado pelo SUS O que está em jogo com a proibição das canetas manipuladas",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Mais de dois mil desalojados após temporais em São Paulo.",
+    "gancho_tela": "Temporais em São Paulo",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Olha só: fortes temporais atingiram o estado de São Paulo, deixando mais de dois mil desalojados e dezenas de desabrigados. A Defesa Civil registrou alagamentos e deslizamentos, e a Marginal Tietê teve trechos interditados na capital.",
+        "tela": "Temporais em São Paulo",
+        "editoria": "Brasil",
+        "destaque": "2 mil desalojados",
+        "imagens": [
+          "flooded street in sao paulo",
+          "heavy rain traffic brazil"
+        ],
+        "imagem_ia": "a flooded street in a brazilian city with cars passing slowly through water under heavy rain, overcast sky",
+        "contexto": "",
+        "imagem_prompt": "flooded street in sao paulo"
+      },
+      {
+        "noticia": 2,
+        "fala": "E tem mais: o prazo para sacar o abono salarial do PIS e Pasep termina em trinta de dezembro. Segundo o Ministério do Trabalho, mais de duzentos e sessenta e cinco mil trabalhadores ainda não retiraram o benefício, somando duzentos e noventa e um vírgula um milhões de reais disponíveis.",
+        "tela": "Abono PIS/Pasep acaba dia 30",
+        "editoria": "economia",
+        "destaque": "R$ 291 mi",
+        "imagens": [
+          "brazilian real banknotes",
+          "working man at bank counter"
+        ],
+        "imagem_ia": "a brazilian worker looking at a smartphone app with bank notifications, modern office interior with soft lighting",
+        "contexto": "disponíveis para saque até o dia trinta",
+        "imagem_prompt": "brazilian real banknotes"
+      },
+      {
+        "noticia": 5,
+        "fala": "Na saúde, o boletim InfoGripe da Fiocruz aponta alta nos casos graves de covid-19. O crescimento foi registrado em treze estados e no Distrito Federal, sem indicação de risco de cenário de pandemia.",
+        "tela": "Alta de covid no Brasil",
+        "editoria": "saúde e ciência",
+        "destaque": "13 estados",
+        "imagens": [
+          "hospital exterior brazil",
+          "medical research laboratory"
+        ],
+        "imagem_ia": "a medical laboratory in Brazil with scientific equipment on a clean steel counter, bright soft lighting",
+        "contexto": "e o Distrito Federal registram alta",
+        "imagem_prompt": "hospital exterior brazil"
+      }
+    ],
+    "titulo": "Temporais em São Paulo e prazo do PIS | Giro 60",
+    "descricao": "Confira as principais notícias da manhã: os temporais em São Paulo, o prazo final para o saque do abono salarial do PIS e Pasep, e a alta de covid.",
+    "pergunta": "Você foi afetado pelas chuvas em São Paulo? 👇",
+    "hashtags": [
+      "saopaulo",
+      "chuvas",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 60,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-24T08:37:25.356Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-24T08:41:42.518Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-24T08:43:09.256Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-24T08:43:17.320Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-24T08:43:17.324Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-24T08:43:17.324Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (2 problemas)",
+      "ajustar (2 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-24T08:43:17.320Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-24T08:43:17.324Z",
+  "producao_pedida": "2026-12-24T08:43:17.324Z"
+}
