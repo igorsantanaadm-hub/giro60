@@ -253,5 +253,8 @@ palavras_proibidas:
 # Para tirar um estilo, apague o nome da lista. Para voltar ao visual antigo em tudo: ativo: false
 estilos:
   ativo: true
-  lista: [natural, jornal, risografia, gravura, planta, camadas, colagem, quadrinho, cordel, aquarela, papel3d]
+  lista: [natural, jornal, risografia, gravura, planta, camadas, colagem, quadrinho, cordel, aquarela, papel3d, bonecos, palco, pecas3d]
   folga_papel3d_min: 90          # o papel 3D demora: só entra se faltar mais que isso (em minutos) para publicar
+  cena:                          # estilos que CRIAM a cena pela fala (bonecos, palco, pecas3d); código em robo/encena/
+    foco: { x0: 60, x1: 880, y0: 1250, y1: 1830 }   # faixa da tela sem texto: a ação fica aqui
+    cores: { fundo: "#0B1F3A", ouro: "#FFD166", lacre: "#E63946", escuro: "#0B1F3A", piso: "#13315C", peca2: "#F4F6FA", sobre_peca2: "#0B1F3A", fonte_titulo: "Archivo" }
