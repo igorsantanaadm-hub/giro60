@@ -1,7 +1,7 @@
 {
   "id": "G261224-5",
   "criada_em": "2026-12-24T18:37:16.776Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -652,6 +652,18 @@
     {
       "ts": "2026-12-24T18:39:54.204Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-24T18:44:59.665Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-24T18:44:59.668Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-24T18:44:59.670Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -673,5 +685,71 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-24T18:39:54.204Z",
-  "producao_pedida": "2026-12-24T18:39:54.204Z"
+  "producao_pedida": "2026-12-24T18:39:54.204Z",
+  "video": {
+    "produzido_em": "2026-12-24T18:44:59.665Z",
+    "duracao": 62.583333,
+    "tamanho_mb": 6.3,
+    "file_id": "BAACAgEAAxkDAAIBYWstaCpgFhTA108gaV4DS23Ls9gcAAL9BwACcoNpRV167XvPpg6cPQQ",
+    "telegram_msg": 353,
+    "prompts": [
+      "heavy snowstorm in a city street",
+      "snow covered airport runway",
+      "heavy snowstorm in a city street"
+    ],
+    "minutos_producao": 3.3,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [
+        {
+          "id": "pixabayv:205617",
+          "banco": "video",
+          "credito": "Pixabay / adege",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "pixabay:6562436",
+          "banco": "pixabay",
+          "credito": "Pixabay / solenedesjardins",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "wikimedia:File:NYC Transit Snow Blower on Metro-North (8466640680).jpg",
+          "banco": "wikimedia",
+          "credito": "Metropolitan Transportation Authority… / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / adege",
+      "Pixabay / solenedesjardins",
+      "Metropolitan Transportation Authority… / CC BY 2.0"
+    ],
+    "aprovado_em": "2026-12-24T18:44:59.668Z"
+  },
+  "mensagens": [
+    353
+  ],
+  "revisor_agendar": "2026-12-24T18:44:59.670Z"
 }
