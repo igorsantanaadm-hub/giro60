@@ -1,0 +1,677 @@
+{
+  "id": "G261224-5",
+  "criada_em": "2026-12-24T18:37:16.776Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-12-24T21:30:00.000Z",
+    "largada": "2026-12-24T18:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-25T03:37:16.776Z",
+  "tema": "Governo publica decreto que fixa novo valor do salário mínimo · Bancos liberam consulta e pagamento do imposto do IPVA 2027 em São Paulo · Clima severo provoca cancelamento de milhares de voos nos Estados Unidos no Natal",
+  "noticias": [
+    {
+      "manchete": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
+      "assunto": "Governo publica decreto que fixa novo valor do salário mínimo",
+      "editoria": "economia",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Ministério do Planejamento e Orçamento confirmou que o salário mínimo em 2027 será fixado em R$ 1.743.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "correiodamanha.com.br",
+              "sincovaganoticias.com.br",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O novo valor representa um reajuste de R$ 122 em relação ao salário mínimo atual de R$ 1.621.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "correiodamanha.com.br",
+              "sincovaganoticias.com.br",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O decreto presidencial que oficializará o reajuste deve ser publicado antes do Natal.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "correiodamanha.com.br",
+              "sincovaganoticias.com.br",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O cálculo considera o INPC de novembro e o crescimento real do PIB de dois anos anteriores.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "correiodamanha.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Segundo o Ministério do Planejamento e Orçamento, o salário mínimo será fixado em R$ 1.743 a partir de janeiro de 2027, com reajuste de R$ 122 em relação ao valor atual de R$ 1.621.",
+        "ressalvas": "O decreto presidencial oficializando o valor ainda seria publicado.",
+        "lados": "",
+        "data_do_fato": "18/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias encontradas e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Ministério do Orçamento confirma salário mínimo de R$ 1.743 em 2027 | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/noticias/ministerio-do-orcamento-confirma-salario-minimo-de-r-1-743-em-2027",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Fri, 18 Dec 2026 12:19:57 GMT",
+          "trecho": "Ministério do Orçamento confirma salário mínimo de R$ 1.743 em 2027 Decreto será publicado nos próximos dias para fixar o novo valor; cálculo considera INPC de novembro Vitória Queiroz, da CNN Brasil, em Brasília O Ministério do Planejamento e Orçamento confirmou à CNN nesta sexta-feira (18) que o salário mínimo de 2027 deve ser fixado em R$ 1.743. Com isso, haverá um reajuste de R$ 122 em relação ao salário mínimo de 2026, que foi fixado em R$ 1.621. [...] Nos próximos dias, a Casa Civil publicará um decreto para formalizar o novo valor do salário mínimo. Em 2025, o decreto foi publicado em 23 de dezembro. O cálculo do salário mínimo considera o INPC (Índice Nacional de Preços ao Consumidor) de novembro, que avançou 0,41% no mês e 4,89% em 12 meses. O valor também considera o índice de crescimento real do Produto Interno Bruto (PIB) dos dois anos anteriores. No caso de 2027, vale o PIB ",
+          "completo": "Ministério do Orçamento confirma salário mínimo de R$ 1.743 em 2027 Decreto será publicado nos próximos dias para fixar o novo valor; cálculo considera INPC de novembro Vitória Queiroz, da CNN Brasil, em Brasília O Ministério do Planejamento e Orçamento confirmou à CNN nesta sexta-feira (18) que o salário mínimo de 2027 deve ser fixado em R$ 1.743. Com isso, haverá um reajuste de R$ 122 em relação ao salário mínimo de 2026, que foi fixado em R$ 1.621. Nos próximos dias, a Casa Civil publicará um decreto para formalizar o novo valor do salário mínimo. Em 2025, o decreto foi publicado em 23 de dezembro. O cálculo do salário mínimo considera o INPC (Índice Nacional de Preços ao Consumidor) de novembro, que avançou 0,41% no mês e 4,89% em 12 meses. O valor também considera o índice de crescimento real do Produto Interno Bruto (PIB) dos dois anos anteriores. No caso de 2027, vale o PIB de 2025, cujo avanço foi revisado para 2,5%. Inicialmente, o PLOA (Projeto de Lei Orçamentária Anual) de 2027 enviado ao Congresso Nacional em agosto previa um salário mínimo de R$ 1.741. Após o INPC de novembro, o Ministério do Planejamento refez os cálculos e revisou o valor do mínimo para R$ 1.743.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Governo fixa salário mínimo em 970 euros em 2027 | Ativos.pt",
+          "url": "https://www.ativos.pt/blog/governo-fixa-salario-minimo-em-970-euros-em-2027",
+          "dominio": "ativos.pt",
+          "data": "Sat, 19 Dec 2026 07:30:00 GMT",
+          "trecho": "Governo fixa salário mínimo em 970 euros em 2027 Abrir Conta O Governo aprovou o aumento do salário mínimo nacional para 970 euros em 2027. A decisão, tomada em Conselho de Ministros, acrescenta 50 euros ao valor atualmente fixado nos 920 euros e foi anunciada pelo ministro da Presidência, António Leitão Amaro. [...] A medida abrange os trabalhadores abrangidos pelo salário mínimo nacional e é apresentada pelo Executivo como um reforço do rendimento dos salários mais baixos. A atualização é sustentada pelo acordo tripartido alcançado em Concertação Social. O valor representa um aumento de 50 euros face aos atuais 920 euros. [...] O que foi anunciado pelo Governo - aumento do salário mínimo nacional em 50 euros; - fixação do novo valor em 970 euros para 2027; - reforço do mínimo de existência no IRS através do Orçamento do Estado para 2027. O Executivo considera que a medida melhora o ren",
+          "completo": "Governo fixa salário mínimo em 970 euros em 2027 Equipa Ativos.pt Equipa Ativos.pt Redação Escolha-nos como fonte Governo fixa salário mínimo em 970 euros em 2027 XTB 0% de comissões em Ações e ETFs Investe com uma corretora regulada e de confiança. Abrir Conta O Governo aprovou o aumento do salário mínimo nacional para 970 euros em 2027. A decisão, tomada em Conselho de Ministros, acrescenta 50 euros ao valor atualmente fixado nos 920 euros e foi anunciada pelo ministro da Presidência, António Leitão Amaro. A medida abrange os trabalhadores abrangidos pelo salário mínimo nacional e é apresentada pelo Executivo como um reforço do rendimento dos salários mais baixos. A atualização é sustentada pelo acordo tripartido alcançado em Concertação Social. O valor representa um aumento de 50 euros face aos atuais 920 euros. Salário mínimo sobe 50 euros em 2027 A decisão do Governo eleva o salário mínimo nacional dos atuais 920 euros para 970 euros. O aumento corresponde a 50 euros mensais no valor bruto de referência. António Leitão Amaro afirmou, após a reunião do Conselho de Ministros, que a atualização completa um aumento de 150 euros em três anos e equivale a uma subida de 18% desde o início de funções do atual Governo. O ministro enquadrou a medida como um reforço do rendimento dos trabalhadores com salários mais baixos, sobretudo daqueles que se encontram numa situação económica mais vulnerável. Elemento Valor ou condição --- --- Salário mínimo atual 920 euros Salário mínimo em 2027 970 euros Aumento previsto 50 euros Enquadramento Acordo tripartido em Concertação Social Salário mínimo em Portugal depende de portaria Em Portugal, o salário mínimo nacional é definido por portaria do Governo, depois de ouvidos os parceiros sociais. A decisão política anunciada em Conselho de Ministros terá de ser concretizada através desse instrumento legal. A Concertação Social reúne o Governo, as organizações sindicais e as confederações empresariais. O acordo tripartido referido pelo Executivo constitui a base negocial para a atualização agora anunciada para 2027. O valor de 970 euros aplica-se ao salário mínimo nacional. O montante efetivamente recebido por cada trabalhador pode variar em função de descontos, retenções e outras componentes remuneratórias previstas no contrato de trabalho. Impacto no IRS e no rendimento líquido Além do aumento do salário mínimo, o Governo indicou que o Orçamento do Estado para 2027 prevê uma atualização do mínimo de existência. Esta alteração deverá ser articulada com o aumento dos salários mais baixos, para garantir que os trabalhadores abrangidos não pagam IRS nas condições aplicáveis a esse mecanismo. O mínimo de existência estabelece um patamar de rendimento abaixo do qual a tributação em IRS é limitada ou não ocorre, de acordo com as regras fiscais em vigor. A referência feita pelo Governo não detalha, no anúncio, o novo valor nem todas as condições de aplicação. Por esse motivo, o aumento do salário mínimo bruto não deve ser confundido automaticamente com um aumento de igual montante no salário líquido. O valor final recebido depende da regulamentação fiscal, da situação familiar, do número de dependentes e dos descontos aplicáveis. O que muda para os trabalhadores Para quem recebe atualmente o salário mínimo nacional, a passagem de 920 para 970 euros representa um aumento bruto mensal de 50 euros, quando a medida entrar em vigor em 2027. A diferença entre o aumento bruto e o valor líquido dependerá das regras de descontos para a Segurança Social e de IRS aplicáveis ao trabalhador. A referência ao mínimo de existência indica que o Governo pretende preservar a isenção de IRS para os rendimentos abrangidos, mas a confirmação depende do texto final das normas orçamentais e regulamentares. A atualização também poderá ter efeitos sobre referências remuneratórias que estejam legalmente ligadas ao salário mínimo nacional. No entanto, o anúncio divulgado não especifica quais os contratos, prestações ou valores que poderão ser alterados em consequência da subida. O que foi anunciado pelo Governo A decisão contém três elementos centrais: - aumento do salário mínimo nacional em 50 euros; - fixação do novo valor em 970 euros para 2027; - reforço do mínimo de existência no IRS através do Orçamento do Estado para 2027. O Executivo considera que a medida melhora o rendimento dos trabalhadores com remunerações mais baixas. A sua concretização dependerá agora da portaria que fixa o salário mínimo e das normas fiscais aprovadas para 2027. Conclusão O Governo aprovou a subida do salário mínimo nacional para 970 euros em 2027, mais 50 euros do que o valor atualmente em vigor. A medida é apresentada como parte de um aumento acumulado de 150 euros em três anos e será acompanhada, segundo o Executivo, por um reforço do mínimo de existência no IRS. Até à publicação da portaria e da legislação orçamental aplicável, permanecem por confirmar os detalhes formais da entrada em vigor e o impacto exato no salário líq",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Governo confirma salário mínimo de R$ 1.743 para 2027; decreto deve ser assinado antes do Natal",
+          "url": "https://www.correiodamanha.com.br/economia/2026/12/344780-governo-confirma-salario-minimo-de-rs-1-743-para-2027-decreto-deve-ser-assinado-antes-do-natal.html",
+          "dominio": "correiodamanha.com.br",
+          "data": "Fri, 18 Dec 2026 14:32:00 GMT",
+          "trecho": "O governo federal confirmou que o salário mínimo será de R$ 1.743 a partir de janeiro de 2027. O novo valor representa um reajuste de R$ 122, equivalente a aproximadamente 7,5% em relação ao piso atual, de R$ 1.621. A confirmação foi feita pelo Ministério do Planejamento e Orçamento nesta sexta-feira (18). O novo piso deverá entrar em vigor em 1º de janeiro. O decreto presidencial que oficializará o reajuste deve ser publicado no Diário Oficial da União antes do Natal. [...] Aumento terá impacto em benefícios sociais Segundo dados citados pelo Ministério do Planejamento, aproximadamente 33,2 milhões de trabalhadores ocupados recebem um salário mínimo mensalmente. Quando o novo valor será pago O salário mínimo de R$ 1.743 começa a valer em janeiro de 2027. Para os trabalhadores que recebem mensalmente, o primeiro pagamento com o reajuste será feito em fevereiro, referente ao salário do mê",
+          "completo": "O governo federal confirmou que o salário mínimo será de R$ 1.743 a partir de janeiro de 2027 . O novo valor representa um reajuste de R$ 122, equivalente a aproximadamente 7,5% em relação ao piso atual, de R$ 1.621 . A confirmação foi feita pelo Ministério do Planejamento e Orçamento nesta sexta-feira (18). O novo piso deverá entrar em vigor em 1º de janeiro. O decreto presidencial que oficializará o reajuste deve ser publicado no Diário Oficial da União antes do Natal . Como foi calculado o reajuste O cálculo considera a política de valorização do salário mínimo, que combina a inflação acumulada em 12 meses até novembro, medida pelo Índice Nacional de Preços ao Consumidor (INPC), com o crescimento do Produto Interno Bruto (PIB) de dois anos antes, respeitado o limite de ganho real previsto nas regras fiscais. O INPC acumulou alta de 4,89% nos 12 meses encerrados em novembro de 2026. Já o PIB brasileiro de 2025 teve seu crescimento revisado pelo Instituto Brasileiro de Geografia e Estatística (IBGE) para 2,5%, percentual que corresponde ao limite de aumento real considerado no cálculo. Com esses indicadores, o reajuste calculado chega a aproximadamente 7,53%, elevando o salário mínimo dos atuais R$ 1.621 para R$ 1.743. Aumento terá impacto em benefícios sociais O reajuste não afeta apenas os trabalhadores que recebem o piso nacional. O novo valor também serve de referência para benefícios previdenciários e assistenciais, como aposentadorias e pensões do INSS vinculadas ao mínimo e o Benefício de Prestação Continuada (BPC). O aumento também repercute no abono salarial do PIS/Pasep, no valor mínimo do seguro-desemprego e nas contribuições previdenciárias dos microempreendedores individuais (MEIs). Segundo dados citados pelo Ministério do Planejamento, aproximadamente 33,2 milhões de trabalhadores ocupados recebem um salário mínimo mensalmente. Quando o novo valor será pago O salário mínimo de R$ 1.743 começa a valer em janeiro de 2027. Para os trabalhadores que recebem mensalmente, o primeiro pagamento com o reajuste será feito em fevereiro, referente ao salário do mês de janeiro.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro; decreto deve sair antes do Natal - Sincovaga Notícias",
+          "url": "https://www.sincovaganoticias.com.br/governo-confirma-salario-minimo-de-r-1-743-a-partir-de-janeiro-decreto-deve-sair-antes-do-natal",
+          "dominio": "sincovaganoticias.com.br",
+          "data": "Fri, 18 Dec 2026 17:33:42 GMT",
+          "trecho": "- O salário mínimo será de R$ 1.743 a partir de janeiro de 2027, com pagamento em fevereiro. O reajuste será de R$ 122, ou 7,52%. - O reajuste considera a inflação e o crescimento do PIB, com limite de 2,5% para o aumento real. A regra busca conter o impacto nas contas públicas. - O salário mínimo serve de referência para 62,6 milhões de brasileiros. Segundo o Dieese, o reajuste terá impacto anual estimado de R$ 48,6 bilhões na Previdência. [...] Governo confirma salário mínimo de R$ 1.743 a partir de janeiro O Ministério do Planejamento e Orçamento confirmou que o salário mínimo a partir de janeiro de 2027, com pagamento em fevereiro, será de R$ 1.743. O decreto presidencial que confirma o valor deve ser publicado antes do Natal. Em 2025, o decreto foi publicado em 23 de dezembro. Atualmente, o salário mínimo está em R$ 1.621, após um reajuste de 6,79% concedido neste ano.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro de 2027 – RedeTV! Evoluindo com você",
+          "url": "https://www.redetv.uol.com.br/governo-confirma-salario-minimo-de-r-1-743-a-partir-de-janeiro-de-2027",
+          "dominio": "redetv.uol.com.br",
+          "data": "Fri, 18 Dec 2026 16:11:12 GMT",
+          "trecho": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro de 2027 O Ministério do Planejamento e Orçamento confirmou que o salário mínimo em janeiro de 2027, com pagamento em fevereiro, será de R$ 1.743. O decreto presidencial que oficializa o valor deve sair antes do Natal — em 2025, a publicação ocorreu em 23 de dezembro. Atualmente, o piso nacional está em R$ 1.621, após reajuste de 6,79% neste ano. Para 2027, a alta será de R$ 122, o equivalente a 7,52%. [...] A partir de 1º de janeiro de 2027, com a jornada de 42 horas, o valor hora será de R$ 8,30. A partir de 16 de dezembro de 2027, a jornada passará a 40 horas semanais, com divisor de horas de 200, o que elevará o valor hora do salário mínimo para R$ 8,72”, informou o Dieese em nota técnica. Segundo dados divulgados em maio pelo órgão, o mínimo serve de referência para 62,6 milhões de pessoas no Brasil, com impacto estimado",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Bancos liberam consulta e pagamento do IPVA 2027 em São Paulo",
+      "veiculo": "UOL Notícias",
+      "link": "https://www1.folha.uol.com.br/mercado/2026/12/bancos-liberam-consulta-e-pagamento-do-ipva-2027-em-sao-paulo.shtml",
+      "assunto": "Bancos liberam consulta e pagamento do imposto do IPVA 2027 em São Paulo",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Bancos liberam consulta e pagamento do IPVA 2027 em São Paulo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "independentes": 6,
+            "oficial": true,
+            "veiculos": [
+              "melhorinvestimento.net",
+              "InfoMoney",
+              "sampi.net.br",
+              "sp.gov.br",
+              "younik.com.br",
+              "Folha",
+              "reporterpb.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A Secretaria da Fazenda e Planejamento de São Paulo (Sefaz-SP) liberou a consulta aos valores venais e do IPVA 2027 a partir da segunda quinzena de dezembro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": true,
+            "veiculos": [
+              "melhorinvestimento.net",
+              "sampi.net.br",
+              "sp.gov.br",
+              "younik.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O calendário de pagamento do IPVA 2027 começa em 11 de janeiro, conforme o final da placa.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": true,
+            "veiculos": [
+              "melhorinvestimento.net",
+              "InfoMoney",
+              "sampi.net.br",
+              "sp.gov.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Há opção de pagamento em cota única em janeiro com desconto de 3%, em cota única em fevereiro sem desconto, ou parcelamento em até cinco vezes.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": true,
+            "veiculos": [
+              "melhorinvestimento.net",
+              "InfoMoney",
+              "sampi.net.br",
+              "sp.gov.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Bancos e órgãos oficiais liberaram a consulta e as opções de pagamento do IPVA 2027 em São Paulo, com início dos vencimentos em janeiro.",
+        "ressalvas": "As regras de parcelamento variam conforme o valor em UFESPs e há condições específicas para caminhões e veículos novos.",
+        "lados": "",
+        "data_do_fato": "18/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia central sobre a liberação da consulta e pagamento do IPVA 2027 em São Paulo está amplamente confirmada por múltiplas fontes e matérias oficiais.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "IPVA 2027 SP: consulta de valores é liberada; veja calendário e desconto",
+          "url": "https://melhorinvestimento.net/noticias/ipva-2027-sp-consulta-valores-calendario-desconto",
+          "dominio": "melhorinvestimento.net",
+          "data": "Fri, 18 Dec 2026 12:01:57 GMT",
+          "trecho": "IPVA 2027 SP: consulta de valores é liberada; veja calendário e desconto Proprietários poderão pagar em até cinco parcelas; cota única em janeiro oferece abatimento de 3% Para o próximo ano, as alíquotas gerais foram mantidas, mas veículos híbridos flex ou a etanol e modelos movidos a hidrogênio terão uma taxa reduzida de 1%. O calendário prevê pagamento à vista com desconto de 3% em janeiro ou parcelamento em até cinco vezes. A consulta dos valores venais permite que o contribuinte tenha uma estimativa do imposto antes do início dos vencimentos. O cálculo considera o preço de referência do veículo e a alíquota correspondente à categoria. [...] Como consultar e pagar o imposto Para verificar o valor venal utilizado no cálculo, o proprietário deve acessar o sistema de consulta da Sefaz-SP e informar a placa do veículo. A partir dessa informação, é possível conferir a base considerada para",
+          "completo": "IPVA 2027 SP: consulta de valores é liberada; veja calendário e desconto Proprietários poderão pagar em até cinco parcelas; cota única em janeiro oferece abatimento de 3% Trânsito de veículos na Avenida Paulista, em São Paulo, com edifícios comerciais ao fundo, representando o IPVA 2027 em SP. Foto: Rovena Rosa/Agência Brasil A Secretaria da Fazenda e Planejamento de São Paulo (Sefaz-SP) liberou nesta sexta-feira (18) a consulta aos valores venais dos veículos usados no cálculo do IPVA 2027. A ferramenta está disponível no portal do órgão e permite que os proprietários descubram a base de cálculo do imposto informando a placa do automóvel. Para o próximo ano, as alíquotas gerais foram mantidas, mas veículos híbridos flex ou a etanol e modelos movidos a hidrogênio terão uma taxa reduzida de 1%. O calendário prevê pagamento à vista com desconto de 3% em janeiro ou parcelamento em até cinco vezes. A consulta dos valores venais permite que o contribuinte tenha uma estimativa do imposto antes do início dos vencimentos. O cálculo considera o preço de referência do veículo e a alíquota correspondente à categoria. Segundo levantamento da Fundação Instituto de Pesquisas Econômicas (Fipe), utilizado como referência para a cobrança, os preços dos automóveis tiveram alta média de 0,76% em relação ao ano anterior. Quais são as alíquotas do IPVA 2027 em São Paulo? As alíquotas gerais do imposto estadual não sofreram alterações para 2027. A principal mudança está na cobrança aplicada a determinados veículos com tecnologias de menor emissão. Confira os percentuais previstos: - Carros de passeio: 4%; - Motocicletas e ônibus: 2%; - Caminhões: 1,5%; - Veículos de locadoras: 1%; - Híbridos flex ou movidos a etanol: 1%; - Veículos movidos a hidrogênio: 1%. A redução para os modelos híbridos flex ou a etanol e para os veículos a hidrogênio representa uma diferença em relação às alíquotas gerais aplicadas aos automóveis de passeio. O valor final do tributo depende do preço venal de cada veículo. Por isso, automóveis de uma mesma categoria podem ter cobranças diferentes, conforme modelo, ano de fabricação e avaliação de mercado. Calendário do IPVA 2027 em SP Os vencimentos começam em janeiro e são organizados de acordo com o último número da placa. O contribuinte pode escolher entre quitar o imposto em cota única, com desconto, ou dividir o valor em até cinco parcelas. Quem pagar integralmente em janeiro terá abatimento de 3%. Já a quitação em fevereiro não oferece desconto. O parcelamento também não conta com redução no valor total. Veja as datas para automóveis, caminhonetes, ônibus, micro-ônibus, motocicletas e veículos semelhantes: Final da placa Janeiro: cota única com desconto ou 1ª parcela Fevereiro: cota única sem desconto ou 2ª parcela Março: 3ª parcela Abril: 4ª parcela Maio: 5ª parcela --- --- --- --- --- --- 1 11/01 11/02 11/03 11/04 11/05 2 12/01 12/02 12/03 12/04 12/05 3 13/01 13/02 13/03 13/04 13/05 4 14/01 14/02 14/03 14/04 14/05 5 15/01 15/02 15/03 15/04 15/05 6 18/01 18/02 18/03 18/04 18/05 7 19/01 19/02 19/03 19/04 19/05 8 20/01 20/02 20/03 20/04 20/05 9 21/01 21/02 21/03 21/04 21/05 0 22/01 22/02 22/03 22/04 22/05 O parcelamento pode ajudar a distribuir o impacto do imposto ao longo dos primeiros meses do ano. A escolha entre pagar à vista ou dividir o valor depende da disponibilidade de recursos e das demais despesas previstas para o período. Como consultar e pagar o imposto Para verificar o valor venal utilizado no cálculo, o proprietário deve acessar o sistema de consulta da Sefaz-SP e informar a placa do veículo. A partir dessa informação, é possível conferir a base considerada para a cobrança. O pagamento pode ser feito pela rede bancária credenciada, com o número do Registro Nacional de Veículos Automotores (Renavam), por meio de aplicativos, internet banking ou caixas eletrônicos. Também há opção de pagamento via Pix. Nesse caso, o contribuinte precisa acessar o portal da Secretaria da Fazenda e gerar um QR Code, que tem validade de 15 minutos. Como o imposto está entre as despesas concentradas no começo do ano, a organização antecipada pode ajudar a evitar atrasos. O planejamento também permite comparar o desconto oferecido com outras obrigações financeiras, como ocorre na decisão entre pagar o IPVA e o IPTU à vista ou parcelar. O que acontece se o IPVA não for pago? O atraso no pagamento gera multa diária de 0,33%, além de juros calculados com base na taxa Selic. Depois de 60 dias, a multa chega ao limite de 20% do valor devido. A falta de quitação também impede o licenciamento anual do veículo. Circular sem a documentação regular pode resultar em apreensão do automóvel e aplicação de sete pontos na Carteira Nacional de Habilitação (CNH). Quem tem débitos antigos pode precisar regularizar a situação antes de conseguir emitir o licenciamento. Em anos anteriores, o estado também ofereceu alternativas de negociação, como o Acordo Paulista para dívidas de IPVA. Como a arrecadação do IPVA é distribuída? O d",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "IPVA 2027: veja o calendário de vencimentos e como conseguir desconto em São Paulo",
+          "url": "https://www.infomoney.com.br/minhas-financas/ipva-2027-sp-calendario-vencimentos-desconto-sao-paulo",
+          "dominio": "infomoney.com.br",
+          "data": "Fri, 18 Dec 2026 14:45:00 GMT",
+          "trecho": "Como consultar e pagar o IPVA 2027 em SP? Para consultar o valor do imposto, acesse o Portal de Serviços de Veículos da Sefaz-SP e informe a placa e o número do Registro Nacional de Veículos Automotores (Renavam). O contribuinte tem as seguintes opções de pagamento: [...] - Pix: com o QR Code que o sistema oficial da Sefaz-SP gera. - Rede bancária autorizada: pelo internet banking, aplicativo ou caixa eletrônico, com o número do Renavam. - Casas lotéricas: basta informar o Renavam. - Cartão de crédito: por meio de empresas credenciadas, que cobram taxas próprias. Para evitar golpes, a Sefaz-SP recomenda gerar o QR Code somente em seu portal. A secretaria não envia códigos de pagamento por e-mail, SMS ou aplicativos de mensagens. Continua depois da publicidade",
+          "completo": "Publicidade O calendário de pagamento do Imposto sobre a Propriedade de Veículos Automotores (IPVA) de 2027 em São Paulo começa em 11 de janeiro. O governo paulista manteve o desconto de 3% para quem quitar o imposto em janeiro. Outra opção é pagar à vista em fevereiro, sem abatimento, ou dividir o valor em até cinco parcelas mensais, com vencimentos até maio. Calendário do IPVA 2027 em São Paulo Em São Paulo, os vencimentos do IPVA seguem o número final da placa do veículo. As datas abaixo correspondem ao prazo para pagamento da cota única com desconto ou da primeira parcela. InfoMoney Premium Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney Placa Data limite --- --- Final 1 11 de janeiro Final 2 12 de janeiro Final 3 13 de janeiro Final 4 14 de janeiro Final 5 15 de janeiro Final 6 18 de janeiro Final 7 19 de janeiro Final 8 20 de janeiro Final 9 21 de janeiro Final 0 22 de janeiro Fonte: Sefaz-SP. Para quem optar pela cota única sem desconto, o vencimento ocorre em fevereiro, nos mesmos dias indicados na tabela. No caso do parcelamento, as datas se repetem nos meses seguintes, até maio, conforme o número de parcelas. Calendário do IPVA 2027 para caminhões Os caminhões e caminhões-tratores seguem o mesmo calendário dos demais veículos para pagamento à vista com desconto em janeiro. Para as outras modalidades, os vencimentos independem do final da placa. Forma de pagamento Data limite --- --- Cota única sem desconto 22 de abril 1ª parcela 22 de março 2ª parcela 22 de maio 3ª parcela 22 de julho 4ª parcela 22 de agosto 5ª parcela 22 de setembro Fonte: Sefaz-SP Quando o vencimento cair em fim de semana ou feriado bancário ou municipal, o proprietário poderá pagar o imposto no primeiro dia útil seguinte. Continua depois da publicidade Como conseguir desconto no IPVA 2027 em SP? Para garantir o desconto de 3%, o proprietário de um veículo usado deve quitar o IPVA em janeiro, até a data de vencimento correspondente ao final da placa. O desconto é o mesmo para veículos novos, desde que o proprietário pague o imposto integralmente até o quinto dia útil após a emissão da nota fiscal de compra. O benefício não se aplica aos veículos de locadoras que já contam com alíquota reduzida. Continua depois da publicidade Como consultar e pagar o IPVA 2027 em SP? Para consultar o valor do imposto, acesse o Portal de Serviços de Veículos da Sefaz-SP e informe a placa e o número do Registro Nacional de Veículos Automotores (Renavam). O contribuinte tem as seguintes opções de pagamento: - Pix: com o QR Code que o sistema oficial da Sefaz-SP gera. - Rede bancária autorizada: pelo internet banking, aplicativo ou caixa eletrônico, com o número do Renavam. - Casas lotéricas: basta informar o Renavam. - Cartão de crédito: por meio de empresas credenciadas, que cobram taxas próprias. Para evitar golpes, a Sefaz-SP recomenda gerar o QR Code somente em seu portal. A secretaria não envia códigos de pagamento por e-mail, SMS ou aplicativos de mensagens. Continua depois da publicidade",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Quanto vai custar seu IPVA? Tabela de 2027 já pode ser consultada",
+          "url": "https://sampi.net.br/piracicaba/noticias/3026718/cidade/2026/12/quanto-vai-custar-seu-ipva-tabela-de-2027-ja-pode-ser-consultada",
+          "dominio": "sampi.net.br",
+          "data": "Mon, 21 Dec 2026 14:02:21 GMT",
+          "trecho": "Quem tem direito à isenção Em vários desses casos, o benefício precisa ser pedido à Sefaz-SP com antecedência. Onde consultar e como pagar o IPVA 2027 Para saber o valor venal, basta informar a placa no Sistema de Veículos (Sivei), no site da Sefaz-SP. O valor do imposto pode ser consultado em pixveiculos.fazenda.sp.gov.br, com placa e Renavam, ou nos bancos credenciados, só com o número do Renavam. As formas de pagamento são estas: [...] - Pix, com QR Code gerado no site da Sefaz-SP, que precisa ser pago em até 15 minutos. - Internet banking, aplicativos, caixas eletrônicos e agências dos bancos credenciados. - Casas lotéricas. - Cartão de crédito, à vista ou em até cinco vezes, em bancos e lotéricas. - Cartão parcelado com juros, por empresas credenciadas pela Sefaz-SP.",
+          "completo": "Faltam menos de três semanas para o primeiro vencimento do IPVA 2027 em São Paulo, e os donos de veículos já podem saber quanto vão pagar. Faltam menos de três semanas para o primeiro vencimento do IPVA 2027 em São Paulo, e os donos de veículos já podem saber quanto vão pagar. A Secretaria da Fazenda e Planejamento do Estado (Sefaz-SP) publicou no Diário Oficial de sexta-feira (18) a tabela de valores venais, que é a base de cálculo do imposto. O valor final de cada veículo fica disponível para consulta ao longo da segunda quinzena de dezembro. Os pagamentos começam em 11 de janeiro, para placas com final 1. Os prazos, descontos e o parcelamento foram definidos pelo Decreto estadual 70.960, de 6 de novembro de 2026. Desconto de 3% no IPVA 2027 vale só para pagamento à vista em janeiro O contribuinte tem três caminhos para quitar o imposto: Cota única em janeiro, com 3% de desconto, até o dia que corresponde ao final da placa. Cota única em fevereiro, sem desconto, no mesmo dia do mês. Parcelamento de três a cinco vezes, também sem desconto, com prestações entre janeiro e maio. Não dá para somar o desconto com o parcelamento. O abatimento também não vale para veículos que já pagam alíquota reduzida prevista na lei paulista do IPVA, como os de locadoras com alíquota de 1%. Calendário do IPVA 2027 por final de placa As datas abaixo valem para a cota única com desconto e para a primeira parcela, em janeiro. O mesmo dia se repete nos meses seguintes, tanto para quem paga a cota cheia em fevereiro quanto para as demais parcelas. - Final 1: dia 11 - Final 2: dia 12 - Final 3: dia 13 - Final 4: dia 14 - Final 5: dia 15 - Final 6: dia 18 - Final 7: dia 19 - Final 8: dia 20 - Final 9: dia 21 - Final 0: dia 22 Se o vencimento cair em dia sem expediente bancário no município de registro do veículo, o prazo passa para o primeiro dia útil seguinte. O calendário começa um dia antes do de 2026, que teve o primeiro vencimento em 12 de janeiro. Quem pode parcelar o IPVA em São Paulo O número de parcelas depende do valor do imposto, medido em Unidades Fiscais do Estado de São Paulo (UFESPs): - A partir de 10 UFESPs: até cinco parcelas, de janeiro a maio. - De 8 a menos de 10 UFESPs: até quatro parcelas, de janeiro a abril. - De 6 a menos de 8 UFESPs: três parcelas, de janeiro a março. - Abaixo de 6 UFESPs: só pagamento em cota única. Nenhuma parcela pode ser menor que 2 UFESPs. O cálculo usa a UFESP do mês em que vence a primeira prestação. A primeira parcela precisa ser paga integralmente e dentro do prazo. Se alguma parcela seguinte atrasar ou for paga só em parte, o parcelamento é cancelado e o saldo devedor passa a ter multa e juros. VEJA MAIS: - Prefeitura propõe estender auxílio à Rua do Porto e zona rural - Vai chover até quando em Piracicaba? Veja a previsão - Atingidos por cheias em Piracicaba vão receber fogão e geladeira <!--THE END-- - Clique aqui e receba, gratuitamente, as principais notícias da cidade, no seu WhatsApp, em tempo real. Caminhões têm calendário próprio Caminhões e caminhões-tratores usados também têm desconto de 3% se o imposto for pago integralmente em janeiro, seguindo as mesmas datas por final de placa. Já a cota única sem desconto pode ser paga até 22 de abril. No parcelamento desses veículos, todas as prestações vencem no dia 22, qualquer que seja a placa: Cinco parcelas: março, maio, julho, agosto e setembro. Quatro parcelas: março, maio, julho e agosto. Três parcelas: março, maio e julho. Regras para veículos novos Quem comprar um veículo zero ao longo de 2027 tem 3% de desconto se pagar o imposto inteiro até o quinto dia útil depois da emissão da nota fiscal. Também é possível dividir em cinco parcelas, sem desconto. A primeira vence em até 30 dias após a nota, e as outras no mesmo dia dos meses seguintes. Como calcular o valor do IPVA 2027 A conta é simples: basta multiplicar o valor venal do veículo pela alíquota da sua categoria. As alíquotas de 2027 são as mesmas da lei estadual: - 4% para automóveis de passeio, incluindo os flex. - 3% para veículos movidos só a álcool, gás natural veicular ou eletricidade, isolados ou combinados. - 2% para motos e similares, caminhonetes de cabine simples, ônibus e micro-ônibus. - 1,5% para caminhões. - 1% para veículos de locadoras. Um carro de passeio com valor venal de R$ 50 mil, por exemplo, paga R$ 2 mil de IPVA. Com o desconto de 3% em janeiro, o valor cai para R$ 1.940. O valor venal é uma estimativa do preço de mercado e não corresponde necessariamente ao valor pelo qual o dono conseguiria vender o veículo. A tabela de 2027 tem como referência os preços praticados no varejo em setembro. Híbridos flex deixam de ser isentos A principal mudança de 2027 atinge parte dos carros híbridos. Os modelos que combinam motor elétrico com motor a combustão capaz de usar etanol, além dos movidos só a hidrogênio, ficaram isentos em 2025 e 2026, desde que cumprissem os requisitos da Lei estadual 18.065/2024. O benefício termina em 31 de dezembro. A partir de j",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "IPVA 2027: SP divulga tabela de valores dos veículos para cálculo do imposto - Agência SP, a agência de notícias de São Paulo",
+          "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/ipva-2027-sp-divulga-tabela-de-valores-dos-veiculos-para-calculo-do-imposto",
+          "dominio": "agenciasp.sp.gov.br",
+          "data": "Fri, 18 Dec 2026 11:37:40 GMT",
+          "trecho": "IPVA 2027: SP divulga tabela de valores dos veículos para cálculo do imposto Para consultar o valor venal, basta informar a placa do veículo no Sistema de Veículos (Sivei), uma página simplificada no site da Sefaz-SP. O valor do IPVA para o exercício de 2027 estará disponível para consulta a partir desta segunda quinzena de dezembro de 2026, no endereço eletrônico pixveiculos.fazenda.sp.gov.br/ e na rede bancária autorizada. [...] À vista ou parcelado Os pagamentos serão feitos a partir de janeiro. Os proprietários poderão escolher entre pagar à vista ou parcelar o IPVA 2027, com vencimentos de acordo com o final da placa do veículo, a partir de 11 de janeiro (final 1). À vista, há a opção de cota única antecipada em janeiro, com 3% de desconto; ou cota única em fevereiro, sem desconto. Já o parcelamento, sem desconto, pode ser feito em até 5 vezes, de janeiro a maio, respeitando a cota ",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "IPVA 2027 SP: veja como consultar o valor pela Sefaz",
+          "url": "https://younik.com.br/ipva-2027-em-sp-tabela-de-valores-venais-saiu-veja-como-consultar-seu-carro",
+          "dominio": "younik.com.br",
+          "data": "Fri, 18 Dec 2026 12:02:41 GMT",
+          "trecho": "Como consultar o valor do IPVA 2027 em São Paulo Para ver quanto pagar: tenha em mãos o Renavam, o número de registro que consta no documento do veículo. A resolução indica o sistema oficial da Sefaz-SP e a rede bancária autorizada para consultar o valor do exercício de 2027 a partir da segunda quinzena de dezembro. Na consulta, confira o ano do débito e a opção de pagamento antes de gerar o Pix ou confirmar no banco. A Redação verificou o acesso ao endereço oficial, sem consultar dados de terceiros.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Bancos liberam consulta e pagamento do IPVA 2027 em São Paulo",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdjN2R0FkM1UxZWxKYzhrU09ldjB1d3N5dzItcEhHWFBZY09uXzF0WFNzYjZpLWNoX3ZEZTVBSkEtWkJuYzUwdGdFd1NSdzlPd0JMcmhMNTNiZV92dWVOWVBVeXFscTBQNlBtaUc0bEIwUUVKZnlFellsTDA3Z2stTnotck5lSWo0TFY2ZWJSMk9JNmVyd29GUDRYWEF6RmlsUlpLY1g0dF9OeHM2bk9fRVpJaw?oc=5",
+          "dominio": "folha.uol.com.br",
+          "data": "2026-12-24",
+          "trecho": "Bancos liberam consulta e pagamento do IPVA 2027 em São Paulo",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Bancos liberam consulta e pagamento do IPVA 2027 em São Paulo",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNam95ejZVUVZjWUF6V0JGaGN6YVFIRlNLMXNEakhENkxraXdpTERmU29rbzdYMmdmZ0F2ZTNCeC1ObnJkdTNUUHRZUFRkUHFsM1pSUVVodW8yeHNrRXNkNUswUDVLVVhoRUdncncxbUdqQ1ZtcjloYW44TGFyb2hZdC1adENTdkFweU1PMmhpSjhvdDUtOEJmMDNIV2RubS10ZWp0THJOWkFLS1Rac2N4MzY5RlpVeWw1azQ3UGdfcFhkV0dlNnpj?oc=5",
+          "dominio": "reporterpb.com.br",
+          "data": "2026-12-24",
+          "trecho": "Bancos liberam consulta e pagamento do IPVA 2027 em São Paulo",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Clima severo interrompe viagens de Natal e afeta 9 mil voos nos EUA",
+      "veiculo": "UOL Notícias",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZWFzcWNPYmphRDhtRUFFY3dyTk9zUmpJWlMtZ0ZKc3BlTVhvelFCTTEtRzNDRU9BWFRmSDdqSkh4Y0t1TlY1emtCdmFsZjlIU2tydU5oR3U5N00xNXA5OHFmMGM4ZE1nV2tSZjJvM1JDYjBaQnI2RldBc0R5RWdMZTltSG5DYmdmbHMzOE9FclFIelZfYWl6UWgwN1h4d1praXpTTGlCZ3FZWWhjQzQwRlc2b2lTMWlDeGpJVFd6SDBDTlI2RTJiUUx3ZnZfcWtaVFg4ajlDbS1oQQ?oc=5",
+      "assunto": "Clima severo provoca cancelamento de milhares de voos nos Estados Unidos no Natal",
+      "editoria": "mundo",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Uma tempestade de inverno nos Estados Unidos provocou nevasca, cancelamento de voos e deixou centenas de milhares de pessoas sem energia elétrica no noroeste do país, especialmente na região de Seattle.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "UOL",
+              "reportercapixaba.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O Aeroporto Internacional de Seattle-Tacoma registrou fechamento de pistas e centenas de voos cancelados ou atrasados devido ao acúmulo de neve e gelo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Autoridades e serviços de meteorologia alertaram que a tempestade deve avançar para outras regiões do país, ameaçando as viagens de fim de ano com neve intensa, chuvas e risco de tempestades severas e tornados.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "UOL",
+              "acontece.com",
+              "reportercapixaba.com.br"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "Uma tempestade de inverno severa atinge os Estados Unidos com nevascas, interrupções em voos e cortes de energia em massa no noroeste do país, ameaçando as viagens de Natal.",
+        "ressalvas": "O número exato e total de voos afetados em âmbito nacional varia nas projeções e o impacto exato depende da trajetória da tempestade nos dias seguintes.",
+        "lados": "",
+        "data_do_fato": "20/12/2026 e 21/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas fontes jornalísticas confiáveis e recentes.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Tempestade ameaça viagens de Natal nos EUA com neve, tornados e enchentes | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/tempestade-ameaca-viagens-de-natal-nos-eua-com-neve-tornados-e-enchentes",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Mon, 21 Dec 2026 08:18:40 GMT",
+          "trecho": "Tempestade ameaça viagens de Natal nos EUA com neve, tornados e enchentes Fenômeno deve atingir diferentes regiões do país nesta semana; Nordeste do país pode registrar temperaturas próximas de 21°C na véspera do feriado Diversas companhias aéreas alertam os passageiros sobre possíveis interrupções de voos no Dia de Ação de Graças e oferecem alterações de voo sem custo adicional. [...] Enquanto alguns terão de remover quase 30 centímetros de neve acumulada, outros poderão celebrar a véspera de Natal com temperaturas mais típicas de maio. Para quem viaja durante o feriado pelo Noroeste do Pacífico, os transtornos já começaram. Neve e gelo levaram a FAA (Administração Federal de Aviação) a determinar uma suspensão temporária de decolagens no domingo no Aeroporto Internacional de Seattle-Tacoma, impedindo que alguns voos com destino à cidade partissem. [...] Alguns passageiros retidos na pi",
+          "completo": "Tempestade ameaça viagens de Natal nos EUA com neve, tornados e enchentes Fenômeno deve atingir diferentes regiões do país nesta semana; Nordeste do país pode registrar temperaturas próximas de 21°C na véspera do feriado Diversas companhias aéreas alertam os passageiros sobre possíveis interrupções de voos no Dia de Ação de Graças e oferecem alterações de voo sem custo adicional. Uma tempestade que atravessa os Estados Unidos nesta semana chega em um momento especialmente ruim para os milhões de americanos que viajam para o Natal. O fenômeno pode provocar condições de nevasca em partes do Meio-Oeste, desencadear tempestades severas e tornados no Sul e despejar grandes volumes de chuva em boa parte da Costa Leste nos dias que antecedem o feriado. Enquanto alguns terão de remover quase 30 centímetros de neve acumulada, outros poderão celebrar a véspera de Natal com temperaturas mais típicas de maio. Para quem viaja durante o feriado pelo Noroeste do Pacífico, os transtornos já começaram. Neve e gelo levaram a FAA (Administração Federal de Aviação) a determinar uma suspensão temporária de decolagens no domingo no Aeroporto Internacional de Seattle-Tacoma, impedindo que alguns voos com destino à cidade partissem. Alguns passageiros retidos na pista do Aeroporto Internacional de Seattle-Tacoma no fim de domingo reclamaram dos atrasos. Uma mulher disse à CNN que esperou oito horas antes de o avião retornar ao portão de embarque. Até as 23h de domingo (20), mais de 200 voos com chegada ou partida prevista em Seattle-Tacoma estavam atrasados, e mais de 500 haviam sido cancelados. Quase 400 mil residências e estabelecimentos comerciais ao longo da Costa Oeste estavam sem energia elétrica na noite de domingo, a grande maioria no estado de Washington, segundo o site PowerOutage.us. A tempestade avançará para o interior do país nesta segunda-feira (21), espalhando neve e temperaturas congelantes por áreas de menor altitude enquanto inicia seu deslocamento de uma costa à outra. O acúmulo de neve pode chegar a vários metros nas Montanhas Rochosas do Norte, na cordilheira das Cascatas e na Sierra Nevada, com os maiores volumes previstos para as áreas de maior altitude. Na terça-feira (22), tempestades severas começarão a se formar nas Grandes Planícies do Sul, enquanto a neve avançará pelas Grandes Planícies e pelo Alto Meio-Oeste, na parte mais fria do sistema. A tempestade seguirá para o leste em meados da semana, alcançando os Apalaches e partes da Costa Leste na quarta e na quinta-feira — alguns dos dias de maior movimento nas estradas e nos aeroportos do ano. Tempestades severas ameaçam o Sul O risco de tempestades severas aumentará na tarde de terça-feira e poderá se estender noite adentro. Segundo o Centro de Previsão de Tempestades, há risco de nível 2 em uma escala de 5 para tempestades severas em partes das Grandes Planícies do Sul e do baixo vale do rio Mississippi. Tempestades capazes de provocar ventos destrutivos, granizo de grandes dimensões e alguns tornados podem se desenvolver em duas áreas: uma que se estende do leste do Texas à Louisiana e outra ao longo da fronteira entre Texas e Oklahoma. Parte dessa atividade pode continuar durante a noite de terça-feira, avançando em direção aos montes Ozark e ao médio vale do Mississippi. Na quarta-feira (23), a ameaça se deslocará para o leste. Tempestades que atravessarem os estados da Costa do Golfo em direção à Geórgia poderão provocar ventos destrutivos e alguns tornados. O risco poderá se estender até as Carolinas no início de quinta-feira. Alto Meio-Oeste pode registrar neve intensa e nevascas A centenas de quilômetros ao norte, outro tipo de transtorno para os viajantes estará em curso. A neve e os ventos ganharão força por volta do meio-dia de terça-feira em partes do Kansas, no sul de Nebraska e no chamado panhandle de Oklahoma, à medida que o lado mais frio da tempestade avançar pelas Grandes Planícies. Os maiores volumes de neve e os ventos mais fortes são esperados em áreas de Iowa, no leste de Minnesota e no oeste de Wisconsin, entre a noite de terça-feira e a quarta-feira. Algumas regiões poderão enfrentar suas primeiras condições de nevasca desde março, tornando a condução de veículos perigosa ou até impossível em determinados momentos. Uma faixa relativamente estreita da região poderá receber de 15 a 30 centímetros de neve. O centro-sul de Minnesota e o noroeste de Wisconsin aparecem cada vez mais como áreas com potencial para registrar alguns dos maiores acumulados. Mas até mesmo uma pequena mudança na trajetória da tempestade pode fazer a diferença entre uma chuva intensa e uma forte nevasca em algumas localidades. Risco de enchentes aumenta no Leste Mesmo nas regiões onde as temperaturas são altas demais para nevar, as viagens de fim de ano poderão enfrentar dificuldades. A chuva intensa provocada pelas tempestades aumentará o risco de enchentes repentinas da Costa do Golfo até o Sudeste. Segundo o Serviço Nacional de Meteorologia, há risco de ",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Nevasca em Seattle deixa milhares sem luz e afeta voos",
+          "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/22/nevasca-deixa-350-mil-clientes-sem-luz-e-cancela-voos-nos-eua.ghtm",
+          "dominio": "noticias.uol.com.br",
+          "data": "Tue, 22 Dec 2026 05:42:02 GMT",
+          "trecho": "Nevasca deixa 350 mil clientes sem luz e cancela voos nos EUA O que aconteceu Passageiros passaram a noite no aeroporto internacional de Seattle-Tacoma após cancelamentos no domingo (20). As três pistas chegaram a ser fechadas naquele dia por causa do acúmulo de neve e gelo, informou o aeroporto. O aeroporto registrou 312 voos cancelados e 141 atrasados no domingo, segundo o serviço de monitoramento FlightAware. Na segunda-feira, eram 90 cancelamentos e 72 atrasos. [...] A Alaska Airlines pediu desculpas a passageiros que ficaram por horas em uma aeronave no pátio. A companhia disse que não havia portões disponíveis e que houve demora do Porto de Seattle na autorização para movimentar o avião ou oferecer outro transporte em solo. Previsão para as viagens de Natal O Serviço Nacional de Meteorologia dos EUA prevê frio intenso e chuva em outras regiões do país. A previsão inclui chuva em ci",
+          "completo": "Nevasca deixa 350 mil clientes sem luz e cancela voos nos EUA Uma tempestade de inverno causou estragos na região de Seattle, provocando cancelamentos de voos em larga escala e deixando centenas de milhares de pessoas sem energia elétrica Uma nevasca em Seattle, no noroeste dos Estados Unidos, deixou cerca de 350 mil clientes sem energia na região e provocou cancelamentos de voos. As informações são da Associated Press. O que aconteceu A falta de luz persistia na tarde de segunda-feira (21), sem previsão de retorno informada pelas concessionárias. A Puget Sound Energy disse que árvores e galhos caídos, neve intensa e solo encharcado causaram danos significativos. A tempestade depositou cerca de 13 centímetros de neve em Seattle. O volume se aproximou dos 15 centímetros que costumam cair na cidade ao longo de um ano. Passageiros passaram a noite no aeroporto internacional de Seattle-Tacoma após cancelamentos no domingo (20). As três pistas chegaram a ser fechadas naquele dia por causa do acúmulo de neve e gelo, informou o aeroporto. O aeroporto registrou 312 voos cancelados e 141 atrasados no domingo, segundo o serviço de monitoramento FlightAware. Na segunda-feira, eram 90 cancelamentos e 72 atrasos. A Alaska Airlines pediu desculpas a passageiros que ficaram por horas em uma aeronave no pátio. A companhia disse que não havia portões disponíveis e que houve demora do Porto de Seattle na autorização para movimentar o avião ou oferecer outro transporte em solo. Previsão para as viagens de Natal O Serviço Nacional de Meteorologia dos EUA prevê frio intenso e chuva em outras regiões do país. A previsão inclui chuva em cidades como Nova Orleans, Atlanta, Washington, Nova York e Boston. O meteorologista Joe Wegman afirma que a chuva e o vento devem afetar as viagens na costa leste. Segundo ele, os transtornos podem atingir especialmente quem viajar de última hora na véspera de Natal.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "🅰️ Tempestade de Natal ameaça viagens e provoca alertas nos EUA - Acontece",
+          "url": "https://acontece.com/%F0%9F%85%B0%EF%B8%8F-tempestade-de-natal-ameaca-viagens-e-provoca-alertas-nos-eua",
+          "dominio": "acontece.com",
+          "data": "Tue, 22 Dec 2026 11:17:12 GMT",
+          "trecho": "\\Quando\\: 26 a 30 de dezembro, das 18h30 às 22h. \\Onde\\: Zoo Miami, 12400 SW 152nd St., Miami, FL. \\Info\\: \\O que\\: Christmas Wonderland, festival natalino com luzes, brinquedos e atrações. \\Quando\\: Até 3 de janeiro de 2027. \\Onde\\: Tropical Park, 7900 SW 40th St., Miami, FL. \\Info\\: \\O que\\: 50th Annual Art Deco Weekend, festival que celebra a arquitetura, a história e a cultura de Miami Beach. \\Quando\\: De 15 a 17 de janeiro de 2027. [...] \\Onde\\: Ocean Drive e Lummus Park, Miami Beach. \\Info\\: 🅰️🇺🇸 \\NEW YORK: Os viajantes devem enfrentar dificuldades na região de Nova York. A previsão de chuva forte, ventos intensos e possíveis inundações na véspera de Natal pode provocar atrasos e cancelamentos de voos. Especialistas recomendam consultar alternativas de viagem e verificar possíveis isenções de taxas oferecidas pelas companhias aéreas. 🅰️🇺🇸 \\MASSACHUSETTS: [...] Uma forte tempe",
+          "completo": "User Review ( votes) 🅰️ SpaceX avança em testes para futuras missões lunares 🅰️ México pede que EUA não intervenham militarmente em Cuba 🇧🇷🇺🇸 \\ Boletim Acontece Terça-feira, 22 de dezembro de 2026 🅰️📅 \\ HOJE É: Nesta terça-feira, 22 de dezembro, é celebrado nos Estados Unidos o Dia Nacional da Troca de Biscoitos ( National Cookie Exchange Day ). A tradição reúne amigos, familiares e colegas para preparar e compartilhar diferentes tipos de biscoitos, especialmente os natalinos. Cada participante leva suas receitas e volta para casa com uma variedade de delícias. A data também lembra um marco curioso da história do Natal americano: em 1882, Edward H. Johnson apresentou uma árvore de Natal decorada com lâmpadas elétricas em sua casa, em Nova York, ajudando a popularizar uma tradição que hoje ilumina as festas de fim de ano em todo o país. 🅰️📌 \\ INFORMAÇÃO ÚTIL: Brasileiros com processos migratórios em andamento devem ficar atentos: os centros de atendimento do USCIS, responsáveis por coleta de digitais e fotografias, estarão fechados em 24 de dezembro. Os agendamentos desse dia serão remarcados automaticamente. A orientação é acompanhar as notificações enviadas pela imigração. 🅰️💰 \\ US DÓLAR HOJE: Comercial: R$ 5,65 Turismo: R$ 5,87 🅰️🇺🇸 \\ INGLÊS DO DIA: A skeleton in the cupboard (or closet) = Um segredo do passado que pode causar constrangimento ou prejudicar alguém se vier à tona. Em português, equivale a “um segredo escondido no armário”. Exemplo: The family has a skeleton in the closet that nobody talks about. (A família tem um segredo do passado sobre o qual ninguém fala.) 🅰️🖥 \\ ACONTECE.com: Confira dicas de looks para celebrar o Natal e o Réveillon com estilo e conforto no clima da Flórida. 🅰️👮‍♂️ \\ VIDA LEGAL: Um ex-funcionário eleitoral do Condado de Fulton, na Geórgia, foi acusado de fraude no processo de obtenção da cidadania americana. Segundo o Departamento de Justiça, Oluwole Dominic Olomo teria omitido informações sobre casamentos e filhos em seu pedido de naturalização. Se condenado, poderá perder a cidadania. 🅰️🌎 \\ MUNDO: A presidente do México, Claudia Sheinbaum, pediu que os Estados Unidos não intervenham militarmente em Cuba, diante do aumento das tensões entre Washington e Havana. O governo mexicano também se ofereceu para mediar o conflito. Enquanto isso, declarações de Donald Trump e movimentações militares americanas ampliam as incertezas sobre o futuro da ilha. 🅰️🇺🇸 \\ ESTADOS UNIDOS: A SpaceX realizou mais um voo de teste da Starship, com recuperação bem-sucedida do foguete propulsor por braços mecânicos. A missão também levou 24 satélites Starlink à órbita. O avanço é importante para os planos da empresa de apoiar futuras missões lunares da NASA e ampliar seus lançamentos pela Flórida. 🅰️🇺🇸 \\ FLÓRIDA: Motoristas que circulam pela A1A, em Hollywood, na Flórida, enfrentarão restrições a partir de 4 de janeiro. Um trecho da rodovia ficará fechado até o fim de 2027 para obras de prevenção contra inundações. Apenas moradores terão acesso, enquanto os demais deverão utilizar rotas alternativas pelo continente. 🅰️🎉 \\ EVENTOS NO SUL DA FLÓRIDA: Agenda completa: \\ O que\\ : Zoo Lights, festival natalino com mais de um milhão de luzes, música, Papai Noel e atrações para toda a família. \\ Quando\\ : 26 a 30 de dezembro, das 18h30 às 22h. \\ Onde\\ : Zoo Miami, 12400 SW 152nd St., Miami, FL. \\ Info\\ : https://www.zoomiami.org/zoo-lights \\ O que\\ : Christmas Wonderland, festival natalino com luzes, brinquedos e atrações. \\ Quando\\ : Até 3 de janeiro de 2027. \\ Onde\\ : Tropical Park, 7900 SW 40th St., Miami, FL. \\ Info\\ : https://www.christmaswonderland.com/ \\ O que\\ : 50th Annual Art Deco Weekend, festival que celebra a arquitetura, a história e a cultura de Miami Beach. \\ Quando\\ : De 15 a 17 de janeiro de 2027. \\ Onde\\ : Ocean Drive e Lummus Park, Miami Beach. \\ Info\\ : https://artdecoweekend.org/ 🅰️🇺🇸 \\ NEW YORK: Os viajantes devem enfrentar dificuldades na região de Nova York. A previsão de chuva forte, ventos intensos e possíveis inundações na véspera de Natal pode provocar atrasos e cancelamentos de voos. Especialistas recomendam consultar alternativas de viagem e verificar possíveis isenções de taxas oferecidas pelas companhias aéreas. 🅰️🇺🇸 \\ MASSACHUSETTS: Uma forte tempestade deve atingir Massachusetts durante o Natal, com previsão de chuvas intensas, ventos de até 96 km/h e risco de inundações. Boston e o sudeste do estado estão sob alerta. O mau tempo também pode provocar alagamentos, queda de árvores, falta de energia e transtornos no trânsito. 🅰️🇧🇷 \\ BRASIL: O Congresso Nacional deixou para 2027 a análise de propostas que dividem deputados e senadores. Entre os temas pendentes estão a regulamentação da inteligência artificial, o fim da reeleição, a redução da maioridade penal, a criminalização da misoginia e mudanças no Fundo Partidário. Os novos parlamentares assumem em 1º de fevereiro. 🅰️🙏 \\ PATROCÍNIO: Este boletim é apresentado pelo Braga Resta",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Tempestade de inverno deixa centenas de milhares sem energia no noroeste dos EUA e ameaça viagens de Natal - Jornal Repórter Capixaba",
+          "url": "https://www.reportercapixaba.com.br/tempestade-de-inverno-deixa-centenas-de-milhares-sem-energia-no-noroeste-dos-eua-e-ameaca-viagens-de-natal",
+          "dominio": "reportercapixaba.com.br",
+          "data": "Mon, 21 Dec 2026 16:35:21 GMT",
+          "trecho": "Tempestade de inverno deixa centenas de milhares sem energia no noroeste dos EUA e ameaça viagens de Natal Autoridades dos Estados Unidos e do Canadá pediram que os viajantes se preparem para transtornos, já que a tempestade deve trazer ventos perigosos e neve intensa. Ao longo da semana, o sistema deve avançar para o leste, atingindo Minnesota, Wisconsin e outras partes do Meio-Oeste, além do litoral do Golfo, com destaque para Alabama, Mississippi e Louisiana. [...] No Alabama, o serviço meteorológico afirmou que o risco de tempestades severas se concentra entre a noite de terça-feira e a quarta-feira, com possibilidade de ventos destrutivos e alguns tornados. No Canadá, a costa leste já sente os efeitos do mau tempo, com queda de energia e suspensão de aulas em Newfoundland. As previsões locais apontam neve forte e ventos de até 109 km/h até a noite desta segunda-feira, com melhora na",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "IA está tirando empregos dos jovens? Estudos reforçam preocupação",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/ia-esta-tirando-empregos-dos-jovens-estudos-reforcam-preocupacao.ghtml",
+      "assunto": "Estudos apontam preocupação com o impacto da inteligência artificial no emprego jovem",
+      "editoria": "tecnologia",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Estudos acadêmicos e pesquisas de instituições como o Banco da Reserva Federal de Cleveland, o Departamento do Censo dos EUA e universidades apontam que a inteligência artificial tem impactado negativamente o emprego de jovens e graduados em áreas expostas à tecnologia.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "noticiasfavoritas.com.br",
+              "Terra",
+              "Estadão"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "Na Índia, representantes de instituições de ensino relataram queda de 10% a 50% na contratação de alunos de computação e engenharia por empresas de TI no ciclo de recrutamento.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "noticiasfavoritas.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O presidente francês, Emmanuel Macron, pediu que as empresas continuassem contratando jovens, classificando a interrupção como estupidez.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "noticiasfavoritas.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Estudos e dados recentes indicam que o avanço da inteligência artificial tem gerado desaceleração nas contratações e maiores dificuldades para jovens profissionais e recém-formados no mercado de trabalho.",
+        "ressalvas": "O impacto exato e a proporção de vagas extintas versus criadas continuam sendo objeto de debate entre economistas.",
+        "lados": "",
+        "data_do_fato": "19/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia principal está confirmada por múltiplas fontes confiáveis e relata dados recentes sobre o impacto da IA no emprego jovem.",
+        "ajustes": [
+          "rebaixei \"Na Índia, representantes de instituições de ensino…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"O presidente francês, Emmanuel Macron, pediu que a…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Estudos mostram que IA impacta empregos de jovens - 19/12/2026 - IA - C-Level Folha",
+          "url": "https://c-level.folha.uol.com.br/ia/2026/12/jovens-temem-que-a-ia-roube-empregos-e-dados-mostram-que-eles-tem-razao.shtml",
+          "dominio": "c-level.folha.uol.com.br",
+          "data": "Sat, 19 Dec 2026 10:42:00 GMT",
+          "trecho": "Em entrevistas, alguns estudantes manifestaram temor de que a IA possa criar uma \"subclasse permanente\", uma teoria cada vez mais difundida segundo a qual a IA e a robótica avançada substituirão o trabalho humano em massa, paralisando a mobilidade social. Estudos mostram que os jovens profissionais têm motivos para séria preocupação. [...] Nos EUA, pesquisadores da Universidade Stanford estudaram as mudanças no mercado de trabalho entre novembro de 2022, quando o ChatGPT foi lançado, e junho de 2026. Eles constataram que o nível de emprego entre jovens trabalhadores em ocupações vulneráveis à IA, como contabilidade ou desenvolvimento de software, era 19% menor do que teria sido se tivesse acompanhado o ritmo de profissões menos expostas à IA, como construção civil ou cabeleireiro. [...] Leia mais Pesquisas de opinião mostram que os jovens estão particularmente apreensivos com a possibili",
+          "completo": "Bengaluru (Índia), Londres e Paris Reuters Durante três décadas, um emprego em TI representou um caminho para uma vida melhor na Índia. Milhões de graduados em engenharia ou computação conseguiram cargos de nível inicial na área de tecnologia que abriram caminho para uma nova classe média no país mais populoso do mundo. Mas essas vagas iniciais, antes abundantes, são cada vez mais ocupadas pela inteligência artificial. E os empregos tradicionais que restam pagam menos e vêm acompanhados de contratos mais longos, com prazo determinado. Sete representantes de instituições de ensino entrevistados pela agência de notícias Reuters em seis universidades indianas disseram que a contratação de alunos por empresas de TI caiu acentuadamente no ciclo de recrutamento deste ano. As quedas são de 10% a 20% em faculdades de Chennai, Pune e Jaipur —e de até 50% em Bhopal. Representantes de Bengaluru e Chandigarh disseram que o recrutamento havia diminuído, mas era difícil quantificar a queda. \"A era das contratações em massa está gradualmente chegando ao fim\", disse Lav Kumar, responsável pela colocação profissional na Universidade de Chandigarh, no noroeste da Índia, acrescentando que as empresas agora queriam menos contratados, mas com habilidades mais especializadas em IA. Sala ampla com dezenas de pessoas sentadas em fileiras diante de computadores desktop. A maioria está concentrada nas telas, com alguns usando fones de ouvido. O ambiente é iluminado por luz natural que entra pelas janelas à esquerda. Computadores e monitores ViewSonic estão organizados em longas mesas compartilhadas. O setor de TI da Índia é uma entre muitas indústrias no mundo que registram desaceleração nas contratações para cargos administrativos de nível inicial, segundo estudos acadêmicos realizados em países como França, Coreia do Sul e Estados Unidos. Embora a devastação em massa dos empregos prevista por alguns líderes do setor de tecnologia não tenha se concretizado, as tendências de contratação impõem desafios urgentes a governos e empresas que lidam com o futuro dos jovens em uma economia impulsionada pela IA. A redução das oportunidades de nível inicial ocorre quando muitos países já enfrentam altos níveis de desemprego entre os jovens e desilusão econômica. Na Índia, um ano turbulento de protestos em massa liderados por jovens, motivados por preocupações educacionais e econômicas, representou a maior ameaça ao primeiro-ministro Narendra Modi em seus 12 anos no poder. Na França, pequenos protestos de jovens, iniciados em setembro por causa das condições nas escolas, transformaram-se em alguns dos piores episódios de agitação civil dos últimos anos, à medida que a revolta com o custo de vida e os serviços públicos uniu manifestantes em todo o país. O presidente francês, Emmanuel Macron, ao falar em uma conferência sobre IA em Paris neste mês, pediu às empresas que continuassem contratando jovens. Segundo ele, deixar de fazê-lo por causa da tecnologia seria uma \"estupidez\" e interromperia o ciclo de formação dos profissionais seniores do futuro. Alguns economistas argumentam que a IA criará tantos empregos quanto eliminará. Ao longo da história, avanços tecnológicos disruptivos, das máquinas a vapor aos computadores, em geral redistribuíram os empregos humanos sem provocar um colapso amplo do mercado de trabalho. Muitos economistas esperam que desta vez seja igual, com a IA reduzindo o custo dos produtos em toda a economia, aumentando a demanda e criando mais empregos. Eles observam que sempre foi mais fácil identificar quais empregos poderiam ser destruídos por novas tecnologias do que prever quais seriam criados. Cerca de 60% dos empregos existentes nos EUA em 2018 não existiam em 1940, segundo um estudo de 2024 liderado pelo economista do MIT David Autor. Outros, porém, incluindo líderes do setor de tecnologia como Bill Gates, acreditam que esse padrão talvez não se repita, porque a IA poderia aumentar a eficiência de forma tão completa e tão rápida que comprometeria a própria utilidade do trabalho humano. Nesse cenário, os seres humanos se assemelhariam mais aos cavalos que se tornaram obsoletos com o motor a combustão. A população de cavalos da Grã-Bretanha, que somava 3,3 milhões no início do século 20, havia despencado 80% até a década de 1970, à medida que as máquinas os substituíram. Em entrevistas, alguns estudantes manifestaram temor de que a IA possa criar uma \"subclasse permanente\", uma teoria cada vez mais difundida segundo a qual a IA e a robótica avançada substituirão o trabalho humano em massa, paralisando a mobilidade social. Estudos mostram que os jovens profissionais têm motivos para séria preocupação. \"A maioria das tecnologias anteriores foi boa para quem estava entrando no mercado de trabalho. Foi ruim para os pais dessas pessoas\", disse Jason Furman, professor de economia da Universidade Harvard e ex-assessor de alto escalão do presidente Barack Obama. \"Esta, até agora, parece ser o contrário.\" Nos EUA, pesquisadores",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Estudos mostram que IA impacta empregos de jovens – 19/12/2026 – IA – Notícias Favoritas",
+          "url": "https://www.noticiasfavoritas.com.br/blog/estudos-mostram-que-ia-impacta-empregos-de-jovens-19-12-2026-ia",
+          "dominio": "noticiasfavoritas.com.br",
+          "data": "Sat, 19 Dec 2026 13:42:00 GMT",
+          "trecho": "Em entrevistas, alguns estudantes manifestaram temor de que a IA possa gerar uma “subclasse permanente”, uma teoria cada vez mais difundida segundo a qual a IA e a robótica avançada substituirão o trabalho humano em volume, paralisando a mobilidade social. Estudos mostram que os jovens profissionais têm motivos para séria preocupação. [...] Nos EUA, pesquisadores da Universidade Stanford estudaram as mudanças no mercado de trabalho entre novembro de 2022, quando o ChatGPT foi lançado, e junho de 2026. Eles constataram que o nível de serviço entre jovens trabalhadores em ocupações vulneráveis à IA, uma vez que contabilidade ou desenvolvimento de software, era 19% menor do que teria sido se tivesse escoltado o ritmo de profissões menos expostas à IA, uma vez que construção social ou cabeleireiro. [...] Pesquisas de opinião mostram que os jovens estão particularmente apreensivos com a possi",
+          "completo": "Bengaluru (Índia), Londres e Paris Reuters Durante três décadas, um serviço em TI representou um caminho para uma vida melhor na Índia. Milhões de graduados em engenharia ou computação conseguiram cargos de nível inicial na dimensão de tecnologia que abriram caminho para uma novidade classe média no país mais populoso do mundo. Mas essas vagas iniciais, antes abundantes, são cada vez mais ocupadas pela lucidez sintético. E os empregos tradicionais que restam pagam menos e vêm acompanhados de contratos mais longos, com prazo determinado. Sete representantes de instituições de ensino entrevistados pela dependência de notícias Reuters em seis universidades indianas disseram que a contratação de alunos por empresas de TI caiu acentuadamente no ciclo de recrutamento deste ano. As quedas são de 10% a 20% em faculdades de Chennai, Pune e Jaipur —e de até 50% em Bhopal. Representantes de Bengaluru e Chandigarh disseram que o recrutamento havia minguado, mas era difícil quantificar a queda. “A era das contratações em volume está gradualmente chegando ao termo”, disse Lav Kumar, responsável pela colocação profissional na Universidade de Chandigarh, no noroeste da Índia, acrescentando que as empresas agora queriam menos contratados, mas com habilidades mais especializadas em IA. Engenheiros em escritório de empresa em Karur, Índia – R. Satish Babu – 13.mai.26/AFP O setor de TI da Índia é uma entre muitas indústrias no mundo que registram desaceleração nas contratações para cargos administrativos de nível inicial, segundo estudos acadêmicos realizados em países uma vez que França, Coreia do Sul e Estados Unidos. Embora a devastação em volume dos empregos prevista por alguns líderes do setor de tecnologia não tenha se concretizado, as tendências de contratação impõem desafios urgentes a governos e empresas que lidam com o porvir dos jovens em uma economia impulsionada pela IA. A redução das oportunidades de nível inicial ocorre quando muitos países já enfrentam altos níveis de desemprego entre os jovens e desilusão econômica. Na Índia, um ano turbulento de protestos em volume liderados por jovens, motivados por preocupações educacionais e econômicas, representou a maior prenúncio ao primeiro-ministro Narendra Modi em seus 12 anos no poder. Na França, pequenos protestos de jovens, iniciados em setembro por desculpa das condições nas escolas, transformaram-se em alguns dos piores episódios de matinada social dos últimos anos, à medida que a revolta com o dispêndio de vida e os serviços públicos uniu manifestantes em todo o país. O presidente francesismo, Emmanuel Macron, ao falar em uma conferência sobre IA em Paris neste mês, pediu às empresas que continuassem contratando jovens. Segundo ele, deixar de fazê-lo por desculpa da tecnologia seria uma “estupidez” e interromperia o ciclo de formação dos profissionais seniores do porvir. Alguns economistas argumentam que a IA criará tantos empregos quanto eliminará. Ao longo da história, avanços tecnológicos disruptivos, das máquinas a vapor aos computadores, em universal redistribuíram os empregos humanos sem provocar um colapso espaçoso do mercado de trabalho. Muitos economistas esperam que desta vez seja igual, com a IA reduzindo o dispêndio dos produtos em toda a economia, aumentando a demanda e criando mais empregos. Eles observam que sempre foi mais fácil identificar quais empregos poderiam ser destruídos por novas tecnologias do que prever quais seriam criados. Tapume de 60% dos empregos existentes nos EUA em 2018 não existiam em 1940, segundo um estudo de 2024 liderado pelo economista do MIT David Responsável. Outros, porém, incluindo líderes do setor de tecnologia uma vez que Bill Gates, acreditam que esse padrão talvez não se repita, porque a IA poderia aumentar a eficiência de forma tão completa e tão rápida que comprometeria a própria utilidade do trabalho humano. Nesse cenário, os seres humanos se assemelhariam mais aos cavalos que se tornaram obsoletos com o motor a esbraseamento. A população de cavalos da Grã-Bretanha, que somava 3,3 milhões no início do século 20, havia despencado 80% até a dez de 1970, à medida que as máquinas os substituíram. Em entrevistas, alguns estudantes manifestaram temor de que a IA possa gerar uma “subclasse permanente”, uma teoria cada vez mais difundida segundo a qual a IA e a robótica avançada substituirão o trabalho humano em volume, paralisando a mobilidade social. Estudos mostram que os jovens profissionais têm motivos para séria preocupação. “A maioria das tecnologias anteriores foi boa para quem estava entrando no mercado de trabalho. Foi ruim para os pais dessas pessoas”, disse Jason Furman, professor de economia da Universidade Harvard e ex-assessor de tá escalão do presidente Barack Obama. “Esta, até agora, parece ser o contrário.” Nos EUA, pesquisadores da Universidade Stanford estudaram as mudanças no mercado de trabalho entre novembro de 2022, quando o ChatGPT foi lançado, e junho de 2026. Eles constataram que o nível de ",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "De Ormuz à inteligência artificial: os choques que marcaram a economia em 2026",
+          "url": "https://www.terra.com.br/economia/de-ormuz-a-inteligencia-artificial-os-choques-que-marcaram-a-economia-em-2026,3cbe125bcc0b35f313b8c77db0294c581b10p5ti.html",
+          "dominio": "terra.com.br",
+          "data": "Wed, 23 Dec 2026 16:53:29 GMT",
+          "trecho": "De Ormuz à inteligência artificial: os choques que marcaram a economia em 2026 IA e o trabalho em transformação Num cenário de conflitos, a economia mundial esteve em marcha lenta em 2026, ameaçando diretamente o mercado de trabalho. Enquanto isso, a profunda transformação gerada pela inteligência artificial já produz efeitos bem diretos nos empregos. Em abril, um estudo da Fundação Getulio Vargas mostrou que jovens de 18 a 29 anos empregados em setores mais expostos à automação tinham quase 5% menos chances de conseguir trabalho do que antes da chegada da IA. [...] O problema não é apenas a substituição de tarefas: é também a dificuldade de formar os profissionais que começam a carreira executando as atividades que agora podem ser automatizadas. Se a inteligência artificial faz o trabalho que antes servia de porta de entrada para o mercado, como os jovens vão adquirir experiência?",
+          "completo": "De Ormuz à inteligência artificial: os choques que marcaram a economia em 2026 2026 foi um ano em que a economia global enfrentou novos choques a todo momento. Guerras e tensões no Oriente Médio empurraram os preços da energia para cima, as tarifas americanas remodelaram rotas comerciais, e a inteligência artificial deixou de ser uma promessa distante e acelerou a pressão sobre empregos. O Brasil foi, ao mesmo tempo, um país cortejado - por seu petróleo, seus minerais e alimentos - e que precisou diversificar seus parceiros, reduzir dependências e passar a levar a sério seu problema fiscal. Resumo Em 2026, o bloqueio do Estreito de Ormuz elevou o petróleo ao topo das exportações do Brasil, gerou temores inflacionários e acelerou o uso de carros elétricos na Europa. Tarifas dos EUA forçaram o país a buscar novos parceiros, impulsionando a entrada em vigor do acordo Mercosul-União Europeia. Paralelamente, o avanço da inteligência artificial começou a restringir vagas de entrada para jovens, enquanto debates sobre a regressividade tributária e a desigualdade na América Latina ganharam força. O ano começou com uma polêmica quase absurda, mas que refletia as disputas geopolíticas do nosso tempo: quanto custaria para os Estados Unidos comprar a Groenlândia? O presidente Donald Trump fazia uma nova investida sobre a ilha dinamarquesa, interessado em suas reservas minerais e em sua posição estratégica no Ártico. Mas, ao longo de 2026, o foco da atenção mundial se deslocou para outro ponto muito mais sensível: o Estreito de Ormuz. Em março, após a escalada de ataques americanos e israelenses contra o Irã, o regime iraniano anunciou o fechamento do corredor por onde costumavam passar cerca de 20 milhões de barris de petróleo por dia, ou um quinto do comércio mundial). O conflito colocou o Brasil em uma posição incomum: o país, que produz perto de 3,5 milhões de barris de petróleo por dia, passou a ser visto como uma alternativa de suprimento. O petróleo assumiu a liderança da pauta exportadora brasileira em 2026, à frente da soja. Mas o conflito também reacendeu o temor de inflação, recessão e escassez. \"Haverá pressão, sem dúvida, porque o petróleo é essencial para diversas indústrias. Ele é amplamente utilizado em toda a cadeia produtiva\", antecipava à RFI Roberto Ardenghy, presidente do Instituto Brasileiro de Petróleo. \"Fertilizantes como ureia e amônia, nitrogênio, dependem do gás natural, e o Brasil é grande importador desses insumos. Isso terá muitos reflexos por aqui também.\" Crise energética impulsiona carros elétricos Na Europa, a crise dos combustíveis provocada pela guerra no Oriente Médio impulsionou as vendas de carros elétricos. Na França, com a gasolina passando de € 2 por litro, a comercialização de veículos elétricos novos e usados cresceu quase 50% só no primeiro semestre do ano. \"Estamos em um crescimento contínuo há vários anos, mas, desde o começo deste ano, o aumento é muito mais acentuado, devido aos problemas com combustíveis. Como os carros elétricos praticamente não necessitam de manutenção, eles podem ser de três a cinco vezes mais econômicos\", relatou Alexandre Pires, gerente da concessionária JPA Autos, em Paris. A crise energética mostrou, mais uma vez, que a transição para fontes menos poluentes é mais do que uma preocupação ambiental: é também uma questão de segurança econômica. Tarifas e novos mercados Na área de comércio exterior, desde a volta de Donald Trump à Casa Branca, as tarifas americanas reduziram a fatia das exportações brasileiras para os Estados Unidos ao menor patamar em 200 anos. Setores como café solúvel, aço, alumínio e cobre sentiram o impacto. \"Os Estados Unidos eram um grande comprador há muitas décadas, então você não consegue diversificar imediatamente. Para os calçados, por exemplo, os EUA não são um grande destino para o setor como um todo, mas algumas empresas em particular dependiam quase totalmente do mercado americano\", observou Welber Barral, especialista em comércio internacional. O tarifaço também acelerou uma busca por novos mercados: acordos com a União Europeia e Singapura; negociações com o Japão; e conversas avançadas com Índia, Emirados Árabes Unidos, Canadá, Vietnã e Indonésia. O problema é que uma parte importante dessa diversificação também vai na direção da China, que já absorve quase um terço das exportações brasileiras. \"Diversificar é um pouco mais complexo do que se fala. O que preocupa nas trocas comerciais com a China é que, quando você analisa essa pauta, quase 90% está concentrado em quatro produtos: carnes, minério, soja e petróleo\", salientou Carlos Frederico Coelho, professor de comércio internacional da PUC-Rio. Acordo Mercosul - União Europeia A resposta a esse desafio veio, em parte, pelo acordo Mercosul-União Europeia, que em maio finalmente entrou em vigor depois de 25 anos de negociações. O efeito foi imediato: entre maio e setembro, as exportações brasileiras para o bloco europeu somaram US$ 27,2 bilhões, alta de 30,6% ante o",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "A inteligência artificial está afetando o mercado de trabalho? Mais evidências apontam que sim - Estadão",
+          "url": "https://www.estadao.com.br/economia/inteligencia-artificial-mercado-de-trabalho-evidencias",
+          "dominio": "estadao.com.br",
+          "data": "Tue, 22 Dec 2026 17:03:38 GMT",
+          "trecho": "Um estudo realizado por economistas do Departamento do Censo em setembro constatou que os graduados universitários que se formaram nas áreas mais expostas à IA — incluindo estatística, finanças e, principalmente, ciência da computação — estão tendo mais dificuldade para encontrar emprego e ganhando menos dinheiro desde o lançamento do ChatGPT em 2022. [...] Outro estudo realizado por economistas do Banco da Reserva Federal de Cleveland no mês passado constatou que o desemprego aumentou entre os trabalhadores em ocupações expostas à IA, em comparação com aqueles em outros empregos, sendo os trabalhadores mais jovens os mais afetados. [...] Leia também Pesquisas econômicas têm demonstrado consistentemente que se formar em um mercado de trabalho fraco reduz os rendimentos dos trabalhadores, mesmo anos depois. O estudo do Departamento do Censo constatou que jovens com diplomas em áreas mais ",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Salário mínimo vai para mil setecentos e quarenta e três reais.",
+    "gancho_tela": "Mínimo de R$ 1.743 em 2027",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Salário mínimo vai para mil setecentos e quarenta e três reais a partir de janeiro de dois mil e vinte e sete, segundo o Ministério do Planejamento e Orçamento. O valor representa um reajuste de cento e vinte e dois reais em relação aos mil seiscentos e vinte e um reais atuais. O decreto presidencial que oficializa o reajuste deve ser publicado antes do Natal.",
+        "tela": "Salário mínimo em 2027",
+        "editoria": "economia",
+        "destaque": "R$ 1.743",
+        "imagens": [
+          "brazilian real banknotes",
+          "shopping cart in supermarket"
+        ],
+        "imagem_ia": "a modern Brazilian currency banknote on a wooden table, bright daylight",
+        "contexto": "novo valor oficial do salário mínimo",
+        "imagem_prompt": "brazilian real banknotes"
+      },
+      {
+        "noticia": 2,
+        "fala": "E tem mais: bancos e órgãos oficiais já liberaram a consulta e o pagamento do IPVA dois mil e vinte e sete em São Paulo. O calendário começa em onze de janeiro, conforme o final da placa. Dá para pagar à vista com desconto de três por cento ou parcelar em até cinco vezes.",
+        "tela": "IPVA 2027 em São Paulo",
+        "editoria": "economia",
+        "destaque": "3% de desconto",
+        "imagens": [
+          "car on modern highway in Sao Paulo",
+          "smartphone screen showing tax payment"
+        ],
+        "imagem_ia": "a car driving on a Brazilian highway with traffic signs, bright afternoon light",
+        "contexto": "para pagamento em cota única em janeiro",
+        "imagem_prompt": "car on modern highway in Sao Paulo"
+      },
+      {
+        "noticia": 3,
+        "fala": "No mundo: uma tempestade de inverno severa atinge os Estados Unidos com nevascas e cortes de energia em massa no noroeste do país. Aeroportos registraram cancelamentos de voos, ameaçando as viagens de Natal de milhares de passageiros.",
+        "tela": "Tempestade nos Estados Unidos",
+        "editoria": "mundo",
+        "destaque": "Nevasca e voos cancelados",
+        "imagens": [
+          "heavy snowstorm in a city street",
+          "snow covered airport runway"
+        ],
+        "imagem_ia": "heavy snow falling in a North American suburban street during winter, grey sky",
+        "contexto": "afeta viagens de fim de ano",
+        "imagem_prompt": "heavy snowstorm in a city street"
+      }
+    ],
+    "titulo": "Salário mínimo vai para R$ 1.743 em 2027 | Giro 60",
+    "descricao": "Governo confirma salário mínimo de R$ 1.743 para 2027, IPVA de São Paulo é liberado e tempestade atinge os EUA.",
+    "pergunta": "Você acha que o novo salário mínimo acompanha o custo de vida? 👇",
+    "hashtags": [
+      "salariominimo",
+      "economia",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 75,
+  "alertas": [
+    "abertura longa (11 palavras; o ideal é até 9)"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-24T18:37:16.776Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-24T18:39:29.186Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-24T18:39:47.643Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-24T18:39:54.202Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-24T18:39:54.204Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-24T18:39:54.204Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): abertura longa (11 palavras; o ideal é até 9)"
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (3 problemas)",
+      "ajustar (2 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-24T18:39:54.202Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-24T18:39:54.204Z",
+  "producao_pedida": "2026-12-24T18:39:54.204Z"
+}
