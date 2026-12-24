@@ -1,7 +1,7 @@
 {
   "id": "G261224-1",
   "criada_em": "2026-12-24T07:20:45.667Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "atemporal",
   "reserva": true,
   "edicao": {
@@ -354,6 +354,18 @@
     {
       "ts": "2026-12-24T07:21:39.261Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-24T07:28:30.291Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-24T07:28:30.295Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-24T07:28:30.296Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -371,5 +383,125 @@
   },
   "versao": 2,
   "aprovada_em": "2026-12-24T07:20:45.667Z",
-  "producao_pedida": "2026-12-24T07:20:45.667Z"
+  "producao_pedida": "2026-12-24T07:20:45.667Z",
+  "video": {
+    "produzido_em": "2026-12-24T07:28:30.291Z",
+    "duracao": 40.791667,
+    "tamanho_mb": 9,
+    "file_id": "BAACAgEAAxkDAAIBXWssyZ3F0v5QHhs5VaR9tpYf-C0vAAKoBwACcoNpRaLhdROTV9WVPQQ",
+    "telegram_msg": 349,
+    "prompts": [
+      "electricity bill paper",
+      "power plant infrastructure",
+      "traffic light colors",
+      "electric wires poles",
+      "money bills pile",
+      "household budget planning",
+      "thermal power plant",
+      "dry cracked earth"
+    ],
+    "minutos_producao": 5.6,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "pixabayv:318540",
+          "banco": "video",
+          "credito": "Pixabay / 19168820",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:5d493c04-d8fc-46ba-aaae-38c6bca4acad",
+          "banco": "openverse",
+          "credito": "USACE Europe District / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:28860",
+          "banco": "video",
+          "credito": "Pixabay / FreeCreativeStuff",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:bb273150-eb60-4748-b1ad-6efc194d264f",
+          "banco": "openverse",
+          "credito": "roland / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:86911",
+          "banco": "video",
+          "credito": "Pixabay / mrpixel000",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "wikimedia:File:AusAID Counsellor for Samoa, Anthony Stannard meets with grandmother and small business owner Keka Misa to find out how AusAID-funded prepaid electricity meters are helping her to manage the household budget. (10667492195).jpg",
+          "banco": "wikimedia",
+          "credito": "Department of Foreign Affairs and Trade / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:29234",
+          "banco": "video",
+          "credito": "Pixabay / Buzzimilian",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:e7cd7c2c-dab7-41ca-91d4-e00728fb0a84",
+          "banco": "openverse",
+          "credito": "slopjop / CC BY-SA 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / 19168820",
+      "USACE Europe District / CC BY 2.0",
+      "Pixabay / FreeCreativeStuff",
+      "roland / CC BY 2.0",
+      "Pixabay / mrpixel000",
+      "Department of Foreign Affairs and Trade / CC BY 2.0",
+      "Pixabay / Buzzimilian",
+      "slopjop / CC BY-SA 2.0"
+    ],
+    "aprovado_em": "2026-12-24T07:28:30.295Z"
+  },
+  "mensagens": [
+    349
+  ],
+  "revisor_agendar": "2026-12-24T07:28:30.296Z"
 }
