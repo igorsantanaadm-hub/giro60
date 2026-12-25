@@ -5,7 +5,7 @@ const EST = { escuro: COR.noite, ouro: COR.amarelo, lacre: COR.vermelho, agua: '
 // Fora: peça que dá opinião (carimbo bom/ruim), inventa fala (balão) ou proporção (multidão, barras, termômetro); rosto com
 // expressão; bicho que vira ofensa quando fica no lugar de uma pessoa.
 const PROIBIR = { especiais: ['selo', 'balao', 'multidao', 'barras', 'termometro'],
-  figuras: /(^|-)(grinning|smiling|slightly-smiling|laughing|clown|goblin|ogre|devil|imp|alien|robot|poo|ghost|zombie|vampire|thumbs|money-mouth|angry|pouting|frowning|crying|nauseated|vomiting|sneezing|hugging|winking|tongue|zany|star-struck|partying|cowboy|disguised|nerd|monocle|see-no|hear-no|speak-no|monkey|gorilla|orangutan|banana|rat|pig|snake|donkey|supervillain|crown|drunk|kiss|lipstick)(-|$)/ };
+  figuras: /(^|-)(name-badge|grinning|smiling|slightly-smiling|laughing|clown|goblin|ogre|devil|imp|alien|robot|poo|ghost|zombie|vampire|thumbs|money-mouth|angry|pouting|frowning|crying|nauseated|vomiting|sneezing|hugging|winking|tongue|zany|star-struck|partying|cowboy|disguised|nerd|monocle|see-no|hear-no|speak-no|monkey|gorilla|orangutan|banana|rat|pig|snake|donkey|supervillain|crown|drunk|kiss|lipstick)(-|$)/ };
 const REGRAS = `- É um canal de NOTÍCIAS, factual e neutro. Mostre o FATO (o lugar, o objeto, o documento, o movimento do número), nunca uma opinião sobre ele. Sem piada, ironia ou deboche.
 - Pessoa citada na notícia NUNCA aparece como caricatura, bicho ou figura parecida com ela: mostre a função (judge, office-worker, scientist), a instituição (classical-building, hospital, school, factory) ou busts-in-silhouette.
 - Crime, investigação e acusação: só objetos neutros (documento, prédio, lupa). Nunca alguém preso, culpado ou fugindo.
