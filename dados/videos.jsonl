@@ -289,3 +289,5 @@
 {"video_id":"G261225-1","data":"2026-12-25T07:50:48.293Z","status":"aprovado","titulo":"O que é El Niño e como ele altera o clima? | Giro 60","duracao":39.125,"edicao":"reserva"}
 {"video_id":"G261225-2","data":"2026-12-25T08:44:29.296Z","status":"aguardando_aprovacao","categoria":"giro","duracao":51.125,"gancho":"São Paulo bate recorde com trinta e cinco graus.","titulo":"Calor recorde de 35 graus em São Paulo | Giro 60","cenas":4,"imagens":1,"minutos_producao":2.3,"trilha":"propria-pulso.mp3"}
 {"video_id":"G261225-2","data":"2026-12-25T08:44:29.298Z","status":"aprovado","titulo":"Calor recorde de 35 graus em São Paulo | Giro 60","duracao":51.125,"edicao":"manhã"}
+{"video_id":"G261225-2","data":"2026-12-25T08:45:15.560Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-25T10:30:00.000Z","titulo":"Calor recorde de 35 graus em São Paulo | Giro 60"}
+{"video_id":"G261225-2","data":"2026-12-25T08:45:16.409Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-25T10:30:00.000Z","titulo":"Calor recorde de 35 graus em São Paulo | Giro 60"}
