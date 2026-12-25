@@ -245,13 +245,12 @@
         "destaque": "Niño três ponto quatro",
         "contexto": "Região monitorada para identificar desvios positivos",
         "imagens": [
-          "climate map screen",
-          "ocean monitoring buoy"
+          "ocean temperature satellite map"
         ],
-        "imagem_ia": "A high tech scientific monitor displaying colorful ocean temperature data graphs on a dark background.",
+        "imagem_ia": "ocean temperature satellite map",
         "noticia": 1,
         "editoria": "saúde e ciência",
-        "imagem_prompt": "climate map screen"
+        "imagem_prompt": "ocean temperature satellite map"
       }
     ],
     "fechamento_fala": "Curtiu a explicação? Segue o Giro 60.",
@@ -277,6 +276,10 @@
     {
       "ts": "2026-12-25T07:37:53.051Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-25T07:43:24.617Z",
+      "acao": "revisor: refazer vídeo (no vídeo: Aos 25 segundos, a imagem de um estetoscópio não combina com a notícia sobre monitoramento da temperatura do mar.)"
     }
   ],
   "revisor": {
@@ -292,5 +295,24 @@
     "em": "2026-12-25T07:37:53.049Z"
   },
   "aprovada_em": "2026-12-25T07:37:29.046Z",
-  "producao_pedida": "2026-12-25T07:37:29.046Z"
+  "producao_pedida": "2026-12-25T07:43:24.617Z",
+  "estilo": "natural",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: Aos 25 segundos, a imagem de um estetoscópio não combina com a notícia sobre monitoramento da temperatura do mar."
+    ],
+    "trocas": [
+      {
+        "cena": 4,
+        "termos": "ocean temperature satellite map"
+      }
+    ],
+    "sem_imagem": []
+  },
+  "imagens_refazer": [],
+  "imagens_recusadas": [
+    "pixabay:840125",
+    "openverse:0d5616d8-f600-4329-9e8b-81c0357775b7"
+  ]
 }
