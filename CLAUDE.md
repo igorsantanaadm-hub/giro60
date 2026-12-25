@@ -84,6 +84,9 @@ no capítulo é cortado → `producao.produzir` faz as cenas em pé (narração 
 painel de capítulos à direita (1920×1080) e faz a capa → YouTube (público, marcado como IA, categoria 25) só se tudo estiver
 limpo e os segredos existirem; senão, Telegram + artefato para subir à mão. Registro em `semana/S<AAMMDD>.json`.
 
+**Tela cheia (25/12/2026, em teste, `semana.montagem: palco`):** `robo/longo/longo.js` desenha o vídeo longo já deitado, com cenas criadas pela IA. `canal.js` guarda cores,
+regras e o cartão deste canal; `longo.js` é igual nos 3 robôs; `palco-kit`, `palco-receita` e `diretor` são cópias da fábrica (mude lá e copie).
+
 ## Convenções
 - Fuso `America/Sao_Paulo`. Cron em UTC e **fora da hora cheia**.
 - IDs: `G<AAMMDD>-<n>` (ex.: `G261124-1`).
