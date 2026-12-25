@@ -1,0 +1,296 @@
+{
+  "id": "G261225-1",
+  "criada_em": "2026-12-25T07:37:29.046Z",
+  "status": "aprovada",
+  "categoria": "atemporal",
+  "reserva": true,
+  "edicao": {
+    "nome": "reserva",
+    "texto": "reserva",
+    "publicar_em": null,
+    "formato": "atemporal"
+  },
+  "vence_em": "2027-02-08T07:37:29.046Z",
+  "tema": "O que é El Niño e como ele muda o clima no Brasil?",
+  "noticias": [
+    {
+      "manchete": "O que é El Niño e como ele muda o clima no Brasil?",
+      "veiculo": "otempo.com.br",
+      "link": "https://www.otempo.com.br/brasil/2026/5/28/el-nino-saiba-como-fenomeno-e-formado-e-seus-efeitos-no-brasil",
+      "assunto": "o que é El Niño efeitos no Brasil explicação",
+      "editoria": "saúde e ciência",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O El Niño é um fenômeno climático natural caracterizado pelo aquecimento anormal e persistente das águas superficiais do Oceano Pacífico Equatorial.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "otempo.com.br",
+              "Terra",
+              "trendclima.com.br",
+              "institutoamparanimal.org.br",
+              "infoalfasa.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O fenômeno ocorre devido ao enfraquecimento dos ventos alísios que normalmente sopram de leste para oeste na região equatorial.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "otempo.com.br",
+              "Terra",
+              "trendclima.com.br",
+              "institutoamparanimal.org.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O aquecimento das águas do Pacífico altera a circulação atmosférica global e a distribuição de calor e umidade, modificando padrões de chuva e temperatura.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "otempo.com.br",
+              "Terra",
+              "trendclima.com.br",
+              "institutoamparanimal.org.br",
+              "infoalfasa.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "No Brasil, os efeitos variam por região, com tendência de aumento de chuvas na Região Sul e risco de secas e menos chuvas nas regiões Norte e Nordeste.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "otempo.com.br",
+              "Terra",
+              "trendclima.com.br",
+              "institutoamparanimal.org.br",
+              "infoalfasa.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Órgãos de monitoramento identificam o fenômeno quando a temperatura da superfície do mar na região Niño 3.4 apresenta desvios positivos em relação à média histórica.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "otempo.com.br",
+              "infoalfasa.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O El Niño é um fenômeno climático natural marcado pelo aquecimento anormal das águas do Pacífico Equatorial, alterando a circulação dos ventos e os padrões de chuva e temperatura em diversas regiões do mundo, incluindo impactos variados no Brasil.",
+        "ressalvas": "Os efeitos do El Niño não se manifestam de forma homogênea e dependem de interações com outros sistemas climáticos.",
+        "lados": "",
+        "data_do_fato": "",
+        "veredito": "PASSA",
+        "motivo": "O tema é explicativo, conceitual e amplamente respaldado pelas fontes fornecidas, atendendo a todas as regras editoriais.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "El Niño: formação e impactos no Brasil; saiba mais",
+          "url": "https://www.otempo.com.br/brasil/2026/5/28/el-nino-saiba-como-fenomeno-e-formado-e-seus-efeitos-no-brasil",
+          "dominio": "otempo.com.br",
+          "data": "",
+          "trecho": "Efeitos do El Niño no Brasil No Brasil, os efeitos variam conforme a região. No Sul, há tendência de aumento das chuvas, elevando riscos de enchentes e deslizamentos. Já no Norte e Nordeste, especialmente na Amazônia e no semiárido, o fenômeno costuma provocar menos chuvas, mais calor, secas e queimadas. No Centro-Oeste e Sudeste, os impactos dependem da intensidade do fenômeno e de outros fatores climáticos.",
+          "completo": "A National Oceanic and Atmosphere Administration (NOAA) informou, no último dia 18 de maio, que há mais de 80% de chance de formação do fenômeno climático El Niño até julho deste ano. O El Niño ocorre quando as águas superficiais do Pacífico Equatorial ficam mais quentes que o normal, devido ao enfraquecimento dos ventos alísios, alterando a circulação atmosférica global e influenciando o clima em várias regiões do mundo. Seguir no Google + Super El Niño alerta autoridades no Brasil e traz riscos Como se forma o El Niño Nádia Lima, professora do Departamento de Geografia da Faculdade de Filosofia, Letras e Ciências Humanas (FFLCH) da USP, explica que, em momentos de neutralidade, quando não temos ocorrência de El Niño ou de La Niña, os ventos alísios sopram persistentemente de leste para oeste ao longo do Pacífico Tropical, empurrando águas superficiais mais aquecidas em direção ao Pacífico Oeste. Como consequência, próximo à costa oeste da América do Sul, na região de Peru e Equador, ocorre a ascensão de águas mais frias e ricas em nutrientes, vindas das camadas mais profundas do oceano, processo conhecido como ressurgência. Essa distribuição térmica ajuda a organizar a circulação de Walker, um importante padrão de circulação atmosférica tropical, no qual o ar quente e úmido passa por um processo de ascensão sobre o Pacífico Oeste — o que favorece chuvas na região —, enquanto o ar mais seco tende a descer sobre o Pacífico Leste. Esse contraste de pressão atmosférica, tradicionalmente monitorado entre regiões como Darwin, na Austrália, e Taiti, na Polinésia Francesa, constitui um dos elementos centrais da Oscilação Sul. O El Niño começa a se configurar quando, por diferentes mecanismos internos do sistema oceano-atmosfera, os ventos alísios passam a enfraquecer de forma significativa. Nesse cenário, a massa de água quente, que normalmente permanece acumulada no Pacífico Oeste, passa a se deslocar para o leste e para o centro do oceano. “Esse deslocamento provoca um aquecimento anômalo das águas superficiais no Pacífico Equatorial central e oriental, enquanto reduz a intensidade do processo de ressurgência das águas frias na costa da América do Sul. Esse aquecimento altera os gradientes de pressão atmosférica entre o Pacífico Oeste e Leste, enfraquece a Oscilação Sul e reorganiza toda a circulação tropical em larga escala”, detalhou Nádia. + Olha o tamanho do El Niño que chega nos próximos meses Como é o monitoramento do El Niño Centros de referências de monitoramento climático, como o NOAA, identificam a ocorrência do El Niño quando a temperatura da superfície do mar numa região específica, conhecida como Niño 3.4, localizada no Pacífico Equatorial Central, apresenta anomalias iguais ou superiores a 0,5ºC por alguns meses consecutivos. A região Niño 3.4 é uma área específica do Pacífico Equatorial usada para monitorar o fenômeno. Nessa região, os cientistas medem a temperatura da superfície do mar e os desvios em relação à média histórica. Se a região fica muito mais quente, isso caracteriza a formação do El Niño . Apesar da origem concentrada no Pacífico Tropical, o fenômeno acaba por modificar toda a circulação atmosférica planetária: ondas de calor, regimes de precipitação, secas, enchentes e outros eventos extremos podem ser intensificados ou alterados em várias partes do mundo, inclusive na América do Sul e no Brasil. Efeitos do El Niño no Brasil No Brasil, os efeitos variam conforme a região. No Sul, há tendência de aumento das chuvas, elevando riscos de enchentes e deslizamentos. Já no Norte e Nordeste, especialmente na Amazônia e no semiárido, o fenômeno costuma provocar menos chuvas, mais calor, secas e queimadas. No Centro-Oeste e Sudeste, os impactos dependem da intensidade do fenômeno e de outros fatores climáticos. De acordo com Nádia Lima, os efeitos do El Niño no Brasil costumam ser expressivos. “É importante destacar que eles não se manifestam de forma homogênea em todo o território nacional. O Brasil possui dimensões continentais e isso traz uma diversidade climática ao longo do território, com influência simultânea de diferentes sistemas atmosféricos e oceanos. Por isso, o fenômeno não determina sozinho o comportamento e a variabilidade do clima no ano, isoladamente, mas modifica de forma importante a probabilidade de ocorrência de determinados padrões de temperatura, de precipitação e até de eventos extremos”. Essa variabilidade regional não fica restrita ao comportamento da atmosfera, ela se reflete diretamente em setores estratégicos do País, como setor energético e a agropecuária. Segundo Nádia, a agricultura brasileira não responde apenas ao volume total de chuvas, mas também está ligada à distribuição dessas chuvas ao longo do ciclo produtivo, das condições térmicas, da disponibilidade hídrica em fases críticas, do desenvolvimento das culturas, entre outros fatores. Excesso ou falta de chuva pode prejudicar plantações, reduzir produtividade e exigir mais planejamento para prevenir de",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "El Niño: o que é o fenômeno e seus efeitos no Brasil",
+          "url": "https://www.terra.com.br/planeta/el-nino-o-que-e-o-fenomeno-e-seus-efeitos-no-brasil,8ecf9fa46ee0d7b9a036aaa734c9c4b9fd1h3mav.html",
+          "dominio": "terra.com.br",
+          "data": "",
+          "trecho": "El Niño: o que é o fenômeno e seus efeitos no Brasil Um dos seus efeitos no país é provocar fortes secas nas regiões Norte e Nordeste, já que o volume de chuvas tende a ficar abaixo da média nessas regiões. Ao mesmo tempo, as regiões Sul e Sudeste sofrem com chuvas e tempestades ainda mais intensas. Além disso, o El Niño influencia o clima em outros locais, como nos Estados Unidos, na Europa e mesmo na Oceania. Fenômenos como secas, ondas de calor e chuvas fortes, por exemplo, estão relacionados ao clima mais quente deixado pelo El Niño. [...] Qual é a causa do fenômeno El Niño? Além disso, esse movimento de ventos eleva as águas mais frias do oceano Pacífico Equatorial para a superfície. Essa água, rica em nutrientes, atrai peixes para a costa do Peru, sendo importante para a cultura de pesca local. Com o El Niño, a água fica mais quente e a evaporação faz com que as nuvens de chuvas su",
+          "completo": "El Niño: o que é o fenômeno e seus efeitos no Brasil O fenômeno do El Niño traz vários impactos para a natureza, inclusive no Brasil, e pode ser ainda mais intenso com o aquecimento global O fenômeno El Niño é o causador de uma série de eventos climáticos extremos em todo o planeta, inclusive no Brasil. Diante do aquecimento global, a expectativa é que o El Niño seja ainda mais intenso com o passar dos anos. Um dos seus efeitos no país é provocar fortes secas nas regiões Norte e Nordeste, já que o volume de chuvas tende a ficar abaixo da média nessas regiões. Ao mesmo tempo, as regiões Sul e Sudeste sofrem com chuvas e tempestades ainda mais intensas. Além disso, o El Niño influencia o clima em outros locais, como nos Estados Unidos, na Europa e mesmo na Oceania. Fenômenos como secas, ondas de calor e chuvas fortes, por exemplo, estão relacionados ao clima mais quente deixado pelo El Niño. O que significa o fenômeno do El Niño? O fenômeno do El Niño é um evento do clima no qual há o aquecimento excessivo das águas do oceano Pacífico em sua área equatorial (perto da linha do Equador), entre o continente americano, a Ásia e a Oceania. Esse aquecimento acima do normal traz diversos impactos na temperatura da Terra e, também, nas chuvas em diferentes locais do globo. É comum que a água nessa região do oceano tenha sua temperatura elevada entre 2º C a 3,5º C. Se, normalmente, as águas do Pacífico têm 23º C, durante o El Niño as águas podem esquentar para um nível entre 25º C até 26,5º C, aproximadamente. O termo El Niño surgiu por causa do período em que esse fenômeno foi descoberto por pescadores da costa oeste sul americana. Como a primeira observação detectou o fenômeno em dezembro, próximo ao Natal, deu-se o nome espanhol de El Niño, em uma referência ao menino Jesus, que é celebrado na época. Qual é a causa do fenômeno El Niño? O El Niño é um fenômeno natural do Planeta Terra que acontece quando os ventos que sopram no Equador, de leste a oeste no planeta, são menos intensos do que de costume. Assim, a água do oceano Pacífico na altura da linha do Equador tende a ficar mais quente, o que também aumenta as temperaturas gerais das águas oceânicas. O calor das águas mais quentes faz com que a evaporação da água seja maior e há formação de nuvens de chuva intensa. Além disso, outros locais ficam mais secos, já que o El Niño desregula a distribuição de correntes de vento que ajudam a distribuir as chuvas. Estima-se que, durante os anos em que o El Niño acontece, a temperatura da superfície da Terra fique pelo menos 0,1º C acima do normal. Esse fenômeno é o oposto do comum, já que, nos anos em que o El Niño não acontece, ventos transportam águas do oceano Pacífico para a direção oeste. Esses ventos tornam o ar acima dessas águas mais leve e úmido e, quando ele atinge grandes altitudes, se condensa e forma nuvens e gotículas de águas que levam chuva para a Oceania. Além disso, esse movimento de ventos eleva as águas mais frias do oceano Pacífico Equatorial para a superfície. Essa água, rica em nutrientes, atrai peixes para a costa do Peru, sendo importante para a cultura de pesca local. Com o El Niño, a água fica mais quente e a evaporação faz com que as nuvens de chuvas surjam mais próximas da América do Sul. Esse desequilíbrio é o responsável por deixar o clima no Norte e Nordeste mais seco e no Sul e no Sudeste, mais úmidos. Quando ocorre o El Niño e quais suas consequências? Em geral, o El Niño ocorre ao final do ano, em dezembro, nas épocas mais propícias para seu aparecimento. Não é possível determinar em quais anos haverá El Niño e o seu início pode ser antes do final do ano, como no caso de 2023, em que o fenômeno começou a ser detectado entre julho e agosto. De acordo com o INPE (Instituto Nacional de Pesquisas Espaciais), as últimas vezes em que o El Niño ocorreu foram nos intervalos abaixo: - 2015 - 2016; - 2009 - 2010; - 2006 - 2007. - 2002 - 2003; - 1997 - 1998. Para 2023, a ocorrência do El Niño começou em julho e deve ir pelo menos até dezembro do mesmo ano, com possibilidade de intensidade moderada a forte. Economistas da Universidade de Dartmouth avaliam que o El Niño traga perdas econômicas de US$ 3 trilhões na economia mundial até 2029. Entre os diversos impactos do El Niño, estão: - Períodos de inverno menos frios, já que o El Niño deixa a atmosfera mais quente e impede a chegada de frentes frias da Antártica para a América do Sul; - Predomínio de tempo seco e quente nas regiões Norte e Nordeste, assim como em países da América Central, Colômbia e Bolívia; - Chuvas intensas, especialmente no verão, no Sul e Sudeste do Brasil, o que pode causar alagamentos e enchentes. No setor elétrico, por exemplo, os períodos secos podem aumentar o consumo de energia para uso de ar condicionado e ventilador nas casas. Além disso, inundações e deslizamentos de terra causados pelas chuvas mais intensas danificam a estrutura do setor e atrapalham a transmissão de energia. O setor de infraestrutura também é afeta",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "El Niño no Brasil: Impactos e Efeitos por Região",
+          "url": "https://trendclima.com.br/el-nino-no-brasil",
+          "dominio": "trendclima.com.br",
+          "data": "",
+          "trecho": "O que é e como funciona o El Niño no Brasil? Em anos de atividade do fenômeno, a circulação de Walker — que coordena a subida e descida de ar quente e úmido sobre a Amazônia e o Pacífico — é enfraquecida ou deslocada. Esse rearranjo dinâmico resulta em um padrão climático assimétrico, caracterizado pelo excesso hídrico em algumas áreas e pelo estresse hídrico extremo em outras, alterando a rotina de milhões de brasileiros. [...] Quais são os efeitos do el nino no brasil por região? Região Sul: excesso de chuvas e enchentes Na Região Sul, a principal marca do el nino no brasil é o aumento expressivo no volume e na frequência das precipitações. O fenômeno atua bloqueando a passagem de frentes frias, que acabam ficando estacionadas sobre os estados do Rio Grande do Sul, Santa Catarina e Paraná. Esse bloqueio atmosférico alimenta sistemas de tempestades contínuas, resultando em acumulados de",
+          "completo": "O comportamento do clima global tem passado por transformações profundas e frequentes, e o impacto do el nino no brasil desponta como um dos fatores mais determinantes para a economia, a segurança alimentar e a gestão de recursos naturais do país. Esse fenômeno, caracterizado pelo aquecimento anormal das águas superficiais do Oceano Pacífico Equatorial, altera drasticamente a circulação de ventos e a distribuição de umidade em escala global, gerando consequências diretas sobre o território brasileiro. De acordo com dados históricos do Instituto Nacional de Meteorologia (INMET) e do Centro de Previsão de Tempo e Estudos Climáticos (CPTEC/INPE), a atuação desse evento de interação oceano-atmosfera redefine o regime de chuvas e eleva as temperaturas médias em diversas latitudes. A recorrência e a intensidade variável do fenômeno exigem um monitoramento constante por parte de hidrólogos, meteorologistas e gestores públicos, uma vez que suas ramificações afetam desde a geração de energia hidrelétrica até a produtividade da safra agrícola nacional. Neste artigo, analisamos de forma técnica e detalhada como o fenômeno do el nino no brasil afeta cada uma das cinco regiões do país. Apresentamos os principais impactos socioeconômicos associados a essas mudanças atmosféricas e discutimos as principais medidas de adaptação tecnológica e de infraestrutura necessárias para mitigar os riscos decorrentes desses extremos climáticos. &gt; O impacto do el nino no brasil varia de acordo com a região: provoca secas severas e temperaturas acima da média nas regiões Norte e Nordeste, enquanto causa chuvas intensas e volumosas na Região Sul. No Sudeste e Centro-Oeste, o fenômeno bloqueia frentes frias e eleva as temperaturas médias históricas. O que é e como funciona o El Niño no Brasil? O fenômeno conhecido como El Niño Oscilação Sul (ENOS) inicia-se com o enfraquecimento dos ventos alísios, que normalmente sopram de leste para oeste na região equatorial do Oceano Pacífico. Sem a força desses ventos, as águas quentes superficiais acumulam-se na costa oeste da América do Sul, impedindo a ressurgência de águas profundas e frias. Esse aquecimento anômalo altera os padrões de evaporação e a formação de nuvens, modificando a dinâmica das correntes de jato na atmosfera superior e redirecionando as massas de ar que cruzam o continente sul-americano. A propagação dessas alterações atmosféricas determina a intensidade e a distribuição das chuvas em território brasileiro. Em anos de atividade do fenômeno, a circulação de Walker — que coordena a subida e descida de ar quente e úmido sobre a Amazônia e o Pacífico — é enfraquecida ou deslocada. Esse rearranjo dinâmico resulta em um padrão climático assimétrico, caracterizado pelo excesso hídrico em algumas áreas e pelo estresse hídrico extremo em outras, alterando a rotina de milhões de brasileiros. Quais são os efeitos do el nino no brasil por região? A vasta extensão territorial do país faz com que as consequências do aquecimento do Pacífico se manifestem de maneiras distintas em cada latitude. O relevo, a proximidade com o oceano Atlântico e a presença de grandes biomas, como a Floresta Amazônica, interagem com a atmosfera modificada pelo fenômeno, gerando cenários climáticos opostos entre o extremo norte e o extremo sul do território nacional. Região Sul: excesso de chuvas e enchentes Na Região Sul, a principal marca do el nino no brasil é o aumento expressivo no volume e na frequência das precipitações. O fenômeno atua bloqueando a passagem de frentes frias, que acabam ficando estacionadas sobre os estados do Rio Grande do Sul, Santa Catarina e Paraná. Esse bloqueio atmosférico alimenta sistemas de tempestades contínuas, resultando em acumulados de chuva que frequentemente superam as médias históricas para as estações de primavera e verão. O excesso de umidade do solo e as chuvas torrenciais causam a saturação rápida de bacias hidrográficas importantes, elevando o risco de cheias fluviais, deslizamentos de terra em encostas e inundações urbanas severas. Além do impacto direto sobre a infraestrutura das cidades, o setor agropecuário sofre com a perda de lavouras de inverno e atrasos no plantio das culturas de verão, além de enfrentar dificuldades no manejo de solos encharcados. Regiões Norte e Nordeste: seca extrema e risco de queimadas Em contrapartida ao cenário do Sul, as regiões Norte e Nordeste enfrentam reduções severas nos índices pluviométricos devido à subsidência do ar seco provocada pelo enfraquecimento da circulação de Walker. Na Amazônia, a escassez de chuvas reduz a vazão de grandes rios, comprometendo a navegação fluvial, que é o principal meio de transporte de comunidades isoladas, e afetando o abastecimento de água potável e a pesca artesanal. No semiárido nordestino, o prolongamento dos períodos de estiagem compromete as reservas de água dos reservatórios superficiais e subterrâneos, prejudicando a agricultura familiar e a pecuária de subsistência. A baixa umidade relati",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Operação El Niño: entendendo os impactos do fenômeno no Brasil",
+          "url": "https://institutoamparanimal.org.br/operacao-el-nino-entendendo-os-impactos-do-fenomeno-no-brasil",
+          "dominio": "institutoamparanimal.org.br",
+          "data": "",
+          "trecho": "Operação El Niño: entendendo os impactos do fenômeno no Brasil, na biodiversidade e nos animais O que é o El Niño Quando esses ventos são mais fracos ou até invertidos, não fazem a movimentação dessas águas superficiais mais quentes para o oeste, alterando a circulação entre oceano e atmosfera. Esse aquecimento reorganiza a distribuição de calor e umidade na atmosfera, deslocando áreas de formação de nuvens e alterando padrões de chuva e temperatura em diferentes regiões do mundo, e com efeitos bem evidenciados na América do Sul. [...] Como o El Niño afeta o Brasil? No Brasil, um dos efeitos mais conhecidos do El Niño é o aumento da chance de chuvas mais intensas no Sul, sobretudo no verão, aumentando o risco de enchentes. Ao mesmo tempo, há tendência de redução das chuvas e de aumento das temperaturas no Norte, no Nordeste e em parte do Centro-Oeste, favorecendo estiagens prolongadas, c",
+          "completo": "Ir para o conteúdo Doe agora Cães e Gatos, Silvestre Operação El Niño: entendendo os impactos do fenômeno no Brasil, na biodiversidade e nos animais Operação El Niño Ampara Animal Tempo de leitura: 8 minutos O El Niño está de volta. Mas o cenário agora é outro. O retorno do El Niño reacende a pauta de um fenômeno climático cada vez mais presente no mundo. A questão agora não é mais se o fenômeno vai ocorrer, mas qual será sua intensidade e como seus efeitos vão se somar a um cenário já marcado pelo aquecimento global, pela degradação ambiental e pela crescente vulnerabilidade de territórios e populações. Seus efeitos se somam a um quadro climático já alterado pela influência humana, no qual a temperatura média do planeta está mais alta e os eventos climáticos extremos se tornam cada vez mais frequentes e severos. Dados da NOAA (National Oceanic and Atmospheric Administration) apontam uma alta probabilidade de o El Niño ser considerado forte e de persistir até o primeiro bimestre de 2027. Ou seja, um Super El Niño nos espera. A pergunta agora é: Estamos preparados para seus impactos? O que é o El Niño El Niño é um fenômeno climatológico recorrente (ou seja, ele faz parte da dinmica climática normal do planeta), que gera o aquecimento cima do normal e persistente das águas superficiais do Oceano Pacífico Equatorial, especialmente na faixa central e leste, próxima à costa da América do Sul. Em condições normais, os ventos alísios (ventos constantes que sopram dos trópicos em direção à região do Equador) empurram as águas mais quentes para o oeste do Pacífico, enquanto águas mais frias e ricas em nutrientes sobem na costa sul-americana (ressurgência). Quando esses ventos são mais fracos ou até invertidos, não fazem a movimentação dessas águas superficiais mais quentes para o oeste, alterando a circulação entre oceano e atmosfera. Esse aquecimento reorganiza a distribuição de calor e umidade na atmosfera, deslocando áreas de formação de nuvens e alterando padrões de chuva e temperatura em diferentes regiões do mundo, e com efeitos bem evidenciados na América do Sul. Fenômeno ou desastre? O El Niño não é, por si só, um desastre. Ele é um fator que altera a probabilidade de ocorrência de determinados eventos climáticos. O risco fica ainda maior quando essa alteração se combina com vulnerabilidades já existentes, como ocupação inadequada do solo, infraestrutura precária, falta de planejamento urbano e redução da capacidade de resposta do poder público. Em outras palavras, o fenômeno pode intensificar situações que já seriam preocupantes em um contexto climático menos instável. Em um planeta mais quente, esses impactos tendem a ser mais severos, porque o sistema já parte de uma base mais propensa a extremos. De forma resumida e simplificada, o El Niño é um fenômeno climático natural que acontece periodicamente e provoca um aquecimento acima do normal das águas do Oceano Pacífico Equatorial. Essa mudança interfere na circulação da atmosfera e altera os padrões de chuva e temperatura em diversas partes do mundo, aumentando a probabilidade de eventos como enchentes, secas, ondas de calor e queimadas. Como o El Niño afeta o Brasil? No Brasil, um dos efeitos mais conhecidos do El Niño é o aumento da chance de chuvas mais intensas no Sul, sobretudo no verão, aumentando o risco de enchentes. Ao mesmo tempo, há tendência de redução das chuvas e de aumento das temperaturas no Norte, no Nordeste e em parte do Centro-Oeste, favorecendo estiagens prolongadas, com impactos como desabastecimento de água em áreas urbanas e maior ocorrência de incêndios em ambientes naturais. No Sudeste, além do aumento de temperatura e da baixa umidade, as chuvas podem acontecer de forma torrencial e favorecer deslizamentos de terra em encostas desmatadas e com ocupação irregular do solo, atingindo majoritariamente populações mais vulneráveis. Esses efeitos não são automáticos nem iguais em todos os episódios, sendo que o impacto final depende da interação com outros elementos do sistema climático, como a temperatura do Atlntico, a atuação de frentes frias, a umidade disponível e a configuração da atmosfera em escala regional. Ainda assim, o El Niño aumenta a probabilidade de certas condições climáticas e deve ampliar a ocorrência de extremos, significando maior risco de enchentes, deslizamentos, estiagens prolongadas, ondas de calor e pressão sobre recursos hídricos, produção agrícola e biodiversidade. Impactos na produção de alimentos e na saúde A quebra de safra da produção agrícola é um risco real. Secas prolongadas, excesso de chuva ou alterações no regime de temperaturas podem impactar culturas como soja, milho, café e feijão, que podem sofrer perdas significativas de produtividade, afetando tanto pequenos produtores quanto cadeias maiores de abastecimento, além do impacto na saúde e no bem-estar dos animais criados para a produção de alimento. Quando isso acontece, ocorre a redução na oferta de alimentos, pressionando o mercado e elevando o",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "El Niño e Super El Niño: entenda o fenômeno, sua história e os impactos no Brasil",
+          "url": "https://www.infoalfasa.com.br/2026/07/el-nino-e-super-el-nino-entenda-o.html",
+          "dominio": "infoalfasa.com.br",
+          "data": "",
+          "trecho": "El Niño e Super El Niño: entenda o fenômeno, sua história e os impactos no Brasil O El Niño começa longe da maioria dos brasileiros, no Pacífico Equatorial, mas seus efeitos podem aparecer na enchente do Sul, na seca da Amazônia, no calor fora de época, no atraso da chuva, na agricultura, nos reservatórios e até na conta de luz. Não é uma tragédia automática, mas também não é uma curiosidade de meteorologista. É um fenômeno climático real, monitorado há décadas, com potencial para alterar padrões de chuva e temperatura em várias partes do mundo, inclusive no Brasil. [...] Resumo Infoalfa O que é: El Niño é o aquecimento anormal das águas do Pacífico Equatorial, acompanhado de resposta da atmosfera. O que muda: o fenômeno altera padrões de chuva, temperatura, seca e eventos extremos em várias regiões do planeta. Super El Niño: é uma expressão popular e jornalística para eventos muito fort",
+          "completo": "![INFOALFA SA](https://www.infoalfasa.com.br/) Biblioteca Digital Contato Comercial Doe Agora Nossa Loja ÚLTIMAS NOTÍCIAS NOTÍCIAS CLIMA CURIOSIDADES TECNOLOGIA COMPORTAMENTO CRISES GUIAS REVIEWS ![%20(2).png)](https://www.javalisoutdoor.com.br/revistas) El Niño e Super El Niño: entenda o fenômeno, sua história e os impactos no Brasil ![Daniel DeLucca.jpeg)](https://www.infoalfasa.com.br/p/daniel-delucca.html \"Daniel DeLucca\") Por Daniel DeLucca • Publicado em julho 31, 2026 O El Niño começa longe da maioria dos brasileiros, no Pacífico Equatorial, mas seus efeitos podem aparecer na enchente do Sul, na seca da Amazônia, no calor fora de época, no atraso da chuva, na agricultura, nos reservatórios e até na conta de luz. Não é uma tragédia automática, mas também não é uma curiosidade de meteorologista. É um fenômeno climático real, monitorado há décadas, com potencial para alterar padrões de chuva e temperatura em várias partes do mundo, inclusive no Brasil. Quando o assunto entra no noticiário, muita gente escuta o termo como se ele fosse sinônimo direto de desastre. Não é bem assim. O El Niño não derruba árvore, não alaga rua, não seca reservatório e não queima lavoura sozinho. Ele muda as condições do jogo. Depois entram a geografia local, a infraestrutura, o uso do solo, a gestão pública, o planejamento doméstico e a velha tendência de tratar previsão climática como se fosse conversa de elevador. Em 2026, o tema voltou ao centro das atenções porque boletins de monitoramento apontaram sinais consistentes de aquecimento no Pacífico Equatorial, com anomalias elevadas de temperatura da superfície do mar e probabilidade relevante de persistência do fenômeno. A expressão “Super El Niño” passou a circular com mais força, mas esse é justamente o tipo de termo que precisa ser explicado com cuidado, porque a internet adora transformar oceano aquecido em trailer de filme ruim. Resumo Infoalfa O que é: El Niño é o aquecimento anormal das águas do Pacífico Equatorial, acompanhado de resposta da atmosfera. O que muda: o fenômeno altera padrões de chuva, temperatura, seca e eventos extremos em várias regiões do planeta. Super El Niño: é uma expressão popular e jornalística para eventos muito fortes, mas não deve ser tratada como rótulo técnico absoluto. No Brasil: costuma aumentar o risco de chuva acima da média no Sul e elevar a chance de seca em partes do Norte e do Nordeste. O que é o El Niño Em termos simples, o El Niño é uma fase do sistema climático em que o Pacífico Equatorial, especialmente na região central e leste, apresenta águas mais quentes do que a média. Só que não basta o oceano aquecer. Para que o fenômeno seja caracterizado de fato, é preciso haver resposta da atmosfera, com mudanças na circulação dos ventos, na pressão e na formação de nuvens sobre a região tropical do Pacífico. É por isso que órgãos técnicos tratam o El Niño como um fenômeno acoplado oceano-atmosfera. Em outras palavras, não é apenas “água quente no Pacífico”. É uma reorganização de parte importante do sistema climático, capaz de influenciar correntes de ar, transporte de umidade, formação de chuva e distribuição de calor em diferentes regiões do planeta. Uma das áreas usadas no monitoramento é a chamada região Niño 3.4, no Pacífico Equatorial centro-leste. Quando a média de três meses da temperatura da superfície do mar nessa região fica pelo menos 0,5 °C acima do normal, e a atmosfera responde de forma compatível, entra-se no campo de uma condição de El Niño. Parece detalhe técnico, mas faz diferença. Sem esse cuidado, qualquer água um pouco mais quente viraria manchete de apocalipse climático, e não é assim que a climatologia funciona. El Niño, La Niña e neutralidade El Niño Pacífico Equatorial mais quente que o normal, com resposta atmosférica que altera padrões de chuva e temperatura. La Niña Pacífico Equatorial mais frio que o normal, com efeitos frequentemente opostos em várias regiões do mundo. Neutralidade Situação em que não há configuração clara nem de El Niño nem de La Niña no sistema oceano-atmosfera. O que seria um Super El Niño Aqui vale um pouco de freio de mão editorial. “Super El Niño” é uma expressão popular e jornalística, muito usada para se referir a eventos de intensidade muito forte. Ela ajuda o público a entender que não se trata de um episódio qualquer, mas também pode induzir ao erro quando vira rótulo automático, como se houvesse uma categoria universal chamada “super” reconhecida da mesma maneira por todos os órgãos técnicos. O mais correto é dizer que há eventos fracos, moderados, fortes e, em algumas classificações, muito fortes, com base em anomalias de temperatura e índices de monitoramento. O INMET, por exemplo, já trabalhou com a referência de El Niño muito forte quando as anomalias de temperatura da superfície do mar no Pacífico Equatorial ficam acima de 2,0 °C em determinadas áreas monitoradas. Então, o Infoalfa pode usar a expressão “Super El Niño” como ponte de linguagem, desde que a matéria dei",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "O El Niño esquenta o mar e muda o clima.",
+    "gancho_tela": "O que é o *El Niño*?",
+    "titulo": "O que é El Niño e como ele altera o clima? | Giro 60",
+    "descricao": "Entenda de forma rápida e simples o que é o El Niño e quais são os impactos reais desse fenômeno climático no Brasil.",
+    "pergunta": "Você já percebeu essa mudança no clima? 👇",
+    "hashtags": [
+      "elnio",
+      "clima",
+      "geografia"
+    ],
+    "cenas": [
+      {
+        "fala": "O El Niño é um fenômeno climático natural marcado pelo aquecimento anormal das águas do Oceano Pacífico Equatorial.",
+        "tela": "Aquecimento anormal do *Oceano Pacífico*.",
+        "destaque": "Águas superficiais",
+        "contexto": "Aquecimento anormal e persistente das águas",
+        "imagens": [
+          "ocean water surface",
+          "tropical pacific ocean"
+        ],
+        "imagem_ia": "A wide aerial shot of deep blue ocean waters under a clear sky with soft sunlight reflecting on the surface.",
+        "noticia": 1,
+        "editoria": "saúde e ciência",
+        "imagem_prompt": "ocean water surface"
+      },
+      {
+        "fala": "Ele acontece porque os ventos que sopram na região equatorial perdem força, alterando a circulação da atmosfera.",
+        "tela": "Ventos perdem *força* na região.",
+        "destaque": "Ventos alísios",
+        "contexto": "Enfraquecimento dos ventos que sopram na região",
+        "imagens": [
+          "wind over ocean",
+          "equatorial clouds"
+        ],
+        "imagem_ia": "A realistic close up of white clouds moving dynamically over an open sea driven by the wind.",
+        "noticia": 1,
+        "editoria": "saúde e ciência",
+        "imagem_prompt": "wind over ocean"
+      },
+      {
+        "fala": "No Brasil, o fenômeno provoca impactos diferentes em cada região, com tendência de mais chuva no Sul e menos chuva no Norte e Nordeste.",
+        "tela": "Chuva no *Sul*, seca no *Norte*.",
+        "destaque": "Impactos diferentes",
+        "contexto": "Efeitos variam por região no país",
+        "imagens": [
+          "heavy rain storm",
+          "dry land cracked"
+        ],
+        "imagem_ia": "A split visual concept showing lush green fields with rain on one side and a dry sunny landscape on the other.",
+        "noticia": 1,
+        "editoria": "saúde e ciência",
+        "imagem_prompt": "heavy rain storm"
+      },
+      {
+        "fala": "Os especialistas identificam o início do fenômeno quando a temperatura do mar apresenta desvios positivos na região chamada de Niño três ponto quatro.",
+        "tela": "Monitoramento da *temperatura* do mar.",
+        "destaque": "Niño três ponto quatro",
+        "contexto": "Região monitorada para identificar desvios positivos",
+        "imagens": [
+          "climate map screen",
+          "ocean monitoring buoy"
+        ],
+        "imagem_ia": "A high tech scientific monitor displaying colorful ocean temperature data graphs on a dark background.",
+        "noticia": 1,
+        "editoria": "saúde e ciência",
+        "imagem_prompt": "climate map screen"
+      }
+    ],
+    "fechamento_fala": "Curtiu a explicação? Segue o Giro 60.",
+    "fechamento_tela": "Segue o *Giro 60*",
+    "serie": "Giro explica",
+    "formato": "atemporal"
+  },
+  "duracao_estimada": 41,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-25T07:37:29.046Z",
+      "acao": "criada para o estoque de reserva"
+    },
+    {
+      "ts": "2026-12-25T07:37:53.049Z",
+      "acao": "revisor: aprovar"
+    },
+    {
+      "ts": "2026-12-25T07:37:29.046Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-25T07:37:53.051Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 0,
+    "passos": [
+      "aprovar"
+    ],
+    "em": "2026-12-25T07:37:53.049Z"
+  },
+  "aprovada_em": "2026-12-25T07:37:29.046Z",
+  "producao_pedida": "2026-12-25T07:37:29.046Z"
+}
