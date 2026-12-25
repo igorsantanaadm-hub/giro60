@@ -1,7 +1,7 @@
 {
   "id": "G261225-1",
   "criada_em": "2026-12-25T07:37:29.046Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "atemporal",
   "reserva": true,
   "edicao": {
@@ -280,6 +280,18 @@
     {
       "ts": "2026-12-25T07:43:24.617Z",
       "acao": "revisor: refazer vídeo (no vídeo: Aos 25 segundos, a imagem de um estetoscópio não combina com a notícia sobre monitoramento da temperatura do mar.)"
+    },
+    {
+      "ts": "2026-12-25T07:50:48.290Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-25T07:50:48.293Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-25T07:50:48.295Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -310,9 +322,108 @@
     ],
     "sem_imagem": []
   },
-  "imagens_refazer": [],
   "imagens_recusadas": [
     "pixabay:840125",
     "openverse:0d5616d8-f600-4329-9e8b-81c0357775b7"
-  ]
+  ],
+  "video": {
+    "produzido_em": "2026-12-25T07:50:48.290Z",
+    "duracao": 39.125,
+    "tamanho_mb": 10.4,
+    "file_id": "BAACAgEAAxkDAAIBY2suIFeYddnwuI-_VjfO5aPLTyGnAAKKCQACMaVxRWK7fWcf4g2NPQQ",
+    "telegram_msg": 355,
+    "prompts": [
+      "ocean water surface",
+      "wind over ocean",
+      "heavy rain storm",
+      "dry land cracked",
+      "ocean temperature satellite map",
+      "ocean temperature satellite map"
+    ],
+    "minutos_producao": 6,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "pixabayv:304019",
+          "banco": "video",
+          "credito": "Pixabay / Mario_Krimer",
+          "ia": false,
+          "video": true,
+          "do_acervo": true
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:16160",
+          "banco": "video",
+          "credito": "Pixabay / Macb3t",
+          "ia": false,
+          "video": true,
+          "do_acervo": true
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:223788",
+          "banco": "video",
+          "credito": "Pixabay / DancingSky",
+          "ia": false,
+          "video": true,
+          "do_acervo": true
+        },
+        {
+          "id": "openverse:d8a4888d-270c-442f-a087-db2997c4dbf4",
+          "banco": "openverse",
+          "credito": "Julien Harneis / CC BY-SA 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:9536",
+          "banco": "video",
+          "credito": "Pixabay / AlexAntropov86",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:5ff2a292-5ec6-428a-beb7-3c697ed3228c",
+          "banco": "openverse",
+          "credito": "NASA Goddard Photo and Video / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / Mario_Krimer",
+      "Pixabay / Macb3t",
+      "Pixabay / DancingSky",
+      "Julien Harneis / CC BY-SA 2.0",
+      "Pixabay / AlexAntropov86",
+      "NASA Goddard Photo and Video / CC BY 2.0"
+    ],
+    "aprovado_em": "2026-12-25T07:50:48.293Z"
+  },
+  "mensagens": [
+    355
+  ],
+  "revisor_agendar": "2026-12-25T07:50:48.295Z"
 }
