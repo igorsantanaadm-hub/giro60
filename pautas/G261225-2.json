@@ -1,0 +1,810 @@
+{
+  "id": "G261225-2",
+  "criada_em": "2026-12-25T08:37:27.850Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2026-12-25T10:30:00.000Z",
+    "largada": "2026-12-25T08:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-25T17:37:27.850Z",
+  "tema": "São Paulo pode ter novos recordes de calor no Natal · Bolsa Família 2027 muda calendário para pagamento em quatro dias · Moradores do Rio relatam falta de luz na véspera de Natal · Juros altos em 2027 geram dúvida sobre financiar imóvel agora",
+  "noticias": [
+    {
+      "manchete": "São Paulo pode ter novos recordes de calor nesta sexta (25) de Natal e no sábado (26)",
+      "veiculo": "UOL Notícias",
+      "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/sao-paulo-pode-ter-novos-recordes-de-calor-nesta-sexta-25-de-natal-e-no-sabado-26.shtml",
+      "assunto": "São Paulo pode ter novos recordes de calor no Natal",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A cidade de São Paulo registrou 35,5 °C na região de Interlagos na terça-feira (22), batendo o recorde de temperatura do ano até o momento.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "sp.gov.br",
+              "InfoMoney",
+              "g1"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A Defesa Civil do Estado de São Paulo emitiu um alerta para uma onda de calor entre quarta-feira (23) e domingo (27), com novos recordes podendo ser registrados na capital.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "sp.gov.br",
+              "InfoMoney",
+              "g1"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "A cidade de São Paulo registrou recorde de calor de 35,5 °C nesta terça-feira (22) e a Defesa Civil alerta para novos recordes e onda de calor durante o período de Natal.",
+        "ressalvas": "A previsão exata de temperaturas máximas e volume de chuva varia ligeiramente entre as fontes da Defesa Civil, CGE e INMET.",
+        "lados": "",
+        "data_do_fato": "22/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, o fato central está amplamente confirmado pelas fontes oficiais e matérias fornecidas, sem extrapolações.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Defesa Civil alerta para onda de calor no Natal após capital bater recorde do ano - Agência SP, a agência de notícias de São Paulo",
+          "url": "https://www.agenciasp.sp.gov.br/defesa-civil/defesa-civil-alerta-para-onda-de-calor-no-natal-apos-capital-bater-recorde-do-ano-com-355-c",
+          "dominio": "agenciasp.sp.gov.br",
+          "data": "Tue, 22 Dec 2026 20:18:40 GMT",
+          "trecho": "Defesa Civil alerta para onda de calor no Natal após capital bater recorde do ano A cidade de São Paulo registrou nesta terça-feira (22) a temperatura mais alta de 2026 até agora: 35,5 °C, na região de Interlagos, na zona sul. O recorde ocorre às vésperas do Natal, período para o qual a Defesa Civil do Estado de São Paulo alerta para a previsão de onda de calor, entre quarta-feira (23) e domingo (27). Em algumas regiões do interior, os termômetros podem chegar a 39 °C. [...] O recorde anterior em Interlagos era de 34,8 °C, registrado em 10 de janeiro. Na zona norte, a região do Mirante de Santana também teve o dia mais quente do ano, com 34,9 °C, acima dos 34,6 °C observados na mesma data de janeiro. Com a permanência do calor, novos recordes podem ser registrados na capital até domingo. [...] O que é uma onda de calor Previsão para o período de Natal No sábado (26), a sensação de abafam",
+          "completo": "Defesa Civil alerta para onda de calor no Natal após capital bater recorde do ano Defesa Civil alerta para onda de calor no Natal após capital bater recorde do ano A cidade de São Paulo registrou nesta terça-feira (22) a temperatura mais alta de 2026 até agora: 35,5 °C, na região de Interlagos, na zona sul. O recorde ocorre às vésperas do Natal, período para o qual a Defesa Civil do Estado de São Paulo alerta para a previsão de onda de calor, entre quarta-feira (23) e domingo (27). Em algumas regiões do interior, os termômetros podem chegar a 39 °C. O recorde anterior em Interlagos era de 34,8 °C, registrado em 10 de janeiro. Na zona norte, a região do Mirante de Santana também teve o dia mais quente do ano, com 34,9 °C, acima dos 34,6 °C observados na mesma data de janeiro. Com a permanência do calor, novos recordes podem ser registrados na capital até domingo. O que é uma onda de calor A onda de calor é um período prolongado de temperaturas muito acima do normal para determinada região e época do ano. Em geral, ela é caracterizada quando as máximas ficam pelo menos 5 °C acima da média por, no mínimo, três dias consecutivos. LEIA TAMBÉM: Defesa Civil alerta para temperaturas elevadas e possibilidade de temporais nos primeiros dias do verão em São Paulo Previsão para o período de Natal Na quarta-feira (23) e na quinta-feira (24), véspera de Natal, a previsão indica predomínio de sol e possibilidade de pancadas isoladas de chuva. Na sexta-feira (25), feriado de Natal, o calor continua, com condições para chuva localizada durante a tarde e a noite. No sábado (26), a sensação de abafamento deve persistir. Já no domingo (27), as temperaturas podem começar a diminuir em parte do estado, embora ainda haja possibilidade de chuva forte em pontos isolados. A combinação de calor e umidade favorece a formação de pancadas típicas do verão, principalmente à tarde e à noite, que podem ocorrer com forte intensidade em alguns pontos, acompanhadas de raios e rajadas de vento. Orientações à população Para minimizar os efeitos do calor intenso, a Defesa Civil orienta a adoção de medidas preventivas durante os próximos dias: - Manter a hidratação ao longo do dia, bebendo água regularmente, mesmo sem sentir sede. <!--THE END-- - Evitar a exposição direta ao sol nos períodos de maior intensidade, priorizando locais sombreados e protegidos. <!--THE END-- - Manter os ambientes arejados e frescos, utilizando ventiladores, ar-condicionado ou umidificadores de ar, quando disponíveis. <!--THE END-- - Evitar atividades físicas e esforços intensos ao ar livre nos horários mais quentes. <!--THE END-- - Redobrar os cuidados com crianças, idosos e pessoas com doenças crônicas, oferecendo água com frequência. <!--THE END-- - Garantir água fresca e locais sombreados para os animais de estimação, evitando passeios nos horários de maior calor. <!--THE END-- - Nunca deixar crianças ou animais dentro de veículos estacionados, mesmo por períodos curtos. <!--THE END-- - Em caso de chuva forte com raios, a orientação é buscar abrigo em local fechado e não permanecer em áreas abertas ou sob árvores. A população pode receber alertas da Defesa Civil por SMS, enviando o CEP da localidade para o número 40199. Em situações de emergência, os telefones são 199, da Defesa Civil, e 193, do Corpo de Bombeiros.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Cidade de São Paulo registra 35,5°C e bate recorde de calor do ano",
+          "url": "https://www.infomoney.com.br/brasil/cidade-de-sao-paulo-registra-355c-e-bate-recorde-de-calor-do-ano",
+          "dominio": "infomoney.com.br",
+          "data": "Tue, 22 Dec 2026 22:33:41 GMT",
+          "trecho": "“Para o balanço de 2026 na capital paulista, é considerada a máxima de 35,5 °C, registrada em Interlagos. Novos recordes de temperatura ainda podem ser registrados até domingo”, informou a Defesa Civil de São Paulo. [...] Na segunda-feira, 21, a máxima alcançou 33,8°C às 16h em Santana. Os institutos de meteorologia preveem que os próximos dias continuarão muito quentes em todo o Estado de São Paulo. Nesta quarta, 23, o CGE (Centro de Gerenciamento de Emergências Climáticas) da Prefeitura de São Paulo, prevê máxima de 35°C na capital. Já o Inmet prevê 36°C. Já na quinta-feira, 24, véspera de Natal, o Inmet prevê 38°C na cidade. A expectativa é de novos recordes sendo batidos diariamente.",
+          "completo": "Publicidade A cidade de São Paulo registrou um novo recorde de temperatura para o ano. Nesta terça-feira, 22, os termômetros da estação do Instituto Nacional de Meteorologia (Inmet) na região de Interlagos, marcaram 35,5ºC, superando o recorde anterior de 34,8 °C, registrado em 10 de janeiro. Na zona Norte, a estação do Mirante de Santana também registrou recorde, com 34,9 °C. A marca anterior era de 34,6 °C, também registrada em 10 de janeiro. “Para o balanço de 2026 na capital paulista, é considerada a máxima de 35,5 °C, registrada em Interlagos. Novos recordes de temperatura ainda podem ser registrados até domingo”, informou a Defesa Civil de São Paulo. Na segunda-feira, 21, a máxima alcançou 33,8°C às 16h em Santana. Os institutos de meteorologia preveem que os próximos dias continuarão muito quentes em todo o Estado de São Paulo. Nesta quarta, 23, o CGE (Centro de Gerenciamento de Emergências Climáticas) da Prefeitura de São Paulo, prevê máxima de 35°C na capital. Já o Inmet prevê 36°C. Já na quinta-feira, 24, véspera de Natal, o Inmet prevê 38°C na cidade. A expectativa é de novos recordes sendo batidos diariamente. Um dos motivos para a alta temperatura é a presença do El Niño, fenômeno climático que provoca alterações climáticas em todo o mundo. Continua depois da publicidade Em São Paulo, em todos os dias, o calorão aliado à umidade do ar deixa a possibilidade de pancadas de chuva à tarde em todas as regiões paulistas, o que ajuda a diminuir um pouco as temperaturas. Estado de atenção Após o forte calor durante boa parte do dia, às 16h05, todas as regiões da capital entraram em estado de atenção para alagamentos, segundo o Centro de Gerenciamento de Emergências Climáticas (CGE) da Prefeitura de São Paulo. Na zona Leste, já há dois pontos de alagamentos intransitáveis: na Avenida Regente Feijó e na Avenida Itaquera. Continua depois da publicidade Segundo o CGE, as instabilidades têm lento deslocamento e potencial para queda de granizo. As próximas horas seguem com tempo instável, com novas áreas e chuva atuando de forma isolada e lento deslocamento. InfoMoney Premium Inscreva-se gratuitamente e receba em primeira mão a manchete de amanhã do InfoMoney",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Previsão do tempo de hoje (22): SP está em atenção para o calor de 34°C, e a véspera de Natal pode bater o recorde do ano | VEJA SÃO PAULO",
+          "url": "https://vejasp.abril.com.br/cidades/previsao-do-tempo-de-hoje-22-sp-esta-em-atencao-para-o-calor-de-34c-e-a-vespera-de-natal-pode-bater-o-recorde-do-ano",
+          "dominio": "vejasp.abril.com.br",
+          "data": "Tue, 22 Dec 2026 14:56:40 GMT",
+          "trecho": "Defesa Civil Municipal mantém o alerta para altas temperaturas. Na quinta (24), a máxima pode chegar a 35°C Previsão do tempo de hoje (22): SP está em atenção para o calor de 34°C, e a véspera de Natal pode bater o recorde do ano Pôr do sol alaranjado sobre uma cidade, com o sol brilhante no centro-direita e prédios altos em silhueta contra o céu vibrante. Telhados de casas escuras aparecem em primeiro plano, com a luz do sol refletindo em alguns pontos. [...] São Paulo pode bater o recorde de calor do ano? Pode. Segundo o CGE, a massa de ar quente deixa aberta a chance de uma nova máxima recorde de 2026 nos próximos dias. Em boletim de 14 de dezembro, o órgão informou que o dia mais quente do ano até então tinha sido 10 de janeiro, com média de 34,2°C na cidade. A maior temperatura isolada foi de 36,4°C, registrada na estação do Belém, na Zona Leste. [...] Vai chover no Natal? Pouco, se",
+          "completo": "Previsão do tempo de hoje (22): SP está em atenção para o calor de 34°C, e a véspera de Natal pode bater o recorde do ano Defesa Civil Municipal mantém o alerta para altas temperaturas. Na quinta (24), a máxima pode chegar a 35°C Pôr do sol alaranjado sobre uma cidade, com o sol brilhante no centro-direita e prédios altos em silhueta contra o céu vibrante. Telhados de casas escuras aparecem em primeiro plano, com a luz do sol refletindo em alguns pontos. A cidade de São Paulo está em estado de atenção para altas temperaturas nesta terça-feira (22). Segundo o Centro de Gerenciamento de Emergências (CGE), a Defesa Civil Municipal emitiu o alerta às 8h10 de segunda (21) para toda a capital. Hoje o dia é ensolarado, e a máxima chega a 34°C. A madrugada foi abafada, com média das mínimas de 22,1°C. Na segunda, a média das máximas ficou em 32,9°C. No fim da tarde, o calor e a brisa marítima podem formar nuvens e provocar pancadas rápidas e isoladas. A massa de ar quente sobre o estado reduz a formação de nuvens, por isso a chuva deve ser pouca e pontual. A Defesa Civil do Estado prevê um volume maior, de cerca de 25 mm. Dezembro soma 221,4 mm, cerca de 20% acima da média do mês. O Núcleo Jardim Helena, em São Miguel Paulista, segue em alerta de transbordamento desde 16 de dezembro. São Paulo pode bater o recorde de calor do ano? Pode. Segundo o CGE, a massa de ar quente deixa aberta a chance de uma nova máxima recorde de 2026 nos próximos dias. Em boletim de 14 de dezembro, o órgão informou que o dia mais quente do ano até então tinha sido 10 de janeiro, com média de 34,2°C na cidade. A maior temperatura isolada foi de 36,4°C, registrada na estação do Belém, na Zona Leste. Vai chover no Natal? Pouco, segundo o CGE. Na quarta-feira (23), a mínima é de 22°C, a máxima de 34°C, e a umidade cai para perto de 32%, com chance de chuva rápida no fim da tarde. Na quinta-feira (24), véspera de Natal, os termômetros vão de 23°C a 35°C, e a probabilidade de chuva é baixa ou nula. O Instituto Nacional de Meteorologia (INMET) já incluiu a capital em um aviso amarelo de tempestade para quarta e quinta. A Defesa Civil estadual discorda sobre a chuva e prevê 25 mm na véspera, além de máxima de 36°C. Para o dia 25, a previsão do órgão é de 34°C e pouca chuva. Com calor e ar seco, beba bastante água, use protetor solar, evite o sol nas horas mais quentes e redobre a atenção com crianças e idosos. Em emergências, ligue para o SAMU (192), a Defesa Civil (199) ou o Corpo de Bombeiros (193).",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Defesa Civil alerta para onda de calor no Natal e última semana de 2026, com temperaturas de até 39°C no estado de SP | G1",
+          "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/23/defesa-civil-alerta-para-onda-de-calor-no-natal-e-ultima-semana-de-2026-com-temperaturas-de-ate-39c-no-estado-de-sp.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Wed, 23 Dec 2026 17:34:13 GMT",
+          "trecho": "Primeira onda de calor do verão começa hoje Primeira onda de calor do verão começa hoje Adicione o g1 aos Favoritos do Google Adicionar A Defesa Civil do Estado de São Paulo emitiu um alerta para uma onda de calor entre esta quarta-feira (23) e domingo (27), com temperaturas que podem chegar a 39°C em algumas regiões do estado. Na capital paulista, as máximas devem variar entre 34°C e 36°C. [...] O alerta é especialmente para a véspera (24) e o dia de Natal (25), quando o calor deve se intensificar em todo o estado, aumentando também a sensação de abafamento. Nesta terça-feira (22), a cidade de São Paulo registrou a maior temperatura de 2026 até agora. A estação meteorológica de Interlagos, na Zona Sul, marcou 35,5°C, superando o recorde anterior de 34,8°C, registrado em 10 de janeiro. [...] Segundo a Defesa Civil, as temperaturas mais elevadas são esperadas nas regiões oeste, centro-oes",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "São Paulo pode ter dia mais quente do ano na véspera de Natal, com sensação de 37°C",
+          "url": "https://www.tribunadosertao.com.br/geral/2026/12/22/1050950-sao-paulo-pode-ter-dia-mais-quente-do-ano-na-vespera-de-natal-com-sensacao-de-37c",
+          "dominio": "tribunadosertao.com.br",
+          "data": "Tue, 22 Dec 2026 13:20:00 GMT",
+          "trecho": "São Paulo pode ter dia mais quente do ano na véspera de Natal, com sensação de 37°C “Esse calor excessivo que estamos vendo em vários lugares do Brasil é, sim, reflexo do El Niño, que tende a provocar esse efeito em quase todo o País, exceto no Sul”, afirma o meteorologista Luiz Felippe Gozzo, da Universidade Estadual Paulista (Unesp). “No caso de São Paulo, a previsão é de um verão mais quente por conta do El Niño, com temperaturas de 1°C a 2°C acima da média. O aquecimento global potencializa os efeitos do fenômeno”, acrescenta Gozzo. [...] Segundo as últimas notas técnicas divulgadas pelo Instituto Nacional de Meteorologia (Inmet), o aquecimento anômalo das águas do Oceano Pacífico deve atingir seu patamar mais crítico entre dezembro de 2026 e fevereiro de 2027. O fenômeno aumenta a probabilidade de temperaturas acima da média histórica em grande parte do Brasil e exige atenção redobr",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis, entenda",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/25/bolsa-familia-2027-muda-calendario-para-pagamento-em-quatro-dias-uteis-entenda.ghtml",
+      "assunto": "Bolsa Família 2027 muda calendário para pagamento em quatro dias",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O governo federal divulgou o calendário de pagamentos do Bolsa Família para 2027, que será realizado em quatro dias úteis a partir da terceira semana de cada mês, segundo o Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS).",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              6,
+              7,
+              8,
+              9
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "g1",
+              "UOL",
+              "otempo.com.br",
+              "ig.com.br"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "Em janeiro e fevereiro, o pagamento terá cronograma diferente para dar tempo à transição operacional e às adaptações dos sistemas.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2,
+              8
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Para ter direito ao programa, a renda mensal por pessoa da família deve ser de até R$ 218.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "tupi.fm",
+              "clicrbs.com.br",
+              "opopularjornal.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O governo federal divulgou o calendário de pagamentos do Bolsa Família para 2027, mudando para quatro dias úteis a partir da terceira semana de cada mês, segundo o Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS).",
+        "ressalvas": "Janeiro e fevereiro contarão com um cronograma diferenciado de transição operacional.",
+        "lados": "",
+        "data_do_fato": "23/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas fontes recentes (incluindo GZH e manchetes de veículos consolidados), detalhando a mudança oficial do calendário do Bolsa Família para 2027 divulgada pelo MDS.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Bolsa Família de 2027 pode ser pago em 3 a 4 dias a partir de janeiro, em vez dos 10 dias úteis de hoje, mas as novas datas ainda dependem de portaria - Super Rádio Tupi",
+          "url": "https://www.tupi.fm/economia/bolsa-familia-2027-pode-ser-pago-3-4",
+          "dominio": "tupi.fm",
+          "data": "Sat, 19 Dec 2026 11:07:00 GMT",
+          "trecho": "Economia Bolsa Família de 2027 pode ser pago em 3 a 4 dias a partir de janeiro, em vez dos 10 dias úteis de hoje, mas as novas datas ainda dependem de portaria MDS avalia encurtar a janela de pagamentos após testes no fim de 2026; valores e regras de entrada continuam iguaisFila de pessoas na calçada em frente a uma lotérica de bairro em uma manhã de sol [...] O Bolsa Família pode mudar de ritmo em 2027. O Ministério do Desenvolvimento e Assistência Social (MDS) estuda pagar o benefício em 3 a 4 dias a partir de janeiro, no lugar da janela de 10 dias úteis usada hoje. A proposta ainda não é oficial: as datas de janeiro só valem depois que o ministério publicar a portaria com o novo calendário. [...] O que não muda para quem recebe A regra de proteção também segue: a família cuja renda passa da linha de R$ 218 pode continuar no programa por até 24 meses, recebendo metade do benefício. Qua",
+          "completo": "Economia Bolsa Família de 2027 pode ser pago em 3 a 4 dias a partir de janeiro, em vez dos 10 dias úteis de hoje, mas as novas datas ainda dependem de portaria MDS avalia encurtar a janela de pagamentos após testes no fim de 2026; valores e regras de entrada continuam iguaisFila de pessoas na calçada em frente a uma lotérica de bairro em uma manhã de sol O Bolsa Família pode mudar de ritmo em 2027. O Ministério do Desenvolvimento e Assistência Social (MDS) estuda pagar o benefício em 3 a 4 dias a partir de janeiro, no lugar da janela de 10 dias úteis usada hoje. A proposta ainda não é oficial: as datas de janeiro só valem depois que o ministério publicar a portaria com o novo calendário. O que o MDS estuda para o calendário de 2027 A ideia, defendida pelo ministro Wellington Dias, é concentrar os depósitos em poucos dias seguidos. Hoje o repasse é escalonado pelo último dígito do NIS, o Número de Identificação Social, e cada grupo de beneficiários recebe em um dia diferente ao longo de duas semanas. Pelo que foi divulgado até agora, a mudança mexe apenas nas datas de pagamento. Os critérios para entrar no programa e os valores dos benefícios seguem os mesmos. Como funciona o pagamento hoje Pelo calendário operacional do programa em 2026, de janeiro a novembro o dinheiro cai nos últimos 10 dias úteis do mês . Em janeiro de 2026, por exemplo, a janela foi de 19 a 30 de janeiro. Dezembro é a exceção: a janela começou mais cedo e correu de 10 a 23 de dezembro, antes do Natal. Cédulas de real sobre a mesa da cozinha com um calendário de parede desfocado ao fundo Esse modelo existe para espalhar o movimento. Com cerca de 19,02 milhões de famílias atendidas, a escala evita que todo mundo procure lotéricas, agências da Caixa e o aplicativo no mesmo dia. Quais testes embasam a mudança? O governo avalia os resultados de testes feitos entre outubro e dezembro de 2026. Um deles ocorreu no Acre: em dezembro, mais de 127 mil famílias do estado receberam no mesmo dia, sem seguir o final do NIS. O repasse somou R$ 105,4 milhões, já com os adicionais para crianças, gestantes e mães que amamentam. Celular com a tela acesa sobre uma mesa de madeira ao lado de uma carteira marrom e uma caneca A experiência de pagar todo mundo em um único dia também ensinou o que evitar. Esse formato foi usado de forma excepcional e perdeu força depois de filas em lotéricas e de instabilidade no Caixa Tem, o aplicativo usado para movimentar o benefício. Por que 3 a 4 dias, e não um só? A proposta de 2027 fica no meio do caminho. Encurtar de 10 dias úteis para 3 ou 4 dias reduz a distância entre o primeiro e o último beneficiário a receber, sem repetir a sobrecarga de um pagamento concentrado em 24 horas. Na prática, o desenho final ainda não foi divulgado. Não se sabe se a ordem pelo último dígito do NIS continua dentro dos novos dias nem em que parte do mês a janela vai ficar. O que não muda para quem recebe Os valores são definidos na lei que recriou o Bolsa Família em 2023, a Lei 14.601. Tem direito a família com renda de até R$ 218 por pessoa por mês. O cálculo começa com R$ 142 por integrante, e um complemento garante pelo menos R$ 600 por família. Em cima disso entram os adicionais: - R$ 150 por criança de 0 a 7 anos incompletos; - R$ 50 por gestante ou nutriz, a mãe que amamenta; - R$ 50 por criança de 7 a 12 anos incompletos ou adolescente de 12 a 18 anos incompletos. A regra de proteção também segue: a família cuja renda passa da linha de R$ 218 pode continuar no programa por até 24 meses, recebendo metade do benefício. Quando sai o calendário oficial do Bolsa Família? Ainda não há data. A lei diz que o benefício é pago todo mês na forma definida em regulamento, e cabe ao MDS publicar a portaria com o calendário de 2027. Até lá, as datas de janeiro que circulam são apenas estimativas. O caminho mais seguro é conferir o dia do depósito no aplicativo Bolsa Família ou no Caixa Tem, que mostram a data de cada pagamento, e manter o Cadastro Único atualizado no CRAS da cidade para não ter o benefício bloqueado. CadÚnico desatualizado pode bloquear o Bolsa Família: quem precisa ir ao CRAS até 10 de dezembro➔ Siga nossas redes sociais, fique bem informado e ainda confira conteúdos exclusivos!",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Bolsa Família: calendário de 2027 já está disponível; veja regras e valores | GZH",
+          "url": "https://gauchazh.clicrbs.com.br/viral/noticia/2026/12/bolsa-familia-calendario-de-janeiro-e-2027-deve-sair-em-breve-veja-regras-e-valores-cmy08hgr800ub012vadqggov3.html",
+          "dominio": "gauchazh.clicrbs.com.br",
+          "data": "Wed, 23 Dec 2026 15:21:11 GMT",
+          "trecho": "Roberta Aline/Ministério do Desenvolvimento e Assistência Social,Família e Combate à Fome / Divulgação O calendário de pagamentos do Bolsa Família para 2027 foi divulgado pelo governo federal na noite desta quarta-feira (23). Os pagamentos serão realizados em quatro dias úteis a partir da terceira semana de cada mês, segundo o Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS), [...] 🗓️Calendário de pagamentos Em janeiro e fevereiro, o pagamento de R$ 691 por família terá cronograma diferente. De acordo com o governo federal, a medida foi adotada para dar tempo à transição operacional e às adaptações dos sistemas para implementação do novo calendário. Janeiro - NIS 1: 18/01 - NIS 2: 19/01 - NIS 3: 20/01 - NIS 4 A 0: 21/01 Fevereiro - NIS 1: 15/02 - NIS 2: 16/02 - NIS 3: 17/02 - NIS 4 A 0:18/02 [...] Março - NIS 1 E 2: 16/03 - NIS 3, 4, 5: 17/03 - NIS 6, 7",
+          "completo": "Roberta Aline/Ministério do Desenvolvimento e Assistência Social,Família e Combate à Fome / Divulgação O calendário de pagamentos do Bolsa Família para 2027 foi divulgado pelo governo federal na noite desta quarta-feira (23). Os pagamentos serão realizados em quatro dias úteis a partir da terceira semana de cada mês , segundo o Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS), O pagamento segue a ordem do último dígito do Número de Identificação Social (NIS) dos responsáveis familiares (veja calendário completo aqui ) . A realização dos pagamentos em menos dias busca \"agilizar a disponibilização dos recursos, permitindo que as famílias tenham acesso ao benefício em um intervalo menor de tempo para atender às suas necessidades\", segundo o ministério. Em 2026, os pagamentos eram feitos nos últimos 10 dias úteis de cada mês. Esse modelo, no entanto, não valeu em outubro, novembro e dezembro , quando o governo antecipou os repasses para mitigar os impactos do El Niño sobre as famílias. 🗓️Calendário de pagamentos Em janeiro e fevereiro, o pagamento de R$ 691 por família terá cronograma diferente. De acordo com o governo federal, a medida foi adotada para dar tempo à transição operacional e às adaptações dos sistemas para implementação do novo calendário. Janeiro - NIS 1: 18/01 - NIS 2: 19/01 - NIS 3: 20/01 - NIS 4 A 0: 21/01 Fevereiro - NIS 1: 15/02 - NIS 2: 16/02 - NIS 3: 17/02 - NIS 4 A 0:18/02 Março - NIS 1 E 2: 16/03 - NIS 3, 4, 5: 17/03 - NIS 6, 7 E 8: 18/03 - NIS 9 E 0: 19/03 Abril - NIS 1 E 2: 13/04 - NIS 3, 4, 5: 14/04 - NIS 6, 7 E 8: 15/04 - NIS 9 E 0: 16/04 Maio - NIS 1 E 2: 18/05 - NIS 3, 4, 5: 19/05 - NIS 6, 7 E 8: 20/05 - NIS 9 E 0: 21/05 Junho - NIS 1 E 2: 15/06 - NIS 3, 4, 5: 16/06 - NIS 6, 7 E 8: 17/06 - NIS 9 E 0: 18/06 Julho - NIS 1 E 2: 13/07 - NIS 3, 4, 5: 14/07 - NIS 6, 7 E 8: 15/07 - NIS 9 E 0: 16/07 Agosto - NIS 1 E 2: 17/08 - NIS 3, 4, 5: 18/08 - NIS 6, 7 E 8: 19/08 - NIS 9 E 0: 20/08 Setembro - NIS 1 E 2: 14/09 - NIS 3, 4, 5: 15/09 - NIS 6, 7 E 8: 16/09 - NIS 9 E 0: 17/09 Outubro - NIS 1 E 2: 19/10 - NIS 3, 4, 5: 20/10 - NIS 6, 7 E 8: 21/10 - NIS 9 E 0: 22/10 Novembro - NIS 1 E 2: 16/11 - NIS 3, 4, 5: 17/11 - NIS 6, 7 E 8: 18/11 - NIS 9 E 0: 19/11 Dezembro - NIS 1 E 2: 14/12 - NIS 3, 4, 5: 15/12 - NIS 6, 7 E 8: 16/12 - NIS 9 E 0: 17/12 Quem tem direito ao Bolsa Família? Para ter direito ao programa, a renda mensal por pessoa da família deve ser de até R$ 218 . O cálculo considera a soma dos rendimentos de todos os moradores da casa, dividida pelo número de pessoas. Além da regra de renda, as famílias precisam cumprir contrapartidas nas áreas de saúde e educação, como: - Manter crianças e adolescentes na escola - Acompanhar o calendário de vacinação - Realizar o pré-natal, no caso de gestantes O cadastro no Cadastro Único (CadÚnico) é obrigatório e pode ser feito nos Centros de Referência de Assistência Social (Cras) das prefeituras. A inscrição, porém, não garante entrada automática: a concessão passa por análise e aprovação do governo.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Bolsa Família 2027 calendário: datas e valores - Popular",
+          "url": "https://opopularjornal.com.br/bolsa-familia-2027-calendario-datas-e-valores",
+          "dominio": "opopularjornal.com.br",
+          "data": "Sat, 19 Dec 2026 12:08:02 GMT",
+          "trecho": "Bolsa Família 2027 calendário: datas e valores O Bolsa Família 2027 calendário ainda não foi publicado pelo Ministério do Desenvolvimento e Assistência Social (MDS). Pela regra em vigor, os pagamentos de janeiro cairiam nos últimos 10 dias úteis do mês, de 18 a 29/01/2027, conforme o final do NIS. Essa é uma estimativa, e o texto será atualizado quando sair o calendário oficial. [...] Qual é a data do primeiro pagamento do Bolsa Família em 2027? Final do NIS Data estimada em janeiro de 2027 --- --- 1 18/01 (segunda-feira) 2 19/01 (terça-feira) 3 20/01 (quarta-feira) 4 21/01 (quinta-feira) 5 22/01 (sexta-feira) 6 25/01 (segunda-feira) 7 26/01 (terça-feira) 8 27/01 (quarta-feira) 9 28/01 (quinta-feira) 0 29/01 (sexta-feira) [...] Perguntas frequentes Qual é o Bolsa Família 2027 calendário de janeiro? O calendário oficial ainda não saiu. Pela regra de pagar nos últimos 10 dias úteis, janeir",
+          "completo": "Notícias Bolsa Família 2027 calendário: datas e valores Datas estimadas por final do NIS e valores do benefício, enquanto o MDS não divulga o calendário oficial. Mãe e crianças com notebook em casa, tema Bolsa Família 2027 calendário Mãe e crianças com notebook em casa, tema Bolsa Família 2027 calendário O Bolsa Família 2027 calendário ainda não foi publicado pelo Ministério do Desenvolvimento e Assistência Social (MDS). Pela regra em vigor, os pagamentos de janeiro cairiam nos últimos 10 dias úteis do mês, de 18 a 29/01/2027, conforme o final do NIS. Essa é uma estimativa, e o texto será atualizado quando sair o calendário oficial. Qual é a data do primeiro pagamento do Bolsa Família em 2027? Pela regra do MDS, o pagamento acontece nos últimos 10 dias úteis de cada mês, na ordem do último dígito do NIS. O último dia útil de janeiro de 2027 é a sexta-feira, 29. Contando 10 dias úteis para trás, com o feriado de 1º de janeiro fora da conta, o início seria em 18/01. O MDS divulgou o calendário de 2026 em 23/12/2025. Se o ritmo se repetir, o de 2027 deve sair nos próximos dias. Até 19/12/2026, não havia notícia oficial sobre as datas do ano que vem. Final do NIS Data estimada em janeiro de 2027 --- --- 1 18/01 (segunda-feira) 2 19/01 (terça-feira) 3 20/01 (quarta-feira) 4 21/01 (quinta-feira) 5 22/01 (sexta-feira) 6 25/01 (segunda-feira) 7 26/01 (terça-feira) 8 27/01 (quarta-feira) 9 28/01 (quinta-feira) 0 29/01 (sexta-feira) As datas da tabela são uma conta da redação, feita a partir da regra dos últimos 10 dias úteis. Elas valem só até o MDS publicar o calendário oficial, que pode ser diferente, por exemplo se o governo decidir encurtar ou unificar os pagamentos. Como funciona o calendário do Bolsa Família? O benefício é pago de forma escalonada, pelo último número do NIS (Número de Identificação Social). Quem tem final 1 recebe no primeiro dia de pagamento, final 2 no segundo, e assim até o final 0. Famílias em municípios com situação de emergência ou calamidade reconhecida pelo governo federal recebem no primeiro dia. Em 2026, o MDS mudou o pagamento de dezembro. Todas as famílias puderam movimentar o valor a partir de 10/12, sem esperar o final do NIS, como medida preventiva diante do El Niño. A medida valeu para aquele mês e não altera os valores do programa. Para entender o peso do benefício na rotina, vale ver como os brasileiros têm usado o Bolsa Família, tema que o portal já tratou em outra reportagem. Ninguém sabe ainda se a unificação se repete em 2027. Enquanto o MDS não se manifestar, o caminho seguro é seguir a regra geral e conferir o aplicativo Bolsa Família no fim de dezembro. Bolsa Família 2027 vai ter aumento? Não encontramos anúncio oficial de reajuste para 2027. Os valores que o MDS descreve como regra do programa são os mesmos de antes: R$ 600 por família como mínimo, R$ 150 por criança de até 6 anos e R$ 50 por criança ou adolescente de 7 a 18 anos e por gestante. A página do MDS que traz esses números foi atualizada em 04/11/2026, mas a notícia original é de 2023. Por isso, qualquer aumento só vale depois de portaria ou decreto publicado. Informações de redes sociais sobre \"novo valor\" sem ato oficial não devem ser levadas a sério. Componente Valor segundo o MDS --- --- Valor mínimo por família R$ 600 Criança de até 6 anos R$ 150 por criança Criança ou adolescente de 7 a 18 anos e gestante R$ 50 por pessoa Renda por pessoa para entrar até R$ 218 por mês O que fazer antes do primeiro pagamento de 2027? Confira se o Cadastro Único está atualizado, já que dados antigos atrapalham a revisão do benefício. Mudanças de renda, endereço ou número de moradores precisam ser informadas no CRAS da sua cidade. Também vale separar com antecedência os documentos do responsável familiar. O responsável é quem recebe o benefício, e o CPF e o NIS precisam estar corretos. Com tudo em ordem, o saque no cartão ou pelo aplicativo sai sem surpresa. Quem já recebe o benefício costuma planejar o mês com folga de poucos dias. Uma boa prática é anotar a data do seu final de NIS assim que o calendário sair, para organizar as despesas básicas do mês. Se a renda é curta, negociar dívidas atrasadas costuma pesar menos no orçamento do que deixar os juros correndo. Já quem desconfia de um pedido que não fez pode conferir se há empréstimo no seu nome. Famílias com filhos em idade escolar ganham ao conversar sobre dinheiro em casa. O texto sobre educação financeira no ensino médio mostra como começar essa conversa. Como consultar o calendário quando ele sair? Anote desde já o seu NIS, que fica no cartão do benefício e no Cadastro Único. Sem ele, não dá para saber a data de pagamento da família nem acompanhar o aplicativo. O MDS publica o calendário no site do ministério, em notícia e em cartaz para imprimir. A Caixa, que paga o benefício, repete as datas nos próprios canais. O aplicativo Bolsa Família mostra a data da sua família, e o telefone 121 do Disque Social atende dúvidas. Na semana do primeiro pagamento, olhe a da",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Bolsa Família 2027: veja quando começa o pagamento de janeiro e qual será o valor - ISTOÉ DINHEIRO",
+          "url": "https://istoedinheiro.com.br/bolsa-familia-janeiro-2027-calendario-nis",
+          "dominio": "istoedinheiro.com.br",
+          "data": "Mon, 21 Dec 2026 10:57:16 GMT",
+          "trecho": "O Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS) ainda não divulgou o calendário oficial do Bolsa Família 2027. As datas estimadas consideram a regra tradicional de distribuição dos pagamentos nos dez últimos dias úteis de cada mês. Em relação ao valor, a expectativa é que o benefício mantenha o piso de R$ 691 por família, uma vez que o governo federal ainda não anunciou um novo reajuste para janeiro. [...] Calendário do Bolsa Família de janeiro de 2027 - NIS final 1: 18 de janeiro (segunda-feira) - NIS final 2: 19 de janeiro (terça-feira) - NIS final 3: 20 de janeiro (quarta-feira) - NIS final 4: 21 de janeiro (quinta-feira) - NIS final 5: 22 de janeiro (sexta-feira) - NIS final 6: 25 de janeiro (segunda-feira) - NIS final 7: 26 de janeiro (terça-feira) - NIS final 8: 27 de janeiro (quarta-feira) - NIS final 9: 28 de janeiro (quinta-feira) - NIS final",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Bolsa Família 2027: calendário previsto, valor de R$ 691 e quando sai a tabela oficial",
+          "url": "https://www.zucconews.com.br/2026/12/bolsa-familia-2027-calendario-valor.html",
+          "dominio": "zucconews.com.br",
+          "data": "Mon, 21 Dec 2026 20:26:00 GMT",
+          "trecho": "Atualizado em dezembro de 2026. O calendário oficial do Bolsa Família 2027 ainda não foi divulgado pelo Ministério do Desenvolvimento e Assistência Social (MDS). Pela regra usada nos últimos anos, o pagamento de janeiro deve começar por volta de 18 de janeiro, pelo NIS com final 1. O valor mínimo é de R$ 691 por família desde o reajuste de 15% aplicado em outubro de 2026. [...] Calendário previsto do Bolsa Família 2027 Atenção: as datas abaixo são uma projeção feita com base na regra dos anos anteriores (pagamento nos últimos dez dias úteis de cada mês, do NIS final 1 ao final 0, com antecipação em dezembro). Elas podem mudar quando o MDS publicar o calendário oficial. Vamos atualizar este post assim que sair. [...] Mês Início previsto (NIS final 1) Fim previsto (NIS final 0) --- --- --- Janeiro 18/01 29/01 Fevereiro 15/02 26/02 Março 18/03 31/03 Abril 16/04 30/04 Maio 18/05 31/05 Junho ",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis, entenda",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUmNwcFZDNjJKdWQyTGRHN1JIY3FqNUFaWnA4YVVSdThzbHA0azVXeE5uUmJISXppLXFLU3NoUU1fSnRqbGlzTjRNbUxheXF0eGsxQnlQcUQtN1VFa3JuSFNOWWxDdGpMZnQtN3ZqYVpXZ0tLWE5naEtXR0JJMktKbjBFUkZaM1JHMmR4WDEtSXphZUJLNUJkN3lEQ1ZSME04TmtKaGJWVjNRcy1VendWN016VXlxZjh0Mnd4Q2JEazZsUTI1QWsyX1BKYl94Z9IB3AFBVV95cUxQeU91UHhTNnNIeXAtSU5SS1kzbG1NekJhc3o5dUo1ZWItZEtpR3ZHMGt6Slc0V1JYYmRHZjFKWlk2dGNhLUxzRjEweDRjSG04cVZ1aGRzby1lMlVYMXoyeTV3UmtjcDVpakMxaVp2ejR1bUFkZS1HRWNSd0g4bUFlOVlkQ3ZRX1J2OEZtV2pkMnRKR3ZJZmg3cElwbDYtV3dJOExSSE84cVNYY3FNRzFnZXRFcDRLaUEtTlhzSi1acHJwMlBrbmJYUlgxM3IwUGYzaUJoY2Fhdl9pV0NG?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-25",
+          "trecho": "Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis, entenda",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Calendário do Bolsa Família 2027 é confirmado: veja datas e novas regras",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd08zMnpzSDBhTVZwSEhyalFkSXM1U2RzNkx4QkNIRHBxNHVXSmRXd3hVNl9fUnlPRlJGeGozdEZUZmdOSDZsdmxGM2RtOGdZTmc0NUJYaGNlWlpEbjZVTTM1bFZlSHktT19BdC11dU45STMyYUhlN2xVZmVzR1RhRG03el9qdlh6QzFoZkxqSk9mNG5vVFZUZ0NWVkhYOFZaQ0ZoWmhqNVM5LTFXc2JrWGFVRFg3Vms4a05fR0QwMFBzN0MtMWpuNGc0cDc?oc=5",
+          "dominio": "economia.uol.com.br",
+          "data": "2026-12-24",
+          "trecho": "Calendário do Bolsa Família 2027 é confirmado: veja datas e novas regras",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Bolsa Família muda a regra do dia do saque, e janeiro e fevereiro terão exceção",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRC1uX0NDMVZDVEg1eWtfWDkwNDRDRV9xSE5aRlE3Vkx0X0t3clJfQVlFQS1kUmEtZl9sNjNQeUJ0amowS3dnUWdIWlp0MlIzX1FOZEU3U01RR2w0Z1J2amFaaFY2bnNpTTlPR0hsRFo3QWtIdjV6MnhVUk9vWkdoLVZ2Y1EzVlZsWjh1TkVWczNmMEtLeUxVWV85V21XV053NlFpQTY3cV8zR2t1MGNOdnRGLTBhbTFrNkpheUY5MlpwZw?oc=5",
+          "dominio": "otempo.com.br",
+          "data": "2026-12-24",
+          "trecho": "Bolsa Família muda a regra do dia do saque, e janeiro e fevereiro terão exceção",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Calendário do Bolsa Família será alterado em 2027; entenda",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZlJrWmJIdFZVcVVRMXhuMEVwbFlzQ0NkZC1sQUlSLWdHaU1lNHlZbDEzVlJZNEFEa1lvb0MzUVJ6dWFxeW5pQmo2dUJfN0tyOVVlTFR4SXQ0ZFlGTWJIMzdmcnpxMzc3NmY1WGozWWhGZzNqc2hmXzBGdnlfaTNVTWpObnNpNnNfLXB2dlVzVG5KMWFQVlMyYl9CaXllekJyQ2psMS1sdWlxenhKV2Jv0gG0AUFVX3lxTE1hNFcyQzJHZmpNemlLeXNZNThOZDlWMXdvSFNCUEwzZVliQjJyMEtTeHJEekFvU05lRUh4Q0l5cTc1V3h2Y3NkVU1ERTNwcUdqbUdjX2dNSmM0a0lkUk5zbUNPUHFWMElhRU5ud0FKMUZQcXBXZFA4S1ZsXzRNUHItMC1QcmVFNDlsYzdFOVVpUUM5dldlZnJTMm1LNGIyNE9ib2xXOGJ5RFp3SjFYMXNWNlY0MQ?oc=5",
+          "dominio": "odia.ig.com.br",
+          "data": "2026-12-24",
+          "trecho": "Calendário do Bolsa Família será alterado em 2027; entenda",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Sem luz na véspera de Natal: moradores da Região Metropolitana do Rio relatam falta de energia elétrica e prejuízos na ceia",
+      "veiculo": "O GLOBO",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPcXJobWRrd2NnX0lVTGNhWU9wMnh0bU8tSnFORzZDV19TaTA1dzdxX3BXTXB0QXBrUlFhUkFTVjNLN2tUd20zNEFzOFZxNkg2M0JlNmM0UmtXYmtQNXJjYWc1M2pYT1U2eWliRnJZQ0pTZUIyN3NZUEIxMjZJRDJyQWlBdkJzVUthVmZuRlpsa0lPRmJfY3hNT3dydG1HSXpGamZBVnZaNUJ3Z0RwSmJHUzJsZi1yMGFKaDAtd0pySWlOWTZYT1VlQVNaRFhEdlhCLW5aZ21yQzAyanIycWVRUzBaMHNSWFRYSDA2U1YyS1BvZUdsX3otWXBNaklFZlM3V1F6b3d1ek7SAZcCQVVfeXFMTnpjY09wLXZBVGFXRlRxRWxmSnVqSTJ4TWQ2dlpya2JkOGJTNkkxRVBSSWZxLXVJTTVyb0JfbEszcUZjTmxrdWZoZldhRnI0T2FRUXo5OGNlWmRuVjdFT0d1TUVFMzA1QjlKa3ZIaDdnTlFHTG1IWXhJa3MtdkFsRWlyemFEbEhwTzJOZ0FrSGlGUWNsUU5wa2V0aW9IRFpwbVpDMURNUlpQVGVZTzJWSDdpbl9obml6N3lQM1JfSG9aS0diQW9iR2dPcUNmV1ZfRFVwOV9BZTJEcU5BRDFEVXcweWVGYmR2TEFBU3ctZU8wOUt6WUlLT0szaGFIdEhRWmpkUU50WmlTQllFS1FRTHRRdFoxYVZN?oc=5",
+      "assunto": "Moradores do Rio relatam falta de luz na véspera de Natal",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Moradores de diferentes regiões da Região Metropolitana do Rio de Janeiro enfrentam falta de energia elétrica após o temporal do último sábado.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5,
+              6
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "tribunadosertao.com.br",
+              "g1",
+              "correiodopovo-al.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O temporal de sábado registrou rajadas de vento superiores a 110 km/h e provocou a queda de árvores e postes, danificando a rede elétrica.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "tribunadosertao.com.br",
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A concessionária Light informou que restabeleceu o fornecimento para 99% dos clientes afetados e continua trabalhando em ocorrências remanescentes mais complexas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "tribunadosertao.com.br",
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Moradores realizaram protestos e bloqueios de vias em locais como Xerém, na Baixada Fluminense, devido à falta de luz.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2,
+              5
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Moradores da Região Metropolitana do Rio de Janeiro relatam falta de energia elétrica e prejuízos dias após o temporal que atingiu o estado no último sábado.",
+        "ressalvas": "A situação do fornecimento de energia varia por bairro e as concessionárias afirmam estar normalizando o serviço gradualmente.",
+        "lados": "Moradores cobram o retorno da luz e o atendimento aos prejuízos acumulados; as concessionárias Light e Enel apontam a complexidade dos reparos decorrentes da queda de árvores e ventos fortes, além de desafios operacionais e ligações clandestinas.",
+        "data_do_fato": "19/12/2026 a 22/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é amplamente confirmado por múltiplas matérias jornalísticas recentes e detalhadas, estando de acordo com a apuração solicitada.",
+        "ajustes": [
+          "rebaixei \"Moradores realizaram protestos e bloqueios de vias…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Às vésperas do Natal, moradores ainda enfrentam apagão no Rio",
+          "url": "https://www.tribunadosertao.com.br/rj-em-foco/2026/12/22/1050914-as-vesperas-do-natal-moradores-ainda-enfrentam-apagao-no-rio",
+          "dominio": "tribunadosertao.com.br",
+          "data": "Tue, 22 Dec 2026 15:56:00 GMT",
+          "trecho": "Às vésperas do Natal, moradores ainda enfrentam apagão no Rio A poucos dias do Natal, moradores de diferentes regiões do Rio de Janeiro ainda enfrentam longos períodos sem energia elétrica. Na Zona Norte da capital, há relatos de locais que acumulam mais de 58 horas sem luz. Em Olaria, um morador afirmou nas redes sociais estar há mais de 36 horas sem energia e sem ver equipes da concessionária nas ruas. [...] Na Pavuna, uma moradora relatou, em publicação no X, que a energia falta e volta desde sábado, em intervalos de aproximadamente 30 minutos. Segundo ela, a situação compromete os preparativos para a ceia de Natal de famílias que já fizeram as compras e agora temem perder os alimentos armazenados em geladeiras e freezers. Além do prejuízo financeiro, moradores relatam dificuldades para enfrentar o calor, especialmente crianças, idosos e pessoas que precisam de cuidados especiais. [..",
+          "completo": "RJ em Foco Às vésperas do Natal, moradores ainda enfrentam apagão no Rio Famílias da Zona Norte relatam mais de dois dias sem energia e temem perder alimentos comprados para a ceia; concessionárias dizem trabalhar para normalizar o serviço após temporal Às vésperas do Natal, moradores ainda enfrentam apagão no Rio A poucos dias do Natal, moradores de diferentes regiões do Rio de Janeiro ainda enfrentam longos períodos sem energia elétrica. Na Zona Norte da capital, há relatos de locais que acumulam mais de 58 horas sem luz. Em Olaria, um morador afirmou nas redes sociais estar há mais de 36 horas sem energia e sem ver equipes da concessionária nas ruas. Os problemas se agravaram após o temporal do último sábado, que atingiu diferentes pontos do estado e danificou a rede elétrica. A chuva provocou a queda de árvores de grande porte e postes, além do rompimento de cabos. Na Pavuna, uma moradora relatou, em publicação no X, que a energia falta e volta desde sábado, em intervalos de aproximadamente 30 minutos. Segundo ela, a situação compromete os preparativos para a ceia de Natal de famílias que já fizeram as compras e agora temem perder os alimentos armazenados em geladeiras e freezers. Além do prejuízo financeiro, moradores relatam dificuldades para enfrentar o calor, especialmente crianças, idosos e pessoas que precisam de cuidados especiais. Nos complexos do Alemão e da Penha, o problema também atingiu diferentes comunidades. Em publicação, o jornal Voz das Comunidades relatou que moradores passaram dias sem energia em localidades como Areal, Rua Santa Terezinha, Largo do Bulôfo, Central, Muro da Baiana, Nova Brasília e Vila Cruzeiro. Segundo o veículo, em alguns pontos o fornecimento voltou parcialmente, mas sem potência suficiente para manter equipamentos como geladeiras e ventiladores funcionando. A situação provocou noites sem dormir, alimentos estragados e levou algumas famílias a buscar abrigo na casa de parentes. Uma moradora relatou que um bebê precisou dormir na varanda por causa do calor. O prejuízo também pesa no orçamento doméstico. Uma das moradoras ouvidas pelo Voz das Comunidades calculou ter gastado R$ 30 com uma extensão elétrica e mais de R$ 100 com outras despesas, além de perder cerca de R$ 150 em alimentos. O que dizem as concessionárias A Light informou que restabeleceu o fornecimento de energia para 99% dos clientes afetados pelo temporal de sábado. A empresa afirma que ainda trabalha em ocorrências remanescentes que exigem serviços mais complexos, como a reconstrução de trechos da rede destruídos pela queda de árvores e postes e pela força dos ventos. Segundo a concessionária, as regiões mais atingidas foram bairros da Zona Norte do Rio e os municípios de Nova Iguaçu, Duque de Caxias e Queimados, na Baixada Fluminense. Desde segunda-feira, equipes estão mobilizadas para atender aos casos mais complexos, inclusive em áreas de vegetação extensa e locais com restrições operacionais, como regiões de risco. A Light também aponta o elevado número de ligações clandestinas como um desafio adicional. De acordo com a empresa, imóveis sem cadastro não podem ser identificados em seus sistemas quando ficam sem energia, o que dificulta estimar o número de pessoas afetadas e localizar os problemas. Já a Enel Rio informou que normalizou o fornecimento para quase todos os clientes afetados pelas chuvas de sábado. Segundo a empresa, São Gonçalo, Niterói e Macaé, além da Região dos Lagos, foram as áreas mais atingidas em sua área de concessão. A distribuidora afirma que as equipes seguem mobilizadas para atender aos casos mais complexos. Há ocorrências em locais de difícil acesso, com deslizamentos de barreiras, vegetação extensa ou restrições operacionais, além de problemas registrados durante as chuvas de domingo. A empresa não informou um prazo para a conclusão dos trabalhos, mas afirmou que mantém equipes reforçadas em campo para normalizar o fornecimento. Leia também: Casal tem o carro fuzilado na Zona Sudoeste em plena luz do dia Rio tem mais da metade dos roubos e furtos de carros elétricos e híbridos, mas só 7% da frota Polícia prende oito em operação contra braço armado da milícia de Juninho Varão Quais foram os nomes mais escolhidos para bebês no Rio em 2026? Veja o ranking Juíza confirma precatório de mais de R$ 1 bilhão sobre terras na Barra da Tijuca Metrô no réveillon do Rio: como comprar o bilhete e retirar a pulseira obrigatória para a volta",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Três dias após temporal, moradores do RJ continuam sem luz | G1",
+          "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/22/moradores-de-diferentes-regioes-do-rj-continuam-sem-luz-apos-temporal.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Tue, 22 Dec 2026 10:09:21 GMT",
+          "trecho": "Prejuízos às vésperas do Natal Em Vila Isabel, na Zona Norte do Rio, moradores da Rua Senador Soares enfrentam problema com falta de energia desde sábado. Às vésperas do Natal, alguns reclamam que já tiveram perda de alimentos por falta de refrigeração. \"A geladeira está cheia, mas nossos alimentos estão estragando\", lamentou um morador. [...] Em um prédio de 10 andares no Boulevard 28 de Setembro a maior preocupação é com os moradores idosos, caso precisem sair de casa. Além dos elevadores parados, os moradores estão sem água, já que a falta de energia impede o funcionamento da bomba que abastece o edifício. Árvore de grande porte cai sobre dois carros na Rua Jardim Botânico, na Zona Sul do Rio — Foto: Marcus Vincax / TV Globo [...] Em Austin, em Nova Iguaçu, na Baixada Fluminense, a moradora Célia está sem energia desde as 17h de sábado. Segundo ela, foram abertos 12 protocolos de aten",
+          "completo": "Três dias após temporal moradores de diferentes regiões do RJ continuam sem luz Três dias após temporal moradores de diferentes regiões do RJ continuam sem luz Adicione o g1 aos Favoritos do Google Adicionar Três dias após o temporal que atingiu o Rio de Janeiro e a Região Metropolitana na tarde de sábado (19), moradores de diferentes bairros continuam sem energia elétrica. Além da perda de alimentos, famílias enfrentam dificuldades para conservar medicamentos que precisam de refrigeração e problemas no abastecimento de água. O temporal, com rajadas de vento superiores a 110 km/h, deixou cerca de 280 mil clientes da Light sem energia e provocou a queda de aproximadamente 170 árvores sobre a rede elétrica, segundo a concessionária. Em Xerém, distrito de Duque de Caxias, na Baixada Fluminense, moradores fizeram uma manifestação na noite desta segunda-feira (21) na BR-040 para protestar contra a falta de luz. Os manifestantes usaram lixo e atearam fogo a pneus na tentativa de bloquear a rodovia. Prejuízos às vésperas do Natal Em Vila Isabel, na Zona Norte do Rio, moradores da Rua Senador Soares enfrentam problema com falta de energia desde sábado. Às vésperas do Natal, alguns reclamam que já tiveram perda de alimentos por falta de refrigeração. \"A geladeira está cheia, mas nossos alimentos estão estragando\", lamentou um morador. Em um prédio de 10 andares no Boulevard 28 de Setembro a maior preocupação é com os moradores idosos, caso precisem sair de casa. Além dos elevadores parados, os moradores estão sem água, já que a falta de energia impede o funcionamento da bomba que abastece o edifício. Árvore de grande porte cai sobre dois carros na Rua Jardim Botânico, na Zona Sul do Rio — Foto: Marcus Vincax / TV Globo Em Austin, em Nova Iguaçu, na Baixada Fluminense, a moradora Célia está sem energia desde as 17h de sábado. Segundo ela, foram abertos 12 protocolos de atendimento, sem que o problema fosse solucionado até a noite de segunda-feira. Para evitar a perda dos alimentos comprados para a ceia de Natal, a família precisou esvaziar a geladeira e recorrer à ajuda de amigos. Em um vídeo, Célia mostra a casa às escuras e a mãe, de 83 anos, deitada no sofá. A TV Globo entrou em contato com a concessionária de energia eléaguarda o posicionamento da Light",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Falta de luz no Rio: moradores e comércio sofrem após temporal | G1",
+          "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/21/moradores-e-comerciantes-do-rio-ainda-sofrem-com-falta-de-luz-mais-de-48-horas-apos-temporal.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Mon, 21 Dec 2026 22:37:25 GMT",
+          "trecho": "Adicionar Mais de 48 horas depois do temporal que derrubou árvores e provocou estragos no Rio de Janeiro, moradores e comerciantes ainda enfrentam problemas com a falta de energia elétrica. Em meio a temperaturas próximas dos 40°C, há relatos de prejuízos no comércio às vésperas do Natal e de dificuldades para famílias que dependem de equipamentos elétricos em tratamentos de saúde. [...] Temporal derrubou árvores e atingiu carros A Comlurb informou que ainda precisa retirar árvores e galhos de 67 locais da cidade. Em mais da metade desses pontos, o trabalho depende do apoio da Light, devido à presença da rede elétrica. Comércio sofre prejuízos às vésperas do Natal Em Vigário Geral, na Zona Norte, comerciantes do polo comercial da Praça Dois reclamam da demora para o restabelecimento da energia elétrica. [...] Com as lojas sem luz, o movimento de clientes caiu justamente em um dos período",
+          "completo": "Moradores e comerciantes do Rio ainda sofrem com falta de luz mais de 48 horas após temporal Moradores e comerciantes do Rio ainda sofrem com falta de luz mais de 48 horas após temporal Adicione o g1 aos Favoritos do Google Adicionar Mais de 48 horas depois do temporal que derrubou árvores e provocou estragos no Rio de Janeiro, moradores e comerciantes ainda enfrentam problemas com a falta de energia elétrica. Em meio a temperaturas próximas dos 40°C, há relatos de prejuízos no comércio às vésperas do Natal e de dificuldades para famílias que dependem de equipamentos elétricos em tratamentos de saúde. Em um condomínio de Marechal Hermes, na Zona Norte, os moradores ficaram cerca de 40 horas sem luz. Além de enfrentar o calor sem ventiladores e aparelhos de ar-condicionado, as famílias agora sofrem com a falta de água. A professora Monica Curvelo conta que a energia foi interrompida às 5h03 de sábado (19). Segundo ela, o condomínio abriga idosos, gestantes, pessoas com deficiência e moradores que precisam de cuidados especiais. A mãe de Monica, por exemplo, tem problemas cardíacos, Parkinson e enfisema pulmonar, além de precisar de nebulização duas vezes ao dia. Outro morador depende de um aparelho para respirar. Segundo a professora, a energia só foi restabelecida depois que os moradores recorreram à Justiça e apresentaram atestados médicos comprovando a necessidade do fornecimento de eletricidade. \"Nós ficamos 40 horas sem luz e só conseguimos que retornasse porque entramos com ação na Justiça, no plantão da Justiça\", relatou. O restabelecimento da energia, no entanto, trouxe outro problema. De acordo com Monica, uma sobrecarga no momento da religação danificou o sistema de bombeamento de água do condomínio. Os moradores também temem uma nova interrupção. Segundo a professora, técnicos que realizaram o serviço alertaram que o fornecimento poderia voltar a ser afetado por chuvas, ventos ou sobrecarga na rede. Temporal derrubou árvores e atingiu carros A tempestade do fim de semana provocou rajadas de vento de até 112 km/h no Rio. Nas proximidades do Aeroporto Internacional Tom Jobim, na Ilha do Governador, a força do vendaval chegou a tombar um caminhão. Segundo a Comlurb, a companhia recebeu chamados para 251 ocorrências relacionadas à queda de árvores e grandes galhos na cidade. Os bairros mais afetados foram Tijuca, São Cristóvão, Recreio dos Bandeirantes, Penha, Cordovil e Brás de Pina. Na Rua General Marcelino, na Tijuca, oito carros foram atingidos por árvores derrubadas pelo vento. A Comlurb informou que ainda precisa retirar árvores e galhos de 67 locais da cidade. Em mais da metade desses pontos, o trabalho depende do apoio da Light, devido à presença da rede elétrica. Comércio sofre prejuízos às vésperas do Natal Em Vigário Geral, na Zona Norte, comerciantes do polo comercial da Praça Dois reclamam da demora para o restabelecimento da energia elétrica. Com as lojas sem luz, o movimento de clientes caiu justamente em um dos períodos mais importantes do ano para o comércio. Um comerciante contou que o fornecimento foi interrompido no sábado e que equipes da Light chegaram a ir ao local, mas deixaram a região sem resolver o problema. Ele também relatou preocupação com os alimentos armazenados em restaurantes, que podem estragar sem refrigeração, e com a perda de vendas a três dias do Natal. O que diz a Light A Light informou que, até as 17h desta segunda-feira (21), havia restabelecido o fornecimento de energia elétrica para 99% dos clientes afetados pelo temporal. Segundo a concessionária, 95% dos consumidores tiveram a energia restabelecida em até 24 horas após a tempestade. A empresa afirmou que continua trabalhando para normalizar totalmente o serviço e que os danos provocados pelo temporal exigem reparos complexos e ações conjuntas com diferentes órgãos. A Light também alegou que ligações clandestinas têm causado danos à rede elétrica e prejudicado o atendimento aos consumidores.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Moradores da Zona Norte protestam por falta de energia após temporal | Rio de Janeiro | O Dia",
+          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7333716-moradores-da-zona-norte-protestam-por-falta-de-energia-apos-temporal-no-rio.html",
+          "dominio": "odia.ig.com.br",
+          "data": "Mon, 21 Dec 2026 17:44:00 GMT",
+          "trecho": "\"Mais de 25 horas sem luz em Brás de Pina e, consequentemente, sem transporte público! Uma árvore caiu na fiação e a Comlurb não consegue fazer a retirada. Ceia de Natal se estragando e nenhuma posição. Pago conta de luz assim como quem mora na Zona Sul!\", destacou outra.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Falta de luz no Rio: moradores seguem sem energia após temporal | G1",
+          "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/21/moradores-do-rio-sofrem-com-a-falta-de-luz-dois-dias-depois-da-tempestade-que-atingiu-a-cidade.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Tue, 22 Dec 2026 00:46:51 GMT",
+          "trecho": "Quarenta e oito horas depois, muitas regiões da cidade ainda estavam sem luz. Em alguns bairros, houve protestos e bloqueio de ruas. Comerciantes também estavam preocupados com a demora no restabelecimento da energia. Na semana do Natal, lojas ficaram sem clientes. \"As lojas precisam vender. Estamos a três dias do Natal. A gente trabalha, a gente precisa\", diz uma comerciante. [...] Moradores do Rio sofrem com a falta de luz dois dias depois da tempestade que atingiu a cidade — Foto: Jornal Nacional/ Reprodução A escuridão é só um dos problemas. A falta de energia altera completamente a rotina e a chegada do verão complica ainda mais a situação. \"Essa é a parte menos quente dessa casa e, sem ventilador, os moradores precisaram improvisar. A cozinha virou quarto. Aqui está a cama, bem ao lado da geladeira\", conta o repórter Pedro Bassan. [...] E mesmo que a mesa volte para o lugar, o estr",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Apagão no Rio na véspera de Natal afeta milhares",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTjY0cjBkM0JyNzBGeU1nQXV3SDVwc1pSazVVdENVaENWc0Jkd05FN3VkU0ozZ01QYklyUFBHa2pid1F4WXgwTDdPODAxVGd4a3ZraEVqVkpmTXJUQ2ZIVV9GSUJ2SV9JOU54WU84QTB6ZjhvYkJqMFY3Y0JtbmJfWTduVDJXMUJzWVU3eVRKSm8xYXREOXdQZm1OQVBULVFy?oc=5",
+          "dominio": "correiodopovo-al.com.br",
+          "data": "2026-12-25",
+          "trecho": "Apagão no Rio na véspera de Natal afeta milhares",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    },
+    {
+      "manchete": "Juros ainda altos em 2027: financiar imóvel agora ou esperar a Selic cair?",
+      "veiculo": "UOL Economia",
+      "link": "https://economia.uol.com.br/noticias/redacao/2026/12/25/juros-ainda-altos-em-2027-financiar-imovel-agora-ou-esperar-a-selic-cair.ghtm",
+      "assunto": "Juros altos em 2027 geram dúvida sobre financiar imóvel agora",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "As expectativas de mercado apontam para juros ainda elevados e inflação pressionada em 2027, gerando dúvidas sobre o financiamento imobiliário.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "correiodopovo.com.br",
+              "ygorfreitas.com.br",
+              "abecip.org.br",
+              "Terra",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O Boletim Focus do Banco Central projeta a taxa básica de juros (Selic) em torno de 12,75% a 13% ao ano e o IPCA acima de 5% para o encerramento de 2027.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "correiodopovo.com.br",
+              "ygorfreitas.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O crédito imobiliário e o setor devem desacelerar em 2027 devido aos juros altos, ao encarecimento do funding e ao crédito restrito.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              4,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "abecip.org.br",
+              "Terra"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "As projeções de juros altos e inflação persistente para 2027 colocam dúvidas sobre a viabilidade e o momento adequado para realizar financiamentos imobiliários.",
+        "ressalvas": "As projeções baseiam-se em expectativas de mercado e boletins do Banco Central, sujeitas a alterações ao longo do tempo.",
+        "lados": "",
+        "data_do_fato": "25/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias e reflete o cenário econômico recente para 2027.",
+        "ajustes": [
+          "rebaixei \"O Boletim Focus do Banco Central projeta a taxa bá…\" (só 0 veículo reconhecido entre correiodopovo.com.br, ygorfreitas.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Aluguel, alimentação e juros: o que esperar da economia para os porto-alegrenses em 2027?",
+          "url": "https://correiodopovo.com.br/not%C3%ADcias/economia/aluguel-alimentacao-e-juros-o-que-esperar-da-economia-para-os-porto-alegrenses-em-2027-1.1773207",
+          "dominio": "correiodopovo.com.br",
+          "data": "Sat, 19 Dec 2026 00:00:00 GMT",
+          "trecho": "Juros elevados devem dificultar financiamentos Para quem pretende comprar um imóvel, trocar de veículo ou realizar aquisições parceladas, o cenário também exige cautela. A expectativa do mercado é que a Selic encerre 2027 em 13% ao ano, indicando a possibilidade de manutenção de juros elevados durante boa parte do período. \"Minha dica é não tomar decisões considerando apenas o valor da prestação. É necessário avaliar o custo total da operação e o impacto que aquele compromisso terá sobre a renda durante vários anos\", alerta Moura. [...] O economista ressalta que, no caso da compra de imóveis, também é importante observar as condições de negociação, o valor da entrada e as oportunidades oferecidas pelas instituições financeiras. Em relação ao endividamento, a orientação é priorizar a capacidade de pagamento, evitando o acúmulo de parcelas e a utilização frequente de modalidades de crédito",
+          "completo": "Entre as resoluções para um novo ano , a organização financeira costuma aparecer entre as prioridades de muitas famílias. Quitar dívidas, sair do aluguel, comprar um imóvel ou trocar de carro são alguns dos objetivos que tendem a acompanhar a chegada de janeiro. Diante disso, o Correio do Povo conversou com o economista e professor da Universidade Feevale, José Antonio Ribeiro de Moura , para entender qual cenário econômico aguarda os porto-alegrenses em 2027. Conforme o especialista, levando em consideração a inflação acima de 5% e juros elevados , o orçamento das famílias deve continuar pressionado por despesas essenciais, como alimentação, moradia, transporte e serviços . A recomendação, segundo Moura, é de cautela. O momento projetado para a economia brasileira indica crescimento limitado, sem expectativa de uma melhora expressiva na renda das famílias. O Boletim Focus, divulgado pelo Banco Central em 14 de dezembro, aponta expectativa de crescimento de apenas 0,70% do Produto Interno Bruto (PIB) em 2027 . A projeção para a inflação oficial , medida pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA), é de 5,32%, enquanto a taxa básica de juros (Selic) deve encerrar o ano em 13%. \"Não devemos esperar um crescimento econômico capaz de produzir uma melhora expressiva na renda das famílias. O poder de compra continuará dependendo muito da evolução dos salários, da manutenção dos empregos e do comportamento dos preços\", avalia Moura. Para o economista, mesmo os trabalhadores que conseguirem reajustes salariais precisarão observar se os aumentos serão suficientes para acompanhar a inflação e a evolução das despesas domésticas. O que deve pesar mais no orçamento? Entre os principais fatores de pressão sobre as finanças familiares, Moura destaca quatro áreas: alimentação , moradia, serviços e crédito. \"A alimentação é uma despesa essencial e representa uma parcela significativa do orçamento, principalmente das famílias de menor renda. A moradia, especialmente o aluguel, também merece atenção, pois tem apresentado aumentos importantes em Porto Alegre\", explica. O professor ressalta que energia elétrica, transporte, combustíveis, educação e saúde também devem exigir atenção. \"São gastos que possuem dinâmicas próprias de reajuste e podem apresentar aumentos superiores à inflação geral”, alerta. Moura também comenta sobre a diferença entre a inflação oficial e aquela efetivamente sentida pelas famílias. “Uma pessoa que compromete grande parte da renda com aluguel, por exemplo, pode perceber um aumento do custo de vida superior ao indicador nacional”, acrescenta. Aluguel e cesta básica pressionam o porto-alegrense Dois dos principais componentes do orçamento doméstico já apresentam aumentos expressivos na Capital. Segundo dados do Índice FipeZAP destacado por Moura, os preços anunciados para novos aluguéis em Porto Alegre acumularam alta de 9,51% em 12 meses até outubro de 2026. Para 2027, o comportamento dos valores dependerá da oferta de imóveis, da procura e das condições econômicas. Moura ressalta, porém, que não é possível afirmar que os reajustes necessariamente repetirão o percentual registrado neste ano. A alimentação também representa um desafio. Conforme levantamento do Departamento Intersindical de Estatística e Estudos Socioeconômicos (Dieese) , a cesta básica de Porto Alegre chegou a R$ 970,48 em novembro de 2026, após registrar aumento de 22,88% em 12 meses. - \\- Alimentação e saúde ganham peso no orçamento das famílias brasileiras, aponta IBGE - \\- Confiança e expectativas econômicas do transportador de cargas despencam no RS, diz Fetransul - \\- Mercado financeiro eleva previsão da inflação para 5,2% este ano Para o próximo ano, os preços dos alimentos dependerão de fatores como safras, condições climáticas, custos de produção, transporte e comportamento do mercado. \"Não há garantia de redução. A recomendação é que as famílias continuem pesquisando preços e planejando suas compras\", orienta o professor. O economista aponta para gastos como mensalidades escolares, planos de saúde, consultas, manutenção residencial e alimentação fora de casa, que possuem estruturas próprias de custos e podem apresentar reajustes acima da inflação geral. Diante da pressão sobre o orçamento, uma das recomendações é estabelecer limites para os gastos fixos. “Não existe um percentual único que possa ser aplicado a todas as famílias, já que a distribuição das despesas depende da renda, do número de integrantes e das condições de moradia”, reflete. Como referência de planejamento, o economista recomenda que as despesas essenciais, incluindo moradia, alimentação, transporte, saúde e educação, procurem ficar entre 50% e 60% da renda líquida, sempre que a realidade financeira permitir. No caso específico da moradia, a orientação é tentar manter aluguel e encargos próximos de 30% da renda familiar. O professor reconhece, entretanto, que esse limite pode ser ultrapassado em Porto Alegre, especialmente entre famílias com ren",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Real estate em 2027: o que o cenário econômico diz sobre investir em imóveis no Brasil e nos EUA",
+          "url": "https://www.sommainvestimentos.com.br/real-estate-em-2027",
+          "dominio": "sommainvestimentos.com.br",
+          "data": "Sat, 19 Dec 2026 04:00:00 GMT",
+          "trecho": "Por que os EUA voltaram ao centro das estratégias de real estate A janela de compra: juros altos, preços em queda O efeito aparece no vencimento das dívidas. Muitos proprietários financiaram seus prédios na era dos juros baixos e agora precisam refinanciar a taxas bem maiores. Os vencimentos de empréstimos do setor somaram US$ 314 bilhões em 2025, e há mais US$ 251 bilhões em 2026, US$ 197 bilhões em 2027 e US$ 565 bilhões de 2030 em diante. Juros elevados por um período longo têm pressionado esses proprietários a vender ativos com desconto. [...] E o real estate no Brasil? O Brasil continua no radar, mas pede mais critério. Com juros reais elevados e crescimento modesto, o custo de oportunidade de imobilizar capital é alto, e nem todo ativo compensa. A recomendação do painel para 2027: - No Brasil: galpões logísticos e renda urbana, com mais seletividade. - Nos EUA: multifamily e logíst",
+          "completo": "Os EUA têm o maior mercado imobiliário sob gestão profissional do mundo, cerca de 62 vezes o brasileiro. Os juros americanos estão no patamar mais alto em mais de duas décadas, e isso derrubou o preço dos prédios residenciais de aluguel ( multifamily ) pela primeira vez desde 2008. Para o investidor brasileiro, essa combinação abre uma janela de compra pouco comum. No Brasil, o caminho segue aberto em galpões logísticos e renda urbana, mas com mais seletividade. Principais pontos - Desde 1996, os preços no Brasil subiram 6,2 vezes (IPCA), contra 2,2 vezes nos EUA (CPI). - O mercado imobiliário dos EUA soma US$ 5,07 trilhões sob gestão profissional, contra US$ 95 bilhões no Brasil. - Os juros do título de 10 anos dos EUA estão na máxima desde 2001, e os preços de multifamily caíram pela primeira vez desde o subprime. - A construção de novas unidades multifamily teve a maior queda em duas décadas, o que favorece ocupação e aluguéis. - Para 2027: logística e renda urbana no Brasil; multifamily e logística nos EUA. Essas foram algumas das conclusões do painel “Estratégias de Real Estate: uma visão entre Brasil e EUA” , apresentado no SOMMA Experience , em 26 de novembro, em Florianópolis. O painel teve Daniel Cunha, fundador e CEO do NewPort Group, com os sócios Lucca Fernandes e Lucas Cazarim. Reunimos abaixo os principais pontos. Por que o cenário econômico importa para quem investe em imóveis Imóvel é um ativo de longo prazo. O preço que você paga hoje depende dos juros, e o que você recebe ao longo dos anos depende do crescimento da economia, da inflação e da moeda. Por isso, antes de falar de prédios, vale olhar o pano de fundo. O brasileiro está ficando mais pobre em moeda forte A primeira mensagem do painel foi direta: dolarizar parte do patrimônio deixou de ser luxo e virou necessidade. Os números ajudam a entender: - Inflação acumulada: desde 1996, os preços no Brasil subiram 6,2 vezes (IPCA). Nos EUA, subiram 2,2 vezes (CPI). - Câmbio: o dólar saiu de R$ 1,00 em 1994 para picos acima de R$ 6,00 nos últimos anos. Desde a criação, o real já perdeu cerca de 81% do seu valor . - Crescimento: nos últimos 15 anos, o PIB americano mais do que dobrou, de cerca de US$ 15 trilhões para US$ 33 trilhões . O PIB brasileiro em dólares ficou praticamente parado, em torno de US$ 2,6 trilhões . Nos últimos cinco anos, os EUA acrescentaram, em média, US$ 2 trilhões por ano , quase “um Brasil” de crescimento anual. Não por acaso, os brasileiros investiram US$ 58,8 bilhões no exterior em 2025 , o maior volume da história, segundo o Banco Central. Dívida alta nos dois países, mas com custos muito diferentes Brasil e EUA são as maiores economias e democracias das Américas. Os dois são endividados, mas a dívida pesa de formas bem diferentes: Dívida pública e produtividade: Brasil x EUA --- --- --- Indicador Brasil EUA Custo anual médio da dívida (12 meses) 12,6% 3,5% Custo real anual da dívida 8,0% –0,2% Crescimento real do PIB (12 meses) 2,0% 2,1% Juros pagos / PIB (12 meses) 9,0% 3,4% Produtividade do trabalho (2024) US$ 23/hora US$ 98/hora Fonte: NewPort Group, Banco Central do Brasil, U.S. Treasury via FRED. O ponto central: no Brasil, o custo real da dívida é bem maior que o crescimento da economia, uma diferença de cerca de 6 pontos percentuais . Nos EUA, o crescimento supera o custo real da dívida em cerca de 2,3 pontos . Essa conta, somada à produtividade mais de quatro vezes maior, explica boa parte da diferença no ritmo de crescimento. Por que os EUA voltaram ao centro das estratégias de real estate Escala, liquidez e maturidade O mercado imobiliário americano não tem paralelo: - Imóveis sob gestão profissional (2025): US$ 5,07 trilhões nos EUA, contra US$ 95 bilhões no Brasil, cerca de 62 vezes mais . - Transações imobiliárias comerciais (2025): US$ 499 bilhões nos EUA, contra US$ 7 bilhões no Brasil, cerca de 71 vezes mais . Só o segmento multifamily americano movimentou US$ 162 bilhões, mais que o Reino Unido inteiro (US$ 86 bilhões). Fonte: NewPort Group, MSCI e CBRE (2025). Na prática, mais escala e mais liquidez significam mais opções de compra, mais facilidade para vender e preços formados por um mercado profundo. Como resumiu o painel: nós, brasileiros, conhecemos mais o Brasil, mas os EUA são maiores e menos arriscados. A janela de compra: juros altos, preços em queda Aqui está a oportunidade de curto prazo. O rendimento do título de 10 anos do Tesouro americano voltou à máxima desde 2001 , perto de 5%. Com o crédito mais caro, os preços dos imóveis multifamily caíram pela primeira vez desde a crise do subprime . O efeito aparece no vencimento das dívidas. Muitos proprietários financiaram seus prédios na era dos juros baixos e agora precisam refinanciar a taxas bem maiores. Os vencimentos de empréstimos do setor somaram US$ 314 bilhões em 2025 , e há mais US$ 251 bilhões em 2026, US$ 197 bilhões em 2027 e US$ 565 bilhões de 2030 em diante. Juros elevados por um período longo têm pressionado esses propriet",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Selic a 12,75% e inflação a 5,38% em 2027: os riscos para crédito, empresas e famílias",
+          "url": "https://www.ygorfreitas.com.br/2026/12/selic-1275-e-inflacao-538-em-2027-os.html",
+          "dominio": "ygorfreitas.com.br",
+          "data": "Tue, 22 Dec 2026 02:52:00 GMT",
+          "trecho": "4. Imóveis: parcela maior, entrada mais difícil e aluguel pressionado No financiamento imobiliário, pequenas diferenças de taxa têm impacto grande porque o prazo é longo. Com juros elevados, a mesma renda sustenta um imóvel de menor valor, ou exige entrada maior e prazo mais longo para manter a parcela. Isso pode adiar a compra da casa própria, aumentar a procura por im",
+          "completo": "Selic a 12,75% e inflação a 5,38% em 2027: riscos para crédito, empresas e famílias A projeção para o fim de 2027 melhorou de um lado e piorou do outro. Na leitura do boletim Focus divulgada nesta segunda-feira, 21 de dezembro de 2026, a expectativa mediana para a Selic no encerramento de 2027 caiu de 13,00% para 12,75% ao ano . Ao mesmo tempo, a projeção para a inflação de 2027 subiu de 5,32% para 5,38% . É uma combinação incômoda: o juro continuaria muito alto, mas sem trazer, nesse cenário, uma inflação de volta ao centro da meta. Isso não é uma promessa nem uma decisão já tomada. Projeções de mercado mudam a cada semana conforme preços, câmbio, atividade, contas públicas e decisões de política monetária. Ainda assim, vale entender o que aconteceria se esse cenário se confirmasse, porque ele afetaria o custo do crédito, o orçamento das famílias, os investimentos das empresas, o financiamento da casa própria, o emprego, a dívida pública e a relação entre retorno e risco nos investimentos. Para acompanhar a notícia do dia em formato mais direto, veja também o resumo do boletim Focus desta segunda-feira. Nesta análise, o foco é outro: detalhar os pontos negativos e os possíveis efeitos práticos de um 2027 com Selic a 12,75% e IPCA a 5,38%. O que mudou na projeção para 2027 A queda de 0,25 ponto percentual na Selic projetada para o fim de 2027 indica que, na mediana das expectativas, haveria um pouco mais de espaço para redução do juro básico até lá. Já a alta de 0,06 ponto na inflação projetada mostra o movimento contrário nos preços: a desinflação esperada ficou um pouco mais lenta. O contraste fica mais claro no contexto atual. A Selic está em 13,75% ao ano , nível mantido na decisão de 9 de dezembro, a segunda manutenção seguida. Portanto, chegar a 12,75% no fim de 2027 representaria uma redução acumulada de 1 ponto percentual em relação ao patamar atual, distribuída ao longo do caminho e dependente das condições econômicas. Não seria uma queda rápida para um juro baixo. Do lado dos preços, o IPCA acumulado em 12 meses até novembro estava em 4,82% , acima do teto de 4,50% do intervalo de tolerância da meta. A meta de inflação é de 3,00%, com margem de 1,50 ponto para cima ou para baixo. Se a inflação de 2027 fechasse em 5,38%, ficaria 0,88 ponto acima do teto e 2,38 pontos acima do centro da meta. 2026, 2027 e 2028 lado a lado Indicador 2026 2027 2028 --- --- --- --- IPCA 5,20% 5,38% 4,07% Selic no fim do ano 13,75% 12,75% 11,00% PIB 1,69% 0,60% 1,60% Dólar no fim do ano R$ 5,68 R$ 5,55 R$ 5,60 \\ Patamar atual da Selic. As demais linhas são projeções medianas e podem mudar nas próximas leituras. Três detalhes chamam atenção. Primeiro, a inflação projetada para 2027, de 5,38%, é maior que a de 2026, de 5,20%: ou seja, não haveria melhora dos preços no ano seguinte. Segundo, o crescimento projetado para 2027 caiu para apenas 0,60%, na décima redução seguida dessa estimativa. Terceiro, mesmo em 2028 a inflação projetada, de 4,07%, continuaria acima do centro da meta, embora já dentro do intervalo de tolerância, com a Selic ainda em 11,00%. Também houve piora na projeção dos preços administrados para 2027, que subiu de 5,01% para 5,23%. Esse grupo inclui itens cujos reajustes dependem de contratos, concessões ou decisões públicas, como energia, transporte e planos de saúde. Quando esses preços sobem mais, o alívio no orçamento doméstico demora, porque são despesas difíceis de cortar. Juro real perto de 7%: o número que resume o problema Uma forma simples de enxergar o aperto é comparar a Selic projetada com a inflação projetada. A diferença direta entre 12,75% e 5,38% é de 7,37 pontos percentuais. Fazendo a conta composta aproximada — (1,1275 ÷ 1,0538) − 1 — o juro real ficaria perto de 7,0% ao ano . Essa é uma aproximação, porque a Selic de fim de ano não é necessariamente a taxa média de todo o ano, e a inflação realizada pode ser diferente da projetada. Mesmo com essa ressalva, um juro real dessa magnitude é elevado: significa que o dinheiro emprestado custa caro depois de descontada a inflação, e que projetos, compras financiadas e dívidas precisam gerar um retorno bem alto apenas para empatar com o custo do capital. É esse juro real alto que conecta quase todos os pontos negativos abaixo. 1. Crédito continua caro, mesmo com a Selic um pouco menor Uma Selic de 12,75% não significa que o consumidor pagará 12,75% ao ano em um empréstimo. A taxa final inclui custos de captação, risco de inadimplência, despesas operacionais, tributos e margem da instituição. Em linhas sem garantia, como rotativo do cartão, cheque especial e crédito pessoal, a taxa pode ficar muito acima da Selic. Em linhas com garantia ou desconto em folha, tende a ser menor, mas ainda acompanha o nível geral dos juros. Na prática, um cenário assim manteria caras as parcelas de veículos, eletrodomésticos, reformas e capital de giro. Também reduziria o valor que uma família consegue financiar com a mesma renda, porque uma parte maior da parce",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Crédito deve desacelerar em 2027, com inadimplência e juros altos - Valor Econômico | ABECIP",
+          "url": "https://abecip.org.br/p/credito-deve-desacelerar-em-2027-com-inadimplencia-e-juros-altos-valor-economico",
+          "dominio": "abecip.org.br",
+          "data": "Tue, 22 Dec 2026 13:10:39 GMT",
+          "trecho": "Mesmo o crédito imobiliário, que este ano teve um desempenho mais forte que o esperado, não deve repetir essa força em 2027. A taxação de títulos isentos, como LCI, aumenta o custo de funding, em um momento em que muitos bancos já estão subindo os juros. \\[...]",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Setor imobiliário cresce em 2026, mas prevê recuo em 2027",
+          "url": "https://www.terra.com.br/noticias/setor-imobiliario-cresce-em-2026-mas-preve-recuo-em-2027,4e6d083ce9ab1716b3c5bf014dfa09bb5p7wus48.html",
+          "dominio": "terra.com.br",
+          "data": "Fri, 18 Dec 2026 21:08:24 GMT",
+          "trecho": "Setor imobiliário cresce em 2026, mas prevê recuo em 2027 Apesar do crédito restrito, mudanças na demanda e no financiamento abrem oportunidades de investimento conforme segmentos e localização dos empreendimentos Resumo O mercado imobiliário encerra 2026 em alta, impulsionado pelo programa Minha Casa, Minha Vida, enquanto os padrões de média e alta renda sofrem com juros altos e crédito restrito. A alta nos custos e a escassez de mão de obra pressionaram as margens das construtoras. [...] O mercado imobiliário brasileiro encerra 2026 com crescimento nas vendas e nos lançamentos, mas o desempenho varia entre os segmentos. Enquanto o Minha Casa, Minha Vida (MCMV) sustenta a expansão do mercado habitacional, os empreendimentos voltados às demais faixas de renda enfrentam os efeitos dos juros elevados, do crédito restrito e do comprometimento da renda das famílias. Os dados são do SindusCon",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Juros ainda altos em 2027: financiar imóvel agora ou esperar a Selic cair?",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSzMySW5SeFZQS3dyWG9sNTVWZlYzSFJTdnNGelFaNDVoUVVuSHFxRHhRZ1U4empTRUxOcEFWQnhDSHY2UU1kdkpqQjhBeGpsUWtMZGpWLVVzRTFyQ1dic2M4c1NLUFFaMlhNWlhpUEZHeFJmS180QVhMeHpkTmJKN2syWTMzbGtoNkczNnpZVmZtS1ZBcnIzaEdwMTBoeGtveGF6Wnd3aE0teXFTd3M5TTRwX19BRXZHalVjX0hZbXcydEJiMUJTVng3Z002Zw?oc=5",
+          "dominio": "economia.uol.com.br",
+          "data": "2026-12-25",
+          "trecho": "Juros ainda altos em 2027: financiar imóvel agora ou esperar a Selic cair?",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Inteligência epidemiológica: como a tecnologia pode ajudar o Brasil a prever surtos de doenças",
+      "veiculo": "g1 – Principais",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/25/inteligencia-epidemiologica-como-a-tecnologia-pode-ajudar-o-brasil-a-prever-surtos-de-doencas.ghtml",
+      "assunto": "Tecnologia e inteligência epidemiológica ajudam a prever surtos de doenças",
+      "editoria": "saúde e ciência",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Inteligência epidemiológica e tecnologias como o biossensor desenvolvido pelo CNPEM buscam auxiliar na detecção precoce de doenças e surtos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "boanoticiabrasil.com.br",
+              "revistatopicos.com.br",
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O chip desenvolvido pelo CNPEM em Campinas (SP) identifica quantidades pequenas de uma proteína do vírus da Mpox através de capacitância quântica.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O estudo sobre o chip do CNPEM ainda não foi testado com amostras de pacientes infectados.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Pesquisadores do Centro Nacional de Pesquisa em Energia e Materiais (CNPEM), em Campinas (SP), desenvolveram um chip capaz de identificar quantidades pequenas de uma proteína do vírus da Mpox, tecnologia que pode auxiliar no diagnóstico precoce.",
+        "ressalvas": "O chip ainda não foi testado com amostras de pacientes infectados e o estudo ainda não estabeleceu taxas de falsos positivos e negativos em exames reais.",
+        "lados": "",
+        "data_do_fato": "18/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado pelas matérias fornecidas, é recente e trata de um avanço científico específico documentado por fonte confiável.",
+        "ajustes": [
+          "rebaixei \"O chip desenvolvido pelo CNPEM em Campinas (SP) id…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"O estudo sobre o chip do CNPEM ainda não foi testa…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Avanços na saúde em 2026: Brasil reduz infecções e soma cirurgias - Boa Notícia Brasil",
+          "url": "https://boanoticiabrasil.com.br/empreendedorismo/avancos-na-saude-brasil-2026",
+          "dominio": "boanoticiabrasil.com.br",
+          "data": "Fri, 18 Dec 2026 22:22:18 GMT",
+          "trecho": "Ciência brasileira avança no desenvolvimento de vacinas A Fundação Oswaldo Cruz (Fiocruz) avançou no desenvolvimento da primeira vacina produzida integralmente no Brasil com a tecnologia de RNA mensageiro, destinada à prevenção da Covid-19. O imunizante faz parte de uma estratégia nacional que reúne a Fiocruz, o Instituto Butantan e o Centro de Competência em Vacinas da Universidade Federal de Minas Gerais (UFMG). [...] Tecnologia auxilia a prevenção de doenças Em novembro, o Brasil disponibilizou um painel de monitoramento do risco de transmissão da dengue, com informações organizadas por bairros e regiões dos municípios com mais de 50 mil habitantes. A ferramenta combina informações epidemiológicas e ambientais para identificar áreas prioritárias para o trabalho das equipes de saúde. Outra estratégia envolve a utilização de mosquitos com a bactéria Wolbachia, que dificulta a transmissã",
+          "completo": "A redução dos casos de dengue, o crescimento do número de cirurgias eletivas e a oferta de novos medicamentos contra o câncer estão entre os principais avanços na saúde registrados pelo Brasil em 2026. O ano também foi marcado por conquistas na proteção infantil e no desenvolvimento de tecnologias nacionais. Entre janeiro e outubro, os casos prováveis de dengue diminuíram 67% em relação ao mesmo período de 2025, consolidando dois anos consecutivos de tendência de redução da doença. Na assistência médica, o Sistema Único de Saúde (SUS) realizou mais de 7,5 milhões de cirurgias eletivas somente no primeiro semestre, com crescimento de 8% na comparação anual. A saúde brasileira também ganhou novas alternativas de tratamento e prevenção, enquanto pesquisadores avançaram no desenvolvimento de vacinas produzidas integralmente no país. Avanços na saúde em 2026 incluem redução de doenças infecciosas O Brasil passou de 1,5 milhão de casos prováveis de dengue entre janeiro e outubro de 2025 para 489,1 mil no mesmo período de 2026, segundo o Ministério da Saúde. A redução também alcançou outras doenças transmitidas pelo mosquito Aedes aegypti. Até 26 de setembro, os registros de chikungunya diminuíram 43%, enquanto os de Zika recuaram 35%, na comparação com o mesmo período do ano anterior. Outro resultado importante ocorreu no combate à malária. Até 8 de dezembro, o país contabilizou 95,6 mil casos da doença. O balanço divulgado pelo Ministério da Saúde aponta a possibilidade de 2026 terminar com o menor número de registros dos últimos 48 anos. Entre as estratégias adotadas estão o acesso a testes rápidos, a busca ativa de pacientes e a utilização da tafenoquina, medicamento que ajuda a prevenir novas manifestações da malária. Vacinação e prevenção fortalecem a saúde infantil A proteção dos bebês contra infecções respiratórias está entre os destaques da saúde pública em 2026. O Brasil registrou uma redução de 44,2% nos casos graves associados ao vírus sincicial respiratório (VSR) entre crianças menores de seis meses. As mortes relacionadas ao vírus nessa faixa etária também diminuíram 38,6%, na comparação entre 2025 e 2026. Em dezembro, a vacinação de gestantes contra o VSR completou um ano de oferta pelo SUS, superando a marca de dois milhões de mulheres imunizadas.Saúde O país também avançou na prevenção de infecções transmitidas de mães para filhos. Em dezembro, 104 municípios, 12 estados e o Distrito Federal receberam reconhecimento pelos resultados alcançados nessa área. Segundo a Organização Pan-Americana da Saúde (OPAS), os territórios que possuem certificação de eliminação ou selos de boas práticas reúnem atualmente 180,8 milhões de habitantes. A prevenção do câncer também ganhou reforço em dezembro, quando o SUS retirou o limite máximo de idade para a vacinação contra HPV em pessoas que vivem com HIV e usuários da PrEP. SUS registra crescimento no atendimento especializado O crescimento das cirurgias pelo SUS representou 608 mil procedimentos a mais no primeiro semestre de 2026, em comparação com os seis primeiros meses de 2025. O aumento ocorreu em 19 estados e no Distrito Federal. Entre os maiores crescimentos estão Ceará (29%), Piauí (25%), Rondônia (23%) e Mato Grosso (23%). O atendimento especializado também passou a contar com novos formatos de assistência. Até agosto, o SUS realizou mais de 1,31 milhão de Ofertas de Cuidados Integrados , modelo que reúne consultas, exames e outras etapas do atendimento em um mesmo fluxo assistencial. As unidades móveis de atendimento contribuíram para atender demandas específicas em municípios brasileiros. Em Ribeirão Preto (SP), por exemplo, as carretas atenderam a fila de cirurgias de catarata . Em Atibaia (SP), atenderam a demanda por tomografias. Novos medicamentos contra o câncer chegam ao SUS O acesso a tratamentos oncológicos ganhou novas alternativas em outubro, quando o Ministério da Saúde iniciou a oferta de nove medicamentos contra o câncer pelo SUS em todas as regiões brasileiras. Os produtos atendem diferentes tipos de câncer , incluindo tumores de mama, próstata e pulmão, além de linfomas. Parte desses medicamentos já havia passado pelo processo de incorporação ao SUS, mas ainda não estava disponível nos serviços de saúde. O início da oferta representa, portanto, uma etapa importante para o acesso efetivo aos tratamentos. Em dezembro, uma nota técnica do Ministério da Saúde também estabeleceu novas ofertas e indicações terapêuticas para medicamentos destinados ao tratamento de câncer de mama, rim, estômago e outras doenças oncológicas. Outro marco ocorreu em outubro, quando a radioterapia pelo SUS chegou a todas as unidades da federação, após o início dos atendimentos no primeiro serviço público de radioterapia de Roraima. Ciência brasileira avança no desenvolvimento de vacinas O desenvolvimento de tecnologias nacionais também marcou os avanços da medicina brasileira em 2026. A Fundação Oswaldo Cruz (Fiocruz) avançou no desenvolvimento da primeira vacina ",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "SINAIS DE ALERTA E FERRAMENTAS PARA DETECÇÃO E RESPOSTA A SURTOS E EPIDEMIAS NO BRASIL: REVISÃO NARRATIVA E PROPOSTA DE MATRIZ OPERACIONAL",
+          "url": "https://revistatopicos.com.br/artigos/sinais-de-alerta-e-ferramentas-para-deteccao-e-resposta-a-surtos-e-epidemias-no-brasil-revisao-narrativa-e-proposta-de-matriz-operacional",
+          "dominio": "revistatopicos.com.br",
+          "data": "Sun, 20 Dec 2026 00:00:00 GMT",
+          "trecho": "Diante disso, este artigo tem como objetivo sintetizar sinais de alerta, atributos de qualidade e ferramentas de detecção de surtos e epidemias e propor uma matriz operacional que vincule esses elementos à verificação, à avaliação de risco e à resposta no SUS. O estudo integra o projeto EPIAMAZON, e a matriz fundamentou a versão inicial de um conjunto de instrumentos para registro e acompanhamento de sinais e ações nos serviços de vigilância. 2. FUNDAMENTAÇÃO TEÓRICA [...] A iniciativa Epidemic Intelligence from Open Sources (EIOS), da OMS, utiliza fontes abertas para apoiar a detecção e a avaliação de ameaças (World Health Organization, c2026). [...] 2.3. Métodos Estatísticos de Detecção e Correção de Atrasos Salmon, Schumacher e Höhle (2016) descrevem ferramentas de monitoramento de séries de contagens implementadas no pacote surveillance do R, que permitem diferentes estratégias de de",
+          "completo": "REGISTRO DOI: 10.70773/revistatopicos/797747232 RESUMO O estudo aborda a detecção oportuna de surtos e epidemias no Sistema Único de Saúde (SUS), que depende da identificação de sinais de alerta e de sua vinculação à investigação e à resposta. O objetivo foi sintetizar sinais de alerta, atributos de qualidade da vigilância e ferramentas de detecção e propor uma matriz operacional para apoiar a tomada de decisão nos serviços. Realizou-se revisão narrativa, com seleção intencional de documentos oficiais e publicações científicas obtidos de um conjunto prévio de referências e de consultas direcionadas. A síntese organizou oito dimensões de monitoramento: ocorrência, aglomerados, gravidade, laboratório, perfil epidemiológico, eventos comunitários e animais, ambiente e suscetibilidade e funcionamento do sistema. Cada dimensão foi relacionada a requisitos de verificação, avaliação de risco, ações iniciais e reavaliação. Diagramas de controle, algoritmos de detecção de excessos, correção de atrasos de notificação e varredura espaço-temporal foram caracterizados como ferramentas de apoio, cujo desempenho depende da qualidade dos dados e do contexto local. A matriz fundamentou a versão 0.1 do Conjunto de Instrumentos para Alerta e Resposta em Vigilância – EPIAMAZON, composto por manual, fluxo de decisão, fichas e planilha de acompanhamento. A proposta explicita o percurso entre a identificação do sinal e a decisão operacional e requer adaptação por agravo e território, avaliação por especialistas e aplicação piloto para examinar viabilidade, aceitabilidade e desempenho antes de sua adoção ampliada. Palavras-chave: Vigilância em Saúde Pública; Surtos de Doenças; Epidemias; Sistemas de Informação em Saúde; Gestão de Riscos. ABSTRACT This study addresses the timely detection of outbreaks and epidemics in Brazil's Unified Health System (SUS), which depends on identifying warning signals and linking them to investigation and response. The objective was to synthesize warning signals, surveillance quality attributes, and detection tools and to propose an operational matrix to support decision-making in health services. A narrative review was conducted, with purposive selection of official documents and scientific publications obtained from a prior set of references and targeted searches. The synthesis organized eight monitoring dimensions: occurrence, clusters, severity, laboratory findings, epidemiological profile, community and animal events, environment and susceptibility, and system functioning. Each dimension was linked to verification requirements, risk assessment, initial actions, and reassessment. Control charts, aberration detection algorithms, reporting delay correction, and space-time scan statistics were characterized as supporting tools whose performance depends on data quality and local context. The matrix informed version 0.1 of the EPIAMAZON Instrument Set for Surveillance Alert and Response, comprising a manual, a decision flow, forms, and a monitoring spreadsheet. The proposal makes explicit the pathway from signal identification to operational decision and requires adaptation to specific diseases and territories, expert assessment, and pilot implementation to examine feasibility, acceptability, and performance before wider adoption. Keywords: Public Health Surveillance; Disease Outbreaks; Epidemics; Health Information Systems; Risk Management. 1. INTRODUÇÃO A vigilância em saúde produz informações para orientar a prevenção e o controle de doenças. Em surtos e epidemias, sua utilidade depende da capacidade de reconhecer alterações relevantes, investigá-las e iniciar medidas proporcionais ao risco. Incidência, mortalidade e positividade laboratorial descrevem aspectos da situação epidemiológica, mas sua interpretação exige conhecer a população observada, a cobertura dos serviços e as condições de registro (Brasil, 2024). Na rotina dos serviços, a qualidade da informação e a oportunidade podem entrar em tensão. Dados completos podem chegar depois da janela necessária para intervenção, enquanto registros recentes podem conter erros ou representar apenas parte da ocorrência. Avaliações de sistemas brasileiros, como a da vigilância da síndrome respiratória aguda grave (SRAG), identificaram dificuldades de oportunidade em períodos e sistemas específicos (Ribeiro; Sanchez, 2020), o que reforça a necessidade de examinar cada etapa entre a origem da informação e a decisão. Os referenciais internacionais e nacionais descrevem as funções de detecção, verificação e avaliação de ameaças, mas a aplicação desses princípios no nível local requer explicitar a relação entre o sinal identificado, sua credibilidade, a avaliação de risco e a medida a ser executada. A ausência dessa articulação pode fazer com que alertas estatísticos permaneçam sem verificação ou que eventos incomuns aguardem critérios temporais inadequados para serem avaliados. Diante disso, este artigo tem como objetivo sintetizar sinais de alerta, atributos",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "CNPEM desenvolve chip que pode ajudar no diagnóstico precoce da Mpox | G1",
+          "url": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/18/cnpem-desenvolve-chip-que-pode-ajudar-no-diagnostico-precoce-da-mpox.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Fri, 18 Dec 2026 16:01:56 GMT",
+          "trecho": "A tecnologia pode ajudar a diagnosticar a doença mais cedo, quando ainda há pouco vírus no organismo, mas ainda não foi testado com amostras de pacientes infectados. [...] ➡ O principal avanço está na sensibilidade do dispositivo, ou seja, na capacidade de detectar a presença do vírus mesmo em concentrações muito baixas. Nos experimentos, o chip conseguiu identificar uma proteína associada à Mpox em quantidades cerca de 100 vezes menores do que os limites registrados em pesquisas anteriores. Entenda abaixo. [...] O estudo levou aproximadamente dois anos para ser desenvolvido e foi publicado na revista científica ACS Measurement Science Au. A pesquisa contou com a colaboração de universidades brasileiras, incluindo a Universidade Estadual Paulista (Unesp). Segundo Renato Sousa Lima, pesquisador do CNPEM responsável pelo trabalho, a tecnologia poderá contribuir para identificar infecções p",
+          "completo": "CNPEM desenvolve biossensor para detectar mpox com mais rapidez CNPEM desenvolve biossensor para detectar mpox com mais rapidez Adicione o g1 aos Favoritos do Google Adicionar Pesquisadores do Centro Nacional de Pesquisa em Energia e Materiais (CNPEM), em Campinas (SP), desenvolveram um chip capaz de identificar quantidades pequenas de uma proteína do vírus da Mpox. A tecnologia pode ajudar a diagnosticar a doença mais cedo, quando ainda há pouco vírus no organismo, mas ainda não foi testado com amostras de pacientes infectados. ➡ O principal avanço está na sensibilidade do dispositivo, ou seja, na capacidade de detectar a presença do vírus mesmo em concentrações muito baixas. Nos experimentos, o chip conseguiu identificar uma proteína associada à Mpox em quantidades cerca de 100 vezes menores do que os limites registrados em pesquisas anteriores. Entenda abaixo. O estudo levou aproximadamente dois anos para ser desenvolvido e foi publicado na revista científica ACS Measurement Science Au. A pesquisa contou com a colaboração de universidades brasileiras, incluindo a Universidade Estadual Paulista (Unesp). Segundo Renato Sousa Lima, pesquisador do CNPEM responsável pelo trabalho, a tecnologia poderá contribuir para identificar infecções precocemente e reduzir resultados incorretos em exames. Como funciona o chip? Pesquisadores do CNPEM, em Campinas (SP), desenvolveram chip capaz de identificar quantidades pequenas de uma proteína do vírus da Mpox. — Foto: Reprodução/EPTV O dispositivo é formado por uma pequena placa de vidro que reúne 45 eletrodos de ouro, estruturas capazes de conduzir eletricidade e permitir a medição de sinais elétricos. Sobre esses eletrodos, os pesquisadores colocam anticorpos, moléculas que funcionam como uma espécie de sistema de reconhecimento: elas conseguem identificar e se ligar a uma proteína específica do vírus da Mpox, chamada A29. O funcionamento acontece em três etapas: - A amostra é colocada sobre o chip: nos experimentos, os pesquisadores utilizaram soro humano, a parte líquida do sangue obtida após a coagulação. - O sensor procura uma proteína do vírus: se houver partículas virais na amostra, a proteína A29 pode se ligar aos anticorpos presentes na superfície de ouro. - O equipamento identifica uma alteração elétrica: essa ligação modifica as propriedades elétricas da superfície, permitindo que o dispositivo identifique a presença do material procurado. Para medir essas alterações, os cientistas utilizam uma técnica chamada capacitância quântica , que identifica pequenas mudanças na capacidade de uma superfície de armazenar cargas elétricas. \"Utilizando um mecanismo, um dispositivo que não se baseia em reações químicas, não se baseia em reações ópticas, colorimétricas... Ele se baseia em fenômenos quânticos, ao utilizar isso nós conseguimos obter uma resposta muito sensível\", explicou. 🤔 O que isso significa? Em outras palavras, quando a proteína do vírus se liga aos anticorpos, ocorre uma mudança que pode ser medida pelo equipamento. É essa medição que permite detectar quantidades extremamente pequenas da proteína. Nos experimentos, os pesquisadores também conseguiram identificar partículas inativadas do vírus da Mpox, ou seja, partículas que passaram por um processo para impedir que causassem infecção. Por que detectar quantidades tão pequenas do vírus é importante? Chip usa capacitância quântica, que identifica pequenas mudanças na capacidade de uma superfície de armazenar cargas elétricas, para identificar proteína da Mpox. — Foto: Reprodução/EPTV A principal vantagem apresentada pelo estudo é a possibilidade de identificar o vírus mesmo quando ele está presente em quantidades muito baixas. 🤒 Isso pode ser importante porque, no início de uma infecção, a quantidade de vírus no organismo pode ser pequena. Um exame capaz de identificar essas quantidades poderia contribuir para um diagnóstico mais precoce, permitindo que o paciente receba acompanhamento e orientações para evitar a transmissão da doença. \"Nossa capacidade de detecção foi 100 vezes melhor do que então o melhor valor registrado na literatura\", afirmou Renato. E os resultados falsos? Outro objetivo dos pesquisadores é diminuir a ocorrência de resultados incorretos. Existem dois tipos principais de erro: - Falso positivo: quando o exame indica a presença do vírus, mas ele não está presente na amostra. - Falso negativo: quando o vírus está presente, mas o exame não consegue identificá-lo. 🦟 Para avaliar se outras doenças poderiam interferir nos resultados, os cientistas também testaram o sensor com proteínas dos vírus da dengue e da zika . Nos experimentos, essas proteínas produziram respostas muito menores do que a proteína da Mpox, indicando que o dispositivo conseguiu diferenciá-las nas condições analisadas. No entanto, o estudo ainda não estabeleceu quais seriam as taxas de falsos positivos e negativos em exames realizados com pacientes. Por que reunir 45 sensores em um único chip? Além da sensibilidade, ",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Sarampo nos EUA: Governo lança plano de 5 pontos após 22 mortes | G1",
+          "url": "https://g1.globo.com/saude/noticia/2026/12/22/eua-anunciam-plano-de-cinco-pontos-para-conter-avanco-do-sarampo-apos-22-mortes.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Tue, 22 Dec 2026 21:13:09 GMT",
+          "trecho": "Quais são os cinco pontos do plano? 1.Detectar casos e compreender a transmissão O primeiro eixo prevê o fortalecimento dos sistemas de vigilância epidemiológica, dos métodos de diagnóstico e da capacidade dos laboratórios. Entre as medidas estão: [...] - Melhorar a identificação precoce de casos de sarampo. - Reforçar a capacidade de diagnóstico laboratorial. - Ampliar o uso do sequenciamento genômico para compreender a circulação do vírus. - Desenvolver pesquisas sobre a transmissão, a gravidade da doença e seus efeitos de longo prazo na saúde. [...] Essas ações deverão ocorrer antes, durante e entre os surtos, para manter o relacionamento com as comunidades de maneira contínua. 3.Melhorar a preparação e a resposta aos surtos Outra prioridade é fortalecer a estrutura necessária para prevenir, identificar e controlar rapidamente novos surtos. O plano prevê investimentos no preparo das e",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "IA no Consultório: Ferramentas de Inteligência Artificial Para Médicos em 2026",
+          "url": "https://blog.aceleramedgrow.com.br/ia-no-consultorio-ferramentas-de-inteligencia-artificial-para-medicos-em-2026",
+          "dominio": "blog.aceleramedgrow.com.br",
+          "data": "Sun, 20 Dec 2026 08:04:31 GMT",
+          "trecho": "Uma aplicação notável é na análise de imagens médicas, utilizando algoritmos de aprendizado de máquina que podem detectar sinais precoces de doenças em exames de imagem como raios-X, ressonâncias magnéticas, e tomografias computadorizadas. Esses algoritmos são treinados em vastos conjuntos de dados, o que aumenta a precisão dos diagnósticos.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "São Paulo bate recorde com trinta e cinco graus.",
+    "gancho_tela": "Calor de 35,5°C",
+    "cenas": [
+      {
+        "noticia": 2,
+        "fala": "São Paulo registrou trinta e cinco vírgula cinco graus na região de Interlagos, batendo o recorde do ano. A Defesa Civil emitiu alerta para nova onda de calor durante o período de Natal.",
+        "tela": "Recorde de calor em São Paulo",
+        "editoria": "Brasil",
+        "destaque": "35,5 °C",
+        "imagens": [
+          "hot sunny day in sao paulo",
+          "thermometer showing high temperature"
+        ],
+        "imagem_ia": "a sunny street in sao paulo with heat haze over the asphalt, bright clear sky, summer in Brazil",
+        "contexto": "registrados na capital paulista",
+        "imagem_prompt": "hot sunny day in sao paulo"
+      },
+      {
+        "noticia": 3,
+        "fala": "O governo federal divulgou o calendário do Bolsa Família para dois mil e vinte e sete. Os pagamentos serão feitos em quatro dias úteis a partir da terceira semana de cada mês.",
+        "tela": "Novo calendário do Bolsa Família",
+        "editoria": "economia",
+        "destaque": "4 dias",
+        "imagens": [
+          "brazilian money and calendar",
+          "social program payment card"
+        ],
+        "imagem_ia": "a calendar on a wooden table with a Brazilian real banknote next to it, soft natural light, indoor",
+        "contexto": "de pagamentos a partir da terceira semana",
+        "imagem_prompt": "brazilian money and calendar"
+      },
+      {
+        "noticia": 4,
+        "fala": "No Rio de Janeiro, moradores da Região Metropolitana seguem sem energia elétrica dias após o temporal. A Light informou que restabeleceu o serviço para noventa e nove por cento dos clientes.",
+        "tela": "Falta de luz no Rio",
+        "editoria": "Brasil",
+        "destaque": "99%",
+        "imagens": [
+          "electric repair truck street",
+          "fallen tree power lines"
+        ],
+        "imagem_ia": "an electric utility truck working on power lines in a Brazilian neighborhood during the day, overcast sky",
+        "contexto": "dos clientes com serviço restabelecido",
+        "imagem_prompt": "electric repair truck street"
+      },
+      {
+        "noticia": 1,
+        "fala": "Na economia, as projeções de juros altos e inflação para dois mil e vinte e sete geram dúvidas sobre a viabilidade de financiamentos imobiliários e apontam para desaceleração do setor.",
+        "tela": "Juros altos afetam financiamento",
+        "editoria": "economia",
+        "destaque": "2027",
+        "imagens": [
+          "real estate financing documents",
+          "keys on house model"
+        ],
+        "imagem_ia": "a calculator and housing model on a desk with financial charts in the background, modern office lighting",
+        "contexto": "com expectativas de juros elevados",
+        "imagem_prompt": "real estate financing documents"
+      }
+    ],
+    "titulo": "Calor recorde de 35 graus em São Paulo | Giro 60",
+    "descricao": "São Paulo registra recorde de calor, governo divulga calendário do Bolsa Família para dois mil e vinte e sete e falta de luz afeta moradores no Rio.",
+    "pergunta": "Você está sentindo muito calor na sua cidade? 👇",
+    "hashtags": [
+      "calor",
+      "saopaulo",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 62,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-25T08:37:27.850Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-25T08:40:07.414Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-25T08:40:15.732Z",
+      "acao": "revisor: aprovar depois de 1 correção(ões)"
+    },
+    {
+      "ts": "2026-12-25T08:40:15.736Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-25T08:40:15.737Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 1,
+    "passos": [
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-25T08:40:15.732Z"
+  },
+  "versao": 2,
+  "aprovada_em": "2026-12-25T08:40:15.736Z",
+  "producao_pedida": "2026-12-25T08:40:15.736Z"
+}
