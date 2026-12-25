@@ -1,7 +1,7 @@
 {
   "id": "G261225-3",
   "criada_em": "2026-12-25T18:37:34.367Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -571,6 +571,18 @@
     {
       "ts": "2026-12-25T18:40:38.389Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-25T18:45:05.397Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-25T18:45:05.400Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-25T18:45:05.401Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -606,5 +618,114 @@
   ],
   "cortes": 1,
   "aprovada_em": "2026-12-25T18:40:38.389Z",
-  "producao_pedida": "2026-12-25T18:40:38.389Z"
+  "producao_pedida": "2026-12-25T18:40:38.389Z",
+  "estilo": "palco",
+  "video": {
+    "produzido_em": "2026-12-25T18:45:05.397Z",
+    "duracao": 53.291667,
+    "tamanho_mb": 7.8,
+    "file_id": "BAACAgEAAxkDAAIBaGsuubArT9-6dUEH3_JXQ0dal9dzAAIfCwACMaVxRTVkxZOlRnPMPQQ",
+    "telegram_msg": 360,
+    "prompts": [
+      "brazil heatwave sun",
+      "rio de janeiro sunny beach",
+      "brazil heatwave sun",
+      "cyber security code hacker",
+      "digital data breach screen"
+    ],
+    "minutos_producao": 3.4,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [
+      "volume em -15,6 LUFS (o certo é -14)"
+    ],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "pixabayv:1036",
+          "banco": "video",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:8d13e5bd-5622-44e6-bf3c-84337f2383a4",
+          "banco": "openverse",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:58257d4c-8d17-4955-9351-5f092890bed6",
+          "banco": "openverse",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "",
+          "banco": "",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "",
+          "banco": "",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "",
+          "banco": "",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:289001",
+          "banco": "video",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:0b42ac0b-bc06-4d87-974b-b39704069717",
+          "banco": "openverse",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [],
+    "aprovado_em": "2026-12-25T18:45:05.400Z"
+  },
+  "mensagens": [
+    360
+  ],
+  "revisor_agendar": "2026-12-25T18:45:05.401Z"
 }
