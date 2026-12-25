@@ -1,7 +1,7 @@
 {
   "id": "G261225-2",
   "criada_em": "2026-12-25T08:37:27.850Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -788,6 +788,18 @@
     {
       "ts": "2026-12-25T08:40:15.737Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-25T08:44:29.294Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-25T08:44:29.298Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-25T08:44:29.299Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -806,5 +818,56 @@
   },
   "versao": 2,
   "aprovada_em": "2026-12-25T08:40:15.736Z",
-  "producao_pedida": "2026-12-25T08:40:15.736Z"
+  "producao_pedida": "2026-12-25T08:40:15.736Z",
+  "estilo": "camadas",
+  "video": {
+    "produzido_em": "2026-12-25T08:44:29.294Z",
+    "duracao": 51.125,
+    "tamanho_mb": 5.6,
+    "file_id": "BAACAgEAAxkDAAIBZGsuLOwQvDmrN-P2wpslx7vYjEsXAALaCQACMaVxRX-x3CwXNdbwPQQ",
+    "telegram_msg": 356,
+    "prompts": [
+      "hot sunny day in sao paulo",
+      "thermometer showing high temperature",
+      "electric repair truck street",
+      "fallen tree power lines"
+    ],
+    "minutos_producao": 2.3,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "pixabayv:24887",
+          "banco": "video",
+          "credito": "Pixabay / jhoe-marttin",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        }
+      ],
+      [],
+      [],
+      []
+    ],
+    "creditos": [
+      "Pixabay / jhoe-marttin (imagem adaptada)"
+    ],
+    "aprovado_em": "2026-12-25T08:44:29.298Z"
+  },
+  "mensagens": [
+    356
+  ],
+  "revisor_agendar": "2026-12-25T08:44:29.299Z"
 }
