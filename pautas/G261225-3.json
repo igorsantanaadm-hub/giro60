@@ -1,0 +1,610 @@
+{
+  "id": "G261225-3",
+  "criada_em": "2026-12-25T18:37:34.367Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-12-25T21:30:00.000Z",
+    "largada": "2026-12-25T18:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-26T03:37:34.367Z",
+  "tema": "Brasil celebra Natal sufocado por forte onda de calor · Saiba as regras para trocar e devolver presentes de Natal nas lojas · Chuvas matam ao menos 115 na capital do Congo",
+  "noticias": [
+    {
+      "manchete": "Brasil celebra o Natal sufocado por forte onda de calor",
+      "veiculo": "UOL Notícias",
+      "link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/25/brasil-celebra-o-natal-sufocado-por-forte-onda-de-calor.htm",
+      "assunto": "Brasil celebra Natal sufocado por forte onda de calor",
+      "editoria": "saúde e ciência",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Uma nova onda de calor atinge o Brasil a partir de 23 de dezembro de 2026, com previsão de durar até 1º de janeiro de 2027, segundo a Climatempo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "Veja",
+              "francesnews.com.br",
+              "CNN Brasil",
+              "jornalpanoramaminas.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "As temperaturas poderão ficar entre 5°C e 7°C acima da média climatológica.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "Veja",
+              "francesnews.com.br",
+              "CNN Brasil",
+              "jornalpanoramaminas.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O fenômeno abrange áreas das cinco regiões do país, com destaque para o Sudeste e o Centro-Oeste.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "Veja",
+              "francesnews.com.br",
+              "CNN Brasil",
+              "jornalpanoramaminas.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O Rio de Janeiro poderá registrar 39°C na véspera e no dia de Natal, chegando a 40°C no sábado, 26 de dezembro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Veja",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "Uma intensa onda de calor começou em 23 de dezembro de 2026 e deve se estender até 1º de janeiro de 2027 em várias regiões do Brasil, com temperaturas de 5°C a 7°C acima da média, segundo a Climatempo.",
+        "ressalvas": "Projeção meteorológica sujeita a alterações.",
+        "lados": "",
+        "data_do_fato": "23/12/2026",
+        "veredito": "PASSA",
+        "motivo": "Fato central amplamente confirmado pelas matérias com base na previsão da Climatempo para o período de fim de ano.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Brasil terá onda de calor com temperaturas até 7°C acima da média; veja onde e até quando | VEJA",
+          "url": "https://veja.abril.com.br/agenda-verde/brasil-tera-onda-de-calor-com-temperaturas-ate-7c-acima-da-media-veja-onde-e-ate-quando",
+          "dominio": "veja.abril.com.br",
+          "data": "Tue, 22 Dec 2026 16:00:16 GMT",
+          "trecho": "Brasil terá onda de calor com temperaturas até 7°C acima da média; veja onde e até quando Rio de Janeiro pode chegar aos 40ºC no sábado, 26 calor no Rio de Janeiro O Brasil deverá encerrar 2026 sob a influência de uma intensa onda de calor. De acordo com a Climatempo, o fenômeno ganhará força nesta quarta-feira, 23 de dezembro, e poderá se prolongar até 1º de janeiro de 2027, abrangendo tanto as comemorações de Natal quanto as festas de Réveillon. [...] O que provoca a onda de calor? Com menos nebulosidade, a maior exposição à radiação solar contribui para o aquecimento da superfície. A persistência dessas condições favorece a manutenção das temperaturas elevadas. Qual será a intensidade do calor no Natal? A capital fluminense poderá registrar 39°C na véspera e no dia de Natal, chegando aos 40°C no sábado, 26 de dezembro. [...] Em Santa Catarina, Joinville, Jaraguá do Sul e Blumenau pode",
+          "completo": "Brasil terá onda de calor com temperaturas até 7°C acima da média; veja onde e até quando Rio de Janeiro pode chegar aos 40ºC no sábado, 26 calor no Rio de Janeiro O Brasil deverá encerrar 2026 sob a influência de uma intensa onda de calor . De acordo com a Climatempo , o fenômeno ganhará força nesta quarta-feira, 23 de dezembro, e poderá se prolongar até 1º de janeiro de 2027 , abrangendo tanto as comemorações de Natal quanto as festas de Réveillon. As temperaturas poderão ficar entre 5°C e 7°C acima da média climatológica , com destaque para o Sudeste e o Centro-Oeste . A diferença tem como referência as temperaturas habituais para esta época do ano, e não representa necessariamente uma elevação de 7°C em relação ao dia anterior. Além da intensidade do calor, a duração do fenômeno chama a atenção. A perspectiva é de uma sequência de dias consecutivos com temperaturas acima do padrão esperado para o período. Quais estados serão atingidos pela onda de calor? A abrangência do fenômeno inclui áreas das cinco regiões brasileiras: - Sudeste: São Paulo, Rio de Janeiro, Minas Gerais e Espírito Santo; - Centro-Oeste: Mato Grosso, Mato Grosso do Sul, Goiás e Distrito Federal; - Sul: Paraná e Santa Catarina; - Nordeste: interior da Bahia, extremo sul do Maranhão e sul do Piauí; - Norte: áreas de Rondônia e Tocantins. Apesar da previsão de calor intenso, o Rio Grande do Sul não está incluído na área de abrangência dessa onda de calor. O que provoca a onda de calor? O fenômeno está associado à intensificação de um sistema de alta pressão em níveis intermediários da atmosfera. Esse sistema favorece o movimento descendente do ar, conhecido como subsidência atmosférica, dificultando o desenvolvimento de nuvens de chuva. Com menos nebulosidade, a maior exposição à radiação solar contribui para o aquecimento da superfície. A persistência dessas condições favorece a manutenção das temperaturas elevadas. Qual será a intensidade do calor no Natal? A capital fluminense poderá registrar 39°C na véspera e no dia de Natal, chegando aos 40°C no sábado, 26 de dezembro. Em Santa Catarina, Joinville, Jaraguá do Sul e Blumenau poderão atingir 39°C na quinta-feira, 24, enquanto Florianópolis deverá registrar máxima de 37°C. A onda de calor impede a ocorrência de temporais? A previsão de temperaturas elevadas não significa que todos os dias serão ensolarados e sem chuva. O calor, associado à umidade disponível na atmosfera, ainda pode favorecer instabilidades típicas do verão. O leste paulista, o Vale do Paraíba, Santa Catarina e áreas do Centro-Oeste poderão registrar pancadas localmente fortes. Até quando vai durar a onda de calor? A previsão atual indica que o fenômeno deverá persistir até o primeiro dia de 2027. Como se trata de uma projeção meteorológica, tanto a duração quanto a abrangência da onda de calor poderão sofrer alterações nos próximos dias. Para quem pretende viajar durante as festas de fim de ano, é importante acompanhar as atualizações da previsão do tempo para o destino escolhido.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Onda de calor atinge 15 estados; Alagoas pode ter Natal de até 38°C | Francês News",
+          "url": "https://francesnews.com.br/post/2026/12/23/50655-onda-de-calor-atinge-15-estados-alagoas-pode-ter-natal-de-ate-38c",
+          "dominio": "francesnews.com.br",
+          "data": "Wed, 23 Dec 2026 11:00:00 GMT",
+          "trecho": "Onda de calor atinge 15 estados; Alagoas pode ter Natal de até 38°C Uma onda de calor começa nesta quarta-feira (23) e deve atingir 15 estados brasileiros e o Distrito Federal, prolongando-se até 1º de janeiro de 2027. As temperaturas poderão ficar entre 5°C e 7°C acima da média histórica, marcando as comemorações de Natal e Réveillon em diferentes regiões do país. [...] Piauí pode registrar 42°C O Rio de Janeiro entrou no nível 4 de calor, classificação que considera sensações térmicas entre 40°C e 44°C. Nesta quarta-feira, a capital fluminense poderá registrar máxima de 39°C e sensação térmica de até 43°C. São Paulo também poderá superar seu recorde de temperatura de 2026 nos próximos dias. Leia também: Onda de calor deve atingir o Brasil no Natal, com temperaturas de até 40°C.",
+          "completo": "Onda de calor atinge 15 estados; Alagoas pode ter Natal de até 38°C Estado não aparece na área de abrangência do fenômeno, mas tem alerta de baixa umidade para 46 municípios; confira a previsão para o Natal e o Réveillon Por Redação Francês News Publicado em Alagoas deverá enfrentar temperaturas elevadas durante as comemorações de Natal e Ano-Novo. Uma onda de calor começa nesta quarta-feira (23) e deve atingir 15 estados brasileiros e o Distrito Federal, prolongando-se até 1º de janeiro de 2027. As temperaturas poderão ficar entre 5°C e 7°C acima da média histórica, marcando as comemorações de Natal e Réveillon em diferentes regiões do país. Embora Alagoas não esteja entre os estados relacionados na previsão de abrangência do fenômeno, os alagoanos também deverão enfrentar temperaturas elevadas. No Sertão, os termômetros poderão alcançar 38°C na véspera de Natal, enquanto Maceió poderá registrar máxima entre 32°C e 33°C. O Instituto Nacional de Meteorologia (Inmet) também emitiu, segundo informações divulgadas pela imprensa local, um alerta de baixa umidade do ar para 46 municípios alagoanos nesta quarta-feira. Alagoas está fora da onda de calor? A previsão divulgada pela Climatempo aponta temperaturas significativamente acima da média em áreas das cinco regiões brasileiras, principalmente no Sudeste e no Centro-Oeste. Alagoas não aparece na relação de áreas diretamente atingidas pelo fenômeno. O Informativo Meteorológico Semanal nº 51/2026 do Inmet, por sua vez, aponta temperaturas superiores a 40°C em áreas do Piauí, da Bahia e na divisa entre Ceará e Rio Grande do Norte durante esta semana. Estar fora da área de abrangência da onda de calor, entretanto, não significa que Alagoas esteja livre das altas temperaturas. Como revelou o Francês News na última segunda-feira (21), o verão alagoano deverá ser marcado por calor acima da média e chuvas abaixo do esperado, com possibilidade de temperaturas de até 40°C no interior ao longo da estação. Leia também: Verão começa em Alagoas com previsão de calor de até 40°C e pouca chuva. Inmet alerta para baixa umidade em 46 municípios alagoanos O alerta meteorológico divulgado para esta quarta-feira (23) tem classificação amarela, correspondente a perigo potencial, e validade prevista entre 10h e 22h. A umidade relativa do ar poderá variar entre 20% e 30%, aumentando os riscos de problemas respiratórios e incêndios em áreas de vegetação. Segundo a previsão da Secretaria de Estado do Meio Ambiente e dos Recursos Hídricos (Semarh), divulgada em 22 de dezembro, as temperaturas desta quarta-feira poderão atingir: Região Temperatura máxima --- --- Sertão 36°C Sertão do São Francisco 36°C Agreste 35°C Maceió 33°C Entre as recomendações do Inmet estão aumentar a ingestão de líquidos, reduzir a exposição prolongada ao sol e evitar atividades físicas intensas nos períodos mais secos e quentes do dia. Os avisos podem ser acompanhados no portal oficial de alertas meteorológicos do Inmet. Como fica o tempo no Natal em Alagoas? A véspera de Natal deverá ser marcada pelo predomínio do sol em várias regiões alagoanas, principalmente no interior. No Litoral, na Zona da Mata e em Maceió, há possibilidade de chuvas passageiras pela manhã, seguidas de períodos de sol. Conforme a previsão da Semarh, a noite de quinta-feira (24) deverá ter tempo seco em Maceió, no Agreste, no Sertão e no Baixo São Francisco. As temperaturas poderão atingir 38°C no Sertão e 34°C no Litoral. Para Maceió, a previsão do Inmet indica: A previsão oficial pode ser acompanhada no site do Inmet e na plataforma meteorológica da Semarh. Vai chover no Réveillon em Maceió? A tendência preliminar para a virada de 2026 para 2027 aponta temperaturas elevadas e possibilidade de chuva passageira na capital alagoana. As projeções meteorológicas consultadas nesta quarta-feira ainda apresentam diferenças quanto às temperaturas máximas e aos volumes de chuva esperados. Como ainda faltam oito dias para o Réveillon, não é possível afirmar com segurança se haverá chuva no momento da queima de fogos. As projeções deverão ganhar maior precisão à medida que a data se aproxima. Piauí pode registrar 42°C Em outras regiões do país, o cenário deverá ser mais intenso. Em Oeiras, no Piauí, a temperatura poderá atingir 42°C, enquanto Teresina poderá registrar 41°C. O Rio de Janeiro entrou no nível 4 de calor, classificação que considera sensações térmicas entre 40°C e 44°C. Nesta quarta-feira, a capital fluminense poderá registrar máxima de 39°C e sensação térmica de até 43°C. São Paulo também poderá superar seu recorde de temperatura de 2026 nos próximos dias. Leia também: Onda de calor deve atingir o Brasil no Natal, com temperaturas de até 40°C. Rio Grande do Sul tem risco de tornados Em contraste com o calor extremo registrado em parte do Brasil, o Rio Grande do Sul enfrenta risco de eventos meteorológicos severos. A Defesa Civil gaúcha alerta para acumulados de chuva de até 120 milímetros no extremo sul do estado, além de ventos super",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Começa hoje a nova onda de calor sufocante com até 7°C acima da média que vai varrer o Natal e virar o ano no Brasil; veja mapa | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/brasil/comeca-hoje-a-nova-onda-de-calor-sufocante-com-ate-7c-acima-da-media-que-vai-varrer-o-natal-e-virar-o-ano-no-brasil-veja-mapa",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Wed, 23 Dec 2026 06:33:19 GMT",
+          "trecho": "Começa nesta quarta-feira (23) uma nova onda de temperaturas extremas no Brasil. Ao longo dos próximos dias, diversas regiões do país devem registrar índices próximos aos 40ºC. Segundo dados do Climatempo, as temperaturas diárias podem ficar até 7°C acima da média. Abrangendo todos os dias das festas de fim de ano, a intensa onda de calor deve permanecer até o dia 1º de janeiro de 2027. [...] Na terça-feira (22), a cidade de São Paulo já registrou a maior temperatura do ano, com 34,9 graus, segundo a Nottus. Abaixo, a CNN Brasil reuniu as principais áreas que devem ser afetadas pelo calor extremo. No Rio de Janeiro, as temperaturas podem chegar aos 38°C na quarta-feira (23) e aos 39°C na véspera de Natal (quinta-feira, 24) e no dia do Natal (25). Na capital fluminense, o sábado será de 40°C. [...] Em Santa Catarina, as regiões de Joinville, Jaraguá do Sul e Blumenau podem registrar máxim",
+          "completo": "Começa hoje a nova onda de calor sufocante com até 7°C acima da média que vai varrer o Natal e virar o ano no Brasil; veja mapa Temperaturas devem atingir níveis próximos aos 40ºC em diversas regiões do Brasil a partir desta quarta-feira (23); fenômeno seguirá ativo até 1º de janeiro de 2027 Lauryn Amarale Luiza Zequim, da CNN Brasil Começa nesta quarta-feira (23) uma nova onda de temperaturas extremas no Brasil. Ao longo dos próximos dias, diversas regiões do país devem registrar índices próximos aos 40ºC . Segundo dados do Climatempo, as temperaturas diárias podem ficar até 7°C acima da média. Abrangendo todos os dias das festas de fim de ano, a intensa onda de calor deve permanecer até o dia 1º de janeiro de 2027 . Na terça-feira (22), a cidade de São Paulo já registrou a maior temperatura do ano, com 34,9 graus, segundo a Nottus. Abaixo, a CNN Brasil reuniu as principais áreas que devem ser afetadas pelo calor extremo. No Rio de Janeiro, as temperaturas podem chegar aos 38°C na quarta-feira (23) e aos 39°C na véspera de Natal (quinta-feira, 24) e no dia do Natal (25). Na capital fluminense, o sábado será de 40°C. Em Santa Catarina, as regiões de Joinville, Jaraguá do Sul e Blumenau podem registrar máximas de até 39°C na véspera de Natal, enquanto Florianópolis poderá chegar aos 37°C. A previsão também aponta que grande parte do Centro-Oeste do país, o interior de São Paulo e o estado de Minas Gerais também serão afetados pela onda de calor do fim de ano. As principais áreas que serão afetadas são: - Sudeste: São Paulo, Rio de Janeiro, Minas Gerais e Espírito Santo; - Centro-Oeste: Mato Grosso, Mato Grosso do Sul, Goiás e Distrito Federal; - Sul: Paraná e Santa Catarina; - Nordeste: interior da Bahia e áreas do extremo sul do Maranhão e sul do Piauí; - Norte: áreas de Rondônia e do Tocantins. Vale notar que, apesar das altas temperaturas, o Climatempo segue com alertas para tempestades, com foco nas regiões do leste paulista, do Vale do Paraíba, de Santa Catarina e do Centro-Oeste do país. Segundo as análises meteorológicas, a combinação do calor intenso e da umidade que há na atmosfera seguirá favorecendo episódios de pancadas de chuva, principalmente no período da tarde. El Niño intenso favorece onda de calor A nova onda de calor intenso também ganha força com a chegada do fenômeno El Niño, em formação no Oceano Pacífico, que pode se tornar um dos episódios mais intensos registrados desde 1950. De acordo com a atualização recente do Centro de Previsão Climática da Administração Nacional Oceânica e Atmosférica dos Estados Unidos (NOAA, na sigla em inglês) , há mais de 90% de probabilidade de ocorrência de um El Niño muito forte até 2027. A agência também estima em 69% a chance de o fenômeno alcançar intensidade histórica. Nesse cenário, a anomalia da temperatura da superfície do mar na região do Niño 3.4 poderia atingir 2,5 °C ou mais entre outubro e dezembro de 2026, segundo as projeções da agência norte-americana. Além disso, na última segunda-feira (21), com a chegada oficial do verão, um sistema de alta pressão em médios níveis da atmosfera também deu força para que os termômetros registrassem níveis tão elevados. A Climatempo explica que esse sistema favorece a subsidência atmosférica, que acontece a partir de movimentos descendentes do ar, que dificultam a formação de nuvens carregadas de chuva e ajudam o aquecimento. Essa dificuldade e redução das chuvas, junto com os maiores períodos de exposição do Sol, fazem as temperaturas ficarem elevadas por mais dias consecutivos. A atuação desse sistema deve ganhar ainda mais destaque na última semana de dezembro, favorecendo a manutenção do calor até a virada do ano. \\ Sob supervisão de André Rigue",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Onda de calor deve atingir o Brasil no Natal, com temperaturas de até 40°C | Francês News",
+          "url": "https://francesnews.com.br/post/2026/12/22/50496-onda-de-calor-deve-atingir-o-brasil-no-natal-com-temperaturas-de-ate-40c",
+          "dominio": "francesnews.com.br",
+          "data": "Tue, 22 Dec 2026 11:00:00 GMT",
+          "trecho": "Onda de calor deve atingir o Brasil no Natal, com temperaturas de até 40°C Uma intensa onda de calor deverá atingir diversas regiões do Brasil a partir desta quarta-feira (23), prolongando-se durante o Natal e podendo permanecer até 1º de janeiro de 2027. Segundo previsão da Climatempo, as temperaturas poderão ficar até 7°C acima da média climatológica, com máximas próximas dos 40°C em algumas cidades. O fenômeno deverá atingir principalmente os estados das regiões Sudeste e Centro-Oeste, além de áreas do Sul, Norte e Nordeste. [...] Rio de Janeiro poderá registrar 40°C Em Santa Catarina, municípios como Joinville, Jaraguá do Sul e Blumenau poderão registrar máximas de 39°C na véspera de Natal. Em Florianópolis, os termômetros poderão chegar aos 37°C. O interior de São Paulo, Minas Gerais e grande parte do Centro-Oeste também deverão enfrentar temperaturas elevadas. [...] Alagoas será at",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "- Jornal Panorama",
+          "url": "https://jornalpanoramaminas.com.br/onda-de-calor-deve-marcar-natal-e-reveillon-no-brasil",
+          "dominio": "jornalpanoramaminas.com.br",
+          "data": "Tue, 22 Dec 2026 12:04:35 GMT",
+          "trecho": "Temperaturas podem ficar entre 5°C e 7°C acima da média em áreas das cinco regiões do país, com destaque para o Sudeste e o Centro-Oeste Uma onda de calor deve atingir grande parte do Brasil entre 23 de dezembro de 2026 e 1º de janeiro de 2027, período que engloba as comemorações de Natal e Réveillon. A previsão indica temperaturas entre 5°C e 7°C acima da média em áreas das cinco regiões brasileiras, com maior destaque para o Sudeste e o Centro-Oeste.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Saiba regras para trocar e devolver compras de Natal em lojas",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-regras-para-trocar-e-devolver-compras-de-natal-em-lojas",
+      "assunto": "Saiba as regras para trocar e devolver presentes de Natal nas lojas",
+      "editoria": "economia",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Lojas físicas não são obrigadas pelo Código de Defesa do Consumidor a trocar produtos sem defeito por motivo de tamanho, cor ou preferência pessoal.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "independentes": 8,
+            "oficial": true,
+            "veiculos": [
+              "segundoasegundo.com.br",
+              "oantagonista.com.br",
+              "rj.gov.br",
+              "administradores.com.br",
+              "d24am.com",
+              "Agência Brasil",
+              "hojeemdia.com.br",
+              "gazetanewsguarulhos.com.br",
+              "portalnews.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A troca de produtos sem defeito em lojas físicas passa a ser obrigatória apenas se o estabelecimento houver prometido ou anunciado essa possibilidade.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "segundoasegundo.com.br",
+              "oantagonista.com.br",
+              "administradores.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Compras realizadas pela internet garantem o direito de arrependimento, permitindo a desistência da compra em até sete dias corridos sem necessidade de justificativa.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "segundoasegundo.com.br",
+              "oantagonista.com.br",
+              "rj.gov.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Em caso de produtos com defeito, o consumidor tem prazos legais para reclamar, sendo 30 dias para mercadorias não duráveis e 90 dias para duráveis.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "segundoasegundo.com.br",
+              "oantagonista.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Lojas físicas não têm obrigação legal de trocar produtos sem defeito por motivo de tamanho, cor ou gosto, sendo a troca uma cortesia da política da loja, enquanto compras pela internet possuem prazo de arrependimento de sete dias.",
+        "ressalvas": "A obrigatoriedade muda se a loja física anunciar e prometer uma política própria de troca, ou se o produto apresentar defeito.",
+        "lados": "",
+        "data_do_fato": "25/12/2026",
+        "veredito": "PASSA",
+        "motivo": "As informações sobre os direitos de troca de presentes de Natal e compras pela internet estão amplamente corroboradas pelas matérias e fontes oficiais de defesa do consumidor.",
+        "ajustes": [
+          "rebaixei \"A troca de produtos sem defeito em lojas físicas p…\" (só 0 veículo reconhecido entre segundoasegundo.com.br, oantagonista.com.br, administradores.com.br)",
+          "rebaixei \"Em caso de produtos com defeito, o consumidor tem …\" (só 0 veículo reconhecido entre segundoasegundo.com.br, oantagonista.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Presentes de Natal: veja quando a loja é obrigada a trocar",
+          "url": "https://segundoasegundo.com.br/2026/12/troca-presentes-natal-direitos",
+          "dominio": "segundoasegundo.com.br",
+          "data": "Fri, 18 Dec 2026 23:00:00 GMT",
+          "trecho": "Quem compra um presente de Natal e descobre que o tamanho está errado ou que a pessoa não gostou do produto nem sempre tem direito à troca. A Defensoria Pública do Amazonas (DPAM) alerta que as lojas físicas não são obrigadas a substituir mercadorias sem defeito, mesmo durante as festas de fim de ano. A regra muda quando o estabelecimento promete a troca ou quando a compra é realizada pela internet. [...] Segundo o Núcleo de Defesa do Consumidor (Nudecon), o Código de Defesa do Consumidor (CDC) não obriga o comércio a aceitar devoluções motivadas apenas por questões de tamanho, cor ou preferência pessoal. Entretanto, se a loja anuncia que permite trocas, precisa cumprir as condições oferecidas ao cliente. [...] Em regra, o fornecedor tem até 30 dias para solucionar o problema. Se o defeito não for resolvido nesse período, o cliente poderá escolher entre receber outro produto equivalente,",
+          "completo": "Quem compra um presente de Natal e descobre que o tamanho está errado ou que a pessoa não gostou do produto nem sempre tem direito à troca. A Defensoria Pública do Amazonas (DPAM) alerta que as lojas físicas não são obrigadas a substituir mercadorias sem defeito, mesmo durante as festas de fim de ano. A regra muda quando o estabelecimento promete a troca ou quando a compra é realizada pela internet. Segundo o Núcleo de Defesa do Consumidor (Nudecon), o Código de Defesa do Consumidor (CDC) não obriga o comércio a aceitar devoluções motivadas apenas por questões de tamanho, cor ou preferência pessoal. Entretanto, se a loja anuncia que permite trocas, precisa cumprir as condições oferecidas ao cliente. O defensor público Christiano Pinheiro, coordenador do Nudecon, recomenda que os consumidores verifiquem as regras antes de finalizar a compra e guardem os comprovantes, especialmente durante o período de maior movimento no comércio. “Orientamos que os consumidores guardem prints de anúncios, conversas com vendedores, comprovantes de pagamento e documentos relacionados à compra. Esses registros podem ser importantes caso seja necessário contestar alguma cobrança ou comprovar o descumprimento de uma oferta. Em caso de problemas ou desrespeito aos direitos previstos na legislação, o consumidor pode buscar orientação junto aos órgãos de defesa do consumidor, como o Nudecon”, ressaltou. Compras pela internet podem ser canceladas em até sete dias Para quem compra presentes pela internet, o artigo 49 do CDC garante o direito de arrependimento. Isso significa que o consumidor pode desistir da compra em até sete dias corridos, contados da assinatura do contrato ou do recebimento do produto, sem precisar justificar a decisão. LEIA TAMBÉM: Comércio pode exigir valor mínimo para cartão ou Pix? Entenda as regras Nesse caso, o fornecedor deve devolver integralmente os valores pagos, incluindo o frete. A regra vale para compras realizadas fora do estabelecimento comercial, como as feitas em sites e aplicativos. Já quando o produto apresenta defeito, o consumidor tem 30 dias para reclamar de problemas em mercadorias não duráveis e 90 dias no caso de produtos duráveis, como eletrodomésticos e eletrônicos. Esses prazos também se aplicam aos itens comprados em promoção. Em regra, o fornecedor tem até 30 dias para solucionar o problema. Se o defeito não for resolvido nesse período, o cliente poderá escolher entre receber outro produto equivalente, ter o dinheiro devolvido ou obter um abatimento proporcional no preço. E se o presente não chegar antes do Natal? O atraso na entrega também pode garantir direitos ao consumidor. Quando a loja não cumpre o prazo informado no momento da compra, ocorre descumprimento da oferta. Nessa situação, o cliente pode exigir a entrega do produto, aceitar outro item equivalente ou cancelar a compra, com restituição do valor pago. A Defensoria também recomenda atenção aos anúncios publicados nas redes sociais e às promoções com preços muito inferiores aos praticados no mercado. Antes do pagamento, o consumidor deve conferir a identificação do vendedor, o preço final e eventuais cobranças adicionais. “É muito importante ter atenção às ofertas divulgadas em anúncios e redes sociais, à identificação do fornecedor e às condições de pagamento. Antes de finalizar uma compra, é importante verificar se o preço anunciado corresponde ao valor cobrado, conferir possíveis taxas adicionais e desconfiar de ofertas com preços muito abaixo dos praticados no mercado”, concluiu Christiano Pinheiro. Em caso de descumprimento das regras, os consumidores podem procurar órgãos de defesa do consumidor, como o Nudecon, e apresentar notas fiscais, comprovantes de pagamento, anúncios e mensagens que ajudem a demonstrar o problema.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Cliente tenta trocar na loja o presente de Natal que não serviu e descobre que, sem defeito, a troca é cortesia: o prazo de 7 dias só vale para compra pela internet",
+          "url": "https://oantagonista.com.br/ladooa/entretenimento/cliente-tenta-trocar-na-loja-o-presente-de-natal-que-nao-serviu-e-descobre-que-sem-defeito-a-troca-e-cortesia-o-prazo-de-7-dias-so-vale-para-compra-pela-internet",
+          "dominio": "oantagonista.com.br",
+          "data": "Tue, 22 Dec 2026 12:13:00 GMT",
+          "trecho": "Cliente tenta trocar na loja o presente de Natal que não serviu e descobre que, sem defeito, a troca é cortesia: o prazo de 7 dias só vale para compra pela internet Troca por gosto ou tamanho depende da política da loja, defeito tem prazo de 30 ou 90 dias e o arrependimento só vale para compras feitas fora do balcão Redação O Antagonista Redação O Antagonista [...] Sem defeito, a troca de presente comprado em loja física não é obrigação do comerciante: é cortesia. O prazo de 7 dias do Código de Defesa do Consumidor só vale para compras feitas fora do estabelecimento, como pela internet. Quem chega ao balcão depois do Natal com uma blusa apertada ou um sapato largo depende da política que a própria loja informou. A regra muda quando o produto tem defeito, e aí a lei garante prazos e soluções. [...] Sem defeito, a troca na loja física segue a política da casa Essa promessa tem peso legal. ",
+          "completo": "Cliente tenta trocar na loja o presente de Natal que não serviu e descobre que, sem defeito, a troca é cortesia: o prazo de 7 dias só vale para compra pela internet Troca por gosto ou tamanho depende da política da loja, defeito tem prazo de 30 ou 90 dias e o arrependimento só vale para compras feitas fora do balcão Redação O Antagonista Redação O Antagonista Cliente tenta trocar na loja o presente de Natal que não serviu e descobre que, sem defeito, a troca é cortesia: o prazo de 7 dias só vale para compra pela internet Sem defeito, a troca de presente comprado em loja física não é obrigação do comerciante: é cortesia. O prazo de 7 dias do Código de Defesa do Consumidor só vale para compras feitas fora do estabelecimento, como pela internet. Quem chega ao balcão depois do Natal com uma blusa apertada ou um sapato largo depende da política que a própria loja informou. A regra muda quando o produto tem defeito, e aí a lei garante prazos e soluções. Sem defeito, a troca na loja física segue a política da casa O Código de Defesa do Consumidor não obriga o lojista a trocar um produto em perfeito estado. Isso inclui a peça que não serviu, a cor que não agradou e o item repetido. Segundo o Procon de Porto Alegre , a troca por gosto ou tamanho só é obrigatória quando está prevista na política informada ao consumidor. Quando a loja aceita a troca de presente por conta própria, ela pode fixar prazo, exigir a etiqueta e limitar a troca a peças sem uso. O Instituto Brasileiro de Defesa do Consumidor (Idec) lembra que, se a loja anuncia uma política de troca, ela é obrigada a cumpri-la. Essa promessa tem peso legal. O artigo 30 do Código de Defesa do Consumidor diz que a informação suficientemente precisa sobre um produto obriga o fornecedor e integra o contrato. Assim, o aviso de troca impresso no cupom, na etiqueta ou no cartaz do caixa funciona como compromisso da loja. Com defeito, a loja tem até 30 dias para resolver; se não resolver, o cliente escolhe troca, reembolso ou abatimento Por que o prazo de 7 dias não vale para compras no balcão? O prazo vale apenas para a compra feita fora do estabelecimento comercial, situação em que o cliente não vê nem prova o produto antes de pagar. É o que prevê o artigo 49 do Código de Defesa do Consumidor , base do chamado direito de arrependimento . Os 7 dias contam da assinatura do contrato ou do recebimento do produto. A lei cita como exemplos as vendas por telefone e a domicílio, e a regra alcança as compras pela internet e por aplicativo. O Decreto 7.962/2013 , que regula o comércio eletrônico, obriga a loja virtual a informar como exercer o direito de arrependimento. Ela também deve avisar a administradora do cartão para cancelar ou estornar a cobrança. Quem compra no balcão, portanto, não tem esse período de reflexão garantido por lei. Para entender como a desistência funciona numa compra pela internet, vale conhecer o caso de um tênis devolvido dentro do prazo. Presente com defeito dá direito a conserto, troca ou reembolso Quando o item apresenta defeito, a troca de presente deixa de ser cortesia e passa a ser direito, tanto na loja física quanto na virtual. O artigo 18 do Código de Defesa do Consumidor torna loja e fabricante responsáveis, juntos, pelos vícios que tornem o produto impróprio ou diminuam seu valor. O consumidor tem 30 dias para reclamar de defeito aparente em produtos não duráveis, como alimentos. Nos duráveis, como eletrodomésticos e eletrônicos, o prazo é de 90 dias, conforme o artigo 26 do Código de Defesa do Consumidor . A contagem começa na entrega do produto; no defeito oculto, só quando o problema fica evidente. O fornecedor tem até 30 dias para resolver o vício. Se não resolver, o cliente escolhe entre outro produto da mesma espécie, a devolução do valor corrigido ou o abatimento proporcional do preço. Segundo o Idec, produtos essenciais com defeito, como geladeira e fogão, podem ser trocados de imediato. Nota fiscal e etiqueta facilitam a troca depois do Natal Guardar a nota ou o cupom fiscal é o primeiro cuidado, orienta o Procon de Porto Alegre, porque o documento serve para pedir a troca de presente ou acionar a garantia. O órgão recomenda combinar prazo e condições com a loja já na hora da compra. Se a loja descumprir a política anunciada ou recusar o conserto, o caminho é o Procon da cidade ou o consumidor.gov.br. Guardar a nota ou o cupom fiscal e combinar prazo e condições na compra facilita a troca ou a garantia Nas trocas de fim de ano, saber a diferença entre direito e cortesia evita discussão no balcão e viagem perdida. Antes de sair de casa com a sacola, faça como um amigo faria por você: confira a etiqueta, o cupom e o que a loja prometeu. O seu presente de Natal veio de uma loja física ou da internet, e alguém deixou por escrito a garantia de troca? Quem vai viajar na virada do ano também conta com o Código de Defesa do Consumidor quando a empresa cancela o passeio em cima da hora.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Notícias | PROCON",
+          "url": "https://www.rj.gov.br/procon/noticias",
+          "dominio": "rj.gov.br",
+          "data": "Tue, 22 Dec 2026 18:44:15 GMT",
+          "trecho": "Notícias . Operação encontrou alimentos vencidos, produtos sem identificação de validade e falhas nas condições de higiene e armazenamento Uma operação conjunta realizada nos dias 8 e 9 de dezembro pela Secretaria de Estado… . Presentes de Natal: fique atento às regras e aos prazos para troca . Lojas físicas não são obrigadas a trocar produtos sem defeito por motivo de gosto ou tamanho; compras pela internet têm prazo de arrependimento de sete dias",
+          "completo": "Notícias . servas não cumpridas e cobranças indevidas: saiba quais são os direitos dos hóspedes nas férias . Fotos que não correspondem à realidade, problemas na hospedagem e regras de cancelamento estão entre os pontos que exigem atenção dos consumidores na contratação de hotéis e pousadas Pensando em viajar durante as férias… . SEDCON e PROCON-RJ investigam companhia aérea após incidente de segurança envolvendo dados de passageiros e relatos de golpes . GOL deverá responder a 29 questionamentos, incluindo o número de consumidores afetados e a política de ressarcimento às vítimas de fraudes A Secretaria de Estado de Defesa do Consumidor (SEDCON) e o PROCON-RJ… Fiscalização Baratas em alimentos: fiscalização encontra irregularidades em dez estabelecimentos no Rio . Fiscalização identifica mais de 322 quilos de alimentos em condições irregulares, incluindo 267 quilos de bacalhau expostos inadequadamente à venda A presença de baratas vivas e mortas nos pisos, paredes e… Fiscalização Fiscalização flagra venda de outras espécies de peixe como bacalhau no CADEG . A poucos dias do Natal, a Secretaria de Estado de Defesa do Consumidor (SEDCON) e o PROCON-RJ realizaram, nesta quarta-feira (16/12), uma operação de fiscalização no Mercado Municipal do Rio de Janeiro (CADEG), em Benfica, na Zona Norte da… Fiscalização Réveillon: saiba quais são os direitos do consumidor na contratação de festas e eventos . Open bar, open food, consumação mínima, taxas extras e alterações na programação estão entre os pontos que exigem atenção antes da compra dos ingressos Com a proximidade do Réveillon, aumenta a procura por festas e… O que as escolas podem ou não exigir nas matrículas? . SEDCON e PROCON-RJ lançam cartilha para orientar famílias sobre reajustes de mensalidades, cobranças indevidas e cláusulas abusivas. Em 2026, 13 escolas foram autuadas por irregularidades Com a proximidade do início do… Fiscalização Clínica de estética é interditada durante fiscalização em Madureira . Estabelecimento não apresentou responsável técnico registrado em Conselho de classe; outra clínica foi autuada por irregularidades A Secretaria de Estado de Defesa do Consumidor (SEDCON), o PROCON-RJ e a Polícia… Fiscalização Fiscalização descarta mais de 93 quilos e 14 litros de alimentos impróprios para consumo em restaurantes do Rio . Operação encontrou alimentos vencidos, produtos sem identificação de validade e falhas nas condições de higiene e armazenamento Uma operação conjunta realizada nos dias 8 e 9 de dezembro pela Secretaria de Estado… . Presentes de Natal: fique atento às regras e aos prazos para troca . Lojas físicas não são obrigadas a trocar produtos sem defeito por motivo de gosto ou tamanho; compras pela internet têm prazo de arrependimento de sete dias Com a proximidade do Natal, o consumidor deve ficar atento às… Fiscalização Contratos abusivos são encontrados durante fiscalização em lojas de decoração no Recreio e em Campo Grande . Ação identificou cláusulas consideradas abusivas, ausência de preços em produtos expostos à venda e falta de documentação obrigatória A Secretaria de Estado de Defesa do Consumidor (SEDCON) e o PROCON-RJ,…",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Troca de presentes de Natal é obrigatória? Veja quando a loja precisa aceitar | Administradores",
+          "url": "https://www.administradores.com.br/noticias/troca-de-presentes-de-natal-e-obrigatoria-veja-quando-a-loja-precisa-aceitar",
+          "dominio": "administradores.com.br",
+          "data": "Tue, 22 Dec 2026 18:43:56 GMT",
+          "trecho": "Quem compra presentes de Natal nem sempre consegue trocar um produto apenas porque a cor, o tamanho ou o modelo não agradou. Nas lojas físicas, a troca de mercadoria sem defeito não é uma obrigação geral prevista em lei, mas pode passar a ser exigida se a própria loja tiver prometido essa possibilidade. [...] O que vale para presentes comprados em lojas físicas Se o presente está em perfeito estado e a pessoa deseja apenas outra cor ou outro tamanho, a política de troca depende das condições oferecidas pelo comerciante. Por isso, é importante guardar comprovantes e verificar prazos, etiquetas e exigências anunciadas no momento da venda. [...] Como funciona a devolução nas compras pela internet Para evitar transtornos depois do Natal, vale conferir o prazo e a forma de troca antes de entregar o presente, especialmente quando a compra é feita em nome de outra pessoa.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Confiras as orientações sobre direitos e cuidados nas compras de Natal",
+          "url": "https://d24am.com/economia/veja-as-orientacoes-sobre-direitos-e-cuidados-nas-compras-de-natal",
+          "dominio": "d24am.com",
+          "data": "Sun, 20 Dec 2026 11:15:56 GMT",
+          "trecho": "Manaus –Com o aumento da procura por presentes em dezembro, a Defensoria Pública do Amazonas (DPAM), por meio do Núcleo de Defesa do Consumidor (Nudecon), orienta os consumidores sobre os direitos e os cuidados necessários para evitar problemas nas compras de Natal. As recomendações incluem atenção às regras de troca, às condições dos produtos, aos prazos de entrega e às compras realizadas pela internet, além da importância de guardar notas fiscais e comprovantes de pagamento. [...] Para o defensor público e coordenador do Nudecon, Christiano Pinheiro, um dos pontos que costumam gerar dúvidas nessa época é a troca de presentes. De acordo com o Código de Defesa do Consumidor (CDC), as lojas físicas não são obrigadas a realizar trocas por motivos como tamanho, cor ou gosto pessoal, desde que o produto não apresente defeito. No entanto, quando o estabelecimento oferece essa possibilidade, a",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdzFGUl9FaF84VUVEVVNPREFEazhWamlmbXdVTEpUTHdQc3dRMkE2WnVfTDVpdTdLSU9seXJXb0hkeTl1RDB6ekdQNEljbkRHTXpYZVZlWEpPbDhTT01hY3FmV2p1MXlxT0lKcDdTUGN1cDh3WVJ6cHQzem5VQ2R1QjJBTjhOWXZISk5jZ0U4R244UGRLaEwtQ1pLcG1XcjVQSWltRXVQZTZDZ0FvdTJXWUp2RUcwQVpPVlpN?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2026-12-25",
+          "trecho": "Saiba regras para trocar e devolver compras de Natal em lojas",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Precisa trocar presentes de Natal? Veja regras de lojas e sites",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTGo2QjZnekJIdWxOdkRjemd5SHZaNUJ5SmFnalhlVEJiZDdWVWRUamNHTFBORWEwZExJaEFVendJdnNvdV9JU0dMNnRBdUZ5QUg5c1RfY1RFUWhLWXVmZ0tDTUl2cWFOX3Ntc1FqaDlLWTlRdE91c0tOVTNod3lTZ3U1QWhJUnlPY2FiZm5Xc2xBNHpCUWRCWnh3REJSOFV5Q0tWbGFGUE15cjg?oc=5",
+          "dominio": "hojeemdia.com.br",
+          "data": "2026-12-25",
+          "trecho": "Precisa trocar presentes de Natal? Veja regras de lojas e sites",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "26 de dezembro: saiba como trocar e devolver presentes de Natal |…",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbEZrRmdsT2xPYkdfUk5nRGpEZF9GRXF3aE4zNVR2Q25xc25KcFVCNUFBYnBDQVBVaW8zX2tiQmRwXzZsVDQydXgySks4WGZGQXhLakZFZFUwME81cWFoRllUSzhKTk1SR0pXMi0xOWxUMF9DOVdEVTQ4NWxGd25FaWpZTWZDQlRXSThxUWtQZmZPemJiOWgyRFlIQ29qbzg?oc=5",
+          "dominio": "gazetanewsguarulhos.com.br",
+          "data": "2026-12-25",
+          "trecho": "26 de dezembro: saiba como trocar e devolver presentes de Natal |…",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Saiba regras para trocar e devolver compras de Natal em lojas",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRXVRSDVOWUpoUzNpMFYwR2d2WTdZSnl6Qjdfa2ZGTWRlMXZ6T0NxdVZFV2xualk2OVZjOXJiM0x3bHhRSHlUQUVneEJHRi1UaEhIaWVUUVg5VEZpUmg3c1QxTDFCYk5GZTB5d3l4NWVRR05WSk9uby1VeTE5bzZFQW5oWDNnd1JIbTlmNjJnQmFBTzBOOFFvU2F0c3IybU81VTZJamRNYnJvdkxUc3pz?oc=5",
+          "dominio": "portalnews.com.br",
+          "data": "2026-12-25",
+          "trecho": "Saiba regras para trocar e devolver compras de Natal em lojas",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Coreia do Sul diz que suposto ataque hacker com IA expôs dados de 860 mil viajantes",
+      "veiculo": "g1 Mundo",
+      "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/25/coreia-do-sul-diz-que-suposto-ataque-hacker-com-ia-expos-dados-de-860-mil-pessoas.ghtml",
+      "assunto": "Coreia do Sul aponta ataque hacker com IA que expôs dados de viajantes",
+      "editoria": "tecnologia",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Coreia do Sul afirma que um suposto ataque hacker com inteligência artificial expôs dados de 860 mil viajantes.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "Poder360",
+              "CNN Brasil",
+              "Terra"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "O relatório do FBI cita que ataques financeiros na Coreia do Sul exfiltraram dados de aproximadamente 67 mil a 68 mil indivíduos.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "orcarouter.ai"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "A Coreia do Sul disse que um suposto ataque hacker com IA expôs dados de 860 mil viajantes.",
+        "ressalvas": "O relatório inicial do FBI e outras fontes apontavam números diferentes, como cerca de 67 mil a 68 mil indivíduos afetados em bancos sul-coreanos.",
+        "lados": "",
+        "data_do_fato": "25/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente corroborado pelas manchetes e matérias fornecidas.",
+        "ajustes": [
+          "rebaixei \"O relatório do FBI cita que ataques financeiros na…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Ataques ao banco Artex: o que o relatório de 20 de dezembro prova",
+          "url": "https://www.orcarouter.ai/pt/blog/chinese-ai-hacking-tool-artex-fuels-surge-in-attacks-on-global-banks-p",
+          "dominio": "orcarouter.ai",
+          "data": "Mon, 21 Dec 2026 10:53:04 GMT",
+          "trecho": "Ferramenta chinesa de hacking com IA, Artex, alimenta ataques a bancos: o que o relatório estabelece Quais números da Artex sobrevivem ao registro primário O FLASH-20261113-001 do FBI, publicado em 13 de novembro de 2026, serve de base para a matéria sobre o banco. Nele se afirma que o ARTEX vem sendo usado desde pelo menos agosto de 2026 em dez setores, e que ataques financeiros na Coreia do Sul exfiltraram dados pessoais de aproximadamente 67.000 indivíduos. [...] A Comissão de Serviços Financeiros da Coreia do Sul informou cerca de 100.000 registros expostos em 16 instituições em 14 de outubro de 2026 e não atribuiu essas violações à Artex (eSecurity Planet, 15 de outubro de 2026, citando a FSC). Veredito: a campanha de 290 organizações e os prejuízos financeiros sul-coreanos estão documentados por publicadores nomeados; a contagem de 457 é reportada pelo Journal e abrange todas as in",
+          "completo": "Hero abstrato gerado: um cubo azul-marinho escuro à esquerda envia linhas ciano finas através de uma grelha técnica azul-acinzentada clara para aglomerados de cubos ardósia em torno de racks de servidores e blocos de escritórios; três nós âmbar marcam pontos de ramificação. Não aparecem pessoas, logótipos, bandeiras, mapas nem representação de ataques. O logótipo OrcaRouter está composto no canto inferior direito. Ferramenta chinesa de hacking com IA, Artex, alimenta ataques a bancos: o que o relatório estabelece · 20 Ver todos os modelos → Voltar para todas as publicações Ferramenta chinesa de hacking com IA Artex é uma estrutura de testes de penetração de código aberto, movida por modelos de linguagem, que o FBI afirma ter sido usada desde pelo menos agosto de 2026 para invadir sistemas financeiros, governamentais e tecnológicos. As intrusões estão em andamento; os alvos não têm nenhuma CVE para corrigir, por isso o alerta do FBI de 5 de dezembro de 2026 orienta a caçar agora rajadas rápidas de API e criação de contas em questão de segundos. Os agentes e modelos por trás de campanhas como essa estão catalogados no diretório hospedado de pentesting da OrcaPod, que rastreia as ferramentas por trás dessa onda. Não há intervalo de versões de produto a verificar. A exposição está em aplicações voltadas para a internet, sistemas de identidade e consoles de nuvem. O FLASH do FBI de 13 de novembro de 2026 afirma que algumas intrusões do Artex alcançaram acesso privilegiado em menos de três horas e vinculou ataques financeiros sul-coreanos a dados pessoais de aproximadamente 67.000 indivíduos. A PrimeXBT republicou o relatório sindicado do Wall Street Journal às 12h01 UTC de 20 de dezembro de 2026; o Investing.com o publicou a partir das 11h31 UTC. O próprio feed do Journal data sua matéria sobre a Artex às 10h30 GMT daquele dia. O que o relatório sobre a ferramenta chinesa de hacking com IA Artex diz sobre os bancos O relatório apresenta cinco afirmações; apenas uma pode ser verificada em um documento da empresa. • A CrowdStrike respondeu a 457 ciberataques assistidos por IA em novembro de 2026, ante cinco em julho, quase metade do total recebido naquele mês (Wall Street Journal, 20 de dezembro de 2026). • Um grupo sediado na China usou o Artex contra mais de 290 organizações em 60 países (Wall Street Journal, 20 de dezembro de 2026). • Investigadores associaram a ferramenta ao roubo de dados pessoais de 68 000 pessoas em bancos sul-coreanos (Wall Street Journal, 20 de dezembro de 2026). • Suspeita-se que o Artex esteja por trás de ataques a fornecedores ligados ao JPMorgan Chase, Bank of America, Citigroup, Visa e Mastercard, segundo uma pessoa familiarizada com o assunto; o JPMorgan teria suspendido vários projetos de tecnologia (Wall Street Journal, 20 de dezembro de 2026). • A Allstate desativou os sistemas de atendimento ao cliente, de suporte aos agentes e alguns sistemas de vendas em novembro de 2026 após um incidente envolvendo a Artex (Wall Street Journal, 20 de dezembro de 2026). O próprio Formulário 8-K da Allstate, datado de 15 de dezembro de 2026, confirma atividade suspeita desde 18 de novembro de 2026 que a empresa agora acredita ter sido impulsionada por inteligência artificial. Aplicativos ficaram offline, o acesso a alguns sistemas foi suspenso e a investigação está em andamento, com o escopo completo ainda desconhecido. O documento não nomeia nenhuma ferramenta. Veredito: nenhuma das empresas citadas na alegação do fornecedor confirmou uma intrusão na Artex, e o relatório vincula a única indisponibilidade documentada de uma seguradora à Artex apenas por meio de fontes anônimas. Self-built HTML card headed 'What the 20 December 2026 report claims, and what the record shows'. A three-column table grades seven claims: 457 AI-assisted incidents in November versus five in July; about 290 organisations in nearly 60 countries; 68,000 South Korean bank records; vendor probes at JPMorgan Chase, Bank of America, Citigroup, Visa and Mastercard; Allstate's November outage; Puhua Li as developer; repository removal in October. Status labels and the primary document for each appear at right. The OrcaRouter logo is composited in the bottom-right corner. Quais números da Artex sobrevivem ao registro primário O FLASH-20261113-001 do FBI, publicado em 13 de novembro de 2026, serve de base para a matéria sobre o banco. Nele se afirma que o ARTEX vem sendo usado desde pelo menos agosto de 2026 em dez setores, e que ataques financeiros na Coreia do Sul exfiltraram dados pessoais de aproximadamente 67.000 indivíduos. O mesmo FLASH registra mais de 2.250 tentativas de login em tenants downstream do ConnectWise Cloud Backup. Ele afirma que algumas intrusões alcançaram acesso privilegiado em menos de três horas e cita mais de 1.600 instâncias do console ARTEX expostas publicamente até o início de novembro de 2026. O número de 290 organizações corresponde à publicação da CrowdStrike de 10 de dezembro de 2026. A CrowdStr",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Operadora nuclear da Coreia do Sul diz que hackers acessaram dados de 17 mil funcionários",
+          "url": "https://ceoeconomy.com/pt/article/south-koreas-nuclear-operator-says-hackers-accessed-data-of-17-000-emp",
+          "dominio": "ceoeconomy.com",
+          "data": "Mon, 21 Dec 2026 09:23:18 GMT",
+          "trecho": "Operadora nuclear da Coreia do Sul diz que hackers acessaram dados de 17 mil funcionários Destaques Norbert Levajsics (Unsplash)· CC0 A Korea Hydro & Nuclear Power, estatal que opera as usinas nucleares da Coreia do Sul, informou no domingo, 20 de dezembro de 2026, que um ataque cibernético expôs informações pessoais pertencentes a cerca de 17 mil funcionários atuais e ex-funcionários, segundo o Seoul Economic Daily. [...] Este é o segundo vazamento de dados de funcionários divulgado em uma estatal de energia sul-coreana em três meses, segundo o mlq.ai, citando o Korea Times. Em outubro, a Korea Electric Power Corp. divulgou uma violação que afetou cerca de 24 mil funcionários, informou a reportagem. Separadamente, a estatal sul-coreana de água K-water confirmou em 18 de dezembro que dados de clientes e funcionários haviam sido vazados em três sistemas voltados para a internet, segundo o",
+          "completo": "Operadora nuclear da Coreia do Sul diz que hackers acessaram dados de 17 mil funcionários A KHNP afirma que uma invasão por meio de uma página da web voltada para a internet expôs dados de funcionários, mas não atingiu os sistemas de segurança das usinas, enquanto mais duas estatais de energia e uma agência australiana relatam ataques separados. Destaques - A KHNP disse que um hacker externo visualizou dados pessoais pertencentes a cerca de 17 mil funcionários atuais e ex-funcionários por meio da página pública da companhia na web, mas a rede de controle fisicamente separada que opera os sistemas de segurança nuclear não foi afetada, segundo a empresa. - A invasão foi atribuída a uma vulnerabilidade em um site de e-procurement e gestão de fornecedores voltado para a internet, identificada durante uma auditoria de segurança solicitada pelo governo; a violação teria ocorrido em 12 de dezembro e foi detectada cinco dias depois, em 17 de dezembro, segundo a IPCRIME. - Trata-se da terceira violação divulgada em uma estatal sul-coreana de energia em meses recentes, após o vazamento de dados de 24 mil funcionários na Korea Electric Power Corp. em outubro e uma violação separada na K-water, que afetou clientes e funcionários, enquanto o departamento de Assuntos Internos da Austrália também relatou um incidente cibernético nesta semana. Norbert Levajsics (Unsplash)· CC0 A Korea Hydro & Nuclear Power, estatal que opera as usinas nucleares da Coreia do Sul, informou no domingo, 20 de dezembro de 2026, que um ataque cibernético expôs informações pessoais pertencentes a cerca de 17 mil funcionários atuais e ex-funcionários, segundo o Seoul Economic Daily. A KHNP afirmou que foi confirmado que um hacker externo visualizou informações de funcionários por meio da página da web da companhia por volta das 19h50, informou o veículo. Um representante da empresa disse que o sistema afetado está conectado à rede de internet, enquanto a rede de controle ligada à segurança da usina nuclear opera como um sistema completamente separado e fisicamente desconectado, de modo que não houve impacto nas operações da usina, segundo o Seoul Economic Daily. Após detectar o ataque, a KHNP bloqueou o endereço IP utilizado na invasão e suspendeu o serviço on-line relacionado, informou a empresa. Um endereço IP é um identificador único para dispositivos que se conectam à internet, e bloqueá-lo é uma medida inicial comum para impedir novos acessos não autorizados. A violação foi atribuída a uma vulnerabilidade em um site de e-procurement e gestão de fornecedores voltado para a internet, falha identificada durante uma auditoria de segurança emergencial solicitada pelo governo, segundo a IPCRIME. A invasão teria ocorrido em 12 de dezembro, com a detecção ocorrendo cinco dias depois, em 17 de dezembro, informou o veículo. Este é o segundo vazamento de dados de funcionários divulgado em uma estatal de energia sul-coreana em três meses, segundo o mlq.ai, citando o Korea Times. Em outubro, a Korea Electric Power Corp. divulgou uma violação que afetou cerca de 24 mil funcionários, informou a reportagem. Separadamente, a estatal sul-coreana de água K-water confirmou em 18 de dezembro que dados de clientes e funcionários haviam sido vazados em três sistemas voltados para a internet, segundo o DigitalToday. A violação afetou 7.173 pessoas em seu sistema de e-procurement, 8.429 em seu sistema de RH e cerca de 1.000 clientes em seu sistema local de abastecimento de água, incluindo 85 pessoas cujos números de registro de residente — os números de identificação nacional da Coreia do Sul — foram expostos, informou o veículo. Também nas últimas 24 horas, o Departamento de Assuntos Internos da Austrália, a agência federal responsável pela política cibernética, imigração e proteção de infraestrutura crítica, disse no domingo que estava respondendo a um incidente cibernético que afetou um sistema público não essencial e retirou do ar, por precaução, alguns formulários e portais on-line, segundo a Al Jazeera. Mais de 60 organizações e empresas foram afetadas nas últimas semanas, segundo o The Guardian, conforme citado pelo qz.com. O conjunto de incidentes evidencia um ponto de exposição recorrente para grandes organizações: portais voltados para a internet usados para compras, RH ou atendimento ao cliente, que podem ser alvo de invasores mesmo quando os sistemas operacionais ou de segurança centrais estão isolados. Executivos de concessionárias de energia e outros operadores de infraestrutura crítica podem querer revisar como esses sistemas voltados ao público são segmentados das redes centrais e com que rapidez as vulnerabilidades identificadas em auditorias são corrigidas. Perguntas frequentes O ataque afetou os sistemas de segurança da usina nuclear? Não. A KHNP disse que a violação ocorreu em um sistema conectado à internet, enquanto a rede de controle ligada às operações de segurança da usina nuclear funciona como um sistema fechado e fisicamente separado, que n",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Coreia do Sul diz que suposto ataque hacker com IA expôs dados de 860 mil viajantes",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOR1FBZVFRc19iVm5jRk9ybFVnNWo0UXRnQmNpU1ltN2cxNFU2MGpmQjBIWURZWWdrNlpET01hZzkyU2xTWXVKOWF1cUVRRGNNNVhjYklRSmlHUUhDVy11VjNHYkhwT01HU0FkMU5qbUFpcTA4M3ItRlFfdjB2S2FCZHkwbzZCbjQzUWZfUGptZEVpSkEwMW9jUVRsNFB3TWpnUVp2MWZ2ZmxQblFFbnRvd3JOc2RXUjllM1RoQ1BhZFFBZzBjQ09hdDBSZmZOV3MxdENrTEp5V2VCSURkOV9XLXN3MmRYbnVK0gH3AUFVX3lxTE16R2thZ1pPSHVGX0xMdzlrOWRDaEdpX1pMZEdhUkd3VnZWSlF3WF9ITG1HRlBWUXlkQUdsMzlEOGE5c1BJaWUtR09vdWRCU2tYRU04eGZMa0pCVXFoTHUzeUQyVHEyR0Y5MHNSWWdrMldOUHRuUFlzRHA4UExIOTl1WjVJaWJ6Mi1FUnpHZjlNZEVDTHhWaC01cmIwQUd6VzJlRDBzaGhZQ1hEOTAtMTB1dXIxSGZDdnZLdzFBaXFmR1F5bDBJVzVPX2d0Q2U0UHgydEcyaEQ2MW5aaG1UOWwxaDdkUURYdUx3TmxmaHN1d3luZ2haNW8?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-25",
+          "trecho": "Coreia do Sul diz que suposto ataque hacker com IA expôs dados de 860 mil viajantes",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Ataque hacker expõe dados de 860 mil pessoas na Coreia do Sul",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWUotbjJaM21YRnNnSkRPVlFvVV9fbFhQS19KVnN1ZHdyM05BMlhKZ0xGRmpBWHhHRzRuNjBDWVJPcEk4X1h2amdtT0UtSkEyWVJIUGd0c2dHbElRT1hwNE1lUTZ0VnRTd0ltN0JrRkk2dWZteXRoZ2tQdXFDZW5qeS05SkhEQUZJUWpNTWl3R3pwRWd0VE12NEdwaU9RVjFkenlETGZ2c0szREM4bEc0?oc=5",
+          "dominio": "poder360.com.br",
+          "data": "2026-12-25",
+          "trecho": "Ataque hacker expõe dados de 860 mil pessoas na Coreia do Sul",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Ataque hacker com IA expõe dados de 860 mil viajantes na Coreia do Sul",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbWdOWXFTUnpTX09EMVRWVHRaSWdvRTFOOXVRNHdTUHh2REoydUxYY1ZzeHlHbW1LQnFmVnJtUVZZWlppTGdDQkd4WjgyZ2Z5ZnhSTzVuLWVqN2ZQU2RyLWxLSkMyZ0JyZkdyVTJaTW53NTk2T0pQSndxX3FaZDZWMDZocGdIbzZrRmhpczI4dm8tZlhZcllCWkpNX2Z5aDhzMGFNN0NoWS1VY0swUHdWYnZMV2dacmN4dnNtZkFsZUhpMDBm?oc=5",
+          "dominio": "cnnbrasil.com.br",
+          "data": "2026-12-25",
+          "trecho": "Ataque hacker com IA expõe dados de 860 mil viajantes na Coreia do Sul",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Ataque hacker pode ter exposto dados de 860 mil na Coreia do Sul",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOXVvdEpSR0xCc2V6OHJzeW41VDl5QzlWVVd1cFFzdkVnclZrRVBaSlpoTjd6cDBzMGhhVE1ycWd0U1FMXy14R0h0MWlOclc0akVRWHdxOG1iNk0wOU1MLWpscFF3QkhUUEVYX2RnRFU4UXgzRUpwX2tqOHpDOXpTcHVydS0yQVgxLVlXU1pXQnI1a1JHaEdLNjVpYXNnaTlPT2czTFV0eXgydUJSOHBIaXZIalNHTkdNdjVzSmxLOTZQZGFCdUZDMURiVThyaWFmY2h6RjB1aF9WYWVa?oc=5",
+          "dominio": "terra.com.br",
+          "data": "2026-12-25",
+          "trecho": "Ataque hacker pode ter exposto dados de 860 mil na Coreia do Sul",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Onda de calor extremo atinge o Brasil até janeiro.",
+    "gancho_tela": "Calor de até 7 graus acima da média",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Olha só: uma intensa onda de calor começou no dia vinte e três de dezembro de dois mil e vinte e seis e vai até primeiro de janeiro de dois mil e vinte e sete. Segundo a Climatempo, as temperaturas ficam de cinco a sete graus acima da média nas cinco regiões do país, com destaque para o Sudeste e o Centro-Oeste.",
+        "tela": "Onda de calor até janeiro",
+        "editoria": "saúde e ciência",
+        "destaque": "5°C a 7°C",
+        "imagens": [
+          "brazil heatwave sun",
+          "rio de janeiro sunny beach"
+        ],
+        "imagem_ia": "a sunny beach in rio de janeiro with intense heat haze, bright sunlight reflecting on the sand and ocean, wide shot",
+        "contexto": "acima da média em várias regiões",
+        "imagem_prompt": "brazil heatwave sun"
+      },
+      {
+        "noticia": 3,
+        "fala": "Na economia: comprou na loja física e quer trocar a cor ou o tamanho? Saiba que o estabelecimento não é obrigado por lei a fazer a troca se o produto não tiver defeito. Isso é apenas uma cortesia. Já nas compras pela internet, o consumidor tem prazo de arrependimento de sete dias.",
+        "tela": "Troca em loja física não é obrigatória",
+        "editoria": "economia",
+        "destaque": "7 dias",
+        "imagens": [
+          "shopping bags store",
+          "online shopping delivery box"
+        ],
+        "imagem_ia": "a modern shopping mall corridor with blurred shoppers and storefronts, warm lighting",
+        "contexto": "prazo de arrependimento na internet",
+        "imagem_prompt": "shopping bags store"
+      },
+      {
+        "noticia": 4,
+        "fala": "E em tecnologia: a Coreia do Sul afirma que um suposto ataque hacker com inteligência artificial expôs dados de oitocentos e sessenta mil viajantes.",
+        "tela": "Ataque hacker expõe dados de viajantes",
+        "editoria": "tecnologia",
+        "destaque": "860 mil",
+        "imagens": [
+          "cyber security code hacker",
+          "digital data breach screen"
+        ],
+        "imagem_ia": "a dark room with glowing computer screens displaying abstract security data and digital lock icons, wide shot",
+        "contexto": "viajantes afetados na Coreia do Sul",
+        "imagem_prompt": "cyber security code hacker"
+      }
+    ],
+    "titulo": "Onda de calor atinge o Brasil até janeiro | Giro 60",
+    "descricao": "Onda de calor extremo no Brasil, regras de troca em lojas físicas e ataque hacker na Coreia do Sul. Veja os destaques do dia no Giro 60.",
+    "pergunta": "Você vai passar o calor onde neste fim de ano? 👇",
+    "hashtags": [
+      "calor",
+      "clima",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 67,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-25T18:37:34.367Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-25T18:39:48.615Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- detalhe "
+    },
+    {
+      "ts": "2026-12-25T18:40:03.498Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-25T18:40:08.627Z",
+      "acao": "revisor: cortou Chuvas matam ao menos 115 na capital do Congo"
+    },
+    {
+      "ts": "2026-12-25T18:40:19.037Z",
+      "acao": "ajuste: Algumas notícias foram CORTADAS pelo editor e não existem mais. Monte o giro só com as notícias da lista, com abertura n"
+    },
+    {
+      "ts": "2026-12-25T18:40:33.728Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- detalhe "
+    },
+    {
+      "ts": "2026-12-25T18:40:38.386Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-25T18:40:38.389Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-25T18:40:38.389Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (2 problemas)",
+      "ajustar (1 problema)",
+      "cortar (1 problema)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-25T18:40:38.386Z"
+  },
+  "versao": 5,
+  "cortadas": [
+    {
+      "n": 2,
+      "assunto": "Chuvas matam ao menos 115 na capital do Congo",
+      "manchete": "Chuvas matam ao menos 115 na capital da República Democrática do Congo",
+      "link": "https://www1.folha.uol.com.br/mundo/2026/12/chuvas-matam-ao-menos-115-na-capital-da-republica-democratica-do-congo.shtml",
+      "veiculo": "UOL Notícias",
+      "editoria": "mundo",
+      "motivos": [
+        "revisor: notícia 2: Há uma notícia de violência e tragédia (mortes por chuvas) logo após a notícia de calor, configurando mais de uma notícia de violência no mesmo giro."
+      ]
+    }
+  ],
+  "cortes": 1,
+  "aprovada_em": "2026-12-25T18:40:38.389Z",
+  "producao_pedida": "2026-12-25T18:40:38.389Z"
+}
