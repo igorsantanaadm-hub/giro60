@@ -1,7 +1,7 @@
 {
   "id": "G261226-2",
   "criada_em": "2026-12-26T13:37:19.966Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "viral",
   "edicao": {
     "nome": "checagem do viral",
@@ -279,6 +279,18 @@
     {
       "ts": "2026-12-26T13:52:01.205Z",
       "acao": "revisor: refazer vídeo (curto demais: 68.4 s · arquivo grande: 96.5 MB (o bot do Telegram envia até 50 MB))"
+    },
+    {
+      "ts": "2026-12-26T14:05:33.889Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-26T14:05:33.891Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-26T14:05:33.893Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -322,7 +334,7 @@
   "cortes": 1,
   "aprovada_em": "2026-12-26T13:41:14.804Z",
   "producao_pedida": "2026-12-26T13:52:01.205Z",
-  "estilo": "risografia",
+  "estilo": "natural",
   "revisor_video": {
     "refeitos": 1,
     "motivos": [
@@ -332,6 +344,147 @@
     "trocas": [],
     "sem_imagem": []
   },
-  "imagens_refazer": [],
-  "imagens_recusadas": []
+  "imagens_recusadas": [],
+  "video": {
+    "produzido_em": "2026-12-26T14:05:33.889Z",
+    "duracao": 70.083333,
+    "tamanho_mb": 12.5,
+    "file_id": "BAACAgEAAxkDAAIBbWsvya1FzO01KuqsN9SpsDPvIG_cAAJjCAAC3Bx4RTo8s8B72RGTPQQ",
+    "telegram_msg": 365,
+    "prompts": [
+      "empty vaccination room",
+      "medical clinic hallway",
+      "empty vaccination room",
+      "pediatric medical office",
+      "doctor stethoscope on desk",
+      "pediatric medical office",
+      "brazil map on screen",
+      "hospital emergency entrance",
+      "brazil map on screen",
+      "vaccine vial on table",
+      "syringe with medicine"
+    ],
+    "minutos_producao": 6.9,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "pixabayv:67764",
+          "banco": "video",
+          "credito": "Pixabay / Kmeel_com",
+          "ia": false,
+          "video": true,
+          "do_acervo": true
+        },
+        {
+          "id": "openverse:b1981846-28b2-458d-bb42-aebed09dd762",
+          "banco": "openverse",
+          "credito": "U.S. Army Corps of Engineers Savannah… / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        },
+        {
+          "id": "openverse:d85487e4-3b7f-45f5-b79b-e8603db518c1",
+          "banco": "openverse",
+          "credito": "Tim Grant / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:144030",
+          "banco": "video",
+          "credito": "Pixabay / blackmarketmusic",
+          "ia": false,
+          "video": true,
+          "do_acervo": true
+        },
+        {
+          "id": "openverse:e7d58d39-6f6e-454a-a195-e82dfa5a6f79",
+          "banco": "openverse",
+          "credito": "Negative Space / CC0",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        },
+        {
+          "id": "openverse:e1b75cdf-f00a-4875-8f99-889918a927be",
+          "banco": "openverse",
+          "credito": "NavyMedicine / domínio público",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        }
+      ],
+      [
+        {
+          "id": "pixabay:1807541",
+          "banco": "pixabay",
+          "credito": "Pixabay / sasint",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:8d0ee0e0-6855-4d7e-978a-247fb6cad661",
+          "banco": "openverse",
+          "credito": "folkstone42 / CC BY-SA 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:111538",
+          "banco": "video",
+          "credito": "Pixabay / mrpixel000",
+          "ia": false,
+          "video": true,
+          "do_acervo": true
+        },
+        {
+          "id": "openverse:fa677487-47b6-4ab1-8f0e-283b0ff92866",
+          "banco": "openverse",
+          "credito": "joeflintham / CC BY-SA 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / Kmeel_com",
+      "U.S. Army Corps of Engineers Savannah… / CC BY 2.0",
+      "Tim Grant / CC BY 2.0",
+      "Pixabay / blackmarketmusic",
+      "Negative Space / CC0",
+      "NavyMedicine / domínio público",
+      "Pixabay / sasint",
+      "folkstone42 / CC BY-SA 2.0",
+      "Pixabay / mrpixel000",
+      "joeflintham / CC BY-SA 2.0"
+    ],
+    "aprovado_em": "2026-12-26T14:05:33.891Z"
+  },
+  "mensagens": [
+    365
+  ],
+  "revisor_agendar": "2026-12-26T14:05:33.893Z"
 }
