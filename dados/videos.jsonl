@@ -307,3 +307,5 @@
 {"video_id":"G261226-1","data":"2026-12-26T10:32:02.778Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/2627845057679413/","agendada":true,"titulo":"Dívidas do MEI perdoadas em 2027 | Giro 60"}
 {"video_id":"G261226-2","data":"2026-12-26T14:05:33.889Z","status":"aguardando_aprovacao","categoria":"viral","duracao":70.083333,"gancho":"A vacina contra a covid está atrasada?","titulo":"Vacinação contra covid está atrasada? | Giro 60","cenas":4,"imagens":10,"minutos_producao":6.9,"trilha":"propria-documentario.mp3"}
 {"video_id":"G261226-2","data":"2026-12-26T14:05:33.891Z","status":"aprovado","titulo":"Vacinação contra covid está atrasada? | Giro 60","duracao":70.083333,"edicao":"checagem do viral"}
+{"video_id":"G261226-2","data":"2026-12-26T14:06:05.907Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-26T15:30:00.000Z","titulo":"Vacinação contra covid está atrasada? | Giro 60"}
+{"video_id":"G261226-2","data":"2026-12-26T14:06:07.183Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-26T15:30:00.000Z","titulo":"Vacinação contra covid está atrasada? | Giro 60"}
