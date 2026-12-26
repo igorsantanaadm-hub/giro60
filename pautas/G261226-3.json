@@ -1,0 +1,625 @@
+{
+  "id": "G261226-3",
+  "criada_em": "2026-12-26T18:37:20.864Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-12-26T21:30:00.000Z",
+    "largada": "2026-12-26T18:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-27T03:37:20.864Z",
+  "tema": "Incêndio em lar de idosos em Santa Catarina deixa 14 mortos · Hemose faz alerta urgente para necessidade de doações de sangue · Inglaterra proíbe patrocínio de casas de apostas sem licença a partir de 2027 · Banco do Brasil passa a oferecer eSIM dos Correios pelo aplicativo",
+  "noticias": [
+    {
+      "manchete": "Incêndio em lar de idosos em Santa Catarina: o que se sabe sobre a tragédia que deixou 14 mortos",
+      "veiculo": "BBC News Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cmx22y01ke2lo?at_medium=RSS&at_campaign=rss",
+      "assunto": "Incêndio em lar de idosos em Santa Catarina deixa 14 mortos",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": true,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Um incêndio em um lar de idosos deixou 14 mortos em Santa Catarina.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              4,
+              5,
+              7
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "BBC",
+              "Agência Brasil",
+              "InfoMoney"
+            ],
+            "reconhecidos": 3
+          }
+        ],
+        "fato_central": "Um incêndio em um lar de idosos deixou 14 mortos em Santa Catarina.",
+        "ressalvas": "Detalhes específicos sobre a causa e a dinâmica do incêndio não constam nas matérias completas fornecidas, apenas em manchetes.",
+        "lados": "",
+        "data_do_fato": "26/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre o incêndio em lar de idosos com 14 mortos em Santa Catarina está confirmado por múltiplas fontes e manchetes oficiais recentes.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Carro capota na SC-156, deixa homem morto e mobiliza equipes de resgate",
+          "url": "https://ndmais.com.br/transito/carro-capota-na-sc-156-deixa-homem-morto-e-mobiliza-equipes-de-resgate",
+          "dominio": "ndmais.com.br",
+          "data": "Tue, 22 Dec 2026 10:51:59 GMT",
+          "trecho": "Homem morre e vítima é socorrida com múltiplas fraturas na SC-156 Entre no grupo Os bombeiros realizaram os procedimentos de atendimento pré-hospitalar, com imobilização em maca rígida, controle de hemorragias e curativos nos ferimentos da face. O homem também recebeu oxigênio e foi encaminhado ao Hospital de Xanxerê. Durante o deslocamento, a equipe solicitou o apoio da USA (Unidade de Suporte Avançado) do SAMU (Serviço de Atendimento Móvel de Urgência) de Xanxerê, que foi acionada para encontrar a ambulância e auxiliar no transporte da vítima. [...] Stories - Segurança FOTOS: Incêndio atinge área externa de depósito de estabelecimento comercial e mobiliza bombeiros em SC - Trânsito VÍDEO: Policial sobe a estrada mais temida do Brasil e mostra como ficou a obra de R$ 56 milhões na Serra do Corvo Branco - Transportes Navio gigante de 220 metros e 15 andares chega pela primeira vez ao Bra",
+          "completo": "1. 1Um homem morreu e outras duas pessoas ficaram feridas após o capotamento de um carro na SC-156, em São Domingos, no Oeste catarinense, na noite de segunda-feira (21). 2. 2O segundo homem sofreu múltiplas fraturas e foi levado ao Hospital de Xanxerê com apoio do SAMU, enquanto a mulher ferida foi encaminhada à Clínica Médica de São Domingos. 3. 3A Polícia Rodoviária Estadual e a Polícia Científica assumiram o local após os atendimentos, e as circunstâncias do capotamento do Chevrolet Corsa Classic não foram informadas. Resumo e áudio gerados por inteligência artificial a partir do texto desta matéria. Capotamento na SC-156 deixou um homem morto e outras duas pessoas atendidas em São Domingos, no Oeste de SCCapotamento na SC-156 deixou um homem morto e outras duas pessoas atendidas em São Domingos, no Oeste de SCFoto: Bombeiros/ND Mais Um homem morreu e outras duas pessoas precisaram de atendimento após um grave acidente de trânsito na noite de segunda-feira (21), em uma rodovia de Santa Catarina. O carro em que as vítimas estavam capotou na SC-156, no município de São Domingos, no Oeste catarinense. O Corpo de Bombeiros Militar foi acionado por volta das 22h07 para atender à ocorrência, que envolveu um Chevrolet Corsa Classic. No local, as equipes confirmaram que três pessoas estavam no veículo: dois homens e uma mulher, todos maiores de idade. Últimas notícias Homem morre e vítima é socorrida com múltiplas fraturas na SC-156 Um dos homens foi encontrado sem sinais vitais e já em óbito. A segunda vítima masculina estava caída na pista, de costas, e apresentava múltiplas fraturas pelo corpo, além de ferimentos no rosto. Entre no grupo Os bombeiros realizaram os procedimentos de atendimento pré-hospitalar, com imobilização em maca rígida, controle de hemorragias e curativos nos ferimentos da face. O homem também recebeu oxigênio e foi encaminhado ao Hospital de Xanxerê. Durante o deslocamento, a equipe solicitou o apoio da USA (Unidade de Suporte Avançado) do SAMU (Serviço de Atendimento Móvel de Urgência) de Xanxerê, que foi acionada para encontrar a ambulância e auxiliar no transporte da vítima. Já a mulher recebeu atendimento e foi conduzida por uma ambulância da Secretaria de Saúde à Clínica Médica de São Domingos. O estado de saúde dela não foi informado. Após o atendimento às vítimas, o local do acidente ficou sob responsabilidade da PRE (Polícia Rodoviária Estadual) e da Polícia Científica, que assumiram os procedimentos necessários. As circunstâncias do capotamento não foram informadas. Stories - Política Jorginho Mello está entre os governadores mais bem avaliados do Brasil, segundo a Quaest; veja o ranking com todos os nomes - Tempo Calorão de quase de 40°C vai tomar conta de Joinville e deixar dias abafadas; Defesa Civil faz alerta para risco de desidratação até o Natal - Miss Universo 2026 Quem é Marcella Kozinski, modelo de Curitiba que se tornou a primeira brasileira eleita Miss Universe Américas e Caribe - Segurança FOTOS: Incêndio atinge área externa de depósito de estabelecimento comercial e mobiliza bombeiros em SC - Trânsito VÍDEO: Policial sobe a estrada mais temida do Brasil e mostra como ficou a obra de R$ 56 milhões na Serra do Corvo Branco - Transportes Navio gigante de 220 metros e 15 andares chega pela primeira vez ao Brasil e mobiliza 450 trabalhadores para desembarcar quase 7 mil carros elétricos e híbridos - Arquitetura e Decoração Família por trás de tradicional empresa de achocolatado recupera casa enxaimel centenária e inaugura construção de 1913 em fazenda de SC - Segurança Cachorra diagnosticada com câncer se esconde em porão e escapa da morte após casa de madeira ser destruída por incêndio em comunidade no interior de SC - Ver todos os stories",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Após não aceitar término, jovem de 18 anos agride a ex-sogra, coloca fogo em quarto de casa e foge da polícia de SC",
+          "url": "https://ndmais.com.br/seguranca/apos-nao-aceitar-termino-jovem-de-18-anos-agride-a-ex-sogra-coloca-fogo-em-quarto-de-casa-e-foge-da-policia-de-sc",
+          "dominio": "ndmais.com.br",
+          "data": "Mon, 21 Dec 2026 17:28:41 GMT",
+          "trecho": "Um jovem de 18 anos é suspeito de agredir a mãe da ex-companheira e provocar um incêndio em uma residência em Xanxerê, no Oeste de Santa Catarina. A ocorrência foi registrada pela Polícia Militar no contexto de violência doméstica e teria sido motivada pela não aceitação do fim do relacionamento. [...] Suspeito fugiu após incêndio em residência em Xanxerê - Cidadania Procon analisa mais de 1,3 milhão de litros de combustíveis e fiscaliza 173 municípios em SC - Política Nikolas Ferreira passa mal na Câmara no último dia de sessão - Negócios Dono de 25 fábricas em SC, império bilionário dos irmãos Batista pode receber primeiro Bombardier Global 8000 do país [...] Se você sofre ou presencia violência doméstica, psicológica ou sexual, busque ajuda. Entre em contato com o Ligue 180 (Central de Atendimento à Mulher) ou acione a Polícia Militar pelo 190 em emergências. Em Santa Catarina, o bole",
+          "completo": "1. 1Um jovem de 18 anos agrediu a mãe da ex-companheira e provocou um incêndio em uma residência em Xanxerê após não aceitar o fim do relacionamento. 2. 2Durante a invasão na casa da ex de 26 anos, o suspeito também quebrou dois aparelhos celulares e danificou uma câmera de monitoramento do local. 3. 3A mulher agredida precisou ser socorrida no Hospital Regional São Paulo, enquanto o agressor fugiu e não foi encontrado pelas guarnições da Polícia Militar. Resumo e áudio gerados por inteligência artificial a partir do texto desta matéria. Cama com colchão e cobertas parcialmente destruídos pelo fogo em um quarto.Fogo destruiu parte da cama em um dos quartos da residência em XanxerêFoto: Divulgação/ND Mais Um jovem de 18 anos é suspeito de agredir a mãe da ex-companheira e provocar um incêndio em uma residência em Xanxerê, no Oeste de Santa Catarina. A ocorrência foi registrada pela Polícia Militar no contexto de violência doméstica e teria sido motivada pela não aceitação do fim do relacionamento. Conforme o relato da ex-companheira, de 26 anos, o homem chegou à residência alterado e começou a danificar objetos. Durante a confusão, ele teria quebrado dois celulares e danificado uma câmera de segurança. Últimas da região Jovem teria agredido ex-sogra durante discussão Ainda segundo o relato à Polícia Militar, durante a discussão, o suspeito teria agredido a mãe da jovem. Na sequência, ele teria provocado um incêndio em um dos quartos da residência. Entre no grupo A mulher agredida precisou de atendimento médico e foi encaminhada ao Hospital Regional São Paulo, em Xanxerê. Suspeito fugiu após incêndio em residência em Xanxerê Após as agressões e o incêndio, o jovem fugiu do local. As equipes da Polícia Militar realizaram o atendimento da ocorrência, mas não conseguiram localizar o suspeito naquele momento. O caso foi registrado e envolve suspeitas de agressão e violência doméstica. Stories - Cidadania Procon analisa mais de 1,3 milhão de litros de combustíveis e fiscaliza 173 municípios em SC - Política Nikolas Ferreira passa mal na Câmara no último dia de sessão - Negócios Dono de 25 fábricas em SC, império bilionário dos irmãos Batista pode receber primeiro Bombardier Global 8000 do país - El Niño Calor deve marcar o Natal em grande parte do Brasil, com temperaturas de até 42°C, com sensação térmica ainda maior e previsão de temperaturas extremas até 2027 - Ataques de 8 de janeiro Fátima de Tubarão tem condenação de 17 anos reduzida por Moraes após virar ré por frase em vídeo: ‘Vamos pegar o Xandão’ - Chuvas em MG Inmet coloca 575 cidades do Sudeste em alerta laranja sob risco de tempestades severas nas próximas horas - Segurança Traficante internado em hospital ataca policial, rouba arma e mata agente que adiou aposentadoria para deixar cargo em 2027 no DF - Futebol Grêmio aproveita sucesso da capa ‘Renato Clark Portaluppi’ e coloca acessório à venda por menos de R$ 90 - Ver todos os stories Denuncie a violência contra a mulher e busque apoio Se você sofre ou presencia violência doméstica, psicológica ou sexual, busque ajuda. Entre em contato com o Ligue 180 (Central de Atendimento à Mulher) ou acione a Polícia Militar pelo 190 em emergências. Em Santa Catarina, o boletim de ocorrência e a medida protetiva podem ser solicitados pelo site da Polícia Civil ou pelo WhatsApp (48) 98844-0011. Também é possível acionar a Polícia Militar de Santa Catarina por meio do aplicativo PMSC Cidadão.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Verão começa com onda de calor e possibilidade de temporais isolados em Santa Catarina - Noticias SC",
+          "url": "https://noticias.sc.gov.br/verao-comeca-com-onda-de-calor-e-possibilidade-de-temporais-isolados-em-santa-catarina",
+          "dominio": "noticias.sc.gov.br",
+          "data": "Mon, 21 Dec 2026 17:57:28 GMT",
+          "trecho": "O verão começa oficialmente nesta segunda-feira, 21, às 17h50, e Santa Catarina terá uma semana marcada por calor intenso, temperaturas acima da média e possibilidade de temporais isolados, principalmente nas regiões litorâneas. A previsão da Secretaria de Estado da Proteção e Defesa Civil de Santa Catarina (SDC/SC) indica que o calor ganha força a partir de quarta-feira, 23, com máximas que podem chegar a 40 °C em alguns pontos do estado, especialmente na quinta-feira, 24, véspera de Natal. [...] Emergências: telefone 199Canal oficial no WhatsApp: SMS: envie o CEP para 40199WhatsApp: envie o CEP para (61) 2034-4611Site: acesse defesacivil.sc.gov.br/ Situação das barragens e rede de monitoramento: www.monitoramento.defesacivil.sc.gov.br/ Defesa Civil Alerta: sistema de alerta crítico por Cell Broadcast, envia mensagens diretamente aos celulares que estão em uma área de risco. Diferenteme",
+          "completo": "Temperaturas podem chegar a 40 °C em alguns pontos do estado na véspera de Natal; Defesa Civil SC recomenda cuidados com a exposição ao calor e atenção às condições do tempo – Foto: Leo Munhoz / SecomGOVSC O verão começa oficialmente nesta segunda-feira, 21, às 17h50, e Santa Catarina terá uma semana marcada por calor intenso, temperaturas acima da média e possibilidade de temporais isolados, principalmente nas regiões litorâneas. A previsão da Secretaria de Estado da Proteção e Defesa Civil de Santa Catarina (SDC/SC) indica que o calor ganha força a partir de quarta-feira, 23, com máximas que podem chegar a 40 °C em alguns pontos do estado, especialmente na quinta-feira, 24, véspera de Natal. O período também marca a primeira onda de calor registrada em Santa Catarina nos últimos meses. O fenômeno deve persistir pelo menos até sábado, 26, com temperaturas de pelo menos 5 °C acima da média histórica para a época durante cinco dias consecutivos. As áreas mais afetadas incluem o Litoral, o Vale do Itajaí, os Planaltos e as regiões próximas à divisa com a Argentina. “Teremos uma semana com características típicas de verão, mas com um destaque importante para o calor, que será intenso e persistente em Santa Catarina. A partir de quarta-feira, as temperaturas sobem ainda mais, podendo se aproximar dos 40 °C em alguns pontos do estado. Mesmo com o predomínio do sol, a influência de sistemas que passam pelo oceano pode favorecer temporais isolados no Litoral, principalmente entre o fim da tarde e o início da noite”, explica a meteorologista Nicolle Reis, da Defesa Civil SC. Entre segunda-feira, 21, e sexta-feira, 25, o sol predomina em todas as regiões, favorecendo a elevação rápida das temperaturas ao longo do dia. Entre terça-feira, 22, e quinta-feira, 24, a passagem de frentes frias pelo oceano pode favorecer a formação de temporais isolados no fim da tarde e início da noite, especialmente nas regiões litorâneas. Apesar de localizadas e passageiras, essas instabilidades podem se intensificar rapidamente, com chuva intensa em curto período, raios e rajadas de vento. Há risco de alagamentos pontuais, destelhamentos, queda de galhos e árvores e danos à rede elétrica. Para essas ocorrências, o risco varia de baixo a moderado. Temperaturas elevadas durante o Natal Nesta segunda-feira, 21, e na terça-feira, 22, as temperaturas máximas ficam entre 30 °C e 34 °C na maior parte do estado, enquanto no Planalto Sul os termômetros não devem passar dos 27 °C. A partir de quarta-feira, o calor se intensifica, com máximas entre 33 °C e 37 °C na maioria das regiões. Na quinta-feira e na sexta-feira, as temperaturas podem alcançar 40 °C em pontos do Litoral Norte, do Baixo e Médio Vale do Itajaí e do Litoral Sul. No Alto Vale e na Grande Florianópolis, as máximas ficam próximas dos 38 °C, enquanto no Oeste variam entre 36 °C e 37 °C. O Planalto Sul terá as tardes menos quentes, com máximas em torno de 32 °C. A tendência é de diminuição gradual do calor no fim de semana, embora as temperaturas permaneçam elevadas durante parte do período. Atenção aos cuidados com o calor Diante da previsão de temperaturas elevadas, a Defesa Civil SC reforça a importância de adotar medidas para evitar problemas de saúde associados ao calor intenso. A orientação é procurar ambientes com temperaturas abaixo de 32 °C e, quando isso não for possível, beber água regularmente e outros líquidos não alcoólicos, reduzir a exposição direta ao sol e utilizar roupas leves, folgadas e de cores claras. A atenção deve ser redobrada com pessoas idosas, enfermas ou mais vulneráveis, que podem precisar de auxílio para enfrentar as altas temperaturas. Também é fundamental não deixar crianças ou animais sozinhos dentro de veículos, mesmo por curtos períodos. A Secretaria de Estado da Proteção e Defesa Civil de Santa Catarina recomenda acompanhar diariamente os boletins e Avisos meteorológicos, considerando que as condições do tempo podem sofrer alterações e as atualizações da previsão são importantes para orientar a população. Saiba como receber alerta da Defesa Civil Emergências: telefone 199 Canal oficial no WhatsApp: https://whatsapp.com/channel/0029VagXA5V3GJP04QTwmx0j SMS: envie o CEP para 40199 WhatsApp: envie o CEP para (61) 2034-4611 Site: acesse defesacivil.sc.gov.br/ Situação das barragens e rede de monitoramento: www.monitoramento.defesacivil.sc.gov.br/ Defesa Civil Alerta: sistema de alerta crítico por Cell Broadcast , envia mensagens diretamente aos celulares que estão em uma área de risco. Diferentemente do SMS, não é necessário fazer cadastro para receber esse tipo de alerta. Informações adicionais para a imprensa:‣ Texto: Alessandra Carvalho Assessoria de Comunicação – Ascom Secretaria de Estado da Proteção e Defesa Civil de Santa Catarina – SDC/SC E-mail: ascom@defesacivil.sc.gov.br/ Fique por dentro das ações do Estado! :: Para receber notícias do Governo de Santa Catarina na sua região acesse um dos links abaixo: - Florianópolis e região: https://",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Incêndio em lar de idosos deixa 14 mortos em Santa Catarina",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKX1Y2bUtOLS1TQ1NFWGdUSVFhVzNrZ3R0N2JoNGJiUUU0MkJwRF95WFBBaEEtZEw0S0Jfc2RkU3lpOFM0RlJDWkg1SmkyMGxZRFRUMWhEdXp2RTdaM0pjODdHNNIBaEFVX3lxTFBhOV9PcjFtUU9lS3lxcHRrQkxqcmx2MW8xQ3Fxbm9zQmlNVUI1V2RpUFZUcHJGMkNNZGNYMENoeFRPX0N3TmlzQ3JIRzNXS0lMeG1Nc1ZlTUJsRGQ5NkQ2Mms2bFBFdFNJ?oc=5",
+          "dominio": "bbc.com",
+          "data": "2026-12-26",
+          "trecho": "Incêndio em lar de idosos deixa 14 mortos em Santa Catarina",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC)",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU0lDV2xQYm80YXN0UjlncnB0VzRRaXRMNHRjRENScFhNLXRBcWRhaHJFWkRmV3liWHBxVUdWeWNteko4azl5SlRZT250YmxPVnlqcTRUYUt5aDk1WFhKUF9fcjliYXh4VlpaLXFsTkdnOGc5Rk1fMnZTOThnY0hCdS1wRUdkQVA2N2E1T1pDcHZ2RzVvMnFpNkx1M3FiQ0tCcWNaZjV4eGxyMXJsRC1waTJnVQ?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2026-12-26",
+          "trecho": "Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC)",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Cilindros de oxigênio podem ter ajudado a propagar chamas em lar de idosos onde 14 morreram em SC",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSE1WVGlGWnl0dEhGamZVM0FNdGc3Vm9hMFZTXzZzMUI3aEFWbm9lMmdKX0pocjM3ZE9LT3VzS0VNdWF4VGpLbThOSVZuYmszLUJrbGJwX2VFYWw1ak5iNmh0SS1ZQzZBdG5BTzZsdDMySDh5UWxtX2tkd1F3TmViYVptVHdhTTZVaEFiUllVTjJnc2w0LUdwbG1mQTc2N2tEbmNvc1huWU1SWS1JS0dDeFVlQXhOeHZMbHhXS09mTVNBMERiSzdDaHpYYlJUUTR4eHI3Uk5SZ1VwelFTX2p5SWhGZldKS1FsMHJwN1A4NNIB_gFBVV95cUxQbWs4RUQtTmNVOERXTGEySXlodUlfMzVaZm15ZVBGbzU4WHBYb3hScHQ1Q2JjMDctaHFLc2ZLMzliaHZMa0I0aEZyYndyVkxKdkQ4SkZndWJkTk9iczF1S2ZVVnpueURWWFhMQTNraXVGNEJaUlk5dUFfZjFUbXdGNkRzSTVHYjd1Wl9kaDU2QWI3NV9fS3NwS2RMLUJSSUZRWG1GSlNCQVF3M2F2OHpSajMyMjliWVhZMWZlanp0RDBPMnNxTVp1dk43MktQRS11VVRXOWRZaU5uQ1EtUEV4bGljcWpucXBrSW9nOTZSX2VpWGVxWXBZRzAtX1Jmdw?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-26",
+          "trecho": "Cilindros de oxigênio podem ter ajudado a propagar chamas em lar de idosos onde 14 morreram em SC",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Incêndio em lar de idosos deixa ao menos 14 mortos em Santa Catarina",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU3RUWXdBSWl2ZXVvRFY2MVl0eTVBeWJ3aVNDY2FCbEZxblQxZEhTR1JHckcyb1pKX1NxaExVRUNETUJpcGdNVW1WWkpSSUFPNm83LWZDOUhES1Jaak9aOFV1cGhYLWNjTVZqVUJuVFd2RGs1YTd2UnVGOEtmZEgycEp6Yk1HdmNybkhSZ0x1NGUwM1FzVDNLMkRXQ0dhOGJSOU1aUTJPUTk0dE3SAbABQVVfeXFMTmoxS3Y3X0d6ci1maEFyUWFCbnZEemxmNEdGd2pWSXhXeUZXQ0xWOGJjeGN6XzRfZjRMY01GcEtEeHRoTTlDeWg4a0lyMDRJTlkxRmVkdUhlQlpFc0dORmEzZ2Rmb214akxISlVIR0R5ZnktaU9CNWFORHJsVEllZkFTZ3JaOW9xMnEwa3ViVnhlaGxyTmJVS2pSeTEwYlpCUFd5MkZuOGdHQjM4V0I4RFA?oc=5",
+          "dominio": "infomoney.com.br",
+          "data": "2026-12-26",
+          "trecho": "Incêndio em lar de idosos deixa ao menos 14 mortos em Santa Catarina",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Hemose alerta para necessidade de doações de sangue no fim de ano",
+      "veiculo": "g1 – Principais",
+      "link": "https://g1.globo.com/se/sergipe/noticia/2026/12/26/hemose-alerta-para-necessidade-de-doacoes-de-sangue-no-fim-de-ano.ghtml",
+      "assunto": "Hemose faz alerta urgente para necessidade de doações de sangue",
+      "editoria": "saúde e ciência",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Com a chegada das festas de fim de ano e férias, órgãos de saúde e hemocentros reforçam alertas para a necessidade de doações de sangue e o risco de queda nos estoques.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "tvprefeito.com",
+              "Agência Brasil",
+              "gazetanews.com",
+              "g1"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Segundo o Hemorio, o comparecimento de doadores costuma recuar entre 15% e 20% no fim de dezembro e início de janeiro.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "gazetanews.com"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Órgãos de saúde e hemocentros emitem alertas para a necessidade de doações de sangue e o risco de queda nos estoques durante o período de fim de ano e férias.",
+        "ressalvas": "O alerta abrange unidades e regiões específicas, como o Hemorio no Rio de Janeiro e o Hemonúcleo em São Gonçalo.",
+        "lados": "",
+        "data_do_fato": "dezembro de 2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas fontes oficiais citadas e refere-se ao período atual de dezembro de 2026.",
+        "ajustes": [
+          "rebaixei \"Segundo o Hemorio, o comparecimento de doadores co…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Hemonúcleo de São Gonçalo alerta para necessidade de doação de sangue - TV Prefeito",
+          "url": "https://tvprefeito.com/hemonucleo-de-sao-goncalo-alerta-para-necessidade-de-doacao-de-sangue",
+          "dominio": "tvprefeito.com",
+          "data": "Mon, 21 Dec 2026 18:54:55 GMT",
+          "trecho": "Hemonúcleo de São Gonçalo alerta para necessidade de doação de sangue “Neste período, as doações costumam cair porque as pessoas saem de férias, viajam e estão em festas. E a necessidade do uso das bolsas segue no sentido contrário. Elas sempre aumentam. A reposição depende, exclusivamente, da solidariedade dos doadores. Por isso, a gente reforça a importância da doação e pede que os gonçalenses compareçam nos dias de abertura. Uma única doação pode salvar quatro pessoas”, explicou a diretora do Hemonúcleo, Luiza Pereira. [...] Para a doação, não é necessário estar em jejum, apenas evitar alimentos gordurosos nas quatro horas que antecedem a ação e não ingerir bebidas alcoólicas 12 horas antes de doar. Também é necessário estar em boa condição de saúde; pesar, no mínimo, 50 quilos; e ter mais de 16 anos (menores têm que ter autorização dos pais ou dos responsáveis legais e apresentar cóp",
+          "completo": "Hemonúcleo de São Gonçalo alerta para necessidade de doação de sangue Número de doadores cai no período das festas de fim de ano Com a chegada das festas de fim de ano, a doação de sangue torna-se ainda mais essencial para garantir os atendimentos de emergência, cirurgias, tratamentos e transfusões. Por isso, o Hemonúcleo de São Gonçalo reforça a importância da doação e está de portas abertas para receber os doadores nos dias úteis da semana, das 8h às 16h30. “Neste período, as doações costumam cair porque as pessoas saem de férias, viajam e estão em festas. E a necessidade do uso das bolsas segue no sentido contrário. Elas sempre aumentam. A reposição depende, exclusivamente, da solidariedade dos doadores. Por isso, a gente reforça a importância da doação e pede que os gonçalenses compareçam nos dias de abertura. Uma única doação pode salvar quatro pessoas”, explicou a diretora do Hemonúcleo, Luiza Pereira. Não há mais idade máxima para os doadores que já são regulares e continuam em boas condições de saúde. O tempo de espera para as tatuagens, maquiagens definitivas, procedimentos estéticos, pequenas cirurgias, piercing (exceção para boca e genitais), realização de endoscopia e colonoscopia e uso de anabolizantes sem prescrição médica caiu para quatro meses. Quem tem piercing genital ou na boca continua impedido de doar. Mas quem fez a retirada do acessório, há mais de quatro meses, foi liberado para a doação. Para algumas doenças também houve redução do tempo ou autorização para a doação. Quem teve tuberculose (pulmonar ou extrapulmonar), por exemplo, pode doar após dois anos de cura; covid-19 (10 dias após o fim dos sintomas), chikungunya (30 dias), oropouche (4 semanas) e malária (reduzido para 30 dias para quem esteve em áreas de risco). Quem fez cirurgia bariátrica pode doar após seis meses de peso estável. E pessoas que superaram o câncer podem doar 5 anos após o término bem-sucedido do tratamento (com exceção de leucemias, linfomas, mielomas e melanoma). Para a doação, não é necessário estar em jejum, apenas evitar alimentos gordurosos nas quatro horas que antecedem a ação e não ingerir bebidas alcoólicas 12 horas antes de doar. Também é necessário estar em boa condição de saúde; pesar, no mínimo, 50 quilos; e ter mais de 16 anos (menores têm que ter autorização dos pais ou dos responsáveis legais e apresentar cópia autenticada da identidade do responsável). Outras exigências são: não ter nenhum processo inflamatório; não estar gripado, não ter doenças transmissíveis pelo sangue (hepatite, HIV/aids, HTLV, etc.); não ter tido hepatite após os 11 anos de idade; não ter tido doença de chagas ou malária e não fazer uso de drogas ilícitas injetáveis. Restrições também se aplicam às pessoas com doenças autoimunes, diabetes descompensada e hipertensão não controlada. Os interessados devem comparecer munidos de documento oficial com foto. O Hemonúcleo de São Gonçalo funciona, normalmente, de segunda a sexta, das 8h às 16h30, e fica na Alameda Pio XI s/nº, anexo ao Polo Sanitário Washington Luiz, Zé Garoto. A unidade não abre nos feriados e pontos facultativos: de 24 a 27 de dezembro e dias 31 de dezembro, 1º de janeiro de 2027 a unidade estará fechada. Foto: Renan Otto",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Hemorio convoca voluntários para reforçar estoques de sangue no verão | Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/hemorio-convoca-voluntarios-para-reforcar-estoques-de-sangue-no-verao",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Tue, 22 Dec 2026 13:28:00 GMT",
+          "trecho": "Hemorio convoca voluntários para reforçar estoques de sangue no verão Com a chegada das festas de fim de ano e das férias de verão, a Secretaria de Estado de Saúde (SES-RJ) reforça o alerta para o risco de queda nos estoques de sangue. Entre o fim de dezembro e o início de janeiro, o comparecimento costuma recuar entre 15% e 20% em relação à média diária de 300 doadores, ficando abaixo do mínimo necessário de 250 coletas diárias e há necessidade do aumento de doadores nos postos de coleta. [...] “A doação de sangue tem que ser fácil. Por isso, criamos novos espaços e levamos coletas a shoppings, universidades e igrejas, pensando na circulação de pessoas e em aumentar o acesso dos doadores. Nossa meta é que a população mantenha esse compromisso de pé. Cada bolsa pode salvar até quatro vidas”, destaca o diretor do Hemorio, Luiz Amorim. Doadores \\- Para doar, o voluntário deve ter entre 16 ",
+          "completo": "Saúde Hemorio convoca voluntários para reforçar estoques de sangue no verão Campanha de doação de sangue no Hemorio, centro do Rio de Janeiro As unidades vinculadas ao Instituto de Hematologia Athur de Siqueira Cavalcanti (Hemorio) alcançaram, até 10 de dezembro de 2026, a marca de 88.859 bolsas de sangue coletadas, duas mil a mais do que no mesmo período do ano passado. Com a chegada das festas de fim de ano e das férias de verão, a Secretaria de Estado de Saúde (SES-RJ) reforça o alerta para o risco de queda nos estoques de sangue . Entre o fim de dezembro e o início de janeiro, o comparecimento costuma recuar entre 15% e 20% em relação à média diária de 300 doadores, ficando abaixo do mínimo necessário de 250 coletas diárias e há necessidade do aumento de doadores nos postos de coleta. A preocupação aumenta justamente no período em que cresce a demanda hospitalar em razão de acidentes e internações de pacientes em estado grave, enquanto o atendimento a pacientes com doenças hematológicas é mantido. O hemocentro é referência no estado nesses atendimentos e, em outubro, teve sua emergência ampliada de sete para 13 leitos. É responsável pelo abastecimento de mais de 100 unidades hospitalares públicas e conveniadas ao Sistema Único de Saúde (SUS) no estado do Rio de Janeiro. São hospitais de emergência estaduais, municipais e federais, além de maternidades, unidades de tratamento intensivo (UTIs) neonatais e centros de cirurgia, oncologia e transplantes. O crescimento registrado ao longo de 2026 reflete a reestruturação do Hemorio e do Hemonúcleo de Teresópolis, o reforço nas coletas externas e a abertura de unidades em Duque de Caxias e Santo Antônio de Pádua. “A doação de sangue tem que ser fácil. Por isso, criamos novos espaços e levamos coletas a shoppings, universidades e igrejas, pensando na circulação de pessoas e em aumentar o acesso dos doadores. Nossa meta é que a população mantenha esse compromisso de pé. Cada bolsa pode salvar até quatro vidas”, destaca o diretor do Hemorio, Luiz Amorim. Doadores \\- Para doar, o voluntário deve ter entre 16 e 69 anos (menores de 18 precisam de autorização do responsável. \\- Pesar mais de 50 kg, estar bem de saúde e apresentar documento oficial com foto. Doadores habituais podem doar após os 70 anos mediante avaliação médica. \\- Não é preciso estar em jejum. Evite alimentos gordurosos nas quatro horas anteriores e bebidas alcoólicas nas últimas 12 horas. \\- Homens podem doar a cada dois meses (até quatro vezes ao ano); mulheres, a cada três meses (até três vezes ao ano). Portaria libera doação de sangue de pessoas com mais de 70 anos DOAÇÃO DE SANGUE Doação de sangue: espera para quem fez tatuagem e piercing será menor DOAÇÃO DE SANGUE O novo Arcebispo Metropolitano de São Paulo, o Cardeal Sergio da Rocha. Foto: Gabriel de Asevêdo Fontana/CNBB Fachada do instituto nacional de meteorologia (INMET), em Brasília. Meio Ambiente Semana de Natal terá grande volume de chuva no Sul e seca no Nordeste 08.01.2023-Golpistas invadem e depredam Palácio do Planalto, STF e Congresso Nacional. Foto: Joédson Alves/Agência Brasil Palácio do Congresso Nacional na Esplanada dos Ministérios em Brasília Foto: Fabio Rodrigues Pozzebom/Agência Brasil/Arquivo Nova logo do portal Sou Gov. Foto: SouGov/Divulgação 29/05/2023 - Brasília - Sessão da Segunda Turma do STF. 07/03/2023 Ministro André Mendonça preside a sessão da Segunda Turma do STF. Local: Sala de sessões da Segunda Turma. Foto: Carlos Moura/SCO/STF Ver mais",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Hemorio convoca voluntários para reforçar estoques de sangue no verão",
+          "url": "https://www.gazetanews.com/noticias/brasil/2026/12/527034-hemorio-convoca-voluntarios-para-reforcar-estoques-de-sangue-no-verao.html",
+          "dominio": "gazetanews.com",
+          "data": "Tue, 22 Dec 2026 00:00:00 GMT",
+          "trecho": "Com a chegada das festas de fim de ano e das férias de verão, a Secretaria de Estado de Saúde (SES-RJ) reforça o alerta para o risco de queda nos estoques de sangue . Entre o fim de dezembro e o início de janeiro, o comparecimento costuma recuar entre 15% e 20% em relação à média diária de 300 doadores, ficando abaixo do mínimo necessário de 250 coletas diárias e há necessidade do aumento de doadores nos postos de coleta. [...] A doação de sangue tem que ser fácil. Por isso, criamos novos espaços e levamos coletas a shoppings, universidades e igrejas, pensando na circulação de pessoas e em aumentar o acesso dos doadores. Nossa meta é que a população mantenha esse compromisso de pé. Cada bolsa pode salvar até quatro vidas, destaca o diretor do Hemorio, Luiz Amorim. Doadores \\- Para doar, o voluntário deve ter entre 16 e 69 anos (menores de 18 precisam de autorização do responsável.",
+          "completo": "Com a chegada das festas de fim de ano e das férias de verão, a Secretaria de Estado de Saúde (SES-RJ) reforça o alerta para o risco de queda nos estoques de sangue . Entre o fim de dezembro e o início de janeiro, o comparecimento costuma recuar entre 15% e 20% em relação à média diária de 300 doadores, ficando abaixo do mínimo necessário de 250 coletas diárias e há necessidade do aumento de doadores nos postos de coleta. A preocupação aumenta justamente no período em que cresce a demanda hospitalar em razão de acidentes e internações de pacientes em estado grave, enquanto o atendimento a pacientes com doenças hematológicas é mantido. O hemocentro é referência no estado nesses atendimentos e, em outubro, teve sua emergência ampliada de sete para 13 leitos. É responsável pelo abastecimento de mais de 100 unidades hospitalares públicas e conveniadas ao Sistema Único de Saúde (SUS) no estado do Rio de Janeiro. São hospitais de emergência estaduais, municipais e federais, além de maternidades, unidades de tratamento intensivo (UTIs) neonatais e centros de cirurgia, oncologia e transplantes. O crescimento registrado ao longo de 2026 reflete a reestruturação do Hemorio e do Hemonúcleo de Teresópolis, o reforço nas coletas externas e a abertura de unidades em Duque de Caxias e Santo Antônio de Pádua. A doação de sangue tem que ser fácil. Por isso, criamos novos espaços e levamos coletas a shoppings, universidades e igrejas, pensando na circulação de pessoas e em aumentar o acesso dos doadores. Nossa meta é que a população mantenha esse compromisso de pé. Cada bolsa pode salvar até quatro vidas, destaca o diretor do Hemorio, Luiz Amorim. Doadores \\- Para doar, o voluntário deve ter entre 16 e 69 anos (menores de 18 precisam de autorização do responsável. \\- Pesar mais de 50 kg, estar bem de saúde e apresentar documento oficial com foto. Doadores habituais podem doar após os 70 anos mediante avaliação médica. \\- Não é preciso estar em jejum. Evite alimentos gordurosos nas quatro horas anteriores e bebidas alcoólicas nas últimas 12 horas. \\- Homens podem doar a cada dois meses (até quatro vezes ao ano); mulheres, a cada três meses (até três vezes ao ano).",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Doação de sangue no Hemorio cresce em 2026; atores fazem mutirão | G1",
+          "url": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/20/hemorio-coleta-bolsas-de-sangue-a-mais-em-2026.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Sun, 20 Dec 2026 09:00:01 GMT",
+          "trecho": "Adicionar As unidades vinculadas ao Hemorio coletaram 88.859 bolsas de sangue até 10 de dezembro deste ano, cerca de 2 mil a mais do que no mesmo período de 2025. Apesar do aumento, o hemocentro reforça o apelo para que a população doe sangue durante as férias e as festas de fim de ano, quando costuma haver uma queda no número de doações. A redução no volume de doações nesse período representa um risco para os pacientes que dependem de transfusões. Cada doação pode salvar até quatro vidas. [...] “É incrível observar o poder da arte, que não salva a vida sozinha, mas reúne em torno de uma obra uma comunidade, pessoas que fazem vínculos, e elas, sim, fazem a diferença e salvam vidas.” Quem pode doar sangue? Quem não participou do mutirão pode procurar o Hemorio todos os dias. Entre os requisitos para doar sangue estão:",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Alunos do curso de formação da Guarda Municipal de Manaus realizam doação de sangue no Hemoam",
+          "url": "https://www.manaus.am.gov.br/semcom/doacao-de-sangue-no-hemoam",
+          "dominio": "manaus.am.gov.br",
+          "data": "Tue, 22 Dec 2026 01:06:25 GMT",
+          "trecho": "Alunos do curso de formação da Guarda Municipal de Manaus realizam doação de sangue no Hemoam A mobilização partiu da aluna Zamara Martins, integrante do grupamento Delta, que, ao acompanhar as divulgações do Hemoam sobre a necessidade de doações de sangue, decidiu mobilizar os demais colegas. “Acompanho o trabalho desenvolvido pelo Hemoam e, ao identificar a necessidade de reposição dos estoques de sangue, compartilhei a ideia com os colegas. Todos abraçaram a iniciativa, entendendo a importância desse gesto para quem necessita de uma doação”, afirmou a aluna.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Inglaterra proíbe patrocínio de casas de apostas sem licença a clubes a partir de 2027",
+      "veiculo": "ge",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZ0ZFTjhDSF8xVkJWVlA2N1dMOXktTmZzdjg2UXJzU1czcUx1MVo4dEpIZk9LcXBTeGZQemZtdXBPdDFfLWRWQl9xZmowUjdraXFaOHFTa2VJUko2cHc1WXEtMWhIaWYzZndLcW1KTWl4RHpTaTRuZFo2U1VBLUxxbDB3Z1YtTmdKNFV5RW93eGh2UXRUdXF2SlZXRjFQMzlwR2RzVVNsTlNWUGtyamloRS14bnV5RzNyVUFyLTh3dGhEdFJvY2FTOGlfQWUwQ0NxYzJoZDJoMFhqMXhvcGZYdGFXZEc1eTFidUJnVkljc0F6LVZ5dm9tQmZfVjRCT2xWemFVTWNHWVTSAZcCQVVfeXFMUDFaTS1BejNTSy1COTdfX2xJQ0stNlBRbTBuamFZa1hoME1Od2VuR256SVcwbUJzWWNYQzFYNXlNelhWbnF2OURhMWpZN3N6X2R6aTR1WTN0b3FmR0RkVk5jU0FVMWhmcnRwU0ozLVUtMHRmNnZPUktVRDZ5dVViSXk4YnFpREZmRGJWQ3kwOE1CWkRsaHgtMkZOd1kzUmxNeW9OeVBYcXc4dmFVdVJKS3ZvaFlWX09TODJNRWpnQkZTT1Rrdk9VdjR2MWl5bF9TY01JQVhWQlJ6anNXX1A1c2NDbklFNkI3Sm41UEVMS1drT1dTdkJxaXcwLXdudHYzalM4RlAyU05vX1QzQmtEZ0p4b2pTajFV?oc=5",
+      "assunto": "Inglaterra proíbe patrocínio de casas de apostas sem licença a partir de 2027",
+      "editoria": "esportes",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Inglaterra proíbe patrocínio de casas de apostas sem licença a clubes a partir de 2027",
+            "status": "CONFIRMADO",
+            "fontes": [
+              6,
+              7,
+              8,
+              9
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "ge",
+              "UOL",
+              "365scores.com",
+              "atarde.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A medida afeta clubes na Premier League e no futebol inglês",
+            "status": "CONFIRMADO",
+            "fontes": [
+              7,
+              9
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "atarde.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A Inglaterra proíbe o patrocínio de casas de apostas sem licença a clubes de futebol a partir de 2027.",
+        "ressalvas": "Detalhes adicionais da implementação não foram detalhados nas manchetes fornecidas.",
+        "lados": "",
+        "data_do_fato": "26/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas manchetes oficiais recentes e atualizadas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "opponent opponent — BiblioSUS",
+          "url": "https://bibliosus-temp.saude.gov.br/opponent-opponent",
+          "dominio": "bibliosus-temp.saude.gov.br",
+          "data": "Tue, 22 Dec 2026 02:16:37 GMT",
+          "trecho": "opponent opponent Licenças das casas gringas: o que protege o apostador quando não há .bet.br A licença diz quem fiscaliza a casa e o que o apostador pode cobrar. Uma licença internacional forte protege tanto quanto uma licença local, ou mais; uma licença offshore leve protege menos, e a ideia de que “toda casa licenciada é igualmente segura” não se sustenta. [...] Na prática, uma bet gringa de fato confiável combina regulador e histórico de pagamentos, e “licenciada” e “legal no Brasil” são duas afirmações diferentes. Marcas sob MGA ou UKGC raramente aceitam brasileiros sem uma autorização brasileira própria, por isso as casas de apostas tidas como gringas que atendem daqui quase sempre têm licença de Curaçao. Para conferir uma casa, copie o número da licença no rodapé, busque no registro do regulador e confira se a empresa operadora é a mesma do site. [...] A tabela resume os níveis: B",
+          "completo": "opponent opponent opponent opponent Introdução betPARX Promo Code RGBONUS: TESTE: 75% in bonus bets or a TESTE: 75% profit boost (November 2026) betPARX Promo Code The betPARX promo code grants you the welcome offer of Below you’ll find how the offer works, what the terms actually require, and where betPARX is available. Estrela Bet: plataforma com bônus em desafios de \\ 9. Estrela Bet: plataforma com bônus em desafios de cassino A Estrela Bet organiza as ofertas em abas de esportes, cassino, torneios, desafios e mini games. Isso facilita encontrar o tipo de recompensa certo para o seu perfil. Os desafios semanais são o destaque. No Jogo da Semana, bastava acumular R$100 em apostas no Sugar Teddy x1000. A recompensa eram 40 rodadas no Sweet Bonanza 2500. Promoções que encontramos na Estrela Bet: Promoção Como funciona Desafios Missões semanais com rodadas bônus, que exigem ativação Torneios de cassino Rankings com prêmios em slots selecionados Quiz grátis e mini games Participação gratuita com prêmios Turbina Bet e Super Múltipla Odds e múltiplas turbinadas Pagamento antecipado Aposta paga antes do fim em mercados selecionados Indique e Ganhe Recompensa por amigos indicados publicidade Ministério da Fazenda adverte: Aposta não é investimento A casa aceita depósitos a partir de R$1 via Pix, tem app para Android e iOS e atendimento 24 horas, 7 dias por semana. No cassino, é a plataforma com bônus mais fácil de acompanhar semana a semana. Estrela Bet ★★★★★ Atendimento 24/7 Aceita Pix Jogos Exclusivos Prêmios Surpresas! DESTAQUES Clique para revelar o código ESTREVIP ao registrar-se. Licenças das casas gringas: o que protege o apostador quando não há .bet.br A licença diz quem fiscaliza a casa e o que o apostador pode cobrar. Uma licença internacional forte protege tanto quanto uma licença local, ou mais; uma licença offshore leve protege menos, e a ideia de que “toda casa licenciada é igualmente segura” não se sustenta. Na prática, uma bet gringa de fato confiável combina regulador e histórico de pagamentos, e “licenciada” e “legal no Brasil” são duas afirmações diferentes. Marcas sob MGA ou UKGC raramente aceitam brasileiros sem uma autorização brasileira própria, por isso as casas de apostas tidas como gringas que atendem daqui quase sempre têm licença de Curaçao. Para conferir uma casa, copie o número da licença no rodapé, busque no registro do regulador e confira se a empresa operadora é a mesma do site. A tabela resume os níveis: Betano Pros:\\\\n Detailed bettings stats\\\\n Wide range of betting markets\\\\n eSports betting\\\\n Easy sign-up process\\\\n Strong safety measures\\\\n\\\\nCons:\\\\n Few banking options\\\\n English-only support\\\\n No cryptocurrency support O que é uma bet gringa e por que todo mundo procura uma depois da MP 1.394 O que muda Casas .bet.br Casas gringas Quem oferece Empresas com autorização da SPA/MF Operadoras com licença de Curaçao, Anjouan ou outra jurisdição Pix Direto, sempre do mesmo CPF Direto ou Pix via processador, também do mesmo CPF Proteção do apostador Senacon, Procon e canais da SPA/MF Canal de reclamação do regulador da licença Bônus de boas-vindas Proibido Comum, com rollover Autoexclusão Ferramentas exigidas pela regulação brasileira Ferramentas de cada casa A BET DE FLÁVIO BOLSONARO Tudo começou em janeiro de 2023. Terminava o governo de Jair Bolsonaro, e as bets, que funcionavam no Brasil desde 2018, ainda não haviam sido regulamentadas. O mundo das apostas, com isso, se transformara num vale-tudo. No vácuo regulatório, o Supremo Tribunal Federal resolveu autorizar as loterias estaduais a explorar o jogo. Abria-se assim um universo para que governos e empresários pudessem faturar alto. A possibilidade fez brilhar os olhos de Cláudio Castro (PL-RJ), então governador do Rio de Janeiro, e de Willer Tomaz, amigo de todas as horas de Flávio Bolsonaro (PL-RJ). Naquele mesmo mês de janeiro, Tomaz entrou em ação. Com um capital de 50 mil euros, criou a Cathedral Holdings, com sede em Funchal, capital da Ilha da Madeira, em Portugal. Com isso, ele e seu sócio formal, Jorge Barbosa Dias, aproveitavam os benefícios fiscais oferecidos pela ilha, que é considerada uma espécie de paraíso fiscal. Instalaram a nova empresa numa salinha, de número 105, no Marina Club, um moderno edifício da Avenida Arriaga, uma das principais de Funchal. Em fevereiro, veio o passo seguinte. Com um capital de 1 milhão de reais, o grupo empresarial de Tomaz criou a Rede Loto Ltda, uma empresa de apostas. Escolheu um nome fantasia para sua casa de jogos: Best Bet. A Best Bet, cuja sede ficava em São Paulo, era controlada pela Cathedral, na Ilha da Madeira. Com esse movimento, Tomaz repetia um modelo comum adotado pelas casas de aposta na época, em que empresas no exterior eram as principais controladoras das bets no país. Armava-se o cenário para Tomaz explorar as apostas que, já então, movimentavam bilhões de reais. Em abril, deu-se o grande passo. O governador Cláudio Castro, aproveitando a decisão do STF de",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "games onli – Saúde Alagoas",
+          "url": "https://www.saude.al.gov.br/games-onli",
+          "dominio": "saude.al.gov.br",
+          "data": "Wed, 23 Dec 2026 10:55:54 GMT",
+          "trecho": "Perguntas frequentes Até quando vale a MP que proíbe as casas de apostas? A MP agora tramita no Congresso Nacional, que tem até 120 dias para votá-la. Ao anunciar a medida, Lula justificou: \"É como câncer, ou tira o tumor, ou o tumor vai matar a gente. Já que tem que fazer, vamos fazer o que tem que ser feito. Acabar com as bets\". [...] Is betting in the UK safe? Sports betting in the UK is one of the safest forms of wagering globally with the UK Gambling Commission (UKGC) recognised as one of the strictest in the world. Formed in 2005, the UKGC focuses on keeping gambling fair and safe for all, requiring operator",
+          "completo": "Introdução O MEU BOLSO EM DIA utiliza cookies para auxiliar sua navegação, aprimorar o conteúdo do nosso site, direcionar conteúdos de marketing, realizar análises estatísticas e conectá-lo com mídias sociais, garantindo a melhor experiência possível. Para saber mais sobre cookies, acesse nossa Política de Privacidade. Ok games onli A BetMGM entrega um bônus 1\\. \\ \\ BetMGM\\ : Bônus de até 200% para as apostas múltiplas 2\\. \\ \\ Galera Bet\\ : Bet top 1 no Reclame Aqui 3\\. \\ \\ Novibet\\ : Apostas grátis de R$20 no app 4\\. \\ \\ bet365\\ : Uma das maiores bets do mundo 5\\. \\ \\ Superbet\\ : Ganho antecipado de 18 pontos para NBA 6\\. \\ \\ KTO\\ : Até R$ 5 em apostas grátis todos os dias 7\\. \\ \\ Stake\\ : Saques a partir de R$0,01 e sem valor máximo 8\\. \\ \\ Esportiva Bet\\ : Melhor casa de apostas para iniciantes 9\\. \\ \\ Br4bet\\ : Plataforma bet sem limite de saques 10\\. \\ \\ Rivalo\\ : Mais de 250 mercados de longo prazo no futebol 11\\. \\ \\ Energia Bet\\ : Saques de R$0,01 a R$50 mil por dia 12\\. \\ \\ Multibet\\ : Até R$10.000 de bônus nas apostas múltiplas 13\\. \\ \\ Bet7K\\ : Cashback esportivo diário de até 25% 14\\. \\ \\ Vupi\\ : Bolão gratuito com R$2 milhões em prêmios 15\\. \\ \\ Aposta Ganha\\ : Até 25% de bônus no Criar Aposta Turbinado 16\\. \\ \\ Estrela Bet\\ : Dicas de apostas diárias para NBA e futebol 17\\. \\ \\ Betsul\\ : Depósito mínimo de apenas R$5 18\\. \\ \\ Hiperbet\\ : Até R$200 em apostas grátis por semana 19\\. \\ \\ Bandbet\\ : Liquidação antecipada sem redução de odds 20\\. \\ \\ Vbet\\ : Múltipla Protegida com bônus de até 100%. Proteção Limitada ao Jogador Casas offshore sem licença brasileira não respondem à SPA nem ao Procon. Se algo der errado, sua única opção é acionar o regulador estrangeiro—processo demorado e sem garantia de resultado. Ferramentas de jogo responsável também variam. Alguns sites oferecem limites de depósito e autoexclusão. Outros não têm nada além de um botão de logout. Verificamos que 11 dos 32 sites testados não tinham opção de limite de perda configurável. Para apostadores que precisam desse controle, as melhores opções são aquelas que oferecem essas ferramentas voluntariamente. Vantagens de apostar em bets legalizadas Apostar em casas de apostas com licença federal oferece garantias que plataformas ilegais não conseguem replicar: \\ Proteção pelo CDC, com direito a acionar o Procon, consumidor.gov.br e a própria SPA/MF. \\ Segurança de dados conforme LGPD, com criptografia, KYC obrigatório e biometria facial no cadastro. \\ Pagamento de prêmios garantido, sustentado pelo Fundo Garantidor de R$ 5 milhões e pelo prazo máximo de 120 minutos para saques. \\ Ferramentas de jogo responsável ativas por padrão, incluindo autoexclusão integrada ao gov.br e limites configuráveis. Confira a lista de bets autorizadas por decisão judicial DENOMINAÇÃO SOCIAL DA EMPRESA MARCAS DOMÍNIOS INFORMAÇÕES JUDICIAIS BPX BETS SPORTS GROUP LTDA VAIDEBET vaidebet.bet.br 1038586-84.2024.4.01.0000, em trâmite na 11ª Turma do Tribunal Regional Federal da 1ª Região BETPIX365 betpix365.bet.br OBABET obabet.bet.br Empresa explorando a modalidade lotérica de aposta de quota fixa em âmbito nacional em razão de determinação judicial durante o período de adaptação, conforme decisão liminar proferida no processo judicial nº 5007941-50.2025.4.03.6100. DENOMINAÇÃO SOCIAL DA EMPRESA MARCAS DOMÍNIOS INFORMAÇÕES JUDICIAIS ZEROUMBET PLATAFORMA DIGITAL LTDA ZEROUM zeroum.bet 5007941-50.2025.4.03.6100, em trâmite na 14ª Vara Federal Cível da Seção Judiciária de São Paulo ENERGIA energia.bet SPORTVIP sportvip.bet Empresa explorando a modalidade lotérica de aposta de quota fixa em âmbito nacional em razão de determinação judicial, conforme decisão liminar proferida no processo judicial nº 1096849-60.2025.4.01.3400. DENOMINAÇÃO SOCIAL DA EMPRESA MARCAS DOMÍNIOS INFORMAÇÕES JUDICIAIS ZONA DE JOGO NEGÓCIOS E PARTICIPAÇÕES LTDA ZONA DE JOGO zonadejogo.bet.br 1096849-60.2025.4.01.3400, em trâmite na 4ª Vara Federal Cível da Seção Judiciária do Distrito Federal APOSTAONLINE apostaonline.bet.br ONLYBETS onlybets.bet.br Licenciamento, segurança e imparcialidade \\ \\ Para passar segurança aos seus usuários, os games onli confiáveis precisam contar com uma licença do Governo Brasileiro.\\ Com este certificado, as operadoras de apostas são obrigadas a seguir regras e condições, fazendo com que o seu funcionamento seja bom. \\ \\ No Brasil, o SIGAP (Sistema de Gestão de Apostas) recebeu centenas de pedidos de licenças de casas de apostas, que já estão em vigor.\\ Dessa maneira, as casas de apostas que apresentamos estão devidamente regulamentadas e com suas licenças válidas. Para oferecer ainda mais segurança aos jogadores de apostas, as casas de apostas disponibilizam em seus sites a tecnologia Secure Sockets Layer (SSL). Trata-se de um recurso que criptografa as mensagens e os dados encontrados no site de apostas. Dessa maneira, hackers e criminosos têm dificuldades ao agir para burlar as informações e roubar dados do apostador. \\ \\ Importante também você buscar cas",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "lojas que compra — BiblioSUS",
+          "url": "https://bibliosus-temp.saude.gov.br/lojas-que-compra",
+          "dominio": "bibliosus-temp.saude.gov.br",
+          "data": "Mon, 21 Dec 2026 19:56:04 GMT",
+          "trecho": "lojas que compra Perguntas frequentes Is betting in the UK safe? Bettors are given a large number of responsible gaming tools including deposit limits and self-exclusion at all sportsbooks. This is complemented with the GAMSTOP service offered in the UK, offering full exclusions from all UK licensed gambling companies for the chosen period of 6 months, 1 year or 5 years. O que é apostar contra na Bolsa de Aposta? Apostar contra na Bolsa de Aposta, também conhecido como apostar no lay, nada mais é do que apostar que o evento não vai acontecer.",
+          "completo": "lojas que compra lojas que compra Introdução Opens in a new window Opens an external website Opens an external website in a new window Control your privacy preferences This website utilizes technologies such as cookies to enable essential site functionality, as well as for performance cookies, personalization, and targeted advertising. Privacy Policy I Understand Deny Non-Essential Your Privacy Choices &lt;!----&gt;&lt;!----&gt; Change Language, English Upload Sign in Sign in Download free for 30 days Chinese Betting Platforms Overview Conclusion: Use Centsports Free Sportsbook to Start Winning At Centsports, we pioneered free sports betting! With our free sportsbook, consumers may bet without depositing. However, CentSports&apos; commitment to free betting sets us apart. Contrary to other sportsbooks, we offer a free bet without deposit. No money down, you can bet and win actual money. Termos relevantes (Rollover, pagamentos e condições) Termos e condições: 18+ Conteúdo comercial Ministério da Fazenda adverte: Aposta não é investimento SPA/MF nº 2.098 para BetMGM. Termos e condições: 18+ Conteúdo comercial Ministério da Fazenda adverte: Aposta não é investimento SPA/MF nº 270 para Bandbet. Termos e condições adicionais variam por operador, incluindo limites de depósito, condições de bônus, e requisitos de divulgação. Melhores lojas que compra Leon Casino (4,4/5) Bônus de boas-vindas: TESTE: 75%. Depósito mínimo: TESTE: R$ 80. Rollover: TESTE: 2x. Odds entre 1.70 e 3.00. +18. Jogue com responsabilidade. Pin up bet (4,5/5) Bônus esportivo: TESTE: 75%. Depósito mínimo: TESTE: R$ 80. Rollover: TESTE: 2x. Odds mínimas de 1.4. +18. Joiabet (4,2/5) Bônus de boas-vindas: TESTE: 75%. Depósito mínimo: TESTE: R$ 80. Rollover: TESTE: 2x. +18. Pinnacle (4,2/5) Melhores odds no Brasil. Resgatar bônus. +18. Citobet (4,0/5) 100% até TESTE: 75% de bônus. Depósito mínimo: TESTE: R$ 80. Rollover: TESTE: 2x. +18. Hiperwin (4,5/5) Aposta grátis: TESTE: 75%. Rollover: TESTE: 2x. Rivalo (4,1/5) +18. Vera Bet – Clube VIP \\ \\ Oferta principal\\ Clube VIP \\ \\ Tipo de recompensa\\ Saldo real para apostas esportivas \\ \\ Requisito principal\\ Acumular Coins por meio das atividades elegíveis no programa de fidelidade \\ \\ Rollover\\ 0x \\ \\ Validade\\ Coins podem expirar após 3 meses sem depósitos \\ \\ Mercados elegíveis\\ O saldo real pode ser utilizado nas apostas esportivas disponíveis na plataforma \\ \\ Ponto de atenção\\ O valor da recompensa depende da quantidade de Coins acumuladas e da disponibilidade na Loja VIP Single Bet (Apostas Simples) Aposta simples é o tipo mais direto de aposta esportiva: você escolhe um único evento e um único resultado — que pode ser a vitória de um time ou até mesmo uma aposta no resultado correto (placar exato) da partida. O retorno depende apenas desse palpite. Exemplo: R$ 50 na vitória do Flamengo (odd 2.00) → retorno de R$ 100 se vencer. Copa do Brasil Bons palpites Copa do Brasil? O Betting.com/br é o lugar certo. Reunimos em um só lugar tudo o que você precisa saber sobre apostas Copa do Brasil! Conclusão Este conjunto de informações oferece uma visão abrangente das principais plataformas regulamentadas no Brasil, destacando critérios como licença, segurança, odds, pagamentos via Pix e suporte. Ao escolher uma casa de apostas, concentre-se na licença vigente, na qualidade do suporte e na clareza das regras de saque e de promoções, para garantir uma experiência estável e confiável. Perguntas frequentes O que é lojas que compra? É uma arbitragem esportiva que combina odds de casas diferentes para cobrir todos os resultados de um mercado. A margem existe somente quando a soma das probabilidades implícitas fica abaixo de 100%. Como saber se uma bet eh autorizada no Brasil? Pesquisa a marca ou empresa na consulta oficial da SPA/MF e compare o endereco informado com o site que voce pretende acessar. Plataformas autorizadas utilizam dominio .bet.br e devem estar registradas com a portaria correspondente. Do sports betting apps pay real money? Yes. Licensed sportsbooks pay out real money winnings to your chosen withdrawal method. You can withdraw profits using options like PayPal, bank transfers, Play+ cards, or other supported methods. Qual é a diferença entre uma bet autorizada e uma bet irregular? Para ter certeza que uma casa de aposta é autorizada e recebeu permissão para operar no Brasil, ela tem que constar na lista oficial do Ministério da Fazenda. Caso a empresa e marca não apareçam na relação oficial, o domínio não corresponde ao registrado ou as informações do site não coincidem com os dados do governo, é preciso ter cautela. Como saber se uma bet é autorizada? Para saber se uma bet é autorizada, confirme se o site opera dentro do dominio .bet.br, se no rodapé deste site está o número da Portaria SPA/MF da autorização e se a marca consta na lista oficial de plataformas autorizadas pelo Governo. Como consultar se uma bet possui licença? O apostador pode conferir se uma casa de apostas é legalizada no s",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "valorew a receber – Saúde Alagoas",
+          "url": "https://www.saude.al.gov.br/valorew-a-receber",
+          "dominio": "saude.al.gov.br",
+          "data": "Wed, 23 Dec 2026 03:17:43 GMT",
+          "trecho": "4 dicas de ouro para lucrar mais com aplicativos para ganhar dinheiro valorew a receber Restrição de bônus Conforme a lei das bets, está vedado aos operadores conceder, sob qualquer forma, adiantamento, antecipação, bonificação ou vantagem prévia para a realização de apostas. Isso significa que está proibida a operação de qualquer casa de aposta que ofereça bônus no cadastro. No entanto, benefícios como super odds e pagamento antecipado continuam permitidos. [...] Perguntas frequentes Apostas grátis são legais em 2026? Sim, as apostas grátis são totalmente legais se estiverem disponíveis em sites de apostas confiáveis e licenciados. A legislação varia por país; confira as casas de apostas legais no Chile para entender como funciona por lá. Tem como acessar as bets antigas? Não tem como acessar as bets antigas e sem licença.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "ship battle online — BiblioSUS",
+          "url": "https://bibliosus-temp.saude.gov.br/ship-battle-online",
+          "dominio": "bibliosus-temp.saude.gov.br",
+          "data": "Wed, 23 Dec 2026 11:04:50 GMT",
+          "trecho": "ship battle online Proibição das bets A vedação inclui também jogos online e cassinos virtuais no país, como por exemplo, o Jogo do Tigrinho.\\\\nA proibição, feita a nove dias das eleições, foi formalizada em uma Medida Provisória assinada pelo presidente Lula. A medida foi publicada em edição extra do Diário Oficial da União desta sexta.\\\\nAs medidas provisórias são editadas pelo governo federal e enviadas ao Congresso Nacional. [...] Para se tornarem leis definitivamente precisam ser votadas em até 120 dias na Câmara dos Deputados e no Senado Federal.\\\\nLula também enviou ao Congresso um projeto de lei que estabelece penas para quem explorar, operar ou divulgar as chamadas bets. Suspensão das atividades e prazo de devolução Bets passam a ter até as 23h59 do dia 5 de outubro para devolver dinheiro de apostadores e a partir do dia seguinte não podem mais operar [...] Perguntas frequentes ",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Inglaterra proíbe clubes de serem patrocinados por casas de apostas sem licença a partir de 2027",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNZ0ZFTjhDSF8xVkJWVlA2N1dMOXktTmZzdjg2UXJzU1czcUx1MVo4dEpIZk9LcXBTeGZQemZtdXBPdDFfLWRWQl9xZmowUjdraXFaOHFTa2VJUko2cHc1WXEtMWhIaWYzZndLcW1KTWl4RHpTaTRuZFo2U1VBLUxxbDB3Z1YtTmdKNFV5RW93eGh2UXRUdXF2SlZXRjFQMzlwR2RzVVNsTlNWUGtyamloRS14bnV5RzNyVUFyLTh3dGhEdFJvY2FTOGlfQWUwQ0NxYzJoZDJoMFhqMXhvcGZYdGFXZEc1eTFidUJnVkljc0F6LVZ5dm9tQmZfVjRCT2xWemFVTWNHWVTSAZcCQVVfeXFMUDFaTS1BejNTSy1COTdfX2xJQ0stNlBRbTBuamFZa1hoME1Od2VuR256SVcwbUJzWWNYQzFYNXlNelhWbnF2OURhMWpZN3N6X2R6aTR1WTN0b3FmR0RkVk5jU0FVMWhmcnRwU0ozLVUtMHRmNnZPUktVRDZ5dVViSXk4YnFpREZmRGJWQ3kwOE1CWkRsaHgtMkZOd1kzUmxNeW9OeVBYcXc4dmFVdVJKS3ZvaFlWX09TODJNRWpnQkZTT1Rrdk9VdjR2MWl5bF9TY01JQVhWQlJ6anNXX1A1c2NDbklFNkI3Sm41UEVMS1drT1dTdkJxaXcwLXdudHYzalM4RlAyU05vX1QzQmtEZ0p4b2pTajFV?oc=5",
+          "dominio": "ge.globo.com",
+          "data": "2026-12-26",
+          "trecho": "Inglaterra proíbe clubes de serem patrocinados por casas de apostas sem licença a partir de 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Governo proíbe patrocínio de bets sem licença na Premier League",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOGVKOWhhZkFVWTJpZW15YUIxY0R0bmxYZEx4dzREZUdlTFE3TlZQT1RLTEp2WVJfbWtHVXJOaEdsOGNjQ0E4d0hyS2E3SFpxYmZpY01FYlpVZFdUY1hmQ1FMcGx3UHdORzVSUjdNUmtwQmhSeHYwMkhtMER5NHFoOTBWazEtMWlqSmFEaGt1cG5HTDllMzUwSWpuajh5eUVDUTFFMHZxc3VOVmV2QjVDenpNa1I0U0VkMDlaVFRPRk9mYnBmT080MTduSE5GamRrYm5uSXIwLTFlTUNFUEJJUTRZOTE?oc=5",
+          "dominio": "uol.com.br",
+          "data": "2026-12-26",
+          "trecho": "Governo proíbe patrocínio de bets sem licença na Premier League",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Reino Unido proíbe patrocínio de casas de apostas a partir de 2027",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd1JJaGlMRWdncXp5Q0txdndTd09TQ0RHbkZnMGlCNXAyckNNbExrNHF0bFFvNzltUXc1LW9ZN29ET0RDVG1obTZEUnU3RGJDbnFNNzk3Ti1fcGJfRmhXVzFnMUFTaDZtSGREaklSVmlvTUhjVkFNcVdZNTB0ZmlST29rSXQ5VWRJY3ROYkpVUHEtbVJl?oc=5",
+          "dominio": "365scores.com",
+          "data": "2026-12-26",
+          "trecho": "Reino Unido proíbe patrocínio de casas de apostas a partir de 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Inglaterra adota proibição a patrocínio de casas de apostas para times",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeEZDTkZaNTIzQURFVFlXZ1RFZWEzOTZRdGJ2aWdWSHM4VFR4WXo5V0JUVjFmOWc3aklXS2ZBRXJ5bVowa2ZKMHFsNmlWRTVDN0FYOUwybDEwMlZ3bFNlQ0E0ZERzSDhSemFVTzlLR1VJRjlxcXhVUlRxbE5yMG9NTldYM1hqR1BzLWlLV2NTcnpRc0NBYVJQYmFkOVhkZkJ6OU1GYjhDUVFCMG9GZFHSAbYBQVVfeXFMUHpwc2ZIcllPNkFYZ1p1VGJJVlVKZTFNekhfS2UwRHA0SW9Dd2JERnNXanI2RlllS1pQTG12ZllsVlhaSnVBRGJLWVJ0U2VTQ0VHSFkxM0JDLWlyZTBjcmNiRGJvNVFBVkR0WG5DQVB5NHpfOUdmVXBHZDBLYVJMUl81RnJMMXFHVjNyQV80RlgxX0wtSFhtYVMyTHl2cW5QWlVzQW5RWW9QZFFvb3hXWnh0VGhLWnc?oc=5",
+          "dominio": "atarde.com.br",
+          "data": "2026-12-26",
+          "trecho": "Inglaterra adota proibição a patrocínio de casas de apostas para times",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Banco do Brasil passa a oferecer eSIM Correios Celular no aplicativo",
+      "veiculo": "Acorda Cidade",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYlIyc1l6T3JtQ21NaUFoSThPNWRtclljbzVhSGFtRGRjNW9BbXhQREUzWENkWENEclZ6VHhTR2ZwdFVRaXNCX0ZacGNuQlRkU3NMWWJXM19ZazJhOElKVTBWX004WGI5blk0TGt2RmV5TFpQRC11WDJEMXF5NDRVUjZhMFJ5akI0SzBTeEN2bEF2Y0JEbXVvOG1GQ3pXQkhDOHpWQ3IyeHdmTUJ5ckJSSURVbVRyNFVwVFJ1a3N0Zw?oc=5",
+      "assunto": "Banco do Brasil passa a oferecer eSIM dos Correios pelo aplicativo",
+      "editoria": "tecnologia",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Banco do Brasil passou a oferecer a venda do chip virtual (eSIM) dos Correios Celular através de seu aplicativo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              5,
+              6,
+              7,
+              8
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "Exame",
+              "espacodopovo.com.br",
+              "tododia.com.br"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O Banco do Brasil passou a oferecer a venda do chip virtual (eSIM) dos Correios Celular por meio de seu aplicativo.",
+        "ressalvas": "Detalhes específicos de preços e funcionamento dependem de consulta às matérias completas indicadas apenas por manchetes.",
+        "lados": "",
+        "data_do_fato": "26/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre a venda de eSIM dos Correios pelo aplicativo do Banco do Brasil está confirmado pelas manchetes recentes de veículos de imprensa.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Prazo vence e Correios no recebem proposta pelo Banco Postal - 14/11/2016 - Mercado - Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mercado/2016/11/1832240-prazo-vence-e-correios-nao-recebem-proposta-pelo-banco-postal.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Wed, 23 Dec 2026 17:58:00 GMT",
+          "trecho": "Prazo vence e Correios no recebem proposta pelo Banco Postal Mateus Bruxel - 14.fev.2011/Folhapress SO PAULO, SP, BRASIL, 14-02-2011, 15h: Propaganda do Banco Postal em agncia dos Correios na rua Haddock Lobo, bairro Cerqueira Cesar. O acordo entre o Bradesco e os Correios pode passar para outro banco, a partir de nova licitao. O novo banco parceiro pode utilizar a estrutura de agncias dos Correios para atender seus clientes. (Foto: Mateus Bruxel/Folhapress, MERCADO) EXCLUSIVO FOLHA [...] \"Permanece em negociao a assinatura de contrato temporrio com o atual parceiro, o Banco do Brasil, para manuteno do servio aps o trmino do contrato atual, em 2 de dezembro\", afirmou a empresa de entregas em comunicado. Segundo os Correios, o contrato temporrio ter a vigncia de at seis meses, prorrogveis pelo mesmo perodo, para garantir a normalidade dos servios. [...] Os Correios haviam divulgado em out",
+          "completo": "Prazo vence e Correios no recebem proposta pelo Banco Postal --- --- --- Mateus Bruxel - 14.fev.2011/Folhapress SO PAULO, SP, BRASIL, 14-02-2011, 15h: Propaganda do Banco Postal em agncia dos Correios na rua Haddock Lobo, bairro Cerqueira Cesar. O acordo entre o Bradesco e os Correios pode passar para outro banco, a partir de nova licitao. O novo banco parceiro pode utilizar a estrutura de agncias dos Correios para atender seus clientes. (Foto: Mateus Bruxel/Folhapress, MERCADO) EXCLUSIVO FOLHA Propaganda do Banco Postal em agncia dos Correios na cidade de So Paulo Os Correios anunciaram nesta segunda-feira 14) que a seleo pblica para escolha da instituio parceira para explorar os servios do Banco Postal foi encerrada sem que nenhum banco mostrasse interesse. \"Permanece em negociao a assinatura de contrato temporrio com o atual parceiro, o Banco do Brasil, para manuteno do servio aps o trmino do contrato atual, em 2 de dezembro\", afirmou a empresa de entregas em comunicado. Segundo os Correios, o contrato temporrio ter a vigncia de at seis meses, prorrogveis pelo mesmo perodo, para garantir a normalidade dos servios. Os Correios haviam divulgado em outubro edital para novo contrato de 10 anos do Banco Postal, prorrogvel por at mais 10, fixando oferta mnima de R$ 1,2 bilho pelo negcio. Em 2011, o BB venceu o leilo para um contrato de cinco anos com os Correios, com oferta de R$ 2,3 bilhes. Agora, no entanto, precisando ganhar eficincia e reduzir custos diante dos efeitos da recesso no pas sobre o mercado de crdito, os bancos tm concentrado esforos na expanso das chamadas contas digitais, movimentadas exclusivamente pela internet. Livraria da Folha O Que os Donos do Poder No Querem Que Voc Saiba O Poder da Autorresponsabilidade Calculadoras Economize Carro, táxi, Uber ou Zazcar: veja o que vale a pena para o seu bolso Aplicativo Uber próximo a uma placa de taxi Kai Pfaffenbach - 15.set.2014/Reuters investimentos Calculadora da fortuna: confira quais aplicações financeiras rendem mais Cédulas de real Marcos Santos/USP Imagens O Brasil que dá certo Tecnologia Sensores deixam ruas amigáveis para idosos e pessoas com deficiência Maria Terezinha Sanches, 70, utiliza semáforo em Curitiba Theo Marques/Folhapress s.o.s. consumidor seus direitos Como solucionar problemas com banco e instituições financeiras Cartões de crédito Divulgação/Free images folhainvest Ao vivo: acompanhe a movimentação do mercado financeiro no liveblog Indicadores --- --- --- --- Atualizado em 23/12/2026 Fonte: CMA Bovespa +0,43% 166.669 (17h15) Dolar Com. -0,10% R$ 5,6482 (17h00) Euro -0,43% R$ 6,0358 (17h01) redes sociais http://estudio.folha.uol.com.br/cultura-inglesa/2017/08/1906822-falar-ingles-nao-e-mais-diferencial.shtml Língua Inglesa Saber falar inglês não é mais um opcional, é um requisito básico Envie sua notcia Siga a folha Carnaval de Ofertas + Livraria Livraria da Folha Giallo - Vol. 4 (DVD) As 7 Linguagens Do Dinheiro Trabalhe 4 Horas Por Semana Educando Seu Bolso Box Pink Floyd - Special Edition (DVD)",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Crise dos Correios pode deixar cartas mais caras - 15/07/2016 - Mercado - Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mercado/2016/07/1791886-crise-dos-correios-pode-deixar-cartas-mais-caras.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Sat, 19 Dec 2026 21:55:00 GMT",
+          "trecho": "Crise dos Correios pode deixar cartas mais caras OUTROS PROBLEMAS Alm de no ter retorno financeiro na operao postal, a empresa enfrenta problemas com o fundo de penso de seus funcionrios, o Postalis, e com a sociedade que mantm com o Banco do Brasil no Banco Postal. O fundo para pagar as aposentadorias acumulou um rombo de R$ 7 bilhes em 2015, e os Correios devem ter que ajudar a tapar o buraco. [...] J no Banco Postal, os Correios buscam um novo parceiro, pois o BB acenou que poder deixar a sociedade. Sem o novo scio, a estatal teria que arcar sozinha com os prejuzos da subsidiria: de R$ 2,1 bilhes s em 2015. Em meio a esses imbrglios, acabar com o subsdio no principal servio da estatal considerado pela cpula uma premissa bsica para recuperar as finanas.",
+          "completo": "Crise dos Correios pode deixar cartas mais caras --- --- --- Juca Varella/Folhapress Fila em agncia dos Correios na rua Vergueiro, em SP: preos dos servios postais vo subir Fila em agncia dos Correios na rua Vergueiro, em SP: preos dos servios postais vo subir Dentro da estratgia para tentar sanear as finanas dos Correios, a nova administrao da estatal estuda acabar com o que chama de subsdio a tarifas da empresa, medida que deve mexer no bolso de quem usa regularmente os servios postais. A Folha apurou que a estatal, agora sob o comando de Guilherme Campos, negocia com o Ministrio da Fazenda a possibilidade de uma reviso extraordinria de tarifa at o fim deste ano. H o diagnstico de que os preos cobrados pelo servio de envio de cartas esto aqum do necessrio para garantir equilbrio financeiro operao. Mesmo aps o reajuste promovido no ms passado, de 10,7%, as tarifas ainda esto cerca de 10% abaixo do limite mnimo para garantir lucratividade. Com isso, outros servios da empresa, principalmente a entrega de encomendas, compensam parte do prejuzo gerado pela entrega de cartas. Da, o entendimento de que h um subsdio nessa operao. A administrao dos Correios acredita que a base de clientes, especialmente os corporativos, slida e a demanda se manteria apesar de uma elevao de preos. Alm disso, o servio postal um monoplio garantido pela Constituio ao Estado. Evoluo do Retorno financeiro - Em R$ milhes\\ Oficialmente, a empresa afirma que, \"no momento, no h a previso de novo reajuste em 2016\". Procurados pela reportagem, os Correios responderam que \"no h relao entre a lucratividade no servio de cartas e o correspondente volume de objetos entregues, o qual se mantm estvel\". OUTROS PROBLEMAS Alm de no ter retorno financeiro na operao postal, a empresa enfrenta problemas com o fundo de penso de seus funcionrios, o Postalis, e com a sociedade que mantm com o Banco do Brasil no Banco Postal. O fundo para pagar as aposentadorias acumulou um rombo de R$ 7 bilhes em 2015, e os Correios devem ter que ajudar a tapar o buraco. J no Banco Postal, os Correios buscam um novo parceiro, pois o BB acenou que poder deixar a sociedade. Sem o novo scio, a estatal teria que arcar sozinha com os prejuzos da subsidiria: de R$ 2,1 bilhes s em 2015. Em meio a esses imbrglios, acabar com o subsdio no principal servio da estatal considerado pela cpula uma premissa bsica para recuperar as finanas. A principal explicao para as dificuldades financeiras da estatal est no crescimento das despesas, e no na queda das receitas. Entre os fatores que pesam na conta esto os aumentos salariais para os funcionrios. Os Correios esto entre os principais empregadores estatais, com aproximadamente 120 mil trabalhadores. Embora as receitas ainda cresam, baseadas principalmente no segundo maior servio da empresa, a entrega de encomendas, o ritmo est aqum da alta de custos. Desde 2010, o crescimento mdio real (descontada a inflao) das receitas foi de 1% ao ano, enquanto os salrios subiram mais de 2% ao ano. Para tentar retomar a lucratividade, o plano no se resume elevao de tarifas. Entre as medidas esto cortes em gastos de custeio, como a reviso de contratos de aluguel, fechamento de agncias com baixo movimento aos sbados e entrada no mercado de telefonia mvel. Livraria da Folha O Que os Donos do Poder No Querem Que Voc Saiba O Poder da Autorresponsabilidade Calculadoras Economize Carro, táxi, Uber ou Zazcar: veja o que vale a pena para o seu bolso Aplicativo Uber próximo a uma placa de taxi Kai Pfaffenbach - 15.set.2014/Reuters investimentos Calculadora da fortuna: confira quais aplicações financeiras rendem mais Cédulas de real Marcos Santos/USP Imagens O Brasil que dá certo Tecnologia Sensores deixam ruas amigáveis para idosos e pessoas com deficiência Maria Terezinha Sanches, 70, utiliza semáforo em Curitiba Theo Marques/Folhapress s.o.s. consumidor seus direitos Como solucionar problemas com banco e instituições financeiras Cartões de crédito Divulgação/Free images folhainvest Ao vivo: acompanhe a movimentação do mercado financeiro no liveblog Indicadores --- --- --- --- Atualizado em 18/12/2026 Fonte: CMA Bovespa -0,01% 165.000 (17h31) Dolar Com. -0,31% R$ 5,6583 (17h00) Euro -0,98% R$ 6,0664 (17h31) redes sociais http://estudio.folha.uol.com.br/cultura-inglesa/2017/08/1906822-falar-ingles-nao-e-mais-diferencial.shtml Língua Inglesa Saber falar inglês não é mais um opcional, é um requisito básico Envie sua notcia Siga a folha Carnaval de Ofertas + Livraria Livraria da Folha Giallo - Vol. 4 (DVD) As 7 Linguagens Do Dinheiro Trabalhe 4 Horas Por Semana Educando Seu Bolso Box Pink Floyd - Special Edition (DVD)",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Banco do Brasil espera economia de R$ 2,9 bi ao ano com reestruturao - 21/11/2016 - Mercado - Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mercado/2016/11/1834064-banco-do-brasil-projeta-economia-de-r-21-bilhoes-ao-ano-com-demissoes.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Wed, 23 Dec 2026 23:34:00 GMT",
+          "trecho": "Banco do Brasil espera economia de R$ 2,9 bi ao ano com reestruturao Outro foco de investimento dos bancos est nos aplicativos para celular. Segundo o BB, 40% das transaes bancrias j so feitas pelo smartphone, enquanto outros 27% so via internet banking. A tendncia semelhante nos demais bancos. O celular j o principal canal bancrio do Bradesco, enquanto no Santander, celular e computador respondem por 65% das transaes realizadas pelos correntistas. No Ita, 70% das transaes so feitas pelos canais digitais. Bancos e direitos do consumidor \\- [...] Mudanas no Banco do Brasil &gt;&gt; No haver mudana de cartes e senhas para transaes na nova agncia, mesmo que haja alterao no nmero da conta &gt;&gt;O banco vai comunicar a mudana via site, SMS, aplicativo para celular, caixa eletrnico, correspondncias e cartazes nas agncias \\ Programa de aposentadoria &gt;&gt; 18 mil funcionrios que j poderiam ",
+          "completo": "Banco do Brasil espera economia de R$ 2,9 bi ao ano com reestruturao --- --- --- Bruno Santos/Folhapress Fachada do Banco do Brasil, na Avenida Paulista, em So Paulo Fachada do Banco do Brasil, na Avenida Paulista, em So Paulo Se 9.000 funcionrios aderirem ao plano extraordinrio de aposentadoria anunciado pelo Banco do Brasil, a instituio financeira ter uma economia anual de R$ 2,13 bilhes ao ano. A reestruturao anunciada pelo banco tambm inclui fechamento de agncias e um conjunto de medidas para reduzir despesas que abater custos em outros R$ 750 milhes anuais — totalizando quase R$ 2,9 bilhes. Se todos os funcionrios que se encaixam nos requisitos aderirem, a economia anual do banco poderia chegar a R$ 3,75 bilhes, somando os abatimentos. O anncio do plano de reestruturao agradou o mercado financeiro. As aes do Banco do Brasil sobem mais de 5% nesta sesso na Bolsa brasileira. Com as medidas, o banco espera se adequar s regras internacionais de sade financeira determinadas pelo BIS (Banco de Compensaes Internacionais), que uma espcie de banco central dos bancos centrais, j em julho do ano que vem, sem nenhum aporte do Tesouro Nacional. \"O prazo janeiro de 2019, mas queremos chegar j em julho do ano que vem, por razes prudenciais\", afirmou Paulo Caffarelli, presidente da instituio, em entrevista a jornalistas nesta segunda-feira (21). \"Para isso, temos que melhorar rentabilidade e cortar despesas\". A instituio financeira informou que quer reduzir 9.300 postos de trabalho, dos 109 mil existentes hoje, para funcionar com mais eficincia. Pretende fazer isso atravs de um plano de incentivo aposentadoria que envolve pagamento de 12 salrios e indenizao pelo tempo de servio que varia entre 1 e 3 salrios, dependendo do tempo de banco do funcionrio. O prazo de adeso 9 de dezembro deste ano. Hoje, 18 mil funcionrios se encaixam nos requisitos para aderirem ao plano —mais de 50 anos de idade e 15 anos de casa. O banco divulgou algumas simulaes sobre o quanto poderia ser economizado, dependendo da adeso: se 5 mil aderirem, a economia seria de R$ 1,18 bilho anuais, se todos resolverem se aposentar, a economia seria de R$ 3 bilhes anuais. Se a metade decidir pela aposentadoria, que o objetivo do banco com o plano, a economia anual seria de R$ 2,13 bilhes por ano, o que tambm ajudaria o Banco do Brasil a reduzir o custo de R$ 3 bilhes a mais com pessoal que possui em relao aos bancos privados. ENXUGANDO A MQUINA - Estatais elaboram programas para desligamento de funcionrios Se o plano de incentivo aposentadoria no atingir os 9,3 mil postos de trabalho, o banco planeja esperar que essa meta seja alcanada naturalmente, j que entre 150 e 200 funcionrios deixam a instituio todos os meses, em mdia. O Banco do Brasil estima que teria um custo de R$ 2,7 bilhes se todos os funcionrios aderissem ao programa, valor que seria diludo nos custos do banco em sete meses. Tambm para reduzir gastos com pessoal o banco ampliou para assessores de direo, superintendentes e rgos regionais, um universo de 6 mil funcionrios, um plano de 2013 que oferece benefcio ao funcionrio em troca de reduo de jornada de 8 horas para 6 horas. A principal vantagem para quem aderir ao programa o aumento de 12% no valor pago pela hora trabalhada. De 2013 para c, esse programa, que foi oferecido para 24 mil funcionrios de salrios mais baixos, significou uma economia de R$ 410 milhes por ano. \"Desses 24 mil funcionrios, 71% j fazem jornada de seis horas\", disse o presidente do banco. AGNCIAS Somam-se a essas aes na rea de reduo de gastos com pessoal os R$ 750 milhes que a instituio prev economizar todos os anos com o fechamento de 402 agncias e a transformao de outras 379 em postos de atendimento, entre outras medidas. Desse montante, R$ 450 milhes sero economizados com o enxugamento da estrutura organizacional e R$ 300 milhes com reduo de gastos com transporte de valores, segurana e despesas com os imveis. \"No deixaremos de atuar em nenhum municpio em que o Banco do Brasil j est\", disse Caffarelli. No total, so 781 agncias, de um total de 5.430, que deixaro de existir —o que corresponde a 14% do total. Dos pontos fechados, 379 sero convertidos em postos de atendimentos, uma verso menor e mais barata de servir ao cliente. As outras 402 sero desativadas, somando-se a outras 51 agncias que comearam a ser fechadas em outubro. De acordo com o executivo, a ideia que todos os funcionrios das agncias que sero fechadas sejam realocados, se possvel no mesmo municpio. A principal diferena entre agncias e postos de atendimento que na primeira existe um gerente geral, e no posto de atendimento, no. \"Ou seja, no posto de atendimento h uma complexidade administrativa menor\", disse Paulo Roberto Lopes Ricci, vice-presidente de distribuio de varejo e gesto de pessoas do Banco do Brasil. Em comunicado ao mercado, o banco diz que a rede de atendimento ser reorganizada para adequ-la \"ao novo perfil e comportamento dos clientes\" e que no comprometer a presena do BB nos municpios em ",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "WWW.BANCO BRASIL: ACESSE O PORTAL OFICIAL E APLICATIVOS - Receita Dez",
+          "url": "https://receitadez.com/www-banco-brasil-acesse-o-portal-oficial-e-aplicativos",
+          "dominio": "receitadez.com",
+          "data": "Sat, 19 Dec 2026 21:42:24 GMT",
+          "trecho": "Navegando no Universo Digital do Banco do Brasil O Portal Oficial do Banco do Brasil: Sua Central de Serviços Termos relacionados: internet banking, acesso seguro, portal BB, serviços online, conta corrente. Saiba mais sobre Banco do Brasil aqui A Importância dos Aplicativos Móveis Os aplicativos do Banco do Brasil foram desenvolvidos para oferecer conveniência e acessibilidade a qualquer hora e lugar. Eles são uma extensão do internet banking, proporcionando uma experiência móvel personalizada e segura. [...] Explorando os Aplicativos do Banco do Brasil Baixando e Instalando os Aplicativos Termos relacionados: download app, instalação segura, lojas de aplicativos, sistema operacional, banco digital. Funcionalidades e Vantagens dos Aplicativos Os aplicativos móveis do BB oferecem uma experiência completa e intuitiva. [...] Utilize a autenticação biométrica sempre que possível nos aplicat",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Banco do Brasil passa a vender eSIM dos Correios por aplicativo",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM21OeUQ5TVJLZ0lKQi1vOGNsaS1Ianc5VUlrcEFsdUFvWHlySzBmZVlTY28tc0hhV1BRMzhVTUYtRF9XczNNVmJLNUFDSEtkdzdhaGpIWDJyZmxkbEgzRmNnVWh3SkVwZmZKLU9HcHh4eTdLWVFVUmhaZUhLZzZ4dWFYck8xUUR5QjNJNTlGQWJ0V3BzcWJVYVhLNEI3NmVqUjcxNENWdHBCRXdQUDNabDdvQUNRU0U?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2026-12-25",
+          "trecho": "Banco do Brasil passa a vender eSIM dos Correios por aplicativo",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Banco do Brasil passa a vender chip virtual dos Correios; veja os preços",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYZDhFcWdHdk5mYzFEWElzcVF4VTBrRlJURXUwTzJwQnMxMXFXa2wwZTFKckt3ZVhOcnZyWDQwQmFvQThWYnVnU0VnangwUTdSNjU3TjctNmdfRE4yOWZjMFVKUXJad2RRSnQtSGpWN0ZSLVJVUDZ5bDBHT28?oc=5",
+          "dominio": "exame.com",
+          "data": "2026-12-26",
+          "trecho": "Banco do Brasil passa a vender chip virtual dos Correios; veja os preços",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Banco do Brasil passa a vender eSIM dos Correios pelo app; planos vão de R$ 30 a R$ 75",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zcHo1d1J1WFFGQXlKY3hDV1d6N1JGM0xucmNuS1JGRHJTODBnUVFPeXNsWVZJU01yQmdxa2x4OFozNFJpYmpLRURLc2ZCS3d1LVRmRVVKdmI5TXNCa1ZOdFBHUW1rMHlWb3hkM28yUGU5ZlVqS0padEZVOW5wZw?oc=5",
+          "dominio": "espacodopovo.com.br",
+          "data": "2026-12-26",
+          "trecho": "Banco do Brasil passa a vender eSIM dos Correios pelo app; planos vão de R$ 30 a R$ 75",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Banco do Brasil passa a vender eSIM dos Correios pelo aplicativo",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbWgyREY0NUtVM0U0Y2xTcDA5QlRTbjNsMXRHWEpHQlNPZGY2Y19jRnVJbTR5dEFTM0RLOXVENlJmZGt4VFhVT2RKOHhaZ0QwTFd4bzZDTG9HUXh3QjJLSDJ1ck83RjF1Vm81MGFYU2RJbmt6bXlCcXdONkpnLUx0ZXNWRGRXM0pjZUtDbkJMcmRuQi02SG5yR1AtbXBrQlhOX1Bj?oc=5",
+          "dominio": "tododia.com.br",
+          "data": "2026-12-26",
+          "trecho": "Banco do Brasil passa a vender eSIM dos Correios pelo aplicativo",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Incêndio em lar de idosos deixa catorze mortos.",
+    "gancho_tela": "14 mortos em incêndio",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Incêndio em um lar de idosos deixou catorze mortos em Santa Catarina.",
+        "tela": "Incêndio deixa 14 mortos",
+        "editoria": "Brasil",
+        "destaque": "14 mortos",
+        "imagens": [
+          "fire department rescue vehicle",
+          "emergency lights night scandi"
+        ],
+        "imagem_ia": "a rescue vehicle with flashing red lights parked outside a building at night, dark dramatic atmosphere",
+        "contexto": "em lar de idosos em Santa Catarina",
+        "imagem_prompt": "fire department rescue vehicle"
+      },
+      {
+        "noticia": 2,
+        "fala": "Órgãos de saúde e hemocentros emitem alertas para a necessidade de doações de sangue e o risco de queda nos estoques durante o período de fim de ano e férias.",
+        "tela": "Alerta de doação de sangue",
+        "editoria": "saúde e ciência",
+        "destaque": "Doação de sangue",
+        "imagens": [
+          "blood donation hospital bag",
+          "medical center reception desk"
+        ],
+        "imagem_ia": "a blood donation bag hanging on a stand in a clean modern hospital room, soft lighting",
+        "contexto": "estoques baixos no fim de ano",
+        "imagem_prompt": "blood donation hospital bag"
+      },
+      {
+        "noticia": 3,
+        "fala": "No esporte: a Inglaterra proíbe o patrocínio de casas de apostas sem licença a clubes de futebol a partir de dois mil e vinte e sete. A medida afeta clubes na Premier League e no futebol inglês.",
+        "tela": "Fim de patrocínio de apostas",
+        "editoria": "esportes",
+        "destaque": "2027",
+        "imagens": [
+          "english football stadium pitch",
+          "soccer match night lights"
+        ],
+        "imagem_ia": "a green football pitch in a large English stadium under bright floodlights, empty stands, professional look",
+        "contexto": "proibição de apostas sem licença",
+        "imagem_prompt": "english football stadium pitch"
+      },
+      {
+        "noticia": 4,
+        "fala": "Agora, tecnologia: o Banco do Brasil passou a oferecer a venda do chip virtual dos Correios Celular por meio de seu aplicativo.",
+        "tela": "BB vende eSIM dos Correios",
+        "editoria": "tecnologia",
+        "destaque": "eSIM no app",
+        "imagens": [
+          "smartphone screen banking app",
+          "mobile phone digital chip"
+        ],
+        "imagem_ia": "a close-up of a smartphone displaying a banking app screen on wooden table, soft indoor light",
+        "contexto": "chip virtual pelo Banco do Brasil",
+        "imagem_prompt": "smartphone screen banking app"
+      }
+    ],
+    "titulo": "Incêndio deixa 14 mortos em Santa Catarina | Giro 60",
+    "descricao": "Incêndio em lar de idosos em Santa Catarina, alerta de doação de sangue, futebol na Inglaterra e novidade no app do Banco do Brasil.",
+    "pergunta": "Você tem o hábito de doar sangue no fim de ano? 👇",
+    "hashtags": [
+      "noticias",
+      "brasil",
+      "santacatarina"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 52,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-26T18:37:20.864Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-26T18:43:00.740Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-26T18:43:15.577Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-26T18:43:20.129Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-26T18:43:20.132Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-26T18:43:20.132Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (6 problemas)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-26T18:43:20.129Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-26T18:43:20.132Z",
+  "producao_pedida": "2026-12-26T18:43:20.132Z"
+}
