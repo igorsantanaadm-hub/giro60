@@ -1560,6 +1560,7 @@ import('../cloudflare/largada.mjs').then(L => {
   return filmagemComDefeito();
 }).then(async () => {
   await testeVideoSemTelegram();
+  await testeConferenciaYoutube();
   console.log('\n' + n + ' testes passaram.');
 }).catch(e => { console.error(e); process.exit(1); });
 
@@ -2093,4 +2094,35 @@ async function testeVideoSemTelegram() {
   await assert.rejects(c.videoNoTelegram({}, 'v.mp4', false, caiu), /sem conexão/, 'quem aprova é o Igor: sem mensagem não há botão');
   assert.strictEqual((await c.videoNoTelegram({}, 'v.mp4', true, async (m, x, a) => ({ message_id: m === 'sendVideo' && a.video === 'v.mp4' ? 7 : 0 }))).message_id, 7);
   n++; console.log('✅ produção: Telegram fora do ar não joga fora o vídeo aprovado');
+}
+
+// 26/12/2026: vídeo agendado no Buffer que não entrou no YouTube vira aviso, com o motivo, uma vez só
+async function testeConferenciaYoutube() {
+  const k = require('./conferencia');
+  const agora = new Date('2026-12-25T23:00:00Z');
+  const p = (id, quando, extra) => Object.assign({ id, roteiro: { titulo: 'T ' + id }, buffer_auto: { youtube: { id: 'b' + id, quando } } }, extra);
+  const falha = { quando: '2026-12-25T21:30:00Z', motivo: 'recusado' }, semPost = { buffer_auto: {}, buffer_falha: falha };
+  const pautas = [
+    p('erro', '2026-12-25T21:30:00Z'), p('foi', '2026-12-25T10:30:00Z'), p('sumiu', '2026-12-25T15:30:00Z'), p('rede', '2026-12-25T21:30:00Z'),
+    p('cedo', '2026-12-25T22:50:00Z'), p('futuro', '2026-12-26T10:30:00Z'), p('velho', '2026-12-10T10:30:00Z'),
+    p('semagenda', '', Object.assign({ redes: { instagram: { id: '1' } } }, semPost)),
+    p('cancelado', '', semPost), p('amao', '', Object.assign({ redes: { instagram: { id: '1' } }, buffer: { publica_em: 'x' } }, semPost)),
+  ];
+  const avisos = [], salvas = [];
+  const m = { avisar: async t => { avisos.push(t); }, youtube: async (_, q) => q === '2026-12-25T10:30:00Z',
+    buffer: async id => { if (id === 'brede') throw new Error('sem conexão'); return id === 'berro' ? { status: 'error', motivo: 'limite do canal' } : { status: 'sent' }; } };
+  const rodar = extra => k.conferir({}, pautas, x => salvas.push(x.id), agora, Object.assign({}, m, extra));
+  await assert.rejects(rodar({ avisar: async () => { throw new Error('Telegram caiu'); } }));
+  assert.ok(!pautas[0].youtube_conferido, 'aviso que não saiu não conta como avisado');
+  assert.deepStrictEqual((await rodar()).map(x => x.pauta.id), ['erro', 'sumiu', 'semagenda']);
+  assert.ok(avisos.length === 1 && /limite do canal/.test(avisos[0]) && /não aparece no canal/.test(avisos[0]) && /recusado/.test(avisos[0]));
+  assert.ok(pautas[1].youtube_conferido.ok && salvas.includes('foi') && !pautas[3].youtube_conferido, 'sem resposta: confere de novo depois');
+  assert.strictEqual((await rodar()).length, 0); assert.strictEqual(avisos.length, 1, 'avisa uma vez só');
+  assert.strictEqual(k.decidir({ buffer: { status: 'sent' }, noYoutube: null, minutos: 500 }).ok, true, 'sem a chave do YouTube vale o Buffer');
+  assert.strictEqual(k.decidir({ buffer: { status: 'scheduled' }, noYoutube: false, minutos: 30 }), null);
+  assert.ok(k.decidir({ buffer: { falhou: 'x' }, noYoutube: null, minutos: 25 * 60 }).problema, 'nunca desiste em silêncio');
+  // a coleta de números tem fila própria: na fila dos outros, o GitHub cancelava
+  const fila = a => (fs.readFileSync(path.join(c.RAIZ, '.github', 'workflows', a), 'utf8').match(/^  group: (\S+)/m) || [])[1];
+  for (const a of fs.readdirSync(path.join(c.RAIZ, '.github', 'workflows'))) if (a !== 'metricas.yml') assert.notStrictEqual(fila(a), fila('metricas.yml'), a);
+  n++; console.log('✅ YouTube: vídeo que não entrou no canal vira aviso com o motivo, e a coleta de números tem fila própria');
 }

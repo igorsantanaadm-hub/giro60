@@ -52,6 +52,7 @@ jobs:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           GIRO_WORKER_SECRET: ${{ secrets.GIRO_WORKER_SECRET }}  # recepção da Cloudflare
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}            # TikTok agendado sozinho pelo Buffer
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}          # confere se o vídeo entrou mesmo no canal (só leitura)
         run: node robo/cliques.js
 
       - name: Salvar pautas e offset
