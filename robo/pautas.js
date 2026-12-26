@@ -74,6 +74,7 @@ async function triagem(cfg, candidatos, usados, sistema = P.TRIAGEM) {   // sist
     id: { type: 'INTEGER' }, nota: { type: 'INTEGER' }, assunto: { type: 'STRING' }, editoria: { type: 'STRING', enum: cfg.editorias },
     violencia: { type: 'BOOLEAN' },
   }, required: ['id', 'nota', 'assunto', 'editoria', 'violencia'] } } }, required: ['itens'] };
+  const rendeu = require('fabrica/robos/aprender').licoesDoRobo(c, 'tema', { ativo: cfg.aprender !== false });   // o que o público mais viu: só desempata
   const notas = new Map();
   const LOTE = 60;
   let lotes = 0, falhas = 0;
@@ -81,6 +82,7 @@ async function triagem(cfg, candidatos, usados, sistema = P.TRIAGEM) {   // sist
     const parte = candidatos.slice(i, i + LOTE); lotes++;
     const pedido = 'EDITORIAS: ' + cfg.editorias.join(', ') +
       (usados.length ? '\n\nASSUNTOS JÁ USADOS NOS ÚLTIMOS GIROS:\n' + usados.slice(-40).map(u => '- ' + u.slice(0, 140)).join('\n') : '') +
+      rendeu +
       '\n\nMANCHETES:\n' + parte.map(x => '[' + x.id + '] (' + x.veiculo + ') ' + x.titulo).join('\n');
     try {
       const resp = await s.gemini(cfg, sistema, pedido, schema, 0.2, 'Triagem ' + lotes);
@@ -192,7 +194,7 @@ async function escrever(cfg, noticias, edicao, extra) {
       '. Cada uma TEM que ter a sua cena; a posição é a do impacto, como as outras.' : '') +
     // cartões (07/12/2026): nessas editorias a tela não tem foto; o destaque é obrigatório
     (edsCartao.length ? '\n\nCARTÃO (tela sem foto, com o destaque grande): editorias ' + edsCartao.join(', ') +
-      '. Nessas cenas, destaque e contexto são obrigatórios.' : '') + (extra ? '\n\n' + extra : '');
+      '. Nessas cenas, destaque e contexto são obrigatórios.' : '') + require('fabrica/robos/aprender').licoesDoRobo(c, 'abertura', { ativo: cfg.aprender !== false }) + (extra ? '\n\n' + extra : '');
   const nmax = Math.min(noticias.length, cfg.noticias_por_giro || 5);
   const sistema = P.ROTEIRO.replace('{MIN}', cfg.duracao_min_seg || 30).replace('{MAX}', cfg.duracao_max_seg || 75)
     .replace('{NMIN}', Math.min(cfg.noticias_minimo || 3, nmax)).replace('{NMAX}', nmax);
@@ -220,7 +222,7 @@ async function escreverViral(cfg, noticias, extra) {
   const edsCartao = Array.isArray(cfg.cartoes) ? cfg.cartoes : Object.keys(cfg.cartoes || {});
   const pedido = 'FECHAMENTO FIXO (já incluído pelo sistema, conte no tempo): "' + serie.fala + '"\n\n' + blocoNoticias(noticias) +
     (edsCartao.length ? '\n\nCARTÃO (tela sem foto, com o destaque grande): editorias ' + edsCartao.join(', ') +
-      '. Se escolher uma notícia dessas editorias, destaque e contexto são obrigatórios em TODOS os capítulos.' : '') + (extra ? '\n\n' + extra : '');
+      '. Se escolher uma notícia dessas editorias, destaque e contexto são obrigatórios em TODOS os capítulos.' : '') + require('fabrica/robos/aprender').licoesDoRobo(c, 'abertura', { ativo: cfg.aprender !== false }) + (extra ? '\n\n' + extra : '');
   const sistema = P.ROTEIRO_VIRAL.replace(/\{MIN\}/g, cfg.duracao_min_seg || 70).replace(/\{MAX\}/g, cfg.duracao_max_seg || 110);
   return arrumarRoteiroViral(await s.gemini(cfg, sistema, pedido, schema, 0.6, 'Roteiro do viral'), noticias);
 }
