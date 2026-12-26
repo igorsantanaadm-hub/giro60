@@ -17,10 +17,10 @@ on:
 permissions:
   contents: write            # para salvar dados/metricas.jsonl
 
+# Fila própria (26/12/2026): na fila "giro-dados" o GitHub guarda só UMA tarefa em espera, e o estoque de reserva, que roda no
+# mesmo horário, tirava a coleta da fila (cancelada de 23 a 25/12). Só este workflow grava metricas.jsonl e seguidores.jsonl.
 concurrency:
-  # 25/12/2026: fila própria. Na dos giros, o GitHub guarda só 1 em espera e a próxima derrubava a coleta (Giro 60 ficou sem números de 23 a 25/12).
-  # Ela só acrescenta em dados/metricas.jsonl e dados/seguidores.jsonl, e o "Salvar" já tenta de novo se outro robô gravar no meio.
-  group: metricas
+  group: giro-metricas
   cancel-in-progress: false
 
 jobs:

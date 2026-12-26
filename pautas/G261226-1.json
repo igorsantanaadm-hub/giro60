@@ -1,0 +1,977 @@
+{
+  "id": "G261226-1",
+  "criada_em": "2026-12-26T08:37:18.797Z",
+  "status": "video_aprovado",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2026-12-26T10:30:00.000Z",
+    "largada": "2026-12-26T08:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-26T17:37:18.797Z",
+  "tema": "Perdão de dívidas do MEI vai zerar débitos em 2027 · Como o calor extremo afeta saúde e economia · Onda de calor aumenta falta de luz no Brasil em dezembro · Finlândia suspeita de invasão de espaço aéreo pela Rússia",
+  "noticias": [
+    {
+      "manchete": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
+      "assunto": "Perdão de dívidas do MEI vai zerar débitos em 2027",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O cancelamento das dívidas de contribuição previdenciária do Microempreendedor Individual (MEI) será feito de forma automática e gratuita a partir de 1º de janeiro de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "independentes": 7,
+            "oficial": true,
+            "veiculos": [
+              "gov.br",
+              "clubedojornalismo.com.br",
+              "nn1.com.br",
+              "leiaaqui.com.br",
+              "Agência Brasil",
+              "portalnews.com.br",
+              "tribunadosertao.com.br",
+              "regiaonoroeste.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A medida vale para débitos vencidos até 13 de outubro de 2026 e está prevista na Lei Complementar nº 238/2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": true,
+            "veiculos": [
+              "gov.br",
+              "clubedojornalismo.com.br",
+              "nn1.com.br",
+              "leiaaqui.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "A estimativa da Procuradoria-Geral da Fazenda Nacional é de que quatro milhões de contribuintes tenham as dívidas perdoadas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": true,
+            "veiculos": [
+              "gov.br",
+              "clubedojornalismo.com.br",
+              "nn1.com.br",
+              "leiaaqui.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Quem continuar com o MEI ativo precisa manter o DAS-MEI de janeiro a junho de 2027 em dia para não perder o benefício.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "gov.br",
+              "clubedojornalismo.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O perdão de dívidas de contribuição previdenciária do Microempreendedor Individual (MEI) ocorrerá de forma automática e gratuita a partir de 1º de janeiro de 2027, alcançando cerca de quatro milhões de contribuintes com débitos vencidos até 13 de outubro de 2026, segundo órgãos oficiais.",
+        "ressalvas": "Os valores já pagos em dívidas perdoadas não serão devolvidos, e os contribuintes com o MEI ativo devem pagar as contribuições de janeiro a junho de 2027 para não perder o benefício.",
+        "lados": "",
+        "data_do_fato": "2027-01-01",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, oficial, amplamente confirmada por múltiplas fontes governamentais e jornalísticas sem contradições.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Perdão de dívidas do MEI será automático, sem solicitação e sem pagamento de taxas — Secretaria de Comunicação Social",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/perdao-de-dividas-do-mei-sera-automatico-sem-solicitacao-e-sem-pagamento-de-taxas",
+          "dominio": "gov.br",
+          "data": "Wed, 23 Dec 2026 13:39:56 GMT",
+          "trecho": "Perdão de dívidas do MEI será automático, sem solicitação e sem pagamento de taxas O cancelamento das dívidas de contribuição previdenciária do Microempreendedor Individual (MEI) será feito de forma automática e gratuita nos sistemas da Procuradoria-Geral da Fazenda Nacional (PGFN) a partir do dia 1º de janeiro de 2027. O perdão das dívidas — também chamado de remissão — está previsto na Lei Complementar nº 238/2026 e vale para débitos vencidos até 13 de outubro de 2026. O contribuinte não precisa fazer nenhum pedido nem pagar qualquer taxa para ter direito ao benefício. [...] • Microempreendedor: os contribuintes que continuarem com o MEI ativo precisam manter o DAS-MEI de janeiro a junho de 2027 (a serem pagas entre 20 de fevereiro e 20 de julho) em dia para não perder o benefício. Se não pagar, o perdão será cancelado e as dívidas voltam a ser cobradas. SEM TAXA, SEM BUROCRACIA – O pr",
+          "completo": "Notícias PROSPERA MEI Perdão de dívidas do MEI será automático, sem solicitação e sem pagamento de taxas perdao-MEI.png Quatro milhões de contribuintes deverão ter as dívidas perdoadas, segundo a estimativa da Procuradoria. Foto: Divulgação/Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte O cancelamento das dívidas de contribuição previdenciária do Microempreendedor Individual (MEI) será feito de forma automática e gratuita nos sistemas da Procuradoria-Geral da Fazenda Nacional (PGFN) a partir do dia 1º de janeiro de 2027. O perdão das dívidas — também chamado de remissão — está previsto na Lei Complementar nº 238/2026 e vale para débitos vencidos até 13 de outubro de 2026. O contribuinte não precisa fazer nenhum pedido nem pagar qualquer taxa para ter direito ao benefício. Ao todo serão quatro milhões de contribuintes que terão as dívidas perdoadas, segundo a estimativa da Procuradoria. O benefício abrange tanto os débitos inscritos em dívida ativa da União, cobrados pela Procuradoria-Geral da Fazenda Nacional, e que estão no Regularize, quanto os não inscritos, sob administração da Receita Federal do Brasil, que podem ser vistos no portal de serviços da Receita. O QUE SERÁ PERDOADO – Para conferir se a dívida é federal e será cancelada, o MEI pode acessar o portal Regularize, consultar o extrato detalhado do débito e verificar se aparece o código de receita 1573 (referente à contribuição previdenciária). “Se a dívida tiver esse código, ela será extinta automaticamente. O empreendedor não precisa fazer nada”, ressaltou o procurador-geral adjunto da Dívida Ativa da União e do FGTS da Procuradoria-Geral da Fazenda Nacional, Theo Lucas Borges. Atenção às regras para não perder o benefício • Ações na Justiça: quem estiver discutindo a dívida na justiça precisará desistir da ação, mas sem precisar pagar honorários advocatícios; • Valores já pagos: os valores já pagos em dívidas que foram perdoadas não serão devolvidos. • Microempreendedor: os contribuintes que continuarem com o MEI ativo precisam manter o DAS-MEI de janeiro a junho de 2027 (a serem pagas entre 20 de fevereiro e 20 de julho) em dia para não perder o benefício. Se não pagar, o perdão será cancelado e as dívidas voltam a ser cobradas. SEM TAXA, SEM BUROCRACIA – O procurador-adjunto lembrou que, devido ao feriado do ano novo e à posse presidencial o sistema vai precisar de um tempo para atualizar. A orientação é que o empreendedor aguarde até o dia 10 de janeiro de 2027 para conferir o extrato zerado no Regularize. “A PGFN e a Receita Federal trabalharão para implementar a remissão nos sistemas no dia 1º, com a máxima velocidade possível. Até o dia 10, o contribuinte pode entrar e conferir que houve a baixa dos débitos”, explicou Theo. O procurador-adjunto também alertou para que os contribuintes fiquem atentos a tentativas de golpe em nome da PGFN. “Para ter acesso ao benefício, não é preciso pagar nenhuma taxa, nem contratar advogado ou contador. Será tudo automático e gratuito”, reforçou. A PGFN orienta que, em caso de dúvida, nunca clique em links suspeitos. Proteja-se: • Acesse sempre diretamente o site www.regularize.pgfn.gov.br; • Não forneça dados pessoais ou bancários em aplicativos ou sites não oficiais; • Em caso de dúvida, entre em contato pelos canais oficiais de atendimento da PGFN; • Acesse também o portal de serviços. HISTÓRICO – O perdão das dívidas integra o Prospera MEI, conjunto de ações voltadas a quem trabalha por conta própria, instituído pela Lei Complementar nº 238, de 21 de outubro de 2026 (que alterou a Lei do Simples Nacional) e regulamentado pela Portaria Conjunta PGFN/RFB nº 740/2026. Na PGFN, o estoque de dívidas dos MEIs soma R$ 12,57 bilhões. Desse total, quase 86% (cerca de R$ 11 bilhões) são classificados como créditos de difícil ou impossível recuperação aos cofres públicos. Com a medida, o Governo Federal busca limpar o histórico fiscal dos pequenos empreendedores para que possam retomar o crédito e manter seus negócios formalizados, gerando renda e fomentando a economia.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Perdão de dívidas do MEI começa a valer em 2027 e terá regras específicas",
+          "url": "https://clubedojornalismo.com.br/politica/perdao-de-dividas-do-mei-comeca-a-valer-em-2027-e-tera-regras-especificas",
+          "dominio": "clubedojornalismo.com.br",
+          "data": "Wed, 23 Dec 2026 14:30:56 GMT",
+          "trecho": "Microempreendedores individuais (MEIs) com dívidas da contribuição previdenciária mensal terão, a partir de 1º de janeiro de 2027, perdão integral dos débitos ligados ao DAS-MEI, incluindo juros, multas e encargos legais. A medida vale para dívidas vencidas até 13 de outubro de 2026 e deve alcançar mais de quatro milhões de empreendedores, segundo o material de referência. [...] Quem pode ser beneficiado e quais dívidas entram no perdão Como a baixa será feita e qual é a condição para manter o benefício O cancelamento das dívidas será dividido conforme a situação do débito. Os valores já inscritos na Dívida Ativa da União serão identificados e baixados pela PGFN, inclusive pelo portal Regularize. Os débitos ainda não inscritos ficarão sob responsabilidade da Receita Federal, por meio de seus sistemas e do Portal de Serviços do órgão.",
+          "completo": "Microempreendedores individuais (MEIs) com dívidas da contribuição previdenciária mensal terão, a partir de 1º de janeiro de 2027 , perdão integral dos débitos ligados ao DAS-MEI, incluindo juros, multas e encargos legais. A medida vale para dívidas vencidas até 13 de outubro de 2026 e deve alcançar mais de quatro milhões de empreendedores, segundo o material de referência. A remissão tributária foi instituída pela Lei Complementar nº 238, de 21 de outubro de 2026 , e será aplicada automaticamente nos sistemas da Receita Federal do Brasil (RFB) e da Procuradoria-Geral da Fazenda Nacional (PGFN). Não haverá necessidade de pedido, cadastro ou pagamento de taxa para que o benefício seja concedido, na maior parte dos casos. Quem pode ser beneficiado e quais dívidas entram no perdão O alcance da medida é restrito aos débitos referentes à contribuição previdenciária mensal do MEI, parcela destinada ao Instituto Nacional do Seguro Social (INSS). O perdão não abrange tributos estaduais ou municipais, como ICMS e ISS, que continuam devidos quando houver esse tipo de obrigação no mesmo parcelamento. De acordo com a PGFN, podem ser contemplados contribuintes que já encerraram as atividades, deixaram de ser MEI e migraram para microempresa ou empresa de pequeno porte, foram excluídos do Simples Nacional ou desenquadrados do SIMEI após o vencimento da dívida, além de quem tem débitos parcelados, negociados, em cobrança administrativa ou judicial, suspensos ou garantidos. A medida também não depende de o empreendedor manter o CNPJ ativo em 2027. O benefício vale para pessoas naturais que estavam regularmente enquadradas como MEI na data de vencimento da obrigação, sem limite máximo de valor para a remissão. Como a baixa será feita e qual é a condição para manter o benefício O cancelamento das dívidas será dividido conforme a situação do débito. Os valores já inscritos na Dívida Ativa da União serão identificados e baixados pela PGFN, inclusive pelo portal Regularize. Os débitos ainda não inscritos ficarão sob responsabilidade da Receita Federal, por meio de seus sistemas e do Portal de Serviços do órgão. Segundo o procurador-geral adjunto da Dívida Ativa da União e do FGTS da PGFN, Theo Lucas Borges, a orientação é aguardar até 10 de janeiro de 2027 para consultar o extrato atualizado das dívidas. Quem continuar formalmente enquadrado como MEI, com CNPJ ativo na categoria, precisará manter em dia as contribuições dos seis primeiros meses de 2027 para não perder o perdão. A lei também não prevê restituição dos valores já pagos. O benefício alcança apenas os débitos ainda em aberto, mesmo quando estiverem parcelados, negociados, garantidos ou com exigibilidade suspensa. O perdão das dívidas integra o Prospera MEI , conjunto de iniciativas do governo federal voltado ao fortalecimento dos microempreendedores individuais, trabalhadores autônomos e pequenos negócios. Entre as medidas previstas para 2027, está o Pix MEI, com financiamentos de até R$ 5 mil e meta de beneficiar cerca de um milhão de MEIs até 2030.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Perdão de dívidas do MEI pela PGFN será automático, sem solicitação e sem pagar qualquer taxa — Ministério da Fazenda",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico-sem-solicitacao-e-sem-pagar-qualquer-taxa",
+          "dominio": "gov.br",
+          "data": "Tue, 22 Dec 2026 19:46:00 GMT",
+          "trecho": "Perdão de dívidas do MEI pela PGFN será automático, sem solicitação e sem pagar qualquer taxa A partir do dia 1º de janeiro de 2027, o cancelamento das dívidas de contribuição previdenciária do Microempreendedor Individual (MEI) será feito de forma automática e gratuita nos sistemas da Procuradoria-Geral da Fazenda Nacional (PGFN). O perdão das dívidas — também chamado de remissão — está previsto na Lei Complementar nº 238/2026 e vale para débitos vencidos até 13 de outubro de 2026. O contribuinte não precisa fazer nenhum pedido nem pagar qualquer taxa para ter direito ao benefício. [...] O procurador adjunto lembrou que, devido ao feriado do ano novo e à posse presidencial o sistema vai precisar de um tempo para atualizar. A orientação é que o empreendedor aguarde até o dia 10 de janeiro de 2027 para conferir o extrato zerado no Regularize.",
+          "completo": "Notícias PROSPERA MEI Perdão de dívidas do MEI pela PGFN será automático, sem solicitação e sem pagar qualquer taxa A partir do dia 1º de janeiro de 2027, o cancelamento das dívidas de contribuição previdenciária do Microempreendedor Individual (MEI) será feito de forma automática e gratuita nos sistemas da Procuradoria-Geral da Fazenda Nacional (PGFN). O perdão das dívidas — também chamado de remissão — está previsto na Lei Complementar nº 238/2026 e vale para débitos vencidos até 13 de outubro de 2026. O contribuinte não precisa fazer nenhum pedido nem pagar qualquer taxa para ter direito ao benefício. Segundo a estimativa da Procuradoria, ao todo serão quatro milhões de contribuintes que terão as dívidas perdoadas. O benefício abrange tanto os débitos inscritos em dívida ativa da União, cobrados pela PGFN, e que estão no Regularize, quanto os não inscritos, sob administração da Receita Federal do Brasil que podem ser vistos no portal de serviços da Receita. O que será perdoado Para conferir se a dívida é federal e será cancelada, o MEI pode acessar o portal Regularize, consultar o extrato detalhado do débito e verificar se aparece o código de receita 1573 (referente à contribuição previdenciária). “Se a dívida tiver esse código, ela será extinta automaticamente. O empreendedor não precisa fazer nada”, enfatizou o procurador-geral adjunto da Dívida Ativa da União e do FGTS da PGFN, Theo Lucas Borges. Atenção às regras para não perder o benefício: • ações na Justiça : quem estiver discutindo a dívida na justiça precisará desistir da ação, mas sem precisar pagar honorários advocatícios; • valores já pagos: os valores já pagos em dívidas que foram perdoadas não serão devolvidos. • microempreendedor: os contribuintes que continuarem com o MEI ativo precisam manter o DAS-MEI de janeiro a junho de 2027, a serem pagas entre 20 de fevereiro e 20 de julho, em dia para não perder o benefício. Se não pagar, o perdão será cancelado e as dívidas voltam a ser cobradas. Sem taxa nem burocracia O procurador adjunto lembrou que, devido ao feriado do ano novo e à posse presidencial o sistema vai precisar de um tempo para atualizar. A orientação é que o empreendedor aguarde até o dia 10 de janeiro de 2027 para conferir o extrato zerado no Regularize. “A PGFN e a Receita Federal trabalharão para implementar a remissão nos sistemas no dia 1º, com a máxima velocidade possível. Mas com certeza, até o dia 10, o contribuinte pode entrar e conferir que houve a baixa dos débitos”, explicou Theo. O procurador também alertou para que os contribuintes fiquem atentos a tentativas de golpe em nome da PGFN. “Para ter acesso ao benefício, não é preciso pagar nenhuma taxa, nem contratar advogado ou contador. Será tudo automático e gratuito”, reforçou. A PGFN orienta que, em caso de dúvida, nunca clique em links suspeitos. Proteja-se: • acesse sempre diretamente o site www.regularize.pgfn.gov.br; • não forneça dados pessoais ou bancários em aplicativos ou sites não oficiais; • em caso de dúvida, entre em contato pelos canais oficiais de atendimento da PGFN; • acesse também o portal de serviços. Histórico O perdão das dívidas integra o Prospera MEI, conjunto de ações voltadas a quem trabalha por conta própria, instituído pela Lei Complementar nº 238, de 21 de outubro de 2026 (que alterou a Lei do Simples Nacional), e regulamentado pela Portaria Conjunta PGFN/RFB nº 740/2026. Na PGFN, o estoque de dívidas dos MEIs soma R$ 12,57 bilhões. Desse total, quase 86% (cerca de R$ 11 bilhões) são classificados como créditos de difícil ou impossível recuperação aos cofres públicos. Com a medida, o governo busca limpar o histórico fiscal dos pequenos empreendedores para que possam retomar o crédito e manter seus negócios formalizados, gerando renda e fomentando a economia.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "MEIs terão dívidas perdoadas a partir de 1º de janeiro de 2027 · NN1",
+          "url": "https://nn1.com.br/2026/12/23/meis-terao-dividas-perdoadas-a-partir-de-1-de-janeiro-de-2027",
+          "dominio": "nn1.com.br",
+          "data": "Wed, 23 Dec 2026 12:18:00 GMT",
+          "trecho": "MEIs terão dívidas perdoadas a partir de 1º de janeiro de 2027 · 4 min de leitura Os microempreendedores individuais (MEIs) que possuem dívidas relacionadas à contribuição previdenciária terão os débitos perdoados automaticamente, sem necessidade de solicitação ou pagamento de qualquer taxa. A Procuradoria-Geral da Fazenda Nacional (PGFN) realizará a baixa nos sistemas a partir de 1º de janeiro de 2027, conforme informou o Ministério da Fazenda. [...] A remissão, também conhecida como perdão de dívida, contempla débitos vencidos até 13 de outubro de 2026 e está prevista na Lei Complementar nº 238/2026. Segundo a estimativa da PGFN, aproximadamente quatro milhões de contribuintes serão beneficiados. Quais dívidas serão perdoadas? O benefício contempla dois tipos de débitos. O primeiro corresponde às dívidas já inscritas na dívida ativa da União, que são cobradas pela PGFN e podem ser cons",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Perdão de dívidas para MEIs começa em 1º de janeiro de 2027 – Leia Aqui",
+          "url": "https://leiaaqui.com.br/2026/12/23/dividas-previdenciarias-de-meis-serao-perdoadas-automaticamente-em-2027",
+          "dominio": "leiaaqui.com.br",
+          "data": "Wed, 23 Dec 2026 15:06:30 GMT",
+          "trecho": "As dívidas previdenciárias de cerca de 4 milhões de Microempreendedores Individuais (MEIs) serão perdoadas automaticamente a partir de 1º de janeiro de 2027. O cancelamento dos débitos vencidos até 13 de outubro de 2026 ocorrerá sem a exigência de taxas ou de qualquer solicitação por parte dos contribuintes.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ2VDT283NWNUbnF1RWVPVk1sMDdSbGFoaTFkNnBXOV84QXhVN1JSMmtiNTZKTjM5VWt6TEx5cDEybVdsY1BnRnhzZS1BTWNWOThfRHE4SHlNbHVjVkFNQVh0bW85OE9TMWV3Qzl3Y3ZuaENoeG1hNnNQMWNkbVhJa0djcDNkQ3hfMVNyQzl6ZVRoc3VrUU5ONGFJWWxGZVQ0Q2RUNmlnMGFFOENDYXhET3pEcjhDSEdmZHRQdGZwVjZXR2NG?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2026-12-25",
+          "trecho": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPelRKaTk4UGRiTlpWX1g0WW1GdDQ1NnlSTlYwUDdDTkg3LXdxRW1fVWstTVMtXzlVMnM3RHkza2FZTGJNOUlWT3pacHFtUjNVeHF3ejZ4ci1yRXVNcUFGSU8tSWJXS05kQlRUcFZYbDZRZ0Z0RTBRVGd0S2VYd1B0R1NlQWpreDYtQkdqVkIwRWducGNxa0dTUW9ETEZNVHNMR0RvVHR3V2VEdTZGSkxHYUw0WVR2SVpa?oc=5",
+          "dominio": "portalnews.com.br",
+          "data": "2026-12-25",
+          "trecho": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Perdão de dívidas do MEI: veja quais débitos serão cancelados em 2027",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbDVlMURQQ3FfWkxHRjVvSm1weXVKVHNyb1VuaXY2b0EtNi1fLUdPZ3oxZlVrMkg1T01WRlJIdjAtMnBEYkh2Zk8xSUNTVWcwN2VMWEZoR1hJSFczZmVDS3ZiS0ROTGhEZTRiSUh1a2N1R0V2WFEtX3cyZW45bVlkOHM4aWF0ckxwQmx6eVdFMHNpcExodE9rR19VdmF3czM2eDU1NXZScmwtVUF3TnNPNmo4bXVZUnNFcG5CMW1HWWdJRnR4UXZV?oc=5",
+          "dominio": "tribunadosertao.com.br",
+          "data": "2026-12-25",
+          "trecho": "Perdão de dívidas do MEI: veja quais débitos serão cancelados em 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Dívidas do MEI serão perdoadas a partir de 2027; veja regras",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOVFoYzFjaXZWSEZjMHVYUWs3QktyeVg1UjVUQmszbGRPN1I0UXNFdkJhN3V2dzhJLXFPcS1SMTk3eDdsdjFYc01KZXFaQXZTQ1ByT05LY1VuQlp2V0t4WVpla0tlNDVJNVhTeE01ek5TbHFscnlhc1JjdHRQU0lpbkd4UEw5YnppMkRZNWVwVnBnQUhGR0hNcmVHTHQ?oc=5",
+          "dominio": "regiaonoroeste.com",
+          "data": "2026-12-25",
+          "trecho": "Dívidas do MEI serão perdoadas a partir de 2027; veja regras",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Como o calor extremo afeta a saúde dos trabalhadores e a economia",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/26/como-o-calor-extremo-afeta-a-saude-dos-trabalhadores-e-a-economia.ghtml",
+      "assunto": "Como o calor extremo afeta saúde e economia",
+      "editoria": "saúde e ciência",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O verão de 2026/2027 começou oficialmente em 21 de dezembro e a previsão indica temperaturas acima da média histórica em quase todo o país.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "dw.com",
+              "Veja"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O calor extremo e o estresse térmico afetam a saúde dos trabalhadores e a economia, elevando riscos como desidratação, sobrecarga cardiovascular e queda de produtividade.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "dw.com",
+              "bonsfluidos.com.br",
+              "Veja",
+              "ig.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O Inmet emitiu alerta vermelho para áreas de Minas Gerais, Goiás, Bahia, Piauí, Rio de Janeiro e Tocantins devido ao calor extremo.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "bonsfluidos.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Um levantamento da Fiocruz e da UFBA estimou cerca de 120 mil mortes associadas ao calor extremo no país entre 2000 e 2019.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "bonsfluidos.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O início do verão de 2026/2027 é marcado por previsões de calor extremo em várias regiões do Brasil, o que afeta a saúde da população, a rotina de trabalhadores e a economia.",
+        "ressalvas": "Alguns dados específicos sobre mortalidade histórica dependem de levantamentos acadêmicos citados por veículos específicos.",
+        "lados": "",
+        "data_do_fato": "21/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas fontes oficiais e jornalísticas recentes sobre o início do verão e os impactos do calor extremo.",
+        "ajustes": [
+          "rebaixei \"O Inmet emitiu alerta vermelho para áreas de Minas…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Calor extremo afeta a saúde dos trabalhadores e a economia",
+          "url": "https://www.dw.com/pt-br/como-o-calor-extremo-afeta-a-sa%C3%BAde-dos-trabalhadores-e-a-economia/a-80271420",
+          "dominio": "dw.com",
+          "data": "Mon, 21 Dec 2026 20:45:47 GMT",
+          "trecho": "Como o calor extremo afeta a saúde dos trabalhadores e a economia Em capitais como Manaus, Palmas e Teresina, essas pausas podem corresponder a mais de 70% da jornada diurna, dependendo da intensidade do esforço físico. A necessidade de interromper ou adaptar as atividades diante do aumento das temperaturas traz desafios que vão além da saúde ocupacional, com possíveis consequências para a produtividade, a renda dos trabalhadores e os custos das empresas. [...] Mais cansaço e mudança na rotina de trabalho \"Em dias de calor, nossa produtividade cai muito. Ficamos mais cansados, tem pessoas que têm problema de pressão\", relata. \"Trabalho lá há quatro anos e, a cada ano que passa, parece que está fazendo mais calor. Fica mais complicado no verão.\" [...] Quanto o calor custa à economia? Em escala nacional, a redução da capacidade de trabalho provocada pelo calor em 2024 representou uma perda",
+          "completo": "Como o calor extremo afeta a saúde dos trabalhadores e a economia 21 de dezembro de 2026Trabalhador com o rosto oculto por chapéu empurra carrinho para transporte de carga em uma rua no centro do Rio de Janeiro Elineuza Gomes Ferreira, 40, trabalha como mototaxista em Manacapuru, no Amazonas. Todos os dias, às 7h, sai às ruas da cidade em busca de passageiros. Roda até as 13h, faz um intervalo para almoço e descanso e retoma as atividades das 16h até as 19h. Nos dias de calor, precisa lidar com o desconforto de usar calça jeans, camisa de manga longa, luvas, máscara, capacete e o colete da profissão. É justamente quando as temperaturas sobem, segundo Ferreira, que a procura por corridas aumenta. Nessas horas, ela diz que abre mão da pausa para não perder dinheiro. \"Continuo direto, porque senão não vou bater a meta diária\", conta. Ferreira é uma das milhares de pessoas que trabalham nas ruas e precisam lidar com as consequências das altas temperaturas sobre a saúde e a renda. Mesmo antes da chegada do verão, municípios brasileiros já registravam temperaturas acima dos 40°C, como Teresina, no Piauí. No Rio de Janeiro, a sensação térmica chegou aos 46°C em dezembro. O verão começa oficialmente em 21 de dezembro, em meio à fase de maior intensidade do fenômeno climático El Niño. O Instituto Nacional de Meteorologia (Inmet) prevê temperaturas acima da média em grande parte do país nos próximos meses. Trabalhar sob o calor, entretanto, tem se tornado mais difícil. Um estudo da Fundacentro, divulgado em novembro deste ano, analisou dados meteorológicos de 22 cidades brasileiras entre 1971 e 2024 e identificou um aumento no tempo de descanso necessário para a recuperação de trabalhadores expostos ao calor. Em situações de temperaturas extremas, os pesquisadores identificaram condições que exigiriam a suspensão das atividades por quatro a sete horas consecutivas. Em capitais como Manaus, Palmas e Teresina, essas pausas podem corresponder a mais de 70% da jornada diurna, dependendo da intensidade do esforço físico. A necessidade de interromper ou adaptar as atividades diante do aumento das temperaturas traz desafios que vão além da saúde ocupacional, com possíveis consequências para a produtividade, a renda dos trabalhadores e os custos das empresas. Mais cansaço e mudança na rotina de trabalho No Rio de Janeiro, o calor também significa mais trabalho para José Tadeu, de 43 anos, gari da Companhia Municipal de Limpeza Urbana há 16 anos. Com as praias cheias, aumenta a quantidade de lixo deixada pelos banhistas. Tadeu conta que já trabalhou sob sensação térmica superior a 40°C e percebe um aumento das temperaturas nos últimos anos. Apesar disso, afirma que consegue manter a produtividade fazendo pequenas pausas durante o expediente. \"A gente consegue, às vezes, parar um pouco na sombra. Mas o trabalho tem que acontecer, mesmo no calor\", diz. Já para o jardineiro Everton Martins da Silva, de 26 anos, o calor interfere diretamente no rendimento da equipe. Servidor público em Petrópolis, na região serrana, ele mora em Mesquita, na Baixada Fluminense, que também enfrenta altas temperaturas. Segundo Silva, mesmo em Petrópolis, onde as temperaturas são geralmente mais amenas, os termômetros chegam aos 35°C ou 36°C nos dias mais quentes. Para lidar com o calor, os trabalhadores fazem pausas por iniciativa própria, além do horário destinado ao almoço. \"Em dias de calor, nossa produtividade cai muito. Ficamos mais cansados, tem pessoas que têm problema de pressão\", relata. \"Trabalho lá há quatro anos e, a cada ano que passa, parece que está fazendo mais calor. Fica mais complicado no verão.\" O que é estresse térmico e como ele ameaça trabalhadores O organismo humano dispõe de mecanismos para manter a temperatura interna em torno de 37°C. Quando a quantidade de calor recebida do ambiente, somada àquela produzida pelo próprio corpo durante uma atividade física, ultrapassa a capacidade de dissipá-lo, ocorre o chamado estresse térmico, explica Vanusa Prestes Perini, médica de família e comunidade e docente do curso de medicina do Centro Universitário da Serra Gaúcha (FSG). Para regular a temperatura, o organismo aumenta a circulação sanguínea na pele e a produção de suor. Esse processo exige um esforço maior do coração para manter o fornecimento de sangue aos órgãos e, ao mesmo tempo, favorecer o resfriamento do corpo. Quando a exposição ao calor é prolongada, pode haver perda de água e sais minerais, desidratação e comprometimento das funções renal e cardiovascular. Para Gustavo Lenci Marques, cardiologista e professor de medicina da Pontifícia Universidade Católica do Paraná (PUCPR), é importante distinguir a sensação de calor dos sinais de que o organismo está tendo dificuldades para regular a temperatura. \"Sentir calor é normal, suar é normal. A água sai, evapora, reduzindo o calor do corpo. É justamente um mecanismo de defesa. Agora, quando a pessoa fica encharcada, esse suor não consegue evaporar e o calor está muito intens",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Como o calor extremo castiga o corpo e quem exige mais cuidado",
+          "url": "https://www.bonsfluidos.com.br/saude/onda-quente-ate-1o-de-janeiro-como-o-calor-extremo-castiga-o-corpo-e-quem-exige-mais-cuidado.phtml",
+          "dominio": "bonsfluidos.com.br",
+          "data": "Tue, 22 Dec 2026 16:16:41 GMT",
+          "trecho": "Onda quente até 1º de janeiro: como o calor extremo castiga o corpo e quem exige mais cuidado O Instituto Nacional de Meteorologia emitiu alerta vermelho para áreas de Minas Gerais, Goiás, Bahia, Piauí, Rio de Janeiro e Tocantins. Em suma, trata-se de um problema de saúde pública que costuma avançar sem alarde. Um levantamento da Fiocruz e da Universidade Federal da Bahia estimou cerca de 120 mil mortes associadas ao calor extremo no país entre 2000 e 2019, com oito em cada dez vítimas a partir dos 65 anos. Em geral, o desfecho envolve crises cardíacas ou respiratórias. [...] Para segurar a temperatura perto de 37°C, o organismo manda mais sangue para a pele e acelera o suor. Da mesma forma, o coração trabalha além da conta, enquanto rins e pulmões podem receber menos irrigação. Já em quem convive com pressão alterada, insuficiência cardíaca ou fragilidade renal, esse esforço extra derru",
+          "completo": "Onda quente até 1º de janeiro: como o calor extremo castiga o corpo e quem exige mais cuidado Temperaturas até 7°C acima da média acompanham o fim de ano e acendem o alerta para idosos, pressão e insolação calor A partir desta quarta-feira (23), o Brasil entra em um período de calor intenso que deve atravessar o Natal e chegar ao dia 1º de janeiro de 2027. Segundo previsões do ‘ Climatempo ‘, os termômetros vão subir até 7°C acima da média e encostar nos 40°C em várias cidades. No Rio de Janeiro , por exemplo, as máximas podem alcançar 38°C na quarta-feira (23), 39°C na véspera e no dia natalino, além de 40°C no sábado. Em Santa Catarina , Joinville , Jaraguá do Sul e Blumenau pode chegar a 39°C na quinta-feira (24), enquanto Florianópolis tende a bater 37°C. Por isso, o bloqueio não se restringe ao litoral. O interior de São Paulo , Minas Gerais e boa parte do Centro-Oeste também sentem o peso da massa quente. Sudeste: São Paulo, Rio de Janeiro, Minas Gerais e Espírito Santo . Centro-Oeste: Mato Grosso , Mato Grosso do Sul , Goiás e Distrito Federal . Sul: Paraná e Santa Catarina . Nordeste: interior da Bahia e áreas do extremo sul do Maranhão e sul do Piauí . Norte: trechos de Rondônia e do Tocantins . Por outro lado, o calorão não apaga totalmente a chance de água no céu. A umidade somada às altas temperaturas favorece pancadas isoladas à tarde, sobretudo no leste paulista, no Vale do Paraíba , em Santa Catarina e no Centro-Oeste. Além da chegada do verão na segunda-feira (21), um sistema de alta pressão em médios níveis da atmosfera empurra o ar para baixo e trava a formação de nuvens carregadas. Contudo, o impacto vai muito além da roupa suada ou do ar-condicionado no limite. O Instituto Nacional de Meteorologia emitiu alerta vermelho para áreas de Minas Gerais , Goiás , Bahia , Piauí , Rio de Janeiro e Tocantins . Em suma, trata-se de um problema de saúde pública que costuma avançar sem alarde. Um levantamento da Fiocruz e da Universidade Federal da Bahia estimou cerca de 120 mil mortes associadas ao calor extremo no país entre 2000 e 2019, com oito em cada dez vítimas a partir dos 65 anos. Em geral, o desfecho envolve crises cardíacas ou respiratórias. Para segurar a temperatura perto de 37°C, o organismo manda mais sangue para a pele e acelera o suor. Da mesma forma, o coração trabalha além da conta, enquanto rins e pulmões podem receber menos irrigação. Já em quem convive com pressão alterada, insuficiência cardíaca ou fragilidade renal, esse esforço extra derruba o equilíbrio rápido. Por isso, vêm episódios de desidratação, queda de pressão e insolação. Dessa forma, com o passar dos anos, o mecanismo da sede perde força. Então, esperar o idoso pedir água costuma ser tarde demais, por isso vale oferecer líquidos em pequenos goles ao longo do dia. Ademais, certos remédios também pedem atenção redobrada em dias abafados, segundo o Centro de Controle de Doenças dos Estados Unidos . E diuréticos, alguns anti-hipertensivos, antidepressivos, antipsicóticos e antialérgicos mais antigos entram nessa conta, mas, atenção, nunca se deve suspender o tratamento sem falar com o médico. Sinais de exaustão: fraqueza, tontura, dor de cabeça, náusea, cãibras e suor excessivo pedem sombra, roupa folgada, água e avaliação em unidade de saúde. Emergência médica: confusão mental, fala enrolada, desmaio ou convulsão exigem ligação imediata para o SAMU (192) e resfriamento da pele com água fria e ventilação até o socorro chegar.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Verão começa hoje e 2027 terá ondas de calor intensas. O que esperar e como se proteger | Veja Saúde",
+          "url": "https://saude.abril.com.br/medicina/verao-comeca-hoje-e-2027-tera-ondas-de-calor-intensas-o-que-esperar-e-como-se-proteger",
+          "dominio": "saude.abril.com.br",
+          "data": "Mon, 21 Dec 2026 16:09:10 GMT",
+          "trecho": "Verão começa hoje e 2027 terá ondas de calor intensas. O que esperar e como se proteger - IntroduçãoO verão deve registrar temperaturas acima da média histórica em quase todo o Brasil. O calor intenso exige cuidados especiais com a hidratação e a regulação térmica, principalmente para idosos e crianças, devido ao risco aumentado de sobrecarga cardiovascular e desidratação grave. - Principais Tópicos [...] - Temperaturas devem ficar até 2 °C a 3 °C acima da média histórica em diversas regiões do Brasil. - O calor extremo aumenta a sobrecarga cardiovascular e eleva o risco de arritmias, infartos e desmaios. - Idosos e crianças apresentam menor capacidade de regulação térmica e percepção de sede, exigindo atenção redobrada. - Sintomas como urina escura, dor de cabeça, cãibras e fadiga indicam estágios avançados de desidratação. [...] Os riscos do calor e das chuvas As altas temperaturas tam",
+          "completo": "Verão começa hoje e 2027 terá ondas de calor intensas. O que esperar e como se proteger Previsão indica tempo mais quente do que o normal em quase todo o país, além de mudanças nas chuvas; saiba os cuidados para manter a saúde Mulher com cabelos escuros e pele suada segura um leque branco aberto enquanto toca o próprio rosto com expressão de cansaço devido ao calor em parque ensolarado - IntroduçãoO verão deve registrar temperaturas acima da média histórica em quase todo o Brasil. O calor intenso exige cuidados especiais com a hidratação e a regulação térmica, principalmente para idosos e crianças, devido ao risco aumentado de sobrecarga cardiovascular e desidratação grave. - Principais Tópicos - Temperaturas devem ficar até 2 °C a 3 °C acima da média histórica em diversas regiões do Brasil. - O calor extremo aumenta a sobrecarga cardiovascular e eleva o risco de arritmias, infartos e desmaios. - Idosos e crianças apresentam menor capacidade de regulação térmica e percepção de sede, exigindo atenção redobrada. - Sintomas como urina escura, dor de cabeça, cãibras e fadiga indicam estágios avançados de desidratação. - Chuvas intensas trazem riscos indiretos à saúde, como elevação nos casos de dengue e leptospirose. - Este resumo foi útil? Resumo gerado por ferramenta de IA treinada pela redação da Editora Abril. O verão começa oficialmente nesta segunda-feira, 21, às 17h25. Com duração até março de 2027, a estação mais quente do ano deve trazer temperaturas acima da média histórica para quase todo o país. A análise é do Instituto Nacional de Meteorologia (Inmet), em parceria com o Centro de Previsão de Tempo e Estudos Climáticos (CPTEC/Inpe) e a Fundação Cearense de Meteorologia e Recursos Hídricos (Funceme). O cenário exige atenção aos efeitos das altas temperaturas sobre o organismo. A seguir, confira as previsões para cada região e entenda por que o cenário pode ser preocupante para a saúde. O que são ondas de calor? O Ministério da Saúde define que ondas de calor são eventos climáticos marcados por temperaturas muito altas , acima do esperado para determinada região e época do ano. Esses períodos podem durar dias ou semanas e são intensificados pelo aquecimento global. Nas cidades, o fenômeno é ainda mais perigoso devido ao efeito chamado ilha de calor , em que edifícios, concreto e asfalto retêm o mormaço. As altas temperaturas afetam toda a população, mas especialmente grupos vulneráveis, como idosos, crianças, pessoas com problemas renais, cardíacos, respiratórios ou circulatórios, gestantes e pessoas em situação de rua. O que esperar do clima em cada região A previsão do Inmet aponta para um verão mais quente na maior parte do Brasil e a principal diferença entre as regiões será vista na distribuição das chuvas. No Sudeste , a previsão indica chuva acima da média em todos os estados, com destaque para Minas Gerais, onde o volume pode ficar mais de 200 mm acima do normal. Além disso, as temperaturas devem ficar até 2 °C acima do esperado para essa época do ano. No Sul , as chuvas também devem se intensificar . Já as temperaturas devem ficar até 2 °C acima da média em parte do Paraná e até 1 °C acima em Santa Catarina. No Norte , a previsão indica chuva abaixo da média em toda a região, com déficits severos em grande parte do Pará e no norte do Tocantins. O Nordeste também deve ter padrão de chuvas abaixo da média no norte da região, mas acima da média no sul, mas todos os estados devem enfrentar temperaturas acima da média, com desvios acima de 2 °C . No centro do Maranhão , o desvio pode chegar a 3 °C . No Centro-Oeste , as temperaturas devem ficar mais de 2 °C acima da média em grande parte de Mato Grosso, no Pantanal e no centro de Mato Grosso do Sul. O padrão de chuvas deve ser irregular entre os estados. Os riscos do calor e das chuvas Somados ao calor, o tempo seco e a baixa umidade do ar aumentam problemas respiratórios e cardiovasculares, além de favorecer o ressecamento da pele, desconforto nos olhos, boca e nariz e dificuldade para dormir. O médico cardiologista Marcelo Franken, gerente de Cardiologia do Hospital Israelita Albert Einstein e diretor da Sociedade de Cardiologia do Estado de São Paulo (Socesp), explicou à VEJA Saúde o que acontece no organismo com a exposição ao estresse térmico causado por altas temperaturas. “O corpo mantém seu termostato entre 36 e 37 graus Celsius. Quando as temperaturas se elevam, são usados mecanismos para resfriamento, como por exemplo o suor. Em excesso e sem a adequada reposição de fluidos e eletrólitos, ele pode levar à desidratação e à insolação”, diz Franken. Este é um dos principais perigos em dias muito quentes, segundo o médico. “A desidratação leva à diminuição da pressão arterial, perda da capacidade de levar sangue com nutrientes para todos os tecidos e alterações de eletrólitos, como sódio e potássio, no sangue”, detalha. Entre as consequências do quadro, sonolência , confusão mental , desmaios , arritmias , insuficiência renal, acidente vascu",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Verão mais quente: como o calor extremo vai pesar na sua conta",
+          "url": "https://economia.ig.com.br/2026-12-21/verao-mais-quente--como-o-calor-extremo-vai-pesar-na-sua-conta.html",
+          "dominio": "economia.ig.com.br",
+          "data": "Mon, 21 Dec 2026 09:00:00 GMT",
+          "trecho": "Mas os efeitos do calor não irão parar por aí. As mudanças no volume de chuvas também preocupam o agronegócio, principalmente em regiões produtoras do Centro-Oeste e Sudeste. A falta ou o excesso de água pode prejudicar as lavouras, dificultar a colheita e reduzir a oferta de alguns alimentos. Quando isso ocorre, os preços podem subir nas prateleiras dos supermercados. [...] Calor aumenta o consumo de energia Com as temperaturas mais altas, é comum utilizar mais o ar-condicionado e o ventilador para aliviar o calor intenso. O problema é que o uso prolongado desses aparelhos aumenta o consumo de energia elétrica e pode deixar a conta mais cara no fim do mês. Para evitar gastos maiores, algumas atitudes simples podem ajudar: [...] Para evitar gastos maiores, algumas atitudes simples podem ajudar: - Prefira ventiladores quando possível: eles costumam consumir menos energia que o ar-condicio",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Calor extremo afeta rendimento e saúde de alunos e funcionários em escolas de Caucaia - Ceará - Diário do Nordeste",
+          "url": "https://diariodonordeste.verdesmares.com.br/ceara/calor-extremo-afeta-rendimento-e-saude-de-alunos-e-funcionarios-em-escolas-de-caucaia-1.3813014",
+          "dominio": "diariodonordeste.verdesmares.com.br",
+          "data": "Sun, 20 Dec 2026 12:00:24 GMT",
+          "trecho": "O calor intenso que atinge Caucaia, a segunda cidade mais populosa do Ceará, tem transformado a rotina de estudantes e profissionais da rede municipal de ensino. Em escolas da zona rural à litorânea, salas abafadas, ventiladores sem funcionamento e dificuldades de hidratação fazem parte de um cenário que afeta o bem-estar dos alunos e compromete até mesmo a concentração durante as aulas. [...] \"Há relatos de mal-estar e desmaios, problemas de saúde ligados à falta de hidratação e dificuldade de concentração, sobretudo no turno da tarde\", afirma o promotor. [...] Calor compromete rotina e aprendizagem A dificuldade se torna ainda maior nas turmas de tempo integral. Embora o período da manhã seja considerado mais suportável, a permanência dos estudantes durante a tarde provocam resistência. “Eles se recusam a ficar, aí ficam se queixando de dor, dor de cabeça, dor de barriga, que é pra pod",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Efeitos da onda de calor aumentam média diária de consumidores que ficaram sem luz no Brasil em dezembro",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQM0NMYlFpSVlyYjQyNkN4dzVWc2RON2tRTjhBYUhQUTJQQVdjLUJqdUF6Vlcyc2tkeEFobHgxRDhhYlJhMWJsREc5R0ZQZXlrdWpWc0RJdUxjaEd4UldZQXpaTEFTR0dVUVk0SjgwSG91QUJYcUIyaVBVcXpOYkY1dHJjVllueGxkZmtJMEIzN2V1UlU3TmtxRFFBanFjMEhtX0NodzkzNlRBbVRQMXV4d1BLR1FBR0xWSlQzM0thTXlkR3diWl9CeHY2d2daRnpVaWxnOG9KSlc0ZE1oNjNoX0MxbFcydE04amJkZ2FMRnRxcXFnbU4yTE5R0gGIAkFVX3lxTE5lenpmclZwTUJoNkg4cnNleDAwZkVKNFQxT3d1VGh1RkktQklUQlpybDlaZldsVXY0RTNhNFp1RW5GSlRvUno1OFlGaFdyLURVQjY2b2NKUXBMNFJqa1c4MGdCUW5IQy0xQTBucE81bnpfYmNrLVl2RE9RLXptcHkzUThXZ2VtMkM3amluNHRQbFBjb0taTUVtcUEzOVNiaEJaV1BFeXpNTmpyNF9pSTZBV1Y4MlgzcC1JbmIxUFczY1gtXzZLSVJ5OWFEazlwTEh1QnZtb1lMTWYwT2ZGa3BRc2c3ZXRWWC1zanhvLXRwV1FjZUNTRE1MdzNJbW9oRExOWFk2aDhPeA?oc=5",
+      "assunto": "Onda de calor aumenta falta de luz no Brasil em dezembro",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Uma onda de calor no Brasil em dezembro eleva o consumo de energia elétrica e causa falhas e falta de luz em algumas regiões, como Rio de Janeiro e São Paulo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br",
+              "euronews.com",
+              "aquirola.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Rio de Janeiro registrou mais de 41 mil casas sem luz e ativou pela primeira vez o nível 5 de alerta de calor.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "euronews.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "São Paulo registrou chuva forte que alagou a zona leste e deixou 201 mil imóveis sem energia elétrica após calor de 34,9°C.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O Operador Nacional do Sistema registrou recordes de demanda e consumo de energia elétrica devido ao calor em dezembro.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "aquirola.com.br",
+              "tvsimbrasil.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "A matéria [4] é de janeiro de 2014 e refere-se a um contexto antigo, portanto descolada do fato recente.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              4
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Folha"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Efeitos de onda de calor extrema em dezembro elevam o consumo de energia elétrica e provocam falta de luz e apagões em áreas como o Rio de Janeiro e São Paulo, segundo matérias recentes.",
+        "ressalvas": "A matéria [4] é de 2014 e trata de um evento antigo; o fato principal baseia-se nas ocorrências de dezembro de 2026 descritas nas demais fontes.",
+        "lados": "",
+        "data_do_fato": "22/12/2026 a 24/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas fontes recentes (dezembro de 2026), sem exageros ou extrapoladores.",
+        "ajustes": [
+          "rebaixei \"O Rio de Janeiro registrou mais de 41 mil casas se…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"São Paulo registrou chuva forte que alagou a zona …\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"O Operador Nacional do Sistema registrou recordes …\" (só 0 veículo reconhecido entre aquirola.com.br, tvsimbrasil.com.br)",
+          "rebaixei \"A matéria [4] é de janeiro de 2014 e refere-se a u…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Por que o calor recorde em SP virou temporal e apagão",
+          "url": "https://tvsimbrasil.com.br/sp/sao-paulo/infra/noticia/2026/12/23/por-que-calor-recorde-sp-terminou-temporal-apagao",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "Wed, 23 Dec 2026 04:48:39 GMT",
+          "trecho": "São Paulo registrou 34,9°C na terça-feira (22 de dezembro), o maior valor do ano, e horas depois viu chuva forte alagar a zona leste e deixar 201 mil imóveis sem energia elétrica. O mesmo padrão agora ameaça o país inteiro nos próximos dias. Uma onda de calor atinge pelo menos 15 estados e o Distrito Federal a partir da quarta-feira (23 de dezembro) e deve durar até 1º de janeiro, com temperaturas até 7°C acima da média histórica. [...] Por que o calor extremo termina em temporal? O aquecimento das águas do Pacífico equatorial ligado ao El Niño favorece justamente esse tipo de calor mais intenso, sobretudo a partir da segunda quinzena de dezembro. O fenômeno deve atingir o pico de força entre dezembro e janeiro, bem no meio do verão brasileiro. Quem mais sente o mesmo padrão Enquanto o Sudeste esquenta, o Sul do país deve registrar chuva até 200 mm acima da média no Rio Grande do Sul, no",
+          "completo": "São Paulo registrou 34,9°C na terça-feira (22 de dezembro), o maior valor do ano, e horas depois viu chuva forte alagar a zona leste e deixar 201 mil imóveis sem energia elétrica. O mesmo padrão agora ameaça o país inteiro nos próximos dias. Uma onda de calor atinge pelo menos 15 estados e o Distrito Federal a partir da quarta-feira (23 de dezembro) e deve durar até 1º de janeiro, com temperaturas até 7°C acima da média histórica. Os números acima não são recordes isolados. Marcam o início de uma sequência que o Centro de Gerenciamento de Emergências Climáticas já avisa que deve se repetir nos próximos dias. Por que o calor extremo termina em temporal? O calor sozinho não derruba árvore nem alaga rua. Segundo o meteorologista Cesar Soares, da Climatempo, a instabilidade nasce do choque entre o ar quente e úmido acumulado e sistemas de baixa pressão que chegam atrás da frente fria. O aquecimento das águas do Pacífico equatorial ligado ao El Niño favorece justamente esse tipo de calor mais intenso, sobretudo a partir da segunda quinzena de dezembro. O fenômeno deve atingir o pico de força entre dezembro e janeiro, bem no meio do verão brasileiro. Quem mais sente o mesmo padrão Enquanto o Sudeste esquenta, o Sul do país deve registrar chuva até 200 mm acima da média no Rio Grande do Sul, no oeste de Santa Catarina e no Paraná. O Brasil já vive esse contraste em outras frentes. Um levantamento recente mostrou chuva recorde numa região e seca histórica em outra, no mesmo período do ano. Publicidade O mesmo El Niño que turbina o calor em São Paulo já deixou mortos no Paraguai e provocou enchentes em outras partes do país. O mesmo fenômeno também eleva o risco de tornado no Sul neste mesmo período. O ponto em aberto São Paulo já investiu bilhões em obras contra enchente, e o alagamento voltou mesmo assim neste mês. Com a onda de calor nacional só começando, fica a pergunta de quanto desse investimento resiste a um verão com El Niño no pico.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Rio de Janeiro em alerta máximo de calor com mais de 41 mil casas sem eletricidade na véspera de Natal | Euronews",
+          "url": "https://pt.euronews.com/2026/12/24/rio-de-janeiro-em-alerta-maximo-de-calor-com-mais-de-41-mil-casas-sem-eletricidade-na-vesp",
+          "dominio": "pt.euronews.com",
+          "data": "Thu, 24 Dec 2026 14:50:34 GMT",
+          "trecho": "O Rio de Janeiro ativou, pela primeira vez, o nível máximo de alerta de calor, numa altura em que mais de 41 mil casas estavam sem luz. As temperaturas poderão ultrapassar os 40 graus durante o período de Natal, com as autoridades a alertarem para o agravamento da situação nos próximos dias. Pela primeira vez, o Rio de Janeiro ativou, na quarta-feira, 23 de dezembro, o nível 5 de alerta de calor, o mais elevado da escala criada pela prefeitura da cidade em 2024. [...] Muitos cariocas terão mais dificuldade a arrefecer as casas com ar condicionado ou ventoinhas, ou até mesmo no abastecimento de água, já que enfrenta o cenário inédito de calor extremo veio acompanhado de uma falha generalizada da energia elétrica. Mais de 41 mil casas estava sem luz no Rio de Janeiro nesta quinta-feira, véspera de Natal. Moradores de diferentes regiões da cidade relataram problemas no fornecimento desde a ",
+          "completo": "O Rio de Janeiro ativou, pela primeira vez, o nível máximo de alerta de calor, numa altura em que mais de 41 mil casas estavam sem luz. As temperaturas poderão ultrapassar os 40 graus durante o período de Natal, com as autoridades a alertarem para o agravamento da situação nos próximos dias. Pela primeira vez, o Rio de Janeiro ativou, na quarta-feira, 23 de dezembro, o nível 5 de alerta de calor, o mais elevado da escala criada pela prefeitura da cidade em 2024. Ao final da tarde, os cariocas receberam o alerta nos telemóveis. \"Calor 5 no Rio. Redobre a atenção com idosos, crianças e animais de estimação. Ofereça água, mantenha-os em local fresco e acompanhe os avisos\", lia-se na mensagem enviada pela Defesa Civil. O nível cinco é o último e o mais crítico de uma escala que mede o calor extremo. De acordo com o Instituto de Meteorologia brasileira, a máxima prevista para o dia de Natal é de 40ºC, com sensação térmica de 45ºC. A cidade atinge pela primeira vez este patamar, depois de uma subida progressiva das temperaturas já ter levado à ativação do nível 4 na terça-feira. O índice de calor, que combina a temperatura com a humidade no ar, ultrapassou os 44 graus durante pelo menos duas horas, cumprindo os critérios para a ativação do nível mais grave. A situação deverá agravar-se durante o período festivo que coincide com os primeiros dias de verão no Brasil. Segundo o Sistema Alerta Rio, as temperaturas máximas poderão ultrapassar os 40 graus entre esta quinta-feira, dia 24, e sábado, dia 26. O fenómeno atinge vários estados brasileiros e deve persistir até 1 de janeiro, dia de Ano Novo. O Natal vai ser de calor intenso na maior parte do país, com uma onda de calor que pode levar as temperaturas a até 7°C acima da média, escreve o G1. Além do calor típico do verão, as temperaturas extremas são ainda exarcebadas por influência do El Niño, marcado pelo aquecimento anormal das águas do Oceano Pacífico que altera o clima em várias partes do mundo. A ativação do nível 5 prevê a abertura de zonas climatizadas com acesso a água, incluindo parques, bibliotecas e vilas olímpicas. As autoridades também mandaram suspender todas as atividades consideradas de risco devido ao calor extremo, como a realização de eventos de média e grande dimensão e a interrupção do trabalho e atividades desportivas ao ar livre. Muitos cariocas terão mais dificuldade a arrefecer as casas com ar condicionado ou ventoinhas, ou até mesmo no abastecimento de água, já que enfrenta o cenário inédito de calor extremo veio acompanhado de uma falha generalizada da energia elétrica. Mais de 41 mil casas estava sem luz no Rio de Janeiro nesta quinta-feira, véspera de Natal. Moradores de diferentes regiões da cidade relataram problemas no fornecimento desde a quarta-feira, de acordo com o jornal O Globo. Os problemas no fornecimento de energia arrastam-se já desde o último fim de semana, quando um temporal atingiu a cidade. Ir para os atalhos de acessibilidade Notícias relacionadas",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Onda de calor faz consumo de energia elétrica disparar no Brasil; demanda atinge recorde histórico em dezembro – Aquirola",
+          "url": "https://aquirola.com.br/2026/12/23/onda-de-calor-faz-consumo-de-energia-eletrica-disparar-no-brasil-demanda-atinge-recorde-historico-em-dezembro",
+          "dominio": "aquirola.com.br",
+          "data": "Wed, 23 Dec 2026 02:05:43 GMT",
+          "trecho": "Onda de calor faz consumo de energia elétrica disparar no Brasil; demanda atinge recorde histórico em dezembro Jornal Nacional/ Reprodução A onda de calor fez o consumo de energia elétrica disparar no Brasil. A demanda atingiu o recorde histórico em dezembro, segundo o Operador Nacional do Sistema. [...] “Essas altas temperaturas realmente fazem com que a demanda, sobretudo por climatização, cresça muito. E aí todo o setor elétrico, na verdade, é afetado por isso”, afirma Clarice Ferraz, professora da UFRJ e diretora do Instituto Ilumina. Onda de calor faz consumo de energia elétrica disparar no Brasil; demanda atinge recorde histórico em dezembro Jornal Nacional/ Reprodução [...] LEIA TAMBÉM Tarifa hora certa: conta de luz terá cobrança por horário de consumo, decide Aneel Quais aparelhos mais gastam energia e fazem a conta de luz subir?",
+          "completo": "Onda de calor faz consumo de energia elétrica disparar no Brasil; demanda atinge recorde histórico em dezembro Jornal Nacional/ Reprodução A onda de calor fez o consumo de energia elétrica disparar no Brasil. A demanda atingiu o recorde histórico em dezembro, segundo o Operador Nacional do Sistema. O dono dessa roupa de Papai Noel ainda não apareceu. Enquanto isso, quem está na rua se defende como pode da força desse verão que mal começou. Na rua movimentada, estacionamento de pessoas em frente ao ventilador. De sombra em sombra os compradores vão se aguentando até usar o último recurso. E a gente acha que o pessoal da loja nem percebe. O leque, o chapéu, a sombra que nos acompanha, armas antigas contra temperaturas extremas. Nesta terça-feira (22), o Rio de Janeiro entrou em estágio 4, o penúltimo da escala de calor, com temperaturas a partir de 40ºC por pelo menos três dias consecutivos. É impressionante a quantidade de gente disposta a enfrentar o sol para fazer as compras em um dia de sol forte. Uma semana de Natal tão quente, os olhos estão nas ofertas, mas a mente está sempre viajando para um ambiente refrigerado. Os números comprovam que o ar-condicionado está ligado a todo vapor. O mês de dezembro já registra o maior consumo de energia de todos os tempos no Brasil. Pela primeira vez, a média de consumo ultrapassa os 90 mil megawatts médios. “Essas altas temperaturas realmente fazem com que a demanda, sobretudo por climatização, cresça muito. E aí todo o setor elétrico, na verdade, é afetado por isso”, afirma Clarice Ferraz, professora da UFRJ e diretora do Instituto Ilumina. Onda de calor faz consumo de energia elétrica disparar no Brasil; demanda atinge recorde histórico em dezembro Jornal Nacional/ Reprodução Há uma semana o calor provocou o dia de maior consumo de energia da história. Na terça-feira (15), o Brasil consumiu 98.311 megawatts médios. O dia anterior já tinha registrado o maior pico instantâneo de energia, a maior demanda em um único momento, às 11h43. A especialista alerta para os riscos de falhas e acidentes que esse nível de consumo representa. “Pode provocar uma explosão de transformador ou a própria instalação elétrica da residência está antiga, tá? Então ele não aguenta aquele pico de demanda e a gente está falando em um risco maior, inclusive de incêndios. Então, a gente precisa estar com a manutenção em dia e fazer os investimentos necessários para adaptação, para aguentar justamente esses picos de demanda”, diz Clarice Ferraz. GloboPop: clique para ver os vídeos do palco do Jornal Nacional LEIA TAMBÉM Tarifa hora certa: conta de luz terá cobrança por horário de consumo, decide Aneel Quais aparelhos mais gastam energia e fazem a conta de luz subir?",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Calor eleva consumo, e cresce risco de casos pontuais de falta de luz - 14/01/2014 - Mercado - Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mercado/2014/01/1397312-calor-eleva-consumo-e-cresce-risco-de-casos-pontuais-de-falta-de-luz.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Wed, 23 Dec 2026 08:47:00 GMT",
+          "trecho": "Calor eleva consumo, e cresce risco de casos pontuais de falta de luz De acordo com Castro, os reservatrios que abastecem as hidreltricas esto mais cheios do que em janeiro do ano passado e as usinas trmicas continuam em funcionamento, como forma de manter os nveis dos estoques de gua das hidreltricas. \"A Argentina de hoje no o Brasil de amanh. Existe a possibilidade de faltas de luz pontuais, sim, mas no por causas estruturais\", disse Castro, referindo-se ao apago de quase dez dias no pas vizinho no fim de 2013. [...] De acordo com boletim do ONS (Operador Nacional do Sistema Eltrico), o pas bateu seu recorde de gerao de energia na sexta-feira passada, ao registrar, s 14h39, produo de 79.962 MW, 0,05% mais que a marca anterior, do dia 4 de dezembro. Na sexta, os reservatrios das regies Sudeste e Centro-Oeste tinham 41,96% de sua capacidade - a mdia em janeiro de 2013 era de 37,46%. [...",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Brasil bate recorde de energia 3 vezes, mas conta de luz não sobe | TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/23/brasil-recorde-demanda-energia-conta-luz-nao-sobe",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "Wed, 23 Dec 2026 16:01:25 GMT",
+          "trecho": "O Brasil bateu recorde de demanda de energia elétrica três vezes em menos de um mês, e a conta de luz segue sem cobrança extra. O recorde mais recente, de 112,2 GW, foi registrado em 14 de dezembro pelo ONS. O ONS (Operador Nacional do Sistema Elétrico) monitora o consumo em tempo real no país. O recorde de 112,2 GW supera em 1,4 GW o anterior, de 110,8 GW, do dia 2 de dezembro. Antes disso, o pico já havia batido 110,1 GW em 24 de novembro. [...] Por trás da sequência está o calor que o TV Sim Brasil já explicou ser efeito do El Niño mais forte desde 1950, que elevou o uso de ar-condicionado no país inteiro. Termômetro de rua mostra 41°C em via pública durante onda de calor Por que a conta de luz não subiu junto A Aneel manteve a bandeira tarifária verde em dezembro, sem cobrança adicional ao consumidor. Nenhum mês de 2026 teve bandeira vermelha. [...] A explicação está no calendário da",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Finlândia suspeita de nova invasão de seu espaço aéreo pela Rússia",
+      "veiculo": "g1 Mundo",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/25/finlandia-suspeita-de-nova-invasao-de-seu-espaco-aereo-pela-russia.ghtml",
+      "assunto": "Finlândia suspeita de invasão de espaço aéreo pela Rússia",
+      "editoria": "mundo",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Um caça da Força Aérea da Finlândia interceptou e abateu um objeto não tripulado suspeito no centro do país.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br",
+              "Folha",
+              "dn.pt",
+              "UOL"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O objeto invadiu o espaço aéreo finlandês vindo da direção da fronteira com a Rússia.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br",
+              "dn.pt",
+              "dw.com",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "As autoridades finlandesas declararam que ainda investigam a origem exata e a natureza exata do artefato, sem confirmar se era um drone ou um míssil.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br",
+              "dn.pt",
+              "UOL"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Um caça da Força Aérea da Finlândia abateu um objeto não tripulado suspeito que invadiu o espaço aéreo do país na quarta-feira (23), vindo da direção da fronteira russa.",
+        "ressalvas": "As autoridades ainda apuram a origem exata e se o objeto era um drone ou um míssil.",
+        "lados": "",
+        "data_do_fato": "23/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por várias fontes confiáveis e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Caça finlandês abate objeto perto da fronteira com a Rússia | TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/23/caca-finlandes-abate-objeto-fronteira-russia",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "Wed, 23 Dec 2026 20:13:15 GMT",
+          "trecho": "Um caça F/A-18 Hornet da Finlândia interceptou e destruiu, na quarta-feira (23 de dezembro), um objeto não identificado que invadiu o espaço aéreo vindo da fronteira com a Rússia. A ação ocorreu por volta das 11h55, perto de Pihtipudas, no centro do país. [...] O radar detectou a invasão, mas as autoridades não confirmaram se o artefato era um drone ou um míssil. Segundo a Força Aérea, o abate aconteceu sobre Havukkamaki, área pouco povoada escolhida para reduzir o risco à população, sem relatos de feridos. A Guarda de Fronteira finlandesa informou estar em contato com Moscou e trata o caso como suspeita de violação do espaço aéreo. [...] Por que a Finlândia reforça a vigilância aérea A Finlândia reforça a vigilância porque vive a terceira onda de incidentes aéreos perto da Rússia desde que entrou na Otan, em 2023. O país tem 1.340 quilômetros de fronteira com o território russo e já hav",
+          "completo": "Um caça F/A-18 Hornet da Finlândia interceptou e destruiu, na quarta-feira (23 de dezembro), um objeto não identificado que invadiu o espaço aéreo vindo da fronteira com a Rússia. A ação ocorreu por volta das 11h55, perto de Pihtipudas, no centro do país. O radar detectou a invasão, mas as autoridades não confirmaram se o artefato era um drone ou um míssil. Segundo a Força Aérea, o abate aconteceu sobre Havukkamaki, área pouco povoada escolhida para reduzir o risco à população, sem relatos de feridos. A Guarda de Fronteira finlandesa informou estar em contato com Moscou e trata o caso como suspeita de violação do espaço aéreo. Por que a Finlândia reforça a vigilância aérea A Finlândia reforça a vigilância porque vive a terceira onda de incidentes aéreos perto da Rússia desde que entrou na Otan, em 2023. O país tem 1.340 quilômetros de fronteira com o território russo e já havia registrado drones que entraram por engano. A adesão veio meses depois da invasão russa da Ucrânia. Caças italianos da Otan abateram drones na Letônia e na Lituânia em agosto e setembro. A Rússia nega ameaçar os países nórdicos. Mas o episódio mostra como a região já trata qualquer objeto não identificado como ameaça militar real, não como erro de navegação. Os limites que a Otan testa no Báltico vêm gerando resposta militar concreta há meses, com a Finlândia agora dentro desse padrão. Publicidade \"A guerra é travada perto das nossas fronteiras, e sentimos os seus efeitos. O que aconteceu hoje demonstrou mais uma vez que permanecemos alertas e preparados em todos os momentos\", disse o presidente finlandês, Alexander Stubb. O primeiro-ministro Petteri Orpo reforçou o tom de normalidade operacional. \"As nossas autoridades demonstraram mais uma vez que estão sempre operacionais e que trabalham em conjunto de forma eficaz para proteger a Finlândia e a sua população\", declarou. Por trás da reação rápida está um projeto batizado de Nordic Air Power, que une Suécia, Noruega, Dinamarca e Finlândia num comando que já reúne cerca de 250 aeronaves de combate dos quatro países. A Finlândia opera hoje 61 F/A-18C/D e já encomendou 64 caças F-35A para substituir os Hornet. Na prática, a Finlândia não agiu sozinha. Respondeu dentro de um comando aéreo nórdico já formado e em expansão, que soma a sequência de incidentes que a Otan já registra em outras frentes da fronteira russa. Em reportagem da Reuters publicada em 18 de dezembro, o cientista político Mikkel Vedby Rasmussen, da Universidade de Copenhague, afirmou que \"os países europeus percebem cada vez mais que precisarão administrar parte de sua dissuasão por conta própria, sem os norte-americanos\". Os próprios países reconhecem, porém, que num conflito de grande escala ainda dependeriam de apoio militar dos Estados Unidos. O que acontece agora A Guarda de Fronteira prometeu atualizar as informações sobre a origem do objeto na quinta-feira (24 de dezembro). O ministro da Defesa, Antti Hakkanen, confirmou a abertura de apuração oficial sobre a violação territorial. A partir de 2027, a Finlândia passa a integrar de forma permanente a vigilância de defesa aérea e antimíssil da Otan, reforço que o país já vinha preparando antes do episódio registrado na quarta-feira (23 de dezembro).",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Rússia aumenta ataques à Ucrânia antes de trégua de Natal - 23/12/2026 - Mundo - Folha",
+          "url": "https://www1.folha.uol.com.br/mundo/2026/12/russia-intensifica-ataques-a-ucrania-e-mata-ao-menos-14-antes-de-tregua-de-natal.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Wed, 23 Dec 2026 08:26:00 GMT",
+          "trecho": "FINLÂNCIA ABATE DRONE QUE INVADIU SEU ESPAÇO AÉREO A Força Aérea declarou que imagens de radar mostraram uma aeronave não tripulada entrando no espaço aéreo finlandês vinda do leste, mas não especificou se isso significava que ela teria partido da Rússia, país com o qual a Finlândia compartilha uma fronteira de 1.340 km. [...] A Finlândia informou que monitorou a aeronave não identificada com caças por mais de 30 minutos antes de abrir fogo, sobre Havukkamaki, na região central do país —uma área pouco povoada, escolhida para minimizar riscos à população. Drones militares têm invadido repetidamente o espaço aéreo de países no flanco oriental da Otan durante a guerra da Rússia na Ucrânia; no mês passado, vários mísseis russos caíram na Polônia —um episódio classificado por Varsóvia como uma provocação de Moscou. [...] O ministro da Defesa, Antti Häkkänen, afirmou que autorizou o abate do o",
+          "completo": "A Rússia lançou novos mísseis e drones contra Kiev, capital da Ucrânia, e outras grandes cidades nesta quarta-feira (23) —horas antes de um cessar-fogo de Natal—, após uma noite de ataques intensos que deixaram pelo menos 19 mortos e dezenas de feridos. Na cidade de Zaporíjia, no sudeste do país —que tem sido alvo de ataques cada vez mais violentos nas últimas semanas—, nove pessoas morreram em investidas ocorridas durante a noite e a manhã, informaram as autoridades locais. A cidade fica próxima à linha de frente do conflito, que se estende por 1.250 quilômetros. O presidente Volodimir Zelenski afirmou que a Rússia lançou 76 mísseis, incluindo 36 mísseis balísticos, e 240 drones durante a noite e disparou, nesta quarta, uma nova leva de mísseis de cruzeiro em direção à Ucrânia. Segundo ele, a Rússia teve como alvo instalações de energia e logística, além de atingir a rotina nas cidades ucranianas. \"Às vésperas do cessar-fogo de Natal acordado, a Rússia demonstra sua maldade absolutamente insensata e seu desejo de destruir vidas\", escreveu Zelenski no X, instando os parceiros internacionais da Ucrânia a manifestarem seu apoio. \"Estes ataques não podem ser ignorados nem recebidos com silêncio.\" Zelenski também afirmou que conversou com o papa Leão 14 sobre ataques russos e que tratou das tréguas durante o período de festas e de uma nova troca de prisioneiros de guerra prevista para ocorrer em breve. Segundo o presidente ucraniano, os cessar-fogos —o primeiro entraria em vigor ainda nesta quarta-feira—poderiam servir de base para uma desescalada adicional do conflito. Ele acrescentou que agradeceu ao papa pelas condolências relacionadas aos bombardeios. Os ataques russos desta quarta-feira também atingiram instalações do Comitê Internacional da Cruz Vermelha (CICV) em Kiev, informou o ministro das Relações Exteriores da Ucrânia, Andrii Sybiha. Segundo o chanceler ucraniano, nenhum funcionário do CICV ficou ferido, mas um dos edifícios sofreu danos graves. O Comitê da Cruz Vermelha afirmou que \"condena energicamente\" ataque com drones contra sua sede em Kiev. O Ministério da Defesa da Rússia declarou, por meio de uma nota no Telegram, que atingiu diversos alvos —incluindo infraestruturas militares, energéticas e portuárias— em Kiev e Zaporíjia, bem como nas regiões de Odessa e Kherson. Horas depois, o Kremlin prometeu orquestrar uma resposta \"massiva e imediata\" caso a Ucrânia viole a trégua de Natal. Tanto a Ucrânia quanto a Rússia negam ter como alvo civis em suas operações militares. Segundo o Ministério das Relações Exteriores do Canadá na Ucrânia, um ataque de drone danificou um edifício que abriga alojamentos diplomáticos do pais na capital ucraniana. Todos os funcionários estão em segurança e foram localizados, informou a pasta. A ministra das Relações Exteriores do Canadá, Anita Anand, afirmou que o governo do país convocará o embaixador russo para condenar os ataques contra civis e infraestruturas civis na Ucrânia. \"Qualquer ameaça a missões diplomáticas e aos funcionários que nelas trabalham também é indefensável\", afirmou Anand. Em Kiev, o prefeito Vitali Klitschko informou que, na noite de terça, o corpo de uma pessoa foi encontrado no pátio de um prédio residencial severamente danificado. Segundo a polícia ucraniana, o saldo na capital, durante a noite, foi de cinco mortos e 20 feridos. Klitschko relatou que equipes de emergência trabalhavam para resgatar pessoas presas em um apartamento. Ele acrescentou que uma escola também foi atingida, e que o fornecimento de energia elétrica e água foi interrompido na cidade, que possui 3 milhões de habitantes. O prefeito afirmou ainda que, na manhã de quarta, a Rússia utilizou mísseis balísticos para atacar uma das pontes sobre o rio Dnipro, sem fornecer mais detalhes. Testemunhas ouvidas pela agência Reuters relataram ter ouvido diversas explosões, ocorridas em ondas sucessivas, em diferentes partes da cidade. Os ataques ocorreram poucas horas antes de entrar em vigor —às 18h de quarta, no horário de Brasília— o primeiro de uma série de três cessar-fogos de 48 horas durante o período de festas. Ambos os lados se comprometeram a respeitar essas tréguas. As ofensivas intensificaram-se, em particular, na região de Zaporíjia —que a Rússia pretende capturar—, com ataques quase diários contra a infraestrutura energética e civil, bem como contra pontes sobre o rio Dnipro, que atravessa todo o país. Na região de Dnipropetrovsk, no sudeste da Ucrânia, ataques de artilharia e drones russos deixaram três mortos. O governador regional, Oleksandr Hanzha, informou que duas pessoas morreram dentro de um carro, próximo à cidade de Synelnykove, e uma terceira pessoa foi morta perto da cidade de Nikopol. Ambas as áreas são alvos frequentes de ataques russos. FINLÂNCIA ABATE DRONE QUE INVADIU SEU ESPAÇO AÉREO Um caça da Força Aérea finlandesa abateu um suposto míssil ou drone sobre a região central da Finlândia nesta quarta, informaram as Forças Armadas do país —membro da Ota",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Força Aérea da Finlândia abate objeto suspeito em ação rápida e decisiva",
+          "url": "https://www.dn.pt/internacional/fora-area-da-finlndia-abate-aparelho-suspeito-de-ser-drone-ou-mssil",
+          "dominio": "dn.pt",
+          "data": "Wed, 23 Dec 2026 17:29:57 GMT",
+          "trecho": "Força Aérea da Finlândia abate aparelho suspeito de ser drone ou míssil A Força Aérea do país refere imagens de radar que dão conta de um aparelho que cruzou o espaço aéreo finlandês vinda do leste, segundo refere a agência de notícias. No entanto, as autoridades finlandesas não indicam se o aparelho suspeito foi lançado a partir da Rússia, com quem o país nórdico partilha uma fronteira de 1340 km. A Finlândia monitorizou o aparelho não identificado com caças durante mais de 30 minutos, antes de o abater sobre Havukkamaki, na região central do país.",
+          "completo": "Internacional Força Aérea da Finlândia abate aparelho suspeito de ser drone ou míssil Resumo gerado por IA, revisto pelos editores do DN. Um caça da Força Aérea da Finlândia, membro da NATO, abateu esta quarta-feira, 23 de dezembro, um aparelho suspeito de ser um drone um míssil no centro do país, noticia a Reuters, que cita o Exército finlandês. \"A Força Aérea Finlandesa agiu de forma rápida e decisiva para intercetar um objeto não tripulado suspeito que entrou hoje no nosso espaço aéreo\", informou o presidente finlandês Alexander Stubb, revelando que se encontra em curso uma investigação. \"Tenho estado em contacto com os nossos Aliados\", disse. \"Trava-se uma guerra perto das nossas fronteiras e estamos a sentir os seus efeitos. O dia de hoje serviu como mais uma demonstração de que nos mantemos, a todo o momento, em estado de alerta e preparados\", acrescentou na mensagem publicada nas redes sociais. A Força Aérea do país refere imagens de radar que dão conta de um aparelho que cruzou o espaço aéreo finlandês vinda do leste, segundo refere a agência de notícias. No entanto, as autoridades finlandesas não indicam se o aparelho suspeito foi lançado a partir da Rússia, com quem o país nórdico partilha uma fronteira de 1340 km. A Finlândia monitorizou o aparelho não identificado com caças durante mais de 30 minutos, antes de o abater sobre Havukkamaki, na região central do país. \"Hoje \\[quarta-feira], entrou no espaço aéreo finlandês um objeto voador, provavelmente não tripulado. A Força Aérea acompanhou o objeto desde a fronteira. Concedi às Força Aérea o direito de abrir fogo, nos termos da Lei de Vigilância do Espaço Aéreo, e as Força Aérea abateu o objeto numa zona segura\", explicou o ministro da Defesa finlandês, Antti Hakkanen . O responsável governamental garantiu que \"o sistema de vigilância territorial da Finlândia está a funcionar, e a segurança do povo finlandês continua a ser assegurada\".",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Finlândia abate objeto voador proveniente da Rússia",
+          "url": "https://www.dw.com/pt-br/finl%C3%A2ndia-abate-objeto-voador-proveniente-da-r%C3%BAssia/a-80289957",
+          "dominio": "dw.com",
+          "data": "Wed, 23 Dec 2026 21:03:29 GMT",
+          "trecho": "Finlândia abate objeto voador proveniente da Rússia Não foi esclarecido, entretanto, se o objeto carregava explosivos. A Força Aérea negou que houvesse perigo para civis ou ameaça militar. Espaço aéreo sob tensão A Finlândia, que partilha uma fronteira de 1.340 quilômetros com a Rússia, aderiu à Organização do Tratado do Atlântico Norte (Otan) em 2023, na esteira da invasão em larga escala da Ucrânia pela Rússia em 2022. [...] O país nórdico, banhado pelo mar Báltico, registrou este ano várias incursões de aparelhos aéreos não tripulados no seu espaço aéreo. Em 21 de novembro, um drone ucraniano atingiu, no golfo da Finlândia, o navio de carga russo Sparta II, alvo de sanções ucranianas e americanas e suspeito de transportar equipamento militar. No início do mesmo mês, outro ataque com um aparelho aéreo não tripulado visou um navio de guerra russo naquela região. [...] Espionagem do Krem",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Caça da Finlândia abate objeto vindo da fronteira com a Rússia",
+          "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/23/caca-da-finlandia-abate-objeto-vindo-da-fronteira-com-a-russia.ghtm",
+          "dominio": "noticias.uol.com.br",
+          "data": "Wed, 23 Dec 2026 19:58:38 GMT",
+          "trecho": "Forças aéreas da Finlândia abatem objeto vindo da fronteira com a Rússia Um avião de caça da Finlândia derrubou um objeto não tripulado que invadiu o espaço aéreo do país na região que faz fronteira com a Rússia nesta quarta-feira (23). O que aconteceu Um caça F/A-18 Hornet interceptou e destruiu o artefato. A ação ocorreu por volta das 11h55 (6h55 no horário de Brasília), a 20 quilômetros da localidade de Pihtipudas, que está na região da Finlândia Central. [...] As Forças Armadas rastrearam o objeto por um longo período. As Forças Aéreas decidiram derrubar o equipamento em uma área avaliada como de baixo risco para a população. Autoridades da Defesa investigam a origem da aeronave e a violação de soberania. O comandante da Força Aérea, major-general Timo Herranen, afirmou que o radar detectou a invasão, mas não confirmou se o artefato era drone ou míssil. [...] Tensão na fronteira com ",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Como sobreviver ao calor extremo sem ar-condicionado",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQajA4TkduSjg1clQtWUVfRkFfWmRNek5xWV9sR0VKVkF0UjFoOVdFLW1hcElacHdEZm1ZbkJqOEpQQTJGMkQwa1VIQllGVG1XN0RyUlAxUHFlZHNSMnh5cXhscTVha3NVbGg2b0tXRG9DVEdEUFM0RXpOZXZwTzNHUzlQUDRXU2pmZi04ZG5GNThwaEo0cXBNcHFRcDFIdTQxX25LZ2dVS0dJdTVMRWxmWWtR0gHAAUFVX3lxTFBOb3dkM1NkN1JNenotcGxWOHBpTVZEWS1RUEJhYktMTUZmV3E3RHZ6YkdNZGZSZHdjdjk3N0pVU1RndkJzTUo1SWJXcnJkUmtPN0hjWFNlQVBJNEp2UFNfMHJ4Uk9BS2NOTFhUakpKSms0SGVfZWREdkQwcUpnQ0pmRThQZURhbVZXaTZCZXdRc1pEY0cyRXVocWpSYUxXczBLTG5MNXNoWEd2SFVMZDRWdTJLSFZqaHJuaENBTUYyaA?oc=5",
+      "assunto": "Como sobreviver ao calor extremo sem ar-condicionado",
+      "editoria": "saúde e ciência",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Matérias e conteúdos abordam dicas e orientações sobre como lidar com períodos de calor extremo e como sobreviver a ele sem ar-condicionado.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "ig.com.br",
+              "Globo",
+              "Terra"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "Publicações trazem orientações e dicas sobre como enfrentar ondas de calor extremo e períodos quentes sem a utilização de ar-condicionado.",
+        "ressalvas": "A matéria da Rede Globo foca em insolação e desidratação, enquanto a do IG aborda o impacto do calor na economia e conta de luz.",
+        "lados": "",
+        "data_do_fato": "26/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias encontradas e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Verão mais quente: como o calor extremo vai pesar na sua conta",
+          "url": "https://economia.ig.com.br/2026-12-21/verao-mais-quente--como-o-calor-extremo-vai-pesar-na-sua-conta.html",
+          "dominio": "economia.ig.com.br",
+          "data": "Mon, 21 Dec 2026 09:00:00 GMT",
+          "trecho": "Calor aumenta o consumo de energia Com as temperaturas mais altas, é comum utilizar mais o ar-condicionado e o ventilador para aliviar o calor intenso. O problema é que o uso prolongado desses aparelhos aumenta o consumo de energia elétrica e pode deixar a conta mais cara no fim do mês. Para evitar gastos maiores, algumas atitudes simples podem ajudar: [...] - Aproveite a luz natural: abra janelas e cortinas durante o dia para evitar acender lâmpadas sem necessidade; - Use o ar-condicionado com consciência: mantenha portas e janelas fechadas enquanto o aparelho estiver ligado e escolha uma temperatura confortável; [...] - Prefira ventiladores quando possível: eles costumam consumir menos energia que o ar-condicionado; - Evite abrir a geladeira toda hora: isso faz o aparelho trabalhar mais para manter a temperatura interna; - Desligue aparelhos sem uso: televisores, computadores e outros ",
+          "completo": "Onda de calor coloca regiões do país em alerta O verão 2026/2027 começa neste dia 21 de dezembro e deve trazer temperaturas acima da média na maioria das regiões do Brasil . Com mais dias quentes, a tendência é que os consumidores utilizem por mais tempo aparelhos como ar-condicionado e ventiladores , o que pode aumentar o consumo de energia e pesar na conta de luz. Mas os efeitos do calor não irão parar por aí. As mudanças no volume de chuvas também preocupam o agronegócio , principalmente em regiões produtoras do Centro-Oeste e Sudeste. A falta ou o excesso de água pode prejudicar as lavouras , dificultar a colheita e reduzir a oferta de alguns alimentos. Quando isso ocorre, os preços podem subir nas prateleiras dos supermercados. Conforme previsões do Instituto Nacional de Meteorologi a (Inmet), entre os meses de dezembro de 2026 e fevereiro de 2027, as temperaturas devem ficar acima da média em grande parte do país. Em São Paulo , a previsão indica valores entre 0,6 °C e 1,5 °C acima do normal, com algumas áreas podendo ultrapassar essa diferença. O cenário está relacionado ao El Niño, fenômeno caracterizado pelo aquecimento das águas do Oceano Pacífico, que influencia a distribuição das chuvas e as temperaturas em diferentes regiões. Então, o verão pode registrar períodos de calor intenso, alternando com pancadas de chuva e tempestades. Calor aumenta o consumo de energia Com as temperaturas mais altas, é comum utilizar mais o ar-condicionado e o ventilador para aliviar o calor intenso. O problema é que o uso prolongado desses aparelhos aumenta o consumo de energia elétrica e pode deixar a conta mais cara no fim do mês. Para evitar gastos maiores, algumas atitudes simples podem ajudar: - Aproveite a luz natural: abra janelas e cortinas durante o dia para evitar acender lâmpadas sem necessidade; - Use o ar-condicionado com consciência: mantenha portas e janelas fechadas enquanto o aparelho estiver ligado e escolha uma temperatura confortável; - Prefira ventiladores quando possível: eles costumam consumir menos energia que o ar-condicionado; - Evite abrir a geladeira toda hora: isso faz o aparelho trabalhar mais para manter a temperatura interna; - Desligue aparelhos sem uso: televisores, computadores e outros eletrônicos não precisam ficar ligados quando ninguém está utilizando. Além disso, as condições das chuvas podem também influenciar a geração de energia nas hidrelétricas e a recuperação dos reservatórios. Por esse motivo, acompanhar a situação hídrica é importante durante o período. Falta ou excesso de chuva pode encarecer alimentos No campo , a preocupação é sobre a quantidade de água disponível para plantações . De acordo com o Inmet, o Centro-Oeste deve apresentar diferenças entre os estados. Mato Grosso tem uma previsão de chuvas abaixo da média em boa parte do território , enquanto Goiás , Distrito Federal e Mato Grosso do Sul podem registrar volumes próximos ou acima do normal. E no Sudeste , a previsão também indica chuvas acima da média em grande parte da região. Ainda que a água seja importante para o desenvolvimento das lavouras, o excesso de precipitação pode trazer problemas, sobretudo na hora de colher . Mas como isso chega ao bolso do consumidor? Quando a falta de chuva prejudica uma plantação ou o excesso de água atrasa a colheita, a quantidade de alimentos disponível para venda pode diminuir. Com menos produtos no mercado e a procura dos consumidores mantida, os preços podem aumentar. Ademais, as dificuldades no campo podem elevar os custos de produção , transporte e armazenamento. Esses gastos também podem ser repassados ao longo da cadeia até chegar ao supermercado e nos consumidores . Feijão e pastagens estão entre os pontos de atenção undefined feijão carioca Um dos alimentos que merece atenção é o feijão, um alimento que está diariamente nos pratos dos brasileiros. No Centro-Oeste, as chuvas frequentes no sul e leste de Goiás e no Distrito Federal podem prejudicar na qualidade dos grãos durante a colheita da primeira safra , prevista para janeiro. No Sudeste, a previsão de maior umidade no solo pode favorecer o desenvolvimento das plantações . Mesmo assim, o excesso de chuva em determinados períodos pode dificultar a retirada dos grãos do campo. Caso tenha perdas na produção ou problemas na qualidade, a oferta de feijão pode ficar menor, o que aumenta a pressão sobre os preços do produto. Isso não significa por si só que o alimento ficará mais caro, e sim que deve acompanhar nesses meses. As pastagens também entram nessa preocupação. Em São Paulo e na maior parte de Minas Gerais, a previsão de maior disponibilidade de água deve favorecer o crescimento do capim , garantindo mais alimento para o gado. Já no norte de Minas Gerais e em algumas áreas do Espírito Santo , a menor umidade do solo pode reduzir o crescimento das pastagens . Quando se tem menos capim disponível, os pecuaristas podem acabar precisando comprar ração e outros alimentos para manter os animais. Esse custo extr",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Insolação e desidratação: sintomas e o que fazer | Rede globo",
+          "url": "https://redeglobo.globo.com/rpc/noticia/insolacao-e-desidratacao-sintomas-e-o-que-fazer.ghtml",
+          "dominio": "redeglobo.globo.com",
+          "data": "Mon, 21 Dec 2026 20:26:51 GMT",
+          "trecho": "Quais os sintomas de insolação? Nos casos mais graves, aparecem respiração rápida e difícil, palidez, desmaio, fraqueza muscular, extremidades arroxeadas e convulsão. Quais os sintomas de desidratação? Boca seca, pouca urina, suor em excesso e, num estágio mais avançado, o corpo para de transpirar. Cansaço excessivo, tontura, dor de cabeça, fraqueza, náusea e mal-estar também indicam que o calor está pesando. Nesses casos, beba bastante líquido e procure a sombra ou um lugar mais fresco. [...] Como evitar insolação e desidratação? À noite, o calor também atrapalha. Veja como dormir no calor sem ar-condicionado e confira a programação da RPC. Perguntas frequentes Qual a diferença entre insolação e desidratação? A desidratação é a perda de água e sais do corpo. A insolação é mais grave: a temperatura do corpo passa de 40°C e o organismo não consegue mais se resfriar. A desidratação é uma d",
+          "completo": "Dor de cabeça, tontura, náusea, pele quente e seca e pulso rápido são os primeiros sinais de insolação. Se alguém passar mal no calor, leve a pessoa para a sombra, tire o excesso de roupa, ofereça água se ela estiver consciente e faça compressas frias. Em caso de confusão mental, desmaio ou convulsão, ligue 192. Adicione o Rede Globo aos Favoritos do Google Adicionar As orientações valem para esta semana. O calor no Paraná segue até o Natal, com temperaturas acima da média. O que é insolação? É quando a temperatura do corpo passa de 40°C e a transpiração deixa de funcionar, então o corpo não consegue mais se resfriar. A insolação é grave e pode matar, por isso o atendimento deve começar logo nos primeiros sinais. Quais os sintomas de insolação? O Ministério da Saúde lista estes primeiros sinais: - dor de cabeça; - tontura; - náusea; - pele quente e seca; - pulso rápido; - temperatura do corpo alta; - alterações na visão; - confusão mental. Nos casos mais graves, aparecem respiração rápida e difícil, palidez, desmaio, fraqueza muscular, extremidades arroxeadas e convulsão. Quais os sintomas de desidratação? Boca seca, pouca urina, suor em excesso e, num estágio mais avançado, o corpo para de transpirar. Cansaço excessivo, tontura, dor de cabeça, fraqueza, náusea e mal-estar também indicam que o calor está pesando. Nesses casos, beba bastante líquido e procure a sombra ou um lugar mais fresco. O que fazer em caso de insolação? A ideia é baixar a temperatura do corpo aos poucos: 1. Leve a pessoa para um lugar fresco, na sombra e ventilado. 2. Tire o máximo de roupa possível. 3. Se ela estiver consciente, deixe em repouso, recostada, com a cabeça mais alta. 4. Ofereça bastante água fria ou outro líquido sem álcool. 5. Borrife água fria pelo corpo, com delicadeza. 6. Faça compressas de água fria na testa, no pescoço, nas axilas e na virilha. 7. Assim que der, dê um banho frio ou enrole a pessoa em panos molhados. Quando ligar para o Samu? Nos casos graves, leve a pessoa direto ao hospital ou ligue para o Samu, no 192. Confusão mental, desmaio, convulsão e respiração difícil são sinais de urgência. Quem corre mais risco no calor? - crianças e idosos; - gestantes; - pessoas com doenças crônicas, como diabetes, pressão alta e câncer; - pessoas com a imunidade baixa; - quem toma remédio para pressão, diurético, antidepressivo ou antipsicótico. Como evitar insolação e desidratação? - Sol: evite ficar no sol entre 10h e 16h. - Água: beba líquido o dia todo, sem esperar a sede. Água, água de coco e suco natural são as melhores opções. - Álcool: cuidado com bebida alcoólica, que desidrata. - Roupa: leve, clara e folgada. Use chapéu e óculos de sol. - Pele: passe protetor solar com FPS 30 ou mais. - Esforço: diminua a atividade física nas horas mais quentes. Quem for se exercitar deve beber líquido antes, durante e depois. - Carro: evite ficar muito tempo dentro do carro em dia de sol. - Comida: prefira refeições leves, com frutas e verduras. À noite, o calor também atrapalha. Veja como dormir no calor sem ar-condicionado e confira a programação da RPC. Perguntas frequentes Qual a diferença entre insolação e desidratação? A desidratação é a perda de água e sais do corpo. A insolação é mais grave: a temperatura do corpo passa de 40°C e o organismo não consegue mais se resfriar. A desidratação é uma das principais características da insolação. Pode tomar banho gelado com insolação? A orientação é baixar a temperatura aos poucos: primeiro sombra, compressas e água fria borrifada, depois banho frio ou panos molhados. Insolação dá febre? Sim. A temperatura do corpo sobe e pode passar de 40°C. Pele quente e avermelhada e confusão mental pedem atenção imediata.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Como sobreviver ao calor extremo sem ar-condicionado",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVW9Qekl3bFVBVVFvR290a0FyYWJPeEhOOHVFOVBKajRDQm9LanFJQzYxWHZfUm9WS1ZWeFliUlpzcjFfU0ZjLWxtRE94dVJYNDB6VVBnU2dSQTliWHVPZVRKaHk1ZEsyLWIzWHktZENOUEZxT190dzRwdUZpZVN4QXg5bVhnME9XX3NkVEQ2UVBsM0pfdV9UNWFfUktONlAtUHZKZzlTX0JIRDdjTzRnR3VBaHlHczh3YlBHd1hLNlJXbnVnM3lMZ3llUW5rbjMxdHc?oc=5",
+          "dominio": "terra.com.br",
+          "data": "2026-12-25",
+          "trecho": "Como sobreviver ao calor extremo sem ar-condicionado",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Quatro milhões de microempreendedores terão dívidas perdoadas.",
+    "gancho_tela": "Dívidas do MEI perdoadas",
+    "cenas": [
+      {
+        "noticia": 3,
+        "fala": "Quatro milhões de microempreendedores individuais vão ter as dívidas de contribuição previdenciária perdoadas de forma automática e gratuita a partir de primeiro de janeiro de dois mil e vinte e sete. A medida vale para débitos vencidos até treze de outubro do ano passado, segundo a Procuradoria-Geral da Fazenda Nacional. Quem continuar com o cadastro ativo precisa pagar as contribuições de janeiro a junho para não perder o benefício, e valores já pagos não serão devolvidos.",
+        "tela": "Dívidas do MEI perdoadas em 2027",
+        "editoria": "economia",
+        "destaque": "4 milhões",
+        "imagens": [
+          "brazilian business registration document",
+          "small business owner working"
+        ],
+        "imagem_ia": "a modern small business office in Brazil with a laptop and financial documents on a wooden desk, warm morning light",
+        "contexto": "de contribuintes beneficiados pelo perdão",
+        "imagem_prompt": "brazilian business registration document"
+      },
+      {
+        "noticia": 1,
+        "fala": "E tem mais: o verão começou com calor extremo em várias regiões do país. A previsão indica temperaturas acima da média histórica, aumentando riscos à saúde e afetando a economia.",
+        "tela": "Calor extremo marca o início do verão",
+        "editoria": "saúde e ciência",
+        "destaque": "Calor extremo",
+        "imagens": [
+          "sunny brazilian beach crowded",
+          "thermometer showing high temperature"
+        ],
+        "imagem_ia": "a busy street in Brazil under a harsh blazing sun with heat waves shimmering over the asphalt, bright daylight",
+        "imagem_prompt": "sunny brazilian beach crowded",
+        "contexto": ""
+      },
+      {
+        "noticia": 2,
+        "fala": "O forte calor também provocou falta de luz e falhas no fornecimento de energia elétrica em áreas do Rio de Janeiro e de São Paulo devido ao aumento no consumo.",
+        "tela": "Falta de luz em SP e RJ",
+        "editoria": "Brasil",
+        "destaque": "Falta de luz",
+        "imagens": [
+          "electrical power lines against a bright sky",
+          "city skyline during a power outage"
+        ],
+        "imagem_ia": "urban power substation in Brazil with transformers under intense sunlight, clear blue sky",
+        "imagem_prompt": "electrical power lines against a bright sky",
+        "contexto": ""
+      },
+      {
+        "noticia": 5,
+        "fala": "No mundo, um caça da Força Aérea da Finlândia abateu um objeto não tripulado suspeito que invadiu o espaço aéreo do país vindo da direção da fronteira russa. As autoridades investigam a origem.",
+        "tela": "Finlândia abate objeto suspeito",
+        "editoria": "mundo",
+        "destaque": "Finlândia",
+        "imagens": [
+          "fighter jet flying in the sky",
+          "military radar screen"
+        ],
+        "imagem_ia": "a military jet flying high in a cloudy sky, cinematic lighting",
+        "imagem_prompt": "fighter jet flying in the sky",
+        "contexto": ""
+      }
+    ],
+    "titulo": "Dívidas do MEI perdoadas em 2027 | Giro 60",
+    "descricao": "Perdão de dívidas do MEI, calor extremo e falta de luz nas principais notícias da manhã. Segue o Giro 60.",
+    "pergunta": "Você vai ser beneficiado pelo perdão das dívidas do MEI? 👇",
+    "hashtags": [
+      "mei",
+      "economia",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 79,
+  "alertas": [
+    "duração estimada de 79 s, fora da faixa de 30 a 75 s"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-26T08:37:18.797Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-26T08:39:18.562Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-26T08:39:34.335Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-26T08:39:38.928Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-26T08:39:38.931Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-26T08:39:38.931Z",
+      "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-26T08:49:07.516Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-26T08:49:07.520Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-26T08:49:07.521Z",
+      "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-26T08:49:29.430Z",
+      "acao": "agendado para 2026-12-26T10:30:00.000Z"
+    },
+    {
+      "ts": "2026-12-26T08:49:33.151Z",
+      "acao": "tiktok agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-26T08:49:33.991Z",
+      "acao": "youtube agendado pelo Buffer"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): duração estimada de 79 s, fora da faixa de 30 a 75 s"
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (4 problemas)",
+      "ajustar (2 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-26T08:39:38.928Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-26T08:39:38.931Z",
+  "producao_pedida": "2026-12-26T08:39:38.931Z",
+  "estilo": "bonecos",
+  "video": {
+    "produzido_em": "2026-12-26T08:49:07.516Z",
+    "duracao": 68.958333,
+    "tamanho_mb": 13.2,
+    "file_id": "BAACAgEAAxkDAAIBamsvf4IPDNKHTZ6qfmkW-XEahyt5AALoCAACMaV5RcZDyUVBX-bGPQQ",
+    "telegram_msg": 362,
+    "prompts": [
+      "sunny brazilian beach crowded",
+      "thermometer showing high temperature",
+      "electrical power lines against a bright sky",
+      "city skyline during a power outage",
+      "fighter jet flying in the sky",
+      "military radar screen"
+    ],
+    "minutos_producao": 8.2,
+    "voz": "Kokoro (reserva: Gemini (voz): resposta sem áudio)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "",
+          "banco": "",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "",
+          "banco": "",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "",
+          "banco": "",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:263305",
+          "banco": "video",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:43394dca-1a3b-4808-93cd-803534726dff",
+          "banco": "openverse",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:205625",
+          "banco": "video",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:85404c79-db22-46e0-9414-5d7898f25332",
+          "banco": "openverse",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:267093",
+          "banco": "video",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "wikimedia:File:Hemsö fortress museum - radar screen and terminal.jpg",
+          "banco": "wikimedia",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [],
+    "aprovado_em": "2026-12-26T08:49:07.520Z"
+  },
+  "mensagens": [
+    362
+  ],
+  "agendado": "2026-12-26T10:30:00.000Z",
+  "buffer_auto": {
+    "tiktok": {
+      "id": "6b2f7f9d73b72b98a408d0ba",
+      "quando": "2026-12-26T10:30:00.000Z",
+      "conta": "canalgiro60",
+      "criado_em": "2026-12-26T08:49:33.151Z"
+    },
+    "youtube": {
+      "id": "6b2f7f9d1190b2fe84f2f77f",
+      "quando": "2026-12-26T10:30:00.000Z",
+      "conta": "Giro 60",
+      "criado_em": "2026-12-26T08:49:33.991Z"
+    }
+  }
+}

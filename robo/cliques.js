@@ -363,6 +363,10 @@ async function pacoteBuffer(pauta, quandoIso) {
   if (auto.length) {
     try { await bufferAutomatico(pauta, quandoIso, auto); }
     catch (e) {
+      // o motivo fica guardado (e no log) para a conferência do YouTube; o que já foi agendado antes do erro também é salvo
+      c.log('⚠️ ' + pauta.id + ': Buffer falhou: ' + e.message.slice(0, 300));
+      pauta.buffer_falha = { quando: quandoIso || new Date().toISOString(), motivo: e.message.slice(0, 300) };
+      salvarPauta(pauta);
       // o automático falhou: não deixa o vídeo sem TikTok — manda o pacote manual dessas redes
       await c.telegram('⚠️ ' + pauta.id + ': não consegui agendar sozinho no Buffer (' + e.message.slice(0, 200) + '). Segue o pacote para agendar à mão.');
       auto.forEach(a => manuais.includes(a.servico) || manuais.push(a.servico));
@@ -388,6 +392,7 @@ async function bufferAutomatico(pauta, quandoIso, auto) {
     pendentes.push(a);
   }
   if (!pendentes.length) return;
+  delete pauta.buffer_falha; delete pauta.youtube_conferido;   // novo agendamento: confere de novo
   const pasta = fs.mkdtempSync(path.join(os.tmpdir(), 'buffer-'));
   try {
     const { buscarVideo } = require('./guardado');
@@ -667,6 +672,12 @@ async function principal() {
 
   // publicações agendadas cujo horário chegou
   await agendadasVencidas();
+
+  // o que já passou do horário entrou mesmo no YouTube? (robo/conferencia.js)
+  if (process.env.BUFFER_API_KEY) {
+    try { await require('./conferencia').conferir(cfg, todasPautas(), salvarPauta); }
+    catch (e) { await c.avisarErro('conferência do YouTube', e); process.exitCode = 1; }
+  }
 
   // pede a produção dos vídeos (ela começa depois que esta leitura salvar tudo no repositório).
   // Rede de segurança: se há pauta esperando vídeo e nenhuma produção rodando (o GitHub cancelou), pede de novo.
