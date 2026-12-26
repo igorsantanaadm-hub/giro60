@@ -132,6 +132,8 @@ e novos termos de busca EM INGLÊS, concretos (ex.: "hospital corridor", "brazil
 Numeração: "notícia N" é SEMPRE a N-ésima parte do vídeo, na ordem da LINHA DO TEMPO (os fatos vêm na mesma ordem).
 Partes em CARTÃO (fundo colorido com ícone, número grande e frase, sem foto) são assim de propósito: não reclame da falta de
 imagem nelas; confira só o texto e o número.
+COMPARE a imagem com o FATO, parte por parte: lugar (outro país, cidade ou paisagem), espécie ou objeto trocado, cor que muda o
+sentido, época e tom (figura alegre, colorida ou festiva em guerra, morte ou tragédia). Diga o que o fato pede e o que aparece.
 Se o vídeo estiver bom para ir ao ar, devolva as duas listas vazias. Não invente problema nem aponte questão de gosto.`;
 
 // Reserva do "assistir" (01/12/2026): quando o Gemini não consegue ver o vídeo, o Groq olha 3 quadros de cada notícia.
