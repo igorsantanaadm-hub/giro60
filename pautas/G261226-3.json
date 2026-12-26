@@ -1,7 +1,7 @@
 {
   "id": "G261226-3",
   "criada_em": "2026-12-26T18:37:20.864Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -606,6 +606,18 @@
     {
       "ts": "2026-12-26T18:49:07.304Z",
       "acao": "revisor: refazer vídeo (arquivo grande: 55.6 MB (o bot do Telegram envia até 50 MB))"
+    },
+    {
+      "ts": "2026-12-26T18:53:37.442Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-26T18:53:37.446Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-26T18:53:37.448Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -626,7 +638,7 @@
   "versao": 3,
   "aprovada_em": "2026-12-26T18:43:20.132Z",
   "producao_pedida": "2026-12-26T18:49:07.304Z",
-  "estilo": "jornal",
+  "estilo": "natural",
   "revisor_video": {
     "refeitos": 1,
     "motivos": [
@@ -635,6 +647,105 @@
     "trocas": [],
     "sem_imagem": []
   },
-  "imagens_refazer": [],
-  "imagens_recusadas": []
+  "imagens_recusadas": [],
+  "video": {
+    "produzido_em": "2026-12-26T18:53:37.442Z",
+    "duracao": 43.5,
+    "tamanho_mb": 7.6,
+    "file_id": "BAACAgEAAxkDAAIBb2swDTCQzYLebwJ4euJxMGoq-r4vAAIgCQAC3ByAReaZdCxAiW2sPQQ",
+    "telegram_msg": 367,
+    "prompts": [
+      "blood donation hospital bag",
+      "medical center reception desk",
+      "english football stadium pitch",
+      "soccer match night lights",
+      "smartphone screen banking app",
+      "mobile phone digital chip"
+    ],
+    "minutos_producao": 3.3,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [
+        {
+          "id": "agencia:https://imagens.ebc.com.br/q7UUEovVOCJW9eCdR6LZeRXsK70=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_dsc0635.jpg?itok=oA33TzYi",
+          "banco": "agencias",
+          "credito": "Foto: Tomaz Silva/Agência Brasil",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        },
+        {
+          "id": "openverse:2a562558-b917-4304-9491-60f96e10b0d4",
+          "banco": "openverse",
+          "credito": "Infrogmation / CC BY-SA 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:202749",
+          "banco": "video",
+          "credito": "Pixabay / Matthias_Groeneveld",
+          "ia": false,
+          "video": true,
+          "do_acervo": true
+        },
+        {
+          "id": "openverse:182a4882-68b9-4d23-bf62-63eca2fdfc5c",
+          "banco": "openverse",
+          "credito": "See-ming Lee (SML) / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:38084",
+          "banco": "video",
+          "credito": "Pixabay / mephala1980",
+          "ia": false,
+          "video": true,
+          "do_acervo": true
+        },
+        {
+          "id": "openverse:102f8640-eb15-4f7a-91f8-60db75edb977",
+          "banco": "openverse",
+          "credito": "osde8info / CC BY-SA 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        }
+      ]
+    ],
+    "creditos": [
+      "Foto: Tomaz Silva/Agência Brasil",
+      "Infrogmation / CC BY-SA 2.0",
+      "Pixabay / Matthias_Groeneveld",
+      "See-ming Lee (SML) / CC BY 2.0",
+      "Pixabay / mephala1980",
+      "osde8info / CC BY-SA 2.0"
+    ],
+    "aprovado_em": "2026-12-26T18:53:37.446Z"
+  },
+  "mensagens": [
+    367
+  ],
+  "revisor_agendar": "2026-12-26T18:53:37.448Z"
 }
