@@ -1,7 +1,7 @@
 {
   "id": "G261226-1",
   "criada_em": "2026-12-26T08:37:18.797Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -796,6 +796,18 @@
     {
       "ts": "2026-12-26T08:39:38.931Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-26T08:49:07.516Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-26T08:49:07.520Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-26T08:49:07.521Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -817,5 +829,123 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-26T08:39:38.931Z",
-  "producao_pedida": "2026-12-26T08:39:38.931Z"
+  "producao_pedida": "2026-12-26T08:39:38.931Z",
+  "estilo": "bonecos",
+  "video": {
+    "produzido_em": "2026-12-26T08:49:07.516Z",
+    "duracao": 68.958333,
+    "tamanho_mb": 13.2,
+    "file_id": "BAACAgEAAxkDAAIBamsvf4IPDNKHTZ6qfmkW-XEahyt5AALoCAACMaV5RcZDyUVBX-bGPQQ",
+    "telegram_msg": 362,
+    "prompts": [
+      "sunny brazilian beach crowded",
+      "thermometer showing high temperature",
+      "electrical power lines against a bright sky",
+      "city skyline during a power outage",
+      "fighter jet flying in the sky",
+      "military radar screen"
+    ],
+    "minutos_producao": 8.2,
+    "voz": "Kokoro (reserva: Gemini (voz): resposta sem áudio)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "",
+          "banco": "",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "",
+          "banco": "",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "",
+          "banco": "",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:263305",
+          "banco": "video",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:43394dca-1a3b-4808-93cd-803534726dff",
+          "banco": "openverse",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:205625",
+          "banco": "video",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:85404c79-db22-46e0-9414-5d7898f25332",
+          "banco": "openverse",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:267093",
+          "banco": "video",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "wikimedia:File:Hemsö fortress museum - radar screen and terminal.jpg",
+          "banco": "wikimedia",
+          "credito": "",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [],
+    "aprovado_em": "2026-12-26T08:49:07.520Z"
+  },
+  "mensagens": [
+    362
+  ],
+  "revisor_agendar": "2026-12-26T08:49:07.521Z"
 }
