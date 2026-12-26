@@ -185,3 +185,9 @@
 - Pedido do Igor: o filtro só pegava morte e tragédia; "homem é baleado" ou "casos de câncer" podiam sair com bonecos coloridos.
 - `estilos.assuntoSerio` agora pega também violência, crime, doença, preconceito, desaparecimento, demissão em massa e fome. Nesses, só os estilos sóbrios da lista do canal.
 - Ficam de fora de propósito: "tiro de meta", "presa" (bicho), técnico demitido. Mesmo `robo/estilos.js` nos cinco canais. Teste novo.
+
+## 26/12/2026 — [motor] vídeo que não entra no YouTube vira aviso; coleta de números volta a rodar
+- Em 7 dias, só 7 de 18 vídeos entraram no YouTube: 7 agendados não apareceram (3 com erro confirmado no Buffer) e 4 nem foram agendados. Ninguém soube.
+- `robo/conferencia.js`: a cada rodada dos cliques, confere no Buffer e no YouTube os vídeos com mais de 20 min e avisa uma vez no Telegram, com o motivo. Só lê, não publica de novo.
+- Métricas canceladas de 23 a 25/12: dividiam a fila `giro-dados` com o estoque de reserva, e o GitHub só guarda 1 em espera. Agora têm fila própria.
+- Falta: descobrir por que o YouTube recusa (o motivo virá no aviso) e ver a conferência rodando no Actions com as chaves de verdade.
