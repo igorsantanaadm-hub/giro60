@@ -196,3 +196,7 @@
 - `robo/conferencia.js`: a cada rodada dos cliques, confere no Buffer e no YouTube os vídeos com mais de 20 min e avisa uma vez no Telegram, com o motivo. Só lê, não publica de novo.
 - Métricas canceladas de 23 a 25/12: dividiam a fila `giro-dados` com o estoque de reserva, e o GitHub só guarda 1 em espera. Agora têm fila própria.
 - Falta: descobrir por que o YouTube recusa (o motivo virá no aviso) e ver a conferência rodando no Actions com as chaves de verdade.
+
+## 26/12/2026 — revisor compara a imagem com o fato
+- Pedido do Igor: o revisor do vídeo agora confere lugar, espécie ou objeto, cor, época e tom (guerra com fundo rosa passou no teste do vídeo longo).
+- Só o pedido à IA mudou (`prompts.js → REVISOR_VIDEO`); quem decide continua sendo o código. Falta ver com o Gemini de verdade.
