@@ -204,6 +204,7 @@ velocidade_voz: 1.08              # velocidade do Kokoro (1.0 = normal)
 # foram ao ar nos giros dos últimos 7 dias (já checadas). Nenhuma pesquisa nova. A checagem do viral fica de fora.
 # Sobe direto pela API do YouTube (o Buffer só publica Shorts). Antes, crie os 3 segredos: docs/youtube-automatico.md.
 # Sem os segredos, ou se o revisor achar problema, o vídeo chega no Telegram e fica na aba Actions para você subir à mão.
+aprender: true                    # manda à IA, na escolha do assunto e na abertura, o que rendeu mais e menos no canal (25/12); false = não manda
 semana:
   ligado: true                    # false = não faz o resumo (o botão "Run workflow" com "forçar" ainda faz)
   publicar: youtube               # youtube = sobe sozinho (com os segredos) · telegram = só manda o vídeo para você subir
@@ -214,6 +215,7 @@ semana:
   palco_modelo: gemini-3.6-flash  # modelo que inventa as cenas do palco (~3 pedidos a cada 10 cenas); acabou a cota, usa o modelo de sempre
   duracao_min_seg: 240            # 4 minutos
   duracao_max_seg: 540            # 9 minutos
+  cortes: 2                       # vídeos curtos tirados do resumo (1 notícia cada), só mandados no Telegram para você decidir; 0 = nenhum
   blocos_por_voz: 3               # a narração é gravada em partes (um pedido de 6 minutos ao Gemini é arriscado)
   fotos_por_cena: 6               # fotos por capítulo (uma a cada ~5 s de fala)
 

@@ -186,6 +186,11 @@
 - `estilos.assuntoSerio` agora pega também violência, crime, doença, preconceito, desaparecimento, demissão em massa e fome. Nesses, só os estilos sóbrios da lista do canal.
 - Ficam de fora de propósito: "tiro de meta", "presa" (bicho), técnico demitido. Mesmo `robo/estilos.js` nos cinco canais. Teste novo.
 
+## 25/12/2026 — melhorias que vêm da fábrica
+- Conserto (`fabrica/robos/conserto`): tela preta, imagem parada e volume são arrumados no vídeo pronto. O que sobrar refaz o vídeo 1 vez; depois ele sai com aviso.
+- Aprender (`fabrica/robos/aprender`, `config.yml` → `aprender`): a escolha do assunto e a abertura recebem o que rendeu mais e menos. Só desempata. Horário não muda sozinho.
+- Cortes (`fabrica/robos/cortes`, `config.yml` → `semana.cortes`): 2 notícias do resumo da semana viram vídeo curto e chegam no Telegram. Não publica.
+
 ## 26/12/2026 — [motor] vídeo que não entra no YouTube vira aviso; coleta de números volta a rodar
 - Em 7 dias, só 7 de 18 vídeos entraram no YouTube: 7 agendados não apareceram (3 com erro confirmado no Buffer) e 4 nem foram agendados. Ninguém soube.
 - `robo/conferencia.js`: a cada rodada dos cliques, confere no Buffer e no YouTube os vídeos com mais de 20 min e avisa uma vez no Telegram, com o motivo. Só lê, não publica de novo.
