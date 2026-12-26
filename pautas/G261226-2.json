@@ -275,6 +275,10 @@
     {
       "ts": "2026-12-26T13:41:14.805Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-26T13:52:01.205Z",
+      "acao": "revisor: refazer vídeo (curto demais: 68.4 s · arquivo grande: 96.5 MB (o bot do Telegram envia até 50 MB))"
     }
   ],
   "descartes_edicao": 0,
@@ -317,5 +321,17 @@
   ],
   "cortes": 1,
   "aprovada_em": "2026-12-26T13:41:14.804Z",
-  "producao_pedida": "2026-12-26T13:41:14.804Z"
+  "producao_pedida": "2026-12-26T13:52:01.205Z",
+  "estilo": "risografia",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "curto demais: 68.4 s",
+      "arquivo grande: 96.5 MB (o bot do Telegram envia até 50 MB)"
+    ],
+    "trocas": [],
+    "sem_imagem": []
+  },
+  "imagens_refazer": [],
+  "imagens_recusadas": []
 }
