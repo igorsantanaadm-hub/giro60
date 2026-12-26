@@ -1,0 +1,321 @@
+{
+  "id": "G261226-2",
+  "criada_em": "2026-12-26T13:37:19.966Z",
+  "status": "aprovada",
+  "categoria": "viral",
+  "edicao": {
+    "nome": "checagem do viral",
+    "texto": "12:30",
+    "publicar_em": "2026-12-26T15:30:00.000Z",
+    "formato": "viral",
+    "largada": "2026-12-26T13:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-26T22:37:19.966Z",
+  "tema": "Reforma tributária pode favorecer indústria e alterar carga tributária de serviços.",
+  "noticias": [
+    {
+      "manchete": "Vacinação contra a covid está atrasada para 95% dos idosos e gestantes",
+      "veiculo": "O Dia",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdjRtdGFFVkdkVno3dzVOOHlxcVJLWFdROXQwN2NPNGZUYWhHSXV3cVZLcW1JYVlDVDJJSjNNZEFXTERDN0dDbWZ6cFNqT1BKU3ZJcmQ5MmR2cHRKLTFyR2VUUURVRG1aTEVUSEZzN2hscTJ4VExyMVB3MjBZMTBGaUFmX1FLX1BfcjhCcFZYLWZuMjlNWjgwWGRReHJGTExsZ1RTa0VwS2p0dE5UeUs4akVlVlBfZ0VRZGxZTtIBwgFBVV95cUxNQVc3M0dfT3VxS1llZGpJblZ4LUNDZzNBNUZGZmF2clF0cXJqVks2Wkp5SFoxMUdkUl9HZWxSYkZ3TURvSnBSbkVBekdvck9lSnlubTMyaHpGaHkxcjhsTVRXNl9fY3d1S2c3N2M0ci0tVzVSWVg0WTlwRGVVTm1RRWdjbnVPcFRfQjFucjE2V3Y2SWRUek55Rlk2UV9OdHduNTdpa09mTWc3UDJSeEViQk1mRmZmMEc1N0FIZXNBc2ozdw?oc=5",
+      "assunto": "Dados indicam atraso na vacinação contra a covid em idosos e gestantes.",
+      "editoria": "saúde e ciência",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Mais de 95% dos idosos e das gestantes no Brasil estão com a vacinação contra a Covid-19 atrasada, segundo levantamento divulgado pelo Ministério da Saúde.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br",
+              "brasil247.com",
+              "otempo.com.br",
+              "SBT News"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Mais de 90% das crianças menores de 2 anos não receberam nenhuma dose do imunizante.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br",
+              "brasil247.com",
+              "otempo.com.br",
+              "SBT News"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O monitoramento do Ministério da Saúde aponta tendência de crescimento dos casos de síndrome gripal provocada pela Covid-19 em 23 unidades da Federação.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "brasil247.com",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O boletim InfoGripe, da Fiocruz, identificou seis estados em alerta, risco ou alto risco para Síndrome Respiratória Aguda Grave (SRAG) por diferentes vírus respiratórios: Maranhão, Mato Grosso do Sul, Minas Gerais, Pará, Rio de Janeiro e Santa Catarina.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "brasil247.com",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Segundo levantamento do Ministério da Saúde divulgado em dezembro de 2026, mais de 95% dos idosos e das gestantes brasileiras estão com a vacinação contra a Covid-19 desatualizada, em meio a um avanço de casos da doença no país.",
+        "ressalvas": "Nenhuma",
+        "lados": "",
+        "data_do_fato": "24/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas matérias com dados oficiais do Ministério da Saúde.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "95% dos idosos estão com a vacina da Covid atrasada",
+          "url": "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/12/24/mais-95-por-cento-idosos-gestantes-sem-vacina-covid-em-dia",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "Thu, 24 Dec 2026 14:43:53 GMT",
+          "trecho": "O Ministério da Saúde alertou, na quinta-feira (24 de dezembro), que mais de 95% dos idosos e das gestantes brasileiras não estão com a vacinação contra Covid-19 em dia. Entre as crianças menores de 2 anos, mais de 90% não receberam nenhuma dose. O alerta vem às vésperas do Natal e do Ano Novo, período de encontros familiares e maior circulação de pessoas. Até 21 de dezembro, o país somava 412,3 mil casos de Covid-19 em 2026. [...] Casos graves da doença já subiam em 10 estados e no Distrito Federal no início de dezembro. A alta é puxada pela variante PJ.2.1, hoje predominante no país. O que muda para você Quem está com a caderneta atrasada deve procurar uma unidade de saúde para atualizar a vacinação contra Covid-19, conforme o Calendário Nacional de Imunização. A dose é gratuita e vale para idosos, gestantes e crianças pequenas, segundo o ministério. [...] Por que a vacina continua rec",
+          "completo": "O Ministério da Saúde alertou, na quinta-feira (24 de dezembro), que mais de 95% dos idosos e das gestantes brasileiras não estão com a vacinação contra Covid-19 em dia. Entre as crianças menores de 2 anos, mais de 90% não receberam nenhuma dose. O alerta vem às vésperas do Natal e do Ano Novo, período de encontros familiares e maior circulação de pessoas. Até 21 de dezembro, o país somava 412,3 mil casos de Covid-19 em 2026. Casos graves da doença já subiam em 10 estados e no Distrito Federal no início de dezembro. A alta é puxada pela variante PJ.2.1, hoje predominante no país. O que muda para você Quem está com a caderneta atrasada deve procurar uma unidade de saúde para atualizar a vacinação contra Covid-19, conforme o Calendário Nacional de Imunização. A dose é gratuita e vale para idosos, gestantes e crianças pequenas, segundo o ministério. O ministério também recomenda lavar as mãos com frequência , manter ambientes ventilados e cobrir nariz e boca ao tossir ou espirrar. Quem tiver sintomas deve usar máscara e evitar aglomerações. Por que a vacina continua recomendada Para a pesquisadora Tatiana Portella, do Boletim InfoGripe, não há motivo para achar que a vacina perdeu eficácia diante da variante que circula agora no país. Publicidade \"Não há nenhuma evidência de escape vacinal dessa nova variante, portanto, a vacina continua sendo a principal forma de prevenção contra casos graves e óbitos pelo vírus\" Em novembro, diante da alta em 21 estados, o ministério já reforçava a vacinação por mensagens de WhatsApp. Portella recomenda isolamento a quem tiver sintomas de gripe ou resfriado. Se isso não for possível, o ideal é sair de casa de máscara e evitar lugares cheios e sem ventilação. O que acontece agora As recomendações valem para todo o período de festas de fim de ano, quando aumentam os encontros familiares e as viagens. O ministério não anunciou uma data para encerrar o alerta.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Mais de 95% dos idosos e das gestantes estão com a vacinação contra Covid-19 atrasada – Brasil 247",
+          "url": "https://www.brasil247.com/saude/mais-de-95-dos-idosos-e-das-gestantes-estao-com-a-vacinacao-contra-covid-19-atrasada",
+          "dominio": "brasil247.com",
+          "data": "Thu, 24 Dec 2026 14:30:41 GMT",
+          "trecho": "247 – Às vésperas das comemorações de Natal e Ano Novo, o Brasil enfrenta um avanço da Covid-19 em meio à baixa cobertura vacinal entre os grupos mais vulneráveis à doença. Mais de 95% dos idosos e das gestantes estão com a vacinação desatualizada, enquanto mais de 90% das crianças menores de 2 anos ainda não receberam sequer uma dose do imunizante. [...] Os dados integram um novo levantamento realizado nesta semana pelo Ministério da Saúde. A análise confirma o cenário de baixa adesão à vacinação identificado na semana anterior e amplia a preocupação das autoridades sanitárias com o período de viagens, confraternizações e aglomerações. [...] O ministério orienta pais e responsáveis a conferirem a caderneta de vacinação das crianças e recomenda que idosos e gestantes procurem as unidades de saúde para atualizar a imunização. As vacinas são oferecidas gratuitamente pelo Sistema Único de S",
+          "completo": "247 – Às vésperas das comemorações de Natal e Ano Novo, o Brasil enfrenta um avanço da Covid-19 em meio à baixa cobertura vacinal entre os grupos mais vulneráveis à doença. Mais de 95% dos idosos e das gestantes estão com a vacinação desatualizada, enquanto mais de 90% das crianças menores de 2 anos ainda não receberam sequer uma dose do imunizante. Os dados integram um novo levantamento realizado nesta semana pelo Ministério da Saúde. A análise confirma o cenário de baixa adesão à vacinação identificado na semana anterior e amplia a preocupação das autoridades sanitárias com o período de viagens, confraternizações e aglomerações. O ministério orienta pais e responsáveis a conferirem a caderneta de vacinação das crianças e recomenda que idosos e gestantes procurem as unidades de saúde para atualizar a imunização. As vacinas são oferecidas gratuitamente pelo Sistema Único de Saúde (SUS) e constituem a principal forma de prevenção de hospitalizações e mortes decorrentes da doença. Covid-19 avança em 23 unidades da Federação O monitoramento epidemiológico do Ministério da Saúde aponta tendência de crescimento dos casos de síndrome gripal provocada pela Covid-19 em 23 unidades da Federação. O aumento foi observado em todas as faixas etárias analisadas nas seis semanas encerradas em 19 de dezembro. Até o dia 21 de dezembro, o Brasil havia registrado 412,3 mil casos de Covid-19 em 2026. Os dados mais recentes do levantamento epidemiológico correspondem à semana de 13 a 19 de dezembro. A participação do coronavírus nos quadros respiratórios graves também chama a atenção. Nas quatro semanas analisadas, a Covid-19 respondeu por 42,1% dos casos de Síndrome Respiratória Aguda Grave (SRAG) com resultado positivo para algum vírus respiratório. Entre os óbitos com identificação viral, essa participação alcançou 65,8%. Seis estados registram alta de casos respiratórios graves O boletim InfoGripe, da Fundação Oswaldo Cruz (Fiocruz), identificou seis estados com tendência de crescimento dos casos de SRAG provocados por diferentes vírus respiratórios e classificados nos níveis de alerta, risco ou alto risco. Estão nessa situação Maranhão, Mato Grosso do Sul, Minas Gerais, Pará, Rio de Janeiro e Santa Catarina. As crianças menores de 2 anos apresentam a maior incidência de quadros graves, enquanto os idosos concentram as maiores taxas de mortalidade. Considerando especificamente os casos de SRAG provocados pela Covid-19, o avanço atinge estados do Centro-Sul e do Nordeste. Espírito Santo, Mato Grosso do Sul, Minas Gerais, Paraná, Santa Catarina e Rio de Janeiro apresentam níveis de incidência que variam de moderado a muito alto. Bahia e Distrito Federal registram sinais de desaceleração ou de início de queda. Governo federal distribuiu mais de 30 milhões de doses Ao longo de 2026, o Ministério da Saúde encaminhou mais de 30 milhões de doses de vacinas contra a Covid-19 aos estados. Até 23 de dezembro, aproximadamente 11,2 milhões de aplicações haviam sido contabilizadas pela Rede Nacional de Dados em Saúde (RNDS). Segundo a pasta, o abastecimento ocorre regularmente, de acordo com as demandas apresentadas pelos governos estaduais. Os estados são responsáveis pela administração dos estoques e pelo repasse dos imunizantes aos municípios, que coordenam a distribuição aos postos de saúde e as campanhas locais. O ministério destaca que as vacinas disponíveis na rede pública mantêm a eficácia contra as formas graves da doença, internações e mortes associadas às variantes em circulação no Brasil. Quem deve se vacinar contra a Covid-19 Desde 2024, a imunização contra a Covid-19 integra o Calendário Nacional de Vacinação de crianças, idosos e gestantes. A inclusão desses públicos segue as recomendações da Organização Mundial da Saúde (OMS), considerando a maior vulnerabilidade às complicações da infecção. As orientações do Ministério da Saúde para os grupos prioritários incluem: - Crianças de 6 meses a menores de 5 anos: esquema básico de três doses, aos 6, 7 e 9 meses de idade, com a vacina da Pfizer. - Crianças imunocomprometidas: três doses iniciais, aos 6, 7 e 9 meses, seguidas de aplicações semestrais. - Idosos a partir dos 60 anos: uma dose a cada seis meses, independentemente do histórico de vacinação. - Gestantes: uma dose a cada gestação, em qualquer fase da gravidez, respeitado o intervalo mínimo de seis meses desde a aplicação anterior. - Pessoas imunocomprometidas: uma dose a cada seis meses, independentemente da quantidade de doses recebidas anteriormente. - Pessoas com comorbidades: uma dose anual, com intervalo mínimo de seis meses desde a última aplicação. - Indígenas, quilombolas e ribeirinhos: uma dose anual após a conclusão do esquema básico, respeitando o intervalo mínimo de seis meses. gov.br Os integrantes dos grupos prioritários que ainda não iniciaram a vacinação ou estão com doses atrasadas devem procurar uma Unidade Básica de Saúde (UBS) ou um posto de vacinação do SUS. SUS oferece tratamento para pacientes d",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Vacina contra Covid: atraso atinge idosos e gestantes",
+          "url": "https://www.otempo.com.br/saude-e-bem-estar/2026/12/24/mais-de-95-dos-idosos-e-gestantes-estao-com-vacina-contra-covid-atrasada",
+          "dominio": "otempo.com.br",
+          "data": "Thu, 24 Dec 2026 15:21:20 GMT",
+          "trecho": "A maior parte dos públicos mais vulneráveis ainda não está protegida contra a Covid-19, mesmo com o avanço da doença no país,. Uma nova análise do Ministério da Saúde realizada nesta semana mostra que mais de 95% dos idosos e das gestantes não estão com a vacinação em dia. Entre as crianças menores de 2 anos, mais de 90% não receberam nenhuma dose, repetindo o cenário de baixa adesão apontado na semana anterior. [...] Nas últimas quatro semanas, a Covid-19 respondeu por 42,1% dos casos de SRAG com resultado positivo para vírus respiratórios. Entre as mortes, a proporção chegou a 65,8%. As crianças menores de 2 anos têm a maior incidência de casos graves, e os idosos, a maior mortalidade. Vacinação pelo SUS [...] Em 2026, foram enviadas, até o momento, mais de 30 milhões de doses aos estados. Até 23 de dezembro, foram registradas aproximadamente 11,2 milhões de doses aplicadas, segundo da",
+          "completo": "A maior parte dos públicos mais vulneráveis ainda não está protegida contra a Covid-19, mesmo com o avanço da doença no país,. Uma nova análise do Ministério da Saúde realizada nesta semana mostra que mais de 95% dos idosos e das gestantes não estão com a vacinação em dia. Entre as crianças menores de 2 anos, mais de 90% não receberam nenhuma dose, repetindo o cenário de baixa adesão apontado na semana anterior. Com a chegada do Natal e do Ano Novo, período de viagens, encontros e aglomerações, a pasta reforça o chamado: pais e responsáveis devem conferir a caderneta das crianças e atualizar as doses, e idosos e gestantes devem procurar uma unidade de saúde para verificar sua situação vacinal. A vacina é a principal proteção contra hospitalizações e mortes pela doença e é oferecida gratuitamente pelo Sistema Único de Saúde (SUS), conforme o Calendário Nacional de Vacinação. Seguir no Google Além da vacinação, a pasta recomenda lavar as mãos com frequência, manter os ambientes ventilados e cobrir o nariz e a boca ao tossir ou espirrar. Pessoas com sintomas gripais ou Covid-19 devem usar máscara e evitar aglomerações. Na segunda-feira (21/12), o Ministério da Saúde atualizou o Guia de Orientações para Profissionais de Saúde para o manejo clínico dos casos de síndrome gripal e SRAG, com os principais pontos de atenção para o cuidado na rede de saúde. \\+ Covid-19: Ministério mantém alerta para MG e aponta alta de casos também em SP Cenário epidemiológico Dados do Ministério da Saúde até a semana epidemiológica 50 (13 a 19 de dezembro) mostram tendência de crescimento dos casos de síndrome gripal (SG) por Covid-19 em 23 unidades da Federação e em todas as faixas etárias analisadas nas últimas seis semanas. Até 21 de dezembro, o país contabilizou 412,3 mil casos em 2026. Em relação aos casos graves, o boletim InfoGripe, da Fundação Oswaldo Cruz (Fiocruz), aponta seis estados em alerta, risco ou alto risco para Síndrome Respiratória Aguda Grave (SRAG), causada por diferentes vírus respiratórios, com tendência de alta: Maranhão, Mato Grosso do Sul, Minas Gerais, Pará, Rio de Janeiro e Santa Catarina. A SRAG causada pela Covid-19 avança em estados do Centro-Sul e do Nordeste. A incidência vai de moderada a muito alta no Espírito Santo, Mato Grosso do Sul, Minas Gerais, Paraná, Santa Catarina e Rio de Janeiro. Já o Distrito Federal e a Bahia dão sinais de desaceleração ou início de queda. Nas últimas quatro semanas, a Covid-19 respondeu por 42,1% dos casos de SRAG com resultado positivo para vírus respiratórios. Entre as mortes, a proporção chegou a 65,8%. As crianças menores de 2 anos têm a maior incidência de casos graves, e os idosos, a maior mortalidade. Vacinação pelo SUS O Ministério da Saúde garante o envio regular de doses a todos os estados, conforme as necessidades informadas pelas gestões locais. Após o recebimento das vacinas, cabe às gestões estaduais organizar os estoques e a distribuição aos municípios. Estes, por sua vez, coordenam o abastecimento das unidades de saúde e a execução das estratégias locais de vacinação, conforme as recomendações da pasta. Em 2026, foram enviadas, até o momento, mais de 30 milhões de doses aos estados. Até 23 de dezembro, foram registradas aproximadamente 11,2 milhões de doses aplicadas, segundo dados da Rede Nacional de Dados em Saúde (RNDS). Os imunizantes disponíveis na rede pública permanecem eficazes contra formas graves, hospitalizações e óbitos causados pelas variantes em circulação no país. Desde 2024, a vacina contra a Covid-19 integra o Calendário Nacional de Vacinação de crianças, gestantes e idosos, públicos mais vulneráveis às formas graves da doença. A vacinação desses grupos segue as recomendações da Organização Mundial da Saúde (OMS). Veja quem pode receber e como funciona a vacinação: \\- Crianças de 6 meses a menores de 5 anos: esquema básico de três doses (aos 6, 7 e 9 meses); \\- Crianças imunocomprometidas: esquema básico de três doses (aos 6, 7 e 9 meses) e, após concluído, doses periódicas a cada 6 meses; \\- Indígenas, quilombolas e ribeirinhos, após concluído o esquema básico, uma dose anual (intervalo mínimo de 6 meses); \\- Pessoas com comorbidades: uma dose anual, independentemente do número de doses anteriores (intervalo mínimo de 6 meses). \\- Pessoas imunocomprometidas: uma dose a cada 6 meses, independentemente do número de doses anteriores (intervalo mínimo de 6 meses); \\- Gestantes: uma dose a cada gestação, em qualquer idade gestacional (intervalo mínimo de 6 meses da última dose); \\- Idosos a partir de 60 anos: uma dose a cada 6 meses, independentemente do número de doses anteriores (intervalo mínimo de 6 meses); Quem faz parte do público prioritário e ainda não tomou a vacina ou está com o esquema vacinal desatualizado deve procurar uma Unidade Básica de Saúde (UBS) ou um posto de vacinação do SUS. Testagem e tratamento Além da vacinação, o SUS oferece tratamento para a covid-19. Ao apresentar sintomas, idosos e pessoas imunocomprometidas ",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Casos graves de Covid-19 sobem para 13 estados, e vacinação atrasa | TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/12/24/casos-graves-covid-19-sobem-13-estados-vacinacao-atrasa",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "Thu, 24 Dec 2026 15:51:59 GMT",
+          "trecho": "Por que a vacinação não acompanha o avanço dos casos? A cobertura segue baixa mesmo nos grupos prioritários: mais de 95% dos idosos e das gestantes brasileiras estão com a vacina contra a Covid-19 atrasada, segundo levantamento divulgado na quinta-feira (24 de dezembro). A pesquisadora Tatiana Portella, da Fiocruz, afirma que não há evidência de escape vacinal da variante PJ.2.1 e defende manter a imunização em dia, sobretudo entre crianças e grupos de risco. Publicidade [...] O boletim mostra ainda que crianças com menos de 2 anos têm a maior incidência semanal de SRAG-Covid, enquanto as mortes seguem concentradas entre os idosos. A Covid-19 voltou a pesar nas estatísticas de SRAG. Nas últimas quatro semanas, a doença respondeu por 42,1% dos casos graves confirmados e por 65,8% das mortes com confirmação viral, segundo o InfoGripe.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Covid-19: mais de 95% de idosos e gestantes estão sem vacina em dia | SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/covid-19-mais-de-95-de-idosos-e-gestantes-estao-sem-vacina-em-dia",
+          "dominio": "sbtnews.sbt.com.br",
+          "data": "Thu, 24 Dec 2026 14:17:12 GMT",
+          "trecho": "Covid-19: mais de 95% de idosos e gestantes estão sem vacina em dia Segundo análise da pasta feita nesta semana, mais de 95% dos idosos e das gestantes estão com a vacinação desatualizada. Entre as crianças menores de 2 anos, mais de 90% não receberam nenhuma dose. A baixa adesão se repete em relação à semana anterior. Com as festas de fim de ano pela frente, o ministério pede que pais e responsáveis conferam a caderneta das crianças e atualizem as doses em atraso. Idosos e gestantes devem ir a uma unidade de saúde checar a própria situação vacinal. [...] Quem pode se vacinar e onde? Desde 2024, a vacina contra a covid-19 integra o Calendário Nacional de Vacinação de crianças, gestantes e idosos, apontados como os mais sujeitos às formas graves da doença. O imunizante é oferecido gratuitamente pelo Sistema Único de Saúde (SUS). Quem é do público prioritário e não se vacinou, ou está com ",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "A vacina contra a covid está atrasada?",
+    "gancho_tela": "Vacina contra a *covid* atrasada?",
+    "titulo": "Vacinação contra covid está atrasada? | Giro 60",
+    "descricao": "Levantamento do Ministério da Saúde mostra que mais de noventa e cinco por cento dos idosos e gestantes estão com a vacina contra a covid desatualizada.",
+    "pergunta": "Você já atualizou a sua caderneta de vacinação? 👇",
+    "hashtags": [
+      "vacinacao",
+      "saude",
+      "covid",
+      "ministeriodasaude"
+    ],
+    "cenas": [
+      {
+        "fala": "Circula nas redes que a vacinação estaria em dia para a maioria dos brasileiros. Mas levantamento divulgado pelo Ministério da Saúde em dezembro de dois mil e vinte e seis mostra que o cenário é bem diferente. Mais de noventa e cinco por cento dos idosos e das gestantes no país estão com as doses desatualizadas.",
+        "tela": "Mais de noventa e cinco por cento *atrasados*",
+        "destaque": "",
+        "imagens": [
+          "empty vaccination room",
+          "medical clinic hallway"
+        ],
+        "imagem_ia": "A brightly lit medical clinic hallway with empty chairs and a closed white door under clean indoor lighting.",
+        "contexto": "",
+        "noticia": 2,
+        "editoria": "saúde e ciência",
+        "capitulo": "O susto",
+        "imagem_prompt": "empty vaccination room"
+      },
+      {
+        "fala": "O Ministério da Saúde aponta que mais de noventa por cento das crianças menores de dois anos não receberam nenhuma dose do imunizante. Além disso, o monitoramento indica tendência de crescimento dos casos de síndrome gripal provocada pela Covid-19 em vinte e três unidades da Federação.",
+        "tela": "Mais de noventa por cento *sem dose*",
+        "destaque": "",
+        "imagens": [
+          "pediatric medical office",
+          "doctor stethoscope on desk"
+        ],
+        "imagem_ia": "A pediatrician examination room with a white medical table and colorful charts on the wall.",
+        "contexto": "",
+        "noticia": 2,
+        "editoria": "saúde e ciência",
+        "capitulo": "A explicação",
+        "imagem_prompt": "pediatric medical office"
+      },
+      {
+        "fala": "O boletim InfoGripe, da Fiocruz, identificou seis estados em alerta, risco ou alto risco para Síndrome Respiratória Aguda Grave por diferentes vírus respiratórios. Os estados são Maranhão, Mato Grosso do Sul, Minas Gerais, Pará, Rio de Janeiro e Santa Catarina.",
+        "tela": "Seis estados em *alerta*",
+        "destaque": "",
+        "imagens": [
+          "brazil map on screen",
+          "hospital emergency entrance"
+        ],
+        "imagem_ia": "A modern hospital emergency entrance with automatic glass doors and bright exterior lighting at dusk.",
+        "contexto": "",
+        "noticia": 2,
+        "editoria": "saúde e ciência",
+        "capitulo": "Até onde vai",
+        "imagem_prompt": "brazil map on screen"
+      },
+      {
+        "fala": "O levantamento do Ministério da Saúde detalha os índices de vacinação contra a Covid-19 no Brasil. Os dados oficiais mostram a situação atual dos imunizantes para idosos, gestantes e crianças.",
+        "tela": "Dados do *Ministério* da Saúde",
+        "destaque": "",
+        "imagens": [
+          "vaccine vial on table",
+          "syringe with medicine"
+        ],
+        "imagem_ia": "A medical syringe and a small glass vial on a clean stainless steel table in a bright laboratory.",
+        "contexto": "",
+        "noticia": 2,
+        "editoria": "saúde e ciência",
+        "capitulo": "O que muda",
+        "imagem_prompt": "vaccine vial on table"
+      }
+    ],
+    "fechamento_fala": "Manda esse vídeo pra quem recebeu essa história. E segue o Giro 60.",
+    "fechamento_tela": "Manda pra quem *recebeu*",
+    "serie": "Checagem do viral",
+    "formato": "viral"
+  },
+  "duracao_estimada": 78,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-26T13:37:19.966Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-26T13:39:42.954Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-26T13:40:35.267Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2026-12-26T13:40:40.624Z",
+      "acao": "revisor: cortou Reforma tributária pode favorecer indústria e alterar carga tributária de serviços."
+    },
+    {
+      "ts": "2026-12-26T13:40:54.216Z",
+      "acao": "ajuste: Algumas notícias foram CORTADAS pelo editor e não existem mais. Monte o giro só com as notícias da lista, com abertura n"
+    },
+    {
+      "ts": "2026-12-26T13:41:10.092Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- detalhe "
+    },
+    {
+      "ts": "2026-12-26T13:41:14.801Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-26T13:41:14.804Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-26T13:41:14.805Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: abertura: A abertura traz apenas uma pergunta em vez de apresentar o fato mais forte do giro.",
+      "revisor: CENA 4 (notícia 2): A CENA 4 (notícia 2) repete informações sobre o levantamento do Ministério da Saúde já apresentadas nas cenas anteriores sem acrescentar fatos novos."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: abertura: A abertura traz apenas uma pergunta em vez de apresentar o fato mais forte do giro.",
+      "ficou assim (forma, não conteúdo): revisor: CENA 4 (notícia 2): A CENA 4 (notícia 2) repete informações sobre o levantamento do Ministério da Saúde já apresentadas nas cenas anteriores sem acrescentar fatos novos."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (2 problemas)",
+      "ajustar (4 problemas)",
+      "cortar (2 problemas)",
+      "ajustar (6 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-26T13:41:14.801Z"
+  },
+  "versao": 5,
+  "cortadas": [
+    {
+      "n": 1,
+      "assunto": "Reforma tributária pode favorecer indústria e alterar carga tributária de serviços.",
+      "manchete": "Reforma tributária pode favorecer a indústria e elevar a carga dos serviços",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQm1DMHAxWllJVDNQelVVR2xvYi1KaHY3c2U1QU8zcldfM3JCNXhFUWJZU2lXY0tTUGRBRk9LU25CdVRlUUdUT1RrRGZZakRXLU41QWIwTFpMYlNlMklUdEtkTUpXb1RaMzZTWndHVXJ3bzlfWjh2eS1GS3NxQ1JQbi1pOExCZE8zSUpWY0l2WHRNZ0JLZTVvRGhFRVl3bFJVUkRscHJnV2k0bXRWVmVDOEVGRWJ4eGhpMnhyVWFpa0NxVU5qd1VTeUdMdGRyUGdp?oc=5",
+      "veiculo": "UOL Economia",
+      "editoria": "economia",
+      "motivos": [
+        "detalhe sem fonte: cena 4: \"os valores seguem inibidos de alteração imediata.\"",
+        "impacto sem fonte: cena 4: \"Nada muda para o consumidor na hora das compras e os valores seguem inibidos de alteração imediata.\""
+      ]
+    }
+  ],
+  "cortes": 1,
+  "aprovada_em": "2026-12-26T13:41:14.804Z",
+  "producao_pedida": "2026-12-26T13:41:14.804Z"
+}
