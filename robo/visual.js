@@ -160,14 +160,16 @@ function htmlTela(tipo, dados) {
     return h + AJUSTE;
   }
   h += logo(60, 60, 64);
-  h += `<div class="data">${esc(dados.rotulo || '')}</div>`;
+  if (dados.rotulo) h += `<div class="data">${esc(dados.rotulo)}</div>`;   // sem data na tela (item 6): nem a caixa
   if (tipo === 'cena' && dados.total) {
     h += '<div class="pontos">' + Array.from({ length: dados.total }, (_, i) =>
       `<i class="${i + 1 < dados.indice ? 'feito' : i + 1 === dados.indice ? 'agora' : ''}"></i>`).join('') + '</div>';
   }
   // checagem do viral: a etiqueta é o capítulo ("• O SUSTO"), não a editoria
-  const etiqueta = tipo === 'gancho' ? (dados.serie || 'Giro de notícias') : dados.capitulo ? '• ' + dados.capitulo.toUpperCase() : dados.editoria;
-  if (etiqueta) h += `<div class="etiqueta" style="background:${tipo === 'gancho' ? COR.vermelho : corEditoria(dados.editoria)}">${esc(etiqueta)}</div>`;
+  // abertura: o selo da série (se ligado) ou, sem ele, a editoria da 1ª notícia (item 6, 18/12/2026)
+  const selo = tipo === 'gancho' && !!dados.serie;
+  const etiqueta = selo ? dados.serie : tipo === 'gancho' ? dados.editoria : dados.capitulo ? '• ' + dados.capitulo.toUpperCase() : dados.editoria;
+  if (etiqueta) h += `<div class="etiqueta" style="background:${selo ? COR.vermelho : corEditoria(dados.editoria)}">${esc(etiqueta)}</div>`;
   h += `<div class="manchete" data-caber><div>${destacar(dados.tela)}</div></div>`;
   // destaque: o dado mais forte da notícia (número ou até 3 palavras), grande, em amarelo, sobre a foto
   // fonte: os veículos que confirmaram a notícia (o diferencial do canal aparecendo na tela)
@@ -459,11 +461,13 @@ function htmlAnimado(cena) {
       `${esc(d.frase != null ? d.frase : 'As notícias que importam, rápido.')}<br>Todo dia ${esc(d.rotulo || 'duas vezes por dia')}.</div>`;
   } else {
     h += logo(60, 60, 64);
-    h += `<div class="data">${esc(d.rotulo || '')}</div>`;
+    if (d.rotulo) h += `<div class="data">${esc(d.rotulo)}</div>`;   // sem data na tela (item 6): nem a caixa
     if (tipo === 'cena' && d.total) h += '<div class="pontos">' + Array.from({ length: d.total }, (_, i) =>
       i + 1 < d.indice ? '<i class="feito"></i>' : i + 1 === d.indice ? '<i class="agora"><b></b></i>' : '<i></i>').join('') + '</div>';
-    const etiqueta = tipo === 'gancho' ? (d.serie || 'Giro de notícias') : d.capitulo ? '• ' + d.capitulo.toUpperCase() : d.editoria;
-    if (etiqueta) h += `<div class="etiqueta" style="opacity:0;background:${tipo === 'gancho' ? COR.vermelho : corEditoria(d.editoria)}">${esc(etiqueta)}</div>`;
+    // abertura: o selo da série (se ligado) ou, sem ele, a editoria da 1ª notícia (item 6, 18/12/2026)
+    const selo = tipo === 'gancho' && !!d.serie;
+    const etiqueta = selo ? d.serie : tipo === 'gancho' ? d.editoria : d.capitulo ? '• ' + d.capitulo.toUpperCase() : d.editoria;
+    if (etiqueta) h += `<div class="etiqueta" style="opacity:0;background:${selo ? COR.vermelho : corEditoria(d.editoria)}">${esc(etiqueta)}</div>`;
     h += `<div class="manchete" data-caber><div>${manchete}</div></div>`;
     if (d.grafico) {
       // GRÁFICO (08/12/2026): a série oficial se desenha; bolha amarela com o valor e a data seguindo a ponta da linha

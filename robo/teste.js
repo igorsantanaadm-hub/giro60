@@ -1297,6 +1297,48 @@ t('menos texto [motor]: aviso curto da imagem na tela (crédito na legenda da re
   assert.ok(r.legendaRede(p, 'instagram').includes('Imagens: NASA / CC BY 2.0'));
 });
 
+t('trilhas próprias [motor]: mesma receita = mesma música; canais com músicas diferentes; sorteio evita as últimas 5', () => {
+  const co = require('./compor'), tr = require('./trilhas');
+  const a = co.receita('Giro 60', 'noticia', 1);
+  assert.deepStrictEqual(a, co.receita('Giro 60', 'noticia', 1), 'a receita não muda');
+  assert.notDeepStrictEqual(co.receita('VARzeiro', 'noticia', 1), a, 'outro canal, outra música');
+  assert.ok(co.receita('VARzeiro', 'esporte', 2).bpm >= 116, 'a paleta manda no andamento');
+  const hash = x => require('crypto').createHash('md5').update(x).digest('hex');
+  const w1 = co.wav(co.nivelar(co.renderizar(a, 2))), w2 = co.wav(co.nivelar(co.renderizar(a, 2)));
+  assert.strictEqual(hash(w1), hash(w2), 'a mesma receita gera os mesmos bytes');
+  assert.strictEqual(w1.length, 44 + Math.floor(2 * 44100) * 4, 'WAV estéreo de 16 bits, 2 s');
+  assert.ok(co.compassos(100) % 4 === 0 && co.compassos(100) * 2.4 > 55, 'trilha de ~64 s em compassos inteiros');
+  // volume parelho: média ~-20 dB, pico abaixo de -2 dB
+  const s = co.nivelar(co.renderizar(co.receita('Giro 60', 'noticia', 2), 3));
+  let q = 0, pico = 0; for (const x of s.L) { q += x * x; pico = Math.max(pico, Math.abs(x)); }
+  assert.ok(Math.abs(20 * Math.log10(Math.sqrt(q / s.L.length)) + 20) < 2.5 && pico <= Math.pow(10, -2 / 20) + 1e-6);
+  // sorteio: com a pasta de verdade, nunca repete as últimas usadas (até 5)
+  const cat = tr.lerCatalogo();
+  if (cat.length > 1) {
+    const ultimas = cat.slice(0, Math.min(5, cat.length - 1)).map(t => t.arquivo);
+    for (let i = 0; i < 20; i++) assert.ok(!ultimas.includes(tr.sortearTrilha(cat, ultimas, () => i / 20).arquivo));
+  }
+  assert.ok(cfg.trilhas && co.PALETAS[cfg.trilhas.paleta], 'config.yml → trilhas.paleta existe');
+});
+
+t('nada que envelhece [motor]: sem data na tela e sem selo manhã/noite (interruptores no config); o viral mantém o dele', () => {
+  assert.strictEqual(cfg.data_na_tela, false);
+  assert.strictEqual(cfg.serie_na_tela, false);
+  assert.strictEqual(r.cfgDoFormato(cfg, { edicao: { formato: 'viral' } }).serie_na_tela, true, 'o viral mostra "Checagem do viral"');
+  assert.strictEqual(r.cfgDoFormato(cfg, { edicao: { nome: 'manhã' } }).serie_na_tela, false);
+  // abertura sem série: mostra a editoria da 1ª notícia, na cor dela; sem rótulo, nem a caixa da data
+  const abre = v.htmlAnimado({ tipo: 'gancho', duracao: 3, legendas: [], fotos: [], dados: { tela: 'x', editoria: 'economia', serie: '', rotulo: '' } });
+  assert.ok(abre.includes('>economia</div>') && abre.includes(v.corEditoria('economia')) && !abre.includes('class="data"'));
+  assert.ok(!/manh|Resumo do dia/i.test(abre));
+  const comSelo = v.htmlAnimado({ tipo: 'gancho', duracao: 3, legendas: [], fotos: [], dados: { tela: 'x', editoria: 'economia', serie: 'Checagem do viral', rotulo: 'sex., 18/12' } });
+  assert.ok(comSelo.includes('>Checagem do viral</div>') && comSelo.includes('class="data"'), 'ligado, volta como antes');
+  const cena = v.htmlTela('cena', { tela: 'x', editoria: 'brasil', rotulo: '', indice: 1, total: 3 });
+  assert.ok(!cena.includes('class="data"'));
+  assert.ok(v.htmlTela('gancho', { tela: 'x', editoria: 'mundo', serie: '' }).includes('>mundo</div>'), 'plano B igual');
+  // o fechamento continua com o horário dos giros (não envelhece)
+  assert.ok(v.htmlAnimado({ tipo: 'fechamento', duracao: 2, legendas: [], fotos: [], dados: { rotulo: 'às 07h30 e às 18h30' } }).includes('07h30'));
+});
+
 t('quadro 0 e loop [motor]: a montagem final não escurece o começo (capa) nem o fim (o loop emenda sem preto)', () => {
   const f = require('./video').filtroImagem();
   assert.ok(!/fade/.test(f), 'sem fade na imagem');
