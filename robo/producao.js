@@ -276,11 +276,13 @@ async function produzir(pauta, pasta, opcoes = {}) {
     const cena = s.tipo === 'cena' ? k.cenas[s.cena] : null;
     const base = cena || (s.tipo === 'gancho' ? principal : null);
     const cartao = s.tipo === 'fechamento' ? null : (cena ? cartoes[s.cena] : cartoes[0]) || null;
-    return { tela: s.tela, editoria: cena ? cena.editoria : (cartao ? principal.editoria : ''), indice: s.cena + 1, total,
+    // item 6 (18/12/2026): a abertura sem selo da série mostra a editoria da 1ª notícia
+    return { tela: s.tela, editoria: cena ? cena.editoria : (cartao || s.tipo === 'gancho' ? principal.editoria || '' : ''), indice: s.cena + 1, total,
       // checagem do viral: "O susto", "A explicação"... no lugar da editoria (no resumo da semana o capítulo vai no
       // painel ao lado, robo/horizontal.js; a cena em pé continua mostrando a editoria)
       capitulo: cena && !semana ? cena.capitulo || '' : '',
-      rotulo: s.tipo === 'fechamento' ? rotuloFechamento : rotulo, serie: k.serie || '',
+      // data e série na tela só com o interruptor ligado (config.yml → data_na_tela, serie_na_tela); o horário do fechamento fica
+      rotulo: s.tipo === 'fechamento' ? rotuloFechamento : (cfg.data_na_tela ? rotulo : ''), serie: cfg.serie_na_tela ? k.serie || '' : '',
       destaque: base ? base.destaque : '', contexto: cartao && base ? base.contexto || '' : '', cartao,
       fonte: cena ? fonteDaCena(cena) : '',
       chamada: s.chamada || '', botao: fech.botao, frase: fech.frase,

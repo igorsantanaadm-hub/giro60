@@ -204,3 +204,7 @@
 ## 26/12/2026 — vídeo com estilo pontilhado não passa mais do tamanho
 - No Giro 60, "risografia" e "jornal em retícula" deram 96 e 56 MB (o limite do Telegram é 50). O robô refazia no visual natural: perdia o estilo e gastava o dobro.
 - A montagem final agora tem teto de tamanho (`fabrica` → `tetoDeTamanho`). Vídeo leve sai igual.
+
+## 18/12/2026 — [motor] nada que envelhece o vídeo na tela (auditoria de 12/12, item 6; OK do Igor em 27/12)
+- Saem da tela a data/edição do topo ("qui., 18/12 · noite") e o selo "GIRO DA MANHÃ / RESUMO DO DIA" da abertura, que passa a mostrar a editoria da 1ª notícia. Interruptores no config.yml: `data_na_tela` e `serie_na_tela` (padrão false); o viral liga o dele (`viral → serie_na_tela: true`, via `cfgDoFormato`).
+- As séries continuam no título, nas falas e na legenda das redes; o horário dos giros no fechamento fica. Fica para o chat: a chamada "Amanhã cedo tem mais" (texto de SERIES) também envelhece. 150 testes.

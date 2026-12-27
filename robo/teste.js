@@ -1297,6 +1297,24 @@ t('menos texto [motor]: aviso curto da imagem na tela (crédito na legenda da re
   assert.ok(r.legendaRede(p, 'instagram').includes('Imagens: NASA / CC BY 2.0'));
 });
 
+t('nada que envelhece [motor]: sem data na tela e sem selo manhã/noite (interruptores no config); o viral mantém o dele', () => {
+  assert.strictEqual(cfg.data_na_tela, false);
+  assert.strictEqual(cfg.serie_na_tela, false);
+  assert.strictEqual(r.cfgDoFormato(cfg, { edicao: { formato: 'viral' } }).serie_na_tela, true, 'o viral mostra "Checagem do viral"');
+  assert.strictEqual(r.cfgDoFormato(cfg, { edicao: { nome: 'manhã' } }).serie_na_tela, false);
+  // abertura sem série: mostra a editoria da 1ª notícia, na cor dela; sem rótulo, nem a caixa da data
+  const abre = v.htmlAnimado({ tipo: 'gancho', duracao: 3, legendas: [], fotos: [], dados: { tela: 'x', editoria: 'economia', serie: '', rotulo: '' } });
+  assert.ok(abre.includes('>economia</div>') && abre.includes(v.corEditoria('economia')) && !abre.includes('class="data"'));
+  assert.ok(!/manh|Resumo do dia/i.test(abre));
+  const comSelo = v.htmlAnimado({ tipo: 'gancho', duracao: 3, legendas: [], fotos: [], dados: { tela: 'x', editoria: 'economia', serie: 'Checagem do viral', rotulo: 'sex., 18/12' } });
+  assert.ok(comSelo.includes('>Checagem do viral</div>') && comSelo.includes('class="data"'), 'ligado, volta como antes');
+  const cena = v.htmlTela('cena', { tela: 'x', editoria: 'brasil', rotulo: '', indice: 1, total: 3 });
+  assert.ok(!cena.includes('class="data"'));
+  assert.ok(v.htmlTela('gancho', { tela: 'x', editoria: 'mundo', serie: '' }).includes('>mundo</div>'), 'plano B igual');
+  // o fechamento continua com o horário dos giros (não envelhece)
+  assert.ok(v.htmlAnimado({ tipo: 'fechamento', duracao: 2, legendas: [], fotos: [], dados: { rotulo: 'às 07h30 e às 18h30' } }).includes('07h30'));
+});
+
 t('quadro 0 e loop [motor]: a montagem final não escurece o começo (capa) nem o fim (o loop emenda sem preto)', () => {
   const f = require('./video').filtroImagem();
   assert.ok(!/fade/.test(f), 'sem fade na imagem');
