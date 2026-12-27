@@ -1,0 +1,846 @@
+{
+  "id": "G261227-2",
+  "criada_em": "2026-12-27T18:37:50.222Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-12-27T21:30:00.000Z",
+    "largada": "2026-12-27T18:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-28T03:37:50.222Z",
+  "tema": "Inmet faz novos alertas de calor intenso, tempestade e baixa umidade · Atleta brasileira Lelê Villar é libertada de prisão na Rússia · Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS · PF prende advogado investigado por incitar atentado contra Lula",
+  "noticias": [
+    {
+      "manchete": "Inmet faz novos alertas: calor intenso, tempestade e baixa umidade",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-faz-novos-alertas-calor-intenso-tempestade-e-baixa-umidade",
+      "assunto": "Inmet faz novos alertas de calor intenso, tempestade e baixa umidade",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Instituto Nacional de Meteorologia (Inmet) mantém alertas de calor intenso, tempestade e baixa umidade em diversas regiões do Brasil.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles",
+              "agenciasertao.com",
+              "SBT News",
+              "reporterpb.com.br",
+              "ncnews.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Um alerta vermelho de grande perigo para onda de calor segue ativo até segunda-feira (28) em 16 estados e no Distrito Federal.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles",
+              "agenciasertao.com",
+              "ncnews.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Há previsão de temperaturas 5°C acima da média por período superior a cinco dias.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles",
+              "agenciasertao.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Avisos de baixa umidade e tempestades também foram emitidos pelo Inmet para diferentes localidades.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles",
+              "agenciasertao.com",
+              "SBT News",
+              "reporterpb.com.br",
+              "ncnews.com.br"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "Segundo o Inmet, o Brasil enfrenta alertas simultâneos de onda de calor intenso, tempestades e baixa umidade em diferentes regiões durante o último fim de semana de 2026.",
+        "ressalvas": "A abrangência exata e os períodos de validade variam conforme cada município e aviso específico do Inmet.",
+        "lados": "",
+        "data_do_fato": "26/12/2026",
+        "veredito": "PASSA",
+        "motivo": "Fato recente, confirmado por múltiplas fontes oficiais citadas nas matérias.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Último fim de semana do ano será marcado por calor e risco de enchentes",
+          "url": "https://www.metropoles.com/brasil/ultimo-fim-de-semana-do-ano-sera-marcado-por-calor-extremo-e-risco-de-enchentes",
+          "dominio": "metropoles.com",
+          "data": "Sat, 26 Dec 2026 07:30:00 GMT",
+          "trecho": "Último fim de semana do ano será marcado por calor e risco de enchentes Municípios de seis estados terão alertas simultâneos de calor, baixa umidade e tempestade neste sábado (26/12) O último fim de semana de 2026 será de temperaturas elevadas e previsão de temporais em diferentes regiões do Brasil. O Instituto Nacional de Meteorologia (Inmet) mantém um alerta de grande perigo para onda de calor até segunda-feira (28/12) e emitiu avisos de tempestade e baixa umidade do ar. [...] Enquanto parte do país enfrenta temperaturas extremas e baixa umidade, outras áreas estão sob alerta para fortes chuvas, com possibilidade de temporais, ventos fortes e queda de granizo. Em alguns municípios, os três fenômenos podem ocorrer simultaneamente. Os avisos do Inmet indicam a combinação de diferentes fenômenos em estados como o Piauí, onde há alertas simultâneos para onda de calor, baixa umidade e tempe",
+          "completo": "Brasil Último fim de semana do ano será marcado por calor e risco de enchentes Municípios de seis estados terão alertas simultâneos de calor, baixa umidade e tempestade neste sábado (26/12) Último fim de semana do ano será marcado por calor e risco de enchentes O último fim de semana de 2026 será de temperaturas elevadas e previsão de temporais em diferentes regiões do Brasil. O Instituto Nacional de Meteorologia (Inmet) mantém um alerta de grande perigo para onda de calor até segunda-feira (28/12) e emitiu avisos de tempestade e baixa umidade do ar. Enquanto parte do país enfrenta temperaturas extremas e baixa umidade, outras áreas estão sob alerta para fortes chuvas, com possibilidade de temporais, ventos fortes e queda de granizo. Em alguns municípios, os três fenômenos podem ocorrer simultaneamente. Os avisos do Inmet indicam a combinação de diferentes fenômenos em estados como o Piauí, onde há alertas simultâneos para onda de calor, baixa umidade e tempestades. Os riscos, no entanto, variam conforme a localidade e o período de validade de cada comunicado. Entre no canal de WhatsApp do Metrópoles Alagoas, Bahia, Ceará, Espírito Santo, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Paraíba, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, São Paulo e Tocantins, além do Distrito Federal, estão com alerta de onda de calor ativo até as 18h da próxima segunda. O aviso prevê temperaturas pelo menos 5°C acima da média por período superior a cinco dias. Maior temperatura máxima prevista entre 23 e 25 de dezembro: 01. Rio de Janeiro (RJ): 40 °C 02. Cuiabá (MT): 39 °C 03. Teresina (PI): 39 °C 04. Porto Alegre (RS): 38 °C 05. São Paulo (SP): 38 °C 06. Boa Vista (RR): 37 °C 07. Florianópolis (SC): 37 °C 08. Campo Grande (MS): 36 °C 09. Curitiba (PR): 36 °C 10. Belém (PA): 35 °C 11. Belo Horizonte (MG): 35 °C 12. Goiânia (GO): 35 °C 13. Manaus (AM): 35 °C 14. Palmas (TO): 35 °C 15. Vitória (ES): 35 °C 16. Macapá (AP): 34 °C 17. Porto Velho (RO): 34 °C 18. Rio Branco (AC): 34 °C 19. Fortaleza (CE): 33 °C 20. João Pessoa (PB): 33 °C 21. Natal (RN): 33 °C 22. São Luís (MA): 33 °C 23. Aracaju (SE): 32 °C 24. Brasília (DF): 32 °C 25. Maceió (AL): 32 °C 26. Recife (PE): 32 °C] 27. Salvador (BA): 32 °C Pelo menos 30 cidades estão com risco extremo de calor, segundo o painel Centro Nacional de Inteligência Epidemiológica e Vigilância Genômica (CNIE), do Ministério da Saúde. Os municípios estão distribuídos em quatro estados. Santa Catarina concentra a maior parte dos registros, com 24 cidades, seguido por São Paulo, com três, Paraíba, com duas, e Rio de Janeiro, com uma. Já o aviso de baixa umidade, válido até as 22h de segunda, prevê índices entre 20% e 30% em áreas de Alagoas, Bahia, Ceará, Goiás, Maranhão, Minas Gerais, Paraíba, Pernambuco, Piauí, Rio Grande do Norte, Sergipe e Tocantins. Receba no seu email as notícias de Boletim Metrópoles Frequência de envio: Diário Ver todas Ver todas as newsletters O Inmet reforça a necessidade de a população dos estados aumentar a ingestão de líquidos e evitar atividades físicas intensas e exposição ao sol nos horários mais quentes. Alertas de tempestade e chuvas intensas também foram emitidos para áreas de Acre, Amapá, Amazonas, Maranhão, Mato Grosso, Pará, Paraná, Piauí, Rio Grande do Sul, Rondônia, Roraima, Santa Catarina e Tocantins. As previsões incluem chuva forte, rajadas de vento e possibilidade de granizo, com risco de alagamentos e queda de árvores. No Rio Grande do Sul, o rio Quaraí está com risco muito alto de inundação. Calor, seca e temporais: tudo ao mesmo tempo No sábado (26/12), seis estados estarão simultaneamente sob os três tipos de alerta do Inmet: onda de calor, baixa umidade do ar e tempestade. São eles Bahia, Ceará, Goiás, Maranhão, Piauí e Tocantins. Entre os municípios nessa situação estão Barreiras (BA), Aiuaba (CE), Campos Belos (GO), Barão de Grajaú (MA), Amarante (PI) e Lavandeira (TO). No domingo (27/12), a combinação dos três avisos permanece em cinco estados: Bahia, Goiás, Maranhão, Piauí e Tocantins. No Maranhão, Barão de Grajaú, Lagoa do Mato, Parnarama e São Francisco do Maranhão estão entre os municípios incluídos nas três categorias. Os avisos de baixa umidade preveem índices entre 20% e 30%.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Inmet tem sete alertas nesta sexta; calor extremo e chuva no RS estão em vermelho | Agência Sertão",
+          "url": "https://agenciasertao.com/tempo/analise/alertas-do-dia-br-2026-12-25",
+          "dominio": "agenciasertao.com",
+          "data": "Fri, 25 Dec 2026 13:45:05 GMT",
+          "trecho": "Inmet tem sete alertas nesta sexta; calor extremo e chuva no RS estão em vermelho Avisos de tempestade e baixa umidade Quatro avisos amarelos completam o quadro. O de Baixa Umidade vale das 10h de quarta-feira, dia 23, às 22h de segunda-feira, dia 28, em Piauí, Bahia, Paraíba, Ceará, Pernambuco, Rio Grande do Norte, Minas Gerais, Alagoas, Maranhão, Sergipe, Goiás e Tocantins. A umidade relativa do ar pode variar entre 30% e 20%, com baixo risco de incêndios florestais e à saúde. Os outros três avisos amarelos são de Tempestade e terminam às 23h59 desta sexta. [...] Um começou à 0h e abrange Maranhão, Pará, Tocantins, Piauí, Amapá e Mato Grosso; os outros começaram às 9h07, no Rio Grande do Sul, Santa Catarina e Paraná, e às 9h18, no Amazonas, Rondônia, Acre, Roraima e Mato Grosso. Para os três, o INMET aponta chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos de 40 a 60 km/h e qu",
+          "completo": "Alertas do INMET · Brasil Inmet tem sete alertas nesta sexta; calor extremo e chuva no RS estão em vermelho Avisos alcançam 3.935 municípios; Rio Grande do Sul também tem alerta laranja de tempestade Por Agência Sertão Inmet tem sete alertas nesta sexta; calor extremo e chuva no RS estão em vermelho O Instituto Nacional de Meteorologia (INMET) mantém sete avisos para esta sexta-feira, 25: dois vermelhos de Grande Perigo, um laranja de Perigo e quatro amarelos de Perigo Potencial. Ao todo, 3.935 municípios estão em algum alerta. Os avisos mais graves são de Onda de Calor em 16 estados e no Distrito Federal e de Acumulado de Chuva no Rio Grande do Sul. O alerta vermelho de Onda de Calor começou na quarta-feira, dia 23, às 12h25, e segue até segunda-feira, dia 28, às 18h. Abrange Minas Gerais, São Paulo, Bahia, Goiás, Piauí, Rio de Janeiro, Paraíba, Ceará, Pernambuco, Espírito Santo, Mato Grosso, Mato Grosso do Sul, Maranhão, Tocantins, Alagoas, Rio Grande do Norte e o Distrito Federal. O INMET aponta risco à saúde, com temperatura 5ºC acima da média por período maior do que 5 dias. Também em vermelho, o aviso de Acumulado de Chuva vale no Rio Grande do Sul das 9h12 às 23h59 desta sexta. O INMET indica chuva superior a 60 mm/h ou acima de 100 mm/dia, com grande risco de grandes alagamentos e transbordamentos de rios e grandes deslizamentos de encostas em cidades com tais áreas de risco. Consulte seu município 3.935 municípios em alerta. A cor mostra o grau mais alto de cada um: vermelho, laranja, amarelo. Toque no nome para ver a previsão da cidade. Avisos de tempestade e baixa umidade O alerta laranja de Tempestade vigora no Rio Grande do Sul das 9h às 23h59. A previsão indicada pelo INMET é de chuva entre 30 e 60 mm/h ou 50 e 100 mm/dia, ventos intensos de 60 a 100 km/h e queda de granizo. Há risco de corte de energia elétrica, estragos em plantações, queda de árvores e alagamentos. Quatro avisos amarelos completam o quadro. O de Baixa Umidade vale das 10h de quarta-feira, dia 23, às 22h de segunda-feira, dia 28, em Piauí, Bahia, Paraíba, Ceará, Pernambuco, Rio Grande do Norte, Minas Gerais, Alagoas, Maranhão, Sergipe, Goiás e Tocantins. A umidade relativa do ar pode variar entre 30% e 20%, com baixo risco de incêndios florestais e à saúde. Os outros três avisos amarelos são de Tempestade e terminam às 23h59 desta sexta. Um começou à 0h e abrange Maranhão, Pará, Tocantins, Piauí, Amapá e Mato Grosso; os outros começaram às 9h07, no Rio Grande do Sul, Santa Catarina e Paraná, e às 9h18, no Amazonas, Rondônia, Acre, Roraima e Mato Grosso. Para os três, o INMET aponta chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos de 40 a 60 km/h e queda de granizo, com baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e alagamentos. Estados com municípios em alerta hoje Municípios em algum aviso, grau mais alto e avisos Estado Municípios Grau mais alto Avisos --- --- --- --- Minas Gerais 820 Grande Perigo Onda de Calor (vermelho), Baixa Umidade (amarelo) Rio Grande do Sul 497 Grande Perigo Acumulado de Chuva (vermelho), Tempestade (laranja), Tempestade (amarelo) São Paulo 496 Grande Perigo Onda de Calor (vermelho) Piauí 221 Grande Perigo Onda de Calor (vermelho), Baixa Umidade (amarelo), Tempestade (amarelo) Maranhão 217 Grande Perigo Onda de Calor (vermelho), Baixa Umidade (amarelo), Tempestade (amarelo) Bahia 208 Grande Perigo Onda de Calor (vermelho), Baixa Umidade (amarelo) Goiás 165 Grande Perigo Onda de Calor (vermelho), Baixa Umidade (amarelo) Paraíba 143 Grande Perigo Onda de Calor (vermelho), Baixa Umidade (amarelo) Ceará 122 Grande Perigo Onda de Calor (vermelho), Baixa Umidade (amarelo) Pernambuco 107 Grande Perigo Onda de Calor (vermelho), Baixa Umidade (amarelo) Tocantins 97 Grande Perigo Onda de Calor (vermelho), Baixa Umidade (amarelo), Tempestade (amarelo) Rio de Janeiro 92 Grande Perigo Onda de Calor (vermelho) Rio Grande do Norte 85 Grande Perigo Onda de Calor (vermelho), Baixa Umidade (amarelo) Espírito Santo 54 Grande Perigo Onda de Calor (vermelho) Alagoas 47 Grande Perigo Onda de Calor (vermelho), Baixa Umidade (amarelo) Mato Grosso 38 Grande Perigo Onda de Calor (vermelho), Tempestade (amarelo), Tempestade (amarelo) Mato Grosso do Sul 27 Grande Perigo Onda de Calor (vermelho) Distrito Federal 1 Grande Perigo Onda de Calor (vermelho) Santa Catarina 221 Perigo Potencial Tempestade (amarelo) Pará 121 Perigo Potencial Tempestade (amarelo) Amazonas 57 Perigo Potencial Tempestade (amarelo) Paraná 25 Perigo Potencial Tempestade (amarelo) Rondônia 24 Perigo Potencial Tempestade (amarelo) Acre 22 Perigo Potencial Tempestade (amarelo) Amapá 16 Perigo Potencial Tempestade (amarelo) Sergipe 7 Perigo Potencial Baixa Umidade (amarelo) Roraima 5 Perigo Potencial Tempestade (amarelo) Capitais e próximos dias As capitais em alerta são Rio Branco, Macapá, Manaus, Brasília, Vitória, Goiânia, São Luís, Cuiabá, Belo Horizonte, Belém, Curitiba, Teresina, Rio de Janeiro, P",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Brasil terá calor intenso e risco de temporais; Rio pode chegar a 41°C | SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/brasil/brasil-tera-calor-intenso-e-risco-de-temporais-rio-pode-chegar-a-41-c",
+          "dominio": "sbtnews.sbt.com.br",
+          "data": "Sat, 26 Dec 2026 13:22:31 GMT",
+          "trecho": "Brasil terá calor intenso e risco de temporais; Rio pode chegar a 41°C Alertas meteorológicos O Inmet mantém avisos para diferentes áreas do país. Há alerta de grande perigo para onda de calor, com temperaturas pelo menos 5°C acima da média por período prolongado, além de avisos de baixa umidade e de tempestades, que podem incluir chuva intensa, ventos fortes e granizo. A população deve evitar exposição prolongada ao sol nos horários mais quentes, manter a hidratação e acompanhar os avisos meteorológicos para cada município.",
+          "completo": "Brasil terá calor intenso e risco de temporais; Rio pode chegar a 41°C Previsão indica temperaturas elevadas em boa parte do país, chuva concentrada no Norte e no Sul e alertas para onda de calor, baixa umidade e tempestades Calor Reprodução Climatempo Calor Reprodução Climatempo O sábado (26) será marcado por temperaturas elevadas em boa parte do Brasil e pela ocorrência de chuva em áreas específicas. Segundo o Instituto Nacional de Meteorologia (Inmet), as chuvas devem se concentrar principalmente na Região Norte e no extremo sul do Rio Grande do Sul. Nas demais regiões, a previsão é de pancadas isoladas e irregulares. O calor deve continuar predominando no Centro-Oeste, no Sudeste, no Paraná e em áreas do interior do Nordeste. A previsão indica que as temperaturas podem permanecer acima da média até domingo (27), especialmente nas regiões centrais do país. A Climatempo também aponta a persistência da onda de calor. No Rio de Janeiro, os termômetros podem chegar a 41°C neste sábado. O serviço meteorológico também prevê temperaturas acima dos 40°C em áreas de diferentes estados. 🤳 Notícias em primeira mão: baixe nosso aplicativo gratuito e leve o jornalismo do SBT News com você, onde estiver! Clique aqui. Previsão por região: como fica o tempo em cada área do país - Norte: a combinação de calor e umidade favorece a ocorrência de chuva, principalmente no Amazonas, Acre, Rondônia, Pará e Roraima. No Amapá, também há previsão de pancadas. - Nordeste: o tempo deve ficar mais seco no interior, com possibilidade de chuva em áreas do Maranhão, Piauí e litoral entre o Maranhão e o Ceará. O calor e a baixa umidade também exigem atenção. - Centro-Oeste: temperaturas elevadas e possibilidade de pancadas isoladas, principalmente em áreas de Goiás e Mato Grosso. - Sudeste: predomínio de tempo mais seco em grande parte da região, com possibilidade de chuva localizada. O calor deve continuar intenso, sobretudo no interior. - Sul: o Rio Grande do Sul deve ter redução das temperaturas, mas há previsão de chuva, principalmente no extremo sul do estado. Em Santa Catarina e no Paraná, o calor ainda pode persistir, com possibilidade de pancadas isoladas. Alertas meteorológicos O Inmet mantém avisos para diferentes áreas do país. Há alerta de grande perigo para onda de calor, com temperaturas pelo menos 5°C acima da média por período prolongado, além de avisos de baixa umidade e de tempestades, que podem incluir chuva intensa, ventos fortes e granizo. A população deve evitar exposição prolongada ao sol nos horários mais quentes, manter a hidratação e acompanhar os avisos meteorológicos para cada município. Onde assistir Streaming Fast Channels TV por assinatura - ![Claro tv+](data:image/webp;base64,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",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Semana de Natal terá de calorão a alertas de tempestade, diz Inmet - Rádio Agência - Repórter PB",
+          "url": "https://www.reporterpb.com.br/noticia-extra/2026/12/22/semana-de-natal-tera-de-calorao-a-alertas-de-tempestade-diz-inmet/152822.html",
+          "dominio": "reporterpb.com.br",
+          "data": "Tue, 22 Dec 2026 20:11:00 GMT",
+          "trecho": "Semana de Natal terá de calorão a alertas de tempestade, diz Inmet A semana de Natal deve ser marcada por forte calor em quase todo o país, com alertas de baixa umidade, mas também de tempestades. A informação é do Instituto Nacional de Meteorologia (Inmet). A Região Sul do país está sob alerta laranja de perigo para tempestade ainda para a noite desta terça-feira (22) e durante toda a quarta. O aviso pega todo o Rio Grande do Sul, Florianópolis e Vale do Itajaí (SC) e Curitiba (PR). [...] A previsão indica chuva forte, com até 60 milímetros por hora, ventos chegando a 100 km/h e queda de granizo. Há risco de corte de energia elétrica, queda de árvores e alagamentos. Véspera e antevéspera Na quarta-feira, há um alerta amarelo de perigo potencial para baixa umidade, entre 20% e 30%, que atinge o sertão nordestino, o norte de Minas Gerais, Goiás e Tocantins. Para a noite de Natal, dia 24, ",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Calor extremo e risco de enchentes colocam estados em alerta no Brasil",
+          "url": "https://ncnews.com.br/2026/12/26/calor-extremo-risco-enchentes-brasil",
+          "dominio": "ncnews.com.br",
+          "data": "Sat, 26 Dec 2026 11:21:31 GMT",
+          "trecho": "Atualizado em 26/12/2026 – 09h00 O último fim de semana de 2026 será marcado por temperaturas extremas, baixa umidade do ar e risco de temporais em diferentes regiões do Brasil. O Instituto Nacional de Meteorologia (Inmet) mantém um alerta vermelho de grande perigo para onda de calor até segunda-feira (28), enquanto também emitiu avisos para chuvas intensas, ventos fortes e possibilidade de granizo. [...] Alerta vermelho de calor atinge 16 estados e o Distrito Federal Em algumas localidades, as temperaturas máximas previstas para o período podem chegar ou ultrapassar os 40°C. Entre as capitais, Rio de Janeiro, Cuiabá e Teresina estão entre as que devem registrar algumas das maiores temperaturas. Baixa umidade aumenta os riscos à saúde Além do calor, o Inmet emitiu avisos de baixa umidade para áreas de diferentes estados brasileiros.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Atleta Lelê Villar é libertada de prisão na Rússia e está em voo para Vitória",
+      "veiculo": "UOL Notícias",
+      "link": "https://www1.folha.uol.com.br/mundo/2026/12/atleta-lele-villar-e-libertada-de-prisao-na-russia-e-esta-em-voo-para-vitoria.shtml",
+      "assunto": "Atleta brasileira Lelê Villar é libertada de prisão na Rússia",
+      "editoria": "mundo",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A atleta brasileira Lelê Villar (Letícia Villar) foi libertada de prisão na Rússia e está em voo de retorno ao Brasil / Vitória.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              4,
+              5,
+              6
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Folha",
+              "ndmais.com.br",
+              "itatiaia.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A atleta estava presa na Rússia por tráfico.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              6
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "itatiaia.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "A detenção durou quase um ano e meio.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              6
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "itatiaia.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "A atleta brasileira Lelê Villar foi libertada da prisão na Rússia e está retornando ao Brasil.",
+        "ressalvas": "Detalhes específicos sobre o processo de soltura ou condições do voo não foram detalhados nas matérias principais além das manchetes.",
+        "lados": "",
+        "data_do_fato": "27/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre a libertação da atleta Lelê Villar está sustentado pelas fontes de manchete e corresponde à atualidade exigida.",
+        "ajustes": [
+          "rebaixei \"A atleta estava presa na Rússia por tráfico.…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "'Quero estar entre as goleiras': Yanne fala sobre sonho de disputar a Copa",
+          "url": "https://www.lance.com.br/sem-categoria/craque-do-brasileirao-yanne-mira-copa-do-mundo-e-projeta-disputa-por-vaga-no-gol-da-selecao.html",
+          "dominio": "lance.com.br",
+          "data": "Tue, 22 Dec 2026 09:30:00 GMT",
+          "trecho": "Craque do Brasileirão, Yanne mira Copa do Mundo e projeta disputa por vaga no gol da Seleção Coluna do Seda: Itamaraty diz que Lelê Villar não relatou problemas de saúde em visita Ministério respondeu ao Lance! que visita desta quinta-feira transcorreu 'normalmente' Colônia penal IK-2 de Yavas, na Mordóvia, Rússia, onde Letícia Villar, do beach soccer, está presa desde 2025 (Foto: Maria Nikolaevna Sergeeva) [...] Coluna do Seda: Advogada russa de Lelê Villar mostra ao Lance! condições da prisão A colônia penal IK-2 de Yavas, na Mordóvia, onde Lelê Villar está presa (Reprodução) Coluna do Seda: Flamengo prevê R$ 200 milhões em vendas para 2027 Clube estima gastar R$ 85 milhões em contratações, mas número pode aumentar Sede da Gávea, do Flamengo (Foto: Reprodução) Lelê Villar driblou a censura de prisão na Rússia para escrever a Lula Defesa da atleta teme consequências e confirma ao Lance!",
+          "completo": "Craque do Brasileirão, Yanne mira Copa do Mundo e projeta disputa por vaga no gol da Seleção Goleira do Bahia celebra temporada, fala sobre oportunidade com Arthur Elias e promete dedicação para estar entre as convocadas para o Mundial no Brasil Favorite o Lance! no Google Yanne, jogadora com uniforme rosa e faixa na cabeça, diante de um campo de futebol coberto. A temporada de 2026 marcou a carreira de Yanne . Destaque do Bahia , a goleira foi eleita craque do Brasileirão Feminino A1 e ganhou uma oportunidade na Seleção Brasileira. Com a Copa do Mundo Feminina de 2027 cada vez mais próxima, a jogadora já tem uma meta: seguir evoluindo para conquistar uma vaga entre as convocadas de Arthur Elias para o Mundial, que será disputado no Brasil. ➡️Tudo sobre Futebol Feminino agora no WhatsApp. Siga nosso novo canal Lance! Futebol Feminino Em entrevista ao L!, Yanne avaliou o desempenho ao longo do ano, valorizou o crescimento do Bahia e reconheceu que, apesar da boa campanha, gostaria de ter conquistado mais títulos com a equipe. O Tricolor chegou à semifinal na temporada, resultado que, segundo a goleira, faz parte de um processo de evolução do clube. — A minha temporada foi muito boa, graças a Deus. É claro que eu queria ter conseguido conquistar mais coisas, mais títulos, do que só chegar à semifinal, mas acho que é uma construção. A equipe do Bahia tem crescido bastante. A diretoria e a comissão ajudam bastante a gente, então acho que isso é muito importante para que eu pudesse ter conseguido desempenhar dessa forma durante o ano — avaliou. Yanne, de cabelo preso, sorridente com casaco da Seleção Brasileira Sonho em disputar a Copa do Mundo de 2027 Além do reconhecimento individual pelo desempenho no Bahia, Yanne também teve a oportunidade de defender a Seleção Brasileira em 2026. A experiência aumentou a expectativa da goleira para o próximo ano, quando o Brasil receberá a Copa do Mundo Feminina pela primeira vez. Com mais de um milhão de ingressos vendidos para o torneio, a competição já movimenta o futebol feminino no país. Para Yanne, estar entre as goleiras escolhidas por Arthur Elias seria a realização de um grande objetivo profissional. — Tive oportunidade na Seleção Brasileira esse ano. A minha meta agora é continuar treinando, continuar batalhando, continuar evoluindo, que ano que vem tem a Copa. Já tem mais de um milhão de ingressos vendidos, muito bom tudo isso, e eu quero estar presente entre as convocadas, ser uma das goleiras da Copa do Mundo — projetou. Dedicação para voltar à Seleção Brasileira A disputa por um lugar na lista de Arthur Elias, no entanto, não será simples. Yanne reconhece o alto nível da concorrência na posição e sabe que precisará manter a regularidade para voltar a receber oportunidades com a Amarelinha. Mesmo durante o período de férias, a goleira garante que os trabalhos não serão interrompidos. A preparação envolve não apenas os treinamentos físicos e técnicos, mas também os estudos para continuar evoluindo e chegar ao próximo ano em boas condições. — Sei que não vai ser nem um pouco fácil. A gente sabe que está cercada de atletas boas, principalmente goleiras, muitas goleiras muito boas que representam bastante e eu tenho certeza que podem estar na Copa do Mundo, assim como eu. Então não vai faltar dedicação, trabalho. Eu tô de férias, mas a minha dedicação, o meu trabalho, treinamento e estudo não param, porque eu sei que, se eu quero estar na Copa do Mundo, sei que isso é para as melhores, e eu tenho que fazer por merecer — completou. Mais LANCE! Retrô 2026: as maiores polêmicas de arbitragem do futebol brasileiro Erros, polêmicas e discussões marcaram partidas do Brasileiro e Copa do Brasil Goleiro de uniforme amarelo conversa com homem de preto durante jogo de futebol. Presidente da CBF fala sobre cortes no orçamento e saídas na Seleção Dirigente nega que diminuição de custos possam afetar o futebol Samir Xaud Seda sem filtro: Programa analisa argumentos de Bap e chegadas de Papa e Barroca Episódio aborda planos para 2027, trocas no departamento de futebol e futuro da base Thumb Seda sem filtro Mario Celso Petraglia assume presidência da FFU Fábio Pizamiglio, do Juventude, é escolhido presidente do Comitê Condominial. Mandatos vão até dezembro de 2027 Mario Celso Petraglia - Athletico-PR Coluna do Seda: ONU entra no circuito por Letícia Villar, mas impasse segue Relatora de direitos humanos na Rússia pede a Lula que 'salve a vida' da atleta Mariana Katzarova, relatora especial da ONU de direitos humanos na Rússia (Foto: Reprodução UN Web TV) CBF ganha terreno nos bastidores e oficializa apoio a Infantino na Fifa Entidade ampliou espaço em comissões permanentes e anunciou respaldo ao suíço em eleição Samir Xaud, Presidente da CBF, Gianni Infantino, presidente da Fifa, e Gustavo Dias Henrique, Secretário-geral da CBF CRÉDITOS: DIVULGAÇÃO / FIFA Seda sem filtro: Advogada russa de Lelê Villar detalha visita e diz que 'rosto está cinza' Mariya Sergeeva revela ao programa ",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "STJ homologa sentença italiana contra amigo de Robinho",
+          "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2024/05062024-Corte-Especial-homologa-sentenca-italiana-contra-Ricardo-Falco--e-amigo-de-Robinho-vai-cumprir-pena-no-Brasil.aspx",
+          "dominio": "stj.jus.br",
+          "data": "Fri, 25 Dec 2026 21:09:13 GMT",
+          "trecho": "A Corte Especial do Superior Tribunal de Justiça (STJ), por maioria, homologou nesta quarta-feira (5) a sentença da Itália que condenou Ricardo Falco, amigo do ex-jogador Robinho, à pena de nove anos de prisão por estupro. Em março deste ano, o colegiado já havia validado a condenação estrangeira contra o atleta. [...] A Corte Especial entendeu que a decisão estrangeira cumpriu os requisitos legais para ser homologada e que o artigo 100 da Lei de Migração possibilitou que o brasileiro nato condenado no exterior cumpra a pena em território nacional. A análise do STJ não entra no mérito da condenação criminal, ou seja, não reexamina os fundamentos da sentença italiana, limitando-se a verificar sua regularidade formal. [...] \"Defender que não se possa executar aqui pena imposta em processo estrangeiro, portanto, é o mesmo que defender a impunidade do requerido pelo crime praticado, o que nã",
+          "completo": "A Corte Especial do Superior Tribunal de Justiça (STJ), por maioria, homologou nesta quarta-feira (5) a sentença da Itália que condenou Ricardo Falco, amigo do ex-jogador Robinho, à pena de nove anos de prisão por estupro. Em março deste ano, o colegiado já havia validado a condenação estrangeira contra o atleta. Assim como havia decidido em relação a Robinho, a Corte Especial determinou a imediata execução da pena no Brasil, sem a necessidade de aguardar o trânsito em julgado da homologação. Para tanto, a corte determinou, com urgência, a expedição de ofício à Justiça Federal de São Paulo, onde mora Ricardo Falco. A Corte Especial entendeu que a decisão estrangeira cumpriu os requisitos legais para ser homologada e que o artigo 100 da Lei de Migração possibilitou que o brasileiro nato condenado no exterior cumpra a pena em território nacional. A análise do STJ não entra no mérito da condenação criminal, ou seja, não reexamina os fundamentos da sentença italiana, limitando-se a verificar sua regularidade formal. Pela participação no estupro coletivo, Falco e Robinho foram condenados pela Justiça da Itália em 2017, com sentença transitada em julgado em janeiro de 2022. O pedido de homologação e transferência de execução da pena apresentado pelo governo da Itália teve por base o tratado de extradição firmado com o Brasil (Decreto 863/1993). Ao STJ, a defesa de Ricardo Falco alegou que a transferência da execução da pena não seria possível no caso de brasileiros natos. Ainda segundo a defesa, o Ministério Público brasileiro poderia instaurar nova ação penal contra Falco, já que o Brasil teria competência para julgar crimes cometidos por brasileiros natos no exterior. Para o ministro Francisco Falcão, relator do caso na Corte Especial, a não homologação da sentença estrangeira teria como efeito deixar Ricardo Falco impune, pois ele não poderia mais ser julgado no Brasil (sob pena de indevida dupla incriminação pelo mesmo fato), tampouco extraditado para a Itália. \"Defender que não se possa executar aqui pena imposta em processo estrangeiro, portanto, é o mesmo que defender a impunidade do requerido pelo crime praticado, o que não se pode admitir, sob pena de violação dos deveres assumidos pelo Brasil no plano internacional\", afirmou. O ministro lembrou que o Supremo Tribunal Federal (STF), ao analisar habeas corpus impetrado pela defesa de Robinho, manteve a decisão do STJ em relação ao ex-atleta. Francisco Falcão comentou que o pedido de homologação relativo a Ricardo Falco é idêntico ao do ex-jogador, com condenação originada da mesma sentença italiana. Ainda segundo o ministro, foram cumpridos todos os requisitos para a homologação, tendo Falco se defendido regularmente na ação penal que tramitou na Justiça Italiana. Em relação ao início do cumprimento da pena em regime fechado no Brasil, Falcão destacou que a medida decorre do tempo de prisão imposto ao réu (nove anos) e da natureza hedionda do crime cometido. Divergiu do relator apenas o ministro Raul Araújo, para quem não seria possível a transferência da execução da pena no caso de brasileiros natos.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Ex-Inter completa um mês preso; veja como está o caso do atacante | GZH",
+          "url": "https://gauchazh.clicrbs.com.br/esportes/inter/noticia/2026/12/ex-inter-completa-um-mes-preso-veja-como-esta-o-caso-do-atacante-cmy4grq6g011701f9c4jdv508.html",
+          "dominio": "gauchazh.clicrbs.com.br",
+          "data": "Sat, 26 Dec 2026 13:37:21 GMT",
+          "trecho": "\"O atleta é investigado pela suposta prática dos crimes de tentativa de homicídio, organização criminosa armada, tráfico de drogas e coação no curso do processo\", afirmou a polícia, em nota divulgada em novembro. David teria oferecido R$ 5 mil a testemunhas para que mudassem seus depoimentos. O mandado de prisão foi expedido após essa suspeita. [...] Como está David O Vasco, por sua vez, não se envolve nas questões relacionadas à prisão do atleta. O clube chegou a colocar o Departamento Jurídico à disposição assim que o jogador foi preso, mas, pouco depois, deixou apenas a equipe do próprio jogador no dia a dia do caso. O Ministério Público do Espírito Santo defendeu a manutenção da prisão preventiva de David e de Hayner, lateral-direito que atuou no Vila Nova em 2026, em manifestação juntada aos autos na última semana.",
+          "completo": "Matheus Lima / Divulgação A prisão de David, do Vasco e com passagem pelo Inter em 2022 , completa um mês neste sábado (26). O jogador foi preso preventivamente no CT Moacyr Barbosa, antes de um treino, pela Polícia Civil do Espírito Santo, no âmbito da \"Operação A Tropa\". David é investigado por uma possível interferência em apurações sobre organização criminosa, tráfico de drogas e armas e lavagem de dinheiro. Depois de ter a prisão preventiva mantida na audiência de custódia, o atacante foi transferido para o Presídio Joaquim Ferreira de Souza (Bangu 8), na Zona Oeste do Rio de Janeiro, onde passou o Natal. \"O atleta é investigado pela suposta prática dos crimes de tentativa de homicídio, organização criminosa armada, tráfico de drogas e coação no curso do processo\", afirmou a polícia, em nota divulgada em novembro. David teria oferecido R$ 5 mil a testemunhas para que mudassem seus depoimentos. O mandado de prisão foi expedido após essa suspeita. Em 1º de dezembro, o g1 revelou que a Polícia Civil do Espírito Santo encontrou áudios que podem ligar David ao assassinato de Wellington de Souza Lima, em 2024, em meio a uma disputa entre facções rivais em Vitória. A polícia afirma que possui indícios de que David ajudou a financiar o crime ao pagar um motorista de aplicativo para levar o rival até uma emboscada. Como está David O atacante e o advogado Silmar Junior, que o representava havia anos, romperam no início do mês. Desde então, a equipe que cuida da comunicação de David no Rio de Janeiro perdeu praticamente todo o contato com ele, uma vez que essa interlocução era conduzida pelo advogado. No dia da prisão preventiva, Silmar afirmou que o ato era \"descabido e desproporcional\". O advogado era responsável pela defesa David na \"Operação A Tropa\" desde setembro, quando o atacante foi obrigado a entregar seu passaporte para investigações iniciais. A nova defesa argumenta que o atacante cumpria todas as medidas cautelares antes da prisão preventiva e usa esse ponto no pedido de liberdade, ainda sem sucesso. O Vasco, por sua vez, não se envolve nas questões relacionadas à prisão do atleta. O clube chegou a colocar o Departamento Jurídico à disposição assim que o jogador foi preso, mas, pouco depois, deixou apenas a equipe do próprio jogador no dia a dia do caso. O Ministério Público do Espírito Santo defendeu a manutenção da prisão preventiva de David e de Hayner, lateral-direito que atuou no Vila Nova em 2026, em manifestação juntada aos autos na última semana. A análise do órgão é de que as ações do atacante, a partir de conversas no celular e da tentativa de pagamento de R$ 5 mil, representam tentativa de interferência no caso. Receba as principais notícias do Inter direto no seu e-mail. Clique aqui e inscreva-se na newsletter do Colorado.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Atleta Lelê Villar é libertada de prisão na Rússia e está em voo para Vitória",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTkRtb1VPMS1qYTI5S2FNSUpSejliQXkxRFJzOTV1UTl0X1VfZ3M5VWNlY2thSkc5blR1eFdQVi1ZLUo0RGh5X3RMcVBnMUtfbXd3MUl6cGRmWVJlYnpLUWdpbzV1N2FpMTU5d3RzNXYyeC1xaEV6dU16TGVBWS1wM29iMGd4SjdCdmhIQzA2Q1VaOXQwWG5nbHlPbEw0NERhcW9VTS05V3FQd0FXd3dtVy1HRkJxSXRxS1h4WTVwYVFBZXBXRmc?oc=5",
+          "dominio": "folha.uol.com.br",
+          "data": "2026-12-27",
+          "trecho": "Atleta Lelê Villar é libertada de prisão na Rússia e está em voo para Vitória",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Atleta brasileira Lelê Villar é libertada de prisão na Rússia e retorna ao Brasil",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYUlJdUh0eW5EVFF2TWZZd3JyclRqVHBOTjFDMlk2TnBIU1p5Z2hUa3g0dUpVRHlSTHNqXzFTcDNtcENnZFRhdFlObzlrR3loLU90QktKdUFOWUkxY19iSEFTS01TRjVDZzFNWkcyZEdzQmJoeVZOSS1iOUZrTjRld3IyZXc2YUhKRnRF?oc=5",
+          "dominio": "ndmais.com.br",
+          "data": "2026-12-27",
+          "trecho": "Atleta brasileira Lelê Villar é libertada de prisão na Rússia e retorna ao Brasil",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Atleta Letícia Villar, que estava presa na Rússia por tráfico, volta ao Brasil após quase um ano e meio",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX1o3OWhVbGZNcmd3cU1xbW02NGJTSGxXNkpOcXh1S0oxMG1IMTZic29iVHJQLVNGVHpMUGIxZWtsMUlnYjdVQXpHa0Y1STJKeDhyVDdZc21wVENrSElYLWhWS0JvdncwRTFKZy1VWmtQRlFReGFXWUF6VXFuYm5WSWgzakFIRkNESHBoNGtnWjNxbE5LamtqdDV3TklTazJxS1EybHBONE5UMlpYMkNPYjZzc1M5U21QSUs0dGhGbUdkMXZDZjZJWGJsbHhxSzNremc?oc=5",
+          "dominio": "itatiaia.com.br",
+          "data": "2026-12-27",
+          "trecho": "Atleta Letícia Villar, que estava presa na Rússia por tráfico, volta ao Brasil após quase um ano e meio",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms",
+      "assunto": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
+      "editoria": "economia",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Banco do Brasil anunciou um pacote de medidas emergenciais para apoiar a população, produtores e empresas dos municípios de Mato Grosso do Sul atingidos pelas fortes chuvas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              6,
+              7,
+              8,
+              9
+            ],
+            "independentes": 6,
+            "oficial": false,
+            "veiculos": [
+              "letsmoney.com.br",
+              "mundodasfintechs.com",
+              "douradosnews.com.br",
+              "Agência Brasil",
+              "otempo.com.br",
+              "investidor10.com.br",
+              "oreporter.com"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A Fundação Banco do Brasil vai destinar R$ 100 mil para assistência às famílias atingidas e organizará uma campanha nacional de arrecadação de recursos.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "letsmoney.com.br",
+              "mundodasfintechs.com",
+              "douradosnews.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O pacote prevê a possibilidade de até 180 dias de carência no crédito consignado para pessoas físicas, além de opções de postergação de parcelas para empresas e crédito rural.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "letsmoney.com.br",
+              "mundodasfintechs.com",
+              "douradosnews.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Banco do Brasil anunciou um pacote emergencial de apoio às vítimas das fortes chuvas em Mato Grosso do Sul, incluindo ajuda humanitária, carência no crédito consignado e linhas de crédito flexibilizadas.",
+        "ressalvas": "A liberação das condições diferenciadas depende de procedimentos operacionais e alinhamento com empregadores.",
+        "lados": "",
+        "data_do_fato": "24/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas fontes e matérias recentes, sem extrapolações.",
+        "ajustes": [
+          "rebaixei \"A Fundação Banco do Brasil vai destinar R$ 100 mil…\" (só 0 veículo reconhecido entre letsmoney.com.br, mundodasfintechs.com, douradosnews.com.br)",
+          "rebaixei \"O pacote prevê a possibilidade de até 180 dias de …\" (só 0 veículo reconhecido entre letsmoney.com.br, mundodasfintechs.com, douradosnews.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Chuva em MS: BB prevê até 180 dias de carência no consignado",
+          "url": "https://www.letsmoney.com.br/credito/bb-medidas-apoio-chuvas-mato-grosso-do-sul",
+          "dominio": "letsmoney.com.br",
+          "data": "Fri, 25 Dec 2026 13:24:41 GMT",
+          "trecho": "O Banco do Brasil (BB) anunciou um pacote emergencial para a população dos municípios de Mato Grosso do Sul (MS) atingidos pelas fortes chuvas, segundo o Diário Digital. A Fundação BB vai destinar R$ 100 mil à assistência das famílias atingidas, o banco abriu uma conta exclusiva para receber doações e prevê a possibilidade de até 180 dias de carência no crédito consignado. [...] As frentes do pacote incluem ajuda humanitária, crédito com condições mais flexíveis, apoio a quem produz no campo, prioridade no acionamento de seguros e soluções financeiras para reconstruir as áreas afetadas. [...] Como doar O arrecadado vai ser gasto em alimentos, em kits de higiene e de limpeza e em outros produtos de primeira necessidade, segundo as demandas de cada comunidade. Quem vai distribuir são instituições que atuam na região em parceria com a Fundação BB.",
+          "completo": "O Banco do Brasil (BB) anunciou um pacote emergencial para a população dos municípios de Mato Grosso do Sul (MS) atingidos pelas fortes chuvas, segundo o Diário Digital. A Fundação BB vai destinar R$ 100 mil à assistência das famílias atingidas, o banco abriu uma conta exclusiva para receber doações e prevê a possibilidade de até 180 dias de carência no crédito consignado. As frentes do pacote incluem ajuda humanitária, crédito com condições mais flexíveis, apoio a quem produz no campo, prioridade no acionamento de seguros e soluções financeiras para reconstruir as áreas afetadas. Como doar A Fundação Banco do Brasil também vai organizar uma arrecadação em todo o país, aberta a clientes, funcionários e à sociedade. Para doar, há uma chave Pix da campanha e a conta exclusiva para doações, que o banco divulga nos canais oficiais, no aplicativo, nos terminais e nas redes sociais. A transferência vai para: - Banco do Brasil (001) - Agência: 1607-1 - Conta corrente: 6.700-8 O arrecadado vai ser gasto em alimentos, em kits de higiene e de limpeza e em outros produtos de primeira necessidade, segundo as demandas de cada comunidade. Quem vai distribuir são instituições que atuam na região em parceria com a Fundação BB.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Banco do Brasil prevê até 180 dias de carência no…",
+          "url": "https://mundodasfintechs.com/banco-do-brasil-carencia-180-dias-consignado-chuvas-mato-grosso-do-sul.html",
+          "dominio": "mundodasfintechs.com",
+          "data": "Fri, 25 Dec 2026 18:01:00 GMT",
+          "trecho": "Banco do Brasil prevê até 180 dias de carência no consignado para atingidos pelas chuvas em MS Pacote emergencial inclui adiamento de parcelas de capital de giro, prorrogação simplificada do crédito rural e doação inicial de R$ 100 mil da Fundação BB Redação Mundo das Fintechs· · 3 min de leitura Compartilhar Banco do Brasil prevê até 180 dias de carência no consignado para atingidos pelas chuvas em MS [...] José Ricardo Sasseron, vice-presidente de Negócios de Governo e Sustentabilidade Empresarial do Banco do Brasil. Foto: Divulgação O Banco do Brasil anunciou em 24/12 um pacote de medidas emergenciais para as pessoas, empresas e produtores atingidos pelas fortes chuvas em Mato Grosso do Sul, com possibilidade de carência de até 180 dias no crédito consignado. O anúncio foi noticiado pelo Diário Digital em 24/12 e pelo MS Todo Dia em 25/12. [...] O pacote inclui ainda uma doação inicia",
+          "completo": "Banco do Brasil prevê até 180 dias de carência no consignado para atingidos pelas chuvas em MS Pacote emergencial inclui adiamento de parcelas de capital de giro, prorrogação simplificada do crédito rural e doação inicial de R$ 100 mil da Fundação BB Redação Mundo das Fintechs· · 3 min de leitura Compartilhar Banco do Brasil prevê até 180 dias de carência no consignado para atingidos pelas chuvas em MS José Ricardo Sasseron, vice-presidente de Negócios de Governo e Sustentabilidade Empresarial do Banco do Brasil. Foto: Divulgação O Banco do Brasil anunciou em 24/12 um pacote de medidas emergenciais para as pessoas, empresas e produtores atingidos pelas fortes chuvas em Mato Grosso do Sul, com possibilidade de carência de até 180 dias no crédito consignado. O anúncio foi noticiado pelo Diário Digital em 24/12 e pelo MS Todo Dia em 25/12. Para pessoas físicas, a carência diferenciada de até 180 dias vale tanto para novas contratações quanto para a renovação de contratos de consignado. Segundo o banco, a oferta depende de alinhamento prévio com os empregadores e de ajustes nos convênios de consignação. Clientes com crédito imobiliário e empréstimo com garantia de imóvel também poderão pedir o alongamento dos prazos, mediante avaliação. Para as empresas, o BB prepara a postergação de parcelas das linhas BB Capital de Giro Digital, BB Giro Empresa e BB Financiamento PJ, pelos mecanismos de flexibilização previstos para situações de calamidade. As condições serão liberadas aos clientes elegíveis depois da conclusão dos procedimentos operacionais. No agronegócio, o banco prevê prorrogação simplificada das operações de crédito rural atingidas, alocação emergencial de recursos de custeio e investimento, inclusive para construção ou reforma de moradias rurais pelo Pronaf, e prioridade na análise dos comunicados de perdas do Proagro. Segundo o MS Todo Dia, o anúncio chega às vésperas da colheita da safra de verão no estado, que começa em janeiro. O pacote inclui ainda uma doação inicial de R$ 100 mil da Fundação Banco do Brasil para assistência às famílias e uma campanha nacional de arrecadação por Pix, além de atendimento prioritário às prefeituras dos municípios afetados para uso do Cartão de Pagamento Defesa Civil. Por que importa. Carência, renegociação e crédito emergencial em calamidade exigem identificar rápido quem foi atingido e ajustar o contrato no canal digital. Fintechs de consignado, de crédito para pequenas empresas e de crédito rural que automatizam essa análise com dados de localização, safra e fluxo de caixa podem oferecer o mesmo alívio com agilidade e virar parceiras de bancos e cooperativas nessas operações. Fonte: Diário Digital (24/12/2026) e MS Todo Dia (25/12/2026), com base no anúncio do Banco do Brasil. Texto reescrito pela Redação Mundo das Fintechs. Compartilhar no WhatsApp Gostou? Receba o Radar do Mundo das Fintechs As notícias de fintech que importam, em 3 minutos. Todos os dias, às 7h, de graça. Leia também - Pix BB amplia cartões digitais para presentear com Pix no fim de ano Banco do Brasil soma oito novas artes de Natal e Ano Novo ao serviço “Dê um presente!”, da Central Pix do app, que envia dinheiro com ilustração e mensagem a partir de R$ 10 BB amplia cartões digitais para presentear com Pix no fim de ano - Crédito Magalu alonga R$ 2 bilhões em debêntures com o Banco do Brasil Duas parcelas de R$ 1 bilhão da 11ª emissão passam a vencer em 2029 e 2030, e a varejista ganha fôlego para disputar mercado Magalu alonga R$ 2 bilhões em debêntures com o Banco do Brasil - Banco do Brasil Banco do Brasil leva IA ao Generations, programa de sucessão que atende famílias empresárias Programa criado em 2018 já reuniu mais de mil sucessores; edições de 2026 no Rio, em São Paulo e em Porto Alegre tiveram mais de 100 participantes Banco do Brasil leva IA ao Generations, programa de sucessão que atende famílias empresárias - Bancos Banco do Brasil renova por 20 anos o CCBB BH e prevê R$ 160 milhões em programação cultural Novo contrato com o Governo de Minas, assinado em 18/12, inclui R$ 24 milhões em obras e a abertura de cerca de 4 mil m² nos andares superiores do prédio na Praça da Liberdade Banco do Brasil renova por 20 anos o CCBB BH e prevê R$ 160 milhões em programação cultural",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "BB anuncia apoio às comunidades atingidas pelas chuvas em MS — Dourados News",
+          "url": "https://douradosnews.com.br/noticias/politica/2026/12/25/bb-anuncia-apoio-as-comunidades-atingidas-pelas-chuvas-em-ms.html",
+          "dominio": "douradosnews.com.br",
+          "data": "Fri, 25 Dec 2026 12:41:00 GMT",
+          "trecho": "BB anuncia apoio às comunidades atingidas pelas chuvas em MS O BB (Banco do Brasil), anuncia um conjunto de medidas emergenciais para apoiar a população e contribuir para a recuperação econômica dos municípios atingidos pelas fortes chuvas em Mato Grosso do Sul. As iniciativas incluem ajuda humanitária, flexibilização de condições de crédito, apoio aos produtores rurais, atendimento prioritário em seguros e soluções financeiras voltadas à reconstrução das áreas afetadas. [...] Quem quiser ajudar pode enviar um PIX para a chave pix.enchentes.ms@fundacaobb.org.br ou fazer uma transferência para a agência 1607-1, conta 6.700-8 do Banco do Brasil (001). Os valores arrecadados serão utilizados na aquisição de alimentos, kits de higiene e limpeza e outros itens de primeira necessidade, conforme as demandas identificadas nas comunidades. A distribuição será realizada por instituições parceiras ",
+          "completo": "BB anuncia apoio às comunidades atingidas pelas chuvas em MS BB anuncia apoio às comunidades atingidas pelas chuvas em MS O BB (Banco do Brasil), anuncia um conjunto de medidas emergenciais para apoiar a população e contribuir para a recuperação econômica dos municípios atingidos pelas fortes chuvas em Mato Grosso do Sul. As iniciativas incluem ajuda humanitária, flexibilização de condições de crédito, apoio aos produtores rurais, atendimento prioritário em seguros e soluções financeiras voltadas à reconstrução das áreas afetadas. Como parte da mobilização, a Fundação Banco do Brasil destinará R$ 100 mil para ações de assistência às famílias atingidas, além de promover uma campanha nacional de arrecadação de recursos, aberta à participação de clientes, funcionários e da sociedade. Para facilitar as contribuições, o Banco disponibilizou uma conta exclusiva para doações, divulgada em seus canais oficiais de atendimento, aplicativo, terminais de autoatendimento e redes sociais. Quem quiser ajudar pode enviar um PIX para a chave pix.enchentes.ms@fundacaobb.org.br ou fazer uma transferência para a agência 1607-1, conta 6.700-8 do Banco do Brasil (001). Os valores arrecadados serão utilizados na aquisição de alimentos, kits de higiene e limpeza e outros itens de primeira necessidade, conforme as demandas identificadas nas comunidades. A distribuição será realizada por instituições parceiras da Fundação BB que atuam na região. Além da assistência imediata, o BB mobiliza suas equipes para oferecer alternativas financeiras e atendimento prioritário para acionamento de seguros, que contribuam para a reorganização do orçamento das famílias, a continuidade das atividades produtivas e a recuperação da infraestrutura dos municípios. Apoio às famílias Entre as medidas voltadas às pessoas físicas, o Banco prevê a possibilidade de carência diferenciada de até 180 dias nas operações de crédito consignado, tanto para novas contratações quanto para a renovação de contratos existentes. A medida permitirá ampliar o prazo para o início dos pagamentos, oferecendo maior flexibilidade financeira aos clientes afetados. A disponibilização das condições dependerá de alinhamento prévio com os empregadores e de adequações operacionais nos respectivos convênios de consignação. Para clientes com operações de crédito imobiliário e empréstimos com garantia de imóvel, também está prevista a possibilidade de alongamento dos prazos de pagamento, mediante avaliação e alteração das condições contratuais. Apoio às empresas Para apoiar a continuidade das atividades econômicas e aliviar o fluxo de caixa das empresas afetadas, o BB prepara condições especiais para postergação de parcelas de operações de crédito existentes. A iniciativa contempla as linhas BB Capital de Giro Digital, BB Giro Empresa e BB Financiamento PJ, por meio dos mecanismos de flexibilização de pagamentos previstos para situações de calamidade. As condições serão disponibilizadas aos clientes elegíveis após a conclusão dos procedimentos operacionais necessários. Medidas para produtores rurais O Banco do Brasil também mobiliza sua estrutura de atendimento ao agronegócio para apoiar produtores que tiveram suas atividades prejudicadas pelas chuvas. Entre as iniciativas está a alocação emergencial de recursos de crédito rural para operações de custeio e investimento, incluindo financiamentos destinados à construção ou reforma de moradias rurais, no âmbito do Programa Nacional de Fortalecimento da Agricultura Familiar (Pronaf). O BB também prevê a prorrogação simplificada de operações de crédito rural atingidas pela calamidade, com apoio de mecanismos internos de identificação das regiões e atividades impactadas. Os assessores técnicos rurais do Banco atuarão no registro de alertas de safra, contribuindo para identificar as necessidades dos produtores e agilizar a análise de eventuais pedidos de prorrogação. Além disso, parceiros do BB que atuam nos municípios afetados serão mobilizados para prestar assistência operacional e negocial aos agricultores que registraram perdas. No âmbito do Programa de Garantia da Atividade Agropecuária (Proagro), o Banco acionará peritos regionais e dará prioridade ao processamento dos comunicados de perdas originados nas localidades atingidas, buscando maior agilidade no atendimento aos produtores. Apoio aos municípios e à reconstrução O Banco do Brasil também disponibilizará atendimento prioritário aos gestores públicos dos municípios afetados, com orientação sobre o acesso a recursos emergenciais e a utilização do Cartão de Pagamento Defesa Civil. A atuação inclui apoio aos procedimentos de solicitação, personalização e envio dos cartões, de modo a contribuir para a operacionalização dos recursos destinados às ações de resposta à calamidade. Campanha Nacional - como contribuir As doações poderão ser realizadas por meio de conta exclusiva destinada à campanha de apoio às vítimas das chuvas em Mato Grosso do Sul. Banco do Brasil Agência: 1607-1 Conta co",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "MP pede providências sobre 38 barragens em cidades atingidas pelas chuvas - Geral - Diário Digital",
+          "url": "https://www.diariodigital.com.br/geral/mp-pede-providencias-sobre-38-barragens-em-cidades-atingidas-pelas-chuvas",
+          "dominio": "diariodigital.com.br",
+          "data": "Thu, 24 Dec 2026 21:29:00 GMT",
+          "trecho": "MP pede providências sobre 38 barragens em cidades atingidas pelas chuvas Veja Também Estudantes de MS vencem com dois projetos em feira de ciências Governo de MS lança site para orientar motoristas sobre interdições BB anuncia medidas de apoio às comunidades atingidas pelas chuvas em MS",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Chuvas em MS: 65 cidades atingidas, 2 mortos e 976 desalojados",
+          "url": "https://espacodopovo.com.br/chuvas-63-cidades-mato-grosso-do-sul",
+          "dominio": "espacodopovo.com.br",
+          "data": "Fri, 25 Dec 2026 23:39:09 GMT",
+          "trecho": "Chuvas em MS: 65 cidades atingidas, 2 mortos e 976 desalojados O governo do estado afirma que o número de afetados pode ser maior. Os estragos se concentram nas regiões Sul, Oeste e Centro-Sul, onde o Rio Dourados e outros rios transbordaram, rodovias foram rompidas e o abastecimento de água ficou comprometido. Pelo menos 30 municípios acumularam mais de 1.000 milímetros de chuva desde setembro, segundo o levantamento estadual. [...] Por que 24 cidades ainda não têm reconhecimento federal Das 43 cidades com decreto de emergência ou calamidade, 19 já têm reconhecimento federal e 24 ainda não, segundo balanço da Defesa Civil estadual de 24 de dezembro. O reconhecimento não é repasse automático de dinheiro: ele habilita a prefeitura a pedir recursos para socorro, assistência humanitária, restabelecimento de serviços essenciais e reconstrução, e a liberação depende de um pedido de apoio fina",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWFdGMDYxOU44REVJU3JtT1BjXzU0ankwNzIwdkpIRzBsdTg1Z3ZuYW9vQVA4RDdwRloyTGJqNmh3VHRZYk1OQXNDajlGT0JoLUZZa1VvbnhQRVBmcXFjVmpHMmZQeC1PTUp4M1o2Sk00VE0waDNST0dyQmJyYnZrSC1ac215XzV1X0JQMlBwVUE4bkRIeXFXT2sxTVVWeFZfSDhaRUpyRnVSR0s3N3JDOW9SY2sxSnpPdVBnMEJQdw?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2026-12-27",
+          "trecho": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWVFMbHB6LTJzWkQtNk1pNVY4czd2ZmNzVy1BSkRGb0JnVW9Bc0M0UmhzdnRsT1BudTFCSGZNLUkxMGVyVVFvRnpJVFNyV0NaWXd2SGxOTnk1U0dZNEpielN3R25QY0lMMmxPOTV0UHh1YmtPTzRoOC1FaGdRVTBqWGtOamlTby1ncW16T2ZTYXdxejhYa3hpa1hISm9VLVV0U0xKaWg0djFBTjlVZGtZa0psY0p4TG0tNktYenVHcXlpQVlVYnkxX1NacURzdTFvdUdrRVB1bUMyMHVwUTRHMVVFTUg3Sm1FTTBVMmhjM01SemwtTFNV?oc=5",
+          "dominio": "otempo.com.br",
+          "data": "2026-12-27",
+          "trecho": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Banco do Brasil (BBAS3) anuncia pacote de apoio a vítimas das chuvas em MS",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcWNVUDc3c0dWc3BwT1h0Q2gtcmJxLWlhbXdSQjZ6Qy1NR3VHYlRtV2xxLVlpZDFaX1JiMldybG5ld3R5bHNhdVhDYnBTT2xqUTRaeWlza1JtNThpcWZkOHFuWnN2SDVrUTdGOG9Cck92TzJrRkp2a3pOc3B3WnpObV9GMUVDRTJId1l4WE44VmQ3YWNBa1FfSi1QSlRKcE9YaUZCLXJDaU5NR0lQQzFLMVZUQjhaY1p00gG-AUFVX3lxTFBWamtfeEdvSnJ5NXI1cTVVeFhOdnU4TFUteDU2QnFWak54dU84Q1VkQlZIazRSRGUxYXVXYVhSWVljSWNvRWpsbll4VFdJQko3VFpPZEhvMzRuQkd2NFZFb1hlZHk0dE9JUTR2VGtQQzNYT0stYUE3M3IzX2dOdUpzRmd0LWwtYVRGNF9wSTZ2N2gzcUxjdFA5SFFGQmVua202UFNjQmhMdXM4LS1HRzE0LUFQN29WRjg2ZElqRWc?oc=5",
+          "dominio": "investidor10.com.br",
+          "data": "2026-12-27",
+          "trecho": "Banco do Brasil (BBAS3) anuncia pacote de apoio a vítimas das chuvas em MS",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Chuvas em MS: Banco do Brasil destina recursos e oferece crédito para famílias e empresas",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMHRiTzlPY0s2Yk03dFBwTDFHRFlma1hvZElsd1VaRi1SYk1iaVphLTE0ZGdocjl3T0FyQmMydXVtVGx1dGRLa3hocDJqLVp2TGZVcThiZjc3bm1KQURiTEgxUHYwYkhFbjc3SjdBWWZoenRiaV9NUWVIa3hUS09pRVNsMjFmUllqY3N2Wlc5OTBrRXpOUER0VA?oc=5",
+          "dominio": "oreporter.com",
+          "data": "2026-12-27",
+          "trecho": "Chuvas em MS: Banco do Brasil destina recursos e oferece crédito para famílias e empresas",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    },
+    {
+      "manchete": "PF prende advogado investigado por incitar atentado contra Lula",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula",
+      "assunto": "PF prende advogado investigado por incitar atentado contra Lula",
+      "editoria": "política",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Polícia Federal abriu um inquérito nesta terça-feira (22) para investigar o advogado Matheus Diniz Sathler Garcia por suspeita de incitação a um atentado contra o presidente Luiz Inácio Lula da Silva e seus apoiadores.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "correiodamanha.com.br",
+              "SBT News",
+              "g1",
+              "brasil247.com"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O vídeo publicado pelo investigado no Instagram convoca seguidores para atos de violência e sugere o uso de armas na posse presidencial, prevista para 5 de janeiro de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "correiodamanha.com.br",
+              "SBT News",
+              "g1",
+              "brasil247.com"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O advogado Matheus Diniz Sathler Garcia apresenta-se nas redes sociais como apoiador do senador Flávio Bolsonaro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "correiodamanha.com.br",
+              "SBT News",
+              "g1"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O pedido de investigação foi protocolado por deputados federais do PT em São Paulo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "brasil247.com"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A Polícia Federal abriu inquérito contra o advogado Matheus Diniz Sathler Garcia após a publicação de um vídeo no Instagram com ameaças e incentivo a atentado contra o presidente Luiz Inácio Lula da Silva e apoiadores para a posse de janeiro de 2027.",
+        "ressalvas": "A abertura de inquérito policial não constitui condenação definitiva.",
+        "lados": "",
+        "data_do_fato": "22/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias com informações consistentes e recentes.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "PF investiga advogado suspeito de incitar atentado contra Lula",
+          "url": "https://www.correiodamanha.com.br/nacional/2026/12/345971-pf-investiga-advogado-suspeito-de-incitar-atentado-contra-lula.html",
+          "dominio": "correiodamanha.com.br",
+          "data": "Wed, 23 Dec 2026 15:26:00 GMT",
+          "trecho": "A Polícia Federal (PF) abriu um inquérito para investigar o advogado Matheus Diniz Sathler Garcia por suspeita de incitação a um atentado contra o presidente Luiz Inácio Lula da Silva (PT). A investigação foi instaurada na terça-feira (22), após a divulgação de um vídeo nas redes sociais com ameaças contra o presidente e manifestações de incentivo à violência contra apoiadores do Partido dos Trabalhadores. [...] A gravação publicada no Instagram faz referência à posse presidencial de Lula, prevista para janeiro de 2027, e contém manifestações contrárias à realização da cerimônia. O advogado apresenta-se nas redes sociais como apoiador do senador Flávio Bolsonaro (PL-RJ), derrotado na eleição presidencial de 2026. A apuração deve esclarecer as circunstâncias da divulgação do conteúdo e a eventual responsabilidade criminal do advogado. [...] Histórico de ameaças contra Dilma A investigação",
+          "completo": "A Polícia Federal (PF) abriu um inquérito para investigar o advogado Matheus Diniz Sathler Garcia por suspeita de incitação a um atentado contra o presidente Luiz Inácio Lula da Silva (PT). A investigação foi instaurada na terça-feira (22), após a divulgação de um vídeo nas redes sociais com ameaças contra o presidente e manifestações de incentivo à violência contra apoiadores do Partido dos Trabalhadores . A gravação publicada no Instagram faz referência à posse presidencial de Lula, prevista para janeiro de 2027, e contém manifestações contrárias à realização da cerimônia . O advogado apresenta-se nas redes sociais como apoiador do senador Flávio Bolsonaro (PL-RJ), derrotado na eleição presidencial de 2026. A apuração deve esclarecer as circunstâncias da divulgação do conteúdo e a eventual responsabilidade criminal do advogado . Histórico de ameaças contra Dilma O episódio não é o primeiro envolvendo Sathler e manifestações violentas contra um presidente da República. Em setembro de 2015, a Polícia Federal instaurou um inquérito para investigar ameaças de morte feitas pelo advogado contra a então presidente Dilma Rousseff (PT). A investigação foi determinada pelo então ministro da Justiça, José Eduardo Cardozo, depois da divulgação de um vídeo no qual Sathler defendia a destituição violenta da presidente e ameaçava sua vida. Na ocasião, a Justiça Federal impôs medidas cautelares ao advogado . A Polícia Federal concluiu o inquérito e o encaminhou à Justiça Federal em setembro daquele ano. Sathler foi indiciado por incitação ao crime. A conduta também repercutiu no Congresso Nacional. A então deputada Alice Portugal (PCdoB-BA) apresentou requerimento para convocar o advogado a prestar esclarecimentos à CPI dos Crimes Cibernéticos. O então presidente nacional do PSDB, Aécio Neves, anunciou que solicitaria a instauração de procedimento disciplinar com o objetivo de expulsar Sathler da legenda. Em consulta ao Diário da Justiça Federal da 1ª Região, foi localizado registro de uma sentença absolutória em ação penal contra Sathler, publicada em março de 2018. Candidatura e representação na OAB Sathler disputou uma vaga de deputado federal pelo PSDB do Distrito Federal em 2014. Recebeu 1.415 votos e não foi eleito. Durante a campanha, o advogado divulgou propostas que chamou de \"kit macho\" e \"kit fêmea\", associadas à defesa de papéis tradicionais de gênero e a manifestações contrárias à população LGBT. Uma representação da Comissão Especial da Diversidade Sexual da Ordem dos Advogados do Brasil no Distrito Federal (OAB-DF) atribuiu ao então candidato a divulgação de conteúdo discriminatório e solicitou providências na esfera ético-disciplinar . Em outubro de 2014, Sathler também apresentou um pedido de impeachment contra a então presidente Dilma Rousseff. Documentos da Câmara dos Deputados mostram que a denúncia não foi recebida pelo então presidente da Casa, Henrique Eduardo Alves (PMDB-RN), por não cumprir uma exigência formal de reconhecimento de firma. Operação contra rede extremista A investigação envolvendo o advogado ocorre em meio à Operação Ante Impetum, deflagrada nesta quarta-feira pela Polícia Civil do Distrito Federal contra suspeitos de articulação de ações violentas contra instituições democráticas em Brasília. A ofensiva envolve 15 mandados de busca e apreensão em 14 municípios de oito estados. Duas pessoas foram presas, em São Paulo e Pernambuco, segundo o balanço divulgado pela governadora do Distrito Federal, Celina Leão (PP). A apuração tem apoio de órgãos de inteligência e de forças policiais federais e estaduais. Até o momento, não foi confirmado nenhum vínculo entre Sathler e os investigados pela operação. A abertura de inquérito não equivale a uma condenação.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "PF abre inquérito após advogado bolsonarista sugerir atentado contra Lula | SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/pf-abre-inquerito-contra-advogado-bolsonarista-que-convocou-ataques-contra-lula",
+          "dominio": "sbtnews.sbt.com.br",
+          "data": "Tue, 22 Dec 2026 22:57:15 GMT",
+          "trecho": "PF abre inquérito após advogado bolsonarista sugerir atentado contra Lula A Polícia Federal abriu, nesta terça-feira (22), inquérito contra o advogado Matheus Diniz Sathler, que divulgou vídeo no Instagram em que incentiva atentado ao presidente Luiz Inácio Lula da Silva (PT) no dia da posse, marcada para 5 de janeiro. O advogado se identifica, nas redes, como apoiador do candidato derrotado na disputa de 2026, o senador Flavio Bolsonaro (PL-RJ). “No dia 5 de janeiro, o golpista não vai se empossar. Não adianta escutar conselho de covarde”, disse nas redes. [...] O vídeo chegou para PF após divulgação de reportagens sobre a convocação. No vídeo, Sathler convoca apoiadores a praticarem atos de violência e sugere uso de armas como tática de “dissuasão” para matar “petistas”. \"Faz o que deve ser feito para acabar com essa mentira de democracia”, afirmou. Por fim, ele prega ainda a falsa inf",
+          "completo": "PF abre inquérito após advogado bolsonarista sugerir atentado contra Lula No vídeo, Matheus Diniz Sathler convoca apoiadores a praticarem atos de violência e sugere uso de armas Avatar de Basília Rodrigues Posse de Lula está marcada para o dia 5 de janeiro Agência Câmara Posse de Lula está marcada para o dia 5 de janeiro Agência Câmara A Polícia Federal abriu, nesta terça-feira (22), inquérito contra o advogado Matheus Diniz Sathler, que divulgou vídeo no Instagram em que incentiva atentado ao presidente Luiz Inácio Lula da Silva (PT) no dia da posse, marcada para 5 de janeiro. O advogado se identifica, nas redes, como apoiador do candidato derrotado na disputa de 2026, o senador Flavio Bolsonaro (PL-RJ). “No dia 5 de janeiro, o golpista não vai se empossar. Não adianta escutar conselho de covarde”, disse nas redes. O vídeo chegou para PF após divulgação de reportagens sobre a convocação. No vídeo, Sathler convoca apoiadores a praticarem atos de violência e sugere uso de armas como tática de “dissuasão” para matar “petistas”. \"Faz o que deve ser feito para acabar com essa mentira de democracia”, afirmou. Por fim, ele prega ainda a falsa informação de que a polícia não atuaria contra as pessoas que atentarem contra Lula e apoiadores. Onde assistir Streaming Fast Channels TV por assinatura - ![Claro tv+](data:image/webp;base64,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",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "PF abre inquérito para investigar advogado que incitou morte de Lula | G1",
+          "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/23/policia-federal-abre-inquerito-para-investigar-advogado-que-incitou-morte-de-lula-e-apoiadores-na-posse-de-5-de-janeiro.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Wed, 23 Dec 2026 12:13:46 GMT",
+          "trecho": "O advogado Matheus Diniz Sathler Garcia virou alvo da Polícia Federal ao fazer ameaças contra petistas e o presidente Lula na posse de 5 de janeiro de 2027. — Foto: Reprodução/Redes Sociais Adicione o g1 aos Favoritos do Google Adicionar A Polícia Federal (PF) abriu, nesta terça-feira (22), um inquérito para investigar o advogado Matheus Diniz Sathler Garcia, que publicou um vídeo no Instagram incentivando um atentado contra o presidente Luiz Inácio Lula da Silva (PT) e seus apoiadores. [...] \"Faz o que deve ser feito para acabar com essa mentira de democracia”, afirmou. LEIA TAMBÉM: O advogado também sugere o uso de armas como tática de \"dissuasão\" para matar apoiadores do presidente que estiverem participando da posse. Na gravação, Sathler ainda faz ataques a instituições públicas, incluindo a Polícia Federal e o Ministério Público, e divulga a informação falsa de que as forças policia",
+          "completo": "O advogado Matheus Diniz Sathler Garcia virou alvo da Polícia Federal ao fazer ameaças contra petistas e o presidente Lula na posse de 5 de janeiro de 2027. — Foto: Reprodução/Redes Sociais Adicione o g1 aos Favoritos do Google Adicionar A Polícia Federal (PF) abriu, nesta terça-feira (22), um inquérito para investigar o advogado Matheus Diniz Sathler Garcia , que publicou um vídeo no Instagram incentivando um atentado contra o presidente Luiz Inácio Lula da Silva (PT) e seus apoiadores. O pedido de investigação foi feito por deputados federais do PT em São Paulo. Nas redes sociais, o advogado se identifica como apoiador do senador Flávio Bolsonaro (PL-RJ), candidato derrotado na disputa presidencial de 2026. Na gravação, Sathler convoca seus seguidores para o que chama de \"batalha final\" e afirma que Lula não deve assumir o cargo para o seu 4° mandato como presidente da República. “O golpista não vai se empossar. Não adianta escutar conselho de covarde”, declarou. Operação mira rede que planejava ataques no DF Operação mira rede que planejava ataques no DF Durante o vídeo, o advogado sugere que um atirador de elite, posicionado em um local estratégico, utilize um armamento de calibre .50 para atingir o presidente. Sathler também incentiva seus seguidores a agir por conta própria, sob a justificativa de exercer uma suposta \"democracia direta\". Ele afirma que não existem \"petistas inocentes\" e classifica os apoiadores do governo do PT como cúmplices. \"Faz o que deve ser feito para acabar com essa mentira de democracia”, afirmou. LEIA TAMBÉM: O advogado também sugere o uso de armas como tática de \"dissuasão\" para matar apoiadores do presidente que estiverem participando da posse. Na gravação, Sathler ainda faz ataques a instituições públicas, incluindo a Polícia Federal e o Ministério Público, e divulga a informação falsa de que as forças policiais não atuariam contra pessoas que atentassem contra Lula e seus apoiadores. O advogado Matheus Diniz Sathler Garcia virou alvo da Polícia Federal ao fazer ameaças contra petistas e o presidente Lula na posse de 5 de janeiro de 2027. — Foto: Reprodução/Redes sociais Histórico de ameaças contra Dilma Esta não é a primeira vez que Matheus Sathler se envolve em episódios de ameaças contra presidentes da República. Em 2015, quando era candidato a deputado federal pelo PSDB, o advogado foi indiciado pela Polícia Federal após ameaçar a então presidente Dilma Rousseff (PT). Na ocasião, Sathler fez ameaças envolvendo um golpe militar e a decapitação da presidente. Naquele ano, as autoridades também proibiram o advogado de acessar a Esplanada dos Ministérios durante o desfile de 7 de Setembro, devido ao risco que ele representava à segurança. Presidente Lula recebe Dilma Rousseff, presidente do Banco do Brics — Foto: Reprodução/ Gov.br",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Operação em 8 estados mira rede suspeita de planejar ataques na posse de Lula",
+          "url": "https://www.terra.com.br/noticias/brasil/operacao-em-8-estados-mira-rede-suspeita-de-planejar-ataques-na-posse-de-lula,a372f404684378775a23c102db3c92f97m3a1cpy.html",
+          "dominio": "terra.com.br",
+          "data": "Wed, 23 Dec 2026 15:43:42 GMT",
+          "trecho": "Operação em 8 estados mira rede suspeita de planejar ataques na posse de Lula Advogado é investigado por vídeo em que incentiva atentado a presidente Segundo informações da imprensa e de autoridades policiais, forças de segurança deflagraram uma operação em oito estados contra um grupo suspeito de planejar ataques em Brasília para a posse do presidente Lula. A ação da Polícia Civil do Distrito Federal, com apoio da PF, cumpriu 15 mandados de busca e realizou duas prisões, apreendendo explosivos e armas. Paralelamente, a PF investiga um advogado por incentivar atos violentos contra o petista, após representação feita por parlamentares do PT. [...] Forças de segurança iniciaram nesta quarta-feira (23) uma operação conjunta em oito estados para desmantelar uma rede suspeita de planejar ataques em Brasília em decorrência da posse do quarto mandato do presidente Luiz Inácio Lula da Silva (PT)",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "PF abre investigação contra advogado que incitou atentado contra Lula e apoiadores na posse – Brasil 247",
+          "url": "https://www.brasil247.com/brasil/pf-abre-investigacao-contra-advogado-que-incitou-atentado-contra-lula-e-apoiadores-na-posse",
+          "dominio": "brasil247.com",
+          "data": "Wed, 23 Dec 2026 12:34:52 GMT",
+          "trecho": "247 – A Polícia Federal instaurou um inquérito nesta terça-feira (22) para apurar as condutas do advogado Matheus Diniz Sathler Garcia, que publicou gravações em redes sociais com convocações para ataques armados direcionados ao presidente Luiz Inácio Lula da Silva e aos seus eleitores na posse marcada para 5 de janeiro de 2027. O procedimento foi aberto a pedido de parlamentares da bancada federal do PT de São Paulo. [...] A apuração conduzida pelo órgão policial ainda está em andamento e não constitui condenação definitiva contra o investigado. [...] Investigado acumula histórico de ameaças e tentativa de golpe contra Dilma As declarações do advogado contemplaram ofensas diretas contra órgãos de controle e de persecução penal, atingindo o Ministério Público e a própria corporação policial federal. Garcia alegou falsamente nas redes que os agentes de segurança pública se recusariam a in",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Como nosso corpo sofre (e se adapta) em uma onda de calor",
+      "veiculo": "BBC News Brasil",
+      "link": "https://www.bbc.com/portuguese/articles/cwyvrmn343mo?at_medium=RSS&at_campaign=rss",
+      "assunto": "Como o corpo sofre e se adapta em uma onda de calor",
+      "editoria": "saúde e ciência",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Instituto Nacional de Meteorologia (Inmet) emitiu um alerta vermelho de grande perigo devido a uma onda de calor que atinge milhares de municípios no país até segunda-feira (28).",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "bonsfluidos.com.br",
+              "O Globo",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Para manter a temperatura corporal estável, o organismo humano aumenta a produção de suor e dilata os vasos sanguíneos, o que pode causar queda de pressão, tontura e desidratação.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "bonsfluidos.com.br",
+              "correiodopovo-al.com.br",
+              "O Globo",
+              "Veja",
+              "UOL"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "No Rio de Janeiro, a rede municipal de urgência e emergência registrou mais de 4 mil atendimentos relacionados ao calor desde o início da atual onda.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "O Globo"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Inmet emitiu um alerta vermelho de grande perigo devido a uma onda de calor extrema que afeta diversas regiões do Brasil, exigindo cuidados especiais com a saúde devido ao esforço do organismo para regular a temperatura.",
+        "ressalvas": "A intensidade do calor e a quantidade exata de municípios atingidos variam conforme as atualizações dos órgãos meteorológicos e estados citados.",
+        "lados": "",
+        "data_do_fato": "27/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre o alerta de calor extremo do Inmet e os impactos fisiológicos no corpo humano está amplamente confirmado pelas matérias recentes de dezembro de 2026.",
+        "ajustes": [
+          "rebaixei \"No Rio de Janeiro, a rede municipal de urgência e …\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Como o calor extremo castiga o corpo e quem exige mais cuidado",
+          "url": "https://www.bonsfluidos.com.br/saude/onda-quente-ate-1o-de-janeiro-como-o-calor-extremo-castiga-o-corpo-e-quem-exige-mais-cuidado.phtml",
+          "dominio": "bonsfluidos.com.br",
+          "data": "Tue, 22 Dec 2026 16:16:41 GMT",
+          "trecho": "Onda quente até 1º de janeiro: como o calor extremo castiga o corpo e quem exige mais cuidado Sudeste: São Paulo, Rio de Janeiro, Minas Gerais e Espírito Santo. Centro-Oeste: Mato Grosso, Mato Grosso do Sul, Goiás e Distrito Federal. Sul: Paraná e Santa Catarina. Nordeste: interior da Bahia e áreas do extremo sul do Maranhão e sul do Piauí. Norte: trechos de Rondônia e do Tocantins. [...] Para segurar a temperatura perto de 37°C, o organismo manda mais sangue para a pele e acelera o suor. Da mesma forma, o coração trabalha além da conta, enquanto rins e pulmões podem receber menos irrigação. Já em quem convive com pressão alterada, insuficiência cardíaca ou fragilidade renal, esse esforço extra derruba o equilíbrio rápido. Por isso, vêm episódios de desidratação, queda de pressão e insolação. Dessa forma, com o passar dos anos, o mecanismo da sede perde força. [...] Sinais de exaustão: f",
+          "completo": "Onda quente até 1º de janeiro: como o calor extremo castiga o corpo e quem exige mais cuidado Temperaturas até 7°C acima da média acompanham o fim de ano e acendem o alerta para idosos, pressão e insolação calor A partir desta quarta-feira (23), o Brasil entra em um período de calor intenso que deve atravessar o Natal e chegar ao dia 1º de janeiro de 2027. Segundo previsões do ‘ Climatempo ‘, os termômetros vão subir até 7°C acima da média e encostar nos 40°C em várias cidades. No Rio de Janeiro , por exemplo, as máximas podem alcançar 38°C na quarta-feira (23), 39°C na véspera e no dia natalino, além de 40°C no sábado. Em Santa Catarina , Joinville , Jaraguá do Sul e Blumenau pode chegar a 39°C na quinta-feira (24), enquanto Florianópolis tende a bater 37°C. Por isso, o bloqueio não se restringe ao litoral. O interior de São Paulo , Minas Gerais e boa parte do Centro-Oeste também sentem o peso da massa quente. Sudeste: São Paulo, Rio de Janeiro, Minas Gerais e Espírito Santo . Centro-Oeste: Mato Grosso , Mato Grosso do Sul , Goiás e Distrito Federal . Sul: Paraná e Santa Catarina . Nordeste: interior da Bahia e áreas do extremo sul do Maranhão e sul do Piauí . Norte: trechos de Rondônia e do Tocantins . Por outro lado, o calorão não apaga totalmente a chance de água no céu. A umidade somada às altas temperaturas favorece pancadas isoladas à tarde, sobretudo no leste paulista, no Vale do Paraíba , em Santa Catarina e no Centro-Oeste. Além da chegada do verão na segunda-feira (21), um sistema de alta pressão em médios níveis da atmosfera empurra o ar para baixo e trava a formação de nuvens carregadas. Contudo, o impacto vai muito além da roupa suada ou do ar-condicionado no limite. O Instituto Nacional de Meteorologia emitiu alerta vermelho para áreas de Minas Gerais , Goiás , Bahia , Piauí , Rio de Janeiro e Tocantins . Em suma, trata-se de um problema de saúde pública que costuma avançar sem alarde. Um levantamento da Fiocruz e da Universidade Federal da Bahia estimou cerca de 120 mil mortes associadas ao calor extremo no país entre 2000 e 2019, com oito em cada dez vítimas a partir dos 65 anos. Em geral, o desfecho envolve crises cardíacas ou respiratórias. Para segurar a temperatura perto de 37°C, o organismo manda mais sangue para a pele e acelera o suor. Da mesma forma, o coração trabalha além da conta, enquanto rins e pulmões podem receber menos irrigação. Já em quem convive com pressão alterada, insuficiência cardíaca ou fragilidade renal, esse esforço extra derruba o equilíbrio rápido. Por isso, vêm episódios de desidratação, queda de pressão e insolação. Dessa forma, com o passar dos anos, o mecanismo da sede perde força. Então, esperar o idoso pedir água costuma ser tarde demais, por isso vale oferecer líquidos em pequenos goles ao longo do dia. Ademais, certos remédios também pedem atenção redobrada em dias abafados, segundo o Centro de Controle de Doenças dos Estados Unidos . E diuréticos, alguns anti-hipertensivos, antidepressivos, antipsicóticos e antialérgicos mais antigos entram nessa conta, mas, atenção, nunca se deve suspender o tratamento sem falar com o médico. Sinais de exaustão: fraqueza, tontura, dor de cabeça, náusea, cãibras e suor excessivo pedem sombra, roupa folgada, água e avaliação em unidade de saúde. Emergência médica: confusão mental, fala enrolada, desmaio ou convulsão exigem ligação imediata para o SAMU (192) e resfriamento da pele com água fria e ventilação até o socorro chegar.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Correio do Povo Penedo - Calor extremo: 13 dicas para proteger a saúde no verão",
+          "url": "https://www.correiodopovo-al.com.br/noticia/2026/12/26/calor-extremo-13-dicas-para-proteger-a-saude-no-verao",
+          "dominio": "correiodopovo-al.com.br",
+          "data": "Sat, 26 Dec 2026 07:30:00 GMT",
+          "trecho": "Calor extremo: 13 dicas para proteger a saúde no verão O organismo costuma manter a temperatura interna próxima de 36 ou 37 graus Celsius. Quando o ambiente esquenta, os vasos sanguíneos da pele se dilatam e a transpiração aumenta. Ao evaporar, o suor ajuda a dissipar o calor. Mas, em uma onda de calor, esse sistema pode não dar conta: a perda de água e sais minerais se intensifica, especialmente quando a pessoa permanece muito tempo exposta ao sol ou faz esforço físico. [...] — Os mecanismos compensatórios do corpo para dissipar o calor são levados ao limite. Isso pode levar a situações de risco, desde a desidratação causada pela perda de água e minerais devido à transpiração excessiva sem a ingestão adequada de líquidos, até condições clínicas resultantes do aumento da temperatura corporal, como alteração do nível de consciência, tontura, palpitações e até convulsões — explica Francisc",
+          "completo": "Prefeitura de Penedo Calor extremo: 13 dicas para proteger a saúde no verão 26/12/2026, 06:14:04Calor extremo: 13 dicas para proteger a saúde no verão Com a chegada do verão, milhões de pessoas enfrentam períodos de calor extremo. As altas temperaturas podem afetar a saúde e sobrecarregar os mecanismos naturais que ajudam o corpo a regular sua temperatura. Por isso, além de reconhecer os sinais de alerta, vale adotar cuidados simples com a hidratação, a alimentação, as roupas e a rotina de atividades. O organismo costuma manter a temperatura interna próxima de 36 ou 37 graus Celsius. Quando o ambiente esquenta, os vasos sanguíneos da pele se dilatam e a transpiração aumenta. Ao evaporar, o suor ajuda a dissipar o calor. Mas, em uma onda de calor, esse sistema pode não dar conta: a perda de água e sais minerais se intensifica, especialmente quando a pessoa permanece muito tempo exposta ao sol ou faz esforço físico. — Os mecanismos compensatórios do corpo para dissipar o calor são levados ao limite. Isso pode levar a situações de risco, desde a desidratação causada pela perda de água e minerais devido à transpiração excessiva sem a ingestão adequada de líquidos, até condições clínicas resultantes do aumento da temperatura corporal, como alteração do nível de consciência, tontura, palpitações e até convulsões — explica Francisco Abelenda, médico do Departamento de Medicina Interna do Hospital Alemão. A reposição de líquidos é essencial. — Esse mecanismo de reposição é regulado pela sede, mas se essa ingestão de água e sais não for feita por meio de líquidos como água, sucos e outras bebidas, a desidratação ocorrerá inevitavelmente. Isso pode levar à insuficiência renal e outros distúrbios resultantes da falta de água e sais — alerta o especialista. Como o calor extremo afeta o organismo Quando a temperatura corporal sobe demais, podem surgir hipertermia, tontura, confusão, desmaios e, em situações graves, convulsões. O calor também pode reduzir o volume de sangue e baixar a pressão arterial. Para pessoas com doenças cardiovasculares, a desidratação representa uma preocupação adicional, pois pode aumentar o risco de complicações, como infarto e acidente vascular cerebral. Entre os problemas relacionados ao calor estão as erupções cutâneas, as queimaduras solares, as cãibras, a exaustão pelo calor e a insolação. A exaustão pode provocar sudorese intensa, fraqueza, sede, tontura, dor de cabeça, náuseas, cãibras e pulso fraco e acelerado. Se a pessoa apresentar esses sintomas, deve interromper a atividade, ir para um local fresco e iniciar a reposição de líquidos, desde que esteja consciente e consiga beber com segurança. — O tratamento imediato pode impedir que o problema evolua para formas mais graves. Nessa fase, você deve interromper o exercício ou a atividade, beber água, bebidas esportivas ou isotônicas, ou procurar um local fresco; isso pode ser suficiente para evitar chegar ao próximo nível, que é a exaustão pelo calor — enfatiza o cardiologista Julio Giorgini. A insolação é a forma mais grave e pode ocorrer quando a temperatura corporal chega a 40°C ou mais. Pele quente e avermelhada, pulso acelerado, dor de cabeça intensa, tontura, náusea, confusão e perda de consciência são sinais que exigem atendimento médico imediato. — Isso requer tratamento de emergência porque, se não for tratada, pode danificar rapidamente o cérebro, o coração, os rins e os músculos. Quanto mais se adia o tratamento, pior fica o dano, aumentando o risco de complicações graves ou morte — afirma Giorgini. Alimentação e hidratação nos dias quentes Em dias de calor intenso, prefira refeições leves, frescas e em porções moderadas. Frutas, vegetais, grãos integrais, leguminosas e carnes brancas podem compor uma alimentação equilibrada. Preparações frias ou em temperatura ambiente também ajudam a evitar longos períodos diante do fogão. Mantenha os alimentos refrigerados corretamente para preservar a cadeia de frio e reduzir o risco de contaminação. Modere frituras, carne vermelha, alimentos ultraprocessados, bebidas muito quentes e álcool. A água deve ser a principal escolha para hidratação; sucos, chás e refrigerantes não substituem a água de maneira ideal. A necessidade de líquidos pode variar conforme a idade, a saúde e o nível de atividade, por isso pessoas com condições médicas específicas devem seguir a orientação de um profissional. — Sua dieta deve ser o mais natural e fresca possível, evitando porções grandes e o consumo excessivo de produtos processados. Os alimentos devem ser mantidos refrigerados adequadamente para preservar a cadeia de frio e evitar que estraguem. Em relação à hidratação, é fundamental entender que nenhum suco, chá ou refrigerante substitui a água para uma hidratação ideal — explica a nutricionista Marcela Ronzoni. 13 cuidados para reduzir o impacto do calor - Use roupas leves, folgadas e, de preferência, de tecidos que facilitem a ventilação. - Aplique protetor solar de amplo espectro e reaplique a cada dua",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Videográfico mostra como o corpo humano reage ao forte calor e como se proteger",
+          "url": "https://oglobo.globo.com/saude/noticia/2026/12/25/videografico-mostra-como-o-corpo-humano-reage-ao-forte-calor-e-como-se-proteger.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Fri, 25 Dec 2026 17:27:56 GMT",
+          "trecho": "Videográfico mostra como o corpo humano reage ao forte calor e como se proteger Videográfico mostra, em minutos, o efeito-bomba das temperaturas elevadas no cérebro e demais órgãos e dá dicas de como baixar a fervura. Atualizado Como o corpo humano reage às altas temperaturas e como você pode driblar o calorão [...] 'Estresse térmico': entenda termo que explica como o calor extremo afeta o organismo Para tentar dissipar o calor, o hipotálamo ativa uma resposta cardiovascular que provoca a dilatação dos vasos sanguíneos e direciona mais sangue para a pele, permitindo que o organismo perca calor para o ambiente. Esse mecanismo, no entanto, pode prejudicar a irrigação de outros órgãos. [...] A situação se agrava quando a umidade do ar está elevada ou não há vento. Nessas condições, a evaporação do suor, um dos principais mecanismos de resfriamento do organismo, fica comprometida. Por isso, ",
+          "completo": "Videográfico mostra como o corpo humano reage ao forte calor e como se proteger Videográfico mostra, em minutos, o efeito-bomba das temperaturas elevadas no cérebro e demais órgãos e dá dicas de como baixar a fervura. Atualizado Como o corpo humano reage às altas temperaturas e como você pode driblar o calorão O Natal brasileiro é quente, úmido e celebrado no início do verão. Em 2026, sob influência do El Niño, a data é comemorada sob temperaturas mais altas que o usual em boa parte do Brasil. O Instituto Nacional de Meteorologia (Inmet) emitiu, nesta sexta-feira (25), um alerta para grande perigo de calor extremo que abrange 2.257 municípios de 16 estados e do Distrito Federal. - Veja regiões: Inmet emite alerta de calor extremo, com temperaturas 5°C acima da média, para 16 estados e o Distrito Federal no Natal - O que alimentou as tempestades e o calor extraordinários de 2026? O El Niño é apenas parte da resposta No Rio de Janeiro, onde os termômetros podem chegar a 41°C nesta sexta-feira (25), mais de 4 mil pessoas receberam atendimento médico por problemas relacionados à exposição excessiva ao calor nos últimos seis dias. Mas o que acontece com o organismo quando as temperaturas ficam tão elevadas? O videográfico abaixo, feito pelo GLOBO, mostra como o calor afeta o corpo humano e quais medidas ajudam a evitar problemas de saúde. Assista ao videográfico: Ardendo por dentro Ardendo por dentro A situação exige atenção redobrada diante da persistência das altas temperaturas. No Rio, a rede municipal de urgência e emergência registrou 4.086 atendimentos relacionados ao calor desde sábado, quando começou a atual onda de calor. O número representa um aumento de 31,1% em relação à mediana esperada para o período, segundo a Secretaria Municipal de Saúde. Entre os problemas mais frequentes estão mal-estar, insolação, queimaduras solares, fraqueza, desidratação, desmaios e tontura. Em todo o estado, o cenário também preocupa: 37.291 pessoas já receberam atendimento por sintomas compatíveis com a exposição excessiva ao calor desde o início do ano. Alerta vermelho atinge 2.257 municípios O aviso do Inmet foi emitido na quarta-feira (23) e permanece válido até as 18h da próxima segunda-feira (28). A classificação de Grande Perigo indica temperaturas pelo menos 5°C acima da média climatológica por mais de cinco dias consecutivos. O alerta inclui municípios de Minas Gerais, São Paulo, Rio de Janeiro, Espírito Santo, Goiás, Mato Grosso, Mato Grosso do Sul, Bahia, Ceará, Maranhão, Paraíba, Pernambuco, Piauí, Alagoas, Rio Grande do Norte e Tocantins, além do Distrito Federal. Minas Gerais concentra o maior número de cidades sob aviso, com 820 municípios, seguido por São Paulo, com 496, e Bahia, com 204. No Rio de Janeiro, os 92 municípios do estado estão na área de abrangência do alerta. Onda de calor atinge o Rio de Janeiro — Foto: Márcia Foletto / Agência O Globo A previsão para esta sexta-feira indica máximas de 40°C no Rio, 39°C em Teresina e Cuiabá e 38°C em São Paulo. Belo Horizonte, Goiânia e Vitória podem registrar 35°C. Na capital fluminense, a previsão do Inmet aponta temperatura máxima de 40°C, acima dos 39,7°C registrados no Natal de 2012. A cidade está entre as nove capitais que podem bater recordes de calor nesta sexta-feira. O calor intenso levou a prefeitura a acionar, na quarta-feira (23), o nível 5 do protocolo municipal, o mais alto da escala. Na ocasião, o índice de calor, que considera a combinação entre temperatura e umidade, chegou a 36°C às 21h. 'Estresse térmico': entenda termo que explica como o calor extremo afeta o organismo O corpo humano mantém sua temperatura interna ideal entre 36,5°C e 37°C. Quando é exposto a condições climáticas que dificultam a regulação térmica, pode desenvolver um quadro de estresse térmico . Para tentar dissipar o calor, o hipotálamo ativa uma resposta cardiovascular que provoca a dilatação dos vasos sanguíneos e direciona mais sangue para a pele, permitindo que o organismo perca calor para o ambiente. Esse mecanismo, no entanto, pode prejudicar a irrigação de outros órgãos. A situação se agrava quando a umidade do ar está elevada ou não há vento. Nessas condições, a evaporação do suor, um dos principais mecanismos de resfriamento do organismo, fica comprometida. Por isso, uma temperatura de 37°C em um ambiente úmido pode representar um risco maior do que a mesma temperatura em um local seco. Calor, secas e chuvas: os efeitos do El Niño pelo mundo Um homem remando por uma estrada alagada durante uma maré alta em Mill Valley, Califórnia. — Foto: JOSH EDELSON / AFP Um homem remando por uma estrada alagada durante uma maré alta em Mill Valley, Califórnia. — Foto: JOSH EDELSON / AFP 1 de 13 Um homem remando por uma estrada alagada durante uma maré alta em Mill Valley, Califórnia. — Foto: JOSH EDELSON / AFP O estado amazônico do Pará, declarou estado de emergência ambiental devido a centenas de incêndios florestais em meio a uma seca intensa associada ao fenômeno climáti",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Verão começa hoje e 2027 terá ondas de calor intensas. O que esperar e como se proteger | Veja Saúde",
+          "url": "https://saude.abril.com.br/medicina/verao-comeca-hoje-e-2027-tera-ondas-de-calor-intensas-o-que-esperar-e-como-se-proteger",
+          "dominio": "saude.abril.com.br",
+          "data": "Mon, 21 Dec 2026 16:09:10 GMT",
+          "trecho": "Verão começa hoje e 2027 terá ondas de calor intensas. O que esperar e como se proteger Os riscos do calor e das chuvas “O corpo mantém seu termostato entre 36 e 37 graus Celsius. Quando as temperaturas se elevam, são usados mecanismos para resfriamento, como por exemplo o suor. Em excesso e sem a adequada reposição de fluidos e eletrólitos, ele pode levar à desidratação e à insolação”, diz Franken. Este é um dos principais perigos em dias muito quentes, segundo o médico. [...] Por que é importante proteger idosos e crianças? Com o envelhecimento, o organismo perde parte da capacidade de se adaptar às variações de temperatura. Um dos mecanismos afetados é a percepção da sede, que tende a ficar menos sensível. Isso significa que os idosos podem passar mais tempo sem sentir necessidade de beber água, mesmo quando o corpo já precisa de líquidos. [...] Além disso, o avançar da idade comprome",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Onda de calor traz alerta vermelho até segunda-feira; veja como se proteger",
+          "url": "https://www.uol.com.br/vivabem/noticias/redacao/2026/12/23/onda-de-calor-traz-alerta-vermelho-ate-segunda-feira-veja-como-se-proteger.ghtm",
+          "dominio": "uol.com.br",
+          "data": "Wed, 23 Dec 2026 20:02:03 GMT",
+          "trecho": "Onda de calor traz alerta vermelho até segunda-feira; veja como se proteger O que você precisa saber O Inmet (Instituto Nacional de Meteorologia) emitiu um alerta de grande perigo hoje (23). O aviso, de nível vermelho, é o mais alto da escala do órgão e vale até segunda-feira (28). O organismo precisa trabalhar mais para manter a temperatura corporal estável. Em dias quentes, o corpo produz mais suor e dilata os vasos sanguíneos para dissipar o calor. Isso pode provocar queda de pressão, tontura, fraqueza e perda excessiva de líquidos. [...] A exposição prolongada a altas temperadoras pode comprometer o funcionamento de órgãos vitais. Quando o corpo perde a capacidade de se resfriar, há risco de insolação, uma condição potencialmente fatal. Como se proteger Beba água mesmo sem sentir sede. A necessidade de hidratação aumenta nos dias mais quentes e varia conforme fatores como peso, idade",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Calor extremo: dezesseis estados sob alerta vermelho.",
+    "gancho_tela": "16 estados em alerta vermelho",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Atenção: o Brasil enfrenta alertas simultâneos de onda de calor intenso, tempestades e baixa umidade neste final de ano. Um alerta vermelho de grande perigo para calor segue ativo até segunda-feira em dezesseis estados e no Distrito Federal, com temperaturas cinco graus acima da média.",
+        "tela": "Calor de 5 graus acima da média",
+        "editoria": "Brasil",
+        "destaque": "16 estados",
+        "imagens": [
+          "brazil heat wave map",
+          "thermometer high temperature sunny day"
+        ],
+        "imagem_ia": "A thermometer under a blazing hot sun in a brazilian city street, heat haze visible, realistic photo.",
+        "contexto": "sob alerta vermelho de grande perigo",
+        "imagem_prompt": "brazil heat wave map"
+      },
+      {
+        "noticia": 3,
+        "fala": "No mundo: a atleta brasileira Lelê Villar foi libertada de uma prisão na Rússia e já está em voo de retorno ao Brasil.",
+        "tela": "Lelê Villar é libertada na Rússia",
+        "editoria": "Mundo",
+        "destaque": "Lelê Villar",
+        "imagens": [
+          "airplane flying in the sky",
+          "passport and travel bag"
+        ],
+        "imagem_ia": "An airplane flying through fluffy white clouds at sunset, viewed from the window, cinematic lighting.",
+        "contexto": "retorna ao Brasil após soltura",
+        "imagem_prompt": "airplane flying in the sky"
+      },
+      {
+        "noticia": 4,
+        "fala": "Na economia: o Banco do Brasil anunciou um pacote emergencial para apoiar vítimas das fortes chuvas em Mato Grosso do Sul. A medida inclui ajuda humanitária, carência no crédito consignado e linhas flexibilizadas.",
+        "tela": "Ajuda a vítimas de chuvas",
+        "editoria": "Economia",
+        "destaque": "Mato Grosso do Sul",
+        "imagens": [
+          "bank building exterior daytime",
+          "heavy rain on city street"
+        ],
+        "imagem_ia": "A modern bank branch facade in Brazil during a rainy day, soft lighting, highly detailed.",
+        "contexto": "recebe pacote emergencial do banco",
+        "imagem_prompt": "bank building exterior daytime"
+      },
+      {
+        "noticia": 5,
+        "fala": "E na política: a Polícia Federal abriu inquérito para investigar o advogado Matheus Diniz Sathler Garcia. Ele é suspeito de incitar um atentado contra o presidente Luiz Inácio Lula da Silva e apoiadores em vídeo nas redes sociais.",
+        "tela": "PF investiga ameaça a Lula",
+        "editoria": "Política",
+        "destaque": "Polícia Federal",
+        "imagens": [
+          "federal police sign brazil",
+          "smartphone showing social media feed"
+        ],
+        "imagem_ia": "A modern office building with a brazilian federal sign at the entrance, daylight, realistic.",
+        "contexto": "abre inquérito por vídeo com ameaça",
+        "imagem_prompt": "federal police sign brazil"
+      }
+    ],
+    "titulo": "Calor extremo atinge 16 estados no Brasil | Giro 60",
+    "descricao": "O Brasil enfrenta onda de calor intenso com alerta vermelho em dezesseis estados. Confira as principais notícias do dia no Giro 60.",
+    "pergunta": "Como está o calor na sua cidade hoje? 👇",
+    "hashtags": [
+      "calor",
+      "clima",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 66,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-27T18:37:50.222Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-27T18:40:16.150Z",
+      "acao": "revisor: aprovar"
+    },
+    {
+      "ts": "2026-12-27T18:40:16.153Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-27T18:40:16.154Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 0,
+    "passos": [
+      "aprovar"
+    ],
+    "em": "2026-12-27T18:40:16.150Z"
+  },
+  "aprovada_em": "2026-12-27T18:40:16.153Z",
+  "producao_pedida": "2026-12-27T18:40:16.153Z"
+}
