@@ -1,0 +1,529 @@
+{
+  "id": "G261227-1",
+  "criada_em": "2026-12-27T08:37:21.002Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2026-12-27T10:30:00.000Z",
+    "largada": "2026-12-27T08:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-27T17:37:21.002Z",
+  "tema": "Concursos públicos ofertam mais de 34 mil vagas · Novas regras apertam controle de bancos e fundos de investimento · Sandra Annenberg relata na TV descoberta de câncer ósseo",
+  "noticias": [
+    {
+      "manchete": "ANPD, PGE-BA, Aeronáutica e outros órgãos: concursos ofertam 34,6 mil vagas",
+      "veiculo": "UOL Economia",
+      "link": "https://economia.uol.com.br/empregos-e-carreiras/noticias/redacao/2026/12/27/concursos-publicos.htm",
+      "assunto": "Concursos públicos ofertam mais de 34 mil vagas",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Diversos concursos públicos somam dezenas de milhares de vagas em órgãos federais, estaduais e municipais, conforme levantamentos de editais e previsões orçamentárias.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "acheconcursos.com.br",
+              "grancursosonline.com.br",
+              "estrategia.com",
+              "opovo.com.br",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O Congresso Nacional aprovou, em 17 de dezembro de 2026, o Projeto de Lei Orçamentária Anual (PLOA) para 2027, prevendo dezenas de milhares de provimentos no serviço público federal.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "grancursosonline.com.br",
+              "estrategia.com"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Concursos públicos e previsões orçamentárias em diferentes órgãos e esferas reúnem dezenas de milhares de vagas e oportunidades no país, segundo levantamentos especializados e o orçamento federal.",
+        "ressalvas": "Os números agregados misturam editais com inscrições abertas, vagas previstas em projeto de lei orçamentária e cargos solicitados, não correspondendo todos a vagas imediatas ou editais já publicados.",
+        "lados": "",
+        "data_do_fato": "27/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre a grande oferta de vagas e concursos em andamento ou previstos é confirmado pelas fontes especializadas e pela manchete de economia.",
+        "ajustes": [
+          "rebaixei \"O Congresso Nacional aprovou, em 17 de dezembro de…\" (só 0 veículo reconhecido entre grancursosonline.com.br, estrategia.com)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Concursos abertos 2026/2027: lista de hoje com mais de 31 mil vagas",
+          "url": "https://www.acheconcursos.com.br/concursos-abertos",
+          "dominio": "acheconcursos.com.br",
+          "data": "Mon, 21 Dec 2026 00:00:00 GMT",
+          "trecho": "Concursos abertos 2026/2027: lista de hoje com mais de 31 mil vagas Concursos federais abertos Inscrições até N° Vagas Salários Até --- --- --- --- Ministério da Saúde amplia inscrições para 759 vagas no FNS em 7 cidadesNível: Superior 21/12/2026 759 R$ 10.354,29 CONFEF: Sai edital com 1.010 vagas de nível médio e superiorNível: Médio e SuperiorConcursos em Brasília - DF 11/01/2027 1.010 R$ 9.350,00 Receita Federal 2026/2027: Inscrição é aberta para Analista e AuditorNível: SuperiorConcurso Receita Federal 04/02/2027 146 R$ 22.921,71 [...] Edital Aeronáutica 2026/2027: Saiu concurso com 173 vagas para Sargentos EAGSNível: Médio e TécnicoConcurso Aeronáutica 05/01/2027 173 R$ 4.177,00 Marinha 2026/2027: Editais abrem mais de 600 vagas no SMV para temporáriosNível: Fundamental, Médio e TécnicoConcurso Marinha 03/02/2027 678 R$ 3.835,42 [...] Concursos abertos no Rio de Janeiro Inscrições a",
+          "completo": "Ache Concursos Concursos abertos 2026/2027: lista de hoje com mais de 31 mil vagas Lista diária dos concursos públicos e processos seletivos com inscrições abertas no Brasil, por estado, com prazo de inscrição, vagas e salário de cada edital. Em , o Ache Concursos lista 291 concursos públicos e processos seletivos com inscrições abertas no Brasil, que somam 31.776 vagas. Estados com mais concursos São Paulo 88 Santa Catarina 37 Minas Gerais 36 Próximos 7 dias Inscrições encerrando 89 Concursos por escolaridade Fundamental 132 Médio 205 Técnico 113 Superior 256 Um concurso pode ter vagas em mais de um nível. Atualizado em Maiores salários Salários Até --- --- Prefeitura de Iomerê-SC abre vagas de até R$ 34.749Nível: Fundamental, Médio, Técnico e Superior R$ 34.749,90 UFS abre concurso para Professor Titular com salário de R$ 26 milNível: Superior R$ 26.326,81 Chapecó-SC 2027: Inscrição aberta para 91 vagas e até R$ 25 milNível: Fundamental, Médio, Técnico e Superior R$ 25.599,11 UNESP 2026: Saem 8 editais para novos cargosNível: Superior R$ 25.262,00 UNESP abre concurso público com vaga de R$ 25.261 em AraçatubaNível: Superior R$ 25.261,98 Com mais vagas N° Vagas --- --- SEDUC-SP 2026: Sai edital com 5.000 vagas para ProfessoresNível: Superior 5.000 Unificado do Maranhão 2026: Edital publicado tem 2.317 vagasNível: Médio, Técnico e Superior 2.317 PM-SP 2026/2027: Edital sai e abre 2.000 vagas para SoldadoNível: Médio 2.000 Jandira-SP 2026: Prefeitura abre inscrições para 1.380 vagas em 4 editaisNível: Fundamental, Médio, Técnico e Superior 1.380 CONFEF: Sai edital com 1.010 vagas de nível médio e superiorNível: Médio e Superior 1.010 Inscrições abertas nos últimos 2 dias Inscrições até --- --- Receita Federal 2026/2027: Inscrição é aberta para Analista e AuditorNível: Superior 04/02/2027 Prefeitura de Herculândia-SP abre processo seletivo; veja editalNível: Fundamental, Médio e Superior 30/12/2026 Prefeitura de Pedra Bela-SP abre vagas de até R$ 3,7 mil via processo seletivoNível: Fundamental, Médio e Superior 05/01/2027 Prefeitura de Santópolis do Aguapeí-SP 2026; veja editalNível: Fundamental, Médio, Técnico e Superior 09/01/2027 IMPREV abre concurso público para nível superior; veja editalNível: Superior 22/01/2027 Inscrições encerrando Inscrições até --- --- Ministério da Saúde amplia inscrições para 759 vagas no FNS em 7 cidadesNível: Superior 21/12/2026 Prefeitura de Catiguá-SP 2026: Sai editalNível: Fundamental, Médio, Técnico e Superior 21/12/2026 Prefeitura de Cravinhos-SP abre vagas para Professor via PSSNível: Superior 21/12/2026 SAAE de Águas de Lindóia- SP abre concurso com vagas de até R$ 6.112Nível: Médio e Superior 21/12/2026 Prefeitura de Praia Grande-SP 2026 é aberto para todos os níveisNível: Fundamental, Médio, Técnico e Superior 21/12/2026 Inscrições encerrando Concursos federais abertos Inscrições até N° Vagas Salários Até --- --- --- --- Ministério da Saúde amplia inscrições para 759 vagas no FNS em 7 cidadesNível: Superior 21/12/2026 759 R$ 10.354,29 CONFEF: Sai edital com 1.010 vagas de nível médio e superiorNível: Médio e SuperiorConcursos em Brasília - DF 11/01/2027 1.010 R$ 9.350,00 Receita Federal 2026/2027: Inscrição é aberta para Analista e AuditorNível: SuperiorConcurso Receita Federal 04/02/2027 146 R$ 22.921,71 Edital Aeronáutica 2026/2027: Saiu concurso com 173 vagas para Sargentos EAGSNível: Médio e TécnicoConcurso Aeronáutica 05/01/2027 173 R$ 4.177,00 Marinha 2026/2027: Editais abrem mais de 600 vagas no SMV para temporáriosNível: Fundamental, Médio e TécnicoConcurso Marinha 03/02/2027 678 R$ 3.835,42 Concursos abertos em São Paulo Concursos abertos no Rio de Janeiro Inscrições até N° Vagas Salários Até --- --- --- --- GCM Angra dos Reis-RJ 2026: Sai edital com 450 vagas na GuardaNível: MédioConcursos em Angra dos Reis - RJ 21/12/2026 450 R$ 5.033,95 Edital Saquarema-RJ 2026: Prefeitura abre 217 vagas para Agentes de Saúde de R$ 3,2 milNível: MédioConcursos em Saquarema - RJ 22/12/2026 217 R$ 3.242,00 Saquarema-RJ: Inscrições abertas para 217 vagas de Agentes de SaúdeNível: MédioConcursos em Saquarema - RJ 22/12/2026 217 R$ 3.242,00 UNIRIO abre vaga para Professor Substituto via edital 247/2026Nível: SuperiorConcurso UNIRIO 04/01/2027 1 R$ 8.340,33 PMERJ 2027: Sai edital para Oficiais com 100 vagasNível: SuperiorConcurso PM-RJ 12/01/2027 70 R$ 11.544,00 IFF-RJ 2027: Saem editais com 131 vagas para técnicos e professoresNível: Médio, Técnico e Superior 18/01/2027 131 R$ 13.753,96 UERJ 2026/2027 abre vaga de até R$ 7,3 mil para ProfessorNível: SuperiorConcurso UERJ 20/01/2027 Cadastro Reserva R$ 7.341,48 Concursos abertos no Rio Grande do Sul",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Concursos 2027: mais de 50 mil oportunidades previstas no Brasil!",
+          "url": "https://blog.grancursosonline.com.br/concursos-2027",
+          "dominio": "blog.grancursosonline.com.br",
+          "data": "Mon, 21 Dec 2026 20:17:33 GMT",
+          "trecho": "Panorama dos Concursos 2027 O Anexo V prevê 53.530 vagas em diferentes órgãos e Poderes. Esse total, porém, não corresponde a novas vagas para provimento no Executivo Federal. Com esse esclarecimento, a previsão é de até 32 mil provimentos em cargos civis no Executivo Federal. Desse total, 19,4 mil vagas são para a área da educação. [...] Vagas previstas no PLOA 2027 Poder ou órgão Criação de vagas Provimento Total previsto --- --- --- --- Poder Executivo 2.745 44.864 47.609 Poder Judiciário 1.868 3.263 5.131 Poder Legislativo — 330 330 Defensoria Pública da União 91 92 183 Ministério Público da União — 277 277 Total 4.704 48.826 53.530 [...] Concursos 2027: órgãos federais no radar Concurso Ministério da Saúde O órgão acaba de enviar um pedido urgente para abertura de um novo edital com 7.027 vagas. - Situação atual: Solicitado - Vagas: 7.027 vagas - Cargos: Diversos - Requisitos: Nível",
+          "completo": "Os concursos 2027 ganharam destaque com a previsão de 50.912 provimentos no orçamento federal aprovado pelo Congresso Nacional. O número inclui diferentes tipos de preenchimento de cargos e funções e não representa, por si só, 50.912 novas vagas ou editais; acompanhe as oportunidades por área e estado e confira o estágio de cada seleção. Setor O que pode acontecer --- --- Fiscal e Controle Secretarias de Fazenda (SEFAZ) e Tribunais de Contas estudam a possibilidade de novos concursos nos próximos meses. Segurança Pública Polícias Civis e Militares podem abrir concursos para renovar seus quadros. Tribunais e área Administrativa Cargos de técnico e analista devem continuar entre as opções para quem busca estabilidade e bons benefícios. Navegue pelo índice abaixo: Panorama dos Concursos 2027 O Projeto de Lei Orçamentária Anual (PLOA) de 2027 foi enviado ao Congresso Nacional em 1º de setembro. O texto prevê redução de despesas obrigatórias, incluindo gastos com pessoal, mas também estima o preenchimento de vagas no serviço público federal. O Anexo V prevê 53.530 vagas em diferentes órgãos e Poderes. Esse total, porém, não corresponde a novas vagas para provimento no Executivo Federal. Com esse esclarecimento, a previsão é de até 32 mil provimentos em cargos civis no Executivo Federal. Desse total, 19,4 mil vagas são para a área da educação. Vagas previstas no PLOA 2027 Poder ou órgão Criação de vagas Provimento Total previsto --- --- --- --- Poder Executivo 2.745 44.864 47.609 Poder Judiciário 1.868 3.263 5.131 Poder Legislativo — 330 330 Defensoria Pública da União 91 92 183 Ministério Público da União — 277 277 Total 4.704 48.826 53.530 Concursos 2027 : PLOA Criação corresponde à previsão de novos cargos. Provimento corresponde ao preenchimento de cargos. Os números do Anexo V não significam que todas as vagas serão destinadas a novos provimentos no Executivo Federal. Vai ter CNU em 2027? A validade da primeira edição do Concurso Nacional Unificado (CNU) foi prorrogada até 2027 para a maioria dos cargos. Com isso, continuam as expectativas por novas convocações de aprovados e por uma possível terceira edição do concurso. A previsão do governo é realizar o CNU 3 em 2027, com a proposta de transformar o modelo em uma política pública permanente, com edições a cada dois anos. A seleção poderá ajudar a reduzir o déficit de mais de 70 mil servidores e reforçar órgãos com carência de pessoal, como o IBGE e os Ministérios da Saúde e da Cultura. Apesar da expectativa, o CNU 3 ainda não foi oficialmente autorizado. A realização dependerá de orçamento, novas autorizações, adesão dos órgãos e das decisões do próximo governo, já que o concurso está previsto para o primeiro ano do novo mandato. Até o momento, não há edital, cronograma ou número de vagas confirmados. Saiba mais detalhes sobre o Concurso Nacional Unificado Concursos 2027: órgãos federais no radar Muitos órgãos possuem um cenário amplo de movimentações, estudos e solicitações de vagas que devem amadurecer até 2027 e merecem acompanhamento contínuo. Concurso AGU A AGU solicitou novo concurso para o quadro técnico-administrativo, com 403 oportunidades. - Situação atual: Solicitado ao Planejamento - Vagas: 403 solicitadas - Cargos: Analista Técnico-Administrativo, Administrador, Contador, Economista, Estatístico, Arquiteto, Engenheiro, Jornalista e Médico - Requisitos: Nível médio e superior, conforme o cargo - Remuneração: Inicial de até R$ 8.714,50 Concurso MCTI O projeto foi atualizado no Monday como solicitado. A página atual ainda está concentrada no CNU e deve receber um bloco específico para a previsão de 2027. - Situação atual: Solicitado - Vagas: A definir - Cargos: A definir para o novo concurso - Requisitos: Nível superior Concurso MMA O Ministério do Meio Ambiente mantém solicitação para novo edital com 350 vagas. - Situação atual: Solicitado - Vagas: 350 - Cargos: Analista Ambiental - Requisitos: Nível superior - Remuneração: R$ 9.475,72 Concurso UFERSA A UFERSA recebeu novos cargos, mas a própria página ressalta que isso ainda não equivale a vagas de novo edital. - Situação atual: Previsto - Vagas: A definir - Cargos: Docentes e técnicos-administrativos em educação - Remuneração: Até R$ 9.073,02, conforme a carreira Concurso AGU Unificado A Advocacia-Geral da União definiu o Cebraspe para organizar os próximos concursos das carreiras jurídicas. O novo formato contempla quatro carreiras e prevê 170 vagas autorizadas. - Situação atual: Banca definida (Cebraspe) - Vagas: 170 vagas autorizadas - Cargos: Advogado da União; Procurador Federal; Procurador da Fazenda Nacional; Procurador do Banco Central do Brasil - Requisitos: Nível superior em Direito, com requisitos específicos conforme a carreira - Remuneração: De R$ 27.264,30 a R$ 35.423,96 Agência Nacional de Dados O Concurso ANPD avançou com a autorização para contratar o Cebraspe como banca organizadora. A seleção da Agência Nacional de Proteção de Dados prevê 50 vagas imediatas e cadastro de res",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Concursos 2027: mais de 50 mil vagas previstas!",
+          "url": "https://concursos.estrategia.com/portal/concursos-2027",
+          "dominio": "concursos.estrategia.com",
+          "data": "Wed, 23 Dec 2026 12:47:41 GMT",
+          "trecho": "Concursos 2027: mais de 50 mil vagas previstas! Concursos 2027 prometem ampla oferta de oportunidades nas esfera federal, estadual e municipal para diversos níveis de escolaridade Se você está de olho em concurso público, o ano de 2027 promete ser o divisor de águas na sua trajetória, segundo a análise das diretrizes orçamentárias e das necessidades de reposição de pessoal em diversos órgãos. [...] O que vem por aí? A expectativa é que as oportunidades apareçam em peso nos seguintes setores: - Áreas Fiscal e de Controle: diversas Secretarias de Estado de Fazenda (SEFAZ) e Tribunais de Contas já estudam a viabilidade de novas seleções nos próximos meses; - Segurança Pública: Polícias Civis e Militares devem manter o fluxo de renovação de seus quadros; - Tribunais e área Administrativa: cargos de técnico e analista continuam sendo o foco de quem busca excelentes benefícios e carreiras sóli",
+          "completo": "Concursos 2027: mais de 50 mil vagas previstas! Concursos 2027 prometem ampla oferta de oportunidades nas esfera federal, estadual e municipal para diversos níveis de escolaridade Se você está de olho em concurso público, o ano de 2027 promete ser o divisor de águas na sua trajetória, segundo a análise das diretrizes orçamentárias e das necessidades de reposição de pessoal em diversos órgãos. Sabemos que o ritmo de quem estuda é intenso, mas o segredo para garantir a sua vaga em um dos concursos previstos para 2027 é encarar o estudo como um projeto de médio prazo. Enquanto muitos esperam o edital sair para abrir os PDFs e videoaulas, o candidato que estuda com antecedência consegue vencer o conteúdo programático com calma, focar em revisões e chegar na prova com a confiança lá no alto. O que vem por aí? O que vem por aí? A expectativa é que as oportunidades apareçam em peso nos seguintes setores: - Áreas Fiscal e de Controle: diversas Secretarias de Estado de Fazenda (SEFAZ) e Tribunais de Contas já estudam a viabilidade de novas seleções nos próximos meses; - Segurança Pública: Polícias Civis e Militares devem manter o fluxo de renovação de seus quadros; - Tribunais e área Administrativa: cargos de técnico e analista continuam sendo o foco de quem busca excelentes benefícios e carreiras sólidas. Estamos aqui para acompanhar cada passo dessa jornada com você. O foco agora é construir a base para que, em 2027, o seu nome esteja no topo da lista de aprovados. O tempo voa, e quem começa hoje já sai na frente de milhares de concorrentes. Diariamente, traremos informações atualizadas sobre os concursos por todo o país para você se preparar desde já e decidir qual rumo seguir. Acompanhe a área da sua preferência pelos tópicos abaixo: Concursos e vagas previstas para 2027 Concursos 2027: situação atual O Congresso Nacional aprovou, no dia 17 de dezembro, o texto do Projeto de Lei Orçamentária Anual (PLOA) para 2027 , que prevê 50.912 provimentos e a criação de 5.236 cargos, funções e gratificações no serviço público federal. O texto, de relatoria do senador Eduardo Braga (MDB-AM), prevê R$ 3,8 bilhões em despesas primárias destinadas aos provimentos e R$ 12,8 bilhões para reajustes remuneratórios e concessão de vantagens aos servidores públicos. Embora o Anexo V do relatório final estabeleça um total de 50.912 provimentos, alguns itens não representam novos provimentos de cargos efetivos no Executivo Federal, conforme esclarecimentos do Ministério da Gestão e da Inovação (MGI) sobre a proposta original: - Fundo Constitucional do DF (item 5.3), que não diz respeito ao Executivo Federal; - Fixação de efetivos militares (item 5.2); - Transformação de funções da Receita Federal (item 5.1.2); e - Provimento escalonado da carreira do MRE (item 5.1.5). Confira a distribuição dos quantitativos de criação e provimento de cargos, funções e gratificações, conforme o relatório final apresentado em 16 de dezembro: DISCRIMINAÇÃO CRIAÇÃO PROVIMENTO TOTAL PREVISTO --- --- --- --- Poder Executivo 2.745 46.760 49.505 Poder Judiciário 2.400 3.453 5.853 Poder Legislativo – 330 330 Defensoria Pública da União 91 92 183 Ministério Público da União e CNMP – 277 277 Total 5.236 50.912 56.148 Com a aprovação pelo Congresso Nacional, o texto segue para sanção presidencial . É importante ressaltar que os quantitativos representam uma previsão orçamentária, ou seja, não necessariamente todos os cargos serão preenchidos ao longo de 2027. Além disso, os provimentos poderão ocorrer tanto por meio da realização de novos concursos públicos quanto pela nomeação de candidatos aprovados em certames vigentes, a depender das necessidades de cada órgão e da disponibilidade orçamentária. Concursos 2027: área Policial Concurso Polícia Penal SE Concurso Polícia Penal SE - Status: previsto - Cargos : Agente de Polícia Penal - Formação: médio - Vagas: a definir - Salário: R$ 2.586,69 + adicionais Concurso IAMSPE Concurso IAMSPE - Status: autorizado - Cargos : diversos - Formação: médio/técnico e superior - Vagas: 305 - Salário: R$ 1.996,53 a R$ 4.476,37 (últimos editais) Concurso PM ES Concurso PM ES - Status: banca definida (IDIB) - Cargos : Soldado – Auxiliar de Saúde - Formação: médio/técnico - Vagas: 95 - Salário: R$ 5.713,99 Concurso PM RN Concurso PM RN - Status: banca definida (Selecon) - Cargos : Oficial Capelão - Formação: superior - Vagas: 3 - Salário: a definir Concurso PRF Concurso PRF - Status: solicitado - Cargos: Policial Rodoviário - Formação: Nível superior - Vagas: 263 - Salário: R$ 11.670,33 Concurso PRF Administrativo Concurso PRF Administrativo - Status: solicitado - Cargos: Agente Administrativo - Formação: Nível médio - Vagas: 248 - Salário: R$ 5.173,28 Concurso PC SE Concurso PC SE - Status: em estudos - Cargos: Oficial Investigador - Formação: superior - Vagas: a definir - Salário: R$ 4.500,00 Concurso PC PA Concurso PC PA - Status : comissão formada - Cargos : Escrivão e área administrativa - Formação : nível superior - Vagas : 23",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Concursos: notícias e editais | O POVO",
+          "url": "https://www.opovo.com.br/tudo-sobre/concursos",
+          "dominio": "opovo.com.br",
+          "data": "Sun, 20 Dec 2026 15:47:00 GMT",
+          "trecho": "Concursos ÚLTIMAS NOTÍCIAS Concursos no Ceará: salários chegam até R$ 14,9 mil; veja vagas abertas Ao todo, são 11 certames com inscrições abertas para mais de 30 mil vagas. As oportunidades são para candidatos de nível fundamental, médio, técnico e superior 27/11/2026 por Elane Barbosa",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Concursos 2026: mais de 160 mil vagas; salários de até R$ 30 mil!",
+          "url": "https://concursos.estrategia.com/portal/concursos-2026",
+          "dominio": "concursos.estrategia.com",
+          "data": "Mon, 21 Dec 2026 14:05:30 GMT",
+          "trecho": "Concursos 2026: mais de 160 mil vagas; salários de até R$ 30 mil! Fique por dentro dos Concursos 2026; são mais de 100 mil vagas previstas para diversas áreas, entre elas, fiscal, controle, tribuna, policial, saúde, câmara e muito mais! O cenário para 2026 é de oportunidades gigantes por meio de novos editais de concursos públicos, com salários competitivos e vagas para todos os níveis de escolaridade. [...] As projeções orçamentárias apontam para uma oferta histórica distribuída entre os poderes: - Poder Executivo: 155.381 vagas - Poder Judiciário: 6.983 vagas - Poder Legislativo: 271 vagas - Defensoria Pública da União (DPU): 810 vagas - Ministério Público da União (MPU): 357 vagas [...] Quem garante a vaga começa a se preparar antes mesmo da publicação do edital, acompanhando cada movimentação e prazo. Para dar um gás nos seus estudos, a equipe de jornalismo do Estratégia Concursos se",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "ANPD, PGE-BA, Aeronáutica e outros órgãos: concursos ofertam 34,6 mil vagas",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQXZja3Yxc2pkY0pzVlVRTkhvZXdudzhJMzAyc01CMDJlSXpMakppLXVJbWdnVUxzbkJUbzRkUkctLUdacVIya2YtM3I3OUotRGZpNGs1M3NfeG1mMWFoWmtyTGRweGdPSkY5cDNEcWlHSHpyMWFIdU5VZWk1YUJBU2E0RXd3THFld1Q4YndQYjB0ZXlNcFlaU2xqaEFpUm9BR29wUFN3?oc=5",
+          "dominio": "economia.uol.com.br",
+          "data": "2026-12-27",
+          "trecho": "ANPD, PGE-BA, Aeronáutica e outros órgãos: concursos ofertam 34,6 mil vagas",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Após caso Master, novas regras apertam bancos, fundos e previdência",
+      "veiculo": "UOL Economia",
+      "link": "https://mais.uol.com.br/v/17435393",
+      "assunto": "Novas regras apertam controle de bancos e fundos de investimento",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Conselho Monetário Nacional (CMN) e o Banco Central aprovaram regras para apertar o controle sobre bancos e fundos após o caso Master.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              6,
+              7
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "ativovirtual.com.br",
+              "integracaoregionalnews.com.br",
+              "UOL",
+              "diariodocentrodomundo.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Banco Central regulamentou regras para limitar o uso do FGC por bancos, criando o Ativo de Referência para exigir títulos públicos federais quando captações garantidas superarem parâmetros de segurança.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "integracaoregionalnews.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O FIDC Mentore aprovou em assembleia novas regras para barrar devedores com mais de 35 dias de atraso e cobrar relatórios mensais.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "fidcnews.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O CMN exigirá sede física para novas instituições bancárias a partir de 15 de fevereiro de 2027.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ativovirtual.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Novas regras do CMN, do Banco Central e de fundos de investimento apertam o controle sobre bancos e o mercado de crédito, conforme divulgado em dezembro de 2026 após episódios como o caso Master.",
+        "ressalvas": "O pacote envolve medidas distintas aplicadas em diferentes datas e instâncias (bancos, FGC e fundos específicos como FIDCs).",
+        "lados": "",
+        "data_do_fato": "21/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias e pelas manchetes oficiais recentes que detalham as novas normas do CMN, do Banco Central e de fundos de investimento.",
+        "ajustes": [
+          "rebaixei \"O Banco Central regulamentou regras para limitar o…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"O FIDC Mentore aprovou em assembleia novas regras …\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"O CMN exigirá sede física para novas instituições …\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "CMN aperta regras para bancos e exige sede física - AVNews",
+          "url": "https://www.ativovirtual.com.br/avnews/artigos/cmn-aperta-regras-para-bancos-e-exige-sede-fisica",
+          "dominio": "ativovirtual.com.br",
+          "data": "Mon, 21 Dec 2026 20:17:31 GMT",
+          "trecho": "O Conselho Monetário Nacional (CMN) e o Banco Central aprovaram um conjunto de regras que redesenha a porta de entrada do setor bancário brasileiro. A partir de 15 de fevereiro de 2027, as instituições passam a conviver com a exigência de sede física e com um prazo delimitado para começar a operar — e, na outra ponta, deixam de precisar de aval prévio do Banco Central em movimentos de capital e de controle que não alterem o controlador final. A divulgação ocorreu em 21 de dezembro de 2026. [...] O CMN é o colegiado responsável por editar as normas gerais do sistema financeiro nacional, enquanto o Banco Central supervisiona o setor e concede as autorizações de funcionamento. As duas instâncias aparecem lado a lado na decisão, o que dá peso regulatório ao conjunto. [...] O que significa para quem investe Ponto O que diz a regra --- --- Vigência 15 de fevereiro de 2027 Estrutura Exigência d",
+          "completo": "O Conselho Monetário Nacional (CMN) e o Banco Central aprovaram um conjunto de regras que redesenha a porta de entrada do setor bancário brasileiro. A partir de 15 de fevereiro de 2027, as instituições passam a conviver com a exigência de sede física e com um prazo delimitado para começar a operar — e, na outra ponta, deixam de precisar de aval prévio do Banco Central em movimentos de capital e de controle que não alterem o controlador final. A divulgação ocorreu em 21 de dezembro de 2026 . O CMN é o colegiado responsável por editar as normas gerais do sistema financeiro nacional, enquanto o Banco Central supervisiona o setor e concede as autorizações de funcionamento. As duas instâncias aparecem lado a lado na decisão, o que dá peso regulatório ao conjunto. As duas frentes da decisão A primeira frente é estrutural: a regra exige que a instituição tenha sede física. A segunda é temporal: estabelece um prazo para o começo das operações, tirando do limbo o momento em que uma autorização se converte em atividade efetiva. O detalhamento prático — como a exigência será verificada, qual o porte mínimo da estrutura e quantos dias separam a autorização do início das atividades — não aparece no material divulgado. É justamente aí que devem se concentrar as dúvidas de quem está em processo de licenciamento ou planeja pedir registro. O peso da sede física Para investidores expostos a bancos digitais e a fintechs que buscam licença bancária, a exigência de endereço físico representa linha de custo. Estrutura própria significa aluguel, pessoal e presença local — despesas que não escalam na mesma proporção de uma operação totalmente remota. O ponto a acompanhar é o efeito sobre o ritmo de novos entrantes. Projetos com orçamento apertado tendem a recalcular o cronograma antes de protocolar o pedido de autorização, o que pode adiar a estreia de novos participantes no mercado de crédito e de serviços financeiros. Capital e controle: menos etapa prévia A dispensa de autorização prévia alcança dois tipos de movimento: aumentos de capital e alterações de controle que preservem o mesmo controlador. Vale traduzir o jargão. Aumento de capital é o aporte de dinheiro novo ao patrimônio da instituição, feito por sócios ou por investidores que entram na sociedade. Controlador final é o sócio no topo da cadeia societária, aquele que de fato comanda a instituição mesmo quando há várias camadas de empresas entre ele e o banco. Com isso, reorganizações internas de grupo, aportes de sócios e trocas de participação que não mudam quem manda deixam de passar por uma etapa de análise prévia do regulador. Para o mercado, a leitura é de prazos mais curtos em operações societárias e mais previsibilidade para planos de capitalização. O que significa para quem investe Duas leituras são possíveis e não se anulam. De um lado, a exigência de estrutura física eleva a barra de entrada e favorece quem já tem porte, licença e presença consolidada. De outro, a dispensa de aval prévio reduz atrito para quem já está dentro do sistema e precisa mexer no balanço ou na estrutura societária. Ponto O que diz a regra --- --- Vigência 15 de fevereiro de 2027 Estrutura Exigência de sede física para a instituição Operação Prazo delimitado para o início das atividades Dispensa Sem aval prévio do BC em aumentos de capital e alterações de controle que preservem o controlador final Agenda até a vigência Com a entrada em vigor marcada para 15 de fevereiro de 2027 , o intervalo até lá deve funcionar como período de adaptação para instituições em licenciamento e para grupos que planejam reorganização societária. Os próximos sinais relevantes são práticos: o detalhamento da exigência de estrutura física e o ritmo dos pedidos de autorização que ainda dependem do Banco Central.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "BC regulamenta regras do CMN para limitar uso do FGC por bancos - Integração Regional",
+          "url": "https://www.integracaoregionalnews.com.br/blog/bc-regulamenta-regras-do-cmn-para-limitar-uso-do-fgc-por-bancos",
+          "dominio": "integracaoregionalnews.com.br",
+          "data": "Tue, 22 Dec 2026 16:53:57 GMT",
+          "trecho": "BC regulamenta regras do CMN para limitar uso do FGC por bancos Ativo de referência A principal novidade é a regulamentação do chamado “Ativo de Referência”, indicador criado para medir a qualidade, a liquidez e a diversificação dos ativos mantidos pelos bancos. O objetivo é verificar se a instituição tem patrimônio seguro suficiente para sustentar o volume de recursos captados com cobertura do FGC. [...] Pelas novas regras, quando o valor das captações garantidas pelo fundo superar determinados parâmetros de segurança definidos pelo BC, o banco será obrigado a destinar parte desses recursos para títulos públicos federais, considerados ativos de baixo risco. Na prática, isso cria uma trava para impedir que instituições utilizem dinheiro protegido pelo FGC para sustentar estratégias de crescimento excessivamente arriscadas. [...] Exigências O Banco Central também alterou a forma de cálcul",
+          "completo": "BC regulamenta regras do CMN para limitar uso do FGC por bancos Ativo de referência A principal novidade é a regulamentação do chamado “Ativo de Referência”, indicador criado para medir a qualidade, a liquidez e a diversificação dos ativos mantidos pelos bancos. O objetivo é verificar se a instituição tem patrimônio seguro suficiente para sustentar o volume de recursos captados com cobertura do FGC. Pelas novas regras, quando o valor das captações garantidas pelo fundo superar determinados parâmetros de segurança definidos pelo BC, o banco será obrigado a destinar parte desses recursos para títulos públicos federais , considerados ativos de baixo risco. Na prática, isso cria uma trava para impedir que instituições utilizem dinheiro protegido pelo FGC para sustentar estratégias de crescimento excessivamente arriscadas. Exigências O Banco Central também alterou a forma de cálculo do patrimônio líquido ajustado das instituições financeiras, incluindo mecanismos adicionais de proteção usados pelos bancos para absorver prejuízos em momentos de crise. Outra mudança envolve a transparência das operações cobertas pelo FGC. A partir de novembro, os bancos associados ao fundo passarão a receber informações mais detalhadas sobre investidores e aplicações protegidas pela garantia. Segundo o BC, as alterações aumentam a consistência das regras prudenciais, melhoram a qualidade das informações disponíveis e reforçam a capacidade das instituições financeiras de enfrentar situações de estresse. Risco ao sistema As medidas também buscam combater o chamado “risco moral”, situação em que uma instituição financeira assume riscos maiores justamente porque sabe que existe uma rede de proteção caso algo dê errado. Na avaliação do BC, alguns bancos passaram a depender excessivamente da garantia do FGC para captar dinheiro no mercado sem manter ativos suficientemente seguros para honrar seus compromissos. Com a regulamentação publicada nesta sexta-feira, o Banco Central tenta aproximar o nível de proteção oferecido pelo fundo da real capacidade financeira de cada instituição. Caso Master O Banco Master tornou-se o principal exemplo dessa preocupação. A instituição financeira cresceu rapidamente oferecendo rentabilidades elevadas em produtos financeiros cobertos pelo FGC. Ao mesmo tempo, mantinha parte relevante dos recursos aplicados em ativos considerados mais arriscados e de baixa liquidez, ou seja, difíceis de transformar rapidamente em dinheiro. Com o agravamento da crise do banco, o caso passou a preocupar o mercado e as autoridades monetárias, principalmente pelo impacto potencial sobre o próprio FGC. Entenda o FGC O Fundo Garantidor de Créditos funciona como uma espécie de seguro privado do sistema financeiro. Mantido pelos próprios bancos, ele protege investidores em caso de quebra de instituições financeiras. A garantia ajuda a dar segurança ao sistema bancário, mas o Banco Central avalia que algumas instituições passaram a usar essa proteção como ferramenta para captar recursos de forma agressiva. Atualmente, a cobertura é de até R$ 250 mil por CPF ou CNPJ, por instituição financeira, limitada a R$ 1 milhão por correntista a cada quatro anos. O FGC cobre, até esses valores, depósitos em contas-correntes e poupança e aplicações como Certificados de Depósitos Bancários (CDB), Letras de Crédito Imobiliário (LCI) e Letras de Crédito ao Agronegócio (LCA). Fonte: Agência Brasil",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "FIDC de R$ 365 milhões tem 18% da carteira em atraso e aperta as regras — Fidc News",
+          "url": "https://fidcnews.com.br/fidc-de-r-365-milhoes-tem-18-da-carteira-em-atraso-e-aperta-as-regras",
+          "dominio": "fidcnews.com.br",
+          "data": "Wed, 23 Dec 2026 11:33:58 GMT",
+          "trecho": "FIDC de R$ 365 milhões tem 18% da carteira em atraso e aperta as regras R$ 65,6 milhões já venceram No fim de novembro, a carteira de crédito somava R$ 362,4 milhões. Desse total, R$ 65,6 milhões estavam vencidos e não pagos, o que equivale a 18%. A maior parte é recente: R$ 44,9 milhões tinham até 30 dias de atraso. O fundo mantinha R$ 17,5 milhões reservados para cobrir perdas. A ata não relaciona as novas regras a esse número. [...] O que muda na prática Além do veto por atraso, a assembleia criou três travas: Dívidas maiores: devedores acima de R$ 5 mil poderão somar no máximo 5% do patrimônio. Relatório mensal: a Mentore terá de enviar dados sobre a carteira até o quinto dia útil de cada mês. Novos alertas: o fundo entra em avaliação se o relatório atrasar cinco dias úteis, se houver condenação definitiva ou sanção, ou se mais de 5% das compras forem irregulares. [...] O que acompan",
+          "completo": "Fidcs & FundosNotíciasCrédito privado FIDC de R$ 365 milhões tem 18% da carteira em atraso e aperta as regras O FIDC Mentore vai barrar devedores com mais de 35 dias de atraso e cobrar relatórios mensais do originador. Em novembro, R$ 65,6 milhões da carteira estavam vencidos. FIDC NEWS FIDC NEWS2 min de leitura Sem comentários As notícias de FIDCs e crédito estruturado, direto no seu e-mail. Foto: Nelson Pérez / Wikimedia Commons (CC BY-SA 3.0) O FIDC Mentore, de R$ 365 milhões, vai dizer não a quem já deve. O fundo não poderá mais comprar crédito de devedor com atraso acima de 35 dias. A mudança foi aprovada em assembleia na segunda-feira, 21 de dezembro, com 89,69% dos votos a favor e 10,31% contra. O registro está na CVM (Comissão de Valores Mobiliários). R$ 65,6 milhões já venceram No fim de novembro, a carteira de crédito somava R$ 362,4 milhões. Desse total, R$ 65,6 milhões estavam vencidos e não pagos, o que equivale a 18%. A maior parte é recente: R$ 44,9 milhões tinham até 30 dias de atraso. O fundo mantinha R$ 17,5 milhões reservados para cobrir perdas. A ata não relaciona as novas regras a esse número. Para quem vai esse dinheiro FIDC é o Fundo de Investimento em Direitos Creditórios, que usa o dinheiro de investidores para comprar dívidas a receber. O Mentore financia trabalhadores: a Mentore Instituição de Pagamento, de Fortaleza, empresta a funcionários de empresas clientes e repassa os contratos ao fundo. São empréstimos curtos, de até 60 dias, ou 90 dias quando ligados ao 13º salário. Cada devedor pode representar no máximo R$ 10 mil ou 0,5% do patrimônio. O que muda na prática Além do veto por atraso, a assembleia criou três travas: Dívidas maiores: devedores acima de R$ 5 mil poderão somar no máximo 5% do patrimônio. Relatório mensal: a Mentore terá de enviar dados sobre a carteira até o quinto dia útil de cada mês. Novos alertas: o fundo entra em avaliação se o relatório atrasar cinco dias úteis, se houver condenação definitiva ou sanção, ou se mais de 5% das compras forem irregulares. Evento de avaliação é um sinal amarelo previsto no regulamento. Quando ele acende, os cotistas precisam se reunir e decidir se o fundo segue, muda ou encerra. Quem discorda poderá sair A assembleia também previu o direito de retirada. O cotista que não concordar com certas decisões poderá pedir o dinheiro de volta, com pagamento em até 90 dias. Outro detalhe pesa na votação: as cotas júnior e o próprio originador não puderam votar. A decisão ficou com quem investe nas cotas que recebem primeiro. Atraso e lucro no mesmo mês Mesmo com 18% da carteira vencida, a cota subordinada rendeu 25,08% em novembro. Ela fica com tudo que sobra depois do pagamento às outras cotas, e por isso tem ganhos e perdas muito maiores. O fundo tinha 54 cotistas. O que acompanhar O efeito das regras aparecerá aos poucos, porque elas valem para as novas compras. Os contratos antigos seguem na carteira até o vencimento. Como os prazos são curtos, a renovação é rápida. Em dois ou três meses, o informe do fundo já deve refletir a nova seleção. O dado a observar é a parcela vencida há mais de 30 dias, que separa o esquecimento de um boleto do calote de fato. Fonte: Ata de 21 de dezembro, na CVM, Regulamento, na CVM, Informe mensal de novembro, na CVM e SpaceMoney Newsletter FIDC News Não perca a próxima edição As movimentações do mercado de FIDCs, securitização e recebíveis, com a análise do FIDC News, no seu e-mail. Gratuita. Você cancela quando quiser. Veja aPolítica de Privacidade. FIDC NEWS O .fidcnews é um veículo digital focado em notícias e análises sobre Fundos de Investimento em Direitos Creditórios (FIDC), com o propósito de tornar acessíveis os dados e tendências do mercado de crédito estruturado. Nossas matérias devem ser entendidas como boletins informativos e divulgadores de insights setoriais, não configurando recomendação de investimento. Comentários Ainda não há comentários. Seja o primeiro a comentar. Deixe um comentário Seu endereço de e-mail não será publicado. Campos obrigatórios são marcados com",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Fidc Capital-Annex - FIDCs ultrapassam R$ 1 trilhão e ampliam espaço no mercado de crédito",
+          "url": "https://www.capital-annex.com/noticia/42/fidcs-ultrapassam-r-1-trilhao-e-ampliam-espaco-no-mercado-de-credito",
+          "dominio": "capital-annex.com",
+          "data": "Wed, 23 Dec 2026 06:00:00 GMT",
+          "trecho": "A Resolução CVM 175 reorganizou as regras dos fundos de investimento e ampliou a possibilidade de acesso dos investidores de varejo aos FIDCs, desde que atendidos os requisitos aplicáveis. A adesão das pessoas físicas, porém, ainda é limitada, em parte pela complexidade desses produtos e pela necessidade de maior compreensão dos riscos. [...] A norma também reforçou as responsabilidades dos gestores em relação aos direitos creditórios das carteiras e introduziu o regime de responsabilidade limitada dos cotistas, que restringe a obrigação de aportar recursos adicionais ao valor investido, conforme as condições estabelecidas para o fundo. [...] Em 2026, novas medidas ampliaram a supervisão do setor. Em setembro, o Conselho Monetário Nacional proibiu os FIDCs de adquirir créditos judiciais sem decisão definitiva. Em novembro, entrou em vigor uma norma da CVM que permite aos gestores consult",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Japão avalia flexibilizar regras de separação operacional entre bancos e corretoras | Finanças | Valor Econômico",
+          "url": "https://valor.globo.com/financas/noticia/2026/12/23/japo-avalia-flexibilizar-regras-de-separao-operacional-entre-bancos-e-corretoras.ghtml",
+          "dominio": "valor.globo.com",
+          "data": "Wed, 23 Dec 2026 05:50:19 GMT",
+          "trecho": "Japão avalia flexibilizar regras de separação operacional entre bancos e corretoras O órgão regulador do mercado de capitais do Japão avaliará a flexibilização das restrições que separam as operações bancárias das atividades de corretagem dentro de um mesmo grupo financeiro. O objetivo é permitir que esses grupos apresentem propostas que combinem empréstimos a outros instrumentos financeiros, viabilizando investimentos de maior escala. [...] A flexibilização das normas virá acompanhada de uma supervisão mais rigorosa sobre os bancos. A FSA pretende criar um mecanismo para multar instituições que utilizem sua posição de credoras para pressionar empresas clientes a firmar contratos, ao mesmo tempo em que intensificará o monitoramento das operações bancárias em geral. [...] Atualmente, bancos e corretoras geralmente precisam de consentimento prévio para compartilhar informações sobre client",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Mariana Barbosa: Após caso Master, novas regras apertam bancos, fundos e previdência",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTElZS3RsV0VLNVIybGRLeTluLVJNTFZGbFc2NlZsZkJkeFNqdU9pZ3Bla2tsU2Znb0pCMGVnTjNWQUMyLXVLWGE5enJHU2RJZVI1NUxXOTgxVmt2a1Nnb2JQZ3JRZmNxNmhJby1vWXAyOTZPeTVlVnYxM1FhWHNYU2s2NU9Palo2dU5aRFdMSmVQOXNuNHd6ZElTaVRGOGZPbGo0bUpmVURkMTR5ZjdaNzM0UlpwX1NhTExRUGt1NDR2YUNUanZVTzVZeTE?oc=5",
+          "dominio": "economia.uol.com.br",
+          "data": "2026-12-26",
+          "trecho": "Mariana Barbosa: Após caso Master, novas regras apertam bancos, fundos e previdência",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Após caso Master, BC e CMN apertam regras para bancos e fundos",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONTl5eG1wbTIzWW15SV9UUmttWHBsWFlmeVpQWXVNMkVfdWl6SlNhemRaQUpwVTM3U1ViWEJENFlkWUs0MlphcWgxX3hYNFd5cUNkZDRLX2phUVhHY3A3dGE3OWxmaFlNaEEyMzE1c21abDVJa2NiVzlPSVJzckxVeUpNZDF6SFltV3lKRUtSQm5fQnREZi1tUENLNkZQWHJV?oc=5",
+          "dominio": "diariodocentrodomundo.com.br",
+          "data": "2026-12-26",
+          "trecho": "Após caso Master, BC e CMN apertam regras para bancos e fundos",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Sandra Annenberg fala pela primeira vez na TV sobre descoberta de câncer ósseo: 'Com muita saúde'",
+      "veiculo": "UOL Notícias",
+      "link": "https://f5.folha.uol.com.br/televisao/2026/12/sandra-annenberg-fala-pela-primeira-vez-na-tv-sobre-descoberta-de-cancer-osseo-com-muita-saude.shtml",
+      "assunto": "Sandra Annenberg relata na TV descoberta de câncer ósseo",
+      "editoria": "saúde e ciência",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A jornalista Sandra Annenberg revelou na terça-feira (22) que passou por uma cirurgia em abril para retirar um tumor ósseo do fêmur.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br",
+              "g1",
+              "UOL",
+              "Correio Braziliense",
+              "Folha"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O diagnóstico foi de condrossarcoma grau 2, um câncer ósseo raro descoberto por acaso após uma queda que a levou ao médico.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br",
+              "g1",
+              "UOL",
+              "Correio Braziliense",
+              "Folha"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "A apresentadora afirmou que não precisou passar por quimioterapia nem radioterapia após a cirurgia.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br",
+              "g1",
+              "UOL",
+              "Folha"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "A jornalista Sandra Annenberg revelou na terça-feira (22 de dezembro de 2026) que passou por uma cirurgia em abril para retirar um condrossarcoma grau 2, um tumor ósseo raro descoberto por acaso após uma queda.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "22/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas matérias recentes e confiáveis, sem contradições.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Sandra Annenberg revela tumor ósseo no fêmur após queda",
+          "url": "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/12/22/sandra-annenberg-revela-tumor-osseo-condrossarcoma",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "Tue, 22 Dec 2026 22:57:14 GMT",
+          "trecho": "A jornalista Sandra Annenberg revelou, na terça-feira (22 de dezembro), que passou por uma cirurgia em abril para retirar um tumor ósseo do fêmur. O diagnóstico foi de condrossarcoma grau 2, câncer descoberto por acaso após uma queda que a levou ao médico. \"Passei por um momento difícil que poucos sabem… tirei um condrossarcoma grau 2 do fêmur\", escreveu a apresentadora. \"Bati os joelhos e por causa da dor da queda, descobri o tumor\", contou Sandra, que disse não sentir dor antes do exame. [...] \"Passei raspando, não foi preciso químio, nem radioterapia\", afirmou a jornalista sobre o tratamento após a cirurgia. O que é o condrossarcoma? É um câncer ósseo primário, que se origina no próprio tecido afetado, diferente de um tumor que se espalhou de outro órgão para o osso. Segundo o Instituto Nacional do Câncer dos EUA (NCI), a doença afeta cerca de 1 pessoa a cada 200 mil habitantes por an",
+          "completo": "A jornalista Sandra Annenberg revelou, na terça-feira (22 de dezembro), que passou por uma cirurgia em abril para retirar um tumor ósseo do fêmur. O diagnóstico foi de condrossarcoma grau 2 , câncer descoberto por acaso após uma queda que a levou ao médico. \"Passei por um momento difícil que poucos sabem… tirei um condrossarcoma grau 2 do fêmur\", escreveu a apresentadora. \"Bati os joelhos e por causa da dor da queda, descobri o tumor\", contou Sandra, que disse não sentir dor antes do exame. \"Passei raspando, não foi preciso químio, nem radioterapia\", afirmou a jornalista sobre o tratamento após a cirurgia. O que é o condrossarcoma? É um câncer ósseo primário, que se origina no próprio tecido afetado, diferente de um tumor que se espalhou de outro órgão para o osso. Segundo o Instituto Nacional do Câncer dos EUA (NCI), a doença afeta cerca de 1 pessoa a cada 200 mil habitantes por ano naquele país. O condrossarcoma atinge sobretudo pessoas de meia-idade e idosos; Sandra tem 58 anos. O grau 2 do diagnóstico não significa que o câncer esteja em estágio 2 nem que tenha se espalhado pelo organismo. A cirurgia é o principal tratamento, especialmente quando o tumor pode ser removido por completo. A quimioterapia convencional costuma ter eficácia limitada contra esse tipo de tumor, segundo o NCI. Publicidade Por que Sandra só contou agora? Ela decidiu compartilhar o diagnóstico apenas no fim do ano, depois de assistir a um vídeo feito por sua professora de pilates. Em maio, um mês após a cirurgia, foi fotografada com muletas no aeroporto Santos Dumont, no Rio de Janeiro. Na época, a Globo informou apenas que a jornalista havia retirado uma \"lesão cartilaginosa no fêmur esquerdo\" e seguia em fisioterapia, mantendo a rotina de trabalho no Globo Repórter. \"Quando vemos o outro, nem sempre sabemos pelo que ele passou\", escreveu Sandra, que disse ainda que o ano \"foi desafiador e delicado\". Sandra não é a primeira figura pública a revelar cirurgia recente contra o câncer. O apresentador Alex Escobar passou por cirurgia para retirar um tumor no timo, e a cirurgia também bastou para tratar o câncer de pulmão do papa, sem quimioterapia. A revelação também chama atenção para o diagnóstico de cânceres ósseos no Brasil. O país nem sequer sabe quantos casos de mieloma múltiplo tem, outro câncer que afeta os ossos.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Sandra Annenberg revela que retirou tumor ósseo descoberto após queda; entenda o que é condrossarcoma | G1",
+          "url": "https://g1.globo.com/saude/noticia/2026/12/22/sandra-annenberg-revela-que-retirou-tumor-osseo-descoberto-apos-queda-entenda-o-que-e-condrossarcoma.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Tue, 22 Dec 2026 19:16:15 GMT",
+          "trecho": "A apresentadora Sandra Annenberg — Foto: Divulgação/TV Globo Adicione o g1 aos Favoritos do Google Adicionar A jornalista Sandra Annenberg revelou nesta terça-feira (22) que passou por uma cirurgia para retirar um tumor ósseo do fêmur em abril deste ano. O diagnóstico foi de condrossarcoma grau 2, um tipo de câncer que se desenvolve a partir de células produtoras de cartilagem. [...] Em uma publicação nas redes sociais, Sandra contou que a descoberta ocorreu por acaso, depois de uma queda que a levou a procurar atendimento médico. Segundo a apresentadora, o tumor não provocava dor e só foi identificado durante a investigação das consequências do acidente. [...] O que é o condrossarcoma? Sandra Annenberg apresenta programa especial de meio ambiente pelos 50 anos do Globo Repórter — Foto: Globo Repórter O que significa condrossarcoma grau 2? O grau do condrossarcoma é uma classificação uti",
+          "completo": "A apresentadora Sandra Annenberg — Foto: Divulgação/TV Globo Adicione o g1 aos Favoritos do Google Adicionar A jornalista Sandra Annenberg revelou nesta terça-feira (22) que passou por uma cirurgia para retirar um tumor ósseo do fêmur em abril deste ano. O diagnóstico foi de condrossarcoma grau 2 , um tipo de câncer que se desenvolve a partir de células produtoras de cartilagem. Em uma publicação nas redes sociais, Sandra contou que a descoberta ocorreu por acaso, depois de uma queda que a levou a procurar atendimento médico. Segundo a apresentadora, o tumor não provocava dor e só foi identificado durante a investigação das consequências do acidente. \"Passei por um momento difícil que poucos sabem… tirei um condrossarcoma grau 2 do fêmur. Um daqueles chamados 'achados médicos', algo indolor que só foi detectado graças a um tombo que levei. Bati os joelhos e por causa da dor da queda, descobri o tumor\", escreveu. A jornalista afirmou que a cirurgia ocorreu em abril e que teve uma boa recuperação. Ela também contou que não precisou passar por quimioterapia nem radioterapia. \"Passei raspando, não foi preciso químio, nem radioterapia\", relatou. O condrossarcoma é considerado um câncer ósseo raro. De acordo com o Instituto Nacional do Câncer dos Estados Unidos (NCI), a doença afeta aproximadamente uma pessoa a cada 200 mil habitantes por ano naquele país. O tumor é mais frequente em adultos e pode apresentar diferentes comportamentos, dependendo de seu subtipo e grau de agressividade. O que é o condrossarcoma? O condrossarcoma é um tumor maligno formado por células que produzem cartilagem, tecido resistente e flexível presente em diferentes partes do corpo, incluindo as articulações. Diferentemente de um câncer que se espalha de outro órgão para os ossos, o condrossarcoma ósseo é um câncer primário, ou seja, que se origina no próprio tecido afetado. Segundo o NCI, o subtipo mais comum é o condrossarcoma convencional, que geralmente apresenta crescimento lento. Existem, porém, variantes mais raras que podem crescer rapidamente e se espalhar para outras partes do organismo. O tumor pode atingir diferentes ossos do corpo, incluindo os ossos longos dos braços e das pernas, como o fêmur, onde Sandra informou ter desenvolvido a doença. Sandra Annenberg apresenta programa especial de meio ambiente pelos 50 anos do Globo Repórter — Foto: Globo Repórter O que significa condrossarcoma grau 2? O grau do condrossarcoma é uma classificação utilizada pelos médicos para avaliar as características das células tumorais e seu potencial de agressividade. A classificação considera a aparência das células ao microscópio e ajuda a estimar a possibilidade de crescimento e disseminação da doença. Nos condrossarcomas convencionais, os tumores são classificados em três graus: - Grau 1: apresenta características de menor agressividade e, geralmente, crescimento mais lento. - Grau 2: apresenta agressividade intermediária, com maior potencial de crescimento, recorrência e disseminação do que os tumores de grau 1. - Grau 3: apresenta características de maior agressividade e maior risco de disseminação. Segundo a American Cancer Society, o grau histológico é um dos principais fatores considerados na definição do tratamento, juntamente com o subtipo do tumor, sua localização e a existência ou não de disseminação para outras partes do corpo. É importante distinguir o grau do tumor do estágio da doença. O grau 2 não significa necessariamente que o câncer esteja em estágio 2 ou que tenha se espalhado pelo organismo. O estágio depende de outros fatores, como o tamanho e a extensão do tumor e a presença de metástases. No caso de Sandra, a jornalista informou o grau do condrossarcoma, mas não divulgou detalhes sobre o tamanho da lesão, o estadiamento ou os resultados dos exames realizados. Por que o tumor pode ser descoberto por acaso? O relato de Sandra chama atenção para uma característica dos tumores ósseos: algumas lesões podem ser identificadas incidentalmente durante exames solicitados por outros motivos. Segundo o NCI, os sintomas do condrossarcoma variam de acordo com a localização do tumor. Entre as possíveis manifestações estão: - Dor persistente que não desaparece com o repouso; - Inchaço na região afetada; - Presença de uma massa ou aumento de volume próximo ao osso. - A ausência desses sinais, entretanto, não exclui a possibilidade de um tumor. No caso da jornalista, a dor que motivou a investigação estava relacionada à queda, segundo seu relato. Não há informações suficientes para afirmar que o tumor tenha contribuído para o acidente. A queda não deve ser confundida com a causa do câncer. O que Sandra descreveu foi uma descoberta acidental durante a investigação médica. Como é feito o diagnóstico? A investigação de um possível condrossarcoma envolve exames de imagem e análise das características do tumor. Segundo o NCI, tomografia computadorizada e ressonância magnética ajudam a identificar a localização e a extensão da lesão. Esses ex",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Sandra Annenberg revela diagnóstico de câncer ósseo raro; entenda",
+          "url": "https://www.uol.com.br/splash/noticias/estadao-conteudo/2026/12/22/sandra-annenberg-revela-diagnostico-de-cancer-osseo-raro-entenda.htm",
+          "dominio": "uol.com.br",
+          "data": "Tue, 22 Dec 2026 23:42:00 GMT",
+          "trecho": "Sandra Annenberg revela diagnóstico de câncer ósseo raro; entenda A jornalista Sandra Annenberg, da TV Globo, revelou nesta terça-feira, 22, ter sido diagnosticada com um condrossarcoma, um tipo raro de câncer ósseo que costuma se originar em células das cartilagens. A cirurgia para a retirada do tumor ocorreu em abril, mas só foi divulgada nesta terça, com um post da jornalista em sua conta no Instagram. [...] O tumor estava localizado no fêmur e foi identificado por acaso após ela sofrer uma queda. \"Um daqueles chamados 'achados médicos', algo indolor que só foi detectado graças a um tombo que levei. Bati os joelhos e por causa da dor da queda, descobri o tumor\", contou ela na publicação. A apresentadora do Globo Repórter disse que a recuperação cirúrgica foi boa e que ela não precisou passar por quimioterapia nem radioterapia. [...] \"Mas por que compartilho só agora? Porque quando vi ",
+          "completo": "Sandra Annenberg revela diagnóstico de câncer ósseo raro; entenda A jornalista Sandra Annenberg, da TV Globo , revelou nesta terça-feira, 22, ter sido diagnosticada com um condrossarcoma, um tipo raro de câncer ósseo que costuma se originar em células das cartilagens. A cirurgia para a retirada do tumor ocorreu em abril, mas só foi divulgada nesta terça, com um post da jornalista em sua conta no Instagram. O tumor estava localizado no fêmur e foi identificado por acaso após ela sofrer uma queda. \"Um daqueles chamados 'achados médicos', algo indolor que só foi detectado graças a um tombo que levei. Bati os joelhos e por causa da dor da queda, descobri o tumor\", contou ela na publicação. A apresentadora do Globo Repórter disse que a recuperação cirúrgica foi boa e que ela não precisou passar por quimioterapia nem radioterapia. Ela afirmou que decidiu compartilhar seu diagnóstico somente agora, ao refletir sobre o que viveu neste ano. Junto ao texto do post, ela publicou um vídeo fazendo musculação e disse ter se questionado sobre qual é a impressão que fica quando as pessoas só acompanham a vida do outro nas redes sociais. \"Mas por que compartilho só agora? Porque quando vi este vídeo feito pela minha professora de pilates, pensei: 'quem me vê assim deve achar que estou ótima ' E agora estou! Mas já não estive. Quando vemos o outro, nem sempre sabemos pelo que ele passou\", escreveu. A jornalista disse que, em 2027, deseja \"apurar ainda mais\" o seu \"olhar empático\" e desejou aos seguidores que façam o mesmo, além de saúde. \"Sigamos, mesmo que nem sempre firme e fortes, e, principalmente, com ternura\", escreveu. Na publicação, Sandra agradeceu aos profissionais que cuidaram dela, e ao marido, o também jornalista Ernesto Paglia, apresentador do programa Roda Viva , da TV Cultura .",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Sandra Annenberg é diagnosticada com tipo raro de câncer ósseo e estado de saúde vem à tona",
+          "url": "https://www.correiobraziliense.com.br/colunistas/mariana-morais/2026/12/7558830-sandra-annenberg-e-diagnosticada-com-tipo-raro-de-cancer-osseo-e-estado-de-saude-vem-a-tona.html",
+          "dominio": "correiobraziliense.com.br",
+          "data": "Wed, 23 Dec 2026 11:53:28 GMT",
+          "trecho": "Sandra Annenberg é diagnosticada com câncer ósseo raro - (crédito: Reprodução/TV Globo) Um diagnóstico inesperado de câncer marcou o ano de 2026 da jornalista Sandra Annenberg, de 58 anos. Siga o canal do Correio Braziliense no WhatsApp e receba as principais notícias do dia no seu celular. WhatsApp Icon Apresentadora do Globo Repórter, da TV Globo, ela revelou que precisou retirar um tumor maligno raro localizado no fêmur, identificado por acaso após sofrer uma queda. [...] Fique por dentro das notícias que importam para você! A descoberta aconteceu quando a comunicadora procurou atendimento médico depois de bater os joelhos durante o acidente. Exames realizados para investigar as dores provocadas pelo tombo acabaram identificando uma lesão que não apresentava sintomas. \"Um daqueles chamados ‘achados médicos’, algo indolor que só foi detectado graças a um tombo que levei. Bati os joelho",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Sandra Annenberg revela diagnóstico de câncer ósseo - 22/12/2026 - Equilíbrio e Saúde - Folha",
+          "url": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/sandra-annenberg-revela-diagnostico-de-cancer-osseo-entenda-o-condrossarcoma.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Tue, 22 Dec 2026 19:47:00 GMT",
+          "trecho": "O condrossarcoma, tipo raro de câncer ósseo diagnosticado na jornalista Sandra Annenberg, 58, acomete principalmente adultos acima dos 40 anos e pode apresentar diferentes graus de agressividade. Em uma retrospectiva do ano publicada nesta terça-feira (22), nas redes sociais, a apresentadora do Globo Repórter (TV Globo) revelou ter passado por uma cirurgia em abril para retirar um tumor de grau 2 localizado no fêmur, sem necessidade de quimioterapia ou radioterapia. [...] Embora as causas da maioria dos casos sejam desconhecidas, o risco de desenvolver condrossarcoma aumenta com a idade. Segundo Tiago Kenji, oncologista do Hospital Santa Paula, o condrossarcoma se desenvolve a partir de células que produzem cartilagem e está entre os sarcomas ósseos mais frequentes em adultos. Os ossos da pelve, o úmero (osso do braço) e o fêmur estão entre os mais afetados por esse tipo de câncer, afirm",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Dezenas de milhares de vagas em concursos públicos pelo país.",
+    "gancho_tela": "Dezenas de milhares de vagas",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Atenção: levantamentos apontam dezenas de milhares de vagas em concursos públicos pelo país. São oportunidades em órgãos federais, estaduais e municipais. Mas vale lembrar: o total mistura editais abertos, vagas previstas em orçamento e cargos solicitados.",
+        "tela": "Milhares de vagas em concursos",
+        "editoria": "economia",
+        "destaque": "Dezenas de milhares",
+        "imagens": [
+          "brazilian public service exam books",
+          "auditorium filled with test takers"
+        ],
+        "imagem_ia": "a crowded classroom in Brazil with people taking a civil service exam, stacks of paper tests on wooden desks, soft natural window light",
+        "contexto": "de vagas em concursos públicos",
+        "imagem_prompt": "brazilian public service exam books"
+      },
+      {
+        "noticia": 2,
+        "fala": "E tem mais: o Conselho Monetário Nacional e o Banco Central aprovaram novas regras para apertar o controle sobre bancos e fundos de investimento. O pacote de medidas vem após episódios recentes no mercado de crédito.",
+        "tela": "Novas regras para bancos",
+        "editoria": "economia",
+        "destaque": "Banco Central",
+        "imagens": [
+          "brazilian central bank building facade",
+          "financial market trading floor graphs"
+        ],
+        "imagem_ia": "modern financial building in Brazil with glass facade reflecting the sky, professional atmosphere, daylight",
+        "contexto": "aperta controle sobre o mercado",
+        "imagem_prompt": "brazilian central bank building facade"
+      },
+      {
+        "noticia": 3,
+        "fala": "Agora, saúde: a jornalista Sandra Annenberg revelou que passou por cirurgia em abril para retirar um tumor ósseo raro. O condrossarcoma grau dois foi descoberto após uma queda. Segundo ela, não houve necessidade de quimioterapia.",
+        "tela": "Sandra Annenberg revela tumor raro",
+        "editoria": "saúde e ciência",
+        "destaque": "Condrossarcoma",
+        "imagens": [
+          "brazilian television studio microphone",
+          "medical examination room hospital corridor"
+        ],
+        "imagem_ia": "a modern TV broadcast studio with professional lighting and microphone, warm and welcoming atmosphere",
+        "contexto": "",
+        "imagem_prompt": "brazilian television studio microphone"
+      }
+    ],
+    "titulo": "Concursos públicos reúnem milhares de vagas no país | Giro 60",
+    "descricao": "Levantamentos apontam milhares de vagas em concursos públicos. O Banco Central endurece regras e Sandra Annenberg revela cirurgia.",
+    "pergunta": "Você vai prestar algum concurso no próximo ano? 👇",
+    "hashtags": [
+      "concursos",
+      "economia",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 55,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-27T08:37:21.002Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-27T08:41:24.327Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-27T08:41:29.124Z",
+      "acao": "revisor: aprovar depois de 1 correção(ões)"
+    },
+    {
+      "ts": "2026-12-27T08:41:29.127Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-27T08:41:29.127Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 1,
+    "passos": [
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-27T08:41:29.124Z"
+  },
+  "versao": 2,
+  "aprovada_em": "2026-12-27T08:41:29.127Z",
+  "producao_pedida": "2026-12-27T08:41:29.127Z"
+}
