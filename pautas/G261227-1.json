@@ -1,7 +1,7 @@
 {
   "id": "G261227-1",
   "criada_em": "2026-12-27T08:37:21.002Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -507,6 +507,18 @@
     {
       "ts": "2026-12-27T08:41:29.127Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-27T08:48:21.695Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-27T08:48:21.698Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-27T08:48:21.701Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -525,5 +537,64 @@
   },
   "versao": 2,
   "aprovada_em": "2026-12-27T08:41:29.127Z",
-  "producao_pedida": "2026-12-27T08:41:29.127Z"
+  "producao_pedida": "2026-12-27T08:41:29.127Z",
+  "estilo": "risografia",
+  "video": {
+    "produzido_em": "2026-12-27T08:48:21.694Z",
+    "duracao": 56,
+    "tamanho_mb": 16.1,
+    "file_id": "BAACAgEAAxkDAAIBcGsw0NUux_Po-mB9ag1VmIaTpEaJAAJ-CAAC3ByIRdG6AuOGwye9PQQ",
+    "telegram_msg": 368,
+    "prompts": [
+      "brazilian television studio microphone",
+      "medical examination room hospital corridor",
+      "brazilian television studio microphone"
+    ],
+    "minutos_producao": 5.6,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [
+        {
+          "id": "pixabay:1807541",
+          "banco": "pixabay",
+          "credito": "Pixabay / sasint",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "pixabay:6398578",
+          "banco": "pixabay",
+          "credito": "Pixabay / gyansingh13",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / sasint (imagem adaptada)",
+      "Pixabay / gyansingh13 (imagem adaptada)"
+    ],
+    "aprovado_em": "2026-12-27T08:48:21.698Z"
+  },
+  "mensagens": [
+    368
+  ],
+  "revisor_agendar": "2026-12-27T08:48:21.701Z"
 }
