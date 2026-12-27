@@ -1,0 +1,1673 @@
+{
+  "id": "S261227",
+  "formato": "semana",
+  "criada_em": "2026-12-27T18:54:19.007Z",
+  "status": "para_subir",
+  "semana": "21 a 27/12",
+  "tema": "Resumo da semana 21 a 27/12",
+  "edicao": {
+    "nome": "resumo da semana",
+    "tipo": "semana",
+    "formato": "semana",
+    "publicar_em": "2026-12-27T18:54:19.007Z"
+  },
+  "limites": {
+    "duracao_min_seg": 210,
+    "duracao_max_seg": 630
+  },
+  "noticias": [
+    {
+      "manchete": "Yuri Alberto se despede do Corinthians depois de acordo: \"Não sairia pela porta dos fundos\"",
+      "veiculo": "ge",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOeXhITnVHU09KbEZnLW50U1BPdXgwRFAxRGlUcE1WUHpnZEVkVENnT2hpZFR3aEZfdU5wUHA1aEd3MlZqUUtPODdqTmpfbmFNQ1hETkFPT1NVMlNtaGxDTnJHVkV5Zk1CNEtCRUp5aVVoTTFkOE05bkFEVUFpdlBoZ0E4cUNNR3F0X0FfeWlSYngzZG5UTjhIb2diRWVLbjFDa1JzdE4wVlF2ZkJscWV1cFBlYXFVeDVQaERIVXdxbVZ3dDEtV3dzSnh1U19pNTVJRUs1ZFpsdWFjNndiQkExb3dGd2JGVjZfTnhORVNLc195Yy1KWlHSAYQCQVVfeXFMTWljdHZiMVNYSURyMjhxaGE4a3YyVGVIR0NWR1NPbEFSd3J5MFdMZXhXaS1TWUxmRW16MXZKUGJmT1BaWWZUQWVFeFI0M2tpRXk0TDJaV3ZnZDVvQWsyV19tNVpzSWkwcE9mYkpvUzBaaU5CaFN3NG9qZ1pNRGdYSjRhemx5V0JnUFpuNUJ0U2FCbURiamJhcFlWNEdldG03c1hPVy1JN1ZGcS04a0hlcFlKYm5xZEhudkJqU29NRURhXzFBQjVwSmVacGh5NVgyMmFvUGg4WFlGTE15bU1mcWZaSDAtYkJyUUZZZUw4QkpyM2R2cG9vUDAwUkZOajdkQU9LRzA?oc=5",
+      "assunto": "Atacante Yuri Alberto se despede do Corinthians após acordo",
+      "editoria": "esportes",
+      "nota": 6,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Yuri Alberto se despede do Corinthians após acordo com o clube.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "tmc.com.br",
+              "ge",
+              "espn.com.br",
+              "bntonline.com.br",
+              "jogada10.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O atacante abriu mão de R$ 164 milhões em dívidas e salários.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "tmc.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Yuri Alberto se despede do Corinthians após acordo, segundo veículos de imprensa e portais esportivos.",
+        "ressalvas": "O valor de R$ 164 milhões em dívidas e salários mencionado na despedida é sustentado apenas por uma matéria sem confirmação detalhada nas manchetes.",
+        "lados": "",
+        "data_do_fato": "20/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central da despedida de Yuri Alberto do Corinthians após acordo está amplamente confirmado e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Yuri Alberto se despede do Corinthians após acordo com o clube",
+          "url": "https://tmc.com.br/esporte/yuri-despede-corinthians-acordo",
+          "dominio": "tmc.com.br",
+          "data": "Sun, 20 Dec 2026 21:00:00 GMT",
+          "trecho": "Atacante agradeceu à torcida e ressaltou o respeito ao clube após abrir mão de R$ 164 milhões em dívidas e salários.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Yuri Alberto se despede do Corinthians depois de acordo: \"Não sairia pela porta dos fundos\"",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOeXhITnVHU09KbEZnLW50U1BPdXgwRFAxRGlUcE1WUHpnZEVkVENnT2hpZFR3aEZfdU5wUHA1aEd3MlZqUUtPODdqTmpfbmFNQ1hETkFPT1NVMlNtaGxDTnJHVkV5Zk1CNEtCRUp5aVVoTTFkOE05bkFEVUFpdlBoZ0E4cUNNR3F0X0FfeWlSYngzZG5UTjhIb2diRWVLbjFDa1JzdE4wVlF2ZkJscWV1cFBlYXFVeDVQaERIVXdxbVZ3dDEtV3dzSnh1U19pNTVJRUs1ZFpsdWFjNndiQkExb3dGd2JGVjZfTnhORVNLc195Yy1KWlHSAYQCQVVfeXFMTWljdHZiMVNYSURyMjhxaGE4a3YyVGVIR0NWR1NPbEFSd3J5MFdMZXhXaS1TWUxmRW16MXZKUGJmT1BaWWZUQWVFeFI0M2tpRXk0TDJaV3ZnZDVvQWsyV19tNVpzSWkwcE9mYkpvUzBaaU5CaFN3NG9qZ1pNRGdYSjRhemx5V0JnUFpuNUJ0U2FCbURiamJhcFlWNEdldG03c1hPVy1JN1ZGcS04a0hlcFlKYm5xZEhudkJqU29NRURhXzFBQjVwSmVacGh5NVgyMmFvUGg4WFlGTE15bU1mcWZaSDAtYkJyUUZZZUw4QkpyM2R2cG9vUDAwUkZOajdkQU9LRzA?oc=5",
+          "dominio": "ge.globo.com",
+          "data": "2026-12-20",
+          "trecho": "Yuri Alberto se despede do Corinthians depois de acordo: \"Não sairia pela porta dos fundos\"",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Yuri Alberto se despede do Corinthians: 'Jamais sairia pela porta dos fundos'",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNOXJrN0VUOG44VXFMRXdKVnZsaVBXNFpBSHV6TDkzajBmNHBndkF5QV85SzRCVElaa2FPSjJud1dpQXRlNzFiV3FvVmt0V1pmZEVyY3E3eExzX2NTVHpncmdrUy1LSG9Galh2MjZ4Ti1mY1Y3V3VQOUlyb0ExdnY0WEJKZXFZaXBSQWJKNHV5SFdLdXJuUE53QklwR2k0M0w1NXRIVlEwb2RsTElmOXFPbndYcmlwY0daY0ZfTHljbXpycEhnYTVzOElvbkdFa1lxNUNDSmhrVUUwNHp2RUF0MDVidG53VDNuM25qeDc1UTQ3VHloSVNTMFZ0eDlfYXRDOUZpRA?oc=5",
+          "dominio": "espn.com.br",
+          "data": "2026-12-20",
+          "trecho": "Yuri Alberto se despede do Corinthians: 'Jamais sairia pela porta dos fundos'",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Yuri Alberto se despede do Corinthians após acordo",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPemtxcjRscjhqZ3JIS3JZQ2hZdDZka3MtZ0RVLWV3UV9BSzYybmVUam0wTUVMZFRDTUtaeVRXS0ZWYmV6ZmhzZ3d2aTBPTEtGeFBqMXp1UmNjRy1pYUthaWN1eU5JLVd6SzdIMTgxNXJhRERkRnRTSUZKYndJc1dxV0ln?oc=5",
+          "dominio": "bntonline.com.br",
+          "data": "2026-12-21",
+          "trecho": "Yuri Alberto se despede do Corinthians após acordo",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Yuri Alberto se despede do Corinthians: “Jamais sairia pelos fundos”",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaWhudkRmZzR1UVBpV2NFeEt0TjNSY3lnb1phRFRpc2NPVzF1d1V3bkYzOEptdDdTdTM2amI5Y1pCYVdCQW1yY3NScC16NnNuZ3NfYmZfckdnb0FuR195aldJRFlDelFNRWx3YWpLZkZiZy1RSld6OG5USFBRYl9iRnpDZV9TUTJILXJwakt6OGhTVlYx0gGaAUFVX3lxTFBXcE82UjBJeThiektiU3ZCSWwyVnVlRG9JanJFSWtTZTlhUVQxNFRNRGlpWXNWLUt4ek5JaE1LT1FVZlJZdVdaVDZESEEtYW5MV0ZsdnpWcTZRRHNYSTA5OTQ5UDdDYmZTTDJ3dTQ5TjMyX3JPMkphSHFHbTY3Wk1EYmNTNUlldER4NjAybm5IWWxQX0UzX0VMcWc?oc=5",
+          "dominio": "jogada10.com.br",
+          "data": "2026-12-20",
+          "trecho": "Yuri Alberto se despede do Corinthians: “Jamais sairia pelos fundos”",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4,
+      "_pauta": "G261221-1",
+      "_dia": "2026-12-21T08:37:22.960Z"
+    },
+    {
+      "manchete": "Casos de mpox quase triplicam no Brasil em 2026 e passam de 3 mil",
+      "veiculo": "Jovem Pan",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQmRzV0NFWkJKVk1wTTFfbU85WGhLSlQ2dndIZWRPVzI4OWpUR21IemhYbnY1VjhfaXdpeXc5V3daNloxY3d3Y0FaQWMtN1BOTjAzVjNyN0hGR2gxaGdGUVdPSVU0Xy1FeF9sRFVvZVllX2VrbWF3YzdPMnBBSHliOTRNZUtYOWJ1RWlRYmJ2QjdSYnpTcHhobEFnMHhqdw?oc=5",
+      "assunto": "Brasil registra mais de 3 mil casos de mpox em 2026",
+      "editoria": "saúde e ciência",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Brasil registrou 3.090 casos de mpox em 2026, segundo dados do Ministério da Saúde, o que representa quase o triplo dos 1.081 casos de 2025.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "blogdotoninho.com.br",
+              "jovempan.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O país somou cinco mortes provocadas pela doença em 2026, sendo três no Rio de Janeiro e duas em São Paulo.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Brasil registrou 3.090 casos de mpox em 2026, segundo o Ministério da Saúde, ultrapassando a marca de 3 mil e quase triplicando em relação ao ano anterior.",
+        "ressalvas": "A distribuição de mortes por estado é mencionada apenas em uma das fontes.",
+        "lados": "",
+        "data_do_fato": "2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias recentes de 21/12/2026 com dados oficiais do Ministério da Saúde.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Número de casos de mpox no Brasil passa de 3 mil e quase triplica em 2026; entenda sintomas e contágio | G1",
+          "url": "https://g1.globo.com/fantastico/noticia/2026/12/20/numero-de-casos-de-mpox-no-brasil-passa-de-3-mil-e-quase-triplica-em-2026-entenda-sintomas-e-contagio.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Mon, 21 Dec 2026 00:56:05 GMT",
+          "trecho": "Mpox: como evitar o contágio Mpox: como evitar o contágio Adicione o g1 aos Favoritos do Google Adicionar O Brasil registrou 3.090 casos de mpox em 2026, segundo dados do Ministério da Saúde. Embora o volume ainda seja bem inferior aos 10.500 registros notificados em 2022, o total deste ano representa quase o triplo dos 1.081 casos contabilizados em 2025 e colocou as autoridades sanitárias em alerta. [...] Em 2026, o país somou cinco mortes provocadas pela doença, sendo três no Rio de Janeiro e duas em São Paulo. Há casos confirmados em quase todo o território nacional e, desde 2022, quase todas as vítimas fatais apresentavam comprometimento do sistema imunológico. [...] Orientações e vacinação A vacina é a principal ferramenta de prevenção, mas, por enquanto, é voltada a públicos específicos — pessoas vivendo com HIV ou Aids, pessoas com condições determinadas de imunodeficiência e usuá",
+          "completo": "Mpox: como evitar o contágio Mpox: como evitar o contágio Adicione o g1 aos Favoritos do Google Adicionar O Brasil registrou 3.090 casos de mpox em 2026, segundo dados do Ministério da Saúde. Embora o volume ainda seja bem inferior aos 10.500 registros notificados em 2022, o total deste ano representa quase o triplo dos 1.081 casos contabilizados em 2025 e colocou as autoridades sanitárias em alerta. Em 2026, o país somou cinco mortes provocadas pela doença, sendo três no Rio de Janeiro e duas em São Paulo. Há casos confirmados em quase todo o território nacional e, desde 2022, quase todas as vítimas fatais apresentavam comprometimento do sistema imunológico. \"O Brasil já viveu momentos piores. Mas a gente viu essa ascensão com bastante atenção, porque a nossa preocupação é eventualmente a doença seguir aumentando. E a rede SUS segue alerta para buscar saídas de orientações e acolhimento para as pessoas, para que essa situação se mitigue\", afirma o diretor do Programa Nacional de Imunizações do Ministério da Saúde, Eder Gatti Fernandes. Nas redes sociais, pacientes têm compartilhado a rotina de tratamento e a evolução dos sintomas para combater o estigma. O empresário Josué Sanches grava vídeos sobre sua recuperação e promove campanhas de esclarecimento. \"Eu acho que o maior desafio que a gente tem é a desinformação, mas também o preconceito. Eu tenho recebido muitas pessoas — mulheres, principalmente — pedindo ajuda, mostrando feridas, dizendo que elas têm vergonha\", conta. A maior parte das internações envolve homens entre 30 e 35 anos, mas o vírus também atinge mulheres, crianças e bebês. Nesta semana, a Secretaria de Saúde do Piauí confirmou a internação de um bebê de oito meses com mpox. \"A gente sabe que mpox é um vírus que não escolhe orientação sexual, não escolhe gênero\", afirma o infectologista Bernardo Porto. Ele ressalta, porém, que o cenário não se compara ao de uma pandemia respiratória. \"Não é um vírus com o mesmo potencial pandêmico, tanto de transmissibilidade quanto de gravidade para a população geral, como a gente viu com o vírus da Covid-19, por exemplo\", explica. Casos de mpox no Brasil aumentam — Foto: Reprodução/Globo Sintomas e formas de transmissão A principal porta de entrada do vírus é o contato direto de pele com pele, além de mucosas e secreções respiratórias. Ao entrar na corrente sanguínea, a infecção provoca febre, dor de cabeça, dores no corpo e ínguas nas axilas, no pescoço e na virilha. A doença também causa bolhas e crostas nas regiões genital, anal e oral, além de extremidades como mãos, pés, braços e rosto. O risco de transmissão só termina quando as cascas das lesões caem completamente e uma nova camada de pele se forma. \"O que a gente tem visto é um número de casos mais focado na questão das relações sexuais, mas ela não é uma doença sexualmente transmissível por definição. Ela pode ser transmitida por outras vias\", detalha Bernardo Porto. A ciência ainda investiga por quanto tempo o vírus sobrevive em ambientes externos, mas já sabe que o contágio exige contato muito próximo e não ocorre pelo ar nem pelo simples toque em superfícies de academias ou transportes coletivos. Segundo especialistas, quem contrai a doença uma vez desenvolve imunidade, e quadros graves ocorrem apenas em pessoas com imunidade muito baixa. Testagem e vigilância genômica Referência nacional no diagnóstico de doenças infectocontagiosas, o Instituto Adolfo Lutz, em São Paulo, responde pela confirmação da maioria dos casos no Brasil. O laboratório recebe em média 80 amostras diárias retiradas de lesões de pacientes paulistas e de outros estados, com metade dos exames dando resultado positivo. A instituição também monitora eventuais variações do vírus por meio de sequenciamento genômico. \"O sequenciamento genômico, ele é feito pra a gente identificar mutações, se existe recombinação genética, se eventualmente o vírus está se tornando ou mais transmissível ou potencialmente causador de doença mais grave, o que não pode ser afirmado no momento\", afirma Adriano Abbud, do Instituto Adolfo Lutz. Orientações e vacinação A recomendação para quem apresentar febre ou feridas suspeitas é procurar imediatamente um posto de saúde ou uma UPA. Com o diagnóstico confirmado, o paciente deve permanecer isolado e separar roupas, lençóis, talheres e copos. O uso de preservativo segue indispensável, embora não impeça totalmente o contato pele a pele fora da região genital. A vacina é a principal ferramenta de prevenção, mas, por enquanto, é voltada a públicos específicos — pessoas vivendo com HIV ou Aids, pessoas com condições determinadas de imunodeficiência e usuários da profilaxia pré-exposição ao HIV (PrEP). No mundo, apenas um laboratório fabrica o imunizante contra a mpox. Desde o início de 2026, o Brasil distribuiu 23,3 mil doses, está enviando outras 125 mil aos estados e formalizou o pedido de mais 127 mil unidades. \"Começamos por aqueles que tinham maior risco — pessoas vivendo com HIV com imunidade muito ba",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Número de casos de mpox no Brasil passa de 3 mil e quase triplica em 2026;",
+          "url": "https://www.blogdotoninho.com.br/numero-de-casos-de-mpox-no-brasil-passa-de-3-mil-e-quase-triplica-em-2026",
+          "dominio": "blogdotoninho.com.br",
+          "data": "Mon, 21 Dec 2026 16:00:00 GMT",
+          "trecho": "O Brasil registrou 3.090 casos de mpox em 2026, segundo o Ministério da Saúde. O número representa quase o triplo das 1.081 ocorrências contabilizadas em",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Casos de mpox quase triplicam no Brasil em 2026 e passam de 3 mil",
+          "url": "https://jovempan.com.br/brasil/casos-de-mpox-quase-triplicam-no-brasil-em-2026-e-passam-de-3-mil",
+          "dominio": "jovempan.com.br",
+          "data": "Mon, 21 Dec 2026 10:00:00 GMT",
+          "trecho": "País contabiliza cinco mortes pela doença neste ano; Ministério da Saúde está distribuindo outras 125 mil doses da vacina aos estados.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 6,
+      "_pauta": "G261221-4",
+      "_dia": "2026-12-21T19:28:07.943Z"
+    },
+    {
+      "manchete": "BC comunica exposição de dados de 471 mil chaves Pix",
+      "veiculo": "Agência Brasil",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbFhIeUNEbUJheGFOYkpnMEpkMmx0YzQtQXA2dk1iX0g0TlNidTNfM29sZ3BrTHc5RXZwLWIwXzc3eDdlSEdJaEk4UlR6c3k0dzEwOHlNVjNCNFdlaS10bjI2UWdZNU15N181Ym16b2JZaG9nV3Y3dWR5bWlhRUx4alh1N0JFaWdONjFUNjlPVVFtd2YzdzFzX2dPcjR1S2xHcDd4NmQtU3c0M285aWJR?oc=5",
+      "assunto": "Banco Central comunica vazamento de dados de chaves Pix",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Banco Central comunicou a exposição de dados cadastrais vinculados a 471.843 chaves Pix de clientes da fintech Neon.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "O Globo",
+              "Agência Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Segundo o BC, o incidente ocorreu devido a falhas pontuais nos sistemas da Neon entre 1 de agosto e 27 de novembro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "O Globo",
+              "Agência Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O Banco Central afirmou que dados sensíveis como senhas, saldos e informações de movimentações financeiras não foram expostos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "O Globo",
+              "Agência Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Os clientes afetados serão notificados exclusivamente por meio do aplicativo ou internet banking da instituição.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "O Globo",
+              "Agência Brasil"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O Banco Central comunicou nesta terça-feira (22) a exposição de dados cadastrais de 471.843 chaves Pix de clientes da fintech Neon, decorrente de falhas pontuais ocorridas entre 1 de agosto e 27 de novembro.",
+        "ressalvas": "A Neon informou em nota que identificou um padrão incomum de consultas, mas descartou vazamento e uso de dados por terceiros.",
+        "lados": "",
+        "data_do_fato": "22/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central e os detalhes estão rigorosamente confirmados pelas matérias fornecidas, com fontes confiáveis e dados recentes.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Banco Central comunica vazamento de dados cadastrais de chaves Pix da Neon",
+          "url": "https://oglobo.globo.com/economia/noticia/2026/12/22/banco-central-comunica-vazamento-de-dados-cadastrais-de-chaves-pix-da-neon.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Tue, 22 Dec 2026 21:00:00 GMT",
+          "trecho": "Banco Central comunica vazamento de dados cadastrais de chaves Pix da Neon Segundo o órgão, 471 mil chaves foram potencialmente expostas com o incidente O Banco Central (BC) comunicou nesta terça-feira um incidente de vazamento de dados de clientes da fintech Neon. Segundo o Banco Central, as informações potencialmente expostas incluem dados cadastrais vinculados a 471.843 chaves Pix, além de nomes de usuário, CPF, instituição de relacionamento, número da agência, número e tipo de conta e, por fim, estatísticas de fraude. [...] \"Não identificamos vazamento de dados ou exposição de dados sensíveis ou protegidos por sigilo bancário, como senhas, saldos, extratos ou informações de movimentações financeiras. A instituição está adotando as medidas corretivas necessárias e atua em conformidade com a regulação do Banco Central (BC) e da ANPD\", afirmou a Neon. [...] A fintech destacou ainda que ",
+          "completo": "Banco Central comunica vazamento de dados cadastrais de chaves Pix da Neon Segundo o órgão, 471 mil chaves foram potencialmente expostas com o incidente Fachada do Banco Central, em Brasília O Banco Central (BC) comunicou nesta terça-feira um incidente de vazamento de dados de clientes da fintech Neon. Segundo o Banco Central, as informações potencialmente expostas incluem dados cadastrais vinculados a 471.843 chaves Pix, além de nomes de usuário, CPF, instituição de relacionamento, número da agência, número e tipo de conta e, por fim, estatísticas de fraude. Segundo o registro de incidentes mantido pelo BC, o caso teria ocorrido entre 1º de agosto e 27 de novembro deste ano. Na nota publicada nesta terça-feira, o Banco Central atribui o episódio a \"falhas pontuais\" nos sistemas da Neon e diz que dados sensíveis que poderiam permitir movimentação nas contas não foram afetados. \"Não foram expostos dados sensíveis, tais como senhas, informações de movimentações ou saldos financeiros em contas transacionais, ou quaisquer outras informações sob sigilo bancário. As informações obtidas são de natureza cadastral, que não permitem movimentação de recursos, nem acesso às contas ou a outras informações financeiras\", afirmou o comunicado. Em nota, a Neon afirmou que identificou um padrão incomum de consultas a chaves Pix, envolvendo exclusivamente dados cadastrais no contexto do Diretório de Identificadores de Contas Transacionais (DICT). Esses dados, por si só, não permitem acesso às contas nem a realização de transações. \"Não identificamos vazamento de dados ou exposição de dados sensíveis ou protegidos por sigilo bancário, como senhas, saldos, extratos ou informações de movimentações financeiras. A instituição está adotando as medidas corretivas necessárias e atua em conformidade com a regulação do Banco Central (BC) e da ANPD\", afirmou a Neon. A fintech destacou ainda que a proteção dos dados dos clientes é uma prioridade, que mantém processos rigorosos de monitoramento e segurança e segue revisando seus controles. Esse é o sétimo incidente com chaves Pix comunicado pelo BC em 2026 e o maior deste ano. Em 2025, o Conselho Nacional de Justiça foi alvo de um incidente que atingiu 46,9 milhões de chaves Pix. Clientes serão comunicados por aplicativo Segundo o BC, os clientes afetados serão notificados exclusivamente pelo aplicativo da instituição em que têm conta. No comunicado, o órgão alertou que nem o BC e nem as instituições farão contato por aplicativos de mensagem, telefone, SMS ou e-mail. O BC afirma que adotou as medidas necessárias para apurar o caso e que aplicará as sanções previstas na regulação. A autarquia diz ainda que a legislação não exigia a divulgação em razão do baixo impacto potencial aos usuários. \"Mesmo não sendo exigido pela legislação vigente, por conta do baixo impacto potencial para os usuários, o BC decidiu comunicar o evento à sociedade, à vista do compromisso com a transparência que rege sua atuação\", afirmou. Mais recente Próxima Reforma Tributária: adiamento autorizado pelo STF levanta debate sobre o papel dos Poderes. Entenda Economia de Cada Dia Recomendadas para você Foto da Recomendação O nó que impediu a votação da PEC da reeleição Foto da Recomendação Fux vota contra proposta de Gilmar sobre 'guerra de liminares', critica papel de decano e defende análise do plenário Foto da Recomendação De Virgínia e Vini Jr a Ariana Grande e Ethan Slater: relembre casais de famosos separados em 2026 Foto da Recomendação Governo vai rever regras para elevar tarifas e limitar a entrada de produtos estrangeiros no Brasil Foto da Recomendação Em meio à crise no STF, Fachin diz a ministros que exercerá 'plenamente' autoridade da Presidência Foto da Recomendação SAF do Flu? Ainda demora Foto da Recomendação Adiamento da Reforma Tributária pode custar quase um terço da folga da meta fiscal de 2027 Foto da Recomendação",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "BC comunica exposição de dados de 471 mil chaves Pix | Agência Brasil",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "Tue, 22 Dec 2026 22:00:00 GMT",
+          "trecho": "Economia BC comunica exposição de dados de 471 mil chaves Pix Brasília (DF), 20/07/2026 - Pagamento por pix. Foto: Bruno Peres/Agência Brasil Um total de 471.843 chaves Pix de clientes da Neon Pagamentos S.A. tiveram dados expostos, informou nesta terça-feira (22) o Banco Central (BC). Esse foi o sétimo incidente com o Pix em 2026 e o 27º desde o lançamento do sistema instantâneo de pagamentos, em novembro de 2020. [...] Todas as pessoas que tiveram informações expostas serão avisadas por meio do aplicativo ou do internet banking da instituição. O Banco Central ressaltou que esses serão os únicos meios de aviso para a exposição das chaves Pix e pediu para os clientes desconsiderarem comunicações como chamadas telefônicas, SMS e avisos por aplicativos de mensagens e por e-mail. [...] Investigação A exposição de dados não significa necessariamente que todas as informações tenham vazado, ma",
+          "completo": "Economia BC comunica exposição de dados de 471 mil chaves Pix Brasília (DF), 20/07/2026 - Pagamento por pix. Foto: Bruno Peres/Agência Brasil Um total de 471.843 chaves Pix de clientes da Neon Pagamentos S.A. tiveram dados expostos, informou nesta terça-feira (22) o Banco Central (BC). Esse foi o sétimo incidente com o Pix em 2026 e o 27º desde o lançamento do sistema instantâneo de pagamentos, em novembro de 2020. Segundo o BC, a exposição ocorreu de 1º de agosto a 27 de novembro e abrangeu as seguintes informações: - nome do usuário; - CPF; - instituição de relacionamento; - número da agência; - número e tipo da conta; - estatísticas de fraude do usuário; - chave Pix. O incidente, apontou o BC, ocorreu por causa de falhas pontuais em sistemas da instituição de pagamento. A exposição ocorreu em dados cadastrais, que não afetam a movimentação de dinheiro. Dados protegidos pelo sigilo bancário, como saldos, senhas e extratos, não foram expostos. Embora o caso não precisasse ser comunicado por causa do baixo impacto potencial para os clientes, a autarquia esclareceu que decidiu divulgar o incidente em nome do “compromisso com a transparência”. Todas as pessoas que tiveram informações expostas serão avisadas por meio do aplicativo ou do internet banking da instituição. O Banco Central ressaltou que esses serão os únicos meios de aviso para a exposição das chaves Pix e pediu para os clientes desconsiderarem comunicações como chamadas telefônicas, SMS e avisos por aplicativos de mensagens e por e-mail. Investigação A exposição de dados não significa necessariamente que todas as informações tenham vazado, mas que ficaram visíveis para terceiros durante algum tempo e podem ter sido capturadas. O BC informou que o caso será investigado e que sanções poderão ser aplicadas. A legislação prevê multa, suspensão ou até exclusão do sistema do Pix, dependendo da gravidade do caso. Em todos os 27 incidentes com chaves Pix registrados até agora, foram expostas informações cadastrais, sem a exposição de senhas e de saldos bancários. Por determinação da Lei Geral de Proteção de Dados, a autoridade monetária mantém uma página em que os cidadãos podem acompanhar incidentes relacionados com a chave Pix ou demais dados pessoais em poder do BC. Com 27 milhões de clientes em novembro, a Neon Pagamentos S.A. atua como banco digital e é classificada pelo BC como instituição de pagamento. A fintech oferece serviços como conta digital, cartões de pagamento, transferências e Pix. Neon Em nota, a Neon informou ter identificado um padrão incomum de consultas a dados cadastrais do Pix, mas descartou vazamento e uso de dados por terceiro. Segundo a instituição, a proteção dos dados dos clientes é uma prioridade, com revisão contínua dos protocolos de segurança e de monitoramento. \"Não identificamos vazamento de dados ou exposição de dados sensíveis ou protegidos por sigilo bancário, como senhas, saldos, extratos ou informações de movimentações financeiras. A instituição está adotando as medidas corretivas necessárias e atua em conformidade com a regulação do Banco Central e da Agência Nacional de Proteção de Dados\", informou a Neon. Celina envia à Câmara projeto para executar reestruturação do BRB 11/12/2026 - Brasília (DF) - Fachada do Prédio do Banco de Brasília , BRB , em Brasília Foto: Rafa Neddermeyer/Agência Brasil Bancos terão horários especiais de funcionamento no fim do ano Agências da Caixa abrirão neste sábado para saque do FGTS Receita abre consulta a lote da malha fina do Imposto de renda Brasília (DF), 24/03/2026 - Tira-Dúvidas do IRPF 2026 - Imposto de Renda Pessoa Física. Foto: Bruno Peres/Agência Brasil Brasília (DF), 14.09.2023-Ministro Cristiano Zanin em sessão extraordinária que prossegue com o julgamento de Aécio Lúcio Costa Pereira, acusado de participação nos atos antidemocráticos de 8 de janeiro. Foto: Rosinei Coutinho/SCO/STF Justiça Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais Brasília (DF), 17/03/2026 – Movimentação de passageiros no Aeroporto de Brasília durante operações de embarque e desembarque. Pessoas circulam pelos terminais com bagagens enquanto aviões realizam pousos e decolagens, refletindo o fluxo intenso de viagens na capital federal. Foto: Rafa Neddermeyer/Agência Brasil Rio de Janeiro (RJ) 20/02/2025 – Pessoas se hidratam na região central da cidade durante onda de calor. Foto: Fernando Frazão/Agência Brasil Meio Ambiente Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos Brasília (DF), 20/07/2026 - Pagamento por pix. Foto: Bruno Peres/Agência Brasil Natal (RN), 04/11/2026 – Vista aérea da região da Via Costeira de Natal, que abriga em sua encosta resorts em frente ao mar com hotelaria de alto padrão para turismo e o Parque das Dunas. Foto: Fernando Frazão/Agência Brasil Rio de Janeiro (RJ), 22/12/2026 - Apresentação do plano operacional da Prefeitura do Rio para festas de fim de ano. Foto: Alexandre Macieira/Prefeitura do Rio Economia Rio espera receber 1",
+          "manchete": false
+        }
+      ],
+      "n": 13,
+      "_pauta": "G261223-3",
+      "_dia": "2026-12-23T08:46:20.885Z"
+    },
+    {
+      "manchete": "IPCA-15 fecha 2026 acima do teto e leva pressões sobre preços para 2027",
+      "veiculo": "UOL Economia",
+      "link": "https://economia.uol.com.br/colunas/jose-paulo-kupfer/2026/12/23/ipca-15-fecha-2026-acima-do-teto-e-transbordando-pressoes-para-2027.htm",
+      "assunto": "IPCA-15 fecha 2026 acima do teto da inflação",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O IPCA-15 subiu 0,67% em dezembro e encerrou o ano de 2026 com alta acumulada de 5,08%, ficando acima do teto da meta de inflação, segundo dados do IBGE divulgados nesta quarta-feira (23).",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7
+            ],
+            "independentes": 6,
+            "oficial": false,
+            "veiculos": [
+              "brasildefato.com.br",
+              "timesbrasil.com.br",
+              "g1",
+              "UOL",
+              "Terra",
+              "correiodobrasil.com.br"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "A variação de dezembro acelerou 0,45 ponto percentual em relação a novembro, quando o índice havia subido 0,22%.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "brasildefato.com.br",
+              "timesbrasil.com.br",
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Os grupos de Alimentação e bebidas, Transportes e Habitação responderam por cerca de 82% da inflação de dezembro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "brasildefato.com.br",
+              "timesbrasil.com.br",
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A meta de inflação estabelecida pelo Conselho Monetário Nacional (CMN) para 2026 tem centro de 3% e limite máximo de 4,5%.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "brasildefato.com.br",
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O IPCA-15 subiu 0,67% em dezembro e fechou 2026 com alta acumulada de 5,08%, ficando acima do teto da meta de inflação, conforme dados divulgados nesta quarta-feira (23) pelo IBGE.",
+        "ressalvas": "O IPCA-15 é considerado a prévia da inflação oficial do país, sendo que o cumprimento oficial da meta é medido pelo IPCA fechado.",
+        "lados": "",
+        "data_do_fato": "23/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, amplamente confirmada por múltiplas fontes confiáveis com dados idênticos e oficiais do IBGE.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "IPCA-15 sobe 0,67% em dezembro e fecha 2026 em 5,08%, acima do teto da meta | Brasil de Fato",
+          "url": "https://www.brasildefato.com.br/2026/12/23/ipca-15-sobe-067-em-dezembro-e-fecha-2026-em-508-acima-do-teto-da-meta",
+          "dominio": "brasildefato.com.br",
+          "data": "Wed, 23 Dec 2026 13:47:21 GMT",
+          "trecho": "O Índice Nacional de Preços ao Consumidor Amplo-15 (IPCA-15), considerado a prévia da inflação oficial do país, subiu 0,67% em dezembro e encerrou 2026 com alta acumulada de 5,08%. Os dados foram divulgados nesta quarta-feira (23) pelo Instituto Brasileiro de Geografia e Estatística (IBGE). [...] No acumulado de 12 meses, a alta de 5,08% superou os 4,64% registrados até novembro e atingiu o maior nível desde setembro de 2025 (5,32%), além de marcar o maior avanço anual em quatro anos, desde 2022 (5,9%). Com isso, o indicador fechou o ano acima do teto da meta de inflação estabelecida pelo Conselho Monetário Nacional (CMN), que tem centro de 3% e limite máximo de 4,5%. Já o IPCA-E, que mede o IPCA-15 acumulado no trimestre, ficou em 1,21%. [...] Na última reunião do ano, o Banco Central (BC) manteve a taxa básica de juros (Selic) em 13,75% ao ano. Pelas regras vigentes, a meta de inflação",
+          "completo": "O Índice Nacional de Preços ao Consumidor Amplo-15 (IPCA-15), considerado a prévia da inflação oficial do país, subiu 0,67% em dezembro e encerrou 2026 com alta acumulada de 5,08%. Os dados foram divulgados nesta quarta-feira (23) pelo Instituto Brasileiro de Geografia e Estatística (IBGE). O resultado mensal acelerou 0,45 ponto percentual em relação a novembro, quando o índice havia subido 0,22%, e ficou acima da taxa de dezembro de 2025 (0,25%). Trata-se da maior variação para meses de dezembro em cinco anos, desde 2021 (0,78%). No acumulado de 12 meses, a alta de 5,08% superou os 4,64% registrados até novembro e atingiu o maior nível desde setembro de 2025 (5,32%), além de marcar o maior avanço anual em quatro anos, desde 2022 (5,9%). Com isso, o indicador fechou o ano acima do teto da meta de inflação estabelecida pelo Conselho Monetário Nacional (CMN), que tem centro de 3% e limite máximo de 4,5%. Já o IPCA-E, que mede o IPCA-15 acumulado no trimestre, ficou em 1,21%. Alimentos, transportes e habitação puxam o índice Entre os nove grupos pesquisados pelo IBGE, Alimentação e bebidas, Transportes e Habitação responderam por cerca de 82% da inflação de dezembro. Apenas Artigos de residência apresentou queda (-0,35%). Alimentação e bebidas registrou a maior alta (1,34%) e o maior impacto sobre o índice do mês (0,30 ponto percentual), embora tenha desacelerado frente a novembro (1,51%). A alimentação no domicílio avançou 1,43%, puxada por tomate (16,52%), cebola (15,76%), batata-inglesa (11,81%) e carnes (2,47%), enquanto leite longa vida (-2,11%) e café moído (-0,99%) recuaram. Fora de casa, os preços passaram de 0,28% em novembro para 1,10% em dezembro, com altas nos lanches (1,34%) e nas refeições (1,07%). Em Transportes, o aumento foi de 0,78%, pressionado principalmente pelas passagens aéreas (12,47%), que tiveram o maior impacto individual positivo do mês (0,09 ponto percentual). Os combustíveis passaram de queda de 0,95% em novembro para alta de 0,38% em dezembro, com avanços no etanol (4,03%), no gás veicular (3,44%) e no óleo diesel (0,12%), e recuo de 0,09% na gasolina. O grupo Habitação subiu 0,65%, influenciado pela energia elétrica residencial (1,39%), que incorporou reajustes tarifários em Porto Alegre, São Paulo, Goiânia e Brasília, além de aumentos no gás encanado (2,19%) e na taxa de água e esgoto (0,43%). Os demais grupos que registraram alta foram em Vestuário (0,69%), Despesas pessoais (0,47%), Saúde e cuidados pessoais (0,30%), Comunicação (0,15%) e Educação (0,01%). Recorte regional e cenário para o IPCA Entre as regiões pesquisadas pelo IBGE, Porto Alegre registrou a maior alta em dezembro (1,28%), pressionada por tomate (15,30%), energia elétrica residencial (11,18%) e refeições (2,49%). A menor variação ocorreu em Recife (0,42%), com quedas no frango inteiro (-3,45%) e na gasolina (-2,19%). A coleta do IPCA-15 de dezembro foi feita entre 17 de novembro e 15 de dezembro. O resultado fechado do IPCA oficial de dezembro será divulgado em 12 de janeiro de 2027. Na última reunião do ano, o Banco Central (BC) manteve a taxa básica de juros (Selic) em 13,75% ao ano. Pelas regras vigentes, a meta de inflação é considerada descumprida quando o acumulado permanece por seis meses consecutivos fora da margem de tolerância (de 1,5% a 4,5%), e o IPCA oficial soma três divulgações seguidas acima do teto. No boletim Focus mais recente, a mediana das projeções do mercado financeiro indica IPCA de 5,20% em 2026 e de 5,38% em 2027, sob riscos associados a fatores como o El Niño e a alta do dólar.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "IPCA-15 fecha o ano em 5,08% e leva prévia da inflação acima do teto da meta após alta de 0,67% em dezembro - Times Brasil | CNBC",
+          "url": "https://timesbrasil.com.br/brasil/indicadores/ipca-15-dezembro-2026-previa-inflacao",
+          "dominio": "timesbrasil.com.br",
+          "data": "Wed, 23 Dec 2026 12:30:00 GMT",
+          "trecho": "Siga o Times Brasil - Licenciado Exclusivo CNBC no Indicadores IPCA-15 fecha o ano em 5,08% e leva prévia da inflação acima do teto da meta após alta de 0,67% em dezembro Publicado 23/12/2026 • 09:30 Atualizado há 2 minutos KEY POINTS Foto: Magnific O que é IPCA Entenda como funciona o índice que mede a inflação brasileira (4) [...] A prévia da inflação medida pelo IPCA-15 encerrou 2026 em 5,08%, acima de 4,5%, o teto da meta, depois de subir 0,67% em dezembro, informou o Instituto Brasileiro de Geografia e Estatística (IBGE) nesta quarta-feira (23). Em relação a novembro, quando o índice foi de 0,22%, houve aceleração de 0,45 ponto percentual. Em dezembro de 2025, a alta havia sido de 0,25%. O resultado veio um pouco acima da expectativa em pesquisa da Reuters, que apontava 0,66% no mês e 5,07% no ano. [...] Entre os nove grupos pesquisados, Alimentação e bebidas exerceu o maior impacto",
+          "completo": "Siga o Times Brasil - Licenciado Exclusivo CNBC no Indicadores IPCA-15 fecha o ano em 5,08% e leva prévia da inflação acima do teto da meta após alta de 0,67% em dezembro Publicado 23/12/2026 • 09:30 Atualizado há 2 minutos KEY POINTS Foto: Magnific O que é IPCA Entenda como funciona o índice que mede a inflação brasileira (4) A prévia da inflação medida pelo IPCA-15 encerrou 2026 em 5,08%, acima de 4,5%, o teto da meta, depois de subir 0,67% em dezembro, informou o Instituto Brasileiro de Geografia e Estatística (IBGE) nesta quarta-feira (23). Em relação a novembro, quando o índice foi de 0,22%, houve aceleração de 0,45 ponto percentual. Em dezembro de 2025, a alta havia sido de 0,25%. O resultado veio um pouco acima da expectativa em pesquisa da Reuters, que apontava 0,66% no mês e 5,07% no ano. 🔍 O IPCA-15 usa a mesma metodologia do IPCA, índice oficial de inflação, mas tem outro período de coleta e outra abrangência geográfica. Por isso, o número serve como prévia. O cumprimento da meta, de 3% com tolerância de 1,5 ponto percentual, é medido pelo IPCA. Leia também: Escolha de Trabuco para a Fazenda tem aprovação de 34% dos brasileiros, diz Datafolha Entre os nove grupos pesquisados, Alimentação e bebidas exerceu o maior impacto no mês, de 0,30 ponto percentual, com alta de 1,34%. Em 2026, o avanço chegou a 8,13%. Dentro de casa, a alimentação ficou 1,43% mais cara, puxada por tomate (16,52%), cebola (15,76%), batata-inglesa (11,81%) e carnes (2,47%). Na direção contrária, caíram os preços do leite longa vida (2,11%) e do café moído (0,99%). Já a alimentação fora do domicílio passou de 0,28% em novembro para 1,10% em dezembro. A refeição subiu 1,07%, e o lanche, 1,34%. Siga o Times CNBC no Google e receba as principais notícias do Brasil e do Mundo. Região Dezembro 12 meses --- --- --- Porto Alegre 1,28% 5,74% Goiânia 1,14% 6,29% Salvador 0,76% 5,36% Belo Horizonte 0,71% 5,38% Brasília 0,63% 4,90% Belém 0,62% 5,29% Rio de Janeiro 0,59% 5,38% Curitiba 0,54% 2,54% São Paulo 0,52% 5,05% Fortaleza 0,52% 5,53% Recife 0,42% 5,16% Brasil 0,67% 5,08% No grupo Transportes, que avançou 0,78%, as passagens aéreas aumentaram 12,47% e tiveram o maior impacto individual no índice, de 0,09 ponto percentual. Além disso, os combustíveis passaram de queda de 0,95% para alta de 0,38%. O etanol subiu 4,03%, o gás veicular, 3,44%, e o óleo diesel, 0,12%, enquanto a gasolina recuou 0,09%. A Habitação, por sua vez, subiu 0,65%, com a principal contribuição da energia elétrica residencial, que ficou 1,39% mais cara após reajustes tarifários. O gás encanado avançou 2,19%, e a taxa de água e esgoto, 0,43%. Somados, Alimentação, Transportes e Habitação responderam por cerca de 82% do resultado de dezembro. Apenas Artigos de residência teve queda, de 0,35%. Entre as regiões pesquisadas, Porto Alegre registrou a maior variação, de 1,28%, com as altas do tomate, da energia elétrica e da refeição. A menor taxa foi a do Recife, de 0,42%, onde houve recuo do frango inteiro e da gasolina. No acumulado do ano, Goiânia teve o maior índice, de 6,29%, e Curitiba, o menor, de 2,54%. Em São Paulo, região com maior peso no cálculo, a alta foi de 5,05%. Para chegar ao resultado, o IBGE coletou preços entre 17 de novembro e 15 de dezembro e os comparou com os vigentes de 16 de outubro a 16 de novembro. O indicador abrange famílias com renda de um a 40 salários mínimos. 🔷 Canal 562 ClaroTV+ Canal 562 Sky Canal 592 Vivo Canal 187 Oi Operadoras regionais 🔷 TV SINAL ABERTO: parabólicas canal 562 🔷 ONLINE: www.timesbrasil.com.br YouTube 🔷 FAST Channels: Samsung TV Plus, LG Channels, TCL Channels, Pluto TV, Roku, Zapping Novos Streamings Maiores Audiências Mega-Sena já distribuiu mais de R$ 3,7 bilhões em prêmios em 2026; 26 apostas levaram a bolada principal Quer parar de usar o Muse no WhatsApp? Veja passo a passo para desativar o agente ‘Dunesday’ quebrou recordes de bilheteria nos Estados Unidos, mas não correspondeu às expectativas dos analistas Governadora do DF se reúne com servidores do BRB nesta quarta-feira (23) para detalhar plano de recuperação STF encerra 2026 sem decisões sobre diretor da PF e vínculos de ministros com o Banco Master",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "IPCA-15: prévia da inflação sobe 0,67% em dezembro | G1",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/23/ipca-15-previa-da-inflacao-sobe-067percent-em-dezembro.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Wed, 23 Dec 2026 12:00:32 GMT",
+          "trecho": "Adicione o g1 aos Favoritos do Google Adicionar O resultado representa uma alta de 0,45 ponto percentual (p.p.) em relação à taxa de novembro, quando a prévia da inflação foi de 0,22%. Com o resultado, o IPCA-15 encerrou 2026 com alta acumulada de 5,08%. - 🎯 Com isso, o indicador segue acima do teto da meta de inflação estabelecida pelo Conselho Monetário Nacional (CMN). Para 2026, a meta central é de 3%, com limite máximo de 4,5%. [...] Já o IPCA-E, que corresponde ao IPCA-15 acumulado no trimestre, ficou em 1,21%. Em dezembro de 2025, a prévia da inflação havia sido de 0,25%. Alimentação e bebidas registrou a maior alta de preços em dezembro (1,34%). Dos nove grupos pesquisados, apenas Artigos de residência apresentou queda (-0,35%). Juntos, Alimentação e bebidas, Transportes e Habitação responderam por cerca de 82% da inflação do mês. Veja a variação mensal dos preços por grupos: [..",
+          "completo": "Adicione o g1 aos Favoritos do Google Adicionar O resultado representa uma alta de 0,45 ponto percentual (p.p.) em relação à taxa de novembro, quando a prévia da inflação foi de 0,22%. Com o resultado, o IPCA-15 encerrou 2026 com alta acumulada de 5,08%. - 🎯 Com isso, o indicador segue acima do teto da meta de inflação estabelecida pelo Conselho Monetário Nacional (CMN). Para 2026, a meta central é de 3%, com limite máximo de 4,5%. Já o IPCA-E, que corresponde ao IPCA-15 acumulado no trimestre, ficou em 1,21%. Em dezembro de 2025, a prévia da inflação havia sido de 0,25%. Alimentação e bebidas registrou a maior alta de preços em dezembro (1,34%). Dos nove grupos pesquisados, apenas Artigos de residência apresentou queda (-0,35%). Juntos, Alimentação e bebidas, Transportes e Habitação responderam por cerca de 82% da inflação do mês. Veja a variação mensal dos preços por grupos: - Alimentação e bebidas: 1,34% - Habitação: 0,65% - Artigos de residência: -0,35% - Vestuário: 0,69% - Transportes: 0,78% - Saúde e cuidados pessoais: 0,30% - Despesas pessoais: 0,47% - Educação: 0,01% - Comunicação: 0,15% \\ Reportagem em atualização Preço do tomate dispara no Brasil — Foto: Reprodução/TV Globo",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "José Paulo Kupfer: IPCA-15 fecha 2026 acima do teto e leva pressões sobre preços para 2027",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPU04xN1pOdUdtcGNVc25iVlg2dDlKWDVkRkhnWEw4Uy16VE11dG54eEhLV2o3Ym5ncWxZa1RwY1Zja0g0R2hjOGlEWGI2Y3BnUk4tY2wxWFBxQ1J2MU9KWFUwbWxNd2pWM1pLaFRFMno4eU5qU2VVRTY4VFZObHR6a0JRYXo2cjdyaWptejRMTVkwejN6bzdJNHA0WU5JdlJiN0ZzalBfR0dKNVFDOTFGN21qRENSMHhTd3Z0RFduNWpwRzFRTTMzWjFUOHY5QkUxM3c?oc=5",
+          "dominio": "economia.uol.com.br",
+          "data": "2026-12-23",
+          "trecho": "José Paulo Kupfer: IPCA-15 fecha 2026 acima do teto e leva pressões sobre preços para 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "IPCA-15 anualizado é o mais alto em 4 anos e pressão deve continuar em 2027",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTzNFUVV5N3hsLWN2Q1ZMaHdTTGI0bmFuN2NteFZDc0lxZWJtSjB2R3Iwb21sYVlZQzZkOC1pMmRibDltbEtxT0p6VUNxY0FWVFVVRDd6cUVWM092aV9Nd3U3eXoxVDZ6NDh6ZkJDaXluQ1pzcG4zdHFfM2JsV1VxUHlDNTVNV2tHSFNnYkJnTXg1czd3ckphQlNMNzhGWE5ET1dhU0t2cWRZbXpfOEs1d0hWV3XSAboBQVVfeXFMTWtRN2tLdEk3aVNDUVdod2xrUkdUbE0wVElkNXlSckhLaUhnZUZtSURvWE5VM3d6ckRiZGhNel9IRHdYTFU4N2FsMjgxOEIxT1RZTUIxeUlaLWdGNGxvR0c2ZXFaVUFxbkpHdWxWNk1SR2dsNTBLSHRqeWZ1Y3J4WWYzTkZPVkFFeGlsVFFtWXhkQmZIc2R5UExXRTBoU3lzQ2U1el94T1RJLU9vcXVERzBKSzJEQjIwOTdR?oc=5",
+          "dominio": "infomoney.com.br",
+          "data": "2026-12-23",
+          "trecho": "IPCA-15 anualizado é o mais alto em 4 anos e pressão deve continuar em 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Alimentos pressionam em dezembro e IPCA-15 em 12 meses fecha 2026 em 5,08%",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPX1hkcWhpTVg0a1BRNlF0SWFYbFRQb282M2kxZ1ZRLWprb2I5V1BhUlprX3FpZl9DOC1TaEM2bHR1SGRveXFId3lwbGVOR0dGeG1vTXRmTXRYUm9qdC1XREZmLVVmYVZ6clBuMHhHdldTNUxaWnZ0c2xqNlFDUXdSQVBSMmxzM0J1d2Y5U2RjMXAzUFQ5WWpEMzFkcGNQYjNYX18xLTRNajJ3aUVtX2ZWWldzTVpyRXhkS0c3Wml6TE9Fcm5TYzlDY3ZteDRNaW1WZmRSZGNaaHFhRkJMNmgtZ1QwbE5PVmM?oc=5",
+          "dominio": "terra.com.br",
+          "data": "2026-12-23",
+          "trecho": "Alimentos pressionam em dezembro e IPCA-15 em 12 meses fecha 2026 em 5,08%",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Inflação sobe e fecha o ano acima do teto definido pelo BC",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTjBIakVpb0NNb3NSc2pwWE9RMDBZdFFmRGd6QnJjQ0xLQnFocnoxZGtTdDFXcEZmZXFsNkRPd3FXSk8wTGxhb1dPMklYbTdIWW94MGJ1NURfZnNrS3NDZmUwSEYwX0I1dzZYQU9QNnJPckR3RFdZV29hdHpwNFlVaTRmeEZFUQ?oc=5",
+          "dominio": "correiodobrasil.com.br",
+          "data": "2026-12-23",
+          "trecho": "Inflação sobe e fecha o ano acima do teto definido pelo BC",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 15,
+      "_pauta": "G261223-4",
+      "_dia": "2026-12-23T18:37:24.813Z"
+    },
+    {
+      "manchete": "Rússia faz mega-ataque a Kiev e sul da Ucrânia horas antes de cessar-fogo de Natal; 19 morrem",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONE00YUdFTlU2U1lfZGR5cW1QTlZPNVU1dmNmQkxnQ0NVaWY3NWFCeWdyYzk4NXFHWFF4LU51YjdZd1ROLUFWOENJX2xWZEcwZ0hxTGJOMzh5dk9EaXg2NnJUVF9IcU40Vk82QWVEY3REXzBfNzVHMnRKYldvVU1LVjhnQVlIVUlBWWEtWWNncGF2SHB1STRITV95M1hpWmVQd1RybTlMRFFkb1pSQlpRRHBmSzFkMWRMSHZVSnl5SW56cVJfRTVlb9IB1wFBVV95cUxPRHo0Tk50ckFaSjJoSXgwdXpzellSRDBRX19sZ0dqbWpjbzBhQzB3WG56Wi1UVjd4bHhNU0lnbnNha25XeDFXQmRuRkQwd3hnTGZua1ZJczFrUmFiWnBlTGM5dUNDbkRRUmxvVG9TbWY4WjZfVGo3RDNpalhxV2lpaHB2RTlRTGJoTzBuQWFUaDh6ZnF1amZHak5pOTIwc1pHRS1jeDlGUldUNFQtUjI4bXNmT2lRcjBhYXd1cjd0RFhRSFZXX0FIZ01ieXYxZEEwU05PQVZiWQ?oc=5",
+      "assunto": "Rússia faz mega-ataque a Kiev horas antes de cessar-fogo",
+      "editoria": "mundo",
+      "nota": 9,
+      "violencia": true,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Rússia realizou ataques com mísseis e drones contra a Ucrânia horas antes de um cessar-fogo de Natal, resultando em mortes e danos à infraestrutura de energia.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "Folha"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Cinco pessoas morreram em Kiev e quatro no sul do país, segundo o G1.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O total de mortes chegou a ao menos 19, segundo a Folha de S.Paulo.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Folha"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O presidente ucraniano Volodimir Zelensky criticou os ataques e afirmou que a Rússia lançou mais de 30 mísseis e mais de 140 drones.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A Rússia realizou bombardeios contra a Ucrânia horas antes do início de uma trégua de Natal mediada pelos Estados Unidos, causando mortes e interrupções no fornecimento de energia elétrica.",
+        "ressalvas": "Há divergência no número total de vítimas relatado pelas fontes (5 em Kiev e 4 no sul, totalizando 9 segundo uma fonte; ao menos 19 no total segundo outra).",
+        "lados": "",
+        "data_do_fato": "23/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas matérias recentes e oficiais sobre o conflito na Ucrânia.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Rússia ataca Kiev com mísseis horas antes do início de trégua de Natal; 5 morrem | G1",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/23/russia-ataca-kiev-com-misseis-poucas-horas-antes-do-inicio-de-tregua-de-natal.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Wed, 23 Dec 2026 13:15:55 GMT",
+          "trecho": "Mulher recolhe destroços que atingiram área de sonecas de uma creche em Kiev durante um bombardeio da Rússia à capital ucraniana, em 23 de dezembro de 2026. — Foto: Thomas Peter/ Reuters Adicione o g1 aos Favoritos do Google Adicionar A poucas horas de um breve cessar-fogo de Natal, a Rússia atacou a Ucrânia na madrugada de quarta-feira (23), bombardeios que provocaram cinco mortes em Kiev e quatro no sul do país, além de importantes interrupções no fornecimento de energia elétrica. [...] As autoridades da capital relataram um \"ataque de mísseis em larga escala\". \"Na véspera do cessar-fogo acordado para o Natal, a Rússia demonstra uma crueldade absolutamente insana e uma disposição de destruir vidas\", criticou o presidente ucraniano, Volodimir Zelensky. O chefe de Estado afirmou que a Rússia lançou mais de 30 mísseis balísticos e de cruzeiro e mais de 140 drones contra várias cidades do ",
+          "completo": "Mulher recolhe destroços que atingiram área de sonecas de uma creche em Kiev durante um bombardeio da Rússia à capital ucraniana, em 23 de dezembro de 2026. — Foto: Thomas Peter/ Reuters Adicione o g1 aos Favoritos do Google Adicionar A poucas horas de um breve cessar-fogo de Natal, a Rússia atacou a Ucrânia na madrugada de quarta-feira (23), bombardeios que provocaram cinco mortes em Kiev e quatro no sul do país, além de importantes interrupções no fornecimento de energia elétrica. A breve trégua, que deve começar na noite de quarta-feira, é a primeira das três estabelecidas entre Moscou, Kiev e Washington por ocasião das festas de fim de ano, quase cinco anos após o início da invasão russa. Após mais uma noite de bombardeios, as equipes de resgate anunciaram que encontraram dois corpos entre os escombros em Kiev. Vinte pessoas ficaram feridas na onda de ataques, que começou na noite de terça-feira. As autoridades da capital relataram um \"ataque de mísseis em larga escala\". \"Na véspera do cessar-fogo acordado para o Natal, a Rússia demonstra uma crueldade absolutamente insana e uma disposição de destruir vidas\", criticou o presidente ucraniano, Volodimir Zelensky. O chefe de Estado afirmou que a Rússia lançou mais de 30 mísseis balísticos e de cruzeiro e mais de 140 drones contra várias cidades do país. \"Os bombardeios inimigos danificaram a infraestrutura energética em Kiev. Neste momento, há cortes emergenciais de energia em toda a capital\", informou a operadora privada DTEK no Facebook. Segundo a empresa, 330.000 residências ficaram sem energia elétrica na capital ucraniana. \\- Tréguas - A Ucrânia, por sua vez, lançou centenas de drones contra a Rússia durante a noite. O Ministério da Defesa russo afirmou que derrubou 852 drones ucranianos em quase 20 regiões. O ministério russo afirmou que as forças de Moscou atacaram \"empresas do complexo militar-industrial\" da Ucrânia, assim como instalações de energia e \"embarcações usadas em benefício das Forças Armadas ucranianas\". Com a mediação dos Estados Unidos, Rússia e Ucrânia aceitaram três breves tréguas por ocasião das festas de fim de ano: de 24 a 26 de dezembro para o Natal, de 31 de dezembro a 2 de janeiro para o Ano-Novo e de 6 a 8 de janeiro para o Natal ortodoxo, que segue outro calendário. A primeira das três tréguas deve começar nesta quarta-feira, às 21h01 GMT (18h01 de Brasília). Zelensky enfatizou que \"é muito importante que tudo corra bem\", após conversar por telefone com o presidente americano Donald Trump. \\- Zaporizhzhia bombardeada - O Exército russo intensificou nas últimas semanas os bombardeios contra Zaporizhzhia, cidade ucraniana de 700.000 habitantes, que fica a 20 km do flanco sul da linha de frente. Na manhã desta quarta-feira, uma mulher e as duas filhas, de 11 e 13 anos, morreram na cidade em um ataque de drone, informou a polícia. Uma quarta pessoa faleceu em um posto de gasolina em Zaporizhzhia, segundo o governador, Mykhailo Semikin. Volodimir Zelensky disse na segunda-feira que a Rússia pretende \"dividir Zaporizhzhia em duas\", destruindo todas as pontes da cidade à margem do rio Dniepre. Segundo o Comando Sul do Exército ucraniano, a Rússia quintuplicou nos últimos meses os ataques com drones e mísseis contra a cidade. Em uma reunião exibida na televisão no início de dezembro, o chefe do Estado-Maior do Exército russo, general Valery Gerasimov, apresentou ao presidente Vladimir Putin um plano para tomar Zaporizhzhia nos próximos meses. bur-pop/avl/pb/fp",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Rússia aumenta ataques à Ucrânia e mata ao menos 19 antes de trégua de Natal",
+          "url": "https://www1.folha.uol.com.br/mundo/2026/12/russia-intensifica-ataques-a-ucrania-e-mata-ao-menos-14-antes-de-tregua-de-natal.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Wed, 23 Dec 2026 11:00:00 GMT",
+          "trecho": "Ofensiva contra instalações energéticas e logísticas deixa moradores da capital Kiev sem acesso a água e luz.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 16,
+      "_pauta": "G261223-4",
+      "_dia": "2026-12-23T18:37:24.813Z"
+    },
+    {
+      "manchete": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
+      "assunto": "Governo publica decreto que fixa novo valor do salário mínimo",
+      "editoria": "economia",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Ministério do Planejamento e Orçamento confirmou que o salário mínimo em 2027 será fixado em R$ 1.743.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "correiodamanha.com.br",
+              "sincovaganoticias.com.br",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O novo valor representa um reajuste de R$ 122 em relação ao salário mínimo atual de R$ 1.621.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "correiodamanha.com.br",
+              "sincovaganoticias.com.br",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O decreto presidencial que oficializará o reajuste deve ser publicado antes do Natal.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "correiodamanha.com.br",
+              "sincovaganoticias.com.br",
+              "UOL"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O cálculo considera o INPC de novembro e o crescimento real do PIB de dois anos anteriores.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "correiodamanha.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Segundo o Ministério do Planejamento e Orçamento, o salário mínimo será fixado em R$ 1.743 a partir de janeiro de 2027, com reajuste de R$ 122 em relação ao valor atual de R$ 1.621.",
+        "ressalvas": "O decreto presidencial oficializando o valor ainda seria publicado.",
+        "lados": "",
+        "data_do_fato": "18/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias encontradas e é recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Ministério do Orçamento confirma salário mínimo de R$ 1.743 em 2027 | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/noticias/ministerio-do-orcamento-confirma-salario-minimo-de-r-1-743-em-2027",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Fri, 18 Dec 2026 12:19:57 GMT",
+          "trecho": "Ministério do Orçamento confirma salário mínimo de R$ 1.743 em 2027 Decreto será publicado nos próximos dias para fixar o novo valor; cálculo considera INPC de novembro Vitória Queiroz, da CNN Brasil, em Brasília O Ministério do Planejamento e Orçamento confirmou à CNN nesta sexta-feira (18) que o salário mínimo de 2027 deve ser fixado em R$ 1.743. Com isso, haverá um reajuste de R$ 122 em relação ao salário mínimo de 2026, que foi fixado em R$ 1.621. [...] Nos próximos dias, a Casa Civil publicará um decreto para formalizar o novo valor do salário mínimo. Em 2025, o decreto foi publicado em 23 de dezembro. O cálculo do salário mínimo considera o INPC (Índice Nacional de Preços ao Consumidor) de novembro, que avançou 0,41% no mês e 4,89% em 12 meses. O valor também considera o índice de crescimento real do Produto Interno Bruto (PIB) dos dois anos anteriores. No caso de 2027, vale o PIB ",
+          "completo": "Ministério do Orçamento confirma salário mínimo de R$ 1.743 em 2027 Decreto será publicado nos próximos dias para fixar o novo valor; cálculo considera INPC de novembro Vitória Queiroz, da CNN Brasil, em Brasília O Ministério do Planejamento e Orçamento confirmou à CNN nesta sexta-feira (18) que o salário mínimo de 2027 deve ser fixado em R$ 1.743. Com isso, haverá um reajuste de R$ 122 em relação ao salário mínimo de 2026, que foi fixado em R$ 1.621. Nos próximos dias, a Casa Civil publicará um decreto para formalizar o novo valor do salário mínimo. Em 2025, o decreto foi publicado em 23 de dezembro. O cálculo do salário mínimo considera o INPC (Índice Nacional de Preços ao Consumidor) de novembro, que avançou 0,41% no mês e 4,89% em 12 meses. O valor também considera o índice de crescimento real do Produto Interno Bruto (PIB) dos dois anos anteriores. No caso de 2027, vale o PIB de 2025, cujo avanço foi revisado para 2,5%. Inicialmente, o PLOA (Projeto de Lei Orçamentária Anual) de 2027 enviado ao Congresso Nacional em agosto previa um salário mínimo de R$ 1.741. Após o INPC de novembro, o Ministério do Planejamento refez os cálculos e revisou o valor do mínimo para R$ 1.743.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Governo fixa salário mínimo em 970 euros em 2027 | Ativos.pt",
+          "url": "https://www.ativos.pt/blog/governo-fixa-salario-minimo-em-970-euros-em-2027",
+          "dominio": "ativos.pt",
+          "data": "Sat, 19 Dec 2026 07:30:00 GMT",
+          "trecho": "Governo fixa salário mínimo em 970 euros em 2027 Abrir Conta O Governo aprovou o aumento do salário mínimo nacional para 970 euros em 2027. A decisão, tomada em Conselho de Ministros, acrescenta 50 euros ao valor atualmente fixado nos 920 euros e foi anunciada pelo ministro da Presidência, António Leitão Amaro. [...] A medida abrange os trabalhadores abrangidos pelo salário mínimo nacional e é apresentada pelo Executivo como um reforço do rendimento dos salários mais baixos. A atualização é sustentada pelo acordo tripartido alcançado em Concertação Social. O valor representa um aumento de 50 euros face aos atuais 920 euros. [...] O que foi anunciado pelo Governo - aumento do salário mínimo nacional em 50 euros; - fixação do novo valor em 970 euros para 2027; - reforço do mínimo de existência no IRS através do Orçamento do Estado para 2027. O Executivo considera que a medida melhora o ren",
+          "completo": "Governo fixa salário mínimo em 970 euros em 2027 Equipa Ativos.pt Equipa Ativos.pt Redação Escolha-nos como fonte Governo fixa salário mínimo em 970 euros em 2027 XTB 0% de comissões em Ações e ETFs Investe com uma corretora regulada e de confiança. Abrir Conta O Governo aprovou o aumento do salário mínimo nacional para 970 euros em 2027. A decisão, tomada em Conselho de Ministros, acrescenta 50 euros ao valor atualmente fixado nos 920 euros e foi anunciada pelo ministro da Presidência, António Leitão Amaro. A medida abrange os trabalhadores abrangidos pelo salário mínimo nacional e é apresentada pelo Executivo como um reforço do rendimento dos salários mais baixos. A atualização é sustentada pelo acordo tripartido alcançado em Concertação Social. O valor representa um aumento de 50 euros face aos atuais 920 euros. Salário mínimo sobe 50 euros em 2027 A decisão do Governo eleva o salário mínimo nacional dos atuais 920 euros para 970 euros. O aumento corresponde a 50 euros mensais no valor bruto de referência. António Leitão Amaro afirmou, após a reunião do Conselho de Ministros, que a atualização completa um aumento de 150 euros em três anos e equivale a uma subida de 18% desde o início de funções do atual Governo. O ministro enquadrou a medida como um reforço do rendimento dos trabalhadores com salários mais baixos, sobretudo daqueles que se encontram numa situação económica mais vulnerável. Elemento Valor ou condição --- --- Salário mínimo atual 920 euros Salário mínimo em 2027 970 euros Aumento previsto 50 euros Enquadramento Acordo tripartido em Concertação Social Salário mínimo em Portugal depende de portaria Em Portugal, o salário mínimo nacional é definido por portaria do Governo, depois de ouvidos os parceiros sociais. A decisão política anunciada em Conselho de Ministros terá de ser concretizada através desse instrumento legal. A Concertação Social reúne o Governo, as organizações sindicais e as confederações empresariais. O acordo tripartido referido pelo Executivo constitui a base negocial para a atualização agora anunciada para 2027. O valor de 970 euros aplica-se ao salário mínimo nacional. O montante efetivamente recebido por cada trabalhador pode variar em função de descontos, retenções e outras componentes remuneratórias previstas no contrato de trabalho. Impacto no IRS e no rendimento líquido Além do aumento do salário mínimo, o Governo indicou que o Orçamento do Estado para 2027 prevê uma atualização do mínimo de existência. Esta alteração deverá ser articulada com o aumento dos salários mais baixos, para garantir que os trabalhadores abrangidos não pagam IRS nas condições aplicáveis a esse mecanismo. O mínimo de existência estabelece um patamar de rendimento abaixo do qual a tributação em IRS é limitada ou não ocorre, de acordo com as regras fiscais em vigor. A referência feita pelo Governo não detalha, no anúncio, o novo valor nem todas as condições de aplicação. Por esse motivo, o aumento do salário mínimo bruto não deve ser confundido automaticamente com um aumento de igual montante no salário líquido. O valor final recebido depende da regulamentação fiscal, da situação familiar, do número de dependentes e dos descontos aplicáveis. O que muda para os trabalhadores Para quem recebe atualmente o salário mínimo nacional, a passagem de 920 para 970 euros representa um aumento bruto mensal de 50 euros, quando a medida entrar em vigor em 2027. A diferença entre o aumento bruto e o valor líquido dependerá das regras de descontos para a Segurança Social e de IRS aplicáveis ao trabalhador. A referência ao mínimo de existência indica que o Governo pretende preservar a isenção de IRS para os rendimentos abrangidos, mas a confirmação depende do texto final das normas orçamentais e regulamentares. A atualização também poderá ter efeitos sobre referências remuneratórias que estejam legalmente ligadas ao salário mínimo nacional. No entanto, o anúncio divulgado não especifica quais os contratos, prestações ou valores que poderão ser alterados em consequência da subida. O que foi anunciado pelo Governo A decisão contém três elementos centrais: - aumento do salário mínimo nacional em 50 euros; - fixação do novo valor em 970 euros para 2027; - reforço do mínimo de existência no IRS através do Orçamento do Estado para 2027. O Executivo considera que a medida melhora o rendimento dos trabalhadores com remunerações mais baixas. A sua concretização dependerá agora da portaria que fixa o salário mínimo e das normas fiscais aprovadas para 2027. Conclusão O Governo aprovou a subida do salário mínimo nacional para 970 euros em 2027, mais 50 euros do que o valor atualmente em vigor. A medida é apresentada como parte de um aumento acumulado de 150 euros em três anos e será acompanhada, segundo o Executivo, por um reforço do mínimo de existência no IRS. Até à publicação da portaria e da legislação orçamental aplicável, permanecem por confirmar os detalhes formais da entrada em vigor e o impacto exato no salário líq",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Governo confirma salário mínimo de R$ 1.743 para 2027; decreto deve ser assinado antes do Natal",
+          "url": "https://www.correiodamanha.com.br/economia/2026/12/344780-governo-confirma-salario-minimo-de-rs-1-743-para-2027-decreto-deve-ser-assinado-antes-do-natal.html",
+          "dominio": "correiodamanha.com.br",
+          "data": "Fri, 18 Dec 2026 14:32:00 GMT",
+          "trecho": "O governo federal confirmou que o salário mínimo será de R$ 1.743 a partir de janeiro de 2027. O novo valor representa um reajuste de R$ 122, equivalente a aproximadamente 7,5% em relação ao piso atual, de R$ 1.621. A confirmação foi feita pelo Ministério do Planejamento e Orçamento nesta sexta-feira (18). O novo piso deverá entrar em vigor em 1º de janeiro. O decreto presidencial que oficializará o reajuste deve ser publicado no Diário Oficial da União antes do Natal. [...] Aumento terá impacto em benefícios sociais Segundo dados citados pelo Ministério do Planejamento, aproximadamente 33,2 milhões de trabalhadores ocupados recebem um salário mínimo mensalmente. Quando o novo valor será pago O salário mínimo de R$ 1.743 começa a valer em janeiro de 2027. Para os trabalhadores que recebem mensalmente, o primeiro pagamento com o reajuste será feito em fevereiro, referente ao salário do mê",
+          "completo": "O governo federal confirmou que o salário mínimo será de R$ 1.743 a partir de janeiro de 2027 . O novo valor representa um reajuste de R$ 122, equivalente a aproximadamente 7,5% em relação ao piso atual, de R$ 1.621 . A confirmação foi feita pelo Ministério do Planejamento e Orçamento nesta sexta-feira (18). O novo piso deverá entrar em vigor em 1º de janeiro. O decreto presidencial que oficializará o reajuste deve ser publicado no Diário Oficial da União antes do Natal . Como foi calculado o reajuste O cálculo considera a política de valorização do salário mínimo, que combina a inflação acumulada em 12 meses até novembro, medida pelo Índice Nacional de Preços ao Consumidor (INPC), com o crescimento do Produto Interno Bruto (PIB) de dois anos antes, respeitado o limite de ganho real previsto nas regras fiscais. O INPC acumulou alta de 4,89% nos 12 meses encerrados em novembro de 2026. Já o PIB brasileiro de 2025 teve seu crescimento revisado pelo Instituto Brasileiro de Geografia e Estatística (IBGE) para 2,5%, percentual que corresponde ao limite de aumento real considerado no cálculo. Com esses indicadores, o reajuste calculado chega a aproximadamente 7,53%, elevando o salário mínimo dos atuais R$ 1.621 para R$ 1.743. Aumento terá impacto em benefícios sociais O reajuste não afeta apenas os trabalhadores que recebem o piso nacional. O novo valor também serve de referência para benefícios previdenciários e assistenciais, como aposentadorias e pensões do INSS vinculadas ao mínimo e o Benefício de Prestação Continuada (BPC). O aumento também repercute no abono salarial do PIS/Pasep, no valor mínimo do seguro-desemprego e nas contribuições previdenciárias dos microempreendedores individuais (MEIs). Segundo dados citados pelo Ministério do Planejamento, aproximadamente 33,2 milhões de trabalhadores ocupados recebem um salário mínimo mensalmente. Quando o novo valor será pago O salário mínimo de R$ 1.743 começa a valer em janeiro de 2027. Para os trabalhadores que recebem mensalmente, o primeiro pagamento com o reajuste será feito em fevereiro, referente ao salário do mês de janeiro.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro; decreto deve sair antes do Natal - Sincovaga Notícias",
+          "url": "https://www.sincovaganoticias.com.br/governo-confirma-salario-minimo-de-r-1-743-a-partir-de-janeiro-decreto-deve-sair-antes-do-natal",
+          "dominio": "sincovaganoticias.com.br",
+          "data": "Fri, 18 Dec 2026 17:33:42 GMT",
+          "trecho": "- O salário mínimo será de R$ 1.743 a partir de janeiro de 2027, com pagamento em fevereiro. O reajuste será de R$ 122, ou 7,52%. - O reajuste considera a inflação e o crescimento do PIB, com limite de 2,5% para o aumento real. A regra busca conter o impacto nas contas públicas. - O salário mínimo serve de referência para 62,6 milhões de brasileiros. Segundo o Dieese, o reajuste terá impacto anual estimado de R$ 48,6 bilhões na Previdência. [...] Governo confirma salário mínimo de R$ 1.743 a partir de janeiro O Ministério do Planejamento e Orçamento confirmou que o salário mínimo a partir de janeiro de 2027, com pagamento em fevereiro, será de R$ 1.743. O decreto presidencial que confirma o valor deve ser publicado antes do Natal. Em 2025, o decreto foi publicado em 23 de dezembro. Atualmente, o salário mínimo está em R$ 1.621, após um reajuste de 6,79% concedido neste ano.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro de 2027 – RedeTV! Evoluindo com você",
+          "url": "https://www.redetv.uol.com.br/governo-confirma-salario-minimo-de-r-1-743-a-partir-de-janeiro-de-2027",
+          "dominio": "redetv.uol.com.br",
+          "data": "Fri, 18 Dec 2026 16:11:12 GMT",
+          "trecho": "Governo confirma salário mínimo de R$ 1.743 a partir de janeiro de 2027 O Ministério do Planejamento e Orçamento confirmou que o salário mínimo em janeiro de 2027, com pagamento em fevereiro, será de R$ 1.743. O decreto presidencial que oficializa o valor deve sair antes do Natal — em 2025, a publicação ocorreu em 23 de dezembro. Atualmente, o piso nacional está em R$ 1.621, após reajuste de 6,79% neste ano. Para 2027, a alta será de R$ 122, o equivalente a 7,52%. [...] A partir de 1º de janeiro de 2027, com a jornada de 42 horas, o valor hora será de R$ 8,30. A partir de 16 de dezembro de 2027, a jornada passará a 40 horas semanais, com divisor de horas de 200, o que elevará o valor hora do salário mínimo para R$ 8,72”, informou o Dieese em nota técnica. Segundo dados divulgados em maio pelo órgão, o mínimo serve de referência para 62,6 milhões de pessoas no Brasil, com impacto estimado",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 21,
+      "_pauta": "G261224-5",
+      "_dia": "2026-12-24T18:37:16.776Z"
+    },
+    {
+      "manchete": "Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis, entenda",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/25/bolsa-familia-2027-muda-calendario-para-pagamento-em-quatro-dias-uteis-entenda.ghtml",
+      "assunto": "Bolsa Família 2027 muda calendário para pagamento em quatro dias",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O governo federal divulgou o calendário de pagamentos do Bolsa Família para 2027, que será realizado em quatro dias úteis a partir da terceira semana de cada mês, segundo o Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS).",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              6,
+              7,
+              8,
+              9
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "g1",
+              "UOL",
+              "otempo.com.br",
+              "ig.com.br"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "Em janeiro e fevereiro, o pagamento terá cronograma diferente para dar tempo à transição operacional e às adaptações dos sistemas.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2,
+              8
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Para ter direito ao programa, a renda mensal por pessoa da família deve ser de até R$ 218.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "tupi.fm",
+              "clicrbs.com.br",
+              "opopularjornal.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O governo federal divulgou o calendário de pagamentos do Bolsa Família para 2027, mudando para quatro dias úteis a partir da terceira semana de cada mês, segundo o Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS).",
+        "ressalvas": "Janeiro e fevereiro contarão com um cronograma diferenciado de transição operacional.",
+        "lados": "",
+        "data_do_fato": "23/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplas fontes recentes (incluindo GZH e manchetes de veículos consolidados), detalhando a mudança oficial do calendário do Bolsa Família para 2027 divulgada pelo MDS.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Bolsa Família de 2027 pode ser pago em 3 a 4 dias a partir de janeiro, em vez dos 10 dias úteis de hoje, mas as novas datas ainda dependem de portaria - Super Rádio Tupi",
+          "url": "https://www.tupi.fm/economia/bolsa-familia-2027-pode-ser-pago-3-4",
+          "dominio": "tupi.fm",
+          "data": "Sat, 19 Dec 2026 11:07:00 GMT",
+          "trecho": "Economia Bolsa Família de 2027 pode ser pago em 3 a 4 dias a partir de janeiro, em vez dos 10 dias úteis de hoje, mas as novas datas ainda dependem de portaria MDS avalia encurtar a janela de pagamentos após testes no fim de 2026; valores e regras de entrada continuam iguaisFila de pessoas na calçada em frente a uma lotérica de bairro em uma manhã de sol [...] O Bolsa Família pode mudar de ritmo em 2027. O Ministério do Desenvolvimento e Assistência Social (MDS) estuda pagar o benefício em 3 a 4 dias a partir de janeiro, no lugar da janela de 10 dias úteis usada hoje. A proposta ainda não é oficial: as datas de janeiro só valem depois que o ministério publicar a portaria com o novo calendário. [...] O que não muda para quem recebe A regra de proteção também segue: a família cuja renda passa da linha de R$ 218 pode continuar no programa por até 24 meses, recebendo metade do benefício. Qua",
+          "completo": "Economia Bolsa Família de 2027 pode ser pago em 3 a 4 dias a partir de janeiro, em vez dos 10 dias úteis de hoje, mas as novas datas ainda dependem de portaria MDS avalia encurtar a janela de pagamentos após testes no fim de 2026; valores e regras de entrada continuam iguaisFila de pessoas na calçada em frente a uma lotérica de bairro em uma manhã de sol O Bolsa Família pode mudar de ritmo em 2027. O Ministério do Desenvolvimento e Assistência Social (MDS) estuda pagar o benefício em 3 a 4 dias a partir de janeiro, no lugar da janela de 10 dias úteis usada hoje. A proposta ainda não é oficial: as datas de janeiro só valem depois que o ministério publicar a portaria com o novo calendário. O que o MDS estuda para o calendário de 2027 A ideia, defendida pelo ministro Wellington Dias, é concentrar os depósitos em poucos dias seguidos. Hoje o repasse é escalonado pelo último dígito do NIS, o Número de Identificação Social, e cada grupo de beneficiários recebe em um dia diferente ao longo de duas semanas. Pelo que foi divulgado até agora, a mudança mexe apenas nas datas de pagamento. Os critérios para entrar no programa e os valores dos benefícios seguem os mesmos. Como funciona o pagamento hoje Pelo calendário operacional do programa em 2026, de janeiro a novembro o dinheiro cai nos últimos 10 dias úteis do mês . Em janeiro de 2026, por exemplo, a janela foi de 19 a 30 de janeiro. Dezembro é a exceção: a janela começou mais cedo e correu de 10 a 23 de dezembro, antes do Natal. Cédulas de real sobre a mesa da cozinha com um calendário de parede desfocado ao fundo Esse modelo existe para espalhar o movimento. Com cerca de 19,02 milhões de famílias atendidas, a escala evita que todo mundo procure lotéricas, agências da Caixa e o aplicativo no mesmo dia. Quais testes embasam a mudança? O governo avalia os resultados de testes feitos entre outubro e dezembro de 2026. Um deles ocorreu no Acre: em dezembro, mais de 127 mil famílias do estado receberam no mesmo dia, sem seguir o final do NIS. O repasse somou R$ 105,4 milhões, já com os adicionais para crianças, gestantes e mães que amamentam. Celular com a tela acesa sobre uma mesa de madeira ao lado de uma carteira marrom e uma caneca A experiência de pagar todo mundo em um único dia também ensinou o que evitar. Esse formato foi usado de forma excepcional e perdeu força depois de filas em lotéricas e de instabilidade no Caixa Tem, o aplicativo usado para movimentar o benefício. Por que 3 a 4 dias, e não um só? A proposta de 2027 fica no meio do caminho. Encurtar de 10 dias úteis para 3 ou 4 dias reduz a distância entre o primeiro e o último beneficiário a receber, sem repetir a sobrecarga de um pagamento concentrado em 24 horas. Na prática, o desenho final ainda não foi divulgado. Não se sabe se a ordem pelo último dígito do NIS continua dentro dos novos dias nem em que parte do mês a janela vai ficar. O que não muda para quem recebe Os valores são definidos na lei que recriou o Bolsa Família em 2023, a Lei 14.601. Tem direito a família com renda de até R$ 218 por pessoa por mês. O cálculo começa com R$ 142 por integrante, e um complemento garante pelo menos R$ 600 por família. Em cima disso entram os adicionais: - R$ 150 por criança de 0 a 7 anos incompletos; - R$ 50 por gestante ou nutriz, a mãe que amamenta; - R$ 50 por criança de 7 a 12 anos incompletos ou adolescente de 12 a 18 anos incompletos. A regra de proteção também segue: a família cuja renda passa da linha de R$ 218 pode continuar no programa por até 24 meses, recebendo metade do benefício. Quando sai o calendário oficial do Bolsa Família? Ainda não há data. A lei diz que o benefício é pago todo mês na forma definida em regulamento, e cabe ao MDS publicar a portaria com o calendário de 2027. Até lá, as datas de janeiro que circulam são apenas estimativas. O caminho mais seguro é conferir o dia do depósito no aplicativo Bolsa Família ou no Caixa Tem, que mostram a data de cada pagamento, e manter o Cadastro Único atualizado no CRAS da cidade para não ter o benefício bloqueado. CadÚnico desatualizado pode bloquear o Bolsa Família: quem precisa ir ao CRAS até 10 de dezembro➔ Siga nossas redes sociais, fique bem informado e ainda confira conteúdos exclusivos!",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Bolsa Família: calendário de 2027 já está disponível; veja regras e valores | GZH",
+          "url": "https://gauchazh.clicrbs.com.br/viral/noticia/2026/12/bolsa-familia-calendario-de-janeiro-e-2027-deve-sair-em-breve-veja-regras-e-valores-cmy08hgr800ub012vadqggov3.html",
+          "dominio": "gauchazh.clicrbs.com.br",
+          "data": "Wed, 23 Dec 2026 15:21:11 GMT",
+          "trecho": "Roberta Aline/Ministério do Desenvolvimento e Assistência Social,Família e Combate à Fome / Divulgação O calendário de pagamentos do Bolsa Família para 2027 foi divulgado pelo governo federal na noite desta quarta-feira (23). Os pagamentos serão realizados em quatro dias úteis a partir da terceira semana de cada mês, segundo o Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS), [...] 🗓️Calendário de pagamentos Em janeiro e fevereiro, o pagamento de R$ 691 por família terá cronograma diferente. De acordo com o governo federal, a medida foi adotada para dar tempo à transição operacional e às adaptações dos sistemas para implementação do novo calendário. Janeiro - NIS 1: 18/01 - NIS 2: 19/01 - NIS 3: 20/01 - NIS 4 A 0: 21/01 Fevereiro - NIS 1: 15/02 - NIS 2: 16/02 - NIS 3: 17/02 - NIS 4 A 0:18/02 [...] Março - NIS 1 E 2: 16/03 - NIS 3, 4, 5: 17/03 - NIS 6, 7",
+          "completo": "Roberta Aline/Ministério do Desenvolvimento e Assistência Social,Família e Combate à Fome / Divulgação O calendário de pagamentos do Bolsa Família para 2027 foi divulgado pelo governo federal na noite desta quarta-feira (23). Os pagamentos serão realizados em quatro dias úteis a partir da terceira semana de cada mês , segundo o Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS), O pagamento segue a ordem do último dígito do Número de Identificação Social (NIS) dos responsáveis familiares (veja calendário completo aqui ) . A realização dos pagamentos em menos dias busca \"agilizar a disponibilização dos recursos, permitindo que as famílias tenham acesso ao benefício em um intervalo menor de tempo para atender às suas necessidades\", segundo o ministério. Em 2026, os pagamentos eram feitos nos últimos 10 dias úteis de cada mês. Esse modelo, no entanto, não valeu em outubro, novembro e dezembro , quando o governo antecipou os repasses para mitigar os impactos do El Niño sobre as famílias. 🗓️Calendário de pagamentos Em janeiro e fevereiro, o pagamento de R$ 691 por família terá cronograma diferente. De acordo com o governo federal, a medida foi adotada para dar tempo à transição operacional e às adaptações dos sistemas para implementação do novo calendário. Janeiro - NIS 1: 18/01 - NIS 2: 19/01 - NIS 3: 20/01 - NIS 4 A 0: 21/01 Fevereiro - NIS 1: 15/02 - NIS 2: 16/02 - NIS 3: 17/02 - NIS 4 A 0:18/02 Março - NIS 1 E 2: 16/03 - NIS 3, 4, 5: 17/03 - NIS 6, 7 E 8: 18/03 - NIS 9 E 0: 19/03 Abril - NIS 1 E 2: 13/04 - NIS 3, 4, 5: 14/04 - NIS 6, 7 E 8: 15/04 - NIS 9 E 0: 16/04 Maio - NIS 1 E 2: 18/05 - NIS 3, 4, 5: 19/05 - NIS 6, 7 E 8: 20/05 - NIS 9 E 0: 21/05 Junho - NIS 1 E 2: 15/06 - NIS 3, 4, 5: 16/06 - NIS 6, 7 E 8: 17/06 - NIS 9 E 0: 18/06 Julho - NIS 1 E 2: 13/07 - NIS 3, 4, 5: 14/07 - NIS 6, 7 E 8: 15/07 - NIS 9 E 0: 16/07 Agosto - NIS 1 E 2: 17/08 - NIS 3, 4, 5: 18/08 - NIS 6, 7 E 8: 19/08 - NIS 9 E 0: 20/08 Setembro - NIS 1 E 2: 14/09 - NIS 3, 4, 5: 15/09 - NIS 6, 7 E 8: 16/09 - NIS 9 E 0: 17/09 Outubro - NIS 1 E 2: 19/10 - NIS 3, 4, 5: 20/10 - NIS 6, 7 E 8: 21/10 - NIS 9 E 0: 22/10 Novembro - NIS 1 E 2: 16/11 - NIS 3, 4, 5: 17/11 - NIS 6, 7 E 8: 18/11 - NIS 9 E 0: 19/11 Dezembro - NIS 1 E 2: 14/12 - NIS 3, 4, 5: 15/12 - NIS 6, 7 E 8: 16/12 - NIS 9 E 0: 17/12 Quem tem direito ao Bolsa Família? Para ter direito ao programa, a renda mensal por pessoa da família deve ser de até R$ 218 . O cálculo considera a soma dos rendimentos de todos os moradores da casa, dividida pelo número de pessoas. Além da regra de renda, as famílias precisam cumprir contrapartidas nas áreas de saúde e educação, como: - Manter crianças e adolescentes na escola - Acompanhar o calendário de vacinação - Realizar o pré-natal, no caso de gestantes O cadastro no Cadastro Único (CadÚnico) é obrigatório e pode ser feito nos Centros de Referência de Assistência Social (Cras) das prefeituras. A inscrição, porém, não garante entrada automática: a concessão passa por análise e aprovação do governo.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Bolsa Família 2027 calendário: datas e valores - Popular",
+          "url": "https://opopularjornal.com.br/bolsa-familia-2027-calendario-datas-e-valores",
+          "dominio": "opopularjornal.com.br",
+          "data": "Sat, 19 Dec 2026 12:08:02 GMT",
+          "trecho": "Bolsa Família 2027 calendário: datas e valores O Bolsa Família 2027 calendário ainda não foi publicado pelo Ministério do Desenvolvimento e Assistência Social (MDS). Pela regra em vigor, os pagamentos de janeiro cairiam nos últimos 10 dias úteis do mês, de 18 a 29/01/2027, conforme o final do NIS. Essa é uma estimativa, e o texto será atualizado quando sair o calendário oficial. [...] Qual é a data do primeiro pagamento do Bolsa Família em 2027? Final do NIS Data estimada em janeiro de 2027 --- --- 1 18/01 (segunda-feira) 2 19/01 (terça-feira) 3 20/01 (quarta-feira) 4 21/01 (quinta-feira) 5 22/01 (sexta-feira) 6 25/01 (segunda-feira) 7 26/01 (terça-feira) 8 27/01 (quarta-feira) 9 28/01 (quinta-feira) 0 29/01 (sexta-feira) [...] Perguntas frequentes Qual é o Bolsa Família 2027 calendário de janeiro? O calendário oficial ainda não saiu. Pela regra de pagar nos últimos 10 dias úteis, janeir",
+          "completo": "Notícias Bolsa Família 2027 calendário: datas e valores Datas estimadas por final do NIS e valores do benefício, enquanto o MDS não divulga o calendário oficial. Mãe e crianças com notebook em casa, tema Bolsa Família 2027 calendário Mãe e crianças com notebook em casa, tema Bolsa Família 2027 calendário O Bolsa Família 2027 calendário ainda não foi publicado pelo Ministério do Desenvolvimento e Assistência Social (MDS). Pela regra em vigor, os pagamentos de janeiro cairiam nos últimos 10 dias úteis do mês, de 18 a 29/01/2027, conforme o final do NIS. Essa é uma estimativa, e o texto será atualizado quando sair o calendário oficial. Qual é a data do primeiro pagamento do Bolsa Família em 2027? Pela regra do MDS, o pagamento acontece nos últimos 10 dias úteis de cada mês, na ordem do último dígito do NIS. O último dia útil de janeiro de 2027 é a sexta-feira, 29. Contando 10 dias úteis para trás, com o feriado de 1º de janeiro fora da conta, o início seria em 18/01. O MDS divulgou o calendário de 2026 em 23/12/2025. Se o ritmo se repetir, o de 2027 deve sair nos próximos dias. Até 19/12/2026, não havia notícia oficial sobre as datas do ano que vem. Final do NIS Data estimada em janeiro de 2027 --- --- 1 18/01 (segunda-feira) 2 19/01 (terça-feira) 3 20/01 (quarta-feira) 4 21/01 (quinta-feira) 5 22/01 (sexta-feira) 6 25/01 (segunda-feira) 7 26/01 (terça-feira) 8 27/01 (quarta-feira) 9 28/01 (quinta-feira) 0 29/01 (sexta-feira) As datas da tabela são uma conta da redação, feita a partir da regra dos últimos 10 dias úteis. Elas valem só até o MDS publicar o calendário oficial, que pode ser diferente, por exemplo se o governo decidir encurtar ou unificar os pagamentos. Como funciona o calendário do Bolsa Família? O benefício é pago de forma escalonada, pelo último número do NIS (Número de Identificação Social). Quem tem final 1 recebe no primeiro dia de pagamento, final 2 no segundo, e assim até o final 0. Famílias em municípios com situação de emergência ou calamidade reconhecida pelo governo federal recebem no primeiro dia. Em 2026, o MDS mudou o pagamento de dezembro. Todas as famílias puderam movimentar o valor a partir de 10/12, sem esperar o final do NIS, como medida preventiva diante do El Niño. A medida valeu para aquele mês e não altera os valores do programa. Para entender o peso do benefício na rotina, vale ver como os brasileiros têm usado o Bolsa Família, tema que o portal já tratou em outra reportagem. Ninguém sabe ainda se a unificação se repete em 2027. Enquanto o MDS não se manifestar, o caminho seguro é seguir a regra geral e conferir o aplicativo Bolsa Família no fim de dezembro. Bolsa Família 2027 vai ter aumento? Não encontramos anúncio oficial de reajuste para 2027. Os valores que o MDS descreve como regra do programa são os mesmos de antes: R$ 600 por família como mínimo, R$ 150 por criança de até 6 anos e R$ 50 por criança ou adolescente de 7 a 18 anos e por gestante. A página do MDS que traz esses números foi atualizada em 04/11/2026, mas a notícia original é de 2023. Por isso, qualquer aumento só vale depois de portaria ou decreto publicado. Informações de redes sociais sobre \"novo valor\" sem ato oficial não devem ser levadas a sério. Componente Valor segundo o MDS --- --- Valor mínimo por família R$ 600 Criança de até 6 anos R$ 150 por criança Criança ou adolescente de 7 a 18 anos e gestante R$ 50 por pessoa Renda por pessoa para entrar até R$ 218 por mês O que fazer antes do primeiro pagamento de 2027? Confira se o Cadastro Único está atualizado, já que dados antigos atrapalham a revisão do benefício. Mudanças de renda, endereço ou número de moradores precisam ser informadas no CRAS da sua cidade. Também vale separar com antecedência os documentos do responsável familiar. O responsável é quem recebe o benefício, e o CPF e o NIS precisam estar corretos. Com tudo em ordem, o saque no cartão ou pelo aplicativo sai sem surpresa. Quem já recebe o benefício costuma planejar o mês com folga de poucos dias. Uma boa prática é anotar a data do seu final de NIS assim que o calendário sair, para organizar as despesas básicas do mês. Se a renda é curta, negociar dívidas atrasadas costuma pesar menos no orçamento do que deixar os juros correndo. Já quem desconfia de um pedido que não fez pode conferir se há empréstimo no seu nome. Famílias com filhos em idade escolar ganham ao conversar sobre dinheiro em casa. O texto sobre educação financeira no ensino médio mostra como começar essa conversa. Como consultar o calendário quando ele sair? Anote desde já o seu NIS, que fica no cartão do benefício e no Cadastro Único. Sem ele, não dá para saber a data de pagamento da família nem acompanhar o aplicativo. O MDS publica o calendário no site do ministério, em notícia e em cartaz para imprimir. A Caixa, que paga o benefício, repete as datas nos próprios canais. O aplicativo Bolsa Família mostra a data da sua família, e o telefone 121 do Disque Social atende dúvidas. Na semana do primeiro pagamento, olhe a da",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Bolsa Família 2027: veja quando começa o pagamento de janeiro e qual será o valor - ISTOÉ DINHEIRO",
+          "url": "https://istoedinheiro.com.br/bolsa-familia-janeiro-2027-calendario-nis",
+          "dominio": "istoedinheiro.com.br",
+          "data": "Mon, 21 Dec 2026 10:57:16 GMT",
+          "trecho": "O Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS) ainda não divulgou o calendário oficial do Bolsa Família 2027. As datas estimadas consideram a regra tradicional de distribuição dos pagamentos nos dez últimos dias úteis de cada mês. Em relação ao valor, a expectativa é que o benefício mantenha o piso de R$ 691 por família, uma vez que o governo federal ainda não anunciou um novo reajuste para janeiro. [...] Calendário do Bolsa Família de janeiro de 2027 - NIS final 1: 18 de janeiro (segunda-feira) - NIS final 2: 19 de janeiro (terça-feira) - NIS final 3: 20 de janeiro (quarta-feira) - NIS final 4: 21 de janeiro (quinta-feira) - NIS final 5: 22 de janeiro (sexta-feira) - NIS final 6: 25 de janeiro (segunda-feira) - NIS final 7: 26 de janeiro (terça-feira) - NIS final 8: 27 de janeiro (quarta-feira) - NIS final 9: 28 de janeiro (quinta-feira) - NIS final",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Bolsa Família 2027: calendário previsto, valor de R$ 691 e quando sai a tabela oficial",
+          "url": "https://www.zucconews.com.br/2026/12/bolsa-familia-2027-calendario-valor.html",
+          "dominio": "zucconews.com.br",
+          "data": "Mon, 21 Dec 2026 20:26:00 GMT",
+          "trecho": "Atualizado em dezembro de 2026. O calendário oficial do Bolsa Família 2027 ainda não foi divulgado pelo Ministério do Desenvolvimento e Assistência Social (MDS). Pela regra usada nos últimos anos, o pagamento de janeiro deve começar por volta de 18 de janeiro, pelo NIS com final 1. O valor mínimo é de R$ 691 por família desde o reajuste de 15% aplicado em outubro de 2026. [...] Calendário previsto do Bolsa Família 2027 Atenção: as datas abaixo são uma projeção feita com base na regra dos anos anteriores (pagamento nos últimos dez dias úteis de cada mês, do NIS final 1 ao final 0, com antecipação em dezembro). Elas podem mudar quando o MDS publicar o calendário oficial. Vamos atualizar este post assim que sair. [...] Mês Início previsto (NIS final 1) Fim previsto (NIS final 0) --- --- --- Janeiro 18/01 29/01 Fevereiro 15/02 26/02 Março 18/03 31/03 Abril 16/04 30/04 Maio 18/05 31/05 Junho ",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis, entenda",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUmNwcFZDNjJKdWQyTGRHN1JIY3FqNUFaWnA4YVVSdThzbHA0azVXeE5uUmJISXppLXFLU3NoUU1fSnRqbGlzTjRNbUxheXF0eGsxQnlQcUQtN1VFa3JuSFNOWWxDdGpMZnQtN3ZqYVpXZ0tLWE5naEtXR0JJMktKbjBFUkZaM1JHMmR4WDEtSXphZUJLNUJkN3lEQ1ZSME04TmtKaGJWVjNRcy1VendWN016VXlxZjh0Mnd4Q2JEazZsUTI1QWsyX1BKYl94Z9IB3AFBVV95cUxQeU91UHhTNnNIeXAtSU5SS1kzbG1NekJhc3o5dUo1ZWItZEtpR3ZHMGt6Slc0V1JYYmRHZjFKWlk2dGNhLUxzRjEweDRjSG04cVZ1aGRzby1lMlVYMXoyeTV3UmtjcDVpakMxaVp2ejR1bUFkZS1HRWNSd0g4bUFlOVlkQ3ZRX1J2OEZtV2pkMnRKR3ZJZmg3cElwbDYtV3dJOExSSE84cVNYY3FNRzFnZXRFcDRLaUEtTlhzSi1acHJwMlBrbmJYUlgxM3IwUGYzaUJoY2Fhdl9pV0NG?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-25",
+          "trecho": "Bolsa Família 2027 muda calendário para pagamento em quatro dias úteis, entenda",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Calendário do Bolsa Família 2027 é confirmado: veja datas e novas regras",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd08zMnpzSDBhTVZwSEhyalFkSXM1U2RzNkx4QkNIRHBxNHVXSmRXd3hVNl9fUnlPRlJGeGozdEZUZmdOSDZsdmxGM2RtOGdZTmc0NUJYaGNlWlpEbjZVTTM1bFZlSHktT19BdC11dU45STMyYUhlN2xVZmVzR1RhRG03el9qdlh6QzFoZkxqSk9mNG5vVFZUZ0NWVkhYOFZaQ0ZoWmhqNVM5LTFXc2JrWGFVRFg3Vms4a05fR0QwMFBzN0MtMWpuNGc0cDc?oc=5",
+          "dominio": "economia.uol.com.br",
+          "data": "2026-12-24",
+          "trecho": "Calendário do Bolsa Família 2027 é confirmado: veja datas e novas regras",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Bolsa Família muda a regra do dia do saque, e janeiro e fevereiro terão exceção",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRC1uX0NDMVZDVEg1eWtfWDkwNDRDRV9xSE5aRlE3Vkx0X0t3clJfQVlFQS1kUmEtZl9sNjNQeUJ0amowS3dnUWdIWlp0MlIzX1FOZEU3U01RR2w0Z1J2amFaaFY2bnNpTTlPR0hsRFo3QWtIdjV6MnhVUk9vWkdoLVZ2Y1EzVlZsWjh1TkVWczNmMEtLeUxVWV85V21XV053NlFpQTY3cV8zR2t1MGNOdnRGLTBhbTFrNkpheUY5MlpwZw?oc=5",
+          "dominio": "otempo.com.br",
+          "data": "2026-12-24",
+          "trecho": "Bolsa Família muda a regra do dia do saque, e janeiro e fevereiro terão exceção",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Calendário do Bolsa Família será alterado em 2027; entenda",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZlJrWmJIdFZVcVVRMXhuMEVwbFlzQ0NkZC1sQUlSLWdHaU1lNHlZbDEzVlJZNEFEa1lvb0MzUVJ6dWFxeW5pQmo2dUJfN0tyOVVlTFR4SXQ0ZFlGTWJIMzdmcnpxMzc3NmY1WGozWWhGZzNqc2hmXzBGdnlfaTNVTWpObnNpNnNfLXB2dlVzVG5KMWFQVlMyYl9CaXllekJyQ2psMS1sdWlxenhKV2Jv0gG0AUFVX3lxTE1hNFcyQzJHZmpNemlLeXNZNThOZDlWMXdvSFNCUEwzZVliQjJyMEtTeHJEekFvU05lRUh4Q0l5cTc1V3h2Y3NkVU1ERTNwcUdqbUdjX2dNSmM0a0lkUk5zbUNPUHFWMElhRU5ud0FKMUZQcXBXZFA4S1ZsXzRNUHItMC1QcmVFNDlsYzdFOVVpUUM5dldlZnJTMm1LNGIyNE9ib2xXOGJ5RFp3SjFYMXNWNlY0MQ?oc=5",
+          "dominio": "odia.ig.com.br",
+          "data": "2026-12-24",
+          "trecho": "Calendário do Bolsa Família será alterado em 2027; entenda",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 25,
+      "_pauta": "G261225-2",
+      "_dia": "2026-12-25T08:37:27.850Z"
+    },
+    {
+      "manchete": "Brasil celebra o Natal sufocado por forte onda de calor",
+      "veiculo": "UOL Notícias",
+      "link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/25/brasil-celebra-o-natal-sufocado-por-forte-onda-de-calor.htm",
+      "assunto": "Brasil celebra Natal sufocado por forte onda de calor",
+      "editoria": "saúde e ciência",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Uma nova onda de calor atinge o Brasil a partir de 23 de dezembro de 2026, com previsão de durar até 1º de janeiro de 2027, segundo a Climatempo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "Veja",
+              "francesnews.com.br",
+              "CNN Brasil",
+              "jornalpanoramaminas.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "As temperaturas poderão ficar entre 5°C e 7°C acima da média climatológica.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "Veja",
+              "francesnews.com.br",
+              "CNN Brasil",
+              "jornalpanoramaminas.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O fenômeno abrange áreas das cinco regiões do país, com destaque para o Sudeste e o Centro-Oeste.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "Veja",
+              "francesnews.com.br",
+              "CNN Brasil",
+              "jornalpanoramaminas.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O Rio de Janeiro poderá registrar 39°C na véspera e no dia de Natal, chegando a 40°C no sábado, 26 de dezembro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Veja",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "Uma intensa onda de calor começou em 23 de dezembro de 2026 e deve se estender até 1º de janeiro de 2027 em várias regiões do Brasil, com temperaturas de 5°C a 7°C acima da média, segundo a Climatempo.",
+        "ressalvas": "Projeção meteorológica sujeita a alterações.",
+        "lados": "",
+        "data_do_fato": "23/12/2026",
+        "veredito": "PASSA",
+        "motivo": "Fato central amplamente confirmado pelas matérias com base na previsão da Climatempo para o período de fim de ano.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Brasil terá onda de calor com temperaturas até 7°C acima da média; veja onde e até quando | VEJA",
+          "url": "https://veja.abril.com.br/agenda-verde/brasil-tera-onda-de-calor-com-temperaturas-ate-7c-acima-da-media-veja-onde-e-ate-quando",
+          "dominio": "veja.abril.com.br",
+          "data": "Tue, 22 Dec 2026 16:00:16 GMT",
+          "trecho": "Brasil terá onda de calor com temperaturas até 7°C acima da média; veja onde e até quando Rio de Janeiro pode chegar aos 40ºC no sábado, 26 calor no Rio de Janeiro O Brasil deverá encerrar 2026 sob a influência de uma intensa onda de calor. De acordo com a Climatempo, o fenômeno ganhará força nesta quarta-feira, 23 de dezembro, e poderá se prolongar até 1º de janeiro de 2027, abrangendo tanto as comemorações de Natal quanto as festas de Réveillon. [...] O que provoca a onda de calor? Com menos nebulosidade, a maior exposição à radiação solar contribui para o aquecimento da superfície. A persistência dessas condições favorece a manutenção das temperaturas elevadas. Qual será a intensidade do calor no Natal? A capital fluminense poderá registrar 39°C na véspera e no dia de Natal, chegando aos 40°C no sábado, 26 de dezembro. [...] Em Santa Catarina, Joinville, Jaraguá do Sul e Blumenau pode",
+          "completo": "Brasil terá onda de calor com temperaturas até 7°C acima da média; veja onde e até quando Rio de Janeiro pode chegar aos 40ºC no sábado, 26 calor no Rio de Janeiro O Brasil deverá encerrar 2026 sob a influência de uma intensa onda de calor . De acordo com a Climatempo , o fenômeno ganhará força nesta quarta-feira, 23 de dezembro, e poderá se prolongar até 1º de janeiro de 2027 , abrangendo tanto as comemorações de Natal quanto as festas de Réveillon. As temperaturas poderão ficar entre 5°C e 7°C acima da média climatológica , com destaque para o Sudeste e o Centro-Oeste . A diferença tem como referência as temperaturas habituais para esta época do ano, e não representa necessariamente uma elevação de 7°C em relação ao dia anterior. Além da intensidade do calor, a duração do fenômeno chama a atenção. A perspectiva é de uma sequência de dias consecutivos com temperaturas acima do padrão esperado para o período. Quais estados serão atingidos pela onda de calor? A abrangência do fenômeno inclui áreas das cinco regiões brasileiras: - Sudeste: São Paulo, Rio de Janeiro, Minas Gerais e Espírito Santo; - Centro-Oeste: Mato Grosso, Mato Grosso do Sul, Goiás e Distrito Federal; - Sul: Paraná e Santa Catarina; - Nordeste: interior da Bahia, extremo sul do Maranhão e sul do Piauí; - Norte: áreas de Rondônia e Tocantins. Apesar da previsão de calor intenso, o Rio Grande do Sul não está incluído na área de abrangência dessa onda de calor. O que provoca a onda de calor? O fenômeno está associado à intensificação de um sistema de alta pressão em níveis intermediários da atmosfera. Esse sistema favorece o movimento descendente do ar, conhecido como subsidência atmosférica, dificultando o desenvolvimento de nuvens de chuva. Com menos nebulosidade, a maior exposição à radiação solar contribui para o aquecimento da superfície. A persistência dessas condições favorece a manutenção das temperaturas elevadas. Qual será a intensidade do calor no Natal? A capital fluminense poderá registrar 39°C na véspera e no dia de Natal, chegando aos 40°C no sábado, 26 de dezembro. Em Santa Catarina, Joinville, Jaraguá do Sul e Blumenau poderão atingir 39°C na quinta-feira, 24, enquanto Florianópolis deverá registrar máxima de 37°C. A onda de calor impede a ocorrência de temporais? A previsão de temperaturas elevadas não significa que todos os dias serão ensolarados e sem chuva. O calor, associado à umidade disponível na atmosfera, ainda pode favorecer instabilidades típicas do verão. O leste paulista, o Vale do Paraíba, Santa Catarina e áreas do Centro-Oeste poderão registrar pancadas localmente fortes. Até quando vai durar a onda de calor? A previsão atual indica que o fenômeno deverá persistir até o primeiro dia de 2027. Como se trata de uma projeção meteorológica, tanto a duração quanto a abrangência da onda de calor poderão sofrer alterações nos próximos dias. Para quem pretende viajar durante as festas de fim de ano, é importante acompanhar as atualizações da previsão do tempo para o destino escolhido.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Onda de calor atinge 15 estados; Alagoas pode ter Natal de até 38°C | Francês News",
+          "url": "https://francesnews.com.br/post/2026/12/23/50655-onda-de-calor-atinge-15-estados-alagoas-pode-ter-natal-de-ate-38c",
+          "dominio": "francesnews.com.br",
+          "data": "Wed, 23 Dec 2026 11:00:00 GMT",
+          "trecho": "Onda de calor atinge 15 estados; Alagoas pode ter Natal de até 38°C Uma onda de calor começa nesta quarta-feira (23) e deve atingir 15 estados brasileiros e o Distrito Federal, prolongando-se até 1º de janeiro de 2027. As temperaturas poderão ficar entre 5°C e 7°C acima da média histórica, marcando as comemorações de Natal e Réveillon em diferentes regiões do país. [...] Piauí pode registrar 42°C O Rio de Janeiro entrou no nível 4 de calor, classificação que considera sensações térmicas entre 40°C e 44°C. Nesta quarta-feira, a capital fluminense poderá registrar máxima de 39°C e sensação térmica de até 43°C. São Paulo também poderá superar seu recorde de temperatura de 2026 nos próximos dias. Leia também: Onda de calor deve atingir o Brasil no Natal, com temperaturas de até 40°C.",
+          "completo": "Onda de calor atinge 15 estados; Alagoas pode ter Natal de até 38°C Estado não aparece na área de abrangência do fenômeno, mas tem alerta de baixa umidade para 46 municípios; confira a previsão para o Natal e o Réveillon Por Redação Francês News Publicado em Alagoas deverá enfrentar temperaturas elevadas durante as comemorações de Natal e Ano-Novo. Uma onda de calor começa nesta quarta-feira (23) e deve atingir 15 estados brasileiros e o Distrito Federal, prolongando-se até 1º de janeiro de 2027. As temperaturas poderão ficar entre 5°C e 7°C acima da média histórica, marcando as comemorações de Natal e Réveillon em diferentes regiões do país. Embora Alagoas não esteja entre os estados relacionados na previsão de abrangência do fenômeno, os alagoanos também deverão enfrentar temperaturas elevadas. No Sertão, os termômetros poderão alcançar 38°C na véspera de Natal, enquanto Maceió poderá registrar máxima entre 32°C e 33°C. O Instituto Nacional de Meteorologia (Inmet) também emitiu, segundo informações divulgadas pela imprensa local, um alerta de baixa umidade do ar para 46 municípios alagoanos nesta quarta-feira. Alagoas está fora da onda de calor? A previsão divulgada pela Climatempo aponta temperaturas significativamente acima da média em áreas das cinco regiões brasileiras, principalmente no Sudeste e no Centro-Oeste. Alagoas não aparece na relação de áreas diretamente atingidas pelo fenômeno. O Informativo Meteorológico Semanal nº 51/2026 do Inmet, por sua vez, aponta temperaturas superiores a 40°C em áreas do Piauí, da Bahia e na divisa entre Ceará e Rio Grande do Norte durante esta semana. Estar fora da área de abrangência da onda de calor, entretanto, não significa que Alagoas esteja livre das altas temperaturas. Como revelou o Francês News na última segunda-feira (21), o verão alagoano deverá ser marcado por calor acima da média e chuvas abaixo do esperado, com possibilidade de temperaturas de até 40°C no interior ao longo da estação. Leia também: Verão começa em Alagoas com previsão de calor de até 40°C e pouca chuva. Inmet alerta para baixa umidade em 46 municípios alagoanos O alerta meteorológico divulgado para esta quarta-feira (23) tem classificação amarela, correspondente a perigo potencial, e validade prevista entre 10h e 22h. A umidade relativa do ar poderá variar entre 20% e 30%, aumentando os riscos de problemas respiratórios e incêndios em áreas de vegetação. Segundo a previsão da Secretaria de Estado do Meio Ambiente e dos Recursos Hídricos (Semarh), divulgada em 22 de dezembro, as temperaturas desta quarta-feira poderão atingir: Região Temperatura máxima --- --- Sertão 36°C Sertão do São Francisco 36°C Agreste 35°C Maceió 33°C Entre as recomendações do Inmet estão aumentar a ingestão de líquidos, reduzir a exposição prolongada ao sol e evitar atividades físicas intensas nos períodos mais secos e quentes do dia. Os avisos podem ser acompanhados no portal oficial de alertas meteorológicos do Inmet. Como fica o tempo no Natal em Alagoas? A véspera de Natal deverá ser marcada pelo predomínio do sol em várias regiões alagoanas, principalmente no interior. No Litoral, na Zona da Mata e em Maceió, há possibilidade de chuvas passageiras pela manhã, seguidas de períodos de sol. Conforme a previsão da Semarh, a noite de quinta-feira (24) deverá ter tempo seco em Maceió, no Agreste, no Sertão e no Baixo São Francisco. As temperaturas poderão atingir 38°C no Sertão e 34°C no Litoral. Para Maceió, a previsão do Inmet indica: A previsão oficial pode ser acompanhada no site do Inmet e na plataforma meteorológica da Semarh. Vai chover no Réveillon em Maceió? A tendência preliminar para a virada de 2026 para 2027 aponta temperaturas elevadas e possibilidade de chuva passageira na capital alagoana. As projeções meteorológicas consultadas nesta quarta-feira ainda apresentam diferenças quanto às temperaturas máximas e aos volumes de chuva esperados. Como ainda faltam oito dias para o Réveillon, não é possível afirmar com segurança se haverá chuva no momento da queima de fogos. As projeções deverão ganhar maior precisão à medida que a data se aproxima. Piauí pode registrar 42°C Em outras regiões do país, o cenário deverá ser mais intenso. Em Oeiras, no Piauí, a temperatura poderá atingir 42°C, enquanto Teresina poderá registrar 41°C. O Rio de Janeiro entrou no nível 4 de calor, classificação que considera sensações térmicas entre 40°C e 44°C. Nesta quarta-feira, a capital fluminense poderá registrar máxima de 39°C e sensação térmica de até 43°C. São Paulo também poderá superar seu recorde de temperatura de 2026 nos próximos dias. Leia também: Onda de calor deve atingir o Brasil no Natal, com temperaturas de até 40°C. Rio Grande do Sul tem risco de tornados Em contraste com o calor extremo registrado em parte do Brasil, o Rio Grande do Sul enfrenta risco de eventos meteorológicos severos. A Defesa Civil gaúcha alerta para acumulados de chuva de até 120 milímetros no extremo sul do estado, além de ventos super",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Começa hoje a nova onda de calor sufocante com até 7°C acima da média que vai varrer o Natal e virar o ano no Brasil; veja mapa | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/brasil/comeca-hoje-a-nova-onda-de-calor-sufocante-com-ate-7c-acima-da-media-que-vai-varrer-o-natal-e-virar-o-ano-no-brasil-veja-mapa",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Wed, 23 Dec 2026 06:33:19 GMT",
+          "trecho": "Começa nesta quarta-feira (23) uma nova onda de temperaturas extremas no Brasil. Ao longo dos próximos dias, diversas regiões do país devem registrar índices próximos aos 40ºC. Segundo dados do Climatempo, as temperaturas diárias podem ficar até 7°C acima da média. Abrangendo todos os dias das festas de fim de ano, a intensa onda de calor deve permanecer até o dia 1º de janeiro de 2027. [...] Na terça-feira (22), a cidade de São Paulo já registrou a maior temperatura do ano, com 34,9 graus, segundo a Nottus. Abaixo, a CNN Brasil reuniu as principais áreas que devem ser afetadas pelo calor extremo. No Rio de Janeiro, as temperaturas podem chegar aos 38°C na quarta-feira (23) e aos 39°C na véspera de Natal (quinta-feira, 24) e no dia do Natal (25). Na capital fluminense, o sábado será de 40°C. [...] Em Santa Catarina, as regiões de Joinville, Jaraguá do Sul e Blumenau podem registrar máxim",
+          "completo": "Começa hoje a nova onda de calor sufocante com até 7°C acima da média que vai varrer o Natal e virar o ano no Brasil; veja mapa Temperaturas devem atingir níveis próximos aos 40ºC em diversas regiões do Brasil a partir desta quarta-feira (23); fenômeno seguirá ativo até 1º de janeiro de 2027 Lauryn Amarale Luiza Zequim, da CNN Brasil Começa nesta quarta-feira (23) uma nova onda de temperaturas extremas no Brasil. Ao longo dos próximos dias, diversas regiões do país devem registrar índices próximos aos 40ºC . Segundo dados do Climatempo, as temperaturas diárias podem ficar até 7°C acima da média. Abrangendo todos os dias das festas de fim de ano, a intensa onda de calor deve permanecer até o dia 1º de janeiro de 2027 . Na terça-feira (22), a cidade de São Paulo já registrou a maior temperatura do ano, com 34,9 graus, segundo a Nottus. Abaixo, a CNN Brasil reuniu as principais áreas que devem ser afetadas pelo calor extremo. No Rio de Janeiro, as temperaturas podem chegar aos 38°C na quarta-feira (23) e aos 39°C na véspera de Natal (quinta-feira, 24) e no dia do Natal (25). Na capital fluminense, o sábado será de 40°C. Em Santa Catarina, as regiões de Joinville, Jaraguá do Sul e Blumenau podem registrar máximas de até 39°C na véspera de Natal, enquanto Florianópolis poderá chegar aos 37°C. A previsão também aponta que grande parte do Centro-Oeste do país, o interior de São Paulo e o estado de Minas Gerais também serão afetados pela onda de calor do fim de ano. As principais áreas que serão afetadas são: - Sudeste: São Paulo, Rio de Janeiro, Minas Gerais e Espírito Santo; - Centro-Oeste: Mato Grosso, Mato Grosso do Sul, Goiás e Distrito Federal; - Sul: Paraná e Santa Catarina; - Nordeste: interior da Bahia e áreas do extremo sul do Maranhão e sul do Piauí; - Norte: áreas de Rondônia e do Tocantins. Vale notar que, apesar das altas temperaturas, o Climatempo segue com alertas para tempestades, com foco nas regiões do leste paulista, do Vale do Paraíba, de Santa Catarina e do Centro-Oeste do país. Segundo as análises meteorológicas, a combinação do calor intenso e da umidade que há na atmosfera seguirá favorecendo episódios de pancadas de chuva, principalmente no período da tarde. El Niño intenso favorece onda de calor A nova onda de calor intenso também ganha força com a chegada do fenômeno El Niño, em formação no Oceano Pacífico, que pode se tornar um dos episódios mais intensos registrados desde 1950. De acordo com a atualização recente do Centro de Previsão Climática da Administração Nacional Oceânica e Atmosférica dos Estados Unidos (NOAA, na sigla em inglês) , há mais de 90% de probabilidade de ocorrência de um El Niño muito forte até 2027. A agência também estima em 69% a chance de o fenômeno alcançar intensidade histórica. Nesse cenário, a anomalia da temperatura da superfície do mar na região do Niño 3.4 poderia atingir 2,5 °C ou mais entre outubro e dezembro de 2026, segundo as projeções da agência norte-americana. Além disso, na última segunda-feira (21), com a chegada oficial do verão, um sistema de alta pressão em médios níveis da atmosfera também deu força para que os termômetros registrassem níveis tão elevados. A Climatempo explica que esse sistema favorece a subsidência atmosférica, que acontece a partir de movimentos descendentes do ar, que dificultam a formação de nuvens carregadas de chuva e ajudam o aquecimento. Essa dificuldade e redução das chuvas, junto com os maiores períodos de exposição do Sol, fazem as temperaturas ficarem elevadas por mais dias consecutivos. A atuação desse sistema deve ganhar ainda mais destaque na última semana de dezembro, favorecendo a manutenção do calor até a virada do ano. \\ Sob supervisão de André Rigue",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Onda de calor deve atingir o Brasil no Natal, com temperaturas de até 40°C | Francês News",
+          "url": "https://francesnews.com.br/post/2026/12/22/50496-onda-de-calor-deve-atingir-o-brasil-no-natal-com-temperaturas-de-ate-40c",
+          "dominio": "francesnews.com.br",
+          "data": "Tue, 22 Dec 2026 11:00:00 GMT",
+          "trecho": "Onda de calor deve atingir o Brasil no Natal, com temperaturas de até 40°C Uma intensa onda de calor deverá atingir diversas regiões do Brasil a partir desta quarta-feira (23), prolongando-se durante o Natal e podendo permanecer até 1º de janeiro de 2027. Segundo previsão da Climatempo, as temperaturas poderão ficar até 7°C acima da média climatológica, com máximas próximas dos 40°C em algumas cidades. O fenômeno deverá atingir principalmente os estados das regiões Sudeste e Centro-Oeste, além de áreas do Sul, Norte e Nordeste. [...] Rio de Janeiro poderá registrar 40°C Em Santa Catarina, municípios como Joinville, Jaraguá do Sul e Blumenau poderão registrar máximas de 39°C na véspera de Natal. Em Florianópolis, os termômetros poderão chegar aos 37°C. O interior de São Paulo, Minas Gerais e grande parte do Centro-Oeste também deverão enfrentar temperaturas elevadas. [...] Alagoas será at",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "- Jornal Panorama",
+          "url": "https://jornalpanoramaminas.com.br/onda-de-calor-deve-marcar-natal-e-reveillon-no-brasil",
+          "dominio": "jornalpanoramaminas.com.br",
+          "data": "Tue, 22 Dec 2026 12:04:35 GMT",
+          "trecho": "Temperaturas podem ficar entre 5°C e 7°C acima da média em áreas das cinco regiões do país, com destaque para o Sudeste e o Centro-Oeste Uma onda de calor deve atingir grande parte do Brasil entre 23 de dezembro de 2026 e 1º de janeiro de 2027, período que engloba as comemorações de Natal e Réveillon. A previsão indica temperaturas entre 5°C e 7°C acima da média em áreas das cinco regiões brasileiras, com maior destaque para o Sudeste e o Centro-Oeste.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 28,
+      "_pauta": "G261225-3",
+      "_dia": "2026-12-25T18:37:34.367Z"
+    },
+    {
+      "manchete": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
+      "assunto": "Perdão de dívidas do MEI vai zerar débitos em 2027",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O cancelamento das dívidas de contribuição previdenciária do Microempreendedor Individual (MEI) será feito de forma automática e gratuita a partir de 1º de janeiro de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "independentes": 7,
+            "oficial": true,
+            "veiculos": [
+              "gov.br",
+              "clubedojornalismo.com.br",
+              "nn1.com.br",
+              "leiaaqui.com.br",
+              "Agência Brasil",
+              "portalnews.com.br",
+              "tribunadosertao.com.br",
+              "regiaonoroeste.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A medida vale para débitos vencidos até 13 de outubro de 2026 e está prevista na Lei Complementar nº 238/2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": true,
+            "veiculos": [
+              "gov.br",
+              "clubedojornalismo.com.br",
+              "nn1.com.br",
+              "leiaaqui.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "A estimativa da Procuradoria-Geral da Fazenda Nacional é de que quatro milhões de contribuintes tenham as dívidas perdoadas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": true,
+            "veiculos": [
+              "gov.br",
+              "clubedojornalismo.com.br",
+              "nn1.com.br",
+              "leiaaqui.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Quem continuar com o MEI ativo precisa manter o DAS-MEI de janeiro a junho de 2027 em dia para não perder o benefício.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "gov.br",
+              "clubedojornalismo.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O perdão de dívidas de contribuição previdenciária do Microempreendedor Individual (MEI) ocorrerá de forma automática e gratuita a partir de 1º de janeiro de 2027, alcançando cerca de quatro milhões de contribuintes com débitos vencidos até 13 de outubro de 2026, segundo órgãos oficiais.",
+        "ressalvas": "Os valores já pagos em dívidas perdoadas não serão devolvidos, e os contribuintes com o MEI ativo devem pagar as contribuições de janeiro a junho de 2027 para não perder o benefício.",
+        "lados": "",
+        "data_do_fato": "2027-01-01",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, oficial, amplamente confirmada por múltiplas fontes governamentais e jornalísticas sem contradições.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Perdão de dívidas do MEI será automático, sem solicitação e sem pagamento de taxas — Secretaria de Comunicação Social",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/perdao-de-dividas-do-mei-sera-automatico-sem-solicitacao-e-sem-pagamento-de-taxas",
+          "dominio": "gov.br",
+          "data": "Wed, 23 Dec 2026 13:39:56 GMT",
+          "trecho": "Perdão de dívidas do MEI será automático, sem solicitação e sem pagamento de taxas O cancelamento das dívidas de contribuição previdenciária do Microempreendedor Individual (MEI) será feito de forma automática e gratuita nos sistemas da Procuradoria-Geral da Fazenda Nacional (PGFN) a partir do dia 1º de janeiro de 2027. O perdão das dívidas — também chamado de remissão — está previsto na Lei Complementar nº 238/2026 e vale para débitos vencidos até 13 de outubro de 2026. O contribuinte não precisa fazer nenhum pedido nem pagar qualquer taxa para ter direito ao benefício. [...] • Microempreendedor: os contribuintes que continuarem com o MEI ativo precisam manter o DAS-MEI de janeiro a junho de 2027 (a serem pagas entre 20 de fevereiro e 20 de julho) em dia para não perder o benefício. Se não pagar, o perdão será cancelado e as dívidas voltam a ser cobradas. SEM TAXA, SEM BUROCRACIA – O pr",
+          "completo": "Notícias PROSPERA MEI Perdão de dívidas do MEI será automático, sem solicitação e sem pagamento de taxas perdao-MEI.png Quatro milhões de contribuintes deverão ter as dívidas perdoadas, segundo a estimativa da Procuradoria. Foto: Divulgação/Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte O cancelamento das dívidas de contribuição previdenciária do Microempreendedor Individual (MEI) será feito de forma automática e gratuita nos sistemas da Procuradoria-Geral da Fazenda Nacional (PGFN) a partir do dia 1º de janeiro de 2027. O perdão das dívidas — também chamado de remissão — está previsto na Lei Complementar nº 238/2026 e vale para débitos vencidos até 13 de outubro de 2026. O contribuinte não precisa fazer nenhum pedido nem pagar qualquer taxa para ter direito ao benefício. Ao todo serão quatro milhões de contribuintes que terão as dívidas perdoadas, segundo a estimativa da Procuradoria. O benefício abrange tanto os débitos inscritos em dívida ativa da União, cobrados pela Procuradoria-Geral da Fazenda Nacional, e que estão no Regularize, quanto os não inscritos, sob administração da Receita Federal do Brasil, que podem ser vistos no portal de serviços da Receita. O QUE SERÁ PERDOADO – Para conferir se a dívida é federal e será cancelada, o MEI pode acessar o portal Regularize, consultar o extrato detalhado do débito e verificar se aparece o código de receita 1573 (referente à contribuição previdenciária). “Se a dívida tiver esse código, ela será extinta automaticamente. O empreendedor não precisa fazer nada”, ressaltou o procurador-geral adjunto da Dívida Ativa da União e do FGTS da Procuradoria-Geral da Fazenda Nacional, Theo Lucas Borges. Atenção às regras para não perder o benefício • Ações na Justiça: quem estiver discutindo a dívida na justiça precisará desistir da ação, mas sem precisar pagar honorários advocatícios; • Valores já pagos: os valores já pagos em dívidas que foram perdoadas não serão devolvidos. • Microempreendedor: os contribuintes que continuarem com o MEI ativo precisam manter o DAS-MEI de janeiro a junho de 2027 (a serem pagas entre 20 de fevereiro e 20 de julho) em dia para não perder o benefício. Se não pagar, o perdão será cancelado e as dívidas voltam a ser cobradas. SEM TAXA, SEM BUROCRACIA – O procurador-adjunto lembrou que, devido ao feriado do ano novo e à posse presidencial o sistema vai precisar de um tempo para atualizar. A orientação é que o empreendedor aguarde até o dia 10 de janeiro de 2027 para conferir o extrato zerado no Regularize. “A PGFN e a Receita Federal trabalharão para implementar a remissão nos sistemas no dia 1º, com a máxima velocidade possível. Até o dia 10, o contribuinte pode entrar e conferir que houve a baixa dos débitos”, explicou Theo. O procurador-adjunto também alertou para que os contribuintes fiquem atentos a tentativas de golpe em nome da PGFN. “Para ter acesso ao benefício, não é preciso pagar nenhuma taxa, nem contratar advogado ou contador. Será tudo automático e gratuito”, reforçou. A PGFN orienta que, em caso de dúvida, nunca clique em links suspeitos. Proteja-se: • Acesse sempre diretamente o site www.regularize.pgfn.gov.br; • Não forneça dados pessoais ou bancários em aplicativos ou sites não oficiais; • Em caso de dúvida, entre em contato pelos canais oficiais de atendimento da PGFN; • Acesse também o portal de serviços. HISTÓRICO – O perdão das dívidas integra o Prospera MEI, conjunto de ações voltadas a quem trabalha por conta própria, instituído pela Lei Complementar nº 238, de 21 de outubro de 2026 (que alterou a Lei do Simples Nacional) e regulamentado pela Portaria Conjunta PGFN/RFB nº 740/2026. Na PGFN, o estoque de dívidas dos MEIs soma R$ 12,57 bilhões. Desse total, quase 86% (cerca de R$ 11 bilhões) são classificados como créditos de difícil ou impossível recuperação aos cofres públicos. Com a medida, o Governo Federal busca limpar o histórico fiscal dos pequenos empreendedores para que possam retomar o crédito e manter seus negócios formalizados, gerando renda e fomentando a economia.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Perdão de dívidas do MEI começa a valer em 2027 e terá regras específicas",
+          "url": "https://clubedojornalismo.com.br/politica/perdao-de-dividas-do-mei-comeca-a-valer-em-2027-e-tera-regras-especificas",
+          "dominio": "clubedojornalismo.com.br",
+          "data": "Wed, 23 Dec 2026 14:30:56 GMT",
+          "trecho": "Microempreendedores individuais (MEIs) com dívidas da contribuição previdenciária mensal terão, a partir de 1º de janeiro de 2027, perdão integral dos débitos ligados ao DAS-MEI, incluindo juros, multas e encargos legais. A medida vale para dívidas vencidas até 13 de outubro de 2026 e deve alcançar mais de quatro milhões de empreendedores, segundo o material de referência. [...] Quem pode ser beneficiado e quais dívidas entram no perdão Como a baixa será feita e qual é a condição para manter o benefício O cancelamento das dívidas será dividido conforme a situação do débito. Os valores já inscritos na Dívida Ativa da União serão identificados e baixados pela PGFN, inclusive pelo portal Regularize. Os débitos ainda não inscritos ficarão sob responsabilidade da Receita Federal, por meio de seus sistemas e do Portal de Serviços do órgão.",
+          "completo": "Microempreendedores individuais (MEIs) com dívidas da contribuição previdenciária mensal terão, a partir de 1º de janeiro de 2027 , perdão integral dos débitos ligados ao DAS-MEI, incluindo juros, multas e encargos legais. A medida vale para dívidas vencidas até 13 de outubro de 2026 e deve alcançar mais de quatro milhões de empreendedores, segundo o material de referência. A remissão tributária foi instituída pela Lei Complementar nº 238, de 21 de outubro de 2026 , e será aplicada automaticamente nos sistemas da Receita Federal do Brasil (RFB) e da Procuradoria-Geral da Fazenda Nacional (PGFN). Não haverá necessidade de pedido, cadastro ou pagamento de taxa para que o benefício seja concedido, na maior parte dos casos. Quem pode ser beneficiado e quais dívidas entram no perdão O alcance da medida é restrito aos débitos referentes à contribuição previdenciária mensal do MEI, parcela destinada ao Instituto Nacional do Seguro Social (INSS). O perdão não abrange tributos estaduais ou municipais, como ICMS e ISS, que continuam devidos quando houver esse tipo de obrigação no mesmo parcelamento. De acordo com a PGFN, podem ser contemplados contribuintes que já encerraram as atividades, deixaram de ser MEI e migraram para microempresa ou empresa de pequeno porte, foram excluídos do Simples Nacional ou desenquadrados do SIMEI após o vencimento da dívida, além de quem tem débitos parcelados, negociados, em cobrança administrativa ou judicial, suspensos ou garantidos. A medida também não depende de o empreendedor manter o CNPJ ativo em 2027. O benefício vale para pessoas naturais que estavam regularmente enquadradas como MEI na data de vencimento da obrigação, sem limite máximo de valor para a remissão. Como a baixa será feita e qual é a condição para manter o benefício O cancelamento das dívidas será dividido conforme a situação do débito. Os valores já inscritos na Dívida Ativa da União serão identificados e baixados pela PGFN, inclusive pelo portal Regularize. Os débitos ainda não inscritos ficarão sob responsabilidade da Receita Federal, por meio de seus sistemas e do Portal de Serviços do órgão. Segundo o procurador-geral adjunto da Dívida Ativa da União e do FGTS da PGFN, Theo Lucas Borges, a orientação é aguardar até 10 de janeiro de 2027 para consultar o extrato atualizado das dívidas. Quem continuar formalmente enquadrado como MEI, com CNPJ ativo na categoria, precisará manter em dia as contribuições dos seis primeiros meses de 2027 para não perder o perdão. A lei também não prevê restituição dos valores já pagos. O benefício alcança apenas os débitos ainda em aberto, mesmo quando estiverem parcelados, negociados, garantidos ou com exigibilidade suspensa. O perdão das dívidas integra o Prospera MEI , conjunto de iniciativas do governo federal voltado ao fortalecimento dos microempreendedores individuais, trabalhadores autônomos e pequenos negócios. Entre as medidas previstas para 2027, está o Pix MEI, com financiamentos de até R$ 5 mil e meta de beneficiar cerca de um milhão de MEIs até 2030.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Perdão de dívidas do MEI pela PGFN será automático, sem solicitação e sem pagar qualquer taxa — Ministério da Fazenda",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico-sem-solicitacao-e-sem-pagar-qualquer-taxa",
+          "dominio": "gov.br",
+          "data": "Tue, 22 Dec 2026 19:46:00 GMT",
+          "trecho": "Perdão de dívidas do MEI pela PGFN será automático, sem solicitação e sem pagar qualquer taxa A partir do dia 1º de janeiro de 2027, o cancelamento das dívidas de contribuição previdenciária do Microempreendedor Individual (MEI) será feito de forma automática e gratuita nos sistemas da Procuradoria-Geral da Fazenda Nacional (PGFN). O perdão das dívidas — também chamado de remissão — está previsto na Lei Complementar nº 238/2026 e vale para débitos vencidos até 13 de outubro de 2026. O contribuinte não precisa fazer nenhum pedido nem pagar qualquer taxa para ter direito ao benefício. [...] O procurador adjunto lembrou que, devido ao feriado do ano novo e à posse presidencial o sistema vai precisar de um tempo para atualizar. A orientação é que o empreendedor aguarde até o dia 10 de janeiro de 2027 para conferir o extrato zerado no Regularize.",
+          "completo": "Notícias PROSPERA MEI Perdão de dívidas do MEI pela PGFN será automático, sem solicitação e sem pagar qualquer taxa A partir do dia 1º de janeiro de 2027, o cancelamento das dívidas de contribuição previdenciária do Microempreendedor Individual (MEI) será feito de forma automática e gratuita nos sistemas da Procuradoria-Geral da Fazenda Nacional (PGFN). O perdão das dívidas — também chamado de remissão — está previsto na Lei Complementar nº 238/2026 e vale para débitos vencidos até 13 de outubro de 2026. O contribuinte não precisa fazer nenhum pedido nem pagar qualquer taxa para ter direito ao benefício. Segundo a estimativa da Procuradoria, ao todo serão quatro milhões de contribuintes que terão as dívidas perdoadas. O benefício abrange tanto os débitos inscritos em dívida ativa da União, cobrados pela PGFN, e que estão no Regularize, quanto os não inscritos, sob administração da Receita Federal do Brasil que podem ser vistos no portal de serviços da Receita. O que será perdoado Para conferir se a dívida é federal e será cancelada, o MEI pode acessar o portal Regularize, consultar o extrato detalhado do débito e verificar se aparece o código de receita 1573 (referente à contribuição previdenciária). “Se a dívida tiver esse código, ela será extinta automaticamente. O empreendedor não precisa fazer nada”, enfatizou o procurador-geral adjunto da Dívida Ativa da União e do FGTS da PGFN, Theo Lucas Borges. Atenção às regras para não perder o benefício: • ações na Justiça : quem estiver discutindo a dívida na justiça precisará desistir da ação, mas sem precisar pagar honorários advocatícios; • valores já pagos: os valores já pagos em dívidas que foram perdoadas não serão devolvidos. • microempreendedor: os contribuintes que continuarem com o MEI ativo precisam manter o DAS-MEI de janeiro a junho de 2027, a serem pagas entre 20 de fevereiro e 20 de julho, em dia para não perder o benefício. Se não pagar, o perdão será cancelado e as dívidas voltam a ser cobradas. Sem taxa nem burocracia O procurador adjunto lembrou que, devido ao feriado do ano novo e à posse presidencial o sistema vai precisar de um tempo para atualizar. A orientação é que o empreendedor aguarde até o dia 10 de janeiro de 2027 para conferir o extrato zerado no Regularize. “A PGFN e a Receita Federal trabalharão para implementar a remissão nos sistemas no dia 1º, com a máxima velocidade possível. Mas com certeza, até o dia 10, o contribuinte pode entrar e conferir que houve a baixa dos débitos”, explicou Theo. O procurador também alertou para que os contribuintes fiquem atentos a tentativas de golpe em nome da PGFN. “Para ter acesso ao benefício, não é preciso pagar nenhuma taxa, nem contratar advogado ou contador. Será tudo automático e gratuito”, reforçou. A PGFN orienta que, em caso de dúvida, nunca clique em links suspeitos. Proteja-se: • acesse sempre diretamente o site www.regularize.pgfn.gov.br; • não forneça dados pessoais ou bancários em aplicativos ou sites não oficiais; • em caso de dúvida, entre em contato pelos canais oficiais de atendimento da PGFN; • acesse também o portal de serviços. Histórico O perdão das dívidas integra o Prospera MEI, conjunto de ações voltadas a quem trabalha por conta própria, instituído pela Lei Complementar nº 238, de 21 de outubro de 2026 (que alterou a Lei do Simples Nacional), e regulamentado pela Portaria Conjunta PGFN/RFB nº 740/2026. Na PGFN, o estoque de dívidas dos MEIs soma R$ 12,57 bilhões. Desse total, quase 86% (cerca de R$ 11 bilhões) são classificados como créditos de difícil ou impossível recuperação aos cofres públicos. Com a medida, o governo busca limpar o histórico fiscal dos pequenos empreendedores para que possam retomar o crédito e manter seus negócios formalizados, gerando renda e fomentando a economia.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "MEIs terão dívidas perdoadas a partir de 1º de janeiro de 2027 · NN1",
+          "url": "https://nn1.com.br/2026/12/23/meis-terao-dividas-perdoadas-a-partir-de-1-de-janeiro-de-2027",
+          "dominio": "nn1.com.br",
+          "data": "Wed, 23 Dec 2026 12:18:00 GMT",
+          "trecho": "MEIs terão dívidas perdoadas a partir de 1º de janeiro de 2027 · 4 min de leitura Os microempreendedores individuais (MEIs) que possuem dívidas relacionadas à contribuição previdenciária terão os débitos perdoados automaticamente, sem necessidade de solicitação ou pagamento de qualquer taxa. A Procuradoria-Geral da Fazenda Nacional (PGFN) realizará a baixa nos sistemas a partir de 1º de janeiro de 2027, conforme informou o Ministério da Fazenda. [...] A remissão, também conhecida como perdão de dívida, contempla débitos vencidos até 13 de outubro de 2026 e está prevista na Lei Complementar nº 238/2026. Segundo a estimativa da PGFN, aproximadamente quatro milhões de contribuintes serão beneficiados. Quais dívidas serão perdoadas? O benefício contempla dois tipos de débitos. O primeiro corresponde às dívidas já inscritas na dívida ativa da União, que são cobradas pela PGFN e podem ser cons",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Perdão de dívidas para MEIs começa em 1º de janeiro de 2027 – Leia Aqui",
+          "url": "https://leiaaqui.com.br/2026/12/23/dividas-previdenciarias-de-meis-serao-perdoadas-automaticamente-em-2027",
+          "dominio": "leiaaqui.com.br",
+          "data": "Wed, 23 Dec 2026 15:06:30 GMT",
+          "trecho": "As dívidas previdenciárias de cerca de 4 milhões de Microempreendedores Individuais (MEIs) serão perdoadas automaticamente a partir de 1º de janeiro de 2027. O cancelamento dos débitos vencidos até 13 de outubro de 2026 ocorrerá sem a exigência de taxas ou de qualquer solicitação por parte dos contribuintes.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ2VDT283NWNUbnF1RWVPVk1sMDdSbGFoaTFkNnBXOV84QXhVN1JSMmtiNTZKTjM5VWt6TEx5cDEybVdsY1BnRnhzZS1BTWNWOThfRHE4SHlNbHVjVkFNQVh0bW85OE9TMWV3Qzl3Y3ZuaENoeG1hNnNQMWNkbVhJa0djcDNkQ3hfMVNyQzl6ZVRoc3VrUU5ONGFJWWxGZVQ0Q2RUNmlnMGFFOENDYXhET3pEcjhDSEdmZHRQdGZwVjZXR2NG?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2026-12-25",
+          "trecho": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPelRKaTk4UGRiTlpWX1g0WW1GdDQ1NnlSTlYwUDdDTkg3LXdxRW1fVWstTVMtXzlVMnM3RHkza2FZTGJNOUlWT3pacHFtUjNVeHF3ejZ4ci1yRXVNcUFGSU8tSWJXS05kQlRUcFZYbDZRZ0Z0RTBRVGd0S2VYd1B0R1NlQWpreDYtQkdqVkIwRWducGNxa0dTUW9ETEZNVHNMR0RvVHR3V2VEdTZGSkxHYUw0WVR2SVpa?oc=5",
+          "dominio": "portalnews.com.br",
+          "data": "2026-12-25",
+          "trecho": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Perdão de dívidas do MEI: veja quais débitos serão cancelados em 2027",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbDVlMURQQ3FfWkxHRjVvSm1weXVKVHNyb1VuaXY2b0EtNi1fLUdPZ3oxZlVrMkg1T01WRlJIdjAtMnBEYkh2Zk8xSUNTVWcwN2VMWEZoR1hJSFczZmVDS3ZiS0ROTGhEZTRiSUh1a2N1R0V2WFEtX3cyZW45bVlkOHM4aWF0ckxwQmx6eVdFMHNpcExodE9rR19VdmF3czM2eDU1NXZScmwtVUF3TnNPNmo4bXVZUnNFcG5CMW1HWWdJRnR4UXZV?oc=5",
+          "dominio": "tribunadosertao.com.br",
+          "data": "2026-12-25",
+          "trecho": "Perdão de dívidas do MEI: veja quais débitos serão cancelados em 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Dívidas do MEI serão perdoadas a partir de 2027; veja regras",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOVFoYzFjaXZWSEZjMHVYUWs3QktyeVg1UjVUQmszbGRPN1I0UXNFdkJhN3V2dzhJLXFPcS1SMTk3eDdsdjFYc01KZXFaQXZTQ1ByT05LY1VuQlp2V0t4WVpla0tlNDVJNVhTeE01ek5TbHFscnlhc1JjdHRQU0lpbkd4UEw5YnppMkRZNWVwVnBnQUhGR0hNcmVHTHQ?oc=5",
+          "dominio": "regiaonoroeste.com",
+          "data": "2026-12-25",
+          "trecho": "Dívidas do MEI serão perdoadas a partir de 2027; veja regras",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 31,
+      "_pauta": "G261226-1",
+      "_dia": "2026-12-26T08:37:18.797Z"
+    },
+    {
+      "manchete": "PF prende advogado investigado por incitar atentado contra Lula",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula",
+      "assunto": "PF prende advogado investigado por incitar atentado contra Lula",
+      "editoria": "política",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Polícia Federal abriu um inquérito nesta terça-feira (22) para investigar o advogado Matheus Diniz Sathler Garcia por suspeita de incitação a um atentado contra o presidente Luiz Inácio Lula da Silva e seus apoiadores.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "correiodamanha.com.br",
+              "SBT News",
+              "g1",
+              "brasil247.com"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O vídeo publicado pelo investigado no Instagram convoca seguidores para atos de violência e sugere o uso de armas na posse presidencial, prevista para 5 de janeiro de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "correiodamanha.com.br",
+              "SBT News",
+              "g1",
+              "brasil247.com"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O advogado Matheus Diniz Sathler Garcia apresenta-se nas redes sociais como apoiador do senador Flávio Bolsonaro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "correiodamanha.com.br",
+              "SBT News",
+              "g1"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O pedido de investigação foi protocolado por deputados federais do PT em São Paulo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "brasil247.com"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A Polícia Federal abriu inquérito contra o advogado Matheus Diniz Sathler Garcia após a publicação de um vídeo no Instagram com ameaças e incentivo a atentado contra o presidente Luiz Inácio Lula da Silva e apoiadores para a posse de janeiro de 2027.",
+        "ressalvas": "A abertura de inquérito policial não constitui condenação definitiva.",
+        "lados": "",
+        "data_do_fato": "22/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias com informações consistentes e recentes.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "PF investiga advogado suspeito de incitar atentado contra Lula",
+          "url": "https://www.correiodamanha.com.br/nacional/2026/12/345971-pf-investiga-advogado-suspeito-de-incitar-atentado-contra-lula.html",
+          "dominio": "correiodamanha.com.br",
+          "data": "Wed, 23 Dec 2026 15:26:00 GMT",
+          "trecho": "A Polícia Federal (PF) abriu um inquérito para investigar o advogado Matheus Diniz Sathler Garcia por suspeita de incitação a um atentado contra o presidente Luiz Inácio Lula da Silva (PT). A investigação foi instaurada na terça-feira (22), após a divulgação de um vídeo nas redes sociais com ameaças contra o presidente e manifestações de incentivo à violência contra apoiadores do Partido dos Trabalhadores. [...] A gravação publicada no Instagram faz referência à posse presidencial de Lula, prevista para janeiro de 2027, e contém manifestações contrárias à realização da cerimônia. O advogado apresenta-se nas redes sociais como apoiador do senador Flávio Bolsonaro (PL-RJ), derrotado na eleição presidencial de 2026. A apuração deve esclarecer as circunstâncias da divulgação do conteúdo e a eventual responsabilidade criminal do advogado. [...] Histórico de ameaças contra Dilma A investigação",
+          "completo": "A Polícia Federal (PF) abriu um inquérito para investigar o advogado Matheus Diniz Sathler Garcia por suspeita de incitação a um atentado contra o presidente Luiz Inácio Lula da Silva (PT). A investigação foi instaurada na terça-feira (22), após a divulgação de um vídeo nas redes sociais com ameaças contra o presidente e manifestações de incentivo à violência contra apoiadores do Partido dos Trabalhadores . A gravação publicada no Instagram faz referência à posse presidencial de Lula, prevista para janeiro de 2027, e contém manifestações contrárias à realização da cerimônia . O advogado apresenta-se nas redes sociais como apoiador do senador Flávio Bolsonaro (PL-RJ), derrotado na eleição presidencial de 2026. A apuração deve esclarecer as circunstâncias da divulgação do conteúdo e a eventual responsabilidade criminal do advogado . Histórico de ameaças contra Dilma O episódio não é o primeiro envolvendo Sathler e manifestações violentas contra um presidente da República. Em setembro de 2015, a Polícia Federal instaurou um inquérito para investigar ameaças de morte feitas pelo advogado contra a então presidente Dilma Rousseff (PT). A investigação foi determinada pelo então ministro da Justiça, José Eduardo Cardozo, depois da divulgação de um vídeo no qual Sathler defendia a destituição violenta da presidente e ameaçava sua vida. Na ocasião, a Justiça Federal impôs medidas cautelares ao advogado . A Polícia Federal concluiu o inquérito e o encaminhou à Justiça Federal em setembro daquele ano. Sathler foi indiciado por incitação ao crime. A conduta também repercutiu no Congresso Nacional. A então deputada Alice Portugal (PCdoB-BA) apresentou requerimento para convocar o advogado a prestar esclarecimentos à CPI dos Crimes Cibernéticos. O então presidente nacional do PSDB, Aécio Neves, anunciou que solicitaria a instauração de procedimento disciplinar com o objetivo de expulsar Sathler da legenda. Em consulta ao Diário da Justiça Federal da 1ª Região, foi localizado registro de uma sentença absolutória em ação penal contra Sathler, publicada em março de 2018. Candidatura e representação na OAB Sathler disputou uma vaga de deputado federal pelo PSDB do Distrito Federal em 2014. Recebeu 1.415 votos e não foi eleito. Durante a campanha, o advogado divulgou propostas que chamou de \"kit macho\" e \"kit fêmea\", associadas à defesa de papéis tradicionais de gênero e a manifestações contrárias à população LGBT. Uma representação da Comissão Especial da Diversidade Sexual da Ordem dos Advogados do Brasil no Distrito Federal (OAB-DF) atribuiu ao então candidato a divulgação de conteúdo discriminatório e solicitou providências na esfera ético-disciplinar . Em outubro de 2014, Sathler também apresentou um pedido de impeachment contra a então presidente Dilma Rousseff. Documentos da Câmara dos Deputados mostram que a denúncia não foi recebida pelo então presidente da Casa, Henrique Eduardo Alves (PMDB-RN), por não cumprir uma exigência formal de reconhecimento de firma. Operação contra rede extremista A investigação envolvendo o advogado ocorre em meio à Operação Ante Impetum, deflagrada nesta quarta-feira pela Polícia Civil do Distrito Federal contra suspeitos de articulação de ações violentas contra instituições democráticas em Brasília. A ofensiva envolve 15 mandados de busca e apreensão em 14 municípios de oito estados. Duas pessoas foram presas, em São Paulo e Pernambuco, segundo o balanço divulgado pela governadora do Distrito Federal, Celina Leão (PP). A apuração tem apoio de órgãos de inteligência e de forças policiais federais e estaduais. Até o momento, não foi confirmado nenhum vínculo entre Sathler e os investigados pela operação. A abertura de inquérito não equivale a uma condenação.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "PF abre inquérito após advogado bolsonarista sugerir atentado contra Lula | SBT News",
+          "url": "https://sbtnews.sbt.com.br/noticia/politica/pf-abre-inquerito-contra-advogado-bolsonarista-que-convocou-ataques-contra-lula",
+          "dominio": "sbtnews.sbt.com.br",
+          "data": "Tue, 22 Dec 2026 22:57:15 GMT",
+          "trecho": "PF abre inquérito após advogado bolsonarista sugerir atentado contra Lula A Polícia Federal abriu, nesta terça-feira (22), inquérito contra o advogado Matheus Diniz Sathler, que divulgou vídeo no Instagram em que incentiva atentado ao presidente Luiz Inácio Lula da Silva (PT) no dia da posse, marcada para 5 de janeiro. O advogado se identifica, nas redes, como apoiador do candidato derrotado na disputa de 2026, o senador Flavio Bolsonaro (PL-RJ). “No dia 5 de janeiro, o golpista não vai se empossar. Não adianta escutar conselho de covarde”, disse nas redes. [...] O vídeo chegou para PF após divulgação de reportagens sobre a convocação. No vídeo, Sathler convoca apoiadores a praticarem atos de violência e sugere uso de armas como tática de “dissuasão” para matar “petistas”. \"Faz o que deve ser feito para acabar com essa mentira de democracia”, afirmou. Por fim, ele prega ainda a falsa inf",
+          "completo": "PF abre inquérito após advogado bolsonarista sugerir atentado contra Lula No vídeo, Matheus Diniz Sathler convoca apoiadores a praticarem atos de violência e sugere uso de armas Avatar de Basília Rodrigues Posse de Lula está marcada para o dia 5 de janeiro Agência Câmara Posse de Lula está marcada para o dia 5 de janeiro Agência Câmara A Polícia Federal abriu, nesta terça-feira (22), inquérito contra o advogado Matheus Diniz Sathler, que divulgou vídeo no Instagram em que incentiva atentado ao presidente Luiz Inácio Lula da Silva (PT) no dia da posse, marcada para 5 de janeiro. O advogado se identifica, nas redes, como apoiador do candidato derrotado na disputa de 2026, o senador Flavio Bolsonaro (PL-RJ). “No dia 5 de janeiro, o golpista não vai se empossar. Não adianta escutar conselho de covarde”, disse nas redes. O vídeo chegou para PF após divulgação de reportagens sobre a convocação. No vídeo, Sathler convoca apoiadores a praticarem atos de violência e sugere uso de armas como tática de “dissuasão” para matar “petistas”. \"Faz o que deve ser feito para acabar com essa mentira de democracia”, afirmou. Por fim, ele prega ainda a falsa informação de que a polícia não atuaria contra as pessoas que atentarem contra Lula e apoiadores. Onde assistir Streaming Fast Channels TV por assinatura - ![Claro tv+](data:image/webp;base64,UklGRsQyAABXRUJQVlA4WAoAAAAQAAAAFgEAQQAAQUxQSKAOAAAB36embQMmbfkjH39EJGpG1p+1lGAUsG0cy87PGX/A3QUhov8ToM+2nfn4Sz5LIK2f2pxqXyQwtgWzkmAe2rQBEkTtgJsGRsC2tbxpsW9abKuW7KWnbW9bjw77WB9a4E7HDKRrk93VkCSAqWxp29FRA20luBv7OgBg4//btN1qvzHG3HHS1LaTtKlt23Z7bdu2bdVur1Xbtt34nvBkrznGi4W9zj7p8zmf51VETAD/J7x7S1dc79lRgv83ajIyIeSRCIEzxyAjD8o3uod0Rx4Euu+EkJEGnPdgOBEjCw4kjhg8D5WRBKfc4cil54mOIGSqO/m4t8UIgtNwcTBCGOA0VGykAByiRhlBdBoqI4hOQ2UEMdNQiZEDp6HxRi8iUhER0YZYjbwROLWBMpQiNRHLLDHLNDU8eiLXxBuA01AZ0vCaZbYYYOuvt/ZKY2NwzovPPlNAkmbKlBNcgNAN0GVILlxxzT04UqcMpeUzz8gGZPv9nywviwzS/j/dfcMO1fmZG6+4ZinWKHH8URqA+IbIMmT5RHn5JoLTUBlSYZM9qN4YYRlsjHrLvd0uuFeIAY/+YhwmjY6wbIDrUpalH1/JhdAZRE3gNFSGekkuElCkQZbBIux7V7c7uFhFqI5wVR46CrTJkUa1LFMuo1fHaagMuZgZYCbLIAnZdzoFSenRnU0PnYjULLNNKiJXqb2z+8M65Y19wlRclTY1s/VqyDKuV9HODd/r1ijIG1lakaw0DKQODVadSLyRQIwJigrljTykGzR0FxXIoVpR7gyiQyQmEIAQHkMjmpL0oCIVEV4joUohoAxXrYvoQesi+kEXzqXeUaAbo4BwqxIGZqBDYUpz1RwNpEZKYkavYjmoV81RQpD7yShDL6oqdaKqEAFe17PX9WMQj1AboTz6z1ufm+cT197pwG1wkRLB4y7tKbDyXlPXX3msyaJZzz748OtgXhc1ZQPS1qe8fwu0SgxYe8qma0xk4KXHH3kFTErAag/Tp0vp1nV9KdUbp4rQGbOkkWxsFSEzZksTsZqiEfwbqTFu+/q/utTu9ZED8AqCt2Vry+DQS1/v0nDerZdcNUD9mLEe5VFgcOgvHup2u2eSKhRWOO747cdTPf/OSy6bm6Vqx/Vn4H0wdn3LKyElYaX1LYcMvmL5i8fmBBTp70doA/XptxoCuO51szVpV/TWZ8wrgnzF34IUAYgUcNoPJtXYl1dzbcfY5r/dbnfQQSBAFZ7/0U+qEmd8MhuR7Td02OOmbrfbnb/45Cqj8/7n1gT3ClV46YejkIqXf0TEkBkHLMpmWMl4TwbX+3YR/ni1AiT2WgNtwOGpSIDrQ7cK9epTTssKofO+15WosUW/Eqd64f0hmqk3Y+vn1nQFKCZ/+MPSirH+DuQsiYbhGDesHEJ53ApU/q1gtx3JhWpKibIw5YQ1KUSF6nCME7dESojRj5JcqdcOQIfMdS+t5RFBMXZ/SXVZDkcCJNtFpAbCZh+hcuEaNMy/nGEV4raElGneYcq1yyNAxDmrvSYtWB4YAyb06rlz5RiRUo4iQdYrWBMnKYBWsN7mFCY0j8zUTejr8JA6Alwd0uIr3uMignA0VqMxZcswgUiLr8YbwGCRDVxnRpP4pASAxPiVabHDfn9zBSgmnvw9601jtVlBdXiAqJRg6Q4fcS2JiIDouc+Qleqq8RMQoXdhzPJ9JSI0FBARCC7EAJQ9V0VqOMQyQE43oUUjSVWJxtdoLsH+tNrpfue9IUCH0zRbT+KflJpsVGarCH/P8lmoVz4SRr2CMR8XagOQKjTzP6JvwnNWqQkHVweXux4QByRPOEVSlXMkUoLzUW/U7rqLLACNY1bI2obIxDtXDwVio80f1l4kr3KaVYkO3PNa0Vlzy0lUx/L7YA0EUQG8UI0s2OCzi6gNx4AcJiWg+zh92/FRNBQDmACRigspEXEpVqG+8TZhQKR5N5AZ8l0JQPJKH3Kl5eUnhFCeg/di7D/Rqf7F114GWOPsTxtSil1pHgERSaHDWHz0UxpVrhBLGCOQrcLtmYdUKiy1E7kqmPOoy7prhwAhL7yg4fok4Fy+1AIwmbUiUsFBnQyQ9V9YMXQ7aQZSfHiL3JYEQ7lXFKVg9FtQkQjnC58sEiCyAdFIIIyHv3jrrM7kp7X7UYLKbIOXXPX4AMttesRxY7KVCC5cbBVD7dz6CfjkF3ICcvrV16kMXJ++URyQ3D1eUsk5CikJfxJi6KaYA6EXqtO2SI33ltksDxZF4d3DV5gnGSDFJveJUJ7cQ/l/P/36fyjLyh/RGrvuAw9RPeWbB2ar0IFfowjyxV+69Ob21DclSoCk3KG2o6kgCEA5j8pYegEGqK+7Iwp454UncIZ+LQRwHsnW2hBKTNw6UXnnHMuUldlLJCpSD93B7uPTIEUI2j1zsksp2x+NZKqqluBH3SUl8UlnoYCcc7ZGb/AgDSM86sLdqc78bZ4FYLLP5CygcuDoQkpcuSgFqNZYtrqUJGomU/0i0n+Bf2ZUCLjeKhIiQpC3GedS0evg4Ksb0qFS7LRQgGz/FDVqTbm4mwE0TrEMMKdw7S3bvCath83+e2RA8gp7ioHHUQiAchEBuNfAvBqfT8PRSMUihuXC71Gb3CnLnj8P2l3SPZ0OlepTp1AKnXUOSkOVFV5SL7HZFqGAJVrMZn0A8idRgIhjIlBfY1cUcH34Dskom+/nUqF5SwQQJn1wqUSVM8wTIOZLKbBV19tw8802/M+aaCvefTCZ1LCTFABZvj0j0TjxYSmRZUdKw9jjxufVAZP9J2VR2X9clhIXZQNlpxM0KspaMfkbNBwkKsYPkwKsC+tst+O09dcYTzmElj5Pon465UiLzhdtprL2khSUp1MZbUT0RaQll1GSvPJuWMRRVFr3MhxgcadINWJUFw26cykLaxPDAiyPOebUXccDREYEoV3pHoLVBOsigHPfq/QqPIQDwrp4SdoQ6QuCi8IAIo5B8sp7oECWW57QClVaTA3Si0TF1JRbk7poRfORX9occoiIAJFp2bpboTXO8pSDp7BeEk8QlJcnSsM4y733SgZUDhhfyD6TslA+H6UvH6nQ2GCqWEsSdW2K5i9/jIwaQHioGtFKsGi9BsFohPIAPSdmURZGE4EfsaV6byGLiT7A4kKi5KvvEnF0BBA2/y/k/rgVAcjy/fstt8OE8VEhA4t70/y5jxVuJpDDBBg472xvBbpBvVBQPVZamFQBtyMMc+fywRSAx7GstLcYkONfGECCaCI10SBuXaABmM39tnobIuNuWcsVAvZ4WHuxvNunC1MAV5jz2M03PHjW/RbtBESDAQIQNgjvRdgYAYJ/o4BqS94f+vx14YDKIeyyQhZA5FxJVUIq6uqlQeeF28IBcbl6pnkLne7XPkz1I4+J9xJ8ARHKetNltz8zG9AJDL3ycoWyzYohzVRWnY5W/J7EcFc5Tyj56lvvHwG4vXItUrV0STfVdMbVzPe6LhcItf+mxQ57/dNVgKLzp5zoUX3KbmFAePfNfwDEQtz7AB6iLHm5YyI1S7xzQhbKH1kG5PjHHAsg4oN7i5W4cmGi+uqPpqLC8gF/yAYh3f1eUK+CK2eol0IGXwPpocPm1",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "PF abre inquérito para investigar advogado que incitou morte de Lula | G1",
+          "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/23/policia-federal-abre-inquerito-para-investigar-advogado-que-incitou-morte-de-lula-e-apoiadores-na-posse-de-5-de-janeiro.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Wed, 23 Dec 2026 12:13:46 GMT",
+          "trecho": "O advogado Matheus Diniz Sathler Garcia virou alvo da Polícia Federal ao fazer ameaças contra petistas e o presidente Lula na posse de 5 de janeiro de 2027. — Foto: Reprodução/Redes Sociais Adicione o g1 aos Favoritos do Google Adicionar A Polícia Federal (PF) abriu, nesta terça-feira (22), um inquérito para investigar o advogado Matheus Diniz Sathler Garcia, que publicou um vídeo no Instagram incentivando um atentado contra o presidente Luiz Inácio Lula da Silva (PT) e seus apoiadores. [...] \"Faz o que deve ser feito para acabar com essa mentira de democracia”, afirmou. LEIA TAMBÉM: O advogado também sugere o uso de armas como tática de \"dissuasão\" para matar apoiadores do presidente que estiverem participando da posse. Na gravação, Sathler ainda faz ataques a instituições públicas, incluindo a Polícia Federal e o Ministério Público, e divulga a informação falsa de que as forças policia",
+          "completo": "O advogado Matheus Diniz Sathler Garcia virou alvo da Polícia Federal ao fazer ameaças contra petistas e o presidente Lula na posse de 5 de janeiro de 2027. — Foto: Reprodução/Redes Sociais Adicione o g1 aos Favoritos do Google Adicionar A Polícia Federal (PF) abriu, nesta terça-feira (22), um inquérito para investigar o advogado Matheus Diniz Sathler Garcia , que publicou um vídeo no Instagram incentivando um atentado contra o presidente Luiz Inácio Lula da Silva (PT) e seus apoiadores. O pedido de investigação foi feito por deputados federais do PT em São Paulo. Nas redes sociais, o advogado se identifica como apoiador do senador Flávio Bolsonaro (PL-RJ), candidato derrotado na disputa presidencial de 2026. Na gravação, Sathler convoca seus seguidores para o que chama de \"batalha final\" e afirma que Lula não deve assumir o cargo para o seu 4° mandato como presidente da República. “O golpista não vai se empossar. Não adianta escutar conselho de covarde”, declarou. Operação mira rede que planejava ataques no DF Operação mira rede que planejava ataques no DF Durante o vídeo, o advogado sugere que um atirador de elite, posicionado em um local estratégico, utilize um armamento de calibre .50 para atingir o presidente. Sathler também incentiva seus seguidores a agir por conta própria, sob a justificativa de exercer uma suposta \"democracia direta\". Ele afirma que não existem \"petistas inocentes\" e classifica os apoiadores do governo do PT como cúmplices. \"Faz o que deve ser feito para acabar com essa mentira de democracia”, afirmou. LEIA TAMBÉM: O advogado também sugere o uso de armas como tática de \"dissuasão\" para matar apoiadores do presidente que estiverem participando da posse. Na gravação, Sathler ainda faz ataques a instituições públicas, incluindo a Polícia Federal e o Ministério Público, e divulga a informação falsa de que as forças policiais não atuariam contra pessoas que atentassem contra Lula e seus apoiadores. O advogado Matheus Diniz Sathler Garcia virou alvo da Polícia Federal ao fazer ameaças contra petistas e o presidente Lula na posse de 5 de janeiro de 2027. — Foto: Reprodução/Redes sociais Histórico de ameaças contra Dilma Esta não é a primeira vez que Matheus Sathler se envolve em episódios de ameaças contra presidentes da República. Em 2015, quando era candidato a deputado federal pelo PSDB, o advogado foi indiciado pela Polícia Federal após ameaçar a então presidente Dilma Rousseff (PT). Na ocasião, Sathler fez ameaças envolvendo um golpe militar e a decapitação da presidente. Naquele ano, as autoridades também proibiram o advogado de acessar a Esplanada dos Ministérios durante o desfile de 7 de Setembro, devido ao risco que ele representava à segurança. Presidente Lula recebe Dilma Rousseff, presidente do Banco do Brics — Foto: Reprodução/ Gov.br",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Operação em 8 estados mira rede suspeita de planejar ataques na posse de Lula",
+          "url": "https://www.terra.com.br/noticias/brasil/operacao-em-8-estados-mira-rede-suspeita-de-planejar-ataques-na-posse-de-lula,a372f404684378775a23c102db3c92f97m3a1cpy.html",
+          "dominio": "terra.com.br",
+          "data": "Wed, 23 Dec 2026 15:43:42 GMT",
+          "trecho": "Operação em 8 estados mira rede suspeita de planejar ataques na posse de Lula Advogado é investigado por vídeo em que incentiva atentado a presidente Segundo informações da imprensa e de autoridades policiais, forças de segurança deflagraram uma operação em oito estados contra um grupo suspeito de planejar ataques em Brasília para a posse do presidente Lula. A ação da Polícia Civil do Distrito Federal, com apoio da PF, cumpriu 15 mandados de busca e realizou duas prisões, apreendendo explosivos e armas. Paralelamente, a PF investiga um advogado por incentivar atos violentos contra o petista, após representação feita por parlamentares do PT. [...] Forças de segurança iniciaram nesta quarta-feira (23) uma operação conjunta em oito estados para desmantelar uma rede suspeita de planejar ataques em Brasília em decorrência da posse do quarto mandato do presidente Luiz Inácio Lula da Silva (PT)",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "PF abre investigação contra advogado que incitou atentado contra Lula e apoiadores na posse – Brasil 247",
+          "url": "https://www.brasil247.com/brasil/pf-abre-investigacao-contra-advogado-que-incitou-atentado-contra-lula-e-apoiadores-na-posse",
+          "dominio": "brasil247.com",
+          "data": "Wed, 23 Dec 2026 12:34:52 GMT",
+          "trecho": "247 – A Polícia Federal instaurou um inquérito nesta terça-feira (22) para apurar as condutas do advogado Matheus Diniz Sathler Garcia, que publicou gravações em redes sociais com convocações para ataques armados direcionados ao presidente Luiz Inácio Lula da Silva e aos seus eleitores na posse marcada para 5 de janeiro de 2027. O procedimento foi aberto a pedido de parlamentares da bancada federal do PT de São Paulo. [...] A apuração conduzida pelo órgão policial ainda está em andamento e não constitui condenação definitiva contra o investigado. [...] Investigado acumula histórico de ameaças e tentativa de golpe contra Dilma As declarações do advogado contemplaram ofensas diretas contra órgãos de controle e de persecução penal, atingindo o Ministério Público e a própria corporação policial federal. Garcia alegou falsamente nas redes que os agentes de segurança pública se recusariam a in",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 45,
+      "_pauta": "G261227-2",
+      "_dia": "2026-12-27T18:37:50.222Z"
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "O salário mínimo de dois mil e vinte e sete foi definido, e a semana ainda teve alerta de saúde.",
+    "gancho_tela": "A semana em notícias",
+    "cenas": [
+      {
+        "noticia": 21,
+        "tela": "Salário mínimo em 2027",
+        "editoria": "economia",
+        "destaque": "R$ 1.743",
+        "imagens": [
+          "brazilian real banknotes",
+          "shopping cart in supermarket"
+        ],
+        "imagem_ia": "a modern Brazilian currency banknote on a wooden table, bright daylight",
+        "contexto": "novo valor oficial do salário mínimo",
+        "imagem_prompt": "brazilian real banknotes",
+        "fala": "O Ministério do Planejamento e Orçamento confirmou que o salário mínimo em dois mil e vinte e sete será fixado em mil setecentos e quarenta e três reais. O novo valor representa um reajuste de cento e vinte e dois reais em relação aos mil seiscentos e vinte e um reais atuais. O decreto presidencial que oficializará o reajuste foi calculado considerando o INPC de novembro e o crescimento real do PIB de dois anos anteriores. A decisão foi anunciada antes do Natal. Na economia, outro dado que chamou a atenção foi a inflação.",
+        "capitulo": "Salário mínimo de 2027 definido"
+      },
+      {
+        "noticia": 15,
+        "tela": "IPCA-15 fecha ano acima da meta",
+        "editoria": "economia",
+        "destaque": "5,08%",
+        "imagens": [
+          "brazilian real banknotes",
+          "supermarket price tags"
+        ],
+        "imagem_ia": "a close up of brazilian real banknotes on a wooden table with a blurred shopping cart in the background, warm light",
+        "contexto": "de alta acumulada na inflação de 2026",
+        "imagem_prompt": "brazilian real banknotes",
+        "fala": "O IPCA-quinze subiu zero vírgula sessenta e sete por cento em dezembro e encerrou dois mil e seis com alta acumulada de cinco vírgula zero oito por cento, ficando acima do teto da meta de inflação. Segundo dados do IBGE, a variação de dezembro acelerou em relação ao mês anterior. Os grupos de Alimentação e bebidas, Transportes e Habitação responderam por cerca de oitenta e dois por cento da inflação do mês. A meta estabelecida pelo Conselho Monetário Nacional tinha centro de três por cento e limite máximo de quatro e meio por cento. Agora, mudanças importantes no Pix.",
+        "capitulo": "Prévia da inflação acima da meta"
+      },
+      {
+        "noticia": 13,
+        "tela": "Chaves Pix expostas na Neon",
+        "editoria": "economia",
+        "destaque": "471 mil",
+        "imagens": [
+          "smartphone screen with pix logo",
+          "banking app interface close up"
+        ],
+        "imagem_ia": "a smartphone screen displaying a banking app with a digital padlock icon, soft blue lighting in a modern room",
+        "contexto": "chaves Pix expostas de clientes da Neon",
+        "imagem_prompt": "smartphone screen with pix logo",
+        "fala": "O Banco Central comunicou a exposição de dados cadastrais vinculados a quatrocentos e setenta e um mil oitocentos e quarenta e três chaves Pix de clientes da fintech Neon. Segundo o Banco Central, o incidente ocorreu devido a falhas pontuais nos sistemas da instituição entre primeiro de agosto e vinte e sete de novembro. A autoridade monetária afirmou que dados sensíveis como senhas, saldos e informações de movimentações financeiras não foram expostos. Os clientes afetados serão notificados exclusivamente pelo aplicativo ou internet banking. Passando para as regras do imposto...",
+        "capitulo": "Dados de chaves Pix expostos"
+      },
+      {
+        "noticia": 31,
+        "tela": "Dívidas do MEI perdoadas em 2027",
+        "editoria": "economia",
+        "destaque": "4 milhões",
+        "imagens": [
+          "brazilian business registration document",
+          "small business owner working"
+        ],
+        "imagem_ia": "a modern small business office in Brazil with a laptop and financial documents on a wooden desk, warm morning light",
+        "contexto": "de contribuintes beneficiados pelo perdão",
+        "imagem_prompt": "brazilian business registration document",
+        "fala": "Quatro milhões de microempreendedores individuais vão ter as dívidas de contribuição previdenciária perdoadas de forma automática e gratuita a partir de primeiro de janeiro de dois mil e vinte e sete. A medida vale para débitos vencidos até treze de outubro do ano passado, segundo a Procuradoria-Geral da Fazenda Nacional. A regra está prevista na Lei Complementar duzentos e trinta e oito. Quem continuar com o cadastro ativo precisa manter as contribuições de janeiro a junho em dia para não perder o benefício, e os valores já pagos não serão devolvidos. No mundo...",
+        "capitulo": "Perdão de dívidas do MEI"
+      },
+      {
+        "noticia": 16,
+        "tela": "Bombardeios na Ucrânia antes de trégua",
+        "editoria": "mundo",
+        "destaque": "Ataques russos",
+        "imagens": [
+          "damaged building by explosion",
+          "smoke rising in city skyline"
+        ],
+        "imagem_ia": "a city street in ukraine with damaged buildings under a cloudy sky, dramatic daylight",
+        "contexto": "",
+        "imagem_prompt": "damaged building by explosion",
+        "fala": "A Rússia realizou ataques com mísseis e drones contra a Ucrânia horas antes de um cessar-fogo de Natal mediado pelos Estados Unidos, resultando em mortes e danos à infraestrutura de energia. Os bombardeios causaram danos à infraestrutura de energia elétrica. Há divergência entre fontes sobre o número total de vítimas registradas nos ataques. O cenário internacional segue tenso. Agora, saúde e previsões do tempo.",
+        "capitulo": "Bombardeios contra a Ucrânia"
+      },
+      {
+        "noticia": 28,
+        "tela": "Onda de calor até janeiro",
+        "editoria": "saúde e ciência",
+        "destaque": "5°C a 7°C",
+        "imagens": [
+          "brazil heatwave sun",
+          "rio de janeiro sunny beach"
+        ],
+        "imagem_ia": "a sunny beach in rio de janeiro with intense heat haze, bright sunlight reflecting on the sand and ocean, wide shot",
+        "contexto": "acima da média em várias regiões",
+        "imagem_prompt": "brazil heatwave sun",
+        "fala": "Uma intensa onda de calor atinge o Brasil desde o dia vinte e três de dezembro de dois mil e seis e deve se estender até primeiro de janeiro de dois mil e sete, segundo a Climatempo. As temperaturas poderão ficar entre cinco e sete graus acima da média climatológica. O fenômeno abrange áreas das cinco regiões do país, com forte destaque para o Sudeste e o Centro-Oeste. A previsão meteorológica está sujeita a alterações. Na saúde, outro alerta importante mobilizou autoridades.",
+        "capitulo": "Onda de calor extremo no Brasil"
+      },
+      {
+        "noticia": 6,
+        "tela": "Casos de mpox no Brasil em 2026",
+        "editoria": "saúde e ciência",
+        "destaque": "3.090 casos",
+        "imagens": [
+          "hospital laboratory interior",
+          "medical research facility"
+        ],
+        "imagem_ia": "a modern medical laboratory with a microscope on a clean desk, soft lighting, scientific atmosphere",
+        "contexto": "registrados no país ao longo do ano",
+        "imagem_prompt": "hospital laboratory interior",
+        "fala": "O Brasil registrou três mil e noventa casos de mpox em dois mil e seis, segundo dados divulgados pelo Ministério da Saúde. O número representa quase o triplo dos mil e oitenta e um casos confirmados no ano anterior. O crescimento acendeu o sinal de alerta nos órgãos de vigilância sanitária e científica do país. Passando para o setor de pagamentos governamentais...",
+        "capitulo": "Casos de mpox no Brasil"
+      },
+      {
+        "noticia": 25,
+        "tela": "Novo calendário do Bolsa Família",
+        "editoria": "economia",
+        "destaque": "4 dias",
+        "imagens": [
+          "brazilian money and calendar",
+          "social program payment card"
+        ],
+        "imagem_ia": "a calendar on a wooden table with a Brazilian real banknote next to it, soft natural light, indoor",
+        "contexto": "de pagamentos a partir da terceira semana",
+        "imagem_prompt": "brazilian money and calendar",
+        "fala": "O governo federal divulgou o calendário de pagamentos do Bolsa Família para dois mil e sete, que passará a ser realizado em quatro dias úteis a partir da terceira semana de cada mês. A medida foi informada pelo Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome. Para ter direito ao programa de transferência de renda, a renda mensal por pessoa da família deve ser de até duzentos e dezoito reais. Janeiro e fevereiro contarão com um cronograma diferenciado de transição operacional. No esporte...",
+        "capitulo": "Novo calendário do Bolsa Família"
+      },
+      {
+        "noticia": 4,
+        "tela": "Yuri Alberto se despede do Corinthians",
+        "editoria": "esportes",
+        "destaque": "Yuri Alberto",
+        "imagens": [
+          "soccer stadium field in brazil",
+          "football player on grass"
+        ],
+        "imagem_ia": "a professional soccer stadium in brazil with green grass and stadium lights on, cinematic lighting",
+        "contexto": "após acordo com o clube",
+        "imagem_prompt": "soccer stadium field in brazil",
+        "fala": "O jogador Yuri Alberto se despede do Corinthians após acordo fechado com o clube, segundo veículos de imprensa e portais esportivos especializados. A saída movimenta o mercado da bola no final de temporada. Detalhes sobre valores e dívidas mencionadas na despedida foram divulgados por fontes da imprensa esportiva. A torcida acompanhou de perto os desdobramentos da negociação. Para encerrar o resumo da semana...",
+        "capitulo": "Yuri Alberto deixa o Corinthians"
+      },
+      {
+        "noticia": 45,
+        "tela": "PF investiga ameaça a Lula",
+        "editoria": "Política",
+        "destaque": "Polícia Federal",
+        "imagens": [
+          "federal police sign brazil",
+          "smartphone showing social media feed"
+        ],
+        "imagem_ia": "A modern office building with a brazilian federal sign at the entrance, daylight, realistic.",
+        "contexto": "abre inquérito por vídeo com ameaça",
+        "imagem_prompt": "federal police sign brazil",
+        "fala": "A Polícia Federal abriu um inquérito para investigar o advogado Matheus Diniz Sathler Garcia por suspeita de incitação a um atentado contra o presidente Luiz Inácio Lula da Silva e seus apoiadores. O vídeo publicado pelo investigado no Instagram convocou seguidores para atos de violência e sugeriu o uso de armas na posse presidencial prevista para cinco de janeiro de dois mil e sete. O pedido de investigação foi protocolado por parlamentares. Vale lembrar que a abertura de inquérito não constitui condenação definitiva.",
+        "capitulo": "Inquérito contra advogado na PF"
+      }
+    ],
+    "fechamento_fala": "Esse foi o resumo da semana do Giro 60. Todo dia tem giro de manhã e à noite, e no domingo tem resumo. Se inscreve no canal e conta nos comentários: qual notícia desta semana mais chamou a sua atenção?",
+    "fechamento_tela": "Inscreva-se no *Giro 60*",
+    "serie": "Resumo da semana",
+    "titulo": "Resumo da semana: salário mínimo de 2027 e alta da inflação | Giro 60",
+    "capa_texto": "Salário mínimo 2027",
+    "descricao": "Confira as principais notícias que marcaram a semana no Brasil e no mundo. Resumo completo com economia, saúde, política e fatos checados. Inscreva-se no Giro 60.",
+    "pergunta": "Qual notícia desta semana mais chamou a sua atenção? 👇",
+    "hashtags": [
+      "noticias",
+      "brasil",
+      "resumodasemana",
+      "economia"
+    ]
+  },
+  "duracao_estimada": 352,
+  "alertas": [],
+  "giros": [
+    "G261221-1",
+    "G261221-4",
+    "G261223-3",
+    "G261223-4",
+    "G261224-5",
+    "G261225-2",
+    "G261225-3",
+    "G261226-1",
+    "G261227-2"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-27T18:54:19.007Z",
+      "acao": "roteiro escrito"
+    },
+    {
+      "ts": "2026-12-27T19:22:22.222Z",
+      "acao": "para subir à mão (faltam os segredos do YouTube (docs/youtube-automatico.md))"
+    }
+  ],
+  "estilo": "jornal",
+  "video": {
+    "produzido_em": "2026-12-27T19:22:22.221Z",
+    "duracao": 300.8,
+    "minutos_producao": 27,
+    "voz": "Kokoro (reserva: Gemini (voz): resposta sem áudio) + Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "capitulos": [
+      {
+        "inicio": 0,
+        "titulo": "Salário mínimo de 2027 definido"
+      },
+      {
+        "inicio": 36.264,
+        "titulo": "Prévia da inflação acima da meta"
+      },
+      {
+        "inicio": 69.26199999999999,
+        "titulo": "Dados de chaves Pix expostos"
+      },
+      {
+        "inicio": 103.00699999999996,
+        "titulo": "Perdão de dívidas do MEI"
+      },
+      {
+        "inicio": 135.42899999999992,
+        "titulo": "Bombardeios contra a Ucrânia"
+      },
+      {
+        "inicio": 159.53099999999986,
+        "titulo": "Onda de calor extremo no Brasil"
+      },
+      {
+        "inicio": 185.05199999999988,
+        "titulo": "Casos de mpox no Brasil"
+      },
+      {
+        "inicio": 206.9629999999999,
+        "titulo": "Novo calendário do Bolsa Família"
+      },
+      {
+        "inicio": 237.53099999999992,
+        "titulo": "Yuri Alberto deixa o Corinthians"
+      },
+      {
+        "inicio": 261.179,
+        "titulo": "Inquérito contra advogado na PF"
+      }
+    ],
+    "montagem": "animada",
+    "problemas": [],
+    "creditos": [
+      "Pixabay / Matthias_Groeneveld (imagem adaptada)",
+      "Horia Varlan / CC BY 2.0 (imagem adaptada)",
+      "B℮n / domínio público (imagem adaptada)",
+      "Hanna Norlin / CC BY 2.0 (imagem adaptada)",
+      "pellethepoet / CC BY 2.0 (imagem adaptada)",
+      "Pixabay / Coverr-Free-Footage (imagem adaptada)",
+      "Bryn Pinzgauer / CC BY 2.0 (imagem adaptada)",
+      "kevin dooley / CC BY 2.0 (imagem adaptada)",
+      "matheuslotero / CC BY 2.0 (imagem adaptada)",
+      "spinster cardigan / CC BY 2.0 (imagem adaptada)",
+      "Pixabay / AlexKopeykin (imagem adaptada)",
+      "DFID - UK Department for… / CC BY 2.0 (imagem adaptada)",
+      "Beige Alert / CC BY 2.0 (imagem adaptada)",
+      "Pixabay / Pexels (imagem adaptada)"
+    ]
+  },
+  "descricao_youtube": "Confira as principais notícias que marcaram a semana no Brasil e no mundo. Resumo completo com economia, saúde, política e fatos checados. Inscreva-se no Giro 60.\n\nCapítulos:\n0:00 Salário mínimo de 2027 definido\n0:36 Prévia da inflação acima da meta\n1:09 Dados de chaves Pix expostos\n1:43 Perdão de dívidas do MEI\n2:15 Bombardeios contra a Ucrânia\n2:39 Onda de calor extremo no Brasil\n3:05 Casos de mpox no Brasil\n3:26 Novo calendário do Bolsa Família\n3:57 Yuri Alberto deixa o Corinthians\n4:21 Inquérito contra advogado na PF\n\nFontes:\n• ge: https://news.google.com/rss/articles/CBMi9gFBVV95cUxOeXhITnVHU09KbEZnLW50U1BPdXgwRFAxRGlUcE1WUHpnZEVkVENnT2hpZFR3aEZfdU5wUHA1aEd3MlZqUUtPODdqTmpfbmFNQ1hETkFPT1NVMlNtaGxDTnJHVkV5Zk1CNEtCRUp5aVVoTTFkOE05bkFEVUFpdlBoZ0E4cUNNR3F0X0FfeWlSYngzZG5UTjhIb2diRWVLbjFDa1JzdE4wVlF2ZkJscWV1cFBlYXFVeDVQaERIVXdxbVZ3dDEtV3dzSnh1U19pNTVJRUs1ZFpsdWFjNndiQkExb3dGd2JGVjZfTnhORVNLc195Yy1KWlHSAYQCQVVfeXFMTWljdHZiMVNYSURyMjhxaGE4a3YyVGVIR0NWR1NPbEFSd3J5MFdMZXhXaS1TWUxmRW16MXZKUGJmT1BaWWZUQWVFeFI0M2tpRXk0TDJaV3ZnZDVvQWsyV19tNVpzSWkwcE9mYkpvUzBaaU5CaFN3NG9qZ1pNRGdYSjRhemx5V0JnUFpuNUJ0U2FCbURiamJhcFlWNEdldG03c1hPVy1JN1ZGcS04a0hlcFlKYm5xZEhudkJqU29NRURhXzFBQjVwSmVacGh5NVgyMmFvUGg4WFlGTE15bU1mcWZaSDAtYkJyUUZZZUw4QkpyM2R2cG9vUDAwUkZOajdkQU9LRzA?oc=5\n• jovempan.com.br: https://jovempan.com.br/brasil/casos-de-mpox-quase-triplicam-no-brasil-em-2026-e-passam-de-3-mil\n• Agência Brasil: https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix\n• UOL: https://news.google.com/rss/articles/CBMi0gFBVV95cUxPU04xN1pOdUdtcGNVc25iVlg2dDlKWDVkRkhnWEw4Uy16VE11dG54eEhLV2o3Ym5ncWxZa1RwY1Zja0g0R2hjOGlEWGI2Y3BnUk4tY2wxWFBxQ1J2MU9KWFUwbWxNd2pWM1pLaFRFMno4eU5qU2VVRTY4VFZObHR6a0JRYXo2cjdyaWptejRMTVkwejN6bzdJNHA0WU5JdlJiN0ZzalBfR0dKNVFDOTFGN21qRENSMHhTd3Z0RFduNWpwRzFRTTMzWjFUOHY5QkUxM3c?oc=5\n• Terra: https://news.google.com/rss/articles/CBMi5wFBVV95cUxPX1hkcWhpTVg0a1BRNlF0SWFYbFRQb282M2kxZ1ZRLWprb2I5V1BhUlprX3FpZl9DOC1TaEM2bHR1SGRveXFId3lwbGVOR0dGeG1vTXRmTXRYUm9qdC1XREZmLVVmYVZ6clBuMHhHdldTNUxaWnZ0c2xqNlFDUXdSQVBSMmxzM0J1d2Y5U2RjMXAzUFQ5WWpEMzFkcGNQYjNYX18xLTRNajJ3aUVtX2ZWWldzTVpyRXhkS0c3Wml6TE9Fcm5TYzlDY3ZteDRNaW1WZmRSZGNaaHFhRkJMNmgtZ1QwbE5PVmM?oc=5\n• CNN Brasil: https://www.cnnbrasil.com.br/noticias/ministerio-do-orcamento-confirma-salario-minimo-de-r-1-743-em-2027\n• clicrbs.com.br: https://gauchazh.clicrbs.com.br/viral/noticia/2026/12/bolsa-familia-calendario-de-janeiro-e-2027-deve-sair-em-breve-veja-regras-e-valores-cmy08hgr800ub012vadqggov3.html\n• otempo.com.br: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRC1uX0NDMVZDVEg1eWtfWDkwNDRDRV9xSE5aRlE3Vkx0X0t3clJfQVlFQS1kUmEtZl9sNjNQeUJ0amowS3dnUWdIWlp0MlIzX1FOZEU3U01RR2w0Z1J2amFaaFY2bnNpTTlPR0hsRFo3QWtIdjV6MnhVUk9vWkdoLVZ2Y1EzVlZsWjh1TkVWczNmMEtLeUxVWV85V21XV053NlFpQTY3cV8zR2t1MGNOdnRGLTBhbTFrNkpheUY5MlpwZw?oc=5\n• Veja: https://veja.abril.com.br/agenda-verde/brasil-tera-onda-de-calor-com-temperaturas-ate-7c-acima-da-media-veja-onde-e-ate-quando\n• gov.br: https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/perdao-de-dividas-do-mei-sera-automatico-sem-solicitacao-e-sem-pagamento-de-taxas\n• SBT News: https://sbtnews.sbt.com.br/noticia/politica/pf-abre-inquerito-contra-advogado-bolsonarista-que-convocou-ataques-contra-lula\n\nImagens: Pixabay / Matthias_Groeneveld (imagem adaptada) · Horia Varlan / CC BY 2.0 (imagem adaptada) · B℮n / domínio público (imagem adaptada) · Hanna Norlin / CC BY 2.0 (imagem adaptada) · pellethepoet / CC BY 2.0 (imagem adaptada) · Pixabay / Coverr-Free-Footage (imagem adaptada) · Bryn Pinzgauer / CC BY 2.0 (imagem adaptada) · kevin dooley / CC BY 2.0 (imagem adaptada) · matheuslotero / CC BY 2.0 (imagem adaptada) · spinster cardigan / CC BY 2.0 (imagem adaptada) · Pixabay / AlexKopeykin (imagem adaptada) · DFID - UK Department for… / CC BY 2.0 (imagem adaptada)\n\nVídeo narrado por IA. Cada notícia foi checada em 2 veículos (ou fonte oficial) antes da publicação. Imagens ilustrativas.\n\nQual notícia desta semana mais chamou a sua atenção? 👇\n\n#noticias #brasil #resumodasemana #economia #giro60",
+  "cortes": [
+    {
+      "titulo": "Salário mínimo de 2027 definido",
+      "duracao": 30.4
+    },
+    {
+      "titulo": "Prévia da inflação acima da meta",
+      "duracao": 33
+    }
+  ]
+}
