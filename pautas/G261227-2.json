@@ -1,7 +1,7 @@
 {
   "id": "G261227-2",
   "criada_em": "2026-12-27T18:37:50.222Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -826,6 +826,18 @@
     {
       "ts": "2026-12-27T18:40:16.154Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-27T18:45:49.182Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-27T18:45:49.186Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-27T18:45:49.188Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -842,5 +854,55 @@
     "em": "2026-12-27T18:40:16.150Z"
   },
   "aprovada_em": "2026-12-27T18:40:16.153Z",
-  "producao_pedida": "2026-12-27T18:40:16.153Z"
+  "producao_pedida": "2026-12-27T18:40:16.153Z",
+  "estilo": "gravura",
+  "video": {
+    "produzido_em": "2026-12-27T18:45:49.181Z",
+    "duracao": 65.166667,
+    "tamanho_mb": 8.3,
+    "file_id": "BAACAgEAAxkDAAIBcmsxXNsFuZt_mtV0wA03KlSXS1LSAAK-CAAC3ByIRamVTYtJ8aH5PQQ",
+    "telegram_msg": 370,
+    "prompts": [
+      "airplane flying in the sky",
+      "passport and travel bag"
+    ],
+    "minutos_producao": 4,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [
+        {
+          "id": "pixabayv:32975",
+          "banco": "video",
+          "credito": "Pixabay / wserrano",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        }
+      ],
+      [],
+      []
+    ],
+    "creditos": [
+      "Pixabay / wserrano (imagem adaptada)"
+    ],
+    "aprovado_em": "2026-12-27T18:45:49.186Z"
+  },
+  "mensagens": [
+    370
+  ],
+  "revisor_agendar": "2026-12-27T18:45:49.188Z"
 }
