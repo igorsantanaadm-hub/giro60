@@ -16,5 +16,275 @@
     "licenca": "própria",
     "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
     "adicionada_em": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "arquivo": "propria-giro60-01.mp3",
+    "id": "propria-giro60-01",
+    "titulo": "piano · menor · batida leve (102 bpm)",
+    "autor": "robo/compor.js (código próprio)",
+    "licenca": "própria",
+    "fonte": "composta por código, sem amostras de terceiros",
+    "receita": {
+      "id": "propria-giro60-01",
+      "canal": "Giro 60",
+      "paleta": "noticia",
+      "n": 1,
+      "bpm": 102,
+      "tom": 52,
+      "modo": "menor",
+      "acordes": [
+        0,
+        6,
+        5,
+        6
+      ],
+      "timbre": "piano",
+      "batida": "leve",
+      "semente": 301122803
+    },
+    "adicionada_em": "2026-12-27T01:30:00.455Z"
+  },
+  {
+    "arquivo": "propria-giro60-02.mp3",
+    "id": "propria-giro60-02",
+    "titulo": "piano · maior · batida leve (107 bpm)",
+    "autor": "robo/compor.js (código próprio)",
+    "licenca": "própria",
+    "fonte": "composta por código, sem amostras de terceiros",
+    "receita": {
+      "id": "propria-giro60-02",
+      "canal": "Giro 60",
+      "paleta": "noticia",
+      "n": 2,
+      "bpm": 107,
+      "tom": 50,
+      "modo": "maior",
+      "acordes": [
+        3,
+        0,
+        4,
+        5
+      ],
+      "timbre": "piano",
+      "batida": "leve",
+      "semente": 391491192
+    },
+    "adicionada_em": "2026-12-27T01:30:06.159Z"
+  },
+  {
+    "arquivo": "propria-giro60-03.mp3",
+    "id": "propria-giro60-03",
+    "titulo": "pad · maior · batida leve (86 bpm)",
+    "autor": "robo/compor.js (código próprio)",
+    "licenca": "própria",
+    "fonte": "composta por código, sem amostras de terceiros",
+    "receita": {
+      "id": "propria-giro60-03",
+      "canal": "Giro 60",
+      "paleta": "noticia",
+      "n": 3,
+      "bpm": 86,
+      "tom": 47,
+      "modo": "maior",
+      "acordes": [
+        0,
+        4,
+        5,
+        3
+      ],
+      "timbre": "pad",
+      "batida": "leve",
+      "semente": 125296861
+    },
+    "adicionada_em": "2026-12-27T01:30:08.354Z"
+  },
+  {
+    "arquivo": "propria-giro60-04.mp3",
+    "id": "propria-giro60-04",
+    "titulo": "piano · menor · batida leve (99 bpm)",
+    "autor": "robo/compor.js (código próprio)",
+    "licenca": "própria",
+    "fonte": "composta por código, sem amostras de terceiros",
+    "receita": {
+      "id": "propria-giro60-04",
+      "canal": "Giro 60",
+      "paleta": "noticia",
+      "n": 4,
+      "bpm": 99,
+      "tom": 50,
+      "modo": "menor",
+      "acordes": [
+        5,
+        6,
+        0,
+        0
+      ],
+      "timbre": "piano",
+      "batida": "leve",
+      "semente": 356245036
+    },
+    "adicionada_em": "2026-12-27T01:30:13.864Z"
+  },
+  {
+    "arquivo": "propria-giro60-05.mp3",
+    "id": "propria-giro60-05",
+    "titulo": "piano · menor · batida leve (107 bpm)",
+    "autor": "robo/compor.js (código próprio)",
+    "licenca": "própria",
+    "fonte": "composta por código, sem amostras de terceiros",
+    "receita": {
+      "id": "propria-giro60-05",
+      "canal": "Giro 60",
+      "paleta": "noticia",
+      "n": 5,
+      "bpm": 107,
+      "tom": 50,
+      "modo": "menor",
+      "acordes": [
+        5,
+        6,
+        0,
+        0
+      ],
+      "timbre": "piano",
+      "batida": "leve",
+      "semente": 565906708
+    },
+    "adicionada_em": "2026-12-27T01:30:20.019Z"
+  },
+  {
+    "arquivo": "propria-giro60-06.mp3",
+    "id": "propria-giro60-06",
+    "titulo": "pluck · menor · batida nenhuma (84 bpm)",
+    "autor": "robo/compor.js (código próprio)",
+    "licenca": "própria",
+    "fonte": "composta por código, sem amostras de terceiros",
+    "receita": {
+      "id": "propria-giro60-06",
+      "canal": "Giro 60",
+      "paleta": "noticia",
+      "n": 6,
+      "bpm": 84,
+      "tom": 45,
+      "modo": "menor",
+      "acordes": [
+        0,
+        5,
+        2,
+        6
+      ],
+      "timbre": "pluck",
+      "batida": "nenhuma",
+      "semente": 363176807
+    },
+    "adicionada_em": "2026-12-27T01:30:22.275Z"
+  },
+  {
+    "arquivo": "propria-giro60-07.mp3",
+    "id": "propria-giro60-07",
+    "titulo": "pluck · menor · batida reta (88 bpm)",
+    "autor": "robo/compor.js (código próprio)",
+    "licenca": "própria",
+    "fonte": "composta por código, sem amostras de terceiros",
+    "receita": {
+      "id": "propria-giro60-07",
+      "canal": "Giro 60",
+      "paleta": "noticia",
+      "n": 7,
+      "bpm": 88,
+      "tom": 50,
+      "modo": "menor",
+      "acordes": [
+        0,
+        3,
+        5,
+        4
+      ],
+      "timbre": "pluck",
+      "batida": "reta",
+      "semente": 75232041
+    },
+    "adicionada_em": "2026-12-27T01:30:24.399Z"
+  },
+  {
+    "arquivo": "propria-giro60-08.mp3",
+    "id": "propria-giro60-08",
+    "titulo": "piano · menor · batida nenhuma (98 bpm)",
+    "autor": "robo/compor.js (código próprio)",
+    "licenca": "própria",
+    "fonte": "composta por código, sem amostras de terceiros",
+    "receita": {
+      "id": "propria-giro60-08",
+      "canal": "Giro 60",
+      "paleta": "noticia",
+      "n": 8,
+      "bpm": 98,
+      "tom": 47,
+      "modo": "menor",
+      "acordes": [
+        0,
+        5,
+        2,
+        6
+      ],
+      "timbre": "piano",
+      "batida": "nenhuma",
+      "semente": 82847123
+    },
+    "adicionada_em": "2026-12-27T01:30:29.671Z"
+  },
+  {
+    "arquivo": "propria-giro60-09.mp3",
+    "id": "propria-giro60-09",
+    "titulo": "pluck · menor · batida leve (106 bpm)",
+    "autor": "robo/compor.js (código próprio)",
+    "licenca": "própria",
+    "fonte": "composta por código, sem amostras de terceiros",
+    "receita": {
+      "id": "propria-giro60-09",
+      "canal": "Giro 60",
+      "paleta": "noticia",
+      "n": 9,
+      "bpm": 106,
+      "tom": 45,
+      "modo": "menor",
+      "acordes": [
+        0,
+        5,
+        2,
+        6
+      ],
+      "timbre": "pluck",
+      "batida": "leve",
+      "semente": 362806299
+    },
+    "adicionada_em": "2026-12-27T01:30:31.718Z"
+  },
+  {
+    "arquivo": "propria-giro60-10.mp3",
+    "id": "propria-giro60-10",
+    "titulo": "piano · menor · batida leve (95 bpm)",
+    "autor": "robo/compor.js (código próprio)",
+    "licenca": "própria",
+    "fonte": "composta por código, sem amostras de terceiros",
+    "receita": {
+      "id": "propria-giro60-10",
+      "canal": "Giro 60",
+      "paleta": "noticia",
+      "n": 10,
+      "bpm": 95,
+      "tom": 47,
+      "modo": "menor",
+      "acordes": [
+        0,
+        3,
+        5,
+        4
+      ],
+      "timbre": "piano",
+      "batida": "leve",
+      "semente": 560654202
+    },
+    "adicionada_em": "2026-12-27T01:30:36.132Z"
   }
 ]
