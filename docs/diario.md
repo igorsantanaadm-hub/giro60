@@ -212,3 +212,8 @@
 ## 27/12/2026 — [motor] compositor de trilhas próprias (auditoria de 12/12, item 7; parte 1)
 - Só havia 2 trilhas (as mesmas nos 3 robôs). Novo `robo/compor.js`: música feita por código, nota por nota (piano, corda beliscada, teclado, tapete, baixo, bateria e eco), sem amostra de ninguém e sem serviço novo; o FFmpeg só converte para MP3. Receita = paleta do canal (config.yml → `trilhas`) + nome do canal: músicas diferentes por robô, sempre iguais para a mesma receita. Volume parelho (média -20 dB).
 - Sorteio passa a evitar as últimas 5. Biblioteca gravada (OK do Igor em 27/12): 10 trilhas `propria-giro60-01..10.mp3`, 60 a 68 s, média -20,5 dB; o catalogo.json anota de cada uma a origem (robo/compor.js), a licença (própria) e a receita. As 2 antigas continuam. Para os outros robôs: copiar compor.js e pôr a paleta deles (esporte, leve).
+
+## 27/12/2026 — [motor] diagnóstico dos números das redes (auditoria de 12/12, item 8; só leitura, nada mudou no robô)
+- YouTube: 35 de 47 Shorts com números. Os 12 "status error" são publicações que NÃO saíram: o Buffer devolve "This post would go over this channel's daily posting limit" (pautas/*.json → youtube_conferido). Começou em 15/12, quando entraram o viral, a reserva e o vídeo longo da semana: de 3 por dia, só 1 sai. Saída: verificar o canal (telefone) e mandar menos vídeos por dia ao YouTube.
+- TikTok: 47 vídeos, o Buffer recebe os números (metricsUpdatedAt) e eles são 0. Facebook: 42 Reels, métricas certas para Reels (fb_reels_total_plays) e 0. A coleta parece certa nas duas; falta o Igor conferir no app se o número lá também é 0 (entrega) ou não (coleta).
+- Instagram funciona (até 117 views). Nenhum código mudou; correção só depois do OK.
