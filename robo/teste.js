@@ -1302,6 +1302,17 @@ t('quadro 0 e loop [motor]: a montagem final não escurece o começo (capa) nem 
   assert.ok(!/fade/.test(f), 'sem fade na imagem');
 });
 
+t('efeitos sonoros: soam entre notícias comuns e na chamada; notícia séria cala também a abertura', () => {
+  const fx = require('./efeitos');
+  const roteiro = { gancho_fala: 'Incêndio deixa mortos', cenas: [{ noticia: 1, fala: 'Incêndio deixou catorze mortos.' },
+    { noticia: 2, fala: 'Estádio novo abre em março.' }, { noticia: 3, fala: 'Banco vende chip pelo aplicativo.' }] };
+  const cenas = [{ tipo: 'gancho', cena: -1, inicioGlobal: 0 }, { tipo: 'cena', cena: 0, inicioGlobal: 3 }, { tipo: 'cena', cena: 1, inicioGlobal: 9 },
+    { tipo: 'cena', cena: 2, inicioGlobal: 17, chamada: { inicio: 6 } }];
+  const ligado = { efeitos_sonoros: { ativo: true } };
+  assert.deepStrictEqual(fx.planejar(fx.cenasParaEfeitos(cenas, roteiro), ligado).map(e => e.som + ' ' + e.em), ['sopro 16.8', 'pop 23']);
+  assert.deepStrictEqual(fx.planejar(fx.cenasParaEfeitos(cenas, roteiro), {}), [], 'sem ligar no config, nada muda');
+});
+
 t('tela final [motor]: a despedida vai por cima da última notícia (modo junto); modo tela mantém a tela própria', () => {
   const an = require('./animacao');
   const segs = [{ tipo: 'gancho', cena: -1, tela: 'G', legenda: 'g', duracao: 2 },

@@ -204,3 +204,8 @@
 ## 26/12/2026 — vídeo com estilo pontilhado não passa mais do tamanho
 - No Giro 60, "risografia" e "jornal em retícula" deram 96 e 56 MB (o limite do Telegram é 50). O robô refazia no visual natural: perdia o estilo e gastava o dobro.
 - A montagem final agora tem teto de tamanho (`fabrica` → `tetoDeTamanho`). Vídeo leve sai igual.
+
+## 27/12/2026 — som nos cortes (peça nova da fábrica, em teste só aqui)
+- Pedido do Igor: sopro suave na troca de notícia e "pop" na chamada final. Ideia vista no vídeo da Luna (luna-ade); sons por fórmula, como no Fafito.
+- Notícia séria cala a entrada, a saída e, se for a 1ª, também a abertura. O resumo da semana fica sem efeitos. Falhou? Sai só com voz e trilha.
+- Liga, desliga e volume em `config.yml → efeitos_sonoros`. O código mora em `fabrica/robos/efeitos.js`. Falta o Igor ouvir e aprovar antes de levar aos outros robôs.
