@@ -208,3 +208,7 @@
 ## 18/12/2026 — [motor] nada que envelhece o vídeo na tela (auditoria de 12/12, item 6; OK do Igor em 27/12)
 - Saem da tela a data/edição do topo ("qui., 18/12 · noite") e o selo "GIRO DA MANHÃ / RESUMO DO DIA" da abertura, que passa a mostrar a editoria da 1ª notícia. Interruptores no config.yml: `data_na_tela` e `serie_na_tela` (padrão false); o viral liga o dele (`viral → serie_na_tela: true`, via `cfgDoFormato`).
 - As séries continuam no título, nas falas e na legenda das redes; o horário dos giros no fechamento fica. Fica para o chat: a chamada "Amanhã cedo tem mais" (texto de SERIES) também envelhece. 150 testes.
+
+## 27/12/2026 — [motor] compositor de trilhas próprias (auditoria de 12/12, item 7; parte 1)
+- Só havia 2 trilhas (as mesmas nos 3 robôs). Novo `robo/compor.js`: música feita por código, nota por nota (piano, corda beliscada, teclado, tapete, baixo, bateria e eco), sem amostra de ninguém e sem serviço novo; o FFmpeg só converte para MP3. Receita = paleta do canal (config.yml → `trilhas`) + nome do canal: músicas diferentes por robô, sempre iguais para a mesma receita. Volume parelho (média -20 dB).
+- Sorteio passa a evitar as últimas 5. A biblioteca (10 por canal) só é gravada depois de o Igor ouvir as amostras.
