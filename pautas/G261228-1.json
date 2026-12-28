@@ -1,7 +1,7 @@
 {
   "id": "G261228-1",
   "criada_em": "2026-12-28T08:37:28.697Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -652,6 +652,18 @@
     {
       "ts": "2026-12-28T08:47:34.194Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-28T08:52:30.309Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-28T08:52:30.312Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-28T08:52:30.313Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -670,5 +682,94 @@
   },
   "versao": 2,
   "aprovada_em": "2026-12-28T08:47:34.193Z",
-  "producao_pedida": "2026-12-28T08:47:34.193Z"
+  "producao_pedida": "2026-12-28T08:47:34.193Z",
+  "estilo": "planta",
+  "video": {
+    "produzido_em": "2026-12-28T08:52:30.309Z",
+    "duracao": 56.791667,
+    "tamanho_mb": 16,
+    "file_id": "BAACAgEAAxkDAAIBeWsyI03-5wyvegABSZ6XiKHWKfcdYAACUQoAAjaVkUU0VMGorZOy6D0E",
+    "telegram_msg": 377,
+    "prompts": [
+      "cyber security digital screen",
+      "hacker working at night",
+      "cyber security digital screen",
+      "havana street view vintage cars",
+      "cuban flag silhouette"
+    ],
+    "minutos_producao": 3.7,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [
+        {
+          "id": "pixabayv:202987",
+          "banco": "video",
+          "credito": "Pixabay / Natures_Embrace",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:f195514d-53a2-4b59-a9f6-dd97a26d3afe",
+          "banco": "openverse",
+          "credito": "hackNY / CC BY-SA 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:c82332e6-9ca2-479d-b975-8c703775291f",
+          "banco": "openverse",
+          "credito": "Visual Content / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:24387",
+          "banco": "video",
+          "credito": "Pixabay / 6047305",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:501488cb-a378-4d66-9633-d22d9b4b0067",
+          "banco": "openverse",
+          "credito": "kudumomo / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / Natures_Embrace (imagem adaptada)",
+      "hackNY / CC BY-SA 2.0 (imagem adaptada)",
+      "Visual Content / CC BY 2.0 (imagem adaptada)",
+      "Pixabay / 6047305 (imagem adaptada)",
+      "kudumomo / CC BY 2.0 (imagem adaptada)"
+    ],
+    "aprovado_em": "2026-12-28T08:52:30.312Z"
+  },
+  "mensagens": [
+    377
+  ],
+  "revisor_agendar": "2026-12-28T08:52:30.313Z"
 }
