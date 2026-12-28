@@ -132,6 +132,7 @@ fontes_ignoradas:
 # rode de novo "Instalar a recepção (Cloudflare)".
 viral:
   ligado: true
+  serie_na_tela: true             # "CHECAGEM DO VIRAL" é o nome do formato: não envelhece
   dias: [ter, qui, sab]
   publica: "12:30"
   largada: "10:37"
@@ -159,6 +160,20 @@ animacao: true
 #   modo: junto = a despedida é falada por cima da ÚLTIMA notícia, com a chamada entrando por cima (sem tela parada;
 #               o vídeo recomeça em loop sem corte seco) · tela = a tela própria antiga (marca + chamada), do tamanho da fala
 #   botao: o texto do botão que pulsa · frase: a 1ª linha da tela própria (só no modo tela)
+# O que envelhece o vídeo (18/12/2026, [motor], item 6 da auditoria): o Short continua sendo descoberto por dias,
+# e "qui., 18/12 · noite" ou "GIRO DA MANHÃ" na tela denunciam que é velho. As séries continuam no título, nas falas
+# e na legenda das redes; aqui é só a TELA.
+#   data_na_tela: a data e a edição no topo de cada notícia · serie_na_tela: o selo da série na abertura
+#   (desligado, a abertura mostra a editoria da 1ª notícia; a checagem do viral liga o dela em viral → serie_na_tela)
+# Trilhas (27/12/2026, [motor], item 7): músicas próprias feitas por código (robo/compor.js). Cada canal tem a sua
+# paleta (noticia, esporte, leve) e o nome do canal entra na receita: as músicas não se repetem entre os robôs.
+# Para gerar as que faltam: node robo/compor.js (grava em assets/trilhas/ e atualiza o catalogo.json).
+trilhas:
+  canal: Giro 60
+  paleta: noticia
+  quantas: 10
+data_na_tela: false
+serie_na_tela: false
 fechamento:
   modo: junto
   botao: SEGUE O CANAL

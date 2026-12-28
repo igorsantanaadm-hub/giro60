@@ -275,6 +275,7 @@ function cfgDoFormato(cfg, x) {
     noticias_por_giro: 2, noticias_minimo: 1, cenas_por_noticia: CAPITULOS_VIRAL.length,
     candidatas_checadas: v.candidatas_checadas || 6, candidatas_extras: v.candidatas_extras || 4,
     duracao_min_seg: v.duracao_min_seg || 70, duracao_max_seg: v.duracao_max_seg || 110,
+    serie_na_tela: v.serie_na_tela != null ? v.serie_na_tela : cfg.serie_na_tela,   // o selo "Checagem do viral" não envelhece
   });
 }
 const FECHAMENTO_TELA = 'Siga o *Giro 60*';
