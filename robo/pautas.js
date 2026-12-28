@@ -174,14 +174,16 @@ function blocoNoticias(noticias) {
 }
 
 async function escrever(cfg, noticias, edicao, extra) {
+  if (edicao && edicao.curto) extra = ['VÍDEO CURTO: conte UMA notícia só, a mais forte para o público geral, em uma cena. A fala da cena tem de 30 a 45 palavras: ' +
+    'o que aconteceu, o dado principal e o que muda. Não cite as outras notícias.', extra].filter(Boolean).join('\n\n');
   if (edicao && edicao.formato === 'atemporal') return require('./atemporal').escreverAtemporal(r.cfgDoFormato(cfg, edicao), noticias, extra);
   if (edicao && edicao.formato === 'viral') return escreverViral(r.cfgDoFormato(cfg, edicao), noticias, extra);
   const schema = { type: 'OBJECT', properties: {
     gancho_fala: { type: 'STRING' }, gancho_tela: { type: 'STRING' },
     cenas: { type: 'ARRAY', items: { type: 'OBJECT', properties: {
       noticia: { type: 'INTEGER' }, fala: { type: 'STRING' }, tela: { type: 'STRING' }, editoria: { type: 'STRING' },
-      destaque: { type: 'STRING' }, contexto: { type: 'STRING' }, imagens: { type: 'ARRAY', items: { type: 'STRING' } }, imagem_ia: { type: 'STRING' },
-    }, required: ['noticia', 'fala', 'tela', 'editoria', 'destaque', 'imagens', 'imagem_ia'] } },
+      destaque: { type: 'STRING' }, contexto: { type: 'STRING' }, imagens: { type: 'ARRAY', items: { type: 'STRING' } }, imagem_ia: { type: 'STRING' }, imagem_mostra: { type: 'STRING' }, imagem_evita: { type: 'STRING' },
+    }, required: ['noticia', 'fala', 'tela', 'editoria', 'destaque', 'imagens', 'imagem_ia', 'imagem_mostra', 'imagem_evita'] } },
     titulo: { type: 'STRING' }, descricao: { type: 'STRING' }, pergunta: { type: 'STRING' }, hashtags: { type: 'ARRAY', items: { type: 'STRING' } },
   }, required: ['gancho_fala', 'gancho_tela', 'cenas', 'titulo', 'descricao', 'pergunta', 'hashtags'] };
   const serie = r.serieDaEdicao(edicao && edicao.nome);
@@ -212,8 +214,8 @@ async function escrever(cfg, noticias, edicao, extra) {
 // 🔎 Checagem do que viralizou (15/12/2026): a IA escolhe 1 das notícias checadas e conta em 4 capítulos
 async function escreverViral(cfg, noticias, extra) {
   const capitulo = { type: 'OBJECT', properties: { fala: { type: 'STRING' }, tela: { type: 'STRING' }, destaque: { type: 'STRING' },
-    contexto: { type: 'STRING' }, imagens: { type: 'ARRAY', items: { type: 'STRING' } }, imagem_ia: { type: 'STRING' } },
-    required: ['fala', 'tela', 'destaque', 'imagens', 'imagem_ia'] };
+    contexto: { type: 'STRING' }, imagens: { type: 'ARRAY', items: { type: 'STRING' } }, imagem_ia: { type: 'STRING' }, imagem_mostra: { type: 'STRING' }, imagem_evita: { type: 'STRING' } },
+    required: ['fala', 'tela', 'destaque', 'imagens', 'imagem_ia', 'imagem_mostra', 'imagem_evita'] };
   const schema = { type: 'OBJECT', properties: { noticia: { type: 'INTEGER' }, gancho_fala: { type: 'STRING' }, gancho_tela: { type: 'STRING' },
     capitulos: { type: 'ARRAY', items: capitulo }, titulo: { type: 'STRING' }, descricao: { type: 'STRING' }, pergunta: { type: 'STRING' },
     hashtags: { type: 'ARRAY', items: { type: 'STRING' } } },
@@ -259,6 +261,8 @@ function arrumarRoteiro(k, noticias, serie, porNoticia = 1) {
     x.destaque = String(x.destaque || '').trim().slice(0, 30);
     x.contexto = x.destaque ? String(x.contexto || '').trim().slice(0, 60) : '';   // frase-chave do cartão (07/12/2026)
     x.imagem_ia = String(x.imagem_ia || '').trim().slice(0, 600) || x.imagem_prompt;   // descrição para a imagem gerada por IA
+    x.imagem_mostra = String(x.imagem_mostra || '').trim().slice(0, 160);   // o que a cena precisa mostrar e o que não pode (28/12/2026): vão para a conferência
+    x.imagem_evita = String(x.imagem_evita || '').trim().slice(0, 200);
   }
   k.fechamento_fala = serie.fala;
   k.fechamento_tela = serie.tela;
@@ -377,7 +381,7 @@ async function principal() {
     // 3. checagem, uma notícia por vez, até completar o giro
     let falhasIA = 0;   // checagens seguidas que falharam por causa da IA (Google sobrecarregado)
     const meta = cfg.noticias_por_giro || 5;
-    const minimo = cfg.noticias_minimo || 3;
+    let minimo = cfg.noticias_minimo || 3;
     const checadas = new Set();   // manchetes já checadas nesta rodada (as rodadas extras não repetem)
     // Notícias pedidas pelo /pauta (03/12/2026): já passaram na MESMA checagem e ainda não estragaram. Entram primeiro,
     // e escolherNoticias e o roteiro as mantêm (a IA só escolhe a posição). Nunca mais que o máximo do giro.
@@ -386,6 +390,8 @@ async function principal() {
     const pedidos = viral ? [] : (await require('./encomenda').pedidosDoGiro(cfgGiro, lerPautas(), agora)).slice(0, meta);
     const aprovadas = pedidos.map(p => Object.assign({}, p.noticia, { pedido: p.id }));
     for (const n of aprovadas) checadas.add(r.norm(n.manchete).slice(0, 70));
+    // teste do vídeo curto: checa a mesma quantidade de notícias e conta só a mais forte. Com notícia pedida, sai o giro normal.
+    if (!pedidos.length && r.edicaoCurta(cfgGiro, edicao, lerPautas())) { edicao.curto = true; minimo = 1; cfg = r.cfgDoFormato(cfg, edicao); c.log('teste: esta edição sai CURTA (1 notícia)'); }
     if (pedidos.length) c.log(pedidos.length + ' notícia(s) pedida(s) pelo /pauta entram neste giro: ' + pedidos.map(p => p.id).join(', '));
     const checarLista = async lista => { for (const x of lista) {
       if (aprovadas.length >= meta) break;

@@ -933,6 +933,11 @@ t('agente revisor assiste o vídeo: imagem ruim → troca; ainda ruim → fica d
   // a troca usa o mesmo caminho do "cena 2: termos" do Igor
   const p = pautaTeste();
   assert.ok(/trocada/.test(k.trocarImagem(p, 'cena 2: satellite in orbit')));
+  // 28/12/2026: a imagem que estava na cena entra na lista de erros; e cena sem imagem vira cartão, não foto genérica
+  p.video = { imagens: [[], [{ id: 'openverse:9' }, { id: 'ia:x.jpg' }]] };
+  k.trocarImagem(p, 'cena 2: satellite in orbit'); assert.deepStrictEqual(p.imagens_recusadas, ['openverse:9']);
+  assert.strictEqual(require('./visual').cartaoReserva({ tela: 'x' }).icone, 'noticia');
+  assert.ok(!/reservaDaEditoria/.test(fs.readFileSync(path.join(__dirname, 'producao.js'), 'utf8')), 'foto genérica sem conferência não volta');
   assert.deepStrictEqual(p.roteiro.cenas[1].imagens, ['satellite in orbit']);
   // linha do tempo: em que segundo começa cada parte
   const lt = rv.linhaDoTempo([{ tipo: 'gancho', cena: -1, duracao: 3 }, { tipo: 'cena', cena: 0, duracao: 5 }, { tipo: 'cena', cena: 0, duracao: 4 },
@@ -1124,7 +1129,7 @@ t('foto da matéria: Agência Brasil, Senado e Câmara com crédito da casa; Reu
 t('imagens: ordem do config; notícia da cena; conta própria da Cloudflare; pausa quando a cota acaba', () => {
   assert.deepStrictEqual(pr.ordemImagens({}, 0), pr.ORDEM_PADRAO);
   assert.ok(pr.ORDEM_PADRAO.indexOf('pixabay') === pr.ORDEM_PADRAO.length - 2, 'Pixabay é o último banco antes da IA');
-  assert.deepStrictEqual(pr.ordemImagens({ imagens: 'banco' }, 1), ['agencias', 'openverse', 'wikimedia', 'pixabay'], 'sem IA e sem vídeo fora da 1ª parte');
+  assert.deepStrictEqual(pr.ordemImagens({ imagens: 'banco' }, 1), ['agencias', 'temas', 'openverse', 'wikimedia', 'pixabay'], 'sem IA e sem vídeo fora da 1ª parte');
   assert.deepStrictEqual(pr.ordemImagens({ ordem_imagens: ['ia', 'pixabay', 'video'], fundo_video: false }, 0), ['ia', 'pixabay']);
   assert.deepStrictEqual(cfg.ordem_imagens, pr.ORDEM_PADRAO, 'o config.yml segue a ordem pedida (Pixabay por último antes da IA)');
   assert.strictEqual(cfg.tentativas_imagem, 2);
@@ -1152,6 +1157,61 @@ t('imagens: ordem do config; notícia da cena; conta própria da Cloudflare; pau
   assert.strictEqual(im.pausaDaCota(null, Date.now(), 4), null);
   assert.strictEqual(require('./servicos').mimeDaImagem(Buffer.from('RIFF0000WEBPVP8 ')), 'image/webp');
   assert.strictEqual(require('./servicos').mimeDaImagem(Buffer.from([0xff, 0xd8, 0xff, 0xe0])), 'image/jpeg');
+});
+
+t('teste do vídeo curto: alterna manhã e noite, para sozinho em 14 dias e compara os dois lados', () => {
+  const cf = Object.assign({}, cfg, { teste_curto: { ativo: true, dias: 14 }, edicoes: [{ nome: 'manhã' }, { nome: 'noite' }] });
+  const ed = (nome, dia, h) => ({ nome, publicar_em: '2027-01-' + dia + 'T' + h + ':30:00Z' }), curta = (...a) => r.edicaoCurta(cf, ...a);
+  for (const d of ['04', '05', '06']) assert.notStrictEqual(curta(ed('manhã', d, '10'), []), curta(ed('noite', d, '21'), []), 'uma curta por dia');
+  assert.notStrictEqual(curta(ed('manhã', '04', '10'), []), curta(ed('manhã', '05', '10'), []), 'troca de horário a cada dia');
+  const primeira = [{ edicao: { curto: true, publicar_em: '2027-01-04T10:30:00Z' } }];
+  assert.ok(!curta(ed('manhã', '18', '10'), primeira) && !curta(ed('noite', '18', '21'), primeira), 'acabou o prazo');
+  assert.ok(!r.edicaoCurta(Object.assign({}, cf, { teste_curto: { ativo: false } }), ed('manhã', '04', '10'), []) && !curta(Object.assign(ed('manhã', '04', '10'), { formato: 'viral' }), []));
+  const x = r.cfgDoFormato(cf, { edicao: { curto: true } });
+  assert.deepStrictEqual([x.noticias_por_giro, x.noticias_minimo, x.duracao_max_seg], [1, 1, 32]);
+  const li = (id, curto, v, s, giro = true) => ({ id, data: '2027-01-09', rede: 'instagram', giro, curto, duracao: curto ? 25 : 50, numeros: { visualizacoes: v, tempo_medio_s: s } });
+  const txt = require('./metricas').placarDoTeste([li('G270103-1', false, 9999, 9), li('G270104-1', true, 100, 10), li('G270104-2', false, 60, 10), li('G270104-3', false, 5000, 9, false)]);
+  assert.ok(/curto 100 views, assistem 40% \(1\) × completo 60 views, assistem 20% \(1\)/.test(txt) && /cedo/.test(txt), txt);
+  assert.strictEqual(require('./metricas').placarDoTeste([li('G270103-1', false, 1, 1)]), '');
+});
+
+t('abertura: corte para a 2ª imagem; cartão com foto aprovada atrás', () => {
+  const an = require('./animacao'), abre = d => [{ tipo: 'gancho', duracao: d, fotos: [{ arquivo: 'a.jpg', inicio: 0, fim: d }] }];
+  assert.deepStrictEqual(an.cortarAbertura(abre(4), { arquivo: 'b.jpg' }, 1.5)[0].fotos.map(f => [f.arquivo, f.inicio, f.fim]), [['a.jpg', 0, 1.5], ['b.jpg', 1.5, 4]]);
+  for (const [d, seg, em] of [[2, { arquivo: 'b.jpg' }, 1.5], [4, { arquivo: 'a.jpg' }, 1.5], [4, null, 1.5], [4, { arquivo: 'b.jpg' }, 0]])
+    assert.strictEqual(an.cortarAbertura(abre(d), seg, em)[0].fotos.length, 1, 'curta, repetida, sem 2ª imagem ou desligado: não corta');
+  const tela = cartao => require('./visual').htmlAnimado({ tipo: 'cena', duracao: 3, legendas: [], fotos: [], dados: { tela: 'x', destaque: '10', editoria: 'economia', indice: 1, total: 1, cartao } });
+  assert.ok(/id="fcart"/.test(tela({ icone: 'grafico', fundo: '/tmp/f.jpg' })) && /Imagem ilustrativa<\/div>/.test(tela({ icone: 'grafico', fundo: '/tmp/f.jpg' })));
+  assert.ok(!/id="fcart" src/.test(tela({ icone: 'grafico' })));
+});
+
+t('acervo por tema: tema pelas palavras, descanso de dias e imagem recusada que não volta', () => {
+  const tm = require('./temas'), lista = tm.lerTemas(), ids = [];
+  for (const x of lista) for (const i of x.imagens) {
+    ids.push(x.tema + i.id);
+    assert.ok(/^https:/.test(i.url) && i.credito && i.licenca && i.foco >= 0 && i.foco <= 100, x.tema + ' ' + i.id);
+    assert.ok(!/NC|ND/.test(i.licenca), 'licença que deixa usar e modificar');
+  }
+  assert.strictEqual(new Set(ids).size, ids.length);
+  const nomes = cena => tm.temasDaCena(cena, {}, lista).map(x => x.tema);
+  assert.deepStrictEqual(nomes({ tela: 'Congresso aprova medida provisória' }), ['congresso']);
+  assert.deepStrictEqual(nomes({ tela: 'Congresso dos EUA vota orçamento', editoria: 'mundo' }), [], 'prédio do Brasil não entra em notícia de fora');
+  assert.deepStrictEqual(nomes({ tela: 'Gasolina sobe nos Estados Unidos' }), ['combustível'], 'bomba de gasolina serve em qualquer país');
+  assert.deepStrictEqual(nomes({ tela: 'Temperatura do mar bate recorde' }), [], 'sem tema claro, segue a busca normal');
+  assert.ok(nomes({ tela: 'Benefício de R$ 600' }).includes('dinheiro'));
+  const agora = Date.parse('2026-12-28T12:00:00Z');
+  const v = (id, dias, imagens, recusadas) => ({ id, video: { produzido_em: new Date(agora - dias * 86400000).toISOString(), imagens }, imagens_recusadas: recusadas });
+  const m = tm.memoria([v('A', 2, [[{ id: 'pixabay:1' }, { id: 'agencia:9' }]]), v('B', 9, [[{ id: 'pixabay:2' }]], ['pixabay:3', 'tema:x']), v('C', 1, [[{ id: 'pixabay:4' }]], ['pixabay:5'])], 5, 'C', agora);
+  assert.deepStrictEqual([...m.descansando], ['pixabay:1'], 'descansa a recente; a foto da matéria, a antiga e a própria pauta não');
+  assert.deepStrictEqual([...m.recusadas], ['pixabay:3'], 'recusada em outra pauta não volta; a do acervo só sai com duas recusas');
+  assert.strictEqual(tm.memoria([v('A', 1, [[{ id: 'p' }]])], 0, 'C', agora).descansando.size, 0, '0 desliga o descanso');
+  const todas = tm.candidatas({ tela: 'Congresso aprova medida provisória' }, {}, new Set(), new Map(), lista).filter(x => x.tema === 'congresso');
+  assert.ok(todas.length > 1);
+  assert.notStrictEqual(tm.candidatas({ tela: 'Congresso aprova medida provisória' }, {}, new Set(), new Map([[todas[0].id, agora]]), lista)[0].id, todas[0].id, 'a que saiu por último vai para o fim');
+  assert.ok(!tm.candidatas({ tela: 'Congresso aprova medida provisória' }, {}, new Set([todas[0].id]), new Map(), lista).some(x => x.id === todas[0].id));
+  const cena = { noticia: 1, tela: 'x', imagem_mostra: 'plenário em Brasília', imagem_evita: 'Capitólio' };
+  const pedido = require('./imagens').pedidoConferencia ? String(require('./imagens').pedidoConferencia({ tipo: 'foto', noticia: pr.contextoDaCena(pautaTeste(), cena).noticia })) : '';
+  assert.ok(/PRECISA MOSTRAR: plenário em Brasília/.test(pedido) && /NÃO PODE APARECER: Capitólio/.test(pedido), 'o roteiro diz à conferência o que procurar e o que recusar');
 });
 
 t('acervo: imagem aprovada volta no refazer; termos novos mudam a chave; giro velho é apagado', () => {
@@ -1745,6 +1805,14 @@ async function testesBancos(ta) {
         assert.ok(await tentar(Object.assign({}, ordemBancos, { conferir_imagens: false })), 'só entra se a conferência foi desligada de propósito');
         im.conferirCandidata = falsa; im.CONFERENCIA.desligada = true;
         const antes = pedidos.length; assert.strictEqual(await tentar(ordemBancos), null); assert.strictEqual(pedidos.length, antes);
+        // acervo por tema (28/12/2026): aprovado a olho, vale mesmo com a conferência fora do ar
+        const tm = require('./temas'), buscar = tm.buscar; let recebeu;
+        tm.buscar = async o => { recebeu = o; return { id: 'tema:x', arquivo: o.destino }; };
+        try { assert.strictEqual((await tentar(Object.assign({}, cfgX, { ordem_imagens: ['openverse', 'temas'] }))).id, 'tema:x'); assert.ok(recebeu.conferir); } finally { tm.buscar = buscar; }
+        const olhar = nota => tm.buscar({ cena: { tela: 'teste' }, noticia: {}, destino: path.join(pasta, 't.jpg'), evitar: new Set(), conferir: async () => nota,
+          baixar: async () => true, temas: [{ tema: 't', palavras: ['teste'], imagens: [{ id: '1', url: 'u', credito: 'c' }] }] });
+        assert.strictEqual((await olhar({ aprovada: true, conferida: false })).id, 'tema:1');
+        assert.strictEqual(await olhar({ aprovada: false, problemas: ['outro país'] }), null, 'não combina com esta notícia: não entra');
         im.CONFERENCIA.desligada = false;
         // cota esgotada há pouco e nada nos bancos: não chama a Cloudflare, devolve null (a produção usa a foto genérica)
         ft.BANCOS.wikimedia = async () => [];

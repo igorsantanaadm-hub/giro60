@@ -9,6 +9,7 @@ const r = require('./regras');
 const ag = require('./agenda');
 const fotosBanco = require('./fotos');
 const imagensIA = require('./imagens');
+const temas = require('./temas');
 const acervo = require('./acervo');
 const v = require('./visual');
 const voz = require('./voz');
@@ -100,7 +101,7 @@ function calcularZoom(segs) {
 // Ordem em que o robô procura cada imagem (config.yml → ordem_imagens; padrão abaixo). A 1ª que passar na
 // conferência da IA (comparada com a NOTÍCIA) fica. "video" só vale na 1ª parte de cada notícia (fundo_video);
 // "ia" sai da lista com "imagens: banco". Puro, testável.
-const ORDEM_PADRAO = ['agencias', 'video', 'openverse', 'wikimedia', 'pixabay', 'ia'];
+const ORDEM_PADRAO = ['agencias', 'temas', 'video', 'openverse', 'wikimedia', 'pixabay', 'ia'];
 function ordemImagens(cfg, n) {
   let ordem = Array.isArray(cfg.ordem_imagens) && cfg.ordem_imagens.length ? cfg.ordem_imagens.map(x => String(x).trim()) : ORDEM_PADRAO.slice();
   if (cfg.imagens === 'banco') ordem = ordem.filter(x => x !== 'ia');
@@ -109,18 +110,19 @@ function ordemImagens(cfg, n) {
 }
 
 // A notícia de uma cena, para a conferência e para a foto da matéria (puro, testável)
+const noticiaDaCena = (pauta, cena) => (pauta.noticias || []).find(x => x.n === cena.noticia) || {};
 function contextoDaCena(pauta, cena) {
-  const n = (pauta.noticias || []).find(x => x.n === cena.noticia) || {};
+  const n = noticiaDaCena(pauta, cena);
   return {
     fontes: [...new Set([n.link].concat((n.fontes || []).map(f => f.url)).filter(Boolean))],
     noticia: { manchete: String(cena.tela || n.manchete || '').replace(/\*/g, ''), fato: (n.checagem && n.checagem.fato_central) || n.assunto || '',
-      editoria: cena.editoria || n.editoria || '' },
+      editoria: cena.editoria || n.editoria || '', mostra: cena.imagem_mostra || '', evita: cena.imagem_evita || '' },
   };
 }
 
 // Imagem n de uma cena: percorre a ordem_imagens (bancos com conferência; IA conferida) e devolve
 // { arquivo, credito, id, banco, video?, ia?, conferida } ou null. A de IA vem marcada (ia: true): a tela diz "Imagem gerada por IA".
-async function imagemDaCena(pauta, cena, n, termo, destino, usadas, cfg = c.lerConfig()) {
+async function imagemDaCena(pauta, cena, n, termo, destino, usadas, cfg = c.lerConfig(), ultima = new Map()) {
   const ctx = contextoDaCena(pauta, cena);
   const conta = { feitas: 0 };
   const conferir = (arquivo, cand) => imagensIA.conferirCandidata(arquivo,
@@ -129,6 +131,11 @@ async function imagemDaCena(pauta, cena, n, termo, destino, usadas, cfg = c.lerC
   // uma personagem 3D de decote para um vídeo sobre futebol feminino. Na dúvida fica de fora: a cena vira cartão ou segue com a foto anterior.
   const exigir = cfg.conferir_imagens !== false;
   for (const fonte of ordemImagens(cfg, n)) {
+    if (fonte === 'temas') {   // acervo aprovado por tema (28/12/2026): vale mesmo com a conferência fora do ar
+      const t = await temas.buscar({ cena, noticia: noticiaDaCena(pauta, cena), destino, evitar: usadas, ultima, conferir: exigir ? conferir : null });
+      if (t) return t;
+      continue;
+    }
     if (fonte !== 'ia') {
       if (exigir && imagensIA.CONFERENCIA.desligada) continue;   // conferência fora do ar: nem baixa
       const f = await fotosBanco.buscarImagem({ termo, destino, evitar: usadas, banco: fonte, contexto: ctx, conferir, conta,
@@ -137,13 +144,14 @@ async function imagemDaCena(pauta, cena, n, termo, destino, usadas, cfg = c.lerC
       if (f) { c.log('2/4   ' + fonte + (f.conferida ? ' (conferida)' : '') + ': ' + (f.credito || f.id)); return f; }
       continue;
     }
-    if (!imagensIA.temContaImagens()) continue;
+    if (!imagensIA.temContaImagens() || (exigir && imagensIA.CONFERENCIA.desligada)) continue;   // ninguém para conferir: nem gera
     const pausa = imagensIA.cotaPausada(Date.now(), cfg);
     if (pausa) { imagensIA.USO.cota_esgotada = true; c.log('2/4   IA em pausa (cota da Cloudflare acabou) até ' + c.horaBR(pausa)); continue; }
     const arq = destino.replace(/\.\w+$/, '-ia.jpg');
     try {
       const feita = await imagensIA.gerarConferida(imagensIA.promptDaImagem(cena, n), arq, { cfg, contexto: { noticia: ctx.noticia } });
       imagensIA.liberarCota();   // gerou: a cota voltou (fim da pausa)
+      if (feita.aprovada && exigir && !feita.conferida) { c.log('2/4   imagem de IA sem conferência: fica de fora'); continue; }
       if (feita.aprovada) return { arquivo: arq, credito: '', ia: true, id: 'ia:' + path.basename(arq), banco: 'ia', conferida: feita.conferida };
       c.log('2/4   imagem de IA reprovada ' + feita.tentativas + 'x: ' + feita.problemas.join(', ').slice(0, 160));
     } catch (e) {
@@ -202,7 +210,10 @@ async function produzir(pauta, pasta, opcoes = {}) {
   const refazer = new Set(pauta.imagens_refazer || []);
   const prompts = [];
   const fotos = [];   // fotos[cena][n]
-  const usadas = new Set(pauta.imagens_recusadas || []);   // o revisor já recusou: não volta
+  // não volta: o que foi recusado nesta pauta ou em qualquer outra, e o que saiu nos últimos dias (28/12/2026, robo/temas.js).
+  // No resumo da semana (narração em partes) não há descanso: ele repassa os assuntos da própria semana.
+  const mem = temas.memoria(lerPautas(), opcoes.blocosPorVoz ? 0 : cfg.descanso_imagens_dias == null ? 5 : Number(cfg.descanso_imagens_dias) || 0, pauta.id);
+  const usadas = new Set([...(pauta.imagens_recusadas || []), ...mem.recusadas, ...mem.descansando]);
   const cartoes = (k.cenas || []).map(cena => v.cartaoDaCena(cfg, cena));
   // Dados oficiais (08/12/2026): dólar, Selic ou IPCA viram GRÁFICO do Banco Central; notícia do Brasil com 1 estado
   // citado vira MAPA do IBGE com zoom no estado e na cidade. Nesses casos a cena não busca imagem. Falhou? Segue como antes.
@@ -217,11 +228,11 @@ async function produzir(pauta, pasta, opcoes = {}) {
     fotos[i] = [];
     if (extras[i]) continue;
     if (cartoes[i]) { c.log('2/4 notícia ' + (i + 1) + ': cartão de texto e números (' + cena.editoria + '), sem imagem'); continue; }
-    // o editor tirou a imagem desta cena (não combinava): foto genérica da editoria, que nunca destoa (02/12/2026: antes
-    // ficava só a cor de fundo, e o Igor achou fraco)
+    // o editor tirou a imagem desta cena: vira cartão de texto (28/12/2026, como no Varzeiro). Antes entrava uma foto genérica
+    // da editoria que ninguém conferia ("government building" para política, "hospital" para saúde e ciência).
     if (cena.sem_imagem) {
-      c.log('2/4 notícia ' + (i + 1) + ': editor tirou a imagem; usando foto genérica da editoria');
-      fotos[i].push(await fotosBanco.buscarFoto(fotosBanco.reservaDaEditoria(cena.editoria), path.join(pasta, 'foto' + i + '-0.jpg'), usadas));
+      c.log('2/4 notícia ' + (i + 1) + ': editor tirou a imagem; vira cartão de texto');
+      cartoes[i] = v.cartaoReserva(cena);
       continue;
     }
     for (let n = 0; n < (nFotos.get(i) || 1); n++) {
@@ -237,12 +248,23 @@ async function produzir(pauta, pasta, opcoes = {}) {
         usadas.add(guardada.id); fotos[i].push(guardada); continue;
       }
       c.log('2/4 notícia ' + (i + 1) + ' (' + (n + 1) + '/' + nFotos.get(i) + '): ' + termo);
-      const f = await imagemDaCena(pauta, cena, n, termo, destino, usadas, cfg);
+      const f = await imagemDaCena(pauta, cena, n, termo, destino, usadas, cfg, mem.ultima);
       if (f && f.conferida) acervo.guardar(pauta.id, chave, f);
-      // se a 2ª ou 3ª não vier, a cena continua com a anterior; a 1ª, em último caso, vira a foto genérica da editoria
-      fotos[i].push(f || fotos[i][n - 1] ||
-        (n === 0 ? await fotosBanco.buscarFoto(fotosBanco.reservaDaEditoria(cena.editoria), destino, usadas) : null) || null);
+      // se a 2ª ou 3ª não vier, a cena continua com a anterior; a 1ª, se nada passou na conferência, vira cartão de texto
+      if (!f && n === 0) {
+        c.log('2/4 notícia ' + (i + 1) + ': nenhuma imagem passou na conferência; vira cartão de texto');
+        cartoes[i] = v.cartaoReserva(cena);
+        break;
+      }
+      fotos[i].push(f || fotos[i][n - 1] || null);
     }
+  }
+  // fundo dos cartões (28/12/2026): foto do acervo aprovado por tema atrás do número, para a tela não ficar só de cor.
+  // O vídeo que o editor mandou refazer sai sem fundo (o cartão liso é o caminho seguro).
+  const fundos = [];
+  if (cfg.cartao_com_fundo !== false && !((pauta.revisor_video || {}).refeitos)) for (const [i, cena] of (k.cenas || []).entries()) {
+    if (!cartoes[i] || cena.sem_imagem) continue;
+    fundos[i] = await imagemDaCena(pauta, cena, 0, '', path.join(pasta, 'fundo' + i + '.jpg'), usadas, Object.assign({}, cfg, { ordem_imagens: ['temas'] }), mem.ultima);
   }
   // estilo visual (24/12/2026, robo/estilos.js): redesenha as fotos num estilo diferente a cada vídeo; falhou, ficam as naturais
   const est = require('./estilos');
@@ -252,7 +274,9 @@ async function produzir(pauta, pasta, opcoes = {}) {
     { id: pauta.id, texto: est.textoDaPauta(pauta), abrirNavegador: v.abrirNavegador, log: c.log, cfg: cfg,
       ia: (sistema, pedido, esquema) => require('./servicos').gemini(cfg, sistema, pedido, esquema, null, 'diretor de cena') });
   est.fecharCartoes(viraram, pauta.estilo, fotos, cartoes);
-  const fotoDoSegmento = s => s.tipo === 'fechamento' ? null : ((fotos[s.tipo === 'gancho' ? 0 : s.cena] || [])[s.tipo === 'gancho' ? 0 : s.foto] || null);
+  cartoes.forEach((x, i) => { if (!x) fundos[i] = null; else if (fundos[i]) cartoes[i] = Object.assign({}, x, { fundo: fundos[i].arquivo }); });
+  const abre = cartoes[0] ? fundos[0] : null;   // 1ª notícia em cartão: a abertura mostra a foto inteira, e o cartão vem depois
+  const fotoDoSegmento = s => s.tipo === 'fechamento' ? null : s.tipo === 'gancho' && abre ? abre : ((fotos[s.tipo === 'gancho' ? 0 : s.cena] || [])[s.tipo === 'gancho' ? 0 : s.foto] || null);
   // fonte na tela: os 2 veículos principais de cada notícia (o diferencial do canal: checagem aparecendo)
   const fonteDaCena = cena => {
     const n = (pauta.noticias || []).find(x => x.n === cena.noticia);
@@ -275,9 +299,8 @@ async function produzir(pauta, pasta, opcoes = {}) {
   const dadosDe = s => {
     const cena = s.tipo === 'cena' ? k.cenas[s.cena] : null;
     const base = cena || (s.tipo === 'gancho' ? principal : null);
-    const cartao = s.tipo === 'fechamento' ? null : (cena ? cartoes[s.cena] : cartoes[0]) || null;
-    // item 6 (18/12/2026): a abertura sem selo da série mostra a editoria da 1ª notícia
-    return { tela: s.tela, editoria: cena ? cena.editoria : (cartao || s.tipo === 'gancho' ? principal.editoria || '' : ''), indice: s.cena + 1, total,
+    const cartao = s.tipo === 'fechamento' ? null : (cena ? cartoes[s.cena] : abre ? null : cartoes[0]) || null;
+    return { tela: s.tela, editoria: cena ? cena.editoria : (cartao ? principal.editoria : ''), indice: s.cena + 1, total,
       // checagem do viral: "O susto", "A explicação"... no lugar da editoria (no resumo da semana o capítulo vai no
       // painel ao lado, robo/horizontal.js; a cena em pé continua mostrando a editoria)
       capitulo: cena && !semana ? cena.capitulo || '' : '',
@@ -301,7 +324,7 @@ async function produzir(pauta, pasta, opcoes = {}) {
   if (cfg.animacao !== false && !opcoes.semAnimacao) {
     try {
       const anim = require('./animacao');
-      const cenas = anim.linhaDoTempo(segsVideo, fotoDoSegmento, dadosDe);
+      const cenas = anim.cortarAbertura(anim.linhaDoTempo(segsVideo, fotoDoSegmento, dadosDe), abre ? null : (fotos[0] || [])[1], cfg.abertura_corte_seg == null ? 1.5 : Number(cfg.abertura_corte_seg));
       c.log('3/4 filmagem animada: ' + cenas.length + ' cenas');
       const semSom = await anim.filmar(cenas, path.join(pasta, 'sem-som-animado.mp4'), cfg.video_fps || 24);
       c.log('4/4 áudio');
@@ -329,12 +352,13 @@ async function produzir(pauta, pasta, opcoes = {}) {
     mp4 = video.montar(segsVideo, audios, pasta, destino, trilha);
   }
   const todas = [].concat(...fotos);
+  const comFundo = fotos.map((l, i) => fundos[i] ? l.concat(fundos[i]) : l);   // o fundo do cartão também leva crédito e descansa
   return { mp4, segs, frases, prompts, imagens: [...new Set(todas.filter(Boolean).map(f => f.arquivo))],
     semFoto: fotos.filter((l, i) => !l[0] && !cartoes[i]).length, cartoes: cartoes.filter(Boolean).length,
     // o que entrou em cada cena (para o revisor recusar e para o crédito na legenda das redes)
-    imagensPorCena: fotos.map(l => [...new Map(l.filter(Boolean).map(f => [f.id || f.arquivo, { id: f.id || '', banco: f.banco || '',
+    imagensPorCena: comFundo.map(l => [...new Map(l.filter(Boolean).map(f => [f.id || f.arquivo, { id: f.id || '', banco: f.banco || '',
       credito: f.credito || '', ia: !!f.ia, video: !!f.video, do_acervo: !!f.do_acervo }])).values()]),
-    creditos: creditosDasImagens(fotos), cotaIA: imagensIA.USO.cota_esgotada,
+    creditos: creditosDasImagens(comFundo), cotaIA: imagensIA.USO.cota_esgotada,
     voz: narr.motor, trilha: trilha && trilha.info, animado, falhaAnimacao, checagem: video.conferir(mp4, Object.assign({}, cfg, pauta.limites || {})) };   // resumo da semana: limites próprios
 }
 
@@ -438,7 +462,7 @@ async function principal() {
       // problema: 1ª vez troca as imagens ruins; 2ª vez, imagem ainda ruim fica de fora (o vídeo com defeito nem é mandado)
       const trocadas = (decisao.trocas || []).map(x => require('./cliques').trocarImagem(pauta, 'cena ' + x.cena + ': ' + x.termos));
       for (const i of decisao.semImagem || []) if (pauta.roteiro.cenas[i - 1]) pauta.roteiro.cenas[i - 1].sem_imagem = true;
-      if ((decisao.semImagem || []).length) trocadas.push('Na dúvida, fica de fora: notícia(s) ' + decisao.semImagem.join(', ') + ' sem imagem (fundo da editoria).');
+      if ((decisao.semImagem || []).length) trocadas.push('Na dúvida, fica de fora: notícia(s) ' + decisao.semImagem.join(', ') + ' em cartão de texto, sem imagem.');
       pauta.revisor_video = { refeitos: ((pauta.revisor_video && pauta.revisor_video.refeitos) || 0) + 1, motivos: decisao.motivos,
         trocas: decisao.trocas || [], sem_imagem: decisao.semImagem || [] };
       // acervo (07/12/2026): as outras imagens ficam; só as notícias reclamadas buscam imagem nova, sem repetir as recusadas
