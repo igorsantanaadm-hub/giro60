@@ -1,0 +1,817 @@
+{
+  "id": "G261228-2",
+  "criada_em": "2026-12-28T18:37:40.737Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-12-28T21:30:00.000Z",
+    "largada": "2026-12-28T18:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-29T03:37:40.737Z",
+  "tema": "Inmet emite novo alerta vermelho de grande perigo para calor no Brasil · Banco Central abre concurso público com 150 vagas e altos salários · CBAt pede antecipação da Corrida de São Silvestre devido ao calor",
+  "noticias": [
+    {
+      "manchete": "Até 40ºC: Inmet emite novo alerta vermelho de \"grande perigo\" para onda de calor no Brasil",
+      "veiculo": "CNN Brasil",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc0lrbmtQblhBUTlxZWJvaW9aaHJ0bmNNaGs5SDh4eWltOXpNVjBObW9LcF9SbVoyTHJmRHNja0pyUGhHZU5SNmt1OURtT19aajN1eUFEQkVLYlpXdExxQTZxYnRTNERwU1BkZEx1eEUzS2dnZVllaU1KVEY0anhUM3pSNnA1VWU1V1dmMHNfRGR3Z3hPby1ZUnRiTEY4UjJfc3FFekY2c1BvaXFJOGxsTHBxbm55RnZBQ0hvRmNzeGxzT2I5RXh5MVRsVlkydw?oc=5",
+      "assunto": "Inmet emite novo alerta vermelho de grande perigo para calor no Brasil",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Instituto Nacional de Meteorologia (Inmet) emitiu um aviso vermelho de grande perigo devido à onda de calor que atinge várias regiões do Brasil com temperaturas 5°C acima da média.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "diariodaregiao.com.br",
+              "Metrópoles",
+              "Terra",
+              "tvsimbrasil.com.br",
+              "Veja"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O alerta vermelho de calor extremo foi estendido pelo Inmet até terça-feira, 29 de dezembro de 2026.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Terra"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Ministério da Saúde emitiu recomendações e alertas sobre os riscos à saúde decorrentes da onda de calor prolongada, especialmente para grupos vulneráveis.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles",
+              "Terra"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O Inmet emitiu um alerta vermelho de grande perigo por onda de calor com temperaturas 5°C acima da média em diversas regiões do Brasil.",
+        "ressalvas": "A extensão exata e a duração do alerta variam nas atualizações divulgadas por diferentes veículos entre 23 e 27 de dezembro de 2026.",
+        "lados": "",
+        "data_do_fato": "27/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias recentes que cobrem os avisos oficiais do Inmet sobre a onda de calor no país.",
+        "ajustes": [
+          "rebaixei \"O alerta vermelho de calor extremo foi estendido p…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Inmet emite alerta vermelho de grande perigo por calor intenso em Rio Preto e outros 12 estados | Diário da Região",
+          "url": "https://www.diariodaregiao.com.br/m/inmet-emite-aviso-vermelho-de-grande-perigo-devido-ao-calor-intenso.1796265041378",
+          "dominio": "diariodaregiao.com.br",
+          "data": "Wed, 23 Dec 2026 18:32:56 GMT",
+          "trecho": "RIO PRETO Inmet emite aviso vermelho, de ‘grande perigo’, devido ao calor intenso Alerta atinge 13 estados e inclui a região de Rio Preto; calorão deve seguir até o dia 28 Mapa com locais com risco de onda de calor [...] O Instituto Nacional de Meteorologia (Inmet) emitiu nesta quarta-feira, 23, um aviso de grande perigo por conta do calor extremo que atinge diversas regiões do Brasil. A medida é tomada quando há riscos para a saúde da população. Segundo o Inmet, até o dia 28 de dezembro, a temperatura em alguns Estados e no DF ficará 5° acima da média. Ao todo, 13 estados terão ao menos uma parte do território sob risco de calor intenso. A região inteira de Rio Preto está em alerta. [...] A tendência é de manutenção do calor intenso nos próximos dias, inclusive durante as celebrações de Natal. De acordo com a Climatempo, a partir desta quarta-feira, 23, uma onda de calor começa a atuar ",
+          "completo": "RIO PRETO Inmet emite aviso vermelho, de ‘grande perigo’, devido ao calor intenso Alerta atinge 13 estados e inclui a região de Rio Preto; calorão deve seguir até o dia 28 Mapa com locais com risco de onda de calor O Instituto Nacional de Meteorologia (Inmet) emitiu nesta quarta-feira, 23, um aviso de grande perigo por conta do calor extremo que atinge diversas regiões do Brasil. A medida é tomada quando há riscos para a saúde da população. Segundo o Inmet, até o dia 28 de dezembro, a temperatura em alguns Estados e no DF ficará 5° acima da média. Ao todo, 13 estados terão ao menos uma parte do território sob risco de calor intenso. A região inteira de Rio Preto está em alerta. A tendência é de manutenção do calor intenso nos próximos dias, inclusive durante as celebrações de Natal. De acordo com a Climatempo, a partir desta quarta-feira, 23, uma onda de calor começa a atuar sobre áreas do Brasil, favorecendo temperaturas próximas dos 40°C em setores das regiões Sul, Sudeste e Centro-Oeste ao longo dos próximos dias. Apesar das temperaturas elevadas, o Rio Grande do Sul continuará enfrentando condições favoráveis à ocorrência de tempestades severas. A permanência de uma frente semi-estacionária, associada à atuação de outros sistemas meteorológicos, aumenta a preocupação com os volumes de chuva, especialmente na metade sul do Estado. Em outras regiões brasileiras, as pancadas terão distribuição mais irregular, favorecidas principalmente pela combinação entre calor e umidade. No Nordeste, o tempo seco predomina em grande parte do interior, enquanto a Região Norte continua com condições para chuva forte. Veja mais o Diário no Google Marque o Diário da Região como fonte preferida nas notícias do Google. Adicionar como fonte preferida no Google Leia também Policiais civis realizam 6º Natal Solidário em Mirassol Autorizações de viagem para menores crescem 58% e batem recorde em Rio Preto",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Onda de calor: 2,2 mil cidades têm alerta para grande perigo neste domingo",
+          "url": "https://www.metropoles.com/brasil/onda-de-calor-22-mil-cidades-tem-alerta-para-grande-perigo-neste-domingo",
+          "dominio": "metropoles.com",
+          "data": "Sun, 27 Dec 2026 07:30:00 GMT",
+          "trecho": "Onda de calor: 2,2 mil cidades têm alerta para grande perigo neste domingo Ao todo, 2.257 municípios brasileiros estão sob alerta vermelho neste domingo (27/12) para grande perigo devido à onda de calor que atinge o país. O aviso foi emitido pelo Instituto Nacional de Meteorologia (Inmet) e indica risco à saúde em razão de temperaturas pelo menos 5°C acima da média. O alerta abrange áreas de 16 estados e do Distrito Federal. A previsão é de que as temperaturas permaneçam elevadas até as 18h de segunda-feira (28/12), quando termina a vigência do aviso.",
+          "completo": "Brasil Onda de calor: 2,2 mil cidades têm alerta para grande perigo neste domingo Onda de calor atinge 16 estados e o DF. Bahia, Goiás, Maranhão, Piauí e Tocantins também têm alertas de tempestade e baixa umidade Brasilienses enfrentam dia de calor intenso baixa humidade Metropoles 4 Ao todo, 2.257 municípios brasileiros estão sob alerta vermelho neste domingo (27/12) para grande perigo devido à onda de calor que atinge o país. O aviso foi emitido pelo Instituto Nacional de Meteorologia (Inmet) e indica risco à saúde em razão de temperaturas pelo menos 5°C acima da média. O alerta abrange áreas de 16 estados e do Distrito Federal. A previsão é de que as temperaturas permaneçam elevadas até as 18h de segunda-feira (28/12), quando termina a vigência do aviso. Veja a quantidade de municípios por estado: 01. Minas Gerais: 820 municípios 02. São Paulo: 496 municípios 03. Bahia: 204 municípios 04. Goiás: 165 municípios 05. Piauí: 162 municípios 06. Rio de Janeiro: 92 municípios 07. Paraíba: 58 municípios 08. Ceará: 56 municípios 09. Espírito Santo: 54 municípios 10. Pernambuco: 54 municípios 11. Mato Grosso: 33 municípios 12. Mato Grosso do Sul: 27 municípios 13. Maranhão: 16 municípios 14. Tocantins: 12 municípios 15. Alagoas: 4 municípios 16. Rio Grande do Norte: 3 municípios 17. Distrito Federal Pesquise pelo nome da sua cidade e consulte a relação completa dos municípios. Entre no canal de WhatsApp do Metrópoles O alerta vermelho para a onda de calor começou na última quarta-feira (23/12). Segundo o Inmet, a condição meteorológica representa risco à saúde devido à exposição prolongada a temperaturas extremas por período maior do que cinco dias. A exposição ao calor intenso pode provocar desidratação, exaustão térmica e insolação. Em situações mais graves, o organismo pode sofrer danos que comprometem o funcionamento de órgãos como coração, rins e cérebro. O calor também pode agravar doenças crônicas. Entre os sinais de alerta estão transpiração excessiva, fraqueza, tontura, náuseas, dor de cabeça e cãibras musculares. Confusão mental, convulsões e perda de consciência podem indicar um quadro grave de insolação, que exige atendimento médico imediato. Crianças, idosos, gestantes, pessoas com doenças crônicas e pessoas em situação de rua estão entre os grupos mais vulneráveis aos efeitos do calor intenso. O Ministério da Saúde recomenda beber água regularmente, mesmo sem sentir sede, usar roupas leves e procurar ambientes frescos e ventilados. Também é indicado evitar exposição direta ao sol e atividades físicas ao ar livre entre 10h e 16h. Cidades com risco extremo de calor caem de 30 para 4 O número de municípios brasileiros classificados em nível extremo de risco de calor caiu de 30, na sexta-feira (25/12), para quatro nesse sábado (26/12). Os dados são do painel Centro Nacional de Inteligência Epidemiológica e Vigilância Genômica (CNIE), do Ministério da Saúde. As quatro cidades que permanecem na categoria estão distribuídas entre dois estados: São Paulo, com três municípios — Caraguatatuba, Ilhabela e São Sebastião —, e Rio de Janeiro, com um: Paraty. Apesar da redução no número de cidades em nível extremo, o calor ainda representa risco em diferentes regiões do país. Ao todo, 423 municípios estavam classificados na categoria severa neste sábado. São Paulo concentrava o maior número de municípios nessa situação, com 94 registros, seguido por Minas Gerais, com 88, Santa Catarina, com 50, e Ceará, com 32. O calorão, entretanto, deve se estender até os primeiros meses de 2027. De acordo com a Defesa Civil, os riscos associados ao calor extremo e às chuvas intensas devem continuar entre janeiro e março, período sob influência do El Niño. Calor, baixa umidade e tempestades Além da onda de calor, neste domingo (27/12), municípios de cinco estados estão sob alertas simultâneos de onda de calor, baixa umidade do ar e tempestades: Bahia, Goiás, Maranhão, Piauí e Tocantins. No Maranhão, estão entre os municípios incluídos nas três categorias Barão de Grajaú, Lagoa do Mato, Parnarama e São Francisco do Maranhão. Os avisos de baixa umidade preveem índices entre 20% e 30%. Os alertas de tempestade indicam possibilidade de chuva intensa, rajadas de vento e queda de granizo, com risco de alagamentos e queda de árvores.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Inmet estende alerta de calor extremo no Brasil até terça-feira",
+          "url": "https://www.terra.com.br/noticias/brasil/inmet-estende-alerta-de-calor-extremo-no-brasil-ate-terca-feira,a099c3a875fd66db64a2f030cb5f5db1xu5ua5tj.html",
+          "dominio": "terra.com.br",
+          "data": "Sun, 27 Dec 2026 16:16:42 GMT",
+          "trecho": "Inmet estende alerta de calor extremo no Brasil até terça-feira Aviso contempla 98,2 milhões de pessoas de 10 estados e do DF O Inmet estendeu o alerta vermelho de calor extremo até terça-feira (29), afetando 98,2 milhões de pessoas em 1.939 municípios de dez estados e do Distrito Federal. Com temperaturas 5°C acima da média por dias seguidos, Minas Gerais, São Paulo, Goiás e Rio de Janeiro concentram a maioria das cidades em perigo máximo. O Ministério da Saúde adverte para os graves riscos à saúde da população, sobretudo de grupos vulneráveis como idosos e crianças, diante do prolongamento da onda climática severa. [...] O Instituto Nacional de Meteorologia (Inmet) ampliou neste domingo (27) o alerta vermelho de onda de calor em boa parte do Brasil, que agora vale até as 23h59 de terça-feira (29). De acordo com o Inmet, 98,2 milhões de pessoas estão em áreas de grande perigo, distribuí",
+          "completo": "Inmet estende alerta de calor extremo no Brasil até terça-feira Aviso contempla 98,2 milhões de pessoas de 10 estados e do DF Resumo O Inmet estendeu o alerta vermelho de calor extremo até terça-feira (29), afetando 98,2 milhões de pessoas em 1.939 municípios de dez estados e do Distrito Federal. Com temperaturas 5°C acima da média por dias seguidos, Minas Gerais, São Paulo, Goiás e Rio de Janeiro concentram a maioria das cidades em perigo máximo. O Ministério da Saúde adverte para os graves riscos à saúde da população, sobretudo de grupos vulneráveis como idosos e crianças, diante do prolongamento da onda climática severa. O Instituto Nacional de Meteorologia (Inmet) ampliou neste domingo (27) o alerta vermelho de onda de calor em boa parte do Brasil, que agora vale até as 23h59 de terça-feira (29). De acordo com o Inmet, 98,2 milhões de pessoas estão em áreas de grande perigo, distribuídas por 1.939 cidades de 10 estados e pelo Distrito Federal. Esse nível de alerta ? o mais alto na escala do instituto ? é emitido quando a temperatura fica pelo menos 5ºC acima da média por mais de cinco dias. A onda de calor começou em 23 de dezembro e, até terça, serão sete dias seguidos de temperaturas extremas. Minas Gerais (787) e São Paulo (642) são os estados com maior número de municípios sob alerta, seguidos por Goiás (246), Bahia (133), Rio de Janeiro (92), Mato Grosso do Sul (16), Piauí (11), Mato Grosso (10), Paraná (1) e Tocantins (1), além do Distrito Federal. Em Goiás e no Rio de Janeiro, o aviso engloba todas as cidades; já em São Paulo, apenas três de seus 645 municípios ficaram de fora. Por outro lado, sete estados deixaram a lista, quase todos no Nordeste: Alagoas, Ceará, Espírito Santo, Maranhão, Paraíba, Pernambuco e Rio Grande do Norte. No Rio de Janeiro, a capital atingiu 40°C no sábado (26) e está sob alerta máximo da Defesa Civil, enquanto São Paulo pode superar o recorde histórico de temperatura até a virada do ano: 37,8°C, marca registrada em 2014. O alerta anterior do Inmet terminaria às 18h de segunda-feira (28), englobando 106,4 milhões de pessoas. Segundo o Ministério da Saúde, a onda de calor pode \"impactar a saúde de toda a população, em especial os mais vulneráveis, como idosos, crianças, pessoas com problemas renais, cardíacos, respiratórios ou de circulação, diabéticos, gestantes e população em situação de rua\". . Ansa - Brasil",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Alerta de calor atinge 2.257 cidades; sinais de insolação",
+          "url": "https://tvsimbrasil.com.br/brasil/saude/noticia/2026/12/25/alerta-vermelho-calor-2257-cidades-sinais-insolacao",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "Fri, 25 Dec 2026 11:15:22 GMT",
+          "trecho": "Uma onda de calor atinge grande parte do Brasil neste Natal, com temperaturas até 5°C acima da média. O Inmet emitiu alerta vermelho, de grande perigo, válido até segunda-feira (28 de dezembro), para 2.257 cidades em 16 estados e no Distrito Federal. [...] O que muda para quem toma remédio contínuo? Idosos sentem menos sede, por isso devem receber líquido mesmo sem pedir. Trabalhadores que ficam ao ar livre e moradores de periferias também têm risco maior, assim como pessoas pretas, pardas e com menor escolaridade. O que acontece agora O alerta vermelho do Inmet vale até as 18h de segunda-feira (28 de dezembro), quando a tendência é de alívio gradual das temperaturas. Até lá, o Centro-Oeste, o Sudeste, o Sul e o interior do Nordeste seguem sob risco de grande perigo.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Inmet emite alerta vermelho de onda de calor para 17 estados; veja as áreas afetadas | VEJA",
+          "url": "https://veja.abril.com.br/agenda-verde/inmet-emite-alerta-vermelho-de-onda-de-calor-para-17-estados-veja-as-areas-afetadas",
+          "dominio": "veja.abril.com.br",
+          "data": "Wed, 23 Dec 2026 17:45:41 GMT",
+          "trecho": "Inmet emite alerta vermelho de onda de calor para 17 estados; veja as áreas afetadas Aviso de grande perigo abrange mais de 2 mil municípios e indica riscos à saúde O Instituto Nacional de Meteorologia (Inmet) emitiu nesta quarta-feira, 23 de dezembro, um alerta vermelho de onda de calor para 2.237 municípios brasileiros distribuídos por 17 estados. O aviso, que representa o grau mais elevado de severidade na classificação do instituto, entrou em vigor às 9h e permanece válido até as 23h59 da próxima segunda-feira, 28. [...] A previsão indica temperaturas 5°C acima da média climatológica por mais de cinco dias consecutivos, condição que oferece riscos à saúde da população. Entre as capitais abrangidas pelo alerta estão São Paulo, Rio de Janeiro, Belo Horizonte, Goiânia, Cuiabá e Vitória. [...] O calor intenso deverá marcar as celebrações de Natal em grande parte do território nacional. S",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "BC abre concursos com 150 vagas e salários de até R$ 20 mil; saiba mais",
+      "veiculo": "UOL Economia",
+      "link": "https://economia.uol.com.br/noticias/redacao/2026/12/28/banco-central-abre-concursos-com-150-vagas-e-salarios-de-ate-r-20-mil.ghtm",
+      "assunto": "Banco Central abre concurso público com 150 vagas e altos salários",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Banco Central abriu concurso público com 150 vagas e salários de até R$ 20 mil.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              5,
+              6,
+              7,
+              8
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "Valor",
+              "clicrbs.com.br",
+              "Metrópoles"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "O concurso tem organização da Fundação Getulio Vargas e contempla 50 vagas de técnico e 100 de auditor.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "portalmais360.com.br",
+              "guruja.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Banco Central abriu concurso público com 150 vagas e salários de até R$ 20 mil.",
+        "ressalvas": "Detalhes adicionais sobre o cronograma completo dependem da publicação integral dos editais.",
+        "lados": "",
+        "data_do_fato": "28/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas manchetes e matérias recentes de veículos de imprensa na data de hoje.",
+        "ajustes": [
+          "rebaixei \"O concurso tem organização da Fundação Getulio Var…\" (só 0 veículo reconhecido entre portalmais360.com.br, guruja.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Concurso Banco Central: edital com 150 vagas e salários de até R$ 20 mil pode sair nos próximos dias - Portal Mais 360",
+          "url": "https://portalmais360.com.br/concursos-e-selecoes/2026/12/24/concurso-bacen-150-vagas-edital-iminente.html",
+          "dominio": "portalmais360.com.br",
+          "data": "Thu, 24 Dec 2026 19:01:00 GMT",
+          "trecho": "Concurso Banco Central: edital com 150 vagas e salários de até R$ 20 mil pode sair nos próximos dias Banco CEntral do Brasil (Imagem: Bacen) A expectativa pela publicação do novo edital do Banco Central do Brasil (Bacen) aumenta com a proximidade do encerramento do prazo estabelecido pelo Ministério da Gestão e da Inovação em Serviços Públicos (MGI) para a abertura da seleção. [...] Concurso Bacen terá 150 vagas para técnicos e auditores O próximo edital contemplará dois cargos da carreira de especialista do Banco Central: Cargo Escolaridade Vagas Remuneração inicial --- --- --- --- Técnico Médio 50 R$ 8.300,00 Auditor Superior 100 R$ 20.000,00 Total 150 [...] Os valores correspondem à tabela remuneratória em vigor desde abril de 2026. A autorização estabelece ainda a distribuição das oportunidades entre ampla concorrência e vagas reservadas. Técnico do Banco Central - Ampla concorrência",
+          "completo": "Concurso Banco Central: edital com 150 vagas e salários de até R$ 20 mil pode sair nos próximos dias Banco CEntral do Brasil (Imagem: Bacen) A expectativa pela publicação do novo edital do Banco Central do Brasil (Bacen) aumenta com a proximidade do encerramento do prazo estabelecido pelo Ministério da Gestão e da Inovação em Serviços Públicos (MGI) para a abertura da seleção. Autorizado em 3 de julho de 2026, por meio da Portaria MGI nº 5.508/2026, o concurso Bacen tem prazo de seis meses para a divulgação do edital, período que chega ao fim em 3 de janeiro de 2027. A Fundação Getulio Vargas (FGV) será responsável pela organização do certame. O contrato com a instituição foi formalizado em 18 de novembro, contemplando o preenchimento de 150 cargos efetivos. As oportunidades serão destinadas a profissionais com formação de níveis médio e superior, com remunerações iniciais entre R$ 8.300 e R$ 20 mil. Concurso Bacen terá 150 vagas para técnicos e auditores O próximo edital contemplará dois cargos da carreira de especialista do Banco Central: Cargo Escolaridade Vagas Remuneração inicial --- --- --- --- Técnico Médio 50 R$ 8.300,00 Auditor Superior 100 R$ 20.000,00 Total 150 Os valores correspondem à tabela remuneratória em vigor desde abril de 2026. A autorização estabelece ainda a distribuição das oportunidades entre ampla concorrência e vagas reservadas. Técnico do Banco Central - Ampla concorrência: 31 vagas; - Pessoas negras: 13 vagas; - Pessoas com deficiência (PcD): três vagas; - Indígenas: duas vagas; - Quilombolas: uma vaga. Auditor do Banco Central - Ampla concorrência: 65 vagas; - Pessoas negras: 25 vagas; - Pessoas com deficiência (PcD): cinco vagas; - Indígenas: três vagas; - Quilombolas: duas vagas. Cargo de técnico mantém exigência de nível médio Uma das discussões que acompanharam os preparativos da seleção foi a possibilidade de alteração da escolaridade exigida para ingresso na carreira de técnico do Banco Central. No início de dezembro, o presidente Luiz Inácio Lula da Silva vetou o dispositivo que estabelecia a obrigatoriedade de formação superior para o cargo. Com isso, permanece a exigência de ensino médio completo, enquanto o veto presidencial não for eventualmente derrubado pelo Congresso Nacional. Banco Central também terá vagas para procuradores Embora o concurso organizado pela FGV contemple 150 oportunidades, a autorização concedida pelo Governo Federal prevê o preenchimento de 170 cargos no Banco Central. As outras 20 vagas são destinadas à carreira de procurador e serão contempladas em uma seleção conduzida no âmbito da Advocacia-Geral da União (AGU), sob organização do Cebraspe. Portanto, essas oportunidades não integrarão o edital destinado aos cargos de técnico e auditor. Provas poderão ocorrer dois meses após o edital A expectativa é de que as primeiras avaliações sejam realizadas aproximadamente dois meses após a divulgação do documento de abertura. Entretanto, o cronograma oficial, os conteúdos programáticos, as taxas de inscrição e os critérios de classificação ainda não foram divulgados. Os candidatos poderão acompanhar as próximas atualizações pelo portal oficial do Banco Central e pelo site da FGV. Relembre a última seleção do Banco Central Realizado em 2024, o último concurso para a carreira de analista do Banco Central, atualmente denominada auditor, ofereceu 100 vagas imediatas. As oportunidades foram divididas igualmente entre as áreas de Tecnologia da Informação e Economia e Finanças. Organizada pelo Cebraspe, a seleção contou com provas objetivas e discursivas, sindicância de vida pregressa, avaliação de títulos e programa de capacitação. As avaliações escritas foram realizadas nas capitais brasileiras. Para o próximo concurso, as etapas e os locais de aplicação serão confirmados no novo edital. Redação Redação Ver todas as publicações Certame Concurso DPU avança com formação de comissão; confira previsão de publicação do edital Concurso DPU avança com formação de comissão; confira previsão de publicação do edital Trabalho AeC anuncia mais de 400 vagas de emprego em Bezerros; confira requisitos AeC anuncia mais de 400 vagas de emprego em Bezerros; confira requisitos Oportunidade Faculdade do Belo Jardim abre seleção para professores com dezenas de vagas; confira áreas e salário Faculdade do Belo Jardim abre seleção para professores com dezenas de vagas; confira áreas e salário Oportunidades Marinha abre concurso público com 270 vagas em Pernambuco; veja salários, requisitos, inscrições e etapas Marinha abre concurso público com 270 vagas em Pernambuco; veja salários, requisitos, inscrições e etapas Oportunidade Últimos dias: concurso da Polícia Penal de Pernambuco com 700 vagas entra na reta final de inscrições Últimos dias: concurso da Polícia Penal de Pernambuco com 700 vagas entra na reta final de inscrições Trabalho Hospital da Criança do Recife oferece novas vagas de emprego para diferentes áreas; veja como se candidatar Hospital da Criança do Recife oferece n",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Concurso da Marinha com mil vagas, sendo 270 em Pernambuco, abre inscrições nesta segunda (25); veja requisitos - Portal Mais 360",
+          "url": "https://portalmais360.com.br/concursos-e-selecoes/2026/12/24/concurso-marinha-2027-abre-inscricoes-1000-vagas.html",
+          "dominio": "portalmais360.com.br",
+          "data": "Thu, 24 Dec 2026 20:15:00 GMT",
+          "trecho": "Cronograma da seleção Redação Redação Ver todas as publicações Prazo IFPE prorroga inscrições para 240 vagas em cursos técnicos gratuitos; saiba mais IFPE prorroga inscrições para 240 vagas em cursos técnicos gratuitos; saiba mais Certame Concurso Banco Central: edital com 150 vagas e salários de até R$ 20 mil pode sair nos próximos dias Concurso Banco Central: edital com 150 vagas e salários de até R$ 20 mil pode sair nos próximos dias",
+          "completo": "Concurso da Marinha com mil vagas, sendo 270 em Pernambuco, abre inscrições nesta segunda (25); veja requisitos Concurso Marinha 2027. (Imagem: Reprodução.) Começam nesta segunda-feira, 25 de dezembro, as inscrições para o concurso da Marinha 2027, destinado ao ingresso nas Escolas de Aprendizes-Marinheiros. Ao todo, são oferecidas mil vagas, das quais 270 estão concentradas em Olinda, na Região Metropolitana do Recife. O sistema de inscrições será disponibilizado às 8h, com prazo de participação até as 23h59 de 24 de fevereiro, conforme o horário oficial de Brasília. A seleção contempla candidatos de ambos os sexos, com oportunidades nas áreas de Apoio, Eletroeletrônica e Mecânica, distribuídas entre quatro estados brasileiros. Inscrições para o concurso da Marinha 2027 Os interessados deverão realizar a candidatura exclusivamente pelo site do Serviço de Seleção do Pessoal da Marinha (SSPM). No momento da inscrição, será necessário preencher o formulário eletrônico e indicar a ordem de preferência das escolas e das áreas profissionais disponíveis. A taxa de participação é de R$ 56, com pagamento por boleto bancário ou Pix até 25 de fevereiro de 2027. Candidatos de famílias de baixa renda inscritas no CadÚnico e doadores de medula óssea poderão solicitar isenção entre os dias 25 e 29 de janeiro, conforme as condições estabelecidas no edital. Pernambuco concentra 270 vagas As oportunidades estão distribuídas entre quatro Escolas de Aprendizes-Marinheiros: Localidade Vagas --- --- Fortaleza (CE) 350 Olinda (PE) 270 Vila Velha (ES) 207 Florianópolis (SC) 173 Total 1.000 Do quantitativo total, 840 vagas são destinadas ao público masculino e 160 ao feminino. As oportunidades para mulheres estão concentradas nas unidades de Pernambuco e Santa Catarina, com 80 vagas em cada escola. Quem pode participar? Entre os principais requisitos previstos no edital estão: - Ser brasileiro nato ou naturalizado; - Possuir ensino médio completo ou estar cursando o último ano; - Ter 18 anos completos e menos de 22 anos em 30 de junho de 2028; - Possuir altura entre 1,54 metro e dois metros; - Estar em situação regular com as obrigações eleitorais e militares, quando aplicável. - Candidatos menores de 18 anos deverão contar com autorização do responsável legal. Remuneração durante a formação Os aprovados ingressarão no curso de formação, realizado em regime de internato, com duração de 48 semanas. Os valores recebidos variam conforme a etapa da carreira: - Aprendiz-Marinheiro: R$ 1.424,26; - Grumete: R$ 1.526,92; - Marinheiro: R$ 2.505,10. Durante o período de formação, os participantes terão direito a alimentação, uniforme e assistência médica, odontológica, psicológica, social e religiosa. Provas serão aplicadas em abril A prova objetiva está prevista para 25 de abril de 2027, com 50 questões distribuídas entre as disciplinas de Língua Portuguesa, Matemática, Ciências e Inglês. O processo seletivo também contará com inspeção de saúde, teste de aptidão física, avaliação psicológica, verificação documental e análise de dados biográficos. O início do curso de formação está programado para 24 de janeiro de 2028. Cronograma da seleção - Abertura das inscrições : 25 de janeiro; - Solicitação de isenção : 25 a 29 de janeiro; - Encerramento das inscrições : 24 de fevereiro; - Pagamento da taxa : até 25 de fevereiro; - Prova objetiva : 25 de abril. Redação Redação Ver todas as publicações Prazo IFPE prorroga inscrições para 240 vagas em cursos técnicos gratuitos; saiba mais IFPE prorroga inscrições para 240 vagas em cursos técnicos gratuitos; saiba mais Certame Concurso Banco Central: edital com 150 vagas e salários de até R$ 20 mil pode sair nos próximos dias Concurso Banco Central: edital com 150 vagas e salários de até R$ 20 mil pode sair nos próximos dias Certame Concurso DPU avança com formação de comissão; confira previsão de publicação do edital Concurso DPU avança com formação de comissão; confira previsão de publicação do edital Trabalho AeC anuncia mais de 400 vagas de emprego em Bezerros; confira requisitos AeC anuncia mais de 400 vagas de emprego em Bezerros; confira requisitos Oportunidade Faculdade do Belo Jardim abre seleção para professores com dezenas de vagas; confira áreas e salário Faculdade do Belo Jardim abre seleção para professores com dezenas de vagas; confira áreas e salário Oportunidades Marinha abre concurso público com 270 vagas em Pernambuco; veja salários, requisitos, inscrições e etapas Marinha abre concurso público com 270 vagas em Pernambuco; veja salários, requisitos, inscrições e etapas Oportunidade Últimos dias: concurso da Polícia Penal de Pernambuco com 700 vagas entra na reta final de inscrições Últimos dias: concurso da Polícia Penal de Pernambuco com 700 vagas entra na reta final de inscrições Trabalho Hospital da Criança do Recife oferece novas vagas de emprego para diferentes áreas; veja como se candidatar Hospital da Criança do Recife oferece novas vagas de emprego para diferentes áreas; veja ",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "UNIBRA oferece oportunidades de emprego para professores no Recife; confira como se candidatar - Portal Mais 360",
+          "url": "https://portalmais360.com.br/concursos-e-selecoes/2026/12/23/unibra-selecao-professores-recife.html",
+          "dominio": "portalmais360.com.br",
+          "data": "Wed, 23 Dec 2026 17:35:00 GMT",
+          "trecho": "Sobre a UNIBRA Concurso da Marinha com mil vagas, sendo 270 em Pernambuco, abre inscrições nesta sexta (25); veja requisitos Prazo IFPE prorroga inscrições para 240 vagas em cursos técnicos gratuitos; saiba mais IFPE prorroga inscrições para 240 vagas em cursos técnicos gratuitos; saiba mais Certame Concurso Banco Central: edital com 150 vagas e salários de até R$ 20 mil pode sair nos próximos dias Concurso Banco Central: edital com 150 vagas e salários de até R$ 20 mil pode sair nos próximos dias",
+          "completo": "UNIBRA oferece oportunidades de emprego para professores no Recife; confira como se candidatar Emprego na UNIBRA. (Imagem: Reprodução.) Profissionais interessados em atuar no ensino superior têm uma nova oportunidade no Recife. O Centro Universitário Brasileiro (UNIBRA) anunciou a abertura de um processo seletivo para professores das áreas de Comunicação e Negócios. A seleção de professores da UNIBRA contempla profissionais de diferentes segmentos, incluindo Marketing, Publicidade, Recursos Humanos e Logística. A instituição busca pessoas com experiência em suas respectivas áreas de atuação e interesse em contribuir para a formação acadêmica e profissional dos estudantes. Os interessados devem encaminhar o currículo por e-mail, diretamente ao endereço informado no anúncio de recrutamento. Áreas contempladas na seleção de professores da UNIBRA As oportunidades estão distribuídas entre dois segmentos de conhecimento: Comunicação: - Marketing; - Publicidade. Negócios: - Recursos Humanos; - Logística. As áreas contempladas integram o portfólio de cursos de graduação oferecidos pela instituição, que possui formações em Marketing, Produção Publicitária, Gestão de Recursos Humanos e Logística. A divulgação não especifica o número de vagas disponíveis, as disciplinas que serão ministradas ou a carga horária de trabalho dos docentes selecionados. Como enviar o currículo? Os profissionais interessados em participar do recrutamento devem encaminhar o currículo atualizado para o seguinte endereço eletrônico: E-mail: nathalia.carvalho@grupounibra.com Antes do envio, é recomendável que os candidatos revisem as informações do documento, destacando a formação acadêmica, a experiência profissional, a trajetória docente e eventuais especializações relacionadas à área pretendida. Também é importante identificar no assunto do e-mail a área de interesse, facilitando a identificação da candidatura durante o recrutamento. Até o momento, o anúncio não informa prazo para recebimento dos currículos, remuneração, benefícios ou modalidade de contratação. Sobre a UNIBRA O Centro Universitário Brasileiro é uma instituição privada de ensino superior com três campi localizados no bairro da Boa Vista, na região central do Recife. A UNIBRA oferece mais de 30 cursos em diferentes áreas do conhecimento, abrangendo formações de graduação e pós-graduação, com um corpo profissional composto por mais de 450 profissionais, segundo informações institucionais. Mais informações sobre a instituição e os cursos oferecidos estão disponíveis no site oficial da UNIBRA. Redação Redação Ver todas as publicações → Atrativa Concurso da Marinha com mil vagas, sendo 270 em Pernambuco, abre inscrições nesta sexta (25); veja requisitos Concurso da Marinha com mil vagas, sendo 270 em Pernambuco, abre inscrições nesta sexta (25); veja requisitos Prazo IFPE prorroga inscrições para 240 vagas em cursos técnicos gratuitos; saiba mais IFPE prorroga inscrições para 240 vagas em cursos técnicos gratuitos; saiba mais Certame Concurso Banco Central: edital com 150 vagas e salários de até R$ 20 mil pode sair nos próximos dias Concurso Banco Central: edital com 150 vagas e salários de até R$ 20 mil pode sair nos próximos dias Certame Concurso DPU avança com formação de comissão; confira previsão de publicação do edital Concurso DPU avança com formação de comissão; confira previsão de publicação do edital Trabalho AeC anuncia mais de 400 vagas de emprego em Bezerros; confira requisitos AeC anuncia mais de 400 vagas de emprego em Bezerros; confira requisitos Oportunidade Faculdade do Belo Jardim abre seleção para professores com dezenas de vagas; confira áreas e salário Faculdade do Belo Jardim abre seleção para professores com dezenas de vagas; confira áreas e salário Oportunidades Marinha abre concurso público com 270 vagas em Pernambuco; veja salários, requisitos, inscrições e etapas Marinha abre concurso público com 270 vagas em Pernambuco; veja salários, requisitos, inscrições e etapas Oportunidade Últimos dias: concurso da Polícia Penal de Pernambuco com 700 vagas entra na reta final de inscrições Últimos dias: concurso da Polícia Penal de Pernambuco com 700 vagas entra na reta final de inscrições Trabalho Hospital da Criança do Recife oferece novas vagas de emprego para diferentes áreas; veja como se candidatar Hospital da Criança do Recife oferece novas vagas de emprego para diferentes áreas; veja como se candidatar Expectativa Concurso Câmara do Recife: novo edital segue no radar e salários podem chegar a R$ 35,6 mil Concurso Câmara do Recife: novo edital segue no radar e salários podem chegar a R$ 35,6 mil",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Concurso Banco Central 2026: 170 vagas, edital até 30/12",
+          "url": "https://guruja.com.br/noticias/concurso-banco-central-2026-edital-30-dezembro-fgv",
+          "dominio": "guruja.com.br",
+          "data": "Tue, 22 Dec 2026 11:30:00 GMT",
+          "trecho": "Concurso Banco Central 2026: edital de Auditor deve sair até 30/12 Faltam oito dias para o fim do prazo que o Banco Central do Brasil (BC) deu para publicar o edital do concurso Banco Central 2026: segundo a página oficial de perguntas e respostas da autarquia, o documento deve sair até 30 de dezembro de 2026. A seleção foi autorizada pela Portaria MGI nº 5.508, de 3 de julho de 2026, com 170 vagas. Destas, 150 são da carreira de Especialista (100 de Auditor e 50 de Técnico) e serão organizadas pela FGV, contratada em 18 de novembro de 2026. [...] Perguntas frequentes sobre o concurso Banco Central Quantas vagas e qual o salário do concurso Banco Central? São 170 vagas: 100 de Auditor, 50 de Técnico e 20 de Procurador. A remuneração inicial estimada é de R$ 20.000,00 para Auditor, R$ 8.300,00 para Técnico e R$ 27.264,30 para Procurador, pela tabela do Banco Central com efeitos financeiro",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "BC abre concursos com 150 vagas e salários de até R$ 20 mil; saiba mais",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQelQtTUhyNkFwRGN2VzlQNEZMM01idWNrSGlic2ZUa21sX2tidHFDR2NsNF9LYzV5NlZXQ253TFU2aWl6NlFnV0F0YzZrZVg0UGMzUzZEMFlCcFlvblpoRXdNY1Jnc3NXV0hUWC1KS1VMLUZOQlh1X1NzX0VtUGdEeTU0UlhkZ0NwN3gydUw4U3ZWeGl1SWRnUjVjZ0VxNmFPY1A0WEJVZjdnczlfaEkxZWRGV3JoOTJGcFR1RU8xQk9jSDhXUnVORUhn?oc=5",
+          "dominio": "economia.uol.com.br",
+          "data": "2026-12-28",
+          "trecho": "BC abre concursos com 150 vagas e salários de até R$ 20 mil; saiba mais",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "BC abre concurso com 150 vagas e salários de até R$ 20 mil",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNd2VteHpDY0d3QWhpb29JRnUzaE9xVFllRDdhdTVrSlNLRnJzb2NmeHNLNWFhYkhYRlZvWkluWHpRUEpObXM5U05Xd1hVYjZKYjBFNV9xYUI1dHA5WnVCWkIyMVhodkVSWlQ0cktQazZIMDlFRUtQMEl1NlFtYmNBOFQ4cnhBSWZVSk5QbUp4QUtPLWdlbjA3ME9UdVduaGpqdjk5TVdFMDdTOXppZVpGYTVNXzVxUk9ZS2psVTNWS3NGSU04QjJmLS130gHYAUFVX3lxTE9lSjhoOGJ1dHdZVDhJUThHR09CVVQyWlZEN0ZRZFZhSXZUd1FzTklic2E3MldrM1RwZUJkT3cwdHN2Vm9rS2dWVHRPSnFWRFA2QXlMZVJLZGpLTGIzRk40YnZncC1TelNWZkpZQXNkTXFuTzl2bGsxeEFULWRYUjMtbWwwZFRmRnNqbW5scDdTT2NtWTdsSV9rVGM0Zm1md3BuVWJsd0xIOE1OR01vb0lkR1pTYjlNNy05bjRkODBSSjk1RzIxM1ZTcFE1Y3prcmViTEVobUdaZg?oc=5",
+          "dominio": "valor.globo.com",
+          "data": "2026-12-28",
+          "trecho": "BC abre concurso com 150 vagas e salários de até R$ 20 mil",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Banco Central abre concurso com 150 vagas e salários de até R$ 20 mil; veja como participar",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOdllpakNsYkQyaTBhOGg3TThjOHp4YjNOZ2VSeWxOUXVZbWFDaHVEZVlnVnh5QVlCM0tGSFFPVjJXSndYZjJHZWZWWjF2aGFGNGl2RzhqRlFDNlVvRnQ3dkkxVHhJcmprcF9uWnBpT0VsNkg1dFNoUTFGV3NIU1RidlA4MDROQW9VUXBLdFEwVFV3NDd0MVlZSC1ySHA5b3VPX1dTYmI0UHFSUWZ4OEUwVWpoZW9jQnVjcnlyMHVnUWJISEktZ0x6QUtNNWMzNm8yTjZJMlpVMjdvd2xlWWpKdkZxM2tiVS1LUmhpOFZwa3hNMXdwRGJYd0NwREhOUVJFSmhYSw?oc=5",
+          "dominio": "gauchazh.clicrbs.com.br",
+          "data": "2026-12-28",
+          "trecho": "Banco Central abre concurso com 150 vagas e salários de até R$ 20 mil; veja como participar",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Banco Central lança novo concurso com 150 vagas e salários de até R$ 20 mil",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTVlMRENIYmQ2cl8xdUppMmIwYi1haGlpb1JRdXVhVk1ZbHlWYmxoaVdicElHSWJjM1ltNkhvRkwxRzdFRGhjYVhuUlhyUmdfRkpaV3k5WHZrSFFIMlhQcldKVWNwUTd3ZGZKQjVCYjJZUlRsYlppaGZ6cGN6OWp0ZkJvblhzeEZqQ0plR0I3OHU5dmxxUTVfNmpja3JBTTVEdWdqWW5Cdlp3UUVQ?oc=5",
+          "dominio": "metropoles.com",
+          "data": "2026-12-28",
+          "trecho": "Banco Central lança novo concurso com 150 vagas e salários de até R$ 20 mil",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Em meio a calor, CBAt pede que São Silvestre inicie duas horas antes",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/em-meio-calor-cbat-pede-que-sao-silvestre-inicie-duas-horas-antes",
+      "assunto": "CBAt pede antecipação da Corrida de São Silvestre devido ao calor",
+      "editoria": "esportes",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Confederação Brasileira de Atletismo recomendou aos organizadores da Corrida Internacional de São Silvestre a antecipação do horário de largada da prova do dia 31 de dezembro em duas horas, devido ao calor extremo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "cbat.org.br",
+              "Globo"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Corredores e especialistas também têm se mobilizado nas redes sociais pedindo a antecipação do horário de largada da prova devido ao risco térmico elevado.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A previsão do tempo para o dia da prova indica temperaturas elevadas na capital paulista, com máximas previstas na casa dos 35°C.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Globo",
+              "Metrópoles"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "A Confederação Brasileira de Atletismo (CBAt) recomendou que o horário de largada da Corrida de São Silvestre, prevista para 31 de dezembro, seja antecipado em duas horas por causa do calor extremo.",
+        "ressalvas": "A mudança ainda depende de acatamento por parte da organização do evento.",
+        "lados": "",
+        "data_do_fato": "21/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por nota oficial da CBAt e reportagens recentes, sendo totalmente verídico e recente.",
+        "ajustes": [
+          "rebaixei \"Corredores e especialistas também têm se mobilizad…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "CBAt - CONFEDERAÇÃO BRASILEIRA DE ATLETISMO",
+          "url": "https://cbat.org.br",
+          "dominio": "cbat.org.br",
+          "data": "Tue, 22 Dec 2026 07:00:00 GMT",
+          "trecho": "Nota oficial: 101ª Corrida Internacional de São Silvestre A Confederação Brasileira de Atletismo (CBAt) recomendou aos organizadores da Corrida Internacional de São Silvestre a antecipação do horário de largada da prova desta quinta-feira (31/12) em duas horas, por causa do calor extremo previsto para São Paulo e pela saúde dos atletas. 21/12/2026 Atletismo Brasil BOAS FESTAS [...] A campeã mundial Fabiana Murer diz que iniciativa de Camping do Salto com Vara é muito positiva 17/12/2026 Brasileiro Retrospectiva - Campeonatos Brasileiros de base de 2026 têm grande participação, resultados relevantes e recordes batidos Disputas das categorias sub-16, sub-18, sub-20 e sub-23 reuniram mais de 4 mil atletas inscritos e deram evidência ao futuro do atletismo nacional, com destaque para os trabalhos de formação realizados em todo o território brasileiro. [...] 14/12/2026 Nota de Falecimento CBA",
+          "completo": "Nota oficial: 101ª Corrida Internacional de São Silvestre A Confederação Brasileira de Atletismo (CBAt) recomendou aos organizadores da Corrida Internacional de São Silvestre a antecipação do horário de largada da prova desta quinta-feira (31/12) em duas horas, por causa do calor extremo previsto para São Paulo e pela saúde dos atletas. 21/12/2026 Atletismo Brasil BOAS FESTAS Boas festas a toda a comunidade esportiva! Que os valores do Olimpismo - excelência, respeito e amizade - prevaleçam entre os povos, por um mundo melhor. A CBAt estará em recesso entre os dias 21/12/2026 e 3/1/2027. BOAS FESTAS 21/12/2026 Mundial Retrospectiva - Alessandro Borges Soares e Pyetro Henrico Souza, os meninos dourados do arremesso do peso brasileiro Jovens talentos foram campeões nas principais competições internacionais das categorias de base em 2026: Alessandro venceu o Mundial Sub-20 nos EUA, em agosto, e Pyetro conquistou o título dos Jogos Olímpicos da Juventude, no Senegal, em novembro. Retrospectiva - Alessandro Borges Soares e Pyetro Henrico Souza, os meninos dourados do arremesso do peso brasileiro 20/12/2026 Marcha Atlética Caio Bonfim e Gabriela Muniz batem recordes brasileiros da marcha atlética em etapa do Circuito Mundial na Irlanda Em sua primeira maratona de marcha atlética, Caio fez o melhor tempo do país, e Gabi, que já era recordista brasileira da meia maratona, melhorou sua marca. Davi Gabriel Bastos, de 18 anos, venceu os 5 km na etapa do Circuito Mundial neste domingo (20/12), em Dublin Caio Bonfim e Gabriela Muniz batem recordes brasileiros da marcha atlética em etapa do Circuito Mundial na Irlanda 18/12/2026 Desenvolvimento Retrospectiva - Cursos e Campings visam à preparação de profissionais do atletismo e das seleções Atletas, treinadores e árbitros estão entre os participantes das ações destinadas ao desenvolvimento da modalidade: democratização do conhecimento técnico, aperfeiçoamento de especialistas e trabalho com as seleções antes de competições internacionais. Retrospectiva - Cursos e Campings visam à preparação de profissionais do atletismo e das seleções 17/12/2026 Desenvolvimento A campeã mundial Fabiana Murer diz que iniciativa de Camping do Salto com Vara é muito positiva As Informações disseminadas na Europa foram trazidas a treinadores e atletas nacionais, do sub-14 ao adulto, pela CBAt em clínica do treinador Marco Chiarello, especialista numa das provas mais técnicas do atletismo, mas que tem uma campeã mundial e um ouro olímpico na história do esporte brasileiro. A campeã mundial Fabiana Murer diz que iniciativa de Camping do Salto com Vara é muito positiva 17/12/2026 Brasileiro Retrospectiva - Campeonatos Brasileiros de base de 2026 têm grande participação, resultados relevantes e recordes batidos Disputas das categorias sub-16, sub-18, sub-20 e sub-23 reuniram mais de 4 mil atletas inscritos e deram evidência ao futuro do atletismo nacional, com destaque para os trabalhos de formação realizados em todo o território brasileiro. Retrospectiva - Campeonatos Brasileiros de base de 2026 têm grande participação, resultados relevantes e recordes batidos ENCONTRE AQUI UM LOCAL PARA TREINAR + NOTÍCIAS 16/12/2026 Atletismo Brasil Retrospectiva - Alison dos Santos tem temporada inesquecível com recorde mundial e prêmio de melhor do ano pela World Athletics Retrospectiva - Alison dos Santos tem temporada inesquecível com recorde mundial e prêmio de melhor do ano pela World Athletics 15/12/2026 Atletismo Brasil Retrospectiva - Revitalizado, Estádio Ícaro de Castro Mello, o Ibirapuera, foi de relevância para o atletismo em 2026 Retrospectiva - Revitalizado, Estádio Ícaro de Castro Mello, o Ibirapuera, foi de relevância para o atletismo em 2026 14/12/2026 Mundial Retrospectiva - Em casa, Caio Bonfim \"completou o álbum\" ao conquistar medalha inédita no Mundial de marcha em Brasília Retrospectiva - Em casa, Caio Bonfim \"completou o álbum\" ao conquistar medalha inédita no Mundial de marcha em Brasília 14/12/2026 Mundial Retrospectiva - Mulheres da maratona brilham em Brasília e ganham medalha de bronze no Mundial por Equipes de marcha atlética Retrospectiva - Mulheres da maratona brilham em Brasília e ganham medalha de bronze no Mundial por Equipes de marcha atlética 14/12/2026 Desenvolvimento Atletismo Brasil realiza Clínica do Salto com Vara para 45 atletas, de sub-14 a adulto Atletismo Brasil realiza Clínica do Salto com Vara para 45 atletas, de sub-14 a adulto 14/12/2026 Nota de Falecimento CBAt apresenta profundo pesar pela morte do jovem decatleta Mayron Lucas dos Santos Gomes CBAt apresenta profundo pesar pela morte do jovem decatleta Mayron Lucas dos Santos Gomes 13/12/2026 Sul-Americano Atletismo Brasil é campeão sul-americano sub-18 em Cuenca Atletismo Brasil é campeão sul-americano sub-18 em Cuenca 13/12/2026 Sul-Americano Atletismo Brasil termina Sul-Americano Sub-18 com ouros de Nicolas Izidoro, no triplo, e de Robinho, no salto com vara Atletismo Brasil termina Sul-Americano Sub-18 co",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Organizadores da São Silvestre estudam alterações devido ao calor intenso no dia da prova",
+          "url": "https://cbn.globo.com/sao-paulo/noticia/2026/12/27/organizadores-da-sao-silvestre-estudam-alteracoes-devido-ao-calor-intenso-no-dia-da-prova.ghtml",
+          "dominio": "cbn.globo.com",
+          "data": "",
+          "trecho": "Organizadores da São Silvestre estudam alterações devido ao calor intenso no dia da prova A Confederação Brasileira de Atletismo deve oficiar, ainda neste domingo, a organização da São Silvestre cobrando que os horários de largada sejam antecipados. Atualmente, a prova está prevista para começar às 7h40 da manhã para os atletas de elite. Mas, os pelotões gerais começam a prova em ondas entre 8h08 e 9h35 da manhã. [...] Há poucas semanas, entrou em vigor uma portaria da gestão municipal com regras para garantir a saúde de quem pratica corrida de rua. Um dos documentos oficiais prevê condições em que provas podem ser adiadas ou canceladas devido a questões climáticas. Diversos fatores precisam ser analisados pra isso, entre eles temperatura e umidade. [...] Essas informações precisarão ser monitoradas pelos organizadores a partir de 3 dias antes da prova. A decisão de alterações na largada",
+          "completo": "Organizadores da São Silvestre estudam alterações devido ao calor intenso no dia da prova Novo protocolo de segurança para atletas de corrida de rua da Prefeitura de São Paulo prevê que a largada seja adiada ou cancelada em caso de altas temperaturas. Atualizado Corrida de São Silvestre 2025 Capa do áudio - CBN Esportes Os órgãos envolvidos com a realização da prova da São Silvestre, no próximo dia 31 de dezembro, iniciaram conversas nos últimos dias que podem resultar em mudanças para evitar problemas de saúde devido às altas temperaturas em São Paulo. Nos últimos dias, a capital paulista bateu recordes diários de temperatura devido a uma onda de calor potencializada pelo El Niño. A Confederação Brasileira de Atletismo deve oficiar, ainda neste domingo, a organização da São Silvestre cobrando que os horários de largada sejam antecipados. Atualmente, a prova está prevista para começar às 7h40 da manhã para os atletas de elite. Mas, os pelotões gerais começam a prova em ondas entre 8h08 e 9h35 da manhã. Outros protocolos da prova serão alterados e devem ser anunciados nos próximos dias. A CBN também apurou que, nesta segunda-feira, órgãos ligados à Prefeitura de São Paulo terão reuniões para discutir a necessidade de ajustes na prova devido ao calor. Há poucas semanas, entrou em vigor uma portaria da gestão municipal com regras para garantir a saúde de quem pratica corrida de rua. Um dos documentos oficiais prevê condições em que provas podem ser adiadas ou canceladas devido a questões climáticas. Diversos fatores precisam ser analisados pra isso, entre eles temperatura e umidade. Em alguns casos, provas realizadas entre 30,1 graus e 34 graus entram em bandeira amarela, quando o evento precisa ser “temporariamente retido” ou “a largada poderá ser adiada” aqui que inconformidades passíveis de correções em curto prazo sejam sanadas. Já provas previstas para dias com temperatura acima de 35 graus entram numa classificação vermelha. Nesse caso, o documento informa “evento não autorizado” e que “as condições representam risco inaceitável”. Segundo o protocolo da Prefeitura, nessa situação “a recomendação será pelo cancelamento ou suspensão da largada”. Essas informações precisarão ser monitoradas pelos organizadores a partir de 3 dias antes da prova. A decisão de alterações na largada pode ser tomada até 30 minutos antes da prova. A São Silvestre deste ano será a primeira realizada sob o novo protocolo, que passou por ajustes recentemente depois de sugestões de organizadores de corrida de rua. Ainda não está claro de que forma essa matriz de risco pode, de fato, impactar na suspensão da prova mais tradicional de corrida de rua do Brasil. Segundo a Climatempo, a previsão do tempo para o dia 31 de dezembro é de mínima de 23 graus e máxima de 35 graus. Há um alerta de temperatura muito alta para a capital paulista. Atualmente, o alerta de onda de calor do Instituto Nacional de Meteorología vale até o dia 29. Na atualização deste domingo, o alerta ganhou força no Estado de São Paulo, onde 642 municípios estão na área de maior risco. Mais recente Próxima São Paulo bate novo recorde e registra maior temperatura do ano, atingindo 37,2°C",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "São Silvestre: onda de calor faz corredores pedirem antecipação da largada",
+          "url": "https://www.metropoles.com/sao-paulo/sao-silvestre-onda-de-calor-faz-corredores-pedirem-antecipacao-da-largada",
+          "dominio": "metropoles.com",
+          "data": "Sun, 27 Dec 2026 16:43:00 GMT",
+          "trecho": "São Silvestre: onda de calor faz corredores pedirem antecipação da largada A onda de calor que atinge São Paulo fez com que corredores se mobilizassem pedindo a antecipação do horário de largada da Corrida Internacional de São Silvestre, na próxima quinta-feira (31/12). O cronograma oficial prevê que o último pelotão iniciará a prova na Avenida Paulista às 9h35, quando a temperatura já deverá estar acima dos 30°C. [...] Mais de 50 mil pessoas devem participar da 101ª edição da prova, a mais tradicional do calendário de corridas de rua do Brasil. Os participantes têm até três horas para completar os 15 km pelas ruas da cidade de São Paulo (a São Silvestre não é uma maratona, prova que tem 42 km). Dessa maneira, corredores mais lentos devem subir a Avenida Brigadeiro Luís Antônio e cruzar a linha de chegada na Paulista depois do meio-dia, quando existe a previsão de uma temperatura na casa",
+          "completo": "São Paulo São Silvestre: onda de calor faz corredores pedirem antecipação da largada São Silvestre terá última onda de largada às 9h35 e previsão de calor fora do comum, mesmo para o verão, com risco para os corredores Imagem mostra corrida de São Silvestre, em São Paulo - Metrópoles A onda de calor que atinge São Paulo fez com que corredores se mobilizassem pedindo a antecipação do horário de largada da Corrida Internacional de São Silvestre, na próxima quinta-feira (31/12). O cronograma oficial prevê que o último pelotão iniciará a prova na Avenida Paulista às 9h35, quando a temperatura já deverá estar acima dos 30°C. Mais de 50 mil pessoas devem participar da 101ª edição da prova, a mais tradicional do calendário de corridas de rua do Brasil. Os participantes têm até três horas para completar os 15 km pelas ruas da cidade de São Paulo (a São Silvestre não é uma maratona, prova que tem 42 km). Dessa maneira, corredores mais lentos devem subir a Avenida Brigadeiro Luís Antônio e cruzar a linha de chegada na Paulista depois do meio-dia, quando existe a previsão de uma temperatura na casa dos 34°C. Nas redes sociais, a mobilização tem sido intensa pedindo a antecipação do horário de largada. A fisioterapeuta e corredora Raquel Castanharo já falava sobre o problema nesse sábado (26/12). “A última bateria larga muito tarde. Não é que esse calor é \\[só] desconfortável para correr. Esse calor pode matar alguém”, disse. O corredor e jornalista Sérgio Rocha, responsável pelo canal Corrida no Ar, também afirma que existe a necessidade de antecipação e que a organização deve se manifestar nesta segunda-feira (28/12). Rocha cita, inclusive, relatório produzido pela Airtrak, que desenvolveu aplicativo especializado em previsão do tempo para corredores. O levantamento aponta que, neste ano, a temperatura já às 8h será a mais elevada desde que a São Silvestre passou a ser realizada no período da manhã, em 2012. A previsão é que bata nos 28°C nesse horário, 5°C acima do normal. Entre no canal de WhatsApp do Metrópoles SP Com isso, o estresse térmico, que é usado pela World Athletics (a federação internacional de atletismo) para determinar os riscos de uma prova, será elevado. A previsão do aplicativo Airtrak é a de que o nível seja de alerta (warning) já às 8h40, quando muitos corredores ainda nem terão cruzado a largada. Nesse patamar, já existe queda de desempenho e possibilidade de mal-estar. Foram usados 11 modelos meteorológicos para se chegar a essa informação. “Quem corre todo dia sabe como está difícil, principalmente nesse horário. Não tem nem como o pessoal do Nordeste ficar tirando o sarro da gente dizendo ‘ah, aqui é sempre assim’, porque ninguém lá sai para correr às 8h”, diz o jornalista. “Claro, precisa ser antecipado. O ideal seria às 6h.” No perfil do seu canal Corredores, no Instagram, Mayco Geretti afirmou que a previsão de largada às 9h35 (última onda) é “o cenário da desgraça”. “Os organizadores vão estar pedindo e assumindo um risco perigosíssimo de pessoas passarem muito mal ou algo pior”, disse, lembrando que, em 2016, com temperatura mais baixa que a prevista para este ano, viu um amigo desfalecer na subida da Brigadeiro. Segundo a Defesa Civil de São Paulo, “as informações referentes ao horário e organização são de responsabilidade dos organizadores do evento”. A Defesa Civil orienta os atletas “a manterem hidratação constante durante todo o percurso, utilizarem roupas e calçados adequados e respeitarem o limite do corpo”. “Em caso de qualquer mal-estar, procurar imediatamente um posto de atendimento médico”, disse. Receba no seu email as notícias de Metrópoles SP Frequência de envio: Diário Ver todas Ver todas as newsletters A reportagem entrou em contato na manhã deste domingo (27/12) com a Fundação Cásper Líbero e com a Vega Sports, organizadoras da corrida, e com a Prefeitura de São Paulo, mas não houve resposta até a publicação.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Corrida de So Silvestre deve ter clima mais quente desde 2007 - 31/12/2016 - Esporte - Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/esporte/2016/12/1845961-corrida-de-sao-silvestre-deve-ter-clima-mais-quente-desde-2007.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Sun, 27 Dec 2026 11:50:00 GMT",
+          "trecho": "Corrida de So Silvestre deve ter clima mais quente desde 2007 Segundo a organizao da prova, a expectativa sempre de muito calor no evento. Para a hidratao dos participantes h uma estimativa de 20 copos d'gua para cada atleta. Desde 2014, o nmero de corredores limitado a 30 mil pessoas. A edio de 2016 chegou a esse teto, incluindo 118 atletas de elite. A prova deste ano teve o mesmo nmero de postos de distribuio de gua que no ano passado: um a cada dois quilmetros. VENCEDORES [...] TRAJETO Como de costume, a edio 2016 ter largadas separadas por grupos formados por cadeirantes (8h20), por corredoras da elite feminina (8h40) e por atletas da elite masculina, amadores e com deficincia (9h). O percurso de 15 km, porm, sofreu alteraes em relao prova de 2015. Ruas da Barra Funda —como Olga, Margarida e outras das proximidades do Memorial da Amrica Latina— foram retiradas do trajeto. [...] Em co",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "São Silvestre: 6 cuidados essenciais nos treinos para se proteger do calor",
+          "url": "https://viva.com.br/estilo-de-vida/sao-silvestre-6-cuidados-essenciais-nos-treinos-para-se-proteger-do-calor.html",
+          "dominio": "viva.com.br",
+          "data": "Sat, 26 Dec 2026 19:10:00 GMT",
+          "trecho": "São Silvestre: 6 cuidados essenciais nos treinos para se proteger do calor Corredores devem estar atentos aos sinais do corpo e ao clima quente durante os treinos para a maior corrida de rua da América Latina. Fabiana Holtz Por Fabiana Holtz Paulo Pinto/Agência Brasil Se proteger do calor é essencial para um bom resultado na corrida, dizem os especialistas - Paulo Pinto/Agência Brasil [...] Corredores se preparam para a São Silvestre e enfrentam altas temperaturas que exigem atenção redobrada durante os treinos ao ar livre. A falta de preparo pode levar a problemas de saúde e comprometer o desempenho na corrida. A Sociedade Brasileira de Angiologia e de Cirurgia Vascular e a Sociedade Brasileira de Medicina do Exercício e do Esporte alertam sobre os riscos de sobrecarga muscular e problemas circulatórios, enfatizando a importância de um planejamento adequado para a prova. [...] São Paulo",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Calor extremo: Ministério da Saúde reforça orientações para população se proteger; veja quais",
+      "veiculo": "g1 Política",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/28/calor-extremo-no-pais-ministerio-da-saude-reforca-orientacoes-para-populacao-se-proteger-veja-quais.ghtml",
+      "assunto": "Ministério da Saúde reforça orientações de proteção contra calor extremo",
+      "editoria": "saúde e ciência",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Ministério da Saúde reforçou as orientações de proteção e cuidados para a população diante das ondas de calor extremo no país.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 6,
+            "oficial": false,
+            "veiculos": [
+              "bnews.com.br",
+              "mancheterio.com.br",
+              "rondonianews.com",
+              "francesnews.com.br",
+              "diariodocentrodomundo.com.br",
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O ministro da Saúde, Alexandre Padilha, destacou a necessidade de redobrar a atenção e a hidratação com os idosos, especialmente os acamados e aqueles que fazem uso de medicamentos contínuos.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "bnews.com.br",
+              "rondonianews.com"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Ministério da Saúde reforçou orientações de proteção para a população e destacou cuidados especiais com idosos e grupos vulneráveis em meio às ondas de calor extremo registradas no país.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "26/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas fontes oficiais e matérias recentes de 26 a 28 de dezembro de 2026, atendendo a todos os critérios exigidos.",
+        "ajustes": [
+          "rebaixei \"O ministro da Saúde, Alexandre Padilha, destacou a…\" (só 0 veículo reconhecido entre bnews.com.br, rondonianews.com)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Ministro da Saúde reforça cuidados com idosos em meio às altas temperaturas no Brasil",
+          "url": "https://www.bnews.com.br/noticias/politica/ministro-da-saude-reforca-cuidados-com-idosos-em-meio-as-altas-temperaturas-no-brasil.html",
+          "dominio": "bnews.com.br",
+          "data": "Sat, 26 Dec 2026 20:22:17 GMT",
+          "trecho": "\"Se você vê lá no protocolo de calor extremo do Ministério da Saúde nós temos uma preocupação especial com o cuidado dos idosos nesse período de temperatura média elevada das chamadas ondas de calor. Primeiro lugar, idoso acamado. Esse é preocupação maior. Porque ele não vai procurar para tomar água. Às vezes, ele não consegue nem se comunicar para isso, então reforçar, redobrar o cuidado, a checagem se as mucosas estão hidratadas ou não. [...] Para a população em geral, para se proteger da insolação, o Ministério da Saúde recomenda hidratação, resfriamento e proteção do sol e calor. A pasta preparou um guia com dicas básicas sobre como lidar com as temperaturas extremas: · beber águas e sucos com frequência, mesmo quando estiver sem sede; · evitar bebidas com álcool, açucaradas e os refrigerantes; · evitar refeições pesadas e condimentadas; · ingerir refeições leves, como saladas e frut",
+          "completo": "Política por Bernardo Rego Publicado em 26/12/2026, às 17h22 Em meio às altas temperaturas registradas no Brasil nos últimos dias, o ministro da Saúde Alexandre Padilha gravou um vídeo publicado nas redes sociais neste sábado (26) onde pede que os cuidados com os idosos sejam redobrados, principalmente no quesito hidratação. \"Se você vê lá no protocolo de calor extremo do Ministério da Saúde nós temos uma preocupação especial com o cuidado dos idosos nesse período de temperatura média elevada das chamadas ondas de calor. Primeiro lugar, idoso acamado. Esse é preocupação maior. Porque ele não vai procurar para tomar água. Às vezes, ele não consegue nem se comunicar para isso, então reforçar, redobrar o cuidado, a checagem se as mucosas estão hidratadas ou não. Frequência do xixi, nível de consciência\", disse o ministro. Siga o BNews no Google e receba as principais notícias no seu celular SAF de R$ 1 bilhão de tradicional clube nordestino tem previsão para transferência definitiva de ações Prefeitura de cidade baiana antecipa salários e movimenta R$ 10 milhões às vésperas do Réveillon \"O idoso não tem mais como aferir um adequado nível de consciência. Identificar sinais de hidratação é muito importante. Segundo, quem toma remédio para hipertensão, diabetes, anticoagulante, problema renal crônico, pulmonar, são as preocupações maiores. Você tem que estar atento a isso e siga o Ministério da Saúde\", acrescentou o ministro. Ver esse post no Instagram Para a população em geral, para se proteger da insolação, o Ministério da Saúde recomenda hidratação, resfriamento e proteção do sol e calor. A pasta preparou um guia com dicas básicas sobre como lidar com as temperaturas extremas: · beber águas e sucos com frequência, mesmo quando estiver sem sede; · evitar bebidas com álcool, açucaradas e os refrigerantes; · evitar refeições pesadas e condimentadas; · ingerir refeições leves, como saladas e frutas, a exemplo de melancia, melão e laranja; · permanecer em locais mais frescos e arejados: à sombra, com ar condicionado ou ventilador; · manter os ambientes úmidos com umidificadores de ar, toalhas molhadas ou baldes de água; · usar roupas com tecidos e modelos frescos para deixar a pele respirar; · tomar banhos frios ou com temperaturas mais baixas; · evitar mudanças bruscas de temperatura; · evitar se expor ao sol nos horários mais quentes, assim como não realizar atividades físicas nestes intervalos, principalmente, ao ar livre; · usar protetor solar, óculos escuros e chapéus. Aos tutores dos animais domésticos, especialistas recomendam; · manter a água dos animais sempre fresca, limpa e disponível. Pedras de gelo podem ser acrescentadas ao líquido; · não caminhar com os animais em piso quente para não queimar as patas; · evitar passeios em horários de pico de temperatura; · não deixar os pets expostos ao sol; · avaliar o uso de ar condicionado no local onde o pet fica; · verificar os comportamentos do animal; · se necessário, procurar um veterinário. Clique aqui e se inscreva no canal do BNews no YouTube! Classificação Indicativa: Livre Bernardo Rego Reforma Tributária Climão Sombra Retrô: Dezembro Blue Imperdível som poderoso famoso copo chega de passar calor Lançamento",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Ministério da Saúde alerta para calor extremo em centenas de cidades; Natal marca pico da onda de calor | Rádio Manchete Rio",
+          "url": "https://mancheterio.com.br/ministerio-da-saude-alerta-para-calor-extremo-em-centenas-de-cidades-natal-marca-pico-da-onda-de-calor",
+          "dominio": "mancheterio.com.br",
+          "data": "Sat, 26 Dec 2026 11:01:17 GMT",
+          "trecho": "A previsão do Inmet indica que o calor acima da média deve continuar em áreas do Sudeste, Centro-Oeste e Nordeste até domingo (27), mesmo com possibilidade de pancadas isoladas de chuva em algumas localidades. Ministério da Saúde reforça recomendações [...] O ministro também orientou os trabalhadores que precisam permanecer ao ar livre a utilizar roupas que protejam da exposição solar, como camisas de mangas compridas, sempre que possível. O Ministério da Saúde mantém o Painel de Excesso de Calor, que acompanha diariamente as condições de risco nos 5.571 municípios brasileiros. A ferramenta considera a intensidade do calor e a vulnerabilidade dos territórios para orientar ações de prevenção e proteção da população.",
+          "completo": "O Brasil enfrentou, nesta sexta-feira (25), dia de Natal, o momento mais crítico da atual onda de calor. O ministro da Saúde, Alexandre Padilha, alertou para o risco de temperaturas extremas em dezenas de municípios e condições de calor severo em centenas de cidades. No início da manhã, segundo o ministro, 70 municípios estavam na classificação de risco extremo e quase 700 apresentavam risco severo. O alerta foi divulgado por Padilha nas redes sociais, com base no Painel de Excesso de Calor do Ministério da Saúde. Em uma atualização consultada no decorrer da noite, os números apontavam 30 municípios em situação de risco extremo e outros 664 em risco severo. As cidades em nível extremo estavam distribuídas entre Santa Catarina, São Paulo, Paraíba e Rio de Janeiro. A onda de calor também colocou 15 estados e o Distrito Federal sob alerta vermelho do Instituto Nacional de Meteorologia (Inmet), que indica grande perigo à saúde. O aviso está relacionado à persistência de temperaturas pelo menos cinco graus acima da média para esta época do ano e pode se estender até o início da próxima semana. Segundo a meteorologista do Inmet Larissa Campos, há possibilidade de o país registrar o Natal mais quente da história em algumas localidades, especialmente no interior do Nordeste, no Sudeste e no Centro-Oeste. Rio de Janeiro também enfrenta temperaturas elevadas No estado do Rio de Janeiro, sete municípios estavam classificados com risco extremo de calor para o dia de Natal: Rio de Janeiro, Niterói, Japeri, Queimados, Maricá, Itaboraí e Guapimirim. Outras 14 cidades apareciam na faixa de calor severo, segundo o monitoramento da Secretaria de Estado de Saúde. Na capital fluminense, os termômetros chegaram a 40,5°C na quinta-feira (24), na estação meteorológica da Vila Militar, na Zona Oeste. No dia de Natal, a maior temperatura registrada pelo Alerta Rio foi de 38,8°C, na Barra da Tijuca. Na Baixada Fluminense, Duque de Caxias chegou a 39,2°C, segundo dados do Inmet. A previsão do Inmet indica que o calor acima da média deve continuar em áreas do Sudeste, Centro-Oeste e Nordeste até domingo (27), mesmo com possibilidade de pancadas isoladas de chuva em algumas localidades. Ministério da Saúde reforça recomendações Padilha chamou a atenção para os riscos à saúde, principalmente entre idosos, crianças, gestantes e trabalhadores que permanecem expostos ao sol. As altas temperaturas podem provocar desidratação, queda de pressão, exaustão térmica e insolação, além de agravar doenças preexistentes. Entre as recomendações estão: - Beber água frequentemente, mesmo sem sentir sede. - Evitar exposição direta ao sol nos horários mais quentes. - Permanecer em ambientes frescos e ventilados. - Usar roupas leves e proteger a pele da exposição solar. - Evitar exercícios físicos nos períodos de maior calor, dando preferência ao início da manhã ou ao fim da tarde. - Redobrar os cuidados com crianças, idosos e pessoas com doenças crônicas. O ministro também orientou os trabalhadores que precisam permanecer ao ar livre a utilizar roupas que protejam da exposição solar, como camisas de mangas compridas, sempre que possível. O Ministério da Saúde mantém o Painel de Excesso de Calor, que acompanha diariamente as condições de risco nos 5.571 municípios brasileiros. A ferramenta considera a intensidade do calor e a vulnerabilidade dos territórios para orientar ações de prevenção e proteção da população.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Lula compartilha alerta do Ministério da Saúde sobre idosos e calor extremo",
+          "url": "https://www.rondonianews.com/2026/12/lula-divulga-orientacoes-contra-o-calor-para-idosos",
+          "dominio": "rondonianews.com",
+          "data": "Sat, 26 Dec 2026 23:18:04 GMT",
+          "trecho": "Lula compartilha alerta do Ministério da Saúde sobre idosos e calor extremo Política Ministro Alexandre Padilha destaca cuidados essenciais com hidratação e medicamentos de uso contínuo nas redes sociais. Lula divulga orientações contra o calor para idosos [...] O presidente Luiz Inácio Lula da Silva (PT) publicou neste sábado (26) em seu perfil no Instagram um material em vídeo com recomendações de segurança para proteger a terceira idade durante períodos de calor intenso. A gravação conta com a participação do ministro da Saúde, Alexandre Padilha, e foi seguida por um segundo registro divulgado na mesma manhã para reforçar as advertências à população. [...] Cuidados redobrados em áreas vulneráveis Durante os pronunciamentos, o ministro enfatizou a necessidade de vigilância constante voltada para os idosos acamados e para os moradores de regiões periféricas ou de maior vulnerabilidade s",
+          "completo": "Política Lula compartilha alerta do Ministério da Saúde sobre idosos e calor extremo Ministro Alexandre Padilha destaca cuidados essenciais com hidratação e medicamentos de uso contínuo nas redes sociais. Lula divulga orientações contra o calor para idosos O presidente Luiz Inácio Lula da Silva (PT) publicou neste sábado (26) em seu perfil no Instagram um material em vídeo com recomendações de segurança para proteger a terceira idade durante períodos de calor intenso. A gravação conta com a participação do ministro da Saúde, Alexandre Padilha , e foi seguida por um segundo registro divulgado na mesma manhã para reforçar as advertências à população. Cuidados redobrados em áreas vulneráveis Durante os pronunciamentos, o ministro enfatizou a necessidade de vigilância constante voltada para os idosos acamados e para os moradores de regiões periféricas ou de maior vulnerabilidade social. Nesses locais, a proteção contra as altas temperaturas costuma ser mais complexa devido a fatores como falhas no fornecimento de energia elétrica, ausência de geladeiras para armazenamento de água gelada e falta de aparelhos de ar-condicionado. A importância da hidratação constante O monitoramento contínuo e a oferta frequente de líquidos formam a base das diretrizes médicas. A recomendação é verificar constantemente a umidade da língua e das mucosas oculares, além de acompanhar o ritmo da frequência urinária. Entre as alternativas sugeridas para a ingestão de líquidos está a água de coco. Além disso, o soro de reidratação pode ser obtido nas unidades básicas de saúde — que se encontram preparadas para prestar esse suporte — ou preparado no domicílio na forma de soro caseiro. Pacientes em tratamento contínuo Indivíduos da terceira idade que fazem uso regular de fármacos para controle de diabetes, hipertensão ou anticoagulantes, assim como aqueles diagnosticados com insuficiência renal crônica, exigem cautela redobrada. A instrução oficial é limitar a permanência sob o sol forte e buscar atendimento nas unidades de saúde sempre que houver necessidade, inclusive como forma de encontrar um ambiente mais fresco. As autoridades reforçam que o apoio da rede de apoio familiar e o acompanhamento próximo são fundamentais para evitar desidratação e agravamento de condições preexistentes durante os dias de forte calor. Rondonia News - Polícia5 dias ago Parecis -MISTÉRO Incêndio atinge residência onde pertences de dois trabalhadores desaparecidos estavam guardados - Polícia5 dias ago NEM TSE, NEM STF: ministros rejeitam pedidos de Jean e mantêm efeitos da condenação por corrupção, impedindo sua diplomação - Acidentes5 dias ago Rolim de Moura: Mulher fica ferida após enroscar em fio de internet que atravessava a rua - Geral3 dias ago Advogado de Lulinha, Marco Aurélio de Carvalho assumirá Ministério da Justiça - Geral6 dias ago Subtenente da PM morre após passar mal em futebol em Porto Velho - Polícia4 dias ago PM apreende quase meia tonelada de skunk em região rural de Chupinguaia e conduz quatro à PF em Vilhena - Geral6 dias ago Rapper Wiu aprende gírias nortistas com namorada em vídeo viral - Polícia6 dias ago Moto furtada é achada em mata de Vilhena graças a rastreador NEM TSE, NEM STF: ministros rejeitam pedidos de Jean e mantêm efeitos da condenação por corrupção, impedindo sua diplomação NEM TSE, NEM STF: ministros rejeitam pedidos de Jean e mantêm efeitos da condenação por corrupção, impedindo sua diplomação Subtenente da Policia Militar morre após passar mal durante jogo de futebol em RO Subtenente da Policia Militar morre após passar mal durante jogo de futebol em RO PM apreende quase meia tonelada de skunk em região rural de Chupinguaia e conduz quatro à PF em Vilhena PM apreende quase meia tonelada de skunk em região rural de Chupinguaia e conduz quatro à PF em Vilhena \"Maceta\", \"cega\"? Conheça as 'gírias' nortistas que o rapper Wiu aprende com a namorada em vídeo \"Maceta\", \"cega\"? Conheça as 'gírias' nortistas que o rapper Wiu aprende com a namorada em vídeo Motocicleta furtada é localizada em área de mata graças a rastreador no bairro Solar de Vilhena Motocicleta furtada é localizada em área de mata graças a rastreador no bairro Solar de Vilhena",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Calor bate recorde em 291 cidades; 106 milhões de brasileiros estão sob alerta | Francês News",
+          "url": "https://francesnews.com.br/post/2026/12/26/50900-calor-bate-recorde-em-291-cidades-106-milhoes-de-brasileiros-estao-sob-alerta",
+          "dominio": "francesnews.com.br",
+          "data": "Sat, 26 Dec 2026 13:00:00 GMT",
+          "trecho": "Calor bate recorde em 291 cidades; 106 milhões de brasileiros estão sob alerta El Niño intensifica onda de calor Especialistas também alertam que as mudanças climáticas estão intensificando a ocorrência de episódios de calor extremo, exigindo medidas preventivas de saúde pública e planejamento urbano. O Ministério da Saúde recomenda hidratação frequente, redução da exposição direta ao sol e atenção especial às pessoas mais vulneráveis.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Onda de calor põe 2.257 cidades sob alerta vermelho",
+          "url": "https://www.diariodocentrodomundo.com.br/calor-extremo-coloca-mais-de-2-mil-cidades-brasileiras-em-alerta-vermelho",
+          "dominio": "diariodocentrodomundo.com.br",
+          "data": "Sun, 27 Dec 2026 09:09:46 GMT",
+          "trecho": "Quatro cidades permanecem em nível extremo de risco O calor intenso pode causar desidratação, exaustão térmica e insolação, além de agravar doenças crônicas. Crianças, idosos, gestantes, pessoas com doenças crônicas e pessoas em situação de rua enfrentam maior vulnerabilidade; o Ministério da Saúde recomenda hidratação regular, roupas leves e evitar sol e atividades ao ar livre entre 10h e 16h.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Calor extremo: Ministério da Saúde reforça orientações para população se proteger; veja quais",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcFZTUzJFdlpaWWFlRVVTMG9PMWFMU0Itd1VwTVdQNGhfNW5mQ0VmTzR1NGFETHl6UVhpem9tRXJ4RDZYZjVQM3RNUVB3WTBvRHRqSmp3b0l1YWpVaWp3T21nZXBWY0NfNl9FZ196by03X2lfOWtxZUE4ZmNrX2tidTVfRXNWRWJ6d2x4ZEhuVVRMblFYWW9oWXZid3prNjNMQzdvb044WnZwVDdZRTJCa29id2psR2FtdzVsdWVCNmdoLW50c0xPS0RIV2NWTjJrWUF3c25OaVllQUJhWkhXMk5XZHUzUdIB9AFBVV95cUxNMW0yTFc4czR3SXRZUnVjZ3VtNVNsbDU0V3JPT3NzVXR0UnNFS1pnWDF1a1dfejBScHlxbjNhUkE4a0N1cWpSRm5fMzFDRWhKLUllZlpFMWZpa2toRFlSaDYwRjJrT3lRTmlqeHF5VjFaZ1FGM2hjWmlDRXdlTG5hTElGbDJWcFZNdzJ0eEpTemlGRnpjSklpenFMT2dyRzEtLUxrbWhONXBkaENCVnNnVTRlcDFkNmFkbWtHd3FqMWpVZjFKczFySEdVbF9qX3Ywdi1YeTlfRUgyZlVfM1p4SlhJMzFUTVI2YWdaZnZiOE5OaUVO?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-28",
+          "trecho": "Calor extremo: Ministério da Saúde reforça orientações para população se proteger; veja quais",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Ministério da Saúde coloca 39 municípios do Ceará em alerta severo por calor no Ano Novo",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONE5TN3RITEpfQTV1bGplV0RvbHA0WFJweG9Zdno0bTNZRkw2Zl90NXpseXI0bXFpV3RCeVk0ZmNOTm43R1JlOUFKQnEyWGNKWnc4RURjTk9ncVpybHdUbUNvdktjZnpaX0J3QjVFS3FKTktNSmRJRUkzUWdHM2hpNk5nam9UNDJfUjRMTS1yOU93bERvc0tEdWE3MDVPTUVRTEg1LXgwaEZHWFJt?oc=5",
+          "dominio": "cn7.com.br",
+          "data": "2026-12-28",
+          "trecho": "Ministério da Saúde coloca 39 municípios do Ceará em alerta severo por calor no Ano Novo",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "JP1: Calor extremo pode causar insolação mesmo sem exposição ao sol",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORzAxMkJ1QlhWdE1fZW9aUlRzUzRhbS05MEtUS3VHb2RJb1VpRWdvTmJUTlpsZjJkUm9CYUV6cUlLS0pPVm1kaGRVbkNYZG11OVZNWEFVS1o0YXoyT3hQQUVaWDZxRTktZ0o4dkZ1ZnRpRDlra0FYbkpUSDY4U21ZNVozTWduNlRJSEZ1RVFsZGZ1aE54eURORC16a01FWFVaWnhyYnYwSGhvQmZuRlhlUmpWNGhoT0IwLUk0TVVjc0VxT1pN?oc=5",
+          "dominio": "sampi.net.br",
+          "data": "2026-12-28",
+          "trecho": "JP1: Calor extremo pode causar insolação mesmo sem exposição ao sol",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Próximo pico de calor será no Ano-Novo, alerta ministro da Saúde - aRede",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdzdQUUI5VE1XUFJCem1XX2lrVmpoZHpaTmtoT1VRekY2SXZjQ0tVTHBTbnJJcjg3UlBUb2RCbndLbGJjeUg1b3JBdl95Q29zczdJa3NfdUhFVlZYa0h4OFZfM19MNktWdWxKYjZ0cnVKRWRVN09SNDBwYnl6aTR3Qk9ZSUlkTmxYWjRocUFDd2U3Smd1ZXoxNzF4ZmxBY1dh0gGoAUFVX3lxTFByMi1jTlprY25jUHpkNlNoQkJrbW1GTTBLa0tmcnhCdS1Pd3dLeXdlYlN4NlZrRU5lVGROZWtjaHgxX2tIb1ZKYkduVmVjNkkxOVNRcDBscHUzM0xlN2lqRHF4bkxiMENON0Z5VlpROVRUX2hJc0ZHb0hUaG5VZzlqZVRjV0JMOC00dk5wZjNDQXVscEtzSzlocTBiZHNHZXJsN3Bla0RLQg?oc=5",
+          "dominio": "arede.info",
+          "data": "2026-12-28",
+          "trecho": "Próximo pico de calor será no Ano-Novo, alerta ministro da Saúde - aRede",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Moradores de diferentes regiões do Rio enfrentam falta de luz e água em meio ao calor; em Copacabana, bueiro explodiu",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdkd3NTZkMkZJYzgycnJ4eDRMbllWMU44WlA4a0VyNWR4QWR0c1M5eW9GcE51bXd5a0RiU20xLXJhWkNoSWZvZUlzQS0wSXdkN1dVQUNUMHdDcEJKR3ZWUTF1dmZvRjdNTlllNnJfMGV6c3NlWWQ2VmFoMmNtWUxMdVdoMnNPOTl0RDhrTnozUzRPYjNTcVJ3bjdCMlJfS1gxZmViOWd1RjdiN1JFdWdqUzJsU2dSVVNnSThRMUdiMllDS0Q0VE9ydUdZNmjSAdsBQVVfeXFMTk5SVFp4MG92YlVmTVl5QkxCY1pyQ2prZzRGUjRPR0ZXYXY3MjRLZHRXem53ZWtOUWRoekhhYWduZXVQSnU0RmtjVWt5NkJ3S3prdGhXNmEwVDQwY3VEQjdyMXdPOTlIUzk4d2lnYy1ScW5jTlJ5OVYzbWstRXh0ZDRSeVI3WFJjY3JkVk9mcG9CcEpLTlFCRzRuWEdrWFRlOUdaYTdfX0dnZWd0a1liVUJyQlkxRk9nMHdwYmZVRi14Wjk1M2VmdEZrMDEzMWJ6eHFmSDk2VjJUWDRR?oc=5",
+      "assunto": "Moradores do Rio enfrentam falta de luz e água no calor",
+      "editoria": "Brasil",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Moradores de diferentes regiões do Rio de Janeiro enfrentam falta de luz e água em meio a uma onda de calor.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 6,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br",
+              "itatiaia.com.br",
+              "euronews.com",
+              "g1",
+              "dgrj.com.br",
+              "agendadopoder.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O Rio de Janeiro ativou o nível 5 de alerta de calor, o mais elevado da escala da prefeitura.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "tvsimbrasil.com.br",
+              "itatiaia.com.br",
+              "euronews.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Em Copacabana, um bueiro explodiu.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              4,
+              5,
+              6
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "dgrj.com.br",
+              "agendadopoder.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Mais de 41 mil casas estavam sem eletricidade na véspera de Natal no Rio.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "euronews.com"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Moradores de diferentes regiões do Rio de Janeiro enfrentam falta de luz e água em meio a uma forte onda de calor, com registros de bueiro explodido em Copacabana.",
+        "ressalvas": "A situação dos serviços varia por bairro e as concessionárias alegam ações para normalização e sobrecarga por ligações clandestinas e consumo elevado.",
+        "lados": "Moradores relatam prejuízos, falta de água e luz prolongada e protestam; a Light afirma que a grande maioria dos clientes está com energia, reforçou equipes e aponta sobrecarga na rede por furto de energia e calor extremo.",
+        "data_do_fato": "25/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas fontes e matérias recentes.",
+        "ajustes": [
+          "rebaixei \"Mais de 41 mil casas estavam sem eletricidade na v…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Onda de calor deixa RJ, SP e MG sem água e luz no Natal | TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/infra/noticia/2026/12/25/calor-deixa-rj-sp-mg-sem-agua-luz-ceia-natal",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "Fri, 25 Dec 2026 17:57:43 GMT",
+          "trecho": "Moradores do Rio de Janeiro, de Hortolândia (SP) e de Ribeirão das Neves (MG) enfrentaram falta de água e luz na ceia de Natal, na sexta-feira (25 de dezembro), em meio a uma onda de calor que atinge o país. No Rio, a capital está no nível 5 de calor, o mais alto da escala da prefeitura. Moradores do Catete e do Recreio dos Bandeirantes relataram falta de energia, assim como famílias de Duque de Caxias e Nova Iguaçu, na Baixada Fluminense.",
+          "completo": "Moradores do Rio de Janeiro, de Hortolândia (SP) e de Ribeirão das Neves (MG) enfrentaram falta de água e luz na ceia de Natal, na sexta-feira (25 de dezembro), em meio a uma onda de calor que atinge o país. No Rio, a capital está no nível 5 de calor , o mais alto da escala da prefeitura. Moradores do Catete e do Recreio dos Bandeirantes relataram falta de energia, assim como famílias de Duque de Caxias e Nova Iguaçu, na Baixada Fluminense. A jornalista Renata Wagner, moradora do Catete, teve a ceia marcada pela instabilidade elétrica. \"A gente estava sem luz, a luz estava intermitente, então piscava. Alguns apartamentos do prédio tinham luz em determinados cômodos. A gente tinha na cozinha, então não perdeu nada da ceia, mas foi um caos\", contou Wagner. Segundo moradores, os problemas de energia atingem o bairro há pelo menos duas semanas, desde antes do temporal que atingiu a cidade no sábado (19 de dezembro). A concessionária Light instalou geradores em pontos do Catete, incluindo um que abastece um Centro Municipal de Saúde, e montou uma base operacional na região na quinta-feira (24 de dezembro). Em Niterói, moradores de um condomínio no Centro completam uma semana sem água. No Recreio, famílias relataram dificuldade até para conseguir água para beber. O que dizem as concessionárias Em Hortolândia, no interior de São Paulo, a falta de água afetou 19 bairros desde a véspera do Natal. Publicidade Procurada, a Sabesp atribuiu o problema ao aumento do consumo provocado pelas altas temperaturas. A empresa prometeu normalizar o fornecimento ao longo da sexta-feira (25 de dezembro), com reforço de caminhões-pipa. A cidade está em área de alerta vermelho do Instituto Nacional de Meteorologia (Inmet), com temperaturas pelo menos 5°C acima da média previstas até a segunda-feira (28 de dezembro). Em Ribeirão das Neves, na Grande Belo Horizonte, moradores dos bairros Fazenda Castro, Vale do Prata, Metropolitano e Veneza têm torneiras secas há uma semana. A vendedora Lidiane Silva é mãe de Matheus, de 7 anos, autista, cuja rotina foi afetada pela falta de água. \"Ele quer tomar banho, quer beber água, quer comer, quer fazer as coisas dele, e eu falo: 'não tem água'. Ele fica chorando, fica estressado, eu tenho que dar remédio para poder controlar\", disse Lidiane. Em nota, a Copasa afirmou que não há racionamento ou rodízio na região metropolitana. A companhia disse manter equipes mobilizadas 24 horas para reparos e para reforçar a distribuição com caminhões-pipa nas áreas mais sensíveis. O morador Gilmar Brito questionou se o problema se repete todo fim de ano. Segundo ele, a cidade já teve falta de água no Natal passado, atribuída então a uma manutenção programada da Sabesp. Para quem mora em Hortolândia, a torneira seca na ceia já emenda o segundo Natal seguido. O que acontece agora A Sabesp prevê normalizar o abastecimento em Hortolândia ao longo da sexta-feira (25 de dezembro). A Copasa não deu prazo para regularizar o fornecimento em Ribeirão das Neves, e a Light segue com equipes no Catete após o apagão parcial do bairro. Quem perdeu comida ou teve aparelho queimado por oscilação de energia pode pedir ressarcimento à concessionária, como já orientou o Procon-RJ em apagões anteriores na capital fluminense.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Moradores do Rio e da Região Metropolitana enfrentam falta de água e luz no Natal | Rádio Itatiaia",
+          "url": "https://www.itatiaia.com.br/brasil/sudeste/rj/moradores-do-rio-e-da-regiao-metropolitana-enfrentam-falta-de-agua-e-luz-no-natal",
+          "dominio": "itatiaia.com.br",
+          "data": "Fri, 25 Dec 2026 17:46:05 GMT",
+          "trecho": "Moradores do Rio e da Região Metropolitana enfrentam falta de água e luz no Natal Famílias improvisam ceias à luz de velas e compram galões de água durante onda de calor extrema que atinge o estado com temperaturas de até 40 ºC Onda de calor extremo atinge o Rio de Janeiro no feriado [...] Moradores do Rio e da Região Metropolitana enfrentam falta de água e luz no Natal. Os problemas ocorrem durante a onda de calor que atinge o estado. Nesta sexta-feira (25), um condomínio de Niterói completa uma semana sem água. Segundo o g1, famílias improvisaram ceias à luz de velas e deixaram suas casas. Elas também gastaram dinheiro com galões de água mineral e carros-pipa, em meio ao calor. [...] A capital está no nível 5, o topo da escala de calor da prefeitura. Moradores do Catete, na Zona Sul, e do Recreio dos Bandeirantes, na Zona Oeste, relataram problemas no fornecimento de energia. Duque de ",
+          "completo": "Moradores do Rio e da Região Metropolitana enfrentam falta de água e luz no Natal Famílias improvisam ceias à luz de velas e compram galões de água durante onda de calor extrema que atinge o estado com temperaturas de até 40 ºC Onda de calor extremo atinge o Rio de Janeiro no feriado Moradores do Rio e da Região Metropolitana enfrentam falta de água e luz no Natal. Os problemas ocorrem durante a onda de calor que atinge o estado. Nesta sexta-feira (25), um condomínio de Niterói completa uma semana sem água. Segundo o g1, famílias improvisaram ceias à luz de velas e deixaram suas casas. Elas também gastaram dinheiro com galões de água mineral e carros-pipa, em meio ao calor. A capital está no nível 5, o topo da escala de calor da prefeitura. Moradores do Catete, na Zona Sul, e do Recreio dos Bandeirantes, na Zona Oeste, relataram problemas no fornecimento de energia. Duque de Caxias e Nova Iguaçu, na Baixada Fluminense, também tiveram falta de luz. No Catete, moradores relataram que as falhas atingem casas, prédios e comércios de várias ruas do bairro há pelo menos 2 semanas. O problema antecede o temporal que atingiu a cidade no sábado (19) e também comprometeu elevadores. A concessionária Light colocou geradores em trechos do bairro, e um deles está sendo usado no abastecimento do Centro Municipal de Saúde. Na quinta-feira (24), a empresa montou uma base de operações na Rua Silveira Martins. Sobre os reparos, a Light informou que suas equipes trabalham no Catete para normalizar o fornecimento. Segundo a empresa, os geradores servem para garantir o abastecimento durante reparos em cabos subterrâneos. A concessionária também reforçou as equipes nas ruas para atender às ocorrências. Moradores de Saracuruna, em Duque de Caxias, improvisaram celebrações à luz de velas. No Recreio dos Bandeirantes, moradores relataram que algumas famílias nem terminaram os preparativos da ceia antes de a luz acabar. Em Bonsucesso, uma família perdeu a ceia inteira porque a geladeira estragou com as quedas sucessivas de energia. Em Nova Iguaçu, a falta de energia ocorreu nas regiões dos quilômetros 32 e 34. Em nota enviada à Itatiaia, a Light ressalta que 99,3% de seus clientes, cerca de 12 milhões de pessoas, está com energia. A concessionária reforçou o numero de equipes nas ruas, com mil profissionais empenhados para atender as ocorrências durante eventos climáticos extremos e atípicos. \"A companhia ressalta que o elevado número de ligações clandestinas provoca sobrecarga na rede elétrica e interrupções no serviço, além da queima de transformadores, que demandam tempo para serem substituídos. Nesse período, é importante também que a população consuma energia de forma consciente. Em muitos casos, sobretudo em regiões com altos índices de furto de energia, o consumo elevado e, muitas vezes, perdulário, sobrecarrega a rede elétrica, que já atende uma alta demanda em função do calor, que atingiu o nível 5\" , disse a empresa. Itatiaia A Rádio de Minas. Tudo sobre o futebol mineiro, política, economia e informações de todo o Estado. A Itatiaia dá notícia de tudo.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Rio de Janeiro em alerta máximo de calor com mais de 41 mil casas sem eletricidade na véspera de Natal | Euronews",
+          "url": "https://pt.euronews.com/2026/12/24/rio-de-janeiro-em-alerta-maximo-de-calor-com-mais-de-41-mil-casas-sem-eletricidade-na-vesp",
+          "dominio": "pt.euronews.com",
+          "data": "Thu, 24 Dec 2026 14:50:34 GMT",
+          "trecho": "Muitos cariocas terão mais dificuldade a arrefecer as casas com ar condicionado ou ventoinhas, ou até mesmo no abastecimento de água, já que enfrenta o cenário inédito de calor extremo veio acompanhado de uma falha generalizada da energia elétrica. Mais de 41 mil casas estava sem luz no Rio de Janeiro nesta quinta-feira, véspera de Natal. Moradores de diferentes regiões da cidade relataram problemas no fornecimento desde a quarta-feira, de acordo com o jornal O Globo.",
+          "completo": "O Rio de Janeiro ativou, pela primeira vez, o nível máximo de alerta de calor, numa altura em que mais de 41 mil casas estavam sem luz. As temperaturas poderão ultrapassar os 40 graus durante o período de Natal, com as autoridades a alertarem para o agravamento da situação nos próximos dias. Pela primeira vez, o Rio de Janeiro ativou, na quarta-feira, 23 de dezembro, o nível 5 de alerta de calor, o mais elevado da escala criada pela prefeitura da cidade em 2024. Ao final da tarde, os cariocas receberam o alerta nos telemóveis. \"Calor 5 no Rio. Redobre a atenção com idosos, crianças e animais de estimação. Ofereça água, mantenha-os em local fresco e acompanhe os avisos\", lia-se na mensagem enviada pela Defesa Civil. O nível cinco é o último e o mais crítico de uma escala que mede o calor extremo. De acordo com o Instituto de Meteorologia brasileira, a máxima prevista para o dia de Natal é de 40ºC, com sensação térmica de 45ºC. A cidade atinge pela primeira vez este patamar, depois de uma subida progressiva das temperaturas já ter levado à ativação do nível 4 na terça-feira. O índice de calor, que combina a temperatura com a humidade no ar, ultrapassou os 44 graus durante pelo menos duas horas, cumprindo os critérios para a ativação do nível mais grave. A situação deverá agravar-se durante o período festivo que coincide com os primeiros dias de verão no Brasil. Segundo o Sistema Alerta Rio, as temperaturas máximas poderão ultrapassar os 40 graus entre esta quinta-feira, dia 24, e sábado, dia 26. O fenómeno atinge vários estados brasileiros e deve persistir até 1 de janeiro, dia de Ano Novo. O Natal vai ser de calor intenso na maior parte do país, com uma onda de calor que pode levar as temperaturas a até 7°C acima da média, escreve o G1. Além do calor típico do verão, as temperaturas extremas são ainda exarcebadas por influência do El Niño, marcado pelo aquecimento anormal das águas do Oceano Pacífico que altera o clima em várias partes do mundo. A ativação do nível 5 prevê a abertura de zonas climatizadas com acesso a água, incluindo parques, bibliotecas e vilas olímpicas. As autoridades também mandaram suspender todas as atividades consideradas de risco devido ao calor extremo, como a realização de eventos de média e grande dimensão e a interrupção do trabalho e atividades desportivas ao ar livre. Muitos cariocas terão mais dificuldade a arrefecer as casas com ar condicionado ou ventoinhas, ou até mesmo no abastecimento de água, já que enfrenta o cenário inédito de calor extremo veio acompanhado de uma falha generalizada da energia elétrica. Mais de 41 mil casas estava sem luz no Rio de Janeiro nesta quinta-feira, véspera de Natal. Moradores de diferentes regiões da cidade relataram problemas no fornecimento desde a quarta-feira, de acordo com o jornal O Globo. Os problemas no fornecimento de energia arrastam-se já desde o último fim de semana, quando um temporal atingiu a cidade. Ir para os atalhos de acessibilidade Notícias relacionadas",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Moradores de diferentes regiões do Rio enfrentam falta de luz e água em meio ao calor; em Copacabana, bueiro explodiu",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdkd3NTZkMkZJYzgycnJ4eDRMbllWMU44WlA4a0VyNWR4QWR0c1M5eW9GcE51bXd5a0RiU20xLXJhWkNoSWZvZUlzQS0wSXdkN1dVQUNUMHdDcEJKR3ZWUTF1dmZvRjdNTlllNnJfMGV6c3NlWWQ2VmFoMmNtWUxMdVdoMnNPOTl0RDhrTnozUzRPYjNTcVJ3bjdCMlJfS1gxZmViOWd1RjdiN1JFdWdqUzJsU2dSVVNnSThRMUdiMllDS0Q0VE9ydUdZNmjSAdsBQVVfeXFMTk5SVFp4MG92YlVmTVl5QkxCY1pyQ2prZzRGUjRPR0ZXYXY3MjRLZHRXem53ZWtOUWRoekhhYWduZXVQSnU0RmtjVWt5NkJ3S3prdGhXNmEwVDQwY3VEQjdyMXdPOTlIUzk4d2lnYy1ScW5jTlJ5OVYzbWstRXh0ZDRSeVI3WFJjY3JkVk9mcG9CcEpLTlFCRzRuWEdrWFRlOUdaYTdfX0dnZWd0a1liVUJyQlkxRk9nMHdwYmZVRi14Wjk1M2VmdEZrMDEzMWJ6eHFmSDk2VjJUWDRR?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-28",
+          "trecho": "Moradores de diferentes regiões do Rio enfrentam falta de luz e água em meio ao calor; em Copacabana, bueiro explodiu",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Falta de luz no Rio: bueiro explode em Copacabana e protesto cobra energia em Benfica",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZmlaTFBnMmNka1p0OXVsZ1NfdEgwWDNFUnVEZVlhMV80VG03TldZUkJza0N1b3d5QjMyMDhtUHZ2R3c2bUR0c1pRTzRKUnZmR2p1R2ZBdTZ3dFFTclBQRDdoU2t5MFlwUUNZVENncV81b3NiOEdHa1BFanZvOUV2X2NuZjVLdw?oc=5",
+          "dominio": "dgrj.com.br",
+          "data": "2026-12-28",
+          "trecho": "Falta de luz no Rio: bueiro explode em Copacabana e protesto cobra energia em Benfica",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Falta de luz e água no Rio: bueiro explode em Copacabana e moradores fazem protesto",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQm92d3VZUXpMeUttbGYxeUtibDJUUDFJN1NUUUkwc0paUlV4TmhqdHVldzBWQ0tYajFvczFPRXpNcGo5Y0tSclNNTlRTaTdTQmtaZU83MXl4cGZVeGFwcUFIeF94VVEzM2MxYjFJNC10SmN3bTI4TXBmR0VWNkVFb3lUTEpjQlNLWE1kSVFsdXlLbGpXVi1WUV9IVDdIQ3NzZEZrTDdtQXhQRXVHbm13ckpn?oc=5",
+          "dominio": "agendadopoder.com.br",
+          "data": "2026-12-28",
+          "trecho": "Falta de luz e água no Rio: bueiro explode em Copacabana e moradores fazem protesto",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Calor extremo: temperaturas cinco graus acima da média no Brasil.",
+    "gancho_tela": "Calor de 5°C acima da média",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "O Instituto Nacional de Meteorologia emitiu um aviso vermelho de grande perigo devido à onda de calor que atinge várias regiões do país. As temperaturas estão cinco graus acima da média. O Ministério da Saúde reforçou alertas de proteção para a população, especialmente para grupos vulneráveis.",
+        "tela": "Alerta vermelho de calor no país",
+        "editoria": "Brasil",
+        "destaque": "5°C acima",
+        "imagens": [
+          "thermometer in a hot sunny day",
+          "brazilian flag under intense sun"
+        ],
+        "imagem_ia": "a thermometer showing very high temperature under a blazing sun in Brazil, dry ground, realistic style",
+        "contexto": "da média de temperatura registrada no país",
+        "imagem_prompt": "thermometer in a hot sunny day"
+      },
+      {
+        "noticia": 2,
+        "fala": "O Banco Central abriu concurso público com cento e cinquenta vagas.",
+        "tela": "Banco Central abre concurso",
+        "editoria": "economia",
+        "destaque": "150 vagas",
+        "imagens": [
+          "brazilian central bank building",
+          "documents and calculator on desk"
+        ],
+        "imagem_ia": "a modern banking building in Brazil with blue sky, professional corporate environment, realistic",
+        "contexto": "no novo concurso público aberto",
+        "imagem_prompt": "brazilian central bank building"
+      },
+      {
+        "noticia": 5,
+        "fala": "No esporte, a Confederação Brasileira de Atletismo recomendou que a largada da Corrida de São Silvestre seja antecipada em duas horas por causa do calor extremo.",
+        "tela": "São Silvestre pode mudar horário",
+        "editoria": "esportes",
+        "destaque": "2 horas antes",
+        "imagens": [
+          "runners in a street race",
+          "marathon runners running under the sun"
+        ],
+        "imagem_ia": "runners on a city street in Brazil during a hot sunny day, motion blur, realistic",
+        "contexto": "de antecipação na largada devido ao calor",
+        "imagem_prompt": "runners in a street race"
+      }
+    ],
+    "titulo": "Alerta vermelho de calor extremo no Brasil | Giro 60",
+    "descricao": "Inmet emite alerta vermelho de onda de calor com temperaturas acima da média em várias regiões do Brasil. Confira o resumo do dia.",
+    "pergunta": "Você está sentindo muito calor na sua cidade hoje? 👇",
+    "hashtags": [
+      "calor",
+      "clima",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 45,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-28T18:37:40.737Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-28T18:42:52.599Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-28T18:43:20.714Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-28T18:43:29.611Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-28T18:43:29.614Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-28T18:43:29.615Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: abertura: Troque a abertura por uma frase completa que resuma o fato mais forte do dia em vez de usar uma lista de assuntos."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: abertura: Troque a abertura por uma frase completa que resuma o fato mais forte do dia em vez de usar uma lista de assuntos."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (1 problema)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-28T18:43:29.611Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-28T18:43:29.614Z",
+  "producao_pedida": "2026-12-28T18:43:29.614Z"
+}
