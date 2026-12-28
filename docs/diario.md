@@ -205,6 +205,10 @@
 - No Giro 60, "risografia" e "jornal em retícula" deram 96 e 56 MB (o limite do Telegram é 50). O robô refazia no visual natural: perdia o estilo e gastava o dobro.
 - A montagem final agora tem teto de tamanho (`fabrica` → `tetoDeTamanho`). Vídeo leve sai igual.
 
+## 28/12/2026 — roteiro: palavra que soa como caso de polícia
+- Veio do VARzeiro ("Rodrigo Caetano procurado"). Aqui entrou só a orientação para a IA que escreve, sem trava no código.
+- Por quê: nas pautas guardadas (80 do Giro 60 e 57 do E Você?) não havia nenhum caso errado, e a trava poderia barrar "alvo" ou "preso" usados certo. Se aparecer um caso, trazer `termosAmbiguos` de lá.
+
 ## 28/12/2026 — [motor] YouTube: API primeiro, Buffer de reserva (veio do E Você?)
 - Pedido do Igor: o Buffer grátis só aceita 1 vídeo por dia no YouTube, e muitos vídeos não entravam lá. Agora o curto sobe pela API oficial (`youtube_direto: true`, `cliques.js → enviarYoutube`), logo depois do horário.
 - O Buffer fica de reserva: sem os 3 segredos, vai por ele como antes; API recusou (token, canal, cota) ou falhou 3 vezes → Buffer na hora; Buffer recusou → pacote à mão. Uma rede recusada no Buffer não derruba mais a outra (TikTok sai mesmo se o YouTube for recusado).

@@ -46,6 +46,8 @@ Pode usar chamadas de atenção ("Atenção:", "Olha só:", "E tem mais:") e fra
 SEM TOMAR LADO: nada de opinião, ironia, torcida, adjetivo de valor ("absurdo", "vergonhoso", "histórico", "polêmico").
 Nunca chame alguém de criminoso sem condenação ("investigado", "suspeito", "acusado de"). Declaração sempre atribuída
 ("segundo", "afirmou"). Se a notícia tem dois lados registrados, cite os dois.
+Fora de notícia policial, NADA de palavra que soe como caso de polícia ("procurado", "alvo", "flagrado", "foragido"). Escreva quem
+fez o quê: "o partido convidou Fulano", não "Fulano é procurado pelo partido".
 FATOS: use SOMENTE os fatos checados e as afirmações confirmadas. NUNCA invente detalhe, número, nome, lugar, data ou
 consequência. Se não há consequência clara nos fatos, não diga "o que muda". Respeite as ressalvas.
 
