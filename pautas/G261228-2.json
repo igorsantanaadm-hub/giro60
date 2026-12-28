@@ -1,7 +1,7 @@
 {
   "id": "G261228-2",
   "criada_em": "2026-12-28T18:37:40.737Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -790,6 +790,18 @@
     {
       "ts": "2026-12-28T18:43:29.615Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-28T18:59:28.952Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-28T18:59:28.955Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-28T18:59:28.957Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -813,5 +825,62 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-28T18:43:29.614Z",
-  "producao_pedida": "2026-12-28T18:43:29.614Z"
+  "producao_pedida": "2026-12-28T18:43:29.614Z",
+  "estilo": "jornal",
+  "video": {
+    "produzido_em": "2026-12-28T18:59:28.951Z",
+    "duracao": 41.625,
+    "tamanho_mb": 35.3,
+    "prompts": [
+      "thermometer in a hot sunny day",
+      "brazilian flag under intense sun",
+      "thermometer in a hot sunny day",
+      "runners in a street race",
+      "marathon runners running under the sun"
+    ],
+    "minutos_producao": 4.7,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "openverse:ae0ab073-e97e-4066-a127-c7fcb7101f6e",
+          "banco": "openverse",
+          "credito": "saturnism / CC BY-SA 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [],
+      [
+        {
+          "id": "pixabay:2616911",
+          "banco": "pixabay",
+          "credito": "Pixabay / StockSnap",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "saturnism / CC BY-SA 2.0 (imagem adaptada)",
+      "Pixabay / StockSnap (imagem adaptada)"
+    ],
+    "aprovado_em": "2026-12-28T18:59:28.955Z"
+  },
+  "revisor_agendar": "2026-12-28T18:59:28.957Z"
 }
