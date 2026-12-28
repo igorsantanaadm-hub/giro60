@@ -1,0 +1,674 @@
+{
+  "id": "G261228-1",
+  "criada_em": "2026-12-28T08:37:28.697Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2026-12-28T10:30:00.000Z",
+    "largada": "2026-12-28T08:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-28T17:37:28.697Z",
+  "tema": "Imposto do pecado: veja quando começa a cobrança e produtos taxados · Onda global de ataques cibernéticos com IA coloca bancos em alerta · Histórico de tentativas dos EUA contra o regime de Cuba",
+  "noticias": [
+    {
+      "manchete": "'Imposto do pecado': veja quando começa a cobrança e quais produtos serão taxados",
+      "veiculo": "g1 Política",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/28/imposto-do-pecado-veja-quando-comeca-a-cobranca-e-quais-produtos-serao-taxados.ghtml",
+      "assunto": "Imposto do pecado: veja quando começa a cobrança e produtos taxados",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O ministro Dias Toffoli, do STF, homologou um acordo que adia para 1º de março de 2027 o início da cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "dailyjournal.news",
+              "g1",
+              "setcesp.org.br",
+              "O Globo",
+              "gcmais.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Imposto Seletivo, apelidado de imposto do pecado, tem o objetivo de cobrar mais de bens e serviços prejudiciais à saúde ou ao meio ambiente, como cigarros, bebidas alcoólicas, refrigerantes, carros, aeronaves, barcos, apostas e extração de minérios.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "dailyjournal.news",
+              "g1",
+              "setcesp.org.br",
+              "gcmais.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Segundo estimativas do governo que constam na proposta de acordo apresentada ao STF, o adiamento por dois meses pode ter um impacto fiscal de até R$ 11,3 bilhões.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "setcesp.org.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Durante os meses de janeiro e fevereiro de 2027, os tributos atuais, como PIS, Cofins, IPI e IOF-Seguros, continuarão em vigor.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "dailyjournal.news",
+              "g1",
+              "setcesp.org.br",
+              "gcmais.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Supremo Tribunal Federal (STF) homologou um acordo que adia o início da cobrança da CBS, do IBS e do Imposto Seletivo ('imposto do pecado') para 1º de março de 2027.",
+        "ressalvas": "A decisão do ministro Dias Toffoli foi submetida a referendo do plenário do STF.",
+        "lados": "",
+        "data_do_fato": "21/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, amplamente confirmada por múltiplas fontes confiáveis sobre o acordo homologado no STF e o respectivo adiamento dos impostos para março de 2027.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Imposto Seletivo - Daily Journal",
+          "url": "https://dailyjournal.news/topics/imposto-seletivo",
+          "dominio": "dailyjournal.news",
+          "data": "Mon, 21 Dec 2026 23:11:53 GMT",
+          "trecho": "O que é o Imposto Seletivo O Imposto Seletivo (IS), apelidado de \"imposto do pecado\", é o tributo federal criado pela reforma tributária para cobrar mais de bens e serviços prejudiciais à saúde ou ao meio ambiente, como cigarros, bebidas alcoólicas, refrigerantes, carros, aeronaves, barcos, apostas e a extração de minérios. A cobrança começa em 1º de março de 2027, no lugar do IPI sobre esses produtos, com as alíquotas fixadas pela Lei 15.588, de 15 de dezembro de 2026.",
+          "completo": "O que é o Imposto Seletivo O Imposto Seletivo (IS), apelidado de \"imposto do pecado\", é o tributo federal criado pela reforma tributária para cobrar mais de bens e serviços prejudiciais à saúde ou ao meio ambiente, como cigarros, bebidas alcoólicas, refrigerantes, carros, aeronaves, barcos, apostas e a extração de minérios. A cobrança começa em 1º de março de 2027, no lugar do IPI sobre esses produtos, com as alíquotas fixadas pela Lei 15.588, de 15 de dezembro de 2026. A lei previa 2 de fevereiro; em 21 de dezembro, o ministro Dias Toffoli, do STF, homologou o acordo que adiou a data, sujeito a referendo do plenário. Previsão legal. A Emenda Constitucional 132, de 20 de dezembro de 2023, incluiu o imposto no artigo 153 da Constituição (inciso VIII). A Lei Complementar 214, de 16 de janeiro de 2025, o instituiu e definiu a lista de produtos, mas deixou as alíquotas para depois. Pela Constituição, as alíquotas são fixadas em lei ordinária e podem ser específicas, por unidade de medida, ou ad valorem, sobre o valor. As de 2027 saíram primeiro pela Medida Provisória 1.399, publicada em 4 de novembro de 2026, e depois foram levadas ao PL 6.155/2026, o projeto do ajuste fiscal, sancionado como Lei 15.588 e publicado no Diário Oficial da União de 16 de dezembro de 2026. O Capítulo IV da lei cria o Regime de Implementação Gradual do imposto, com efeitos a partir de 2 de fevereiro de 2027 e validade até começar a valer a lei das alíquotas de 2028 (art. 40). Regras da Constituição. O imposto: - não incide sobre exportações nem sobre energia elétrica e telecomunicações; - incide uma única vez sobre cada bem ou serviço; - pode ter o mesmo fato gerador e a mesma base de cálculo de outros tributos; - na extração de minérios, é cobrado mesmo que o produto seja exportado, com alíquota máxima de 1% do valor de mercado. Fato gerador. Pelo artigo 412 da LC 214, o imposto é devido no primeiro fornecimento do bem, na importação, na extração do bem mineral, na arrematação em leilão público, no consumo ou na incorporação do bem ao ativo pelo próprio fabricante e, nos serviços, no fornecimento ou no pagamento, o que vier primeiro. Quando o Imposto Seletivo entra em vigor Abrir no YouTube - Início da cobrança: 1º de março de 2027, pelo acordo homologado no STF em 21 de dezembro de 2026. O artigo 40, inciso III, da Lei 15.588 fixava 2 de fevereiro, e a MP 1.399, 1º de fevereiro. - A lei saiu dentro do prazo: como a MP criava um imposto, ela só produziria efeitos em 2027 se virasse lei até 31 de dezembro de 2026 (Agência Senado, Agência Câmara). O prazo foi cumprido pela Lei 15.588, sancionada sem vetos em 15 de dezembro de 2026. - Duração das alíquotas: as regras de 2027 valem até a lei com as alíquotas definitivas; algumas, como o cálculo do valor de referência do cigarro, valem só até 31 de dezembro de 2027. - Arrecadação prevista: R$ 41,9 bilhões em 2027, no projeto de Orçamento. - Próximo passo: o governo tem até 31 de maio de 2027 para enviar ao Congresso o projeto de lei com as alíquotas de 2028 em diante. As alíquotas de 2027 não saíram por projeto de lei próprio, como o governo anunciou em janeiro de 2026: vieram por medida provisória e viraram lei dentro do projeto do ajuste fiscal. Quais produtos pagam e quais são as alíquotas em 2027 A lei, como a MP, não cria alíquotas novas do zero. Pelo artigo 19 da Lei 15.588, a alíquota inicial é a do IPI em vigor em 4 de novembro de 2026, data da MP, multiplicada pelo fator de conversão dos Anexos IV e V. O número sobe porque a base de cálculo encolhe: a do IPI inclui o ICMS, o PIS/Pasep e a Cofins, e a do Imposto Seletivo não. Segundo a Casa Civil, o resultado corresponde às atuais alíquotas do IPI. Produto IPI hoje Fator de conversão Imposto Seletivo em 2027 --- --- --- --- Refrigerantes e outras bebidas açucaradas do código 2202.10.00 2,6% 1,00 2,6% Cerveja de malte 3,9% 1,07 4,2% Vinho e outras bebidas fermentadas 6,5% 1,23 8% Vermute 9,75% 1,23 12% Vinho do Porto, da Madeira e de Xerez 13% 1,23 16% Fermentadas com mais de 14% de álcool 13% 1,23 16% Bebidas refrescantes com menos de 8% de álcool 13% 1,23 16% Cachaça, rum e aguardentes de cana (exceto as de melaço) 16,25% 1,23 20% Demais destilados, como uísque, vodca e gim 19,5% 1,23 24% Cigarros e cigarrilhas 66,7% sobre o valor de referência, mais R$ 3,50 por 20 unidades 1,00 66,7% sobre o valor de referência, mais R$ 3,50 por 20 unidades Demais produtos de fumo 30% 1,25 37,5% Aeronaves 6,5% 1,04 6,8% Barcos a motor 10% 1,20 12% Outras embarcações de recreio ou esporte a motor 6,5% 1,20 7,8% Concursos de prognósticos não pagam IPI não se aplica 0,5% Bens minerais extraídos fora do Anexo IV fora do Anexo IV 0% até o fim de 2027 Os concursos de prognósticos são a única categoria da tabela que passa a pagar um imposto que não pagava. Um decreto pode reduzir os fatores de conversão até o mínimo de 1,00, com base em cálculos da Receita Federal sobre o peso dos tributos excluídos da base. Na importação, a alíquota ainda é multiplic",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Reforma Tributária: Adiamento pode ter impacto fiscal de até R$11,3 bi, segundo governo | G1",
+          "url": "https://g1.globo.com/economia/noticia/2026/12/21/reforma-tributaria-adiamento-pode-ter-impacto-fiscal-de-ate-r113-bi-segundo-governo.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Mon, 21 Dec 2026 10:00:00 GMT",
+          "trecho": "As mudanças nos repasses aos fundos deverão constar expressamente da decisão do STF se o acordo for homologado para assegurar que os efeitos tributários, financeiros e orçamentários do adiamento sejam tratados de forma coordenada. Entenda a proposta de acordo ➡️Segundo o governo, o chamado imposto do pecado, antes previsto para começar em fevereiro, também terá início somente em março do próximo ano. [...] 🔎 Criado pela reforma tributária sobre o consumo, o \"imposto do pecado\" começará a ser cobrado em 2027 e tem o objetivo de encarecer produtos ou atividades que causam danos à saúde ou ao meio ambiente. (Veja mais abaixo como vai funcionar a tributação.) Entidades de representação do comércio e da indústria questionaram no STF o início da CBS, o futuro imposto federal sobre o consumo, com alíquota fixada em 10,5% pelo Senado Federal, no início do próximo ano. [...] 🔎 Se o acordo for a",
+          "completo": "Prédio do STF, em Brasília — Foto: Fabio Rodrigues Pozzebom/Agência Brasil Adicione o g1 aos Favoritos do Google Adicionar O adiamento por dois meses do início da Reforma Tributária pode ter um impacto fiscal de até R$ 11,3 bilhões, segundo estimativas que constam de uma proposta de acordo apresentada ao Supremo Tribunal Federal (STF). No último sábado (19), o Ministério da Fazenda informou neste sábado (19) que, em conjunto com a Advocacia Geral da União e o Comitê Gestor do IBS, representante dos estados, acolheu pedido das Confederações Nacionais representativas de todos os setores econômicos brasileiros para propor ao Supremo Tribunal Federal (STF) um acordo nos processos que questionam o início da Reforma Tributária em 1º de janeiro de 2027. Segundo a Fazenda, caso o acordo seja homologado pelo Supremo, janeiro e fevereiro de 2027 serão destinados à realização de testes do novo sistema, enquanto os tributos atuais, como PIS, Cofins, IPI e IOF-Seguros, continuarão em vigor até 28 de fevereiro. \"Ou seja, o acordo não suspende a exigibilidade de tributos\", explicou o governo federal. De acordo com os cálculos apresentados na proposta ao STF, a arrecadação adicional inicialmente prevista com a Reforma Tributária nos dois primeiros meses de 2027 varia entre R$ 14,4 bilhões e R$ 16,9 bilhões. O adiamento também teria efeitos sobre dois fundos de compensação previstos na reforma, com redução de aproximadamente R$ 10,2 bilhões nos repasses inicialmente programados para o período. Desse total: - R$ 5,6 bilhões correspondem à redução de uma despesa primária, relacionada ao Fundo de Compensação das Perdas com a Substituição do IPI pelo Imposto Seletivo (IS). Esse tipo de despesa entra no cálculo do resultado primário do governo, indicador usado para acompanhar o cumprimento da meta fiscal. - R$ 4,6 bilhões correspondem à redução de uma despesa financeira, relacionada ao Fundo de Compensação de Benefícios Fiscais do ICMS, criado para compensar empresas pela perda de incentivos fiscais estaduais com a reforma. Diferentemente das despesas primárias, as despesas financeiras não entram no cálculo do resultado primário. O acordo ressalva a possibilidade de complementação posterior dos recursos desse fundo. No caso do fundo relacionado ao IPI, a redução ocorre porque o imposto continuará sendo cobrado durante os dois meses de adiamento. Com isso, a arrecadação será mantida, e o governo não terá, nesse período, a despesa prevista para compensar as perdas decorrentes de sua substituição. Pelas regras da reforma, o Imposto Seletivo substituirá parcialmente o IPI, mas será cobrado sobre um número menor de produtos. Com a mudança, parte da arrecadação hoje obtida com o IPI passará a ser feita por meio da Contribuição sobre Bens e Serviços (CBS), que, diferentemente do IPI, não tem sua arrecadação compartilhada com Estados e municípios. A proposta também prevê a manutenção das transferências constitucionais referentes à arrecadação do IPI durante os dois meses. As mudanças nos repasses aos fundos deverão constar expressamente da decisão do STF se o acordo for homologado para assegurar que os efeitos tributários, financeiros e orçamentários do adiamento sejam tratados de forma coordenada. Entenda a proposta de acordo ➡️Segundo o governo, o chamado imposto do pecado, antes previsto para começar em fevereiro, também terá início somente em março do próximo ano. 🔎 Criado pela reforma tributária sobre o consumo, o \"imposto do pecado\" começará a ser cobrado em 2027 e tem o objetivo de encarecer produtos ou atividades que causam danos à saúde ou ao meio ambiente. (Veja mais abaixo como vai funcionar a tributação.) Entidades de representação do comércio e da indústria questionaram no STF o início da CBS, o futuro imposto federal sobre o consumo, com alíquota fixada em 10,5% pelo Senado Federal, no início do próximo ano. Elas citaram, entre outros fatores, regulamentação tardia e insegurança operacional. O pedido, porém, não foi aceito pelo STF, que determinou, nesta semana, o início da CBS logo em janeiro de 2027. Até então, o Ministério da Fazenda e a Receita Federal estavam relutantes em atender ao pedido das confederações para adiar o início dos novos tributos. A CBS estava prevista para janeiro e o imposto do pecado para fevereiro. O Ministério da Fazenda explicou que, até que o acordo seja eventualmente aprovado pelo Supremo, permanece valendo o calendário de início da Reforma em 1º de janeiro de 2027. \"As empresas portanto precisam continuar se preparando para essa data\", informou. Após o anúncio da proposta de prorrogação do prazo, as entidades que representam as empresas disseram que a medida \"representa um avanço para assegurar uma transição mais organizada e segura para o novo sistema tributário\". (Veja a nota na íntegra ao final do texto.) 🔎A CBS substituirá o PIS, a Contribuição para Financiamento da Seguridade Social (Cofins) e, também, uma parte do Imposto Sobre Produtos Industrializados (IPI). 🔎 Se o acordo for aceit",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Toffoli homologa adiamento da reforma tributária para 1º de março de 2027; decisão vai ao plenário do STF – SETCESP",
+          "url": "http://setcesp.org.br/noticias/toffoli-homologa-adiamento-da-reforma-tributaria-para-1o-de-marco-de-2027-decisao-vai-ao-plenario-do-stf",
+          "dominio": "setcesp.org.br",
+          "data": "Mon, 21 Dec 2026 18:20:38 GMT",
+          "trecho": "Isso porque, pelos cálculos apresentados pelo governo no acordo, o adiamento da implementação dos novos tributos pode ter um impacto fiscal de até R$11,3 bilhões. A arrecadação adicional no período foi estimado de R$ 14,4 bilhões a R$ 16,9 bilhões nos dois primeiros meses de 2027. Segundo o governo, o chamado imposto do pecado, antes previsto para começar em fevereiro, também terá início somente em março do próximo ano. [...] Criado pela reforma tributária sobre o consumo, o “imposto do pecado” começará a ser cobrado em 2027 e tem o objetivo de encarecer produtos ou atividades que causam danos à saúde ou ao meio ambiente. Entidades de representação do comércio e da indústria questionaram no STF o início da CBS, o futuro imposto federal sobre o consumo, com alíquota fixada em 10,5% pelo Senado Federal, no início do próximo ano. [...] Se o acordo for aceito, o PIS e a Cofins serão extintas",
+          "completo": "Toffoli homologa adiamento da reforma tributária para 1º de março de 2027; decisão vai ao plenário do STF A prorrogação servirá para as empresas se adaptarem às novas normas e concluírem os ajustes nos seus sistemas operacionais, segundo o Ministério da Fazenda. O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologu nesta segunda-feira (21) o acordo para adiar o início da reforma tributária para 1º de março de 2027. A prorrogação servirá para as empresas se adaptarem às novas normas e concluírem os ajustes nos seus sistemas operacionais, avaliou o Ministério da Fazenda. O ministro pediu ao presidente do STF, ministro Edson Fachin, que marque uma sessão do plenário virtual para analisar a decisão. Fachin convocou uma sessão com início às 18h desta segunda até às 18h de terça-feira (22). “\\[Reconheço que fica] definitivamente fixado o dia 1º de março de 2027 como marco temporal excepcional, único e improrrogável para o início da cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo na sistemática dos arts. 126 e 127 do ADCT, sem que dessa continuidade ou diferimento decorra a incidência ou reabertura de novos prazos de anterioridade tributária”, escreveu. O Ministério da Fazenda informou no sábado (19) que, em conjunto com a Advocacia-Geral da União (AGU) e o Comitê Gestor do IBS, representante dos estados, acolheu pedido das Confederações Nacionais representativas de todos os setores econômicos brasileiros para propor ao STF o acordo de adiamento. O Ministério da Fazenda explicou que os testes permanecerão nos meses de janeiro e fevereiro, com PIS, Cofins, IPI e IOF-Seguros permanecendo em vigor até 28 de fevereiro de 2027. “Ou seja, o acordo não suspende a exigibilidade de tributos”, explicou o governo federal. Toffoli determinou, ainda, a “adoção, nas leis orçamentárias, das medidas orçamentárias e financeiras necessárias à adequação das finanças públicas e da Lei Orçamentária Anual de 2027 ao diferimento bimestral objeto do Acordo, respeitadas as normas relativas à repartição constitucional de receitas previstas”. Isso porque, pelos cálculos apresentados pelo governo no acordo, o adiamento da implementação dos novos tributos pode ter um impacto fiscal de até R$11,3 bilhões. A arrecadação adicional no período foi estimado de R$ 14,4 bilhões a R$ 16,9 bilhões nos dois primeiros meses de 2027. Segundo o governo, o chamado imposto do pecado, antes previsto para começar em fevereiro, também terá início somente em março do próximo ano. Criado pela reforma tributária sobre o consumo, o “imposto do pecado” começará a ser cobrado em 2027 e tem o objetivo de encarecer produtos ou atividades que causam danos à saúde ou ao meio ambiente. Entidades de representação do comércio e da indústria questionaram no STF o início da CBS, o futuro imposto federal sobre o consumo, com alíquota fixada em 10,5% pelo Senado Federal, no início do próximo ano. Após o anúncio da proposta de prorrogação do prazo, as entidades que representam as empresas disseram que a medida “representa um avanço para assegurar uma transição mais organizada e segura para o novo sistema tributário”. A CBS substituirá o PIS, a Contribuição para Financiamento da Seguridade Social (Cofins) e, também, uma parte do Imposto Sobre Produtos Industrializados (IPI). Se o acordo for aceito, o PIS e a Cofins serão extintas em fevereiro 2026, enquanto o IPI permanecerá somente para itens produzidos na Zona Franca de Manaus (ZFM) — mas com tributação efetiva somente no resto do país. Caso o acordo seja firmado, o chamado imposto do pecado, antes previsto para começar em fevereiro, também terá início somente em março do próximo ano. voltar",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Reforma Tributária: quando começa a cobrança da CBS? Entenda a reviravolta no governo e no STF",
+          "url": "https://oglobo.globo.com/economia/noticia/2026/12/22/reforma-tributaria-quando-comeca-a-cobranca-da-cbs-entenda-a-reviravolta-no-governo-e-no-stf.ghtml",
+          "dominio": "oglobo.globo.com",
+          "data": "Tue, 22 Dec 2026 02:00:00 GMT",
+          "trecho": "Reforma Tributária: quando começa a cobrança da CBS? Entenda a reviravolta no governo e no STF Três dias após o Supremo Tribunal Federal (STF) decidir manter o cronograma da Reforma Tributária, com o início da cobrança da Contribuição sobre Bens e Serviços (CBS) e dos testes do Imposto Sobre Bens e Serviços (IBS), novos impostos sobre o consumo, em 1º de janeiro de 2027, o ministro Dias Toffoli autorizou ontem que esta etapa seja adiada por dois meses, para 1º de março. [...] Fase de adaptação Com o aval de Toffoli, enquanto o julgamento não avança com a avaliação do destaque de Dino em plenário, fica adiado o início da cobrança da CBS, tributo federal que substituirá o PIS e a Cofins, e do Imposto Seletivo, conhecido como “imposto do pecado”, que incidirá sobre produtos prejudiciais à saúde e ao meio ambiente.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Reforma Tributária em 2027: quais mudanças podem aparecer no preço das compras? | GCMais",
+          "url": "https://gcmais.com.br/noticias/2026/12/23/reforma-tributaria-em-2027-quais-mudancas-podem-aparecer-no-preco-das-compras",
+          "dominio": "gcmais.com.br",
+          "data": "Wed, 23 Dec 2026 22:48:35 GMT",
+          "trecho": "A Reforma Tributária deve começar uma nova etapa em 2027, com mudanças na cobrança de impostos sobre produtos e serviços. O início da incidência dos novos tributos, no entanto, foi adiado para 1º de março. Até o fim de fevereiro, continuam valendo as regras atuais para PIS, Cofins, IPI e IOF-Seguros. [...] O que é o Imposto Seletivo e quais produtos serão afetados? A reforma também cria o Imposto Seletivo, conhecido como “imposto do pecado”. A cobrança tem como objetivo desestimular o consumo de produtos e serviços considerados prejudiciais à saúde ou ao meio ambiente. [...] Entre os itens previstos estão cigarros e outros produtos derivados do tabaco, bebidas alcoólicas, bebidas açucaradas, veículos, embarcações, aeronaves e determinados bens minerais. A legislação também prevê incidência sobre loterias e apostas. A cobrança do novo imposto está prevista para começar em março de 2027, j",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Onda global de ataques cibernéticos com IA coloca bancos em alerta",
+      "veiculo": "InfoMoney",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRGVqYjdKV3YxVGNMcTc3bEkxVmpUOFhvU2hneTNFU0s0MnhiVjNzZ1Z3VmFxek5KUWlISzItM183SS1uT1lSMS0wTnBxNGFTeGhoZFg1a3d5S1o2el8zN0Rtc3RrWnlfZFR0UTVIT29HWGdPUjR1R05yZGxIWlNoaFIwdWxWWFRlUEUyRmpCZ3RoRjNJNjZBc1lsenE2LTZ1UnRkctIBqgFBVV95cUxNOUF3WDYydVJoTk10Z0pRR1NZdC1FajVVVmxSWUV5VzNoRGxoRUJrMmFDbVJtb2hVbExYdU5uYzktWXlQZDkxdkF4OGRsa0RINVJ0czFsTWZiVWJMQ0RJNGg0bl9pUDVCakR0amxRRWViSWRfNmNvdzlVcUJ6NXBmNG5TeVRyeVRfUTVDbkNmSDNEbm1rTzg2Y1pBd2RqODNlTXctQWRhUXgtUQ?oc=5",
+      "assunto": "Onda global de ataques cibernéticos com IA coloca bancos em alerta",
+      "editoria": "tecnologia",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Uma onda global de ataques cibernéticos impulsionados por inteligência artificial coloca bancos e instituições financeiras em alerta.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5,
+              6,
+              7
+            ],
+            "independentes": 6,
+            "oficial": false,
+            "veiculos": [
+              "orcarouter.ai",
+              "UOL",
+              "boainformacao.com.br",
+              "onebullex.com",
+              "InfoMoney",
+              "timesbrasil.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Ferramentas como o Artex, desenvolvidas originalmente como código aberto para testes de penetração, passaram a ser utilizadas por hackers para automatizar e acelerar invasões cibernéticas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "orcarouter.ai",
+              "UOL"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O FBI e autoridades internacionais emitiram alertas sobre o uso de inteligência artificial por hackers para realizar ataques em massa contra sistemas financeiros e governamentais.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "orcarouter.ai",
+              "UOL"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Uma onda global de ataques cibernéticos assistidos por inteligência artificial atinge bancos e instituições financeiras, colocando o setor em alerta, segundo reportagens e relatórios recentes.",
+        "ressalvas": "O escopo total dos danos e o envolvimento direto de ferramentas específicas variam conforme investigações em andamento.",
+        "lados": "",
+        "data_do_fato": "dezembro de 2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas matérias e manchetes recentes do final de dezembro de 2026.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Ataques ao banco Artex: o que o relatório de 20 de dezembro prova",
+          "url": "https://www.orcarouter.ai/pt/blog/chinese-ai-hacking-tool-artex-fuels-surge-in-attacks-on-global-banks-p",
+          "dominio": "orcarouter.ai",
+          "data": "Mon, 21 Dec 2026 10:53:04 GMT",
+          "trecho": "Ferramenta chinesa de hacking com IA, Artex, alimenta ataques a bancos: o que o relatório estabelece As intrusões estão em andamento; os alvos não têm nenhuma CVE para corrigir, por isso o alerta do FBI de 5 de dezembro de 2026 orienta a caçar agora rajadas rápidas de API e criação de contas em questão de segundos. Os agentes e modelos por trás de campanhas como essa estão catalogados no diretório hospedado de pentesting da OrcaPod, que rastreia as ferramentas por trás dessa onda. [...] O que o relatório sobre a ferramenta chinesa de hacking com IA Artex diz sobre os bancos • A CrowdStrike respondeu a 457 ciberataques assistidos por IA em novembro de 2026, ante cinco em julho, quase metade do total recebido naquele mês (Wall Street Journal, 20 de dezembro de 2026). • Um grupo sediado na China usou o Artex contra mais de 290 organizações em 60 países (Wall Street Journal, 20 de dezembro d",
+          "completo": "Hero abstrato gerado: um cubo azul-marinho escuro à esquerda envia linhas ciano finas através de uma grelha técnica azul-acinzentada clara para aglomerados de cubos ardósia em torno de racks de servidores e blocos de escritórios; três nós âmbar marcam pontos de ramificação. Não aparecem pessoas, logótipos, bandeiras, mapas nem representação de ataques. O logótipo OrcaRouter está composto no canto inferior direito. Ferramenta chinesa de hacking com IA, Artex, alimenta ataques a bancos: o que o relatório estabelece · 20 Ver todos os modelos → Voltar para todas as publicações Ferramenta chinesa de hacking com IA Artex é uma estrutura de testes de penetração de código aberto, movida por modelos de linguagem, que o FBI afirma ter sido usada desde pelo menos agosto de 2026 para invadir sistemas financeiros, governamentais e tecnológicos. As intrusões estão em andamento; os alvos não têm nenhuma CVE para corrigir, por isso o alerta do FBI de 5 de dezembro de 2026 orienta a caçar agora rajadas rápidas de API e criação de contas em questão de segundos. Os agentes e modelos por trás de campanhas como essa estão catalogados no diretório hospedado de pentesting da OrcaPod, que rastreia as ferramentas por trás dessa onda. Não há intervalo de versões de produto a verificar. A exposição está em aplicações voltadas para a internet, sistemas de identidade e consoles de nuvem. O FLASH do FBI de 13 de novembro de 2026 afirma que algumas intrusões do Artex alcançaram acesso privilegiado em menos de três horas e vinculou ataques financeiros sul-coreanos a dados pessoais de aproximadamente 67.000 indivíduos. A PrimeXBT republicou o relatório sindicado do Wall Street Journal às 12h01 UTC de 20 de dezembro de 2026; o Investing.com o publicou a partir das 11h31 UTC. O próprio feed do Journal data sua matéria sobre a Artex às 10h30 GMT daquele dia. O que o relatório sobre a ferramenta chinesa de hacking com IA Artex diz sobre os bancos O relatório apresenta cinco afirmações; apenas uma pode ser verificada em um documento da empresa. • A CrowdStrike respondeu a 457 ciberataques assistidos por IA em novembro de 2026, ante cinco em julho, quase metade do total recebido naquele mês (Wall Street Journal, 20 de dezembro de 2026). • Um grupo sediado na China usou o Artex contra mais de 290 organizações em 60 países (Wall Street Journal, 20 de dezembro de 2026). • Investigadores associaram a ferramenta ao roubo de dados pessoais de 68 000 pessoas em bancos sul-coreanos (Wall Street Journal, 20 de dezembro de 2026). • Suspeita-se que o Artex esteja por trás de ataques a fornecedores ligados ao JPMorgan Chase, Bank of America, Citigroup, Visa e Mastercard, segundo uma pessoa familiarizada com o assunto; o JPMorgan teria suspendido vários projetos de tecnologia (Wall Street Journal, 20 de dezembro de 2026). • A Allstate desativou os sistemas de atendimento ao cliente, de suporte aos agentes e alguns sistemas de vendas em novembro de 2026 após um incidente envolvendo a Artex (Wall Street Journal, 20 de dezembro de 2026). O próprio Formulário 8-K da Allstate, datado de 15 de dezembro de 2026, confirma atividade suspeita desde 18 de novembro de 2026 que a empresa agora acredita ter sido impulsionada por inteligência artificial. Aplicativos ficaram offline, o acesso a alguns sistemas foi suspenso e a investigação está em andamento, com o escopo completo ainda desconhecido. O documento não nomeia nenhuma ferramenta. Veredito: nenhuma das empresas citadas na alegação do fornecedor confirmou uma intrusão na Artex, e o relatório vincula a única indisponibilidade documentada de uma seguradora à Artex apenas por meio de fontes anônimas. Self-built HTML card headed 'What the 20 December 2026 report claims, and what the record shows'. A three-column table grades seven claims: 457 AI-assisted incidents in November versus five in July; about 290 organisations in nearly 60 countries; 68,000 South Korean bank records; vendor probes at JPMorgan Chase, Bank of America, Citigroup, Visa and Mastercard; Allstate's November outage; Puhua Li as developer; repository removal in October. Status labels and the primary document for each appear at right. The OrcaRouter logo is composited in the bottom-right corner. Quais números da Artex sobrevivem ao registro primário O FLASH-20261113-001 do FBI, publicado em 13 de novembro de 2026, serve de base para a matéria sobre o banco. Nele se afirma que o ARTEX vem sendo usado desde pelo menos agosto de 2026 em dez setores, e que ataques financeiros na Coreia do Sul exfiltraram dados pessoais de aproximadamente 67.000 indivíduos. O mesmo FLASH registra mais de 2.250 tentativas de login em tenants downstream do ConnectWise Cloud Backup. Ele afirma que algumas intrusões alcançaram acesso privilegiado em menos de três horas e cita mais de 1.600 instâncias do console ARTEX expostas publicamente até o início de novembro de 2026. O número de 290 organizações corresponde à publicação da CrowdStrike de 10 de dezembro de 2026. A CrowdStr",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Entenda a onda global de ciberataques impulsionados por IA - 25/12/2026 - IA - C-Level Folha",
+          "url": "https://c-level.folha.uol.com.br/ia/2026/12/o-que-saber-sobre-a-onda-global-de-ataques-ciberneticos-impulsionados-pela-ia.shtml",
+          "dominio": "c-level.folha.uol.com.br",
+          "data": "Fri, 25 Dec 2026 04:00:00 GMT",
+          "trecho": "QUEM FOI ALVO DOS ATAQUES CIBERNÉTICOS COM IA? Os impactos dos ataques têm alcance global. Em dezembro, autoridades australianas afirmaram que \"quadrilhas criminosas\" estavam utilizando ferramentas de IA, incluindo o Artex, para comprometer dados de milhões de australianos e prejudicar as operações de grandes empresas. Entre os alvos estavam bancos, lojas de materiais de construção, órgãos governamentais e a maior rede de supermercados do país.",
+          "completo": "Washington The New York Times Uma recente onda de ataques cibernéticos contra órgãos governamentais, empresas e infraestruturas críticas tem sido impulsionada por ferramentas de IA (inteligência artificial) que permitem a hackers invadir redes vulneráveis em poucas horas ou até mesmo minutos. Segundo especialistas, os danos causados por esses ataques ainda parecem ser, em muitos casos, limitados. O número de invasões, porém, tem crescido exponencialmente, sobretudo no último mês, à medida que essas ferramentas se tornam a principal arma de criminosos cibernéticos e hackers ligados a governos. No início de dezembro, o The New York Times noticiou que autoridades americanas acreditavam que hackers ligados à China haviam utilizado o Artex, uma ferramenta de IA cada vez mais empregada por criminosos cibernéticos, para invadir sistemas utilizados pela CIA, pelo FBI e pelo Departamento de Agricultura dos Estados Unidos. Hackers que falam mandarim também teriam utilizado o Artex para comprometer mais de 80 sites de órgãos governamentais federais, estaduais e municipais, incluindo tribunais federais, após explorar uma grave falha de segurança em sistemas da Microsoft, denominada NemesIIS. As informações são da Infrawatch, empresa britânica de segurança cibernética que monitora o tráfego na internet. Alex Stamos, diretor de segurança da informação da empresa de inteligência artificial Cognition, comparou a onda de invasões com ferramentas como o Artex a um \"banho de sangue\" digital. Dada a facilidade de rastrear muitos dos ataques realizados com o auxílio da IA, Stamos afirmou ter identificado um \"enorme número\" de empresas, escolas e hospitais afetados. \"No momento, há pouco impacto sobre as pessoas, mas uma enorme quantidade de dados privados e de propriedade intelectual está sendo roubada, e as consequências de longo prazo serão enormes\", afirmou Stamos. Segundo ele, os sistemas responsáveis pelos ataques operavam praticamente sem se ocultar, e a maior parte das atividades estava associada a endereços de IP localizados na China. Confira a seguir o que se sabe sobre o Artex e a onda de ataques cibernéticos impulsionados pela inteligência artificial. LEIA MAIS O QUE É O ARTEX? O Artex foi originalmente desenvolvido como uma ferramenta de inteligência artificial de código aberto voltada à segurança cibernética, embora especialistas rapidamente tenham descoberto que também poderia ser utilizado como uma poderosa arma. Lançado em julho na plataforma de compartilhamento de códigos GitHub por um desenvolvedor de software chinês, o Artex foi concebido para auxiliar equipes de segurança na coordenação de agentes de IA responsáveis por diversas tarefas destinadas a testar a segurança de redes. Hackers rapidamente passaram a utilizar a ferramenta e a modificar seu código para facilitar invasões cibernéticas. O software passou a permitir a automatização de etapas dos ataques, reduzindo significativamente o tempo necessário para superar as defesas de um sistema. Após uma série de ataques a bancos na Coreia do Sul associados ao Artex, o criador da ferramenta a retirou do GitHub na tentativa de impedir seu uso indevido. A essa altura, porém, milhares de versões modificadas já circulavam na internet e continuam a se disseminar. POR QUE OS ATAQUES ESTÃO AUMENTANDO AGORA? O avanço dos ataques está diretamente relacionado ao lançamento e à disseminação do Artex e de outras ferramentas de inteligência artificial de código aberto voltadas à segurança cibernética, que, nos últimos meses, se tornaram cada vez mais capazes de identificar e explorar falhas em softwares. Em meados do ano, empresas de segurança cibernética relatavam que os ataques realizados com o auxílio de IA ainda eram raros, frequentemente somando menos de dez ocorrências por mês. Agora, essas companhias relatam centenas de ataques. Em novembro, o FBI afirmou, em um alerta público, que a ferramenta permite que hackers \"com conhecimento técnico mínimo\" realizem ataques simultâneos contra diversos alvos. QUAL É O PODER DESSAS FERRAMENTAS? Ferramentas de IA utilizadas por hackers, como o Artex, ainda não são capazes de realizar ataques particularmente sofisticados. Sua principal vantagem está na capacidade de ampliar o número de alvos que podem ser atacados a partir de vulnerabilidades já conhecidas. Além disso, o Artex é fácil de utilizar, tem baixo custo operacional e funciona rapidamente, reduzindo o tempo necessário para invadir uma rede. Essas características, porém, também apresentam limitações. Segundo pesquisadores de segurança cibernética que acompanharam o desenvolvimento da ferramenta, uma particularidade dos ataques realizados com o Artex é que eles deixam muitos rastros. O caráter rudimentar e pouco discreto desses ataques tende a acionar os alertas de segurança dos sistemas visados. Isso frequentemente permite que as invasões sejam detectadas e combatidas antes que os hackers provoquem danos significativos. Ainda assim, a ferramenta é capaz de desencadear ond",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Ásia Pacífico encerra 2026 em alerta máximo após ataques cibernéticos com IA - Boa Informação",
+          "url": "https://boainformacao.com.br/2026/12/asia-pacifico-encerra-2026-em-alerta-maximo-apos-ataques-ciberneticos-com-ia",
+          "dominio": "boainformacao.com.br",
+          "data": "Sun, 27 Dec 2026 17:15:05 GMT",
+          "trecho": "Nesta semana de Natal, pelo menos 50 instituições financeiras terceirizadas na China enfrentaram ataques digitais assistidos por inteligência artificial. O episódio resultou em prejuízos financeiros expressivos para algumas das vítimas, com perdas estimadas em centenas de milhares de dólares. Este é o primeiro registro de onda de violência digital no país desde o final de setembro, período marcado pelo aumento global de ciberataques contra sistemas bancários impulsionados por IA.",
+          "completo": "Ataques cibernéticos com ajuda de inteligência artificial atingem centenas de empresas na China e se espalham pela Ásia-Pacífico Nesta semana de Natal, pelo menos 50 instituições financeiras terceirizadas na China enfrentaram ataques digitais assistidos por inteligência artificial. O episódio resultou em prejuízos financeiros expressivos para algumas das vítimas, com perdas estimadas em centenas de milhares de dólares. Este é o primeiro registro de onda de violência digital no país desde o final de setembro, período marcado pelo aumento global de ciberataques contra sistemas bancários impulsionados por IA. Vulnerabilidades nos sistemas de gestão O foco dos incidentes recaiu sobre softwares de planejamento de recursos empresariais (ERP), essenciais para administração financeira e contábil das companhias. As empresas atacadas dependem de plataformas fornecidas por gigantes como Kingdee e Yony, além de utilizarem conexões diretas com instituições bancárias para processar pagamentos. A teoria predominante é que invasores exploram essas interfaces corporativas para executar transações não autorizadas. Ainda não se confirmou se falhas intrínsecas no próprio código do software foram a porta de entrada ou quais ferramentas específicas de IA foram empregadas pelos crimes. Diante da gravidade dos fatos, as autoridades financeiras chinesas já solicitaram, na semana passada, o fortalecimento imediato das medidas de segurança cibernética nas instituições do setor. Efeito cascata: incidentes em outros países da região O cenário de insegurança digital transcendeu a China, afetando toda a região da Ásia-Pacífico. Governos, bancos e prestadores de saúde no Japão, Coreia do Sul, Singapura e Austrália divulgam dados que impactam diversos setores além do financeiro. O caso japonês No Japão, dois incidentes ocorreram simultaneamente no dia 25 de dezembro. A Agência Digital do país alertou que uma falha na plataforma Mynaportal, usada para serviços públicos online, poderia ter exposto dados sensíveis de 300 mil cidadãos, incluindo números de identificação nacional e contas bancárias. Paralelamente, o Japan Post Bank retirou seu site de transferências internacionais do ar após descobrir que informações de clientes estavam comprometidos, embora o banco tenha afirmado não haver constatação de saques indevidos. A Coreia do Sul sob ataque Na Coreia do Sul, as autoridades alfandegárias confirmaram em 25 de dezembro que um suposto ciberataque com suporte de IA poderia ter contaminado os dados pessoais de cerca de 860 mil viajantes. Na véspera de Natal, a estatal KEPCO notificou uma violação em novembro que revelou mais de 460 documentos necessários, entre eles seis conjuntos de arquivos militares ligados a um projeto de infraestrutura com a Força Aérea do país. A Universidade Yonsei também anunciou em 24 de dezembro um vazamento envolvendo registros pessoais, como números de identificação governamental, dados bancários e informações sobre serviço militar. Singapura e Austrália Em Singapura, uma violação no sistema de gestão de relacionamento com clientes do provedor NHG Health e da empresa Synapxe expôs dados pessoais de aproximadamente 1,1 milhão de pessoas em 24 de dezembro. Segundo as organizações, registros médicos e detalhes financeiros intactos. O ministro da saúde admitiu a possibilidade de que a inteligência artificial tenha sido usada no ataque, mas o envolvimento direto das tecnologias ainda não foi confirmado oficialmente. A Austrália também enfrentou desdobramentos de ataques ocorridos no início do mês. A empresa Australia Post informou em 23 de dezembro que dados roubados de clientes foram encontrados à venda em mercados digitais ilegais. Com informações do Techcrunch",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Bancos da Ásia cancelam folga de Natal para conter onda de hackers com IA | Painel Político",
+          "url": "https://painelpolitico.com/bancos-asia-cancelam-folga-natal-hackers-ia",
+          "dominio": "painelpolitico.com",
+          "data": "Thu, 24 Dec 2026 16:51:11 GMT",
+          "trecho": "Bancos da Ásia cancelam folga de Natal para conter onda de hackers com IA 📋 Em resumo ▾ Em outros, como nas Filipinas, o próprio banco central atribui parte das interrupções a ataques reforçados por IA. É a mesma fronteira que o Painel marcou hoje no caso francês: no Crédit Mutuel Arkéa, a IA ainda é hipótese do presidente do banco, enquanto a defesa asiática já está sendo reorganizada como se o adversário tivesse ganhado velocidade. Singapura sobe o alerta e cobra os conselhos Singapura foi o sinal mais duro. [...] A própria carta ressalva que muitos incidentes recentes nasceram de fraquezas conhecidas, como software sem atualização e controle de acesso fraco. Tabela do plantão de Natal nos bancos da Ásia: Singapura colocou o setor financeiro em alerta reforçado; Hong Kong mandou manter equipes de plantão e contingência pronta; nas Filipinas, o banco central atribui parte das interrupç",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Rajat Soni critica quem vendeu Bitcoin para aplicar em depósitos bancários em meio a onda de ataques cibernéticos em 2026 | OneBullEx",
+          "url": "https://www.onebullex.com/pt-br/news/articles/rajat-soni-cfa-charterholder-says-bank-accounts-face-bigger-hack-risk-than-bitcoin-amid-2026-cyberattacks",
+          "dominio": "onebullex.com",
+          "data": "Sun, 27 Dec 2026 09:35:38 GMT",
+          "trecho": "Quais bancos e regiões estão enfrentando a onda de ataques cibernéticos de 2026 A onda de ataques cibernéticos que Soni menciona está documentada em várias regiões. A empresa de cibersegurança Group-IB relatou que intrusões impulsionadas por IA atingiram 10 bancos e 16 empresas de pagamento desde setembro de 2026, segundo uma reportagem. O mesmo noticiário indica que os ataques visaram a infraestrutura financeira dos EUA, com vários megabancos avaliando que a China e outros atores estatais estavam por trás da campanha, conforme noticiou o The Wall Street Journal. [...] O Chase disse posteriormente que fornecedores terceirizados foram alvo de um ataque cibernético. A Coreia do Sul enfrentou uma onda paralela. Em outubro de 2026, uma série de ataques cibernéticos suspeitos de assistência por IA contra 16 instituições financeiras sul-coreanas expôs aproximadamente 100.000 registros de clien",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Onda global de ataques cibernéticos com IA coloca bancos em alerta",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRGVqYjdKV3YxVGNMcTc3bEkxVmpUOFhvU2hneTNFU0s0MnhiVjNzZ1Z3VmFxek5KUWlISzItM183SS1uT1lSMS0wTnBxNGFTeGhoZFg1a3d5S1o2el8zN0Rtc3RrWnlfZFR0UTVIT29HWGdPUjR1R05yZGxIWlNoaFIwdWxWWFRlUEUyRmpCZ3RoRjNJNjZBc1lsenE2LTZ1UnRkctIBqgFBVV95cUxNOUF3WDYydVJoTk10Z0pRR1NZdC1FajVVVmxSWUV5VzNoRGxoRUJrMmFDbVJtb2hVbExYdU5uYzktWXlQZDkxdkF4OGRsa0RINVJ0czFsTWZiVWJMQ0RJNGg0bl9pUDVCakR0amxRRWViSWRfNmNvdzlVcUJ6NXBmNG5TeVRyeVRfUTVDbkNmSDNEbm1rTzg2Y1pBd2RqODNlTXctQWRhUXgtUQ?oc=5",
+          "dominio": "infomoney.com.br",
+          "data": "2026-12-27",
+          "trecho": "Onda global de ataques cibernéticos com IA coloca bancos em alerta",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Ataques hackers com IA disparam e acendem alerta global no setor bancário",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNY2xHZFNlVUEyVml2RExTcUs5OUVTX1FqWjh6SDNwUm41dlQzTVhyb1pNMVdIcmxsNy1qaEplWVFiaVVSZVplR0lsNnNaMGFIdmRNY2dndG5VUlJjSlZ2c0lKbXBpdllRc3lpbElqTlUyenNuYkdRYVRJTmVOMHpUX3pCZlRkSXRVNmRxWTBEZXlvUVJLZnhhSERvMThpcWhNX3I2TVJzaWgyaWIxbFVfb3VJQlRHaVM5QWs0bkI4bGtaUHVSSzJMU3Z1VlEwZWJ1VWQtVlNpdktVaXM?oc=5",
+          "dominio": "timesbrasil.com.br",
+          "data": "2026-12-27",
+          "trecho": "Ataques hackers com IA disparam e acendem alerta global no setor bancário",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Invasão da Baía dos Porcos, charutos envenenados e máfia: EUA têm histórico de tentativas de derrubar regime de Cuba",
+      "veiculo": "g1 Mundo",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/28/invasao-da-baia-dos-porcos-charutos-envenenados-e-mafia-eua-tem-historico-de-tentativas-de-derrubar-regime-de-cuba.ghtml",
+      "assunto": "Histórico de tentativas dos EUA contra o regime de Cuba",
+      "editoria": "mundo",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O governo dos Estados Unidos tem intensificado a pressão e avaliado opções, incluindo possível ação militar ou clandestina, contra o regime de Cuba em 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "UOL",
+              "g1"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "Moradores em Havana relatam apreensão diante dos rumores e das ameaças de uma possível intervenção militar americana.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "UOL"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O presidente Donald Trump afirmou que deve tomar uma decisão sobre Cuba nas próximas duas semanas.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "UOL"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Os Estados Unidos mantêm desde janeiro um bloqueio ao fornecimento de petróleo para Cuba após a captura do ditador venezuelano Nicolás Maduro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "tvsimbrasil.com.br",
+              "g1"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "Moradores de Cuba vivem clima de apreensão em meio a rumores e notícias de que os Estados Unidos intensificam preparativos e avaliam uma possível ação militar para derrubar o regime cubano, agravando a crise humanitária decorrente do bloqueio de petróleo.",
+        "ressalvas": "Autoridades americanas não confirmaram oficialmente nenhum plano iminente de invasão, e o presidente Donald Trump afirmou anteriormente que busca evitar ações imediatas ou que prefere uma transição amigável.",
+        "lados": "O governo dos EUA e o presidente Donald Trump justificam as pressões afirmando que Havana apoia governos hostis e é ineficiente; por outro lado, cidadãos cubanos e entidades como a ONU apontam que o bloqueio americano agrava severamente a crise humanitária e gera escassez de alimentos e energia na ilha.",
+        "data_do_fato": "24/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, sustentada por veículos de imprensa confiáveis, relata fatos atuais sobre a escalada de tensões entre EUA e Cuba em dezembro de 2026 e preenche todos os requisitos do padrão de checagem.",
+        "ajustes": [
+          "rebaixei \"Moradores em Havana relatam apreensão diante dos r…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Cuba sob pressão: Relembre as intervenções dos EUA na ilha desde 1898 | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/cuba-sob-pressao-relembre-as-intervencoes-dos-eua-na-ilha-desde-1898",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Tue, 22 Dec 2026 08:00:33 GMT",
+          "trecho": "Cuba sob pressão: Relembre as intervenções dos EUA na ilha desde 1898 Em resposta, os EUA impuseram o primeiro embargo econômico e cortaram relações diplomáticas. Pressionado e em busca de apoio financeiro e militar, o líder cubano passou a se aproximar da União Soviética. Diante do temor de ter um aliado dos soviéticos a menos de 150 quilômetros da Flórida, a CIA desenhou um plano ainda no governo de Dwight Eisenhower para derrubar o regime. Quando John F. Kennedy assumiu a Casa Branca, acabou herdando a operação já em andamento. [...] A estratégia era agravar a crise interna de Cuba até estimular uma revolta popular e, assim, derrubar o regime cubano. A operação contou com ações clandestinas como, por exemplo, agentes infiltrados e grupos de exilados que passaram a realizar sabotagens econômicas, incêndios em plantações de açúcar e ataques a instalações industriais. [...] Muitas dessas",
+          "completo": "Cuba sob pressão: Relembre as intervenções dos EUA na ilha desde 1898 Com novo planejamento militar em curso no Pentágono e cerco energético à ilha, entenda histórico de interferências, invasões e sanções que marcam a relação entre os dois países Mariana Suzuki, da CNN Brasil Vista das bandeiras de Cuba e dos EUA ao lado da Embaixada dos EUA em Havana A cerca de 150 quilômetros da costa da Flórida, Cuba ocupa um lugar central na política externa dos Estados Unidos há mais de um século. Da intervenção militar de 1898 às sanções energéticas e ao planejamento militar em 2026, a relação entre Washington e Havana é marcada por disputas de soberania, operações secretas e crises que já levaram o mundo à beira de uma guerra nuclear. A \"peça-mãe\" de 1898 No final do século 19, Cuba era uma das últimas colônias da Espanha nas Américas e os cubanos travavam, desde 1895, uma guerra por independência. Os Estados Unidos acompanhavam o conflito de perto, movidos por interesses econômicos e estratégicos, já que a ilha ficava em uma posição-chave no Caribe. Na época, a imprensa de Nova York também pressionava o governo americano a intervir, publicando relatos sensacionalistas sobre a repressão espanhola contra civis cubanos. O estopim veio em 15 de fevereiro de 1898, quando o encouraçado americano USS Maine, enviado ao porto de Havana supostamente para proteger cidadãos e interesses dos EUA, explodiu e afundou, matando mais de 260 tripulantes. Mesmo sem provas conclusivas sobre a causa da explosão — investigações décadas depois apontaram que ela provavelmente foi causada por um incêndio interno em um depósito de carvão —, os EUA declararam guerra à Espanha em abril com o slogan \"Remember the Maine!\". O conflito durou cerca de dez semanas e terminou com a vitória dos EUA, que possuíam uma marinha moderna contra um império espanhol já enfraquecido. Pelo Tratado de Paris, assinado em dezembro de 1898, a Espanha abriu mão de Cuba e cedeu Porto Rico, Guam e as Filipinas aos EUA. Porém, os líderes da independência cubana foram excluídos das negociações de paz em Paris. Washington estabeleceu uma ocupação militar direta que perdurou até 1902. Emenda Platt e as ocupações Com o fim da Guerra Hispano-Americana em 1898, os EUA enfrentaram um dilema: como retirar suas tropas de Cuba sem perder o controle de um território tão estratégico? Antes mesmo de entrar em conflito, o Congresso americano havia prometido não anexar formalmente a ilha. A saída veio em 1901, enquanto os cubanos redigiam sua primeira Constituição. O Congresso dos EUA aprovou a Emenda Platt e impôs que as tropas americanas só deixariam o país se o texto fosse incluído na nova Carta cubana. Pressionados pela ameaça de uma ocupação, os constituintes de Cuba cederam. A medida proibia Cuba de transferir território para qualquer potência que não fosse os EUA e limitava sua capacidade de negociar tratados. Além disso, dava aos EUA o direito de intervir militarmente sempre que julgassem necessário e obrigava Havana a arrendar ou vender áreas para bases navais americanas, o que deu origem à base de Guantánamo. Apoiados nessa regra, os norte-americanos enviaram tropas e ocuparam Cuba diversas vezes, como ocorreu entre 1917 e 1922, com a Intervenção do Açúcar, para conter agitações políticas e proteger negócios americanos. A Emenda Platt só foi revogada em 1934, mas o acordo que a substituiu manteve intacto o controle dos EUA sobre a base de Guantánamo. O ressentimento deixado por décadas de interferência política e domínio econômico alimentou o nacionalismo que, anos mais tarde, abriu caminho para a Revolução Cubana de 1959, liderada por Fidel Castro. 65 anos da invasão da Baía dos Porcos A crise que levou à invasão começou com a Revolução Cubana, em janeiro de 1959. Na época, Cuba era governada há anos por Fulgencio Batista, ditador apoiado pelos Estados Unidos que garantiu grandes vantagens às empresas americanas na ilha. Após anos de guerrilha, Fidel Castro derrubou Batista e assumiu o poder com amplo apoio popular. Fidel promoveu uma reforma agrária e nacionalizou refinarias de petróleo, bancos e indústrias americanas em Cuba. Em resposta, os EUA impuseram o primeiro embargo econômico e cortaram relações diplomáticas. Pressionado e em busca de apoio financeiro e militar, o líder cubano passou a se aproximar da União Soviética. Diante do temor de ter um aliado dos soviéticos a menos de 150 quilômetros da Flórida, a CIA desenhou um plano ainda no governo de Dwight Eisenhower para derrubar o regime. Quando John F. Kennedy assumiu a Casa Branca, acabou herdando a operação já em andamento. Recém-empossado, o presidente não queria parecer \"fraco\" diante da expansão comunista nem recuar de um plano aprovado por seu antecessor, sobretudo após ter criticado o governo anterior durante a campanha justamente por \"perder\" Cuba. Ao mesmo tempo, Kennedy temia que uma intervenção aberta dos Estados Unidos manchasse a imagem americana no mundo e provocasse uma retaliação da União Soviética",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Cuba vive clima de apreensão diante de rumores sobre ataque dos EUA",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/24/cuba-vive-clima-de-apreensao-diante-de-rumores-sobre-ataque-dos-eua.htm",
+          "dominio": "noticias.uol.com.br",
+          "data": "Thu, 24 Dec 2026 22:16:00 GMT",
+          "trecho": "Cuba vive clima de apreensão diante de rumores sobre ataque dos EUA Unidos contra a ilha, após uma série de reportagens na imprensa americana indicar que governo de Donald Trump estaria intensificando preparativos e avaliando opções para possíveis ataques. Embora autoridades americanas não tenham confirmado nenhum plano, diversos veículos de comunicação noticiaram nos últimos dias que Washington avalia intensificar derrubar o governo comunista cubano por meio de uma intervenção militar. Os relatos têm provocado ansiedade e confusão nas ruas de Havana. [...] \"Estamos procurando qualquer maneira de evitar uma guerra em nosso país\", afirmou Yasel Gonzalez, de 45 anos. Campanha de pressão dos EUA desestrutura a vida cotidiana em Cuba Cuba e Estados Unidos são adversários geopolíticos históricos. Há décadas, Washington busca desestabilizar o governo comunista da ilha por meio de pressões fina",
+          "completo": "Cuba vive clima de apreensão diante de rumores sobre ataque dos EUA Cuba vive clima de apreensão diante de rumores sobre ataque dos EUA - Rumores sobre preparativos americanos para uma possível ação militar contra o regime cubano geram clima de incerteza na ilha, que sofre crise humanitária em meio à intensificação de pressão dos EUA.Na véspera do Natal, moradores da capital cubana, Havana, estão apreensivos diante da possibilidade de uma iminente ação militar dos Estados Unidos contra a ilha, após uma série de reportagens na imprensa americana indicar que governo de Donald Trump estaria intensificando preparativos e avaliando opções para possíveis ataques. Embora autoridades americanas não tenham confirmado nenhum plano, diversos veículos de comunicação noticiaram nos últimos dias que Washington avalia intensificar derrubar o governo comunista cubano por meio de uma intervenção militar. Os relatos têm provocado ansiedade e confusão nas ruas de Havana. \"É praticamente impossível saber se alguma coisa pode acontecer\", disse Alexis Vidal, de 26 anos, morador de Havana. \"Não sabemos nada com certeza.\" O jornal The New York Times informou nesta semana que os Estados Unidos estão intensificando os preparativos para uma possível operação militar ou clandestina em Cuba, que poderia incluir ataques aos estoques de drones militares do regime cubano. EUA e Cuba intensificam preparativos militares As Forças Armadas americanas realizaram nesta semana uma série de exercícios marítimos e anfíbios no Caribe, inclusive nas proximidades da base naval dos Estados Unidos na Baía de Guantánamo, em Cuba. Enquanto isso, o governo cubano afirmou ter atualizado seus planos de defesa e intensificado os preparativos militares diante da possibilidade de ataques aéreos americanos ou outras ofensivas. Um funcionário do Departamento de Defesa dos Estados Unidos afirmou que a movimentação de tropas americanas para treinamentos e exercícios \"faz parte da rotina de manutenção da prontidão militar\" e que o departamento \"está preparado para executar qualquer missão determinada pelo comandante em chefe\". Em entrevista ao site Politico na terça-feira (22/12), Trump minimizou a possibilidade de uma ação militar imediata. No entanto, na quinta-feira, Trump afirmou que deve tomar uma decisão nas \"próximas duas semanas\". Após um ano de campanha econômica de \"pressão máxima\" promovida pelo governo Trump, a ilha já enfrenta uma crise humanitária que, segundo os cubanos, poderia se agravar drasticamente com qualquer intervenção militar americana. \"Estamos procurando qualquer maneira de evitar uma guerra em nosso país\", afirmou Yasel Gonzalez, de 45 anos. Campanha de pressão dos EUA desestrutura a vida cotidiana em Cuba Cuba e Estados Unidos são adversários geopolíticos históricos. Há décadas, Washington busca desestabilizar o governo comunista da ilha por meio de pressões financeiras. No passado, isso incluiu até operações clandestinas como tentativas de assassinato do ex-ditador cubano Fidel Castro. A ameaça de uma operação militar americana contra Cuba aumentou no início deste ano, quando forças especiais dos Estados Unidos capturaram o ditador venezuelano Nicolás Maduro, em janeiro. Maduro era o principal aliado do regime cubano. Após a deposição de Maduro, Washington impôs um severo bloqueio ao fornecimento de petróleo para Cuba. Autoridades americanas previram que a medida provocaria a queda do governo cubano em poucos meses. O regime, porém, tem se mantido no poder, apesar de fragilizado. Enquanto isso, o bloqueio petrolífero desestruturou profundamente a vida cotidiana em Cuba, deixando a grande maioria dos 9 milhões de habitantes que ainda permanecem no país exausta, desempregada e, frequentemente, passando fome. A disparada dos preços, impulsionada pelo rápido aumento dos custos dos combustíveis, obrigou muitos cubanos a sobreviver com apenas uma ou duas refeições por dia. O transporte público entrou em colapso. Os hospitais são cada vez mais obrigados a funcionar sem eletricidade e com medicamentos escassos. A Organização das Nações Unidas (ONU) classificou o bloqueio americano ao fornecimento de combustíveis como ilegal e uma violação dos direitos humanos. A entidade também alertou repetidamente para o agravamento da crise humanitária, à medida que diminuem os estoques de eletricidade, combustíveis, água e alimentos. Já o governo Trump responsabiliza as autoridades cubanas pelos problemas enfrentados pelo país, classificando a administração da ilha como incompetente e corrupta. Alguns cubanos questionam se ações dos EUA não passam de ameaças Muitos cubanos afirmam que a situação atual se tornou insustentável. \"Como cidadãos, estamos exigindo, precisamos de uma mudança neste país, porque estamos realmente vivendo coisas horríveis\", disse Katiuska Portoundo, de 38 anos. No entanto, os meses de incerteza também fizeram com que muitos cubanos se tornassem indiferentes à sucessão de notícias sobre uma possível intervenção. Alguns manifestaram d",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Do açúcar ao petróleo: Como os EUA apertaram cerco econômico a Cuba em seis décadas | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/do-acucar-ao-petroleo-como-os-eua-apertaram-cerco-economico-a-cuba-em-seis-decadas",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Mon, 21 Dec 2026 11:23:00 GMT",
+          "trecho": "Do açúcar ao petróleo: Como os EUA apertaram cerco econômico a Cuba em seis décadas O governo americano adotou várias ações para restringir o acesso cubano a combustíveis e pressionar seus parceiros comerciais. Na prática, o conjunto de iniciativas passou a operar como um cerco energético, ampliando os efeitos de uma política de isolamento que já era uma das mais duradouras da história. Início do embargo comercial As primeiras restrições econômicas foram impostas em 1960, pouco depois da Revolução Cubana, que levou Fidel Castro ao poder, em janeiro de 1959. [...] Um dos principais marcos da ampliação do embargo ocorreu em 1996, durante o governo de Bill Clinton, com a aprovação da Lei Helms-Burton, oficialmente chamada de Lei da Liberdade e Solidariedade Democrática de Cuba. A legislação consolidou as principais restrições econômicas contra a ilha e limitou a capacidade do presidente nor",
+          "completo": "Do açúcar ao petróleo: Como os EUA apertaram cerco econômico a Cuba em seis décadas Embargo iniciado na década de 1960 foi ampliado por leis ao longo das décadas e ganhou novas restrições em 2026, dificultando o fornecimento de petróleo à ilha Beatriz Oliveira, da CNN Brasil Carros passam por bandeiras cubana e americana ao lado da Embaixada dos EUA em Havana, Cuba O embargo econômico dos Estados Unidos a Cuba atravessa mais de seis décadas de disputas políticas e diplomáticas entre os dois países. Criada em meio à Guerra Fria, a política de restrições comerciais e financeiras começou a ser estruturada em 1960, foi formalizada pelo governo de John F. Kennedy em 1962 e ganhou novos instrumentos ao longo dos anos, independentemente das mudanças de comando na Casa Branca. Em 2026, sob o segundo governo de Donald Trump, a pressão ganhou uma nova dimensão. Além das sanções tradicionais, Washington passou a mirar o fornecimento internacional de petróleo à ilha, dificultando o acesso a um insumo essencial para a geração de energia, o transporte e o fornecimento de serviços básicos. O governo americano adotou várias ações para restringir o acesso cubano a combustíveis e pressionar seus parceiros comerciais. Na prática, o conjunto de iniciativas passou a operar como um cerco energético, ampliando os efeitos de uma política de isolamento que já era uma das mais duradouras da história. Início do embargo comercial As primeiras restrições econômicas foram impostas em 1960, pouco depois da Revolução Cubana, que levou Fidel Castro ao poder, em janeiro de 1959. A aproximação do novo governo cubano com a União Soviética e a nacionalização de empresas estrangeiras, incluindo companhias norte-americanas, deterioraram as relações com Washington. Em resposta, o então presidente Dwight Eisenhower reduziu a compra de açúcar cubano pelos EUA, uma das principais fontes de receita do país, e impôs restrições a exportações norte-americanas. Em janeiro de 1961, os dois países romperam relações diplomáticas. No ano seguinte, em fevereiro de 1961, Kennedy assinou a Proclamação 3447, que formalizou o embargo comercial. A medida entrou em vigor em 7 de fevereiro e proibiu a importação de produtos de origem cubana, além de manter restrições às exportações dos EUA para a ilha. Em março daquele ano, o governo norte-americano ampliou as bases legais da política, que passou a se apoiar também na Lei de Comércio com o Inimigo, de 1917. O embargo deixou de ser apenas uma restrição bilateral ao comércio e passou a envolver um conjunto de regras sobre transações financeiras, investimentos e relações comerciais com Cuba. Empresas e cidadãos norte-americanos ficaram sujeitos a limitações para negociar com o país, enquanto instituições estrangeiras também passaram a enfrentar riscos ao realizar operações que envolvessem interesses dos EUA. Um dos principais marcos da ampliação do embargo ocorreu em 1996, durante o governo de Bill Clinton, com a aprovação da Lei Helms-Burton, oficialmente chamada de Lei da Liberdade e Solidariedade Democrática de Cuba. A legislação consolidou as principais restrições econômicas contra a ilha e limitou a capacidade do presidente norte-americano de suspender unilateralmente o embargo. A partir dali, uma eventual mudança na política de sanções passou a depender também do Congresso dos EUA. Outro ponto importante foi a ampliação dos efeitos da legislação para além do território norte-americano. A lei criou mecanismos para permitir que cidadãos e empresas norte-americanas processassem companhias estrangeiras que utilizassem propriedades nacionalizadas pelo governo cubano após a revolução. A disposição, conhecida como Título III, também abriu espaço para restrições de entrada nos EUA de pessoas envolvidas nessas operações e seus familiares. A medida foi reativada em 2019, durante o primeiro mandato de Trump. A decisão ampliou os riscos jurídicos para empresas estrangeiras que mantivessem negócios relacionados a propriedades reivindicadas por cidadãos norte-americanos. Com isso, o embargo passou a produzir efeitos também sobre companhias de outros países, que precisavam considerar as possíveis consequências de suas relações comerciais com Cuba para seus negócios no mercado norte-americano. Obama e a retomada das restrições Após décadas de isolamento diplomático, uma das principais tentativas de mudança na relação entre Washington e Havana ocorreu em dezembro de 2014, quando o então presidente Barack Obama anunciou uma aproximação com Cuba. O movimento abriu caminho para retomada das relações diplomáticas, oficializada em julho de 2015, e para flexibilização de restrições relacionadas a viagens, remessas, comércio, telecomunicações e serviços financeiros. Em maio de 2015, o governo norte-americano também retirou Cuba da lista de países patrocinadores do terrorismo, classificação que estava em vigor desde 1982. Apesar da aproximação entre os países, o embargo não foi encerrado. As principais restrições estavam incorporadas à l",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Rubio diz que EUA vão acelerar mudança de regime em Cuba | TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/21/rubio-diz-eua-vao-acelerar-mudanca-regime-cuba",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "Mon, 21 Dec 2026 13:21:43 GMT",
+          "trecho": "Como o cerco a Cuba cresceu em seis décadas O embargo dos Estados Unidos a Cuba soma mais de seis décadas e foi montado em camadas. Começou em 1960, quando o presidente Dwight Eisenhower reduziu a compra do açúcar cubano, principal fonte de receita da ilha, logo após a Revolução Cubana de 1959. O presidente John F. Kennedy formalizou o bloqueio em fevereiro de 1962, pela Proclamação 3447. A medida proibiu a importação de produtos cubanos e ampliou as restrições às exportações americanas. [...] Em 2026, sob o segundo mandato de Trump, a pressão ganhou uma nova frente: o fornecimento internacional de petróleo à ilha. Washington impôs um bloqueio petrolífero a Cuba em janeiro e ameaçou sanções a países que abastecessem a ilha, segundo a Infobae. O problema se agravou depois que a operação militar dos EUA em Caracas, em 3 de janeiro, interrompeu o fornecimento de petróleo que a Venezuela man",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "EUA e Cuba: O que explica a escalada de tensões e ameaças? | G1",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/24/por-que-as-tensoes-entre-eua-e-cuba-estao-crescendo-agora.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Thu, 24 Dec 2026 18:51:26 GMT",
+          "trecho": "O que dizem os EUA? Em uma ordem executiva publicada em janeiro, o presidente americano alegou que Havana apoiava governos hostis, como os da Rússia e do Irã, e compartilhava recursos de defesa e inteligência com a China. Desde então, Trump tem feito ameaças recorrentes ao governo cubano, sem descartar a possibilidade de uma intervenção militar. \"Eles não têm dinheiro\", afirmou Trump em fevereiro. \"Eles não têm nada agora, mas estão conversando conosco, e talvez tenhamos uma tomada de poder amigável em Cuba.\" [...] \"Cuba é a próxima\", afirmou Trump durante um discurso em Miami, em março, após elogiar as operações militares americanas na Venezuela e no Irã. O que os EUA têm feito na região? Desde janeiro, Washington mantém um bloqueio de petróleo contra Cuba, ameaçando impor tarifas aos países que fornecem combustível à ilha. O governo americano também adotou sanções adicionais contra aut",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "IA já influencia a decisão de pagar por serviço ou procurar médico",
+      "veiculo": "UOL Economia",
+      "link": "https://economia.uol.com.br/colunas/aline-sordili/2026/12/28/ia-ja-influencia-a-decisao-de-pagar-por-servico-ou-procurar-medico.htm",
+      "assunto": "Inteligência Artificial já influencia decisões de saúde e médicas",
+      "editoria": "saúde e ciência",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A inteligência artificial já influencia decisões de saúde e a busca por serviços médicos, segundo análises e reportagens.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              6,
+              7
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "medicinasa.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "78% dos médicos brasileiros já utilizam inteligência artificial na prática clínica, conforme estudo da Afya em parceria com o Conexa Research Center.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "segs.com.br",
+              "esbrasil.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "A inteligência artificial já influencia decisões de saúde e a busca por serviços médicos, com 78% dos médicos brasileiros utilizando a tecnologia na prática clínica.",
+        "ressalvas": "A manchete é de um artigo de opinião (coluna), e as matérias apontam que a IA atua como apoio, mantendo o ato médico sob responsabilidade do profissional humano.",
+        "lados": "",
+        "data_do_fato": "28/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente respaldado por dados de pesquisas citados nas matérias e confirmado pelas manchetes e contexto fornecidos.",
+        "ajustes": [
+          "rebaixei \"78% dos médicos brasileiros já utilizam inteligênc…\" (só 0 veículo reconhecido entre segs.com.br, esbrasil.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Inteligência artificial acelera o desenvolvimento de dispositivos médicos e já integra a rotina de 78% dos médicos brasileiros | SEGS Portal Nacional de Seguros, Saúde, Info, Ti, Educação",
+          "url": "https://www.segs.com.br/info-ti/461620-inteligencia-artificial-acelera-o-desenvolvimento-de-dispositivos-medicos-e-ja-integra-a-rotina-de-78-dos-medicos-brasileiros",
+          "dominio": "segs.com.br",
+          "data": "Tue, 22 Dec 2026 21:21:12 GMT",
+          "trecho": "Segundo o estudo \"Panorama do Uso de IA em Saúde: Perspectivas do Médico e do Paciente\", realizado pelo Research & Innovation Center da Afya em parceria com o Conexa Research Center, que ouviu 551 médicos e 511 pacientes. 78% dos médicos brasileiros já utilizam inteligência artificial na prática clínica, principalmente para pesquisa de medicamentos, apoio à decisão clínica e atualização científica. Da pesquisa ao paciente: IA acelera a inovação antes mesmo do primeiro protótipo [...] Dos bastidores para a prática clínica Os avanços obtidos durante o desenvolvimento já começam a ser percebidos na prática clínica. Em alguns casos, a IA pode auxiliar na definição de parâmetros terapêuticos, reduzir a variabilidade na configuração dos equipamentos e oferecer suporte à tomada de decisão clínica, sempre respaldada por validação científica e supervisão profissional. [...] Essa evolução acompanh",
+          "completo": "Inteligência artificial acelera o desenvolvimento de dispositivos médicos e já integra a rotina de 78% dos médicos brasileiros Imagem: Magnific Imagem: Magnific Tecnologia passa a redesenhar também os processos de pesquisa e desenvolvimento Enquanto boa parte do debate sobre inteligência artificial na saúde está concentrada no atendimento ao paciente, uma transformação igualmente relevante acontece nos bastidores da inovação. Hoje, algoritmos participam do desenvolvimento de dispositivos médicos desde as primeiras etapas de pesquisa, ajudando pesquisadores a projetar, simular, testar e aperfeiçoar tecnologias antes mesmo da construção dos primeiros protótipos. Também conseguem antecipar riscos, reduzir etapas de desenvolvimento e acelerar processos que antes dependiam exclusivamente de testes laboratoriais ou clínicos. Essa transformação já mobiliza os órgãos reguladores. Em 2025, o Food and Drug Administration (FDA), agência reguladora dos Estados Unidos, publicou a minuta de diretriz Artificial Intelligence-Enabled Device Software Functions: Lifecycle Management and Marketing Submission Recommendations, primeira diretriz abrangente voltada ao ciclo completo de desenvolvimento de dispositivos médicos com inteligência artificial. A publicação reúne recomendações para desenvolvimento, documentação, validação e monitoramento dessas tecnologias ao longo de todo o seu ciclo de vida, da concepção dos modelos ao acompanhamento pós-comercialização, refletindo uma nova forma de avaliar dispositivos que podem evoluir continuamente. No Brasil, o Conselho Federal de Medicina publicou, em fevereiro de 2026, a resolução nº 2.454, que normatiza o uso da inteligência artificial na medicina e estabelece normas para as práticas apoiadas por IA na área da medicina, com o objetivo de promover o desenvolvimento tecnológico e a eficiência dos serviços médicos de modo seguro, transparente e ético. Os avanços na pesquisa caminham em paralelo à adoção crescente da IA pelos profissionais de saúde. Segundo o estudo \"Panorama do Uso de IA em Saúde: Perspectivas do Médico e do Paciente\", realizado pelo Research & Innovation Center da Afya em parceria com o Conexa Research Center, que ouviu 551 médicos e 511 pacientes. 78% dos médicos brasileiros já utilizam inteligência artificial na prática clínica, principalmente para pesquisa de medicamentos, apoio à decisão clínica e atualização científica. Da pesquisa ao paciente: IA acelera a inovação antes mesmo do primeiro protótipo Muito antes de chegar ao produto final, a inteligência artificial já faz parte da engenharia e da pesquisa aplicada. Modelos computacionais analisam grandes volumes de dados, simulam milhares de cenários em poucas horas e permitem testar virtualmente diferentes configurações antes da fabricação dos primeiros protótipos. Isso amplia a capacidade de análise das equipes, reduz etapas do desenvolvimento e direciona os estudos experimentais para as alternativas mais promissoras. Segundo a Profa. Dra. Luciana Almeida-Lopes, pesquisadora e presidente da Fundação Nupen e consultora da DMC Group, essa mudança amplia significativamente a capacidade de pesquisa das equipes. \"A inteligência artificial não substitui a pesquisa científica nem os estudos clínicos. Ela acelera etapas extremamente complexas do desenvolvimento, permitindo que pesquisadores explorem um número muito maior de possibilidades antes mesmo da construção do primeiro protótipo.\" Dos bastidores para a prática clínica Os avanços obtidos durante o desenvolvimento já começam a ser percebidos na prática clínica. Em alguns casos, a IA pode auxiliar na definição de parâmetros terapêuticos, reduzir a variabilidade na configuração dos equipamentos e oferecer suporte à tomada de decisão clínica, sempre respaldada por validação científica e supervisão profissional. \"A inteligência artificial consegue organizar um volume enorme de informações e transformá-las em suporte para a prática clínica. O ganho está em tornar processos complexos mais consistentes e previsíveis, preservando o protagonismo do profissional na definição da conduta”, destaca Luciana. Dispositivos inteligentes exigem uma nova lógica regulatória A incorporação da inteligência artificial também muda a lógica de desenvolvimento dos dispositivos médicos. Diferentemente das tecnologias convencionais, sistemas baseados em IA podem evoluir ao longo do tempo, incorporando novas evidências e aperfeiçoamentos sempre que houver validação técnica e respaldo regulatório. Essa característica exige uma mudança de perspectiva da indústria e dos órgãos reguladores, que passam a acompanhar não apenas a aprovação inicial do dispositivo, mas também seu desempenho durante toda a vida útil. \"O desafio não é fazer o algoritmo aprender mais. É garantir que cada evolução da tecnologia continue respaldada por evidências científicas e mantenha o mesmo padrão de segurança esperado para qualquer dispositivo médico”, explica a especialista. A mudança ajuda a explicar a publicação d",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Inteligência artificial em 2027: a saúde entra em uma nova era de transformação - Empreende S/A",
+          "url": "https://empreendesa.com/inteligencia-artificial-em-2027-a-saude-entra-em-uma-nova-era-de-transformacao",
+          "dominio": "empreendesa.com",
+          "data": "Wed, 23 Dec 2026 11:04:11 GMT",
+          "trecho": "Como médico e empreendedor na área de tecnologia, acredito que estamos diante de uma das maiores mudanças estruturais da medicina contemporânea. A inteligência artificial começa a deixar de ser uma ferramenta complementar para assumir uma posição estratégica na gestão hospitalar, na tomada de decisões clínicas, na segurança do paciente e na sustentabilidade financeira das instituições de saúde. [...] Acredito que uma das grandes oportunidades para os próximos anos estará justamente na capacidade de transformar esses dados em inteligência. Identificar riscos, antecipar complicações, avaliar indicadores assistenciais, compreender custos e aprimorar protocolos clínicos são algumas das possibilidades que poderão ganhar escala com o avanço dessas tecnologias. [...] Não acredito que a inteligência artificial substituirá o médico. Acredito, sim, que poderá ampliar sua capacidade de atuação, per",
+          "completo": "Por Diogenes Silva, médico e CEO da Anestech O ano de 2027 deverá representar um novo capítulo na evolução da inteligência artificial. Se nos últimos anos acompanhamos a popularização dessa tecnologia e a descoberta de suas inúmeras possibilidades, agora avançamos para uma etapa em que sua aplicação prática e a capacidade de gerar resultados concretos serão determinantes para a competitividade das empresas. No setor da saúde, essa transformação tende a ser ainda mais significativa. Como médico e empreendedor na área de tecnologia, acredito que estamos diante de uma das maiores mudanças estruturais da medicina contemporânea. A inteligência artificial começa a deixar de ser uma ferramenta complementar para assumir uma posição estratégica na gestão hospitalar, na tomada de decisões clínicas, na segurança do paciente e na sustentabilidade financeira das instituições de saúde. Uma das principais tendências para 2027 será a evolução dos agentes de inteligência artificial, sistemas capazes de executar tarefas, interpretar informações, identificar padrões e interagir com diferentes plataformas digitais. Na saúde, essas ferramentas poderão contribuir para reduzir atividades burocráticas, otimizar fluxos assistenciais e disponibilizar informações relevantes aos profissionais em tempo real. Entretanto, existe um aspecto que considero fundamental nessa transformação: a qualidade dos dados. Não existe inteligência artificial verdadeiramente eficiente sem informações estruturadas, confiáveis e contextualizadas. Durante décadas, hospitais e profissionais de saúde produziram volumes expressivos de dados, mas nem sempre conseguiram transformá-los em conhecimento aplicável à prática médica e à gestão. Acredito que uma das grandes oportunidades para os próximos anos estará justamente na capacidade de transformar esses dados em inteligência. Identificar riscos, antecipar complicações, avaliar indicadores assistenciais, compreender custos e aprimorar protocolos clínicos são algumas das possibilidades que poderão ganhar escala com o avanço dessas tecnologias. Outro movimento importante será a consolidação da inteligência artificial como instrumento de sustentabilidade econômica na saúde. Diante do aumento dos custos assistenciais, do envelhecimento da população e da crescente demanda por serviços médicos, as instituições precisarão encontrar mecanismos para fazer mais e melhor com os recursos disponíveis. Nesse contexto, a tecnologia poderá contribuir diretamente para o fortalecimento da saúde baseada em valor, modelo que prioriza os desfechos clínicos, a qualidade da assistência e a utilização eficiente dos recursos. Do ponto de vista empresarial, acredito que o mercado de healthtechs também passará por um processo de amadurecimento. Não será suficiente apresentar soluções inovadoras ou simplesmente incorporar inteligência artificial aos produtos. As empresas precisarão demonstrar resultados mensuráveis, segurança, capacidade de integração e impacto efetivo na rotina das instituições. Naturalmente, essa evolução exigirá responsabilidade. A proteção de dados sensíveis, a transparência dos algoritmos, a validação clínica e a supervisão humana deverão acompanhar cada avanço tecnológico. Na medicina, inovar não pode significar flexibilizar os critérios de segurança. Não acredito que a inteligência artificial substituirá o médico. Acredito, sim, que poderá ampliar sua capacidade de atuação, permitindo que ele dedique mais tempo àquilo que nenhuma tecnologia consegue reproduzir integralmente: a relação humana com o paciente. Em 2027, o grande diferencial competitivo das organizações de saúde não estará simplesmente em utilizar inteligência artificial, mas em saber como aplicá-la de maneira estratégica, ética e eficiente. O futuro da medicina será cada vez mais orientado por dados, conectado e inteligente. Mas sua essência deverá permanecer humana.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Como a inteligência artificial está moldando o futuro das empresas em 2026 | SEGS Portal Nacional de Seguros, Saúde, Info, Ti, Educação",
+          "url": "https://www.segs.com.br/seguros/437641-como-a-inteligencia-artificial-esta-moldando-o-futuro-das-empresas-em-2026/amp",
+          "dominio": "segs.com.br",
+          "data": "Fri, 25 Dec 2026 11:28:06 GMT",
+          "trecho": "Como a inteligência artificial está moldando o futuro das empresas em 2026 Os efeitos da IA tornam-se cada vez mais evidentes em segmentos estratégicos da economia e já influenciam a forma como produtos e serviços são concebidos. Na área da saúde, sistemas inteligentes passam a apoiar diagnósticos por imagem e decisões clínicas de maneira integrada ao fluxo de trabalho médico, contribuindo para maior precisão e agilidade.",
+          "completo": "Como a inteligência artificial está moldando o futuro das empresas em 2026 por Rodrigo Costa, CTO & Head de Digital Business da Kron Digital A Inteligência Artificial entra em um período de maturidade e passa a ocupar posição central nas estratégias corporativas, substituindo iniciativas experimentais por aplicações concretas que reorganizam operações, aprimoram a tomada de decisões e reconfiguram a dinâmica competitiva entre empresas. O foco deixa de estar restrito à automação de tarefas e avança para o uso inteligente de dados, criando ambientes de aprendizado contínuo e maior precisão nas decisões de negócio. A consolidação desse novo ciclo aparece em análises de mercado que indicam uma adoção acelerada da tecnologia. Projeções da Gartner estimam que mais de 80% das organizações utilizarão IA de maneira estruturada até 2026, número muito superior aos cerca de 5% registrados em 2023. No mesmo período, aproximadamente 80% dos softwares comerciais incluirão recursos generativos. Estudos da McKinsey mostram que empresas que integram IA em múltiplas frentes de operação percebem aumentos de produtividade entre 20% e 30%, o que reforça a relevância estratégica. Expansão da IA generativa O avanço da IA generativa amplia o alcance da inovação tecnológica e facilita o desenvolvimento de soluções internas. Plataformas no-code e low-code criam oportunidades para que empresas de diferentes portes implementem soluções com maior agilidade e menor dependência de equipes especializadas. Levantamento da IDC aponta que 53% das organizações brasileiras já adotam essa abordagem como prioridade estratégica. Essa ampliação pode ser observada também na evolução do uso corporativo. A pesquisa conduzida pela McKinsey revela que a aplicação consistente da IA generativa praticamente dobrou em menos de um ano, com dois terços das empresas utilizando a tecnologia de maneira regular em áreas operacionais e de suporte. Esse ritmo evidencia um movimento contínuo de integração tecnológica e não mais iniciativas isoladas. Agentes autônomos em evolução O crescimento dos agentes autônomos de IA inaugura uma nova dinâmica nas relações de consumo e transação digital. Estimativas da Gartner indicam que três bilhões de dispositivos conectados já atuam como compradores em ecossistemas B2B, com previsão de alcançar oito bilhões até 2030. Essa dinâmica altera a forma como empresas se relacionam com clientes e fornecedores e reduz gradualmente a dependência de buscas tradicionais, que devem recuar aproximadamente 25% até 2026. As organizações que estruturarem sistemas capazes de negociar, comparar e executar transações de maneira autônoma poderão ocupar posições competitivas mais sólidas. Transformação em setores essenciais Os efeitos da IA tornam-se cada vez mais evidentes em segmentos estratégicos da economia e já influenciam a forma como produtos e serviços são concebidos. Na área da saúde, sistemas inteligentes passam a apoiar diagnósticos por imagem e decisões clínicas de maneira integrada ao fluxo de trabalho médico, contribuindo para maior precisão e agilidade. Essa evolução acompanha o crescimento de um mercado que pode ultrapassar US$ 187 bilhões até 2030, impulsionado pela combinação entre análise avançada de dados, automação e suporte assistivo aos profissionais. A educação também avança para um modelo orientado por hiperpersonalização. Plataformas adaptativas permitem construir jornadas de aprendizagem ajustadas às necessidades e ao ritmo de cada estudante, com ganhos de eficiência que podem chegar a 50% segundo estudos da McKinsey. O papel dos educadores passa a ser mais estratégico, concentrado em acompanhamento, orientação e desenvolvimento de habilidades humanas, enquanto a tecnologia assume parte das tarefas repetitivas e analíticas. O agronegócio segue trajetória semelhante com o uso crescente de sensores conectados, imagens de satélite e algoritmos preditivos aplicados ao monitoramento de safras, análise de solo e gestão de recursos. A combinação de dados e automação oferece suporte a decisões mais precisas, reduz desperdícios e fortalece práticas sustentáveis, consolidando o setor como laboratório ativo para inovação tecnológica e produtividade em escala. Estruturas de governança como suporte de confiança A ampliação do uso corporativo da IA coloca a governança no centro das decisões estratégicas. Transparência, explicabilidade e proteção de dados tornam-se elementos prioritários, especialmente diante do aumento do volume de informações sensíveis e do potencial impacto de decisões automatizadas. Estruturas de governança robustas ajudam a prevenir modelos tendenciosos, garantir controle sobre os resultados gerados e preservar a integridade das operações digitais. O avanço da regulamentação brasileira aponta para a necessidade de práticas capazes de garantir responsabilidade e supervisão humana contínua. A construção de confiança com clientes, investidores e colaboradores depende de mecanismos claros de auditoria e monitoramento, ",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Clínicas delegam gestão à inteligência artificial",
+          "url": "https://esbrasil.com.br/inteligencia-artificial-gestao-clinicas",
+          "dominio": "esbrasil.com.br",
+          "data": "Tue, 22 Dec 2026 19:44:44 GMT",
+          "trecho": "Na gestão, a adesão avança sem invadir o ato médico: embora 78% dos médicos relatem usar IA na prática segundo a Afya, há resistência a decisões clínicas autônomas, ao contrário de iniciativas como a clínica-piloto com médico virtual aberta em 2025 pela chinesa Synyi AI na Arábia Saudita. [...] A decisão sobre diagnóstico, prognóstico, prescrição ou qualquer outro ato médico continuará sendo do profissional, que poderá acolher ou rejeitar as sugestões apresentadas pelos sistemas de inteligência artificial de acordo com seu julgamento”.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Marco legal da IA pode mudar emprego, crédito e saúde",
+          "url": "https://www.otempo.com.br/politica/congresso/2026/12/26/do-emprego-ao-credito-o-que-pode-mudar-na-vida-dos-brasileiros-com-o-marco-legal-da-ia",
+          "dominio": "otempo.com.br",
+          "data": "Sat, 26 Dec 2026 23:09:51 GMT",
+          "trecho": "Saúde: mais segurança no uso da tecnologia Na saúde, a inteligência artificial é utilizada para auxiliar na interpretação de exames, identificar doenças, organizar atendimentos e apoiar profissionais na definição de tratamentos. A regulamentação poderá estabelecer critérios mais rigorosos para sistemas que ofereçam riscos à saúde e à integridade física dos pacientes, com medidas de segurança, monitoramento e supervisão humana.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Aline Sordili: IA já influencia a decisão de pagar por serviço ou procurar médico",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWmxPWXB3SlYweXdSNVNSOHVraFN3bmxsLXlyQ3d0azl6RmlBUGtINjdkSktFMFVmOFlCQS1QeW1Fc013M1ZRX3VsMjQ0NDF3d0NJaE1CZm9nT1hHeXRvSnUzQUpWTHVBZThoenZjNUZJal8wcjl6WjNRME9TNVhaaFRiMkQ1SGhJMWJOZUxJUTBCR0Fielg0Nks4VWZCYUVWdS1wa0VibVIzVEVGOUsxTEZYS1RQZVRtdFJndkRCVDJ1QjR6bllYazlCdw?oc=5",
+          "dominio": "economia.uol.com.br",
+          "data": "2026-12-28",
+          "trecho": "Aline Sordili: IA já influencia a decisão de pagar por serviço ou procurar médico",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "IA já participa de decisões de saúde, mas regulação ainda corre atrás da tecnologia",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBHNFdjaWlsTEJjMnJTRGpOMVNPRm1qVHJiUVhPZDZHQ3NzTnI2dDFSdmtuWDJ3OGp5dExQQUYzakFUWWIyNC1Mb01rTk4tbHV2TWtZR3BDdw?oc=5",
+          "dominio": "medicinasa.com.br",
+          "data": "2026-12-28",
+          "trecho": "IA já participa de decisões de saúde, mas regulação ainda corre atrás da tecnologia",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Imposto do pecado é adiado para março.",
+    "gancho_tela": "Imposto do pecado adiado",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Olha só: o Supremo Tribunal Federal homologou o acordo que adia o início da cobrança da CBS, do IBS e do Imposto Seletivo para primeiro de março de dois mil e vinte e sete. O impacto fiscal pode chegar a onze bilhões e trezentos milhões de reais. Durante janeiro e fevereiro, continuam valendo os tributos atuais, como PIS, Cofins e IPI.",
+        "tela": "Imposto do pecado adiado para 2027",
+        "editoria": "economia",
+        "destaque": "R$ 11,3 bi",
+        "imagens": [
+          "brazilian real banknotes",
+          "tax document on a desk"
+        ],
+        "imagem_ia": "a modern office desk in Brazil with calculator and financial documents, soft lighting, close up view",
+        "contexto": "de impacto fiscal estimado pelo governo",
+        "imagem_prompt": "brazilian real banknotes"
+      },
+      {
+        "noticia": 3,
+        "fala": "E tem mais: uma onda global de ataques cibernéticos com inteligência artificial coloca bancos e instituições financeiras em alerta. Autoridades emitiram avisos sobre hackers que automatizam invasões em massa.",
+        "tela": "Ataques cibernéticos com IA em bancos",
+        "editoria": "tecnologia",
+        "destaque": "Alerta global",
+        "imagens": [
+          "cyber security digital screen",
+          "hacker working at night"
+        ],
+        "imagem_ia": "a computer screen displaying red security warnings in a dark room, glowing code, cybersecurity concept",
+        "contexto": "para o setor financeiro mundial",
+        "imagem_prompt": "cyber security digital screen"
+      },
+      {
+        "noticia": 4,
+        "fala": "No mundo: moradores de Cuba vivem clima de apreensão com rumores de que os Estados Unidos intensificam preparativos para uma possível ação militar, agravando a crise humanitária da ilha.",
+        "tela": "Tensão entre Estados Unidos e Cuba",
+        "editoria": "mundo",
+        "destaque": "Crise em Cuba",
+        "imagens": [
+          "havana street view vintage cars",
+          "cuban flag silhouette"
+        ],
+        "imagem_ia": "a classic vintage car driving through a street in Havana at sunset, warm cinematic lighting",
+        "contexto": "por agravamento da crise humanitária",
+        "imagem_prompt": "havana street view vintage cars"
+      }
+    ],
+    "titulo": "Imposto do pecado é adiado para março de 2027 | Giro 60",
+    "descricao": "Supremo Tribunal Federal adia cobrança do imposto do pecado e novos tributos para março de 2027.",
+    "pergunta": "Como você avalia essa mudança nos impostos? 👇",
+    "hashtags": [
+      "impostos",
+      "stf",
+      "economia",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 59,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-28T08:37:28.697Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-28T08:47:29.673Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-28T08:47:34.191Z",
+      "acao": "revisor: aprovar depois de 1 correção(ões)"
+    },
+    {
+      "ts": "2026-12-28T08:47:34.193Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-28T08:47:34.194Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 1,
+    "passos": [
+      "ajustar (2 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-28T08:47:34.191Z"
+  },
+  "versao": 2,
+  "aprovada_em": "2026-12-28T08:47:34.193Z",
+  "producao_pedida": "2026-12-28T08:47:34.193Z"
+}
