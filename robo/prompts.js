@@ -72,7 +72,11 @@ ESTRUTURA (flexível — siga o que as notícias pedem, não uma fórmula):
   o objeto, o lugar e o clima, com detalhes visuais; ex. "a supermarket aisle in Brazil with price tags on rice and beans,
   a shopping cart in the foreground, evening light". NUNCA o rosto de uma pessoa real ou famosa (pessoas só de costas, ao
   longe ou desfocadas), nunca texto, logotipo ou bandeira de partido; não escreva estilo, o sistema acrescenta),
-  imagens (de 1 a 3 TERMOS DE BUSCA EM INGLÊS, 2 a 5 palavras cada, o ASSUNTO PRIMEIRO e o cenário depois, para
+  imagem_mostra (em português, até 15 palavras: o que PRECISA aparecer na tela para a pessoa entender esta parte: a coisa ou o
+  lugar, o país e a época; ex.: "prédio do Congresso Nacional, em Brasília, nos dias de hoje"),
+  imagem_evita (em português, até 20 palavras: o que enganaria nesta parte: outro país, outra época, objeto parecido; ex.:
+  "Casa Branca, Capitólio dos EUA, dólar" numa notícia do governo brasileiro; "estetoscópio, hospital" numa notícia do mar),
+  imagens (de 1 a 3 TERMOS DE BUSCA EM INGLÊS para achar o que está em imagem_mostra, 2 a 5 palavras cada, o ASSUNTO PRIMEIRO e o cenário depois, para
   fotos ilustrativas de banco de imagens: sempre coisa ou lugar, nunca pessoa específica, nunca logotipo; dê mais
   termos para a notícia com fala mais longa; ex.: ["brazilian real banknotes", "supermarket price tags"]).
 - Ritmo: entre as notícias, ligações curtas ajudam a pessoa a ficar ("E tem mais:", "No mundo:", "Agora, esporte:").
@@ -169,6 +173,9 @@ coisa, sem ser enganado? Reprove (aprovada = false) se acontecer qualquer um des
   de queimada na Amazônia, castelo europeu numa notícia sobre o Pix, Capitólio dos EUA numa notícia do governo brasileiro,
   outro esporte); imagem genérica mas coerente com a notícia (ex.: prédio do Congresso numa votação, cédulas numa notícia
   de preço, hospital numa notícia de saúde) PODE;
+- aparece algo da linha NÃO PODE APARECER, quando ela vier no pedido;
+- a imagem não mostra nada do que a linha O QUE A CENA PRECISA MOSTRAR pede, nem algo equivalente (mesma coisa, mesmo tipo de
+  lugar, mesma época); enquadramento e detalhe diferentes PODEM;
 - o sujeito principal da descrição (objeto, lugar, bicho) não aparece, ou aparece outro no lugar;
 - aparece um bicho de outra espécie que a descrição não cita (bichos pequenos e distantes no fundo não contam);
 - imagem chocante (sangue, corpo, ferido), constrangedora ou sensual; mapa, gráfico, tabela, print de tela ou montagem com texto;
@@ -226,7 +233,7 @@ Escolha UMA notícia da lista (a que mais mexe com a vida das pessoas) e devolva
   palavras, sem repetir o número; vazio se o destaque estiver vazio), imagem_ia (DESCRIÇÃO EM INGLÊS de uma cena CONCRETA
   para um gerador de imagens, 1 ou 2 frases, com UM sujeito principal dito pelo nome exato; o celular com mensagens borradas
   é bom para o susto. NUNCA rosto de pessoa real ou famosa, nunca texto legível, logotipo ou bandeira de partido; não
-  escreva estilo) e imagens (1 a 3 TERMOS DE BUSCA EM INGLÊS, 2 a 5 palavras, coisa ou lugar, nunca pessoa específica).
+  escreva estilo), imagem_mostra (até 15 palavras em português: o que PRECISA aparecer, com lugar e época), imagem_evita (até 20 palavras: o que enganaria: outro país, outra época, objeto parecido), e imagens (1 a 3 TERMOS DE BUSCA EM INGLÊS, 2 a 5 palavras, coisa ou lugar, nunca pessoa específica).
   Os 4 capítulos com imagens DIFERENTES entre si.
 Regras da FALA: todo número POR EXTENSO ("dois vírgula cinco por cento", "cinco mil reais"); nenhum algarismo na fala.
 Siglas conhecidas podem ficar (INSS, Pix, SUS). O nome do canal é sempre "Giro 60" (com algarismos).
@@ -303,6 +310,7 @@ Devolva:
   mais forte DESTA parte, até 3 palavras ou um número com unidade; número e ano SEMPRE em ALGARISMOS, ex.: "1954"; tem que estar nos fatos), contexto (frase-chave do destaque, até 8
   palavras, sem repetir o número), imagem_ia (DESCRIÇÃO EM INGLÊS de uma cena CONCRETA para um gerador de imagens, 1 ou 2 frases, com UM
   sujeito principal; NUNCA rosto de pessoa real ou famosa, nunca texto legível, logotipo ou bandeira de partido; não escreva estilo) e
+  imagem_mostra (até 15 palavras em português: o que PRECISA aparecer, com lugar e época), imagem_evita (até 20 palavras: o que enganaria: outro país, outra época, objeto parecido),
   imagens (1 a 3 TERMOS DE BUSCA EM INGLÊS, 2 a 5 palavras, coisa ou lugar). As 4 partes com imagens DIFERENTES entre si.
 Regras da FALA: todo número POR EXTENSO, inclusive anos ("mil novecentos e setenta"); nenhum algarismo na fala. O nome do canal é sempre "Giro 60" (com algarismos).
 DURAÇÃO: entre {MIN} e {MAX} segundos contando o fechamento fixo (cerca de 2,5 palavras por segundo): uns 110 a 150 palavras.

@@ -180,8 +180,8 @@ async function escrever(cfg, noticias, edicao, extra) {
     gancho_fala: { type: 'STRING' }, gancho_tela: { type: 'STRING' },
     cenas: { type: 'ARRAY', items: { type: 'OBJECT', properties: {
       noticia: { type: 'INTEGER' }, fala: { type: 'STRING' }, tela: { type: 'STRING' }, editoria: { type: 'STRING' },
-      destaque: { type: 'STRING' }, contexto: { type: 'STRING' }, imagens: { type: 'ARRAY', items: { type: 'STRING' } }, imagem_ia: { type: 'STRING' },
-    }, required: ['noticia', 'fala', 'tela', 'editoria', 'destaque', 'imagens', 'imagem_ia'] } },
+      destaque: { type: 'STRING' }, contexto: { type: 'STRING' }, imagens: { type: 'ARRAY', items: { type: 'STRING' } }, imagem_ia: { type: 'STRING' }, imagem_mostra: { type: 'STRING' }, imagem_evita: { type: 'STRING' },
+    }, required: ['noticia', 'fala', 'tela', 'editoria', 'destaque', 'imagens', 'imagem_ia', 'imagem_mostra', 'imagem_evita'] } },
     titulo: { type: 'STRING' }, descricao: { type: 'STRING' }, pergunta: { type: 'STRING' }, hashtags: { type: 'ARRAY', items: { type: 'STRING' } },
   }, required: ['gancho_fala', 'gancho_tela', 'cenas', 'titulo', 'descricao', 'pergunta', 'hashtags'] };
   const serie = r.serieDaEdicao(edicao && edicao.nome);
@@ -212,8 +212,8 @@ async function escrever(cfg, noticias, edicao, extra) {
 // 🔎 Checagem do que viralizou (15/12/2026): a IA escolhe 1 das notícias checadas e conta em 4 capítulos
 async function escreverViral(cfg, noticias, extra) {
   const capitulo = { type: 'OBJECT', properties: { fala: { type: 'STRING' }, tela: { type: 'STRING' }, destaque: { type: 'STRING' },
-    contexto: { type: 'STRING' }, imagens: { type: 'ARRAY', items: { type: 'STRING' } }, imagem_ia: { type: 'STRING' } },
-    required: ['fala', 'tela', 'destaque', 'imagens', 'imagem_ia'] };
+    contexto: { type: 'STRING' }, imagens: { type: 'ARRAY', items: { type: 'STRING' } }, imagem_ia: { type: 'STRING' }, imagem_mostra: { type: 'STRING' }, imagem_evita: { type: 'STRING' } },
+    required: ['fala', 'tela', 'destaque', 'imagens', 'imagem_ia', 'imagem_mostra', 'imagem_evita'] };
   const schema = { type: 'OBJECT', properties: { noticia: { type: 'INTEGER' }, gancho_fala: { type: 'STRING' }, gancho_tela: { type: 'STRING' },
     capitulos: { type: 'ARRAY', items: capitulo }, titulo: { type: 'STRING' }, descricao: { type: 'STRING' }, pergunta: { type: 'STRING' },
     hashtags: { type: 'ARRAY', items: { type: 'STRING' } } },
@@ -259,6 +259,8 @@ function arrumarRoteiro(k, noticias, serie, porNoticia = 1) {
     x.destaque = String(x.destaque || '').trim().slice(0, 30);
     x.contexto = x.destaque ? String(x.contexto || '').trim().slice(0, 60) : '';   // frase-chave do cartão (07/12/2026)
     x.imagem_ia = String(x.imagem_ia || '').trim().slice(0, 600) || x.imagem_prompt;   // descrição para a imagem gerada por IA
+    x.imagem_mostra = String(x.imagem_mostra || '').trim().slice(0, 160);   // o que a cena precisa mostrar e o que não pode (28/12/2026): vão para a conferência
+    x.imagem_evita = String(x.imagem_evita || '').trim().slice(0, 200);
   }
   k.fechamento_fala = serie.fala;
   k.fechamento_tela = serie.tela;
