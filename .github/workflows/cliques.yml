@@ -52,6 +52,9 @@ jobs:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           GIRO_WORKER_SECRET: ${{ secrets.GIRO_WORKER_SECRET }}  # recepção da Cloudflare
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}            # TikTok agendado sozinho pelo Buffer
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}      # vídeo curto direto no YouTube (docs/youtube-automatico.md)
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}          # confere se o vídeo entrou mesmo no canal (só leitura)
         run: node robo/cliques.js
 

@@ -7,6 +7,11 @@ O Buffer só publica **Shorts** (até 3 min, vertical). O resumo da semana do Gi
 
 Enquanto os 3 segredos abaixo não estiverem no GitHub, o robô manda o vídeo e o pacote (título, descrição, capa) para você subir à mão.
 
+**Vídeos curtos também (28/12/2026):** o Buffer grátis aceita só 1 vídeo por dia no YouTube. Com estes mesmos 3 segredos e
+`config.yml → youtube_direto: true`, os vídeos curtos sobem direto pela API, logo depois do horário. **O Buffer é a reserva:** sem os
+segredos, vai tudo por ele, como antes; se a API recusar (token revogado, canal errado, cota ou limite do dia) ou falhar 3 vezes,
+o vídeo vai pelo Buffer na hora, com aviso no Telegram. Se o Buffer também recusar, chega o pacote para subir à mão.
+
 ## 1. O app no Google Cloud (uma vez só)
 **Já fez para o VARzeiro?** Então pule este passo: o mesmo app e o mesmo cliente (`robo-varzeiro`) servem para o Giro 60.
 Use o mesmo **ID do cliente** e a mesma **chave secreta**; só a autorização do passo 2 é nova (outro canal).
