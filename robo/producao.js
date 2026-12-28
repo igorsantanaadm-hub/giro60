@@ -305,7 +305,10 @@ async function produzir(pauta, pasta, opcoes = {}) {
       c.log('3/4 filmagem animada: ' + cenas.length + ' cenas');
       const semSom = await anim.filmar(cenas, path.join(pasta, 'sem-som-animado.mp4'), cfg.video_fps || 24);
       c.log('4/4 áudio');
-      mp4 = video.misturarAudio(semSom, audios, pasta, destino, trilha);
+      // sons nos cortes (27/12/2026); o resumo da semana fica sem, porque a cena dele vira parte de outra montagem
+      const fx = require('./efeitos');
+      const efeitos = semana ? null : fx.preparar(fx.cenasParaEfeitos(cenas, k), cfg, video.sonda(semSom), path.join(pasta, 'efeitos.wav'), c.log);
+      mp4 = video.misturarAudio(semSom, audios, pasta, destino, trilha, efeitos);
       animado = true;
     } catch (e) {
       // nunca deixa de sair vídeo: volta para as telas paradas e avisa na legenda do Telegram

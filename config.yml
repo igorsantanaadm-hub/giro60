@@ -209,6 +209,11 @@ dados_oficiais: true
 graficos: [economia]               # editorias que podem virar gráfico (false = nunca)
 mapas: [brasil]                    # editorias que podem virar mapa (false = nunca)
 video_fps: 24                     # quadros por segundo do vídeo animado (24 = cinema; mais = mais minutos do GitHub)
+# Som nos cortes (27/12/2026): um sopro suave na troca de notícia e um "pop" na chamada final. Feito por fórmula, custo zero.
+# Notícia séria (morte, crime, doença...) fica em silêncio na entrada e na saída. ativo: false = como era antes.
+efeitos_sonoros:
+  ativo: true
+  volume: 0.5                     # 0 a 1 (0.3 = quase imperceptível)
 # Voz: "gemini" (mais natural; 1 pedido por vídeo na cota grátis) ou "kokoro" (roda no servidor).
 # Se o Gemini falhar, o vídeo sai com o Kokoro (avisa no Telegram). Rode "Amostras de voz" para ouvir as opções.
 voz_motor: gemini

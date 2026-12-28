@@ -226,3 +226,7 @@
 - YouTube: 35 de 47 Shorts com números. Os 12 "status error" são publicações que NÃO saíram: o Buffer devolve "This post would go over this channel's daily posting limit" (pautas/*.json → youtube_conferido). Começou em 15/12, quando entraram o viral, a reserva e o vídeo longo da semana: de 3 por dia, só 1 sai. Saída: verificar o canal (telefone) e mandar menos vídeos por dia ao YouTube.
 - TikTok: 47 vídeos, o Buffer recebe os números (metricsUpdatedAt) e eles são 0. Facebook: 42 Reels, métricas certas para Reels (fb_reels_total_plays) e 0. A coleta parece certa nas duas; falta o Igor conferir no app se o número lá também é 0 (entrega) ou não (coleta).
 - Instagram funciona (até 117 views). Nenhum código mudou; correção só depois do OK.
+## 27/12/2026 — som nos cortes (peça nova da fábrica, em teste só aqui)
+- Pedido do Igor: sopro suave na troca de notícia e "pop" na chamada final. Ideia vista no vídeo da Luna (luna-ade); sons por fórmula, como no Fafito.
+- Notícia séria cala a entrada, a saída e, se for a 1ª, também a abertura. O resumo da semana fica sem efeitos. Falhou? Sai só com voz e trilha.
+- Liga, desliga e volume em `config.yml → efeitos_sonoros`. O código mora em `fabrica/robos/efeitos.js`. Falta o Igor ouvir e aprovar antes de levar aos outros robôs.
