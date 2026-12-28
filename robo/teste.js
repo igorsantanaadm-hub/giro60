@@ -1159,6 +1159,32 @@ t('imagens: ordem do config; notícia da cena; conta própria da Cloudflare; pau
   assert.strictEqual(require('./servicos').mimeDaImagem(Buffer.from([0xff, 0xd8, 0xff, 0xe0])), 'image/jpeg');
 });
 
+t('teste do vídeo curto: alterna manhã e noite, para sozinho em 14 dias e compara os dois lados', () => {
+  const cf = Object.assign({}, cfg, { teste_curto: { ativo: true, dias: 14 }, edicoes: [{ nome: 'manhã' }, { nome: 'noite' }] });
+  const ed = (nome, dia, h) => ({ nome, publicar_em: '2027-01-' + dia + 'T' + h + ':30:00Z' }), curta = (...a) => r.edicaoCurta(cf, ...a);
+  for (const d of ['04', '05', '06']) assert.notStrictEqual(curta(ed('manhã', d, '10'), []), curta(ed('noite', d, '21'), []), 'uma curta por dia');
+  assert.notStrictEqual(curta(ed('manhã', '04', '10'), []), curta(ed('manhã', '05', '10'), []), 'troca de horário a cada dia');
+  const primeira = [{ edicao: { curto: true, publicar_em: '2027-01-04T10:30:00Z' } }];
+  assert.ok(!curta(ed('manhã', '18', '10'), primeira) && !curta(ed('noite', '18', '21'), primeira), 'acabou o prazo');
+  assert.ok(!r.edicaoCurta(Object.assign({}, cf, { teste_curto: { ativo: false } }), ed('manhã', '04', '10'), []) && !curta(Object.assign(ed('manhã', '04', '10'), { formato: 'viral' }), []));
+  const x = r.cfgDoFormato(cf, { edicao: { curto: true } });
+  assert.deepStrictEqual([x.noticias_por_giro, x.noticias_minimo, x.duracao_max_seg], [1, 1, 32]);
+  const li = (id, curto, v, s, giro = true) => ({ id, data: '2027-01-09', rede: 'instagram', giro, curto, duracao: curto ? 25 : 50, numeros: { visualizacoes: v, tempo_medio_s: s } });
+  const txt = require('./metricas').placarDoTeste([li('G270103-1', false, 9999, 9), li('G270104-1', true, 100, 10), li('G270104-2', false, 60, 10), li('G270104-3', false, 5000, 9, false)]);
+  assert.ok(/curto 100 views, assistem 40% \(1\) × completo 60 views, assistem 20% \(1\)/.test(txt) && /cedo/.test(txt), txt);
+  assert.strictEqual(require('./metricas').placarDoTeste([li('G270103-1', false, 1, 1)]), '');
+});
+
+t('abertura: corte para a 2ª imagem; cartão com foto aprovada atrás', () => {
+  const an = require('./animacao'), abre = d => [{ tipo: 'gancho', duracao: d, fotos: [{ arquivo: 'a.jpg', inicio: 0, fim: d }] }];
+  assert.deepStrictEqual(an.cortarAbertura(abre(4), { arquivo: 'b.jpg' }, 1.5)[0].fotos.map(f => [f.arquivo, f.inicio, f.fim]), [['a.jpg', 0, 1.5], ['b.jpg', 1.5, 4]]);
+  for (const [d, seg, em] of [[2, { arquivo: 'b.jpg' }, 1.5], [4, { arquivo: 'a.jpg' }, 1.5], [4, null, 1.5], [4, { arquivo: 'b.jpg' }, 0]])
+    assert.strictEqual(an.cortarAbertura(abre(d), seg, em)[0].fotos.length, 1, 'curta, repetida, sem 2ª imagem ou desligado: não corta');
+  const tela = cartao => require('./visual').htmlAnimado({ tipo: 'cena', duracao: 3, legendas: [], fotos: [], dados: { tela: 'x', destaque: '10', editoria: 'economia', indice: 1, total: 1, cartao } });
+  assert.ok(/id="fcart"/.test(tela({ icone: 'grafico', fundo: '/tmp/f.jpg' })) && /Imagem ilustrativa<\/div>/.test(tela({ icone: 'grafico', fundo: '/tmp/f.jpg' })));
+  assert.ok(!/id="fcart" src/.test(tela({ icone: 'grafico' })));
+});
+
 t('acervo por tema: tema pelas palavras, descanso de dias e imagem recusada que não volta', () => {
   const tm = require('./temas'), lista = tm.lerTemas(), ids = [];
   for (const x of lista) for (const i of x.imagens) {
