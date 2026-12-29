@@ -1,0 +1,908 @@
+{
+  "id": "G261229-3",
+  "criada_em": "2026-12-29T18:37:32.826Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-12-29T21:30:00.000Z",
+    "largada": "2026-12-29T18:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-30T03:37:32.826Z",
+  "tema": "Banco Central vai exigir autorização prévia para empréstimo no Pix · Ataque dos EUA contra Cuba gera fortes críticas na ONU · Imposto do Pecado entra em vigor em março com novas alíquotas · Calor de 40 graus e milhares sem luz no Rio de Janeiro",
+  "noticias": [
+    {
+      "manchete": "Banco Central vai exigir autorização prévia para oferecer empréstimo no PIX",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/29/banco-central-vai-exigir-autorizacao-previa-para-oferecer-emprestimo-no-pix.ghtml",
+      "assunto": "Banco Central vai exigir autorização prévia para empréstimo no Pix",
+      "editoria": "economia",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Banco Central vai exigir autorização prévia para que instituições financeiras ofereçam empréstimo durante a iniciação de uma transação Pix.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              6,
+              7,
+              8,
+              9
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "consumidoremfoco.com.br",
+              "buscamaquininha.com.br",
+              "g1",
+              "fanf1.com.br",
+              "roacontece.com.br",
+              "agendacapital.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A regra consta na Resolução BCB nº 603 e entra em vigor em 1º de julho de 2027.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "consumidoremfoco.com.br",
+              "buscamaquininha.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O consentimento precisará ser dado antes da apresentação da oferta e haverá um intervalo mínimo de 24 horas entre a autorização e a primeira oferta de crédito.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "consumidoremfoco.com.br",
+              "buscamaquininha.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O valor do crédito oferecido não poderá superar o montante da transação Pix que estiver sendo iniciada.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "consumidoremfoco.com.br",
+              "buscamaquininha.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Banco Central determinou que a oferta de empréstimos vinculados ao Pix exigirá autorização prévia do usuário, conforme novas regras normativas.",
+        "ressalvas": "A medida passa a valer em 1º de julho de 2027.",
+        "lados": "",
+        "data_do_fato": "22/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas fontes e matérias apresentadas, com vigência futura detalhada em resolução do Banco Central.",
+        "ajustes": [
+          "rebaixei \"A regra consta na Resolução BCB nº 603 e entra em …\" (só 0 veículo reconhecido entre consumidoremfoco.com.br, buscamaquininha.com.br)",
+          "rebaixei \"O consentimento precisará ser dado antes da aprese…\" (só 0 veículo reconhecido entre consumidoremfoco.com.br, buscamaquininha.com.br)",
+          "rebaixei \"O valor do crédito oferecido não poderá superar o …\" (só 0 veículo reconhecido entre consumidoremfoco.com.br, buscamaquininha.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Como vão funcionar as novas regras de crédito no Pix? - Consumidor em Foco",
+          "url": "https://consumidoremfoco.com.br/como-funcionam-novas-regras-credito-pix",
+          "dominio": "consumidoremfoco.com.br",
+          "data": "Wed, 23 Dec 2026 13:39:13 GMT",
+          "trecho": "Quando o banco poderá oferecer crédito ao consumidor? Para pessoas em situação de maior vulnerabilidade financeira ou com risco de endividamento excessivo, a oferta dependerá de autorização prévia, específica e inequívoca. Nesses casos, a proposta também deverá estar relacionada à melhoria da situação financeira do cliente, como uma renegociação ou uma portabilidade sem liberação de novos recursos. [...] O crédito poderá aparecer durante um pagamento Pix? Sim, mas a instituição não poderá apresentar a oferta sem autorização prévia do usuário pagador. A regra está na Resolução BCB nº 603 e se aplica à oferta de crédito durante a iniciação de uma transação Pix. O consentimento deverá ser dado antes da apresentação da oferta. O usuário poderá retirar essa autorização a qualquer momento. Também haverá um intervalo mínimo de 24 horas entre a autorização e a primeira oferta de crédito. [...] N",
+          "completo": "O Banco Central anunciou, em 22 de dezembro de 2026, novas regras para proteger consumidores na oferta e na contratação de crédito no Brasil. As mudanças atingem propagandas de produtos financeiros, a consulta de dívidas consolidadas e as ofertas de empréstimo apresentadas durante a iniciação de uma transação Pix. As regras estão previstas nas Resoluções BCB nº 601, nº 602 e nº 603. A aplicação será gradual. A primeira mudança começa em 31 de março de 2027, enquanto a maior parte das normas sobre o painel de dívidas e o crédito ligado ao Pix entra em vigor em 1º de julho de 2027, segundo o Banco Central. Quando o banco poderá oferecer crédito ao consumidor? A Resolução BCB nº 602 cria mecanismos para que o cliente controle o recebimento de propagandas e ofertas ativas de produtos financeiros. O consumidor poderá autorizar ou bloquear esse tipo de comunicação, conforme as opções disponibilizadas pela instituição. Para pessoas em situação de maior vulnerabilidade financeira ou com risco de endividamento excessivo, a oferta dependerá de autorização prévia, específica e inequívoca. Nesses casos, a proposta também deverá estar relacionada à melhoria da situação financeira do cliente, como uma renegociação ou uma portabilidade sem liberação de novos recursos. A autorização não transforma a oferta em contratação automática. O consumidor continuará precisando analisar as condições apresentadas antes de aceitar um empréstimo, financiamento ou outro produto de crédito. A regra sobre o controle de propagandas e ofertas ativas começa a valer em 31 de março de 2027. Outra mudança será o Painel de Dívidas Consolidadas, criado pela Resolução BCB nº 601. A ferramenta deverá reunir as obrigações financeiras contratadas pelo cliente na instituição e permitir uma visão mais organizada do impacto de uma nova operação. O painel deverá mostrar simulações sobre o valor das parcelas, o comprometimento da capacidade mensal de pagamento e o saldo disponível depois da contratação. Também estão previstos alertas de risco, inclusive quando o comprometimento da capacidade mensal de pagamento atingir 40%. A consulta será feita na própria instituição financeira. Pelo conteúdo divulgado pelo Banco Central, o painel tratará das obrigações contratadas naquela instituição, e não de uma consolidação automática de dívidas mantidas em todos os bancos. A maior parte dessas regras começa em 1º de julho de 2027, de acordo com a Resolução BCB nº 601. O crédito poderá aparecer durante um pagamento Pix? Sim, mas a instituição não poderá apresentar a oferta sem autorização prévia do usuário pagador. A regra está na Resolução BCB nº 603 e se aplica à oferta de crédito durante a iniciação de uma transação Pix. O consentimento deverá ser dado antes da apresentação da oferta. O usuário poderá retirar essa autorização a qualquer momento. Também haverá um intervalo mínimo de 24 horas entre a autorização e a primeira oferta de crédito. As informações deverão ser apresentadas de maneira clara e acessível. A oferta também terá um limite objetivo: o crédito não poderá superar o valor da transação Pix que estiver sendo iniciada. Na prática, o consumidor não será obrigado a aceitar empréstimo para concluir um pagamento. A autorização permite que uma proposta seja exibida, mas a contratação dependerá de uma decisão específica do usuário. A maior parte das disposições sobre esse mecanismo começa em 1º de julho de 2027, conforme a Resolução BCB nº 603. Antes da contratação, o consumidor deverá verificar o valor das parcelas, o impacto da operação sobre sua capacidade mensal de pagamento e o saldo que permanecerá disponível. Essas informações fazem parte da lógica do novo painel de dívidas e ajudam a separar a autorização para receber uma oferta da efetiva assinatura do contrato. O que o consumidor pode fazer? 1. Verifique, na instituição financeira, se há opção para autorizar ou bloquear propagandas e ofertas ativas de crédito. 2. Leia as condições da operação antes de aceitar qualquer proposta. A autorização para receber uma oferta não equivale à contratação. 3. Consulte o Painel de Dívidas Consolidadas quando a ferramenta estiver disponível e observe o valor das parcelas, o comprometimento da capacidade mensal de pagamento e o saldo após a contratação. 4. Em uma oferta relacionada ao Pix, confirme se houve autorização prévia, se passaram 24 horas entre o consentimento e a primeira oferta e se o crédito está limitado ao valor da transação. 5. Se não quiser mais receber propostas vinculadas ao Pix, retire o consentimento diretamente no ambiente disponibilizado pela instituição financeira. As novas regras não eliminam a necessidade de ler o contrato nem impedem o consumidor de recusar uma operação. Elas criam controles específicos para a abordagem comercial, ampliam as informações sobre o impacto das dívidas e estabelecem limites para ofertas associadas ao Pix. Serviço - Banco Central: anúncio das novas regras em 22 de dezembro de 2026. - 31 de março de 2027: início d",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Pix 2027: novas regras, segurança e devolução de dinheiro | ContratadoAKI",
+          "url": "https://contratadoaki.com.br/artigo/tecnologia/pix-em-2027-o-que-muda-na-seguranca-nos-pagamentos-e-na-devolucao-de-dinheiro",
+          "dominio": "contratadoaki.com.br",
+          "data": "Thu, 24 Dec 2026 16:14:50 GMT",
+          "trecho": "Pix em 2027: o que muda na segurança, nos pagamentos e na devolução de dinheiro Oferta de crédito durante um Pix: cuidado com o custo da operação Outra mudança prevista para julho de 2027 envolve a maneira como as instituições oferecem crédito enquanto o cliente está fazendo uma transferência. O Banco Central voltou a explicar essa regulamentação em comunicado de 23 de dezembro de 2026, destacando medidas de proteção ao consumidor. [...] A nota oficial sobre as novas regras de oferta e contratação de crédito informa que, pela Resolução BCB nº 603, a instituição deve obter autorização específica antes de oferecer o produto nessa etapa do pagamento. Após a habilitação, deve respeitar um intervalo mínimo de 24 horas até a primeira oferta. Também deverá disponibilizar simulações e um espaço para consultar as operações contratadas.",
+          "completo": "Pix em 2027: o que muda na segurança, nos pagamentos e na devolução de dinheiro Pix em 2027: o que muda na segurança, nos pagamentos e na devolução de dinheiro A conta de energia chega com um código de barras e um QR Code. O salário cai em uma conta aberta pela empresa. Uma transferência feita pelo celular vai para a pessoa errada. São três situações comuns que ajudam a entender a próxima fase do Pix, que terá mudanças ao longo de 2027. Parte das alterações já tem datas de vigência estabelecidas pelo Banco Central (BC): as regras para a cobrança que combina boleto e Pix começam em fevereiro; o atendimento digital para contestar transações será aprimorado em março; e, em julho, entram em vigor normas sobre Pix Automático na conta-salário e oferta de crédito na hora de pagar. Outras iniciativas, como uma ferramenta específica para ajudar a recuperar dinheiro enviado por engano, ainda estão na agenda de desenvolvimento. Não há uma data única para todas as novidades do Pix em 2027 , e nem todo projeto anunciado estará imediatamente disponível. O momento é importante para a infraestrutura de pagamentos do país. Em 18 de dezembro de 2026, o Sistema de Pagamentos Instantâneos (SPI) contabilizou cerca de 331,3 milhões de operações em um dia, movimentando aproximadamente R$ 220,7 bilhões, segundo as estatísticas oficiais do Banco Central. Com tamanha utilização, até mudanças aparentemente pequenas no aplicativo do banco podem ter efeitos relevantes para consumidores e empresas. Quando a mesma conta pode ser paga por boleto ou Pix A partir de 1º de fevereiro de 2027 , entra em vigor a regulamentação da cobrança híbrida, prevista na Resolução BCB nº 587, de setembro de 2026. A solução permite que um único documento de cobrança apresente o código de barras de um boleto e o QR Code do Pix Cobrança. Algumas instituições já oferecem esse tipo de documento. A novidade é estabelecer procedimentos que coordenam as duas formas de pagamento, com atenção especial ao risco de que a mesma dívida seja quitada duas vezes. Imagine que uma pessoa pague uma mensalidade de R$ 180 pelo código de barras. Mais tarde, outro integrante da família, sem saber do pagamento anterior, abre o mesmo documento e tenta pagar o QR Code. As novas exigências determinam como as instituições devem tratar a baixa dos instrumentos de cobrança e eventuais falhas operacionais. Segundo a comunicação do Banco Central sobre a Resolução BCB 587, a regulamentação estabelece critérios justamente para evitar liquidações indevidas e em duplicidade. A oferta da cobrança híbrida é facultativa para as instituições participantes, conforme a apresentação da 29ª Reunião Plenária do Fórum Pix. Vista por cima do ombro de uma comerciante que confere uma cobrança com QR Code e código de barras enquanto segura o celular Para o consumidor, a orientação é escolher apenas uma das alternativas e guardar o comprovante. Para comerciantes, prestadores de serviço e empresas que emitem cobranças, o cuidado está em conciliar o recebimento com a dívida que foi quitada, em vez de tratar boleto e Pix como duas vendas diferentes. Se um cliente enviar duas transferências por iniciativa própria, não se trata necessariamente de uma falha do sistema de cobrança híbrida. Nesse caso, o ContratadoAKI explica em outro artigo como devolver corretamente um Pix recebido em duplicidade. Pix Automático na conta-salário: uma novidade para trabalhadores Em 1º de julho de 2027, a conta-salário poderá ser utilizada para pagamentos recorrentes com o Pix Automático. A medida consta da regulamentação aprovada pelo Banco Central e procura integrar esse tipo de conta a novas formas de pagamento autorizadas pelo titular. Uma conta-salário não é necessariamente uma conta-corrente comum. Ela é destinada ao recebimento de remunerações e possui regras próprias de movimentação. Portanto, quem recebe o salário por Pix em uma conta-corrente usual não deve confundir essa situação com a novidade regulatória. O que ficará permitido é o uso do Pix Automático para realizar cobranças periódicas autorizadas pelo cliente. A mudança não transforma a conta-salário em uma conta de uso irrestrito para transferências Pix. As demais limitações continuam aplicáveis, conforme a Resolução BCB nº 587. Autorização não é a mesma coisa que um Pix agendado Se alguém utiliza o Pix agendado para pagar R$ 100 todo dia 10, está programando um envio conforme as condições que definiu. No Pix Automático, o fornecedor envia periodicamente a cobrança dentro de uma autorização concedida pelo cliente. Isso permite atender, por exemplo, contas recorrentes cujo valor varia de um mês para outro. A página oficial do Pix Automático informa que o pagador pode configurar um limite por cobrança, autorizar ou não o uso de uma linha de crédito e administrar as permissões. Assim, uma conta mensal de energia que passou de R$ 140 para R$ 190 não precisa necessariamente ser autorizada novamente se estiver dentro das condições previamente aceitas. O recurso já existe",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Pix no crédito com regra do Banco Central: perguntas e respostas sobre o parcelamento que começa em julho de 2027 - Busca Maquininha",
+          "url": "https://buscamaquininha.com.br/pix-no-credito-regra-banco-central-perguntas-respostas-julho-2027",
+          "dominio": "buscamaquininha.com.br",
+          "data": "Sat, 26 Dec 2026 04:32:10 GMT",
+          "trecho": "De onde saiu essa regra? O Banco Central aprovou a resolução em 23 de outubro de 2026, e o texto saiu no Diário Oficial da União no dia 26. Ele mexe no regulamento do Pix para tratar da oferta de crédito feita no momento em que alguém inicia um pagamento. Até o fim de junho de 2027, continuam valendo as condições que cada banco já pratica. [...] O cliente pode ativar na hora da compra? Pode pedir, mas não vai usar naquele momento. O banco só pode exibir a opção de crédito para quem autorizou antes, e essa autorização começa a valer 24 horas depois. Cancelar, por outro lado, vale na mesma hora. Ou seja: se o cliente descobrir o recurso no seu balcão, a compra de hoje terá de sair à vista ou no cartão. [...] Quais são os limites? - Valor: o crédito nunca pode passar do valor do Pix. - Tipo de Pix: não vale para Pix agendado, Pix Saque nem Pix Troco. - Fatura: se as parcelas vierem na fatur",
+          "completo": "O cliente chega ao caixa, aponta o celular para o QR Code e, em vez de pagar à vista, escolhe dividir a compra em parcelas. Quem financia é o banco dele. Essa cena já acontece em alguns aplicativos, mas cada instituição faz do seu jeito. Isso acaba em 1º de julho de 2027 , quando passa a valer a Resolução BCB nº 603, que dá ao Pix no crédito uma regra única. Separei as dúvidas que mais devem aparecer, tanto de quem paga quanto de quem recebe na maquininha. De onde saiu essa regra? O Banco Central aprovou a resolução em 23 de outubro de 2026, e o texto saiu no Diário Oficial da União no dia 26. Ele mexe no regulamento do Pix para tratar da oferta de crédito feita no momento em que alguém inicia um pagamento. Até o fim de junho de 2027, continuam valendo as condições que cada banco já pratica. Como funciona, na prática? São duas operações que acontecem juntas. De um lado, um Pix normal sai da conta do cliente para a conta da loja. Do outro, o cliente contrata um empréstimo com o próprio banco e paga em parcelas, com os juros e encargos do contrato. O crédito só existe se o Pix for concluído, e pode cobrir a compra toda ou apenas uma parte dela. Eu vendo na maquininha. Recebo parcelado? Não. Essa é, para mim, a parte mais importante para o comerciante. A norma determina que o Pix chegue ao recebedor na hora e pelo valor total , seja qual for o número de parcelas que o cliente escolheu. Você recebe como em qualquer Pix e paga a mesma tarifa de Pix que o seu plano já cobra, se cobrar. Ponto Parcelado no cartão Pix no crédito (a partir de julho/2027) --- --- --- Quando a loja recebe Conforme as parcelas, ou antes se pagar antecipação Na hora, valor integral Quem financia o cliente Emissor do cartão ou a própria loja, no parcelado sem juros O banco de quem paga Custo para a loja Taxa da venda parcelada, mais antecipação se usar Tarifa de Pix do seu plano O cliente pode ativar na hora da compra? Pode pedir, mas não vai usar naquele momento. O banco só pode exibir a opção de crédito para quem autorizou antes, e essa autorização começa a valer 24 horas depois . Cancelar, por outro lado, vale na mesma hora. Ou seja: se o cliente descobrir o recurso no seu balcão, a compra de hoje terá de sair à vista ou no cartão. Quais são os limites? - Valor: o crédito nunca pode passar do valor do Pix. - Tipo de Pix: não vale para Pix agendado, Pix Saque nem Pix Troco. - Fatura: se as parcelas vierem na fatura do cartão, o saldo desse crédito não pode entrar no rotativo. - Quem concede: a oferta pode vir de parcerias, mas o empréstimo tem de ser feito por uma instituição autorizada pelo Banco Central. Tem limite de juros ou de parcelas? Não. A resolução não fixa teto de juros nem número máximo de parcelas. Cada banco também decide se vai oferecer o produto, para quem, e se o limite será só do Pix ou dividido com outros produtos, como o cartão de crédito. Em troca, o aplicativo precisa ter uma área para consultar os créditos contratados pelo Pix e um simulador, o que ajuda o cliente a ver quanto vai pagar antes de aceitar. E se o Pix for devolvido? As regras de devolução e do MED, o Mecanismo Especial de Devolução, valem igual. A novidade é para onde vai o dinheiro: ao voltar para o pagador, ele é usado para quitar o empréstimo, no todo ou em parte, sem que o cliente precise pedir. Para a loja, o risco é o mesmo de um Pix à vista, então os cuidados continuam: devolver só pelo botão da própria transação e guardar nota, pedido e conversa. Vale a pena aceitar Pix no crédito na minha loja? Você não precisa ativar nada: se o seu ponto de venda aceita Pix, já recebe esse pagamento, porque para a loja ele é um Pix comum. O que eu recomendo é fazer as contas antes de julho: 1. Veja quanto você gasta hoje com taxa e antecipação nas vendas parceladas no cartão. 2. Compare com a tarifa de Pix do seu plano de maquininha ou do seu banco. 3. Se o Pix sair mais barato, avise os clientes que eles podem parcelar pelo banco deles, sem prometer juros ou prazos, que não dependem de você. Se o seu plano cobra caro pelo Pix, talvez seja a hora de comparar maquininhas antes que esse tipo de pagamento cresça. Gostou deste conteúdo? No Busca Maquininha, você encontra informações completas sobre meios de pagamento, máquinas de cartão e gestão financeira para seu negócio. Aproveite para conferir também nossos cupons exclusivos e economizar nas melhores maquininhas do mercado.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Pix Automático: o que conferir na autorização do cliente",
+          "url": "https://blog.dynadok.com/financeiro/pix-automatico-autorizacao-do-cliente",
+          "dominio": "blog.dynadok.com",
+          "data": "Wed, 23 Dec 2026 12:30:00 GMT",
+          "trecho": "Pontos-chave - O Pix Automático exige autorização prévia e específica do pagador, concedida uma única vez, antes da primeira cobrança, segundo o Voto 113/2024 do Banco Central. - Somente empresas com CNPJ podem receber por Pix Automático, incluindo empresário individual e MEI, segundo o guia do Banco Central. - A instrução de cobrança precisa chegar ao banco do pagador entre 2 e 10 dias corridos antes da liquidação. [...] Por que conferir a autorização do Pix Automático é importante para a empresa? O que mudou nas regras do Pix Automático até dezembro de 2026? Na nota sobre a medida, o Banco Central afirmou que ela traz “maior conveniência e controle ao cliente nas autorizações concedidas”. As bases normativas citadas no Fórum Pix de março de 2026 são a Resolução CMN nº 5.251/2025 e a Resolução BCB nº 505/2025. Em junho de 2026, a Instrução Normativa BCB nº 746 ajustou as regras de limit",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Fintechs enfrentam aperto regulatório, crédito caro e corrida por IA em 2026",
+          "url": "https://finsidersbrasil.com.br/noticias-sobre-fintechs/fintechs-enfrentam-aperto-regulatorio-credito-caro-e-corrida-por-ia-em-2026",
+          "dominio": "finsidersbrasil.com.br",
+          "data": "Mon, 28 Dec 2026 12:08:00 GMT",
+          "trecho": "O fim das brechas Ao mesmo tempo, o BC fechou espaços usados por empresas que operavam sem autorização própria ou com supervisão mais leve que a das instituições reguladas. Determinadas atividades de pagamento passaram a depender de autorização prévia, e participantes não autorizados, assim como certos prestadores de tecnologia, ganharam restrições para operar Pix e Transferência Eletrônica Disponível (TED).",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Banco Central vai exigir autorização prévia para oferecer empréstimo no PIX",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNEJUeEtJVV8xbnIyUE51MjNQVG01eXhmZUFXcUNYVUU5UVZpVV9Gb01UZW9HWHBXWXhQMUhwdmlWQXBhNGVNV3RYdld4Z0dDeW90VnFGV1RDNllvXzF4VmJEVG1hQ2tKZThqWEwyeDFXUi1XUnhZZzlqUmlEd0I0TDhXOXVBUGd5WDF2b0JnMS1yUVZiZ29yUGM2eUhNeFB4dVdJTWNYQ1dhNzFrOHRzU1hpOWRCQXY3V2N0blY3NGxtREh6TnFVY0Z30gHYAUFVX3lxTE9hc2t2X1VjQlBsa1Q0bTFmN3BIQmZKM1RfSGpDRzJ0QXdONERJTUJpSGJuWU13UWtSM19CNUVrMFdYTFhrQmRXM19CdURVTFlQY05rQnd0ODFWUWRXTkhfZ3JRbDE4VGhWdm0tUEdFakcwdHNpa2hZS3ZiX0FiSXlOd01GS1NyM19FWVdmS2lNVWV1ZWRtaDY2ZVA3dWVJcjVTZlBPdldnN21ZWElpdE12RFI0eVdTeDE1cmJsdFN0TWVTZ0x0aFFlcTd4M0xqbXByYUVFU0lKaQ?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-29",
+          "trecho": "Banco Central vai exigir autorização prévia para oferecer empréstimo no PIX",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Banco Central vai exigir autorização prévia para oferecer empréstimo no PIX",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeTYzR3ZndW1wY2RnNDNkbDhSOUloa2ZkNGl3eUdpZW5pNjBoZUloNXZpcEZzMmJWQTZ1R2txeXhSQVIyVkRhV1VzaHBqVG1EV0pxcU9qdHJGV2JhOUFVOGpYb3Q1Y0xJcUQyR2dQVGxjRE9lcHJ5NmsyNDJjcEd1dVhNeEFkOG05X3lBNXZ2UWhzRGx4Zms5NTFrQ1c5dVlmVGJwMjlGNFpwQnpW?oc=5",
+          "dominio": "fanf1.com.br",
+          "data": "2026-12-29",
+          "trecho": "Banco Central vai exigir autorização prévia para oferecer empréstimo no PIX",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Banco Central exigirá autorização prévia para oferta de empréstimos pelo Pix",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbVI5Y0hmUjFPems2a3pFckg1SEgxRmJMX2UyVjZBdkNxWTk2ZlBHblQ0NXlHTENSbDd6ZkhuT0lRR09Hd1BIc0tZQ1RWYUlDMEltTnE4YTdBdkhqQWN1dHRUcElfUDdIaVdKZjlvM2ZGakN0V2ZYUHUyOVVyUnVQNll2VFZHMGN1Y0NvbVZMOGY4bmJKNFI2U0hhb3hIbTdRWG1UOGgzczE3ZS1OSHJZU0poTlo?oc=5",
+          "dominio": "roacontece.com.br",
+          "data": "2026-12-29",
+          "trecho": "Banco Central exigirá autorização prévia para oferta de empréstimos pelo Pix",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Banco Central endurece regras para empréstimos pelo Pix e amplia proteção ao consumidor",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdXhCY1Uwa2hjN3BvLXFxbVM3eEc5UExJM3hKX3V4RHZvV3pqMmJLd3BqbWo5RXh3SVFZRGo2ZGlXZTlDd1JwWEVVNGxoMU9PNjRoYjduaUtTX3BOMHFGQXZlSjNxX0x0OXBSMWNsMGRqQ2R3Y25tTlNaQUNXTFRjWDFialEzRWNaYUljSzBJWkkzRjJCZmRubEItWm9ITUNab3paUHh5dmZqRFhUWXRTdG1seVFZdExH?oc=5",
+          "dominio": "agendacapital.com.br",
+          "data": "2026-12-29",
+          "trecho": "Banco Central endurece regras para empréstimos pelo Pix e amplia proteção ao consumidor",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Ataque dos EUA contra Cuba é alvo de fortes críticas na ONU",
+      "veiculo": "UOL Notícias",
+      "link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/29/ataque-dos-eua-contra-cuba-e-alvo-de-fortes-criticas-na-onu.htm",
+      "assunto": "Ataque dos EUA contra Cuba gera fortes críticas na ONU",
+      "editoria": "mundo",
+      "nota": 8,
+      "violencia": true,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O secretário-geral da ONU, António Guterres, classificou o bombardeio americano contra Cuba como uma violação do direito internacional.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "dw.com",
+              "Veja"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Cuba exigiu uma reunião urgente da Assembleia Geral e do Conselho de Segurança da ONU após o ataque dos EUA.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Veja"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O governo de Cuba rompeu relações diplomáticas com os Estados Unidos na sequência do ataque.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Veja"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O presidente dos EUA, Donald Trump, afirmou que caças americanos despejaram bombas sobre instalações militares em Havana para eliminar um programa de drones e mísseis.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "dw.com",
+              "Veja",
+              "g1"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O governo brasileiro, por meio do Itamaraty e de declarações de Celso Amorim, condenou o ataque militar americano por violar o direito internacional e a Carta da ONU.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "dw.com",
+              "g1",
+              "tmc.com.br"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O secretário-geral da ONU e diversos países, incluindo o Brasil, condenaram o ataque militar ordenado pelos Estados Unidos contra instalações em Cuba, enquanto o governo cubano exigiu reunião urgente da ONU e rompeu relações diplomáticas com Washington.",
+        "ressalvas": "A situação diplomática e os desdobramentos na ONU estão em andamento.",
+        "lados": "Os Estados Unidos alegam que o ataque foi necessário para eliminar um programa cubano de drones e mísseis de ataque que representavam perigo iminente. Cuba, ONU e países como Brasil e México condenaram a ação como violação do direito internacional e da Carta da ONU.",
+        "data_do_fato": "28/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas fontes jornalísticas e é recente.",
+        "ajustes": [
+          "rebaixei \"Cuba exigiu uma reunião urgente da Assembleia Gera…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"O governo de Cuba rompeu relações diplomáticas com…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "As reações internacionais ao ataque dos EUA a Cuba",
+          "url": "https://www.dw.com/pt-br/as-rea%C3%A7%C3%B5es-internacionais-ao-ataque-dos-eua-a-cuba/a-80308621",
+          "dominio": "dw.com",
+          "data": "Mon, 28 Dec 2026 16:13:45 GMT",
+          "trecho": "As reações internacionais ao ataque dos EUA a Cuba Estados Unidos Na semana passada, alguns republicanos também manifestaram incômodo com as ameaças do governo Trump ao regime comunista em Havana. \"Não há nenhum indicativo de que Cuba represente uma ameaça iminente aos Estados Unidos\", disse o senador republicano Jerry Moran, do Kansas. Nações Unidas O secretário-geral das Nações Unidas, António Guterres, classificou o bombardeio americano como uma violação do direito internacional e apelou a ambas as partes para que evitem uma escalada maior. [...] \"Insto os Estados Unidos e Cuba a resolver suas diferenças pelo diálogo e por meios pacíficos, com pleno respeito ao direito internacional, inclusive à Carta das Nações Unidas\", afirmou. Brasil O governo de Luiz Inácio Lula da Silva (PT) condenou o ataque \"nos mais veementes termos\", ecoando as palavras do regime cubano ao classificá-lo como ",
+          "completo": "ConflitosCuba As reações internacionais ao ataque dos EUA a Cuba 28 de dezembro de 2026Militares cubanos inspecionam danos provocados por bombardeio americano a base militar em Havana O ataque dos Estados Unidos contra Cuba na madrugada desta segunda-feira (28/12) foi condenado por diversos países do Sul Global e dividiu aliados da Casa Branca. Segundo o presidente americano, Donald Trump, caças teriam despejado 32 bombas sobre uma instalação militar e um estaleiro naval em Havana que seriam usados para produzir drones e mísseis na ilha comunista. \"Por minha ordem, as Forças Armadas dos Estados Unidos e o Comando Sul realizaram um ataque de precisão contra Cuba para eliminar seu programa de drones e mísseis ofensivos\", afirmou Trump em uma publicação na rede social Truth Social. \"Os Estados Unidos estão prontos, dispostos e capazes de ajudar Cuba a ser livre, alegre e bem-sucedida\", acrescentou. O presidente cubano, Miguel Díaz-Canel, negou que Cuba tenha desenvolvido ou pretenda desenvolver \"armamento ofensivo para atacar o território dos Estados Unidos\". A ofensiva de Washington ocorreu após semanas de intensas especulações sobre um ataque iminente contra a ilha, em meio a movimentações das forças armadas americanas na região. Veja, abaixo, como o mundo reagiu ao ataque americano a Cuba. Estados Unidos Centenas de exilados cubanos e descendentes saíram às ruas para celebrar o ataque dos EUA. Gritos de \"Cuba livre!\", músicas contra o regime castrista, buzinaços, bandeiras dos Estados Unidos e bonés do presidente Donald Trump marcaram as primeiras celebrações da diáspora cubana em Miami. Democratas, porém, condenaram os ataques e acusaram Trump de ignorar o cansaço dos americanos com guerras — fator que o próprio presidente americano e seus aliados republicanos reconheceram como tendo contribuído para a derrota nas eleições recentes de meio de mandato. A vitória democrata no Congresso, que agora controla a maioria nas duas casas legislativas, deve tornar os dois últimos anos de mandato de Trump mais difíceis. \"Ele \\[Trump] e sua família não vão lutar nesta guerra estúpida. Serão as crianças pobres da classe trabalhadora\", disse o senador democrata Ruben Gallego, do Arizona, ao criticar a ação militar em Cuba. \"O povo americano foi claro: chega de guerras estrangeiras.\" \"O congresso deve ser chamado de volta à ação\", reagiu o deputado Maxine Dexter, do Oregon, logo depois do ataque. \"Não a uma guerra com Cuba.\" O líder dos democratas no Senado, Chuck Schumer, queixou-se de que o Congresso não foi consultado sobre o ataque, para o qual disse não haver evidências que o justificassem. “O aventureirismo militar irresponsável de Donald Trump nos levou agora ao ponto de atacar um país vizinho sem apresentar previamente uma única prova que justifique essa ação”, afirmou ele na rede social X. Na semana passada, alguns republicanos também manifestaram incômodo com as ameaças do governo Trump ao regime comunista em Havana. \"Não há nenhum indicativo de que Cuba represente uma ameaça iminente aos Estados Unidos\", disse o senador republicano Jerry Moran, do Kansas. Nações Unidas O secretário-geral das Nações Unidas, António Guterres, classificou o bombardeio americano como uma violação do direito internacional e apelou a ambas as partes para que evitem uma escalada maior. \"A última coisa de que o nosso mundo precisa é de outro enfrentamento militar. O caminho a seguir deve ser o da desescalada, do diálogo e da diplomacia\", declarou ele a jornalistas na entrada do Conselho de Segurança. Guterres, que encerra seu mandato à frente da entidade neste ano, lembrou que a Carta das Nações Unidas proíbe \"a ameaça ou o uso da força contra a integridade territorial ou a independência política de qualquer Estado\". \"Insto os Estados Unidos e Cuba a resolver suas diferenças pelo diálogo e por meios pacíficos, com pleno respeito ao direito internacional, inclusive à Carta das Nações Unidas\", afirmou. Brasil O governo de Luiz Inácio Lula da Silva (PT) condenou o ataque \"nos mais veementes termos\", ecoando as palavras do regime cubano ao classificá-lo como \"flagrante violação do direito internacional e da Carta das Nações Unidas\" em uma nota divulgada pelo Itamaraty. Brasília defendeu a \"solução pacífica das controvérsias por meio do diálogo e da diplomacia\" e disse rejeitar \"qualquer tentativa de ingerência em assuntos internos mediante o uso ou a ameaça do uso da força\". \"O Brasil também está gravemente preocupado com as consequências humanitárias desses ataques, que agravam ainda mais os efeitos devastadores do bloqueio unilateral e ilegal imposto a Cuba\", declarou o Itamaraty. México Chefe da segunda maior economia da América Latina, a presidente Claudia Sheinbaum também condenou o ataque e pediu respeito \"irrestrito\" à soberania de Cuba. \"A força não pode substituir o direito, nem as armas podem se impor à paz\", escreveu no X. \"Exortamos as Nações Unidas a agir em favor da paz e da segurança internacionais.\" Assim como o Brasil, o g",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Cuba exige reunião ‘urgente’ do Conselho de Segurança da ONU após ataque dos EUA | VEJA",
+          "url": "https://veja.abril.com.br/mundo/cuba-exige-reuniao-urgente-do-conselho-de-seguranca-da-onu-apos-ataque-dos-eua",
+          "dominio": "veja.abril.com.br",
+          "data": "Mon, 28 Dec 2026 15:32:55 GMT",
+          "trecho": "Cuba exige reunião ‘urgente’ do Conselho de Segurança da ONU após ataque dos EUA - Cuba pediu reunião urgente da ONU e rompeu laços diplomáticos com os EUA após bombardeio ordenado por Donald Trump contra instalações em Havana. Secretário-geral António Guterres condenou a ofensiva, classificada como violação do direito internacional. Entenda os desdobramentos da crise. - Este resumo foi útil? [...] O secretário-geral das Nações Unidas, António Guterres, já havia condenado, mais cedo, os ataques contra Cuba. Segundo a Casa Branca, 32 bombas lançadas por caças stealth F-35 dos Estados Unidos atingiram quatro galpões para eliminar um suposto programa cubano de drones e mísseis de ataque. O presidente Donald Trump e seus auxiliares justificaram a ação alegando que as aeronaves não tripuladas representavam um perigo iminente capaz de atingir o território americano em poucos minutos. [...] + O",
+          "completo": "Cuba exige reunião ‘urgente’ do Conselho de Segurança da ONU após ataque dos EUA Secretário-geral António Guterres condenou ofensiva nos últimos dias de seu mandato, um momento de alta vulnerabilidade para as Nações Unidas Militares com fardas verdes e um homem de roupas civis caminham e observam os escombros de concreto e vigas retorcidas de um prédio desabado - Cuba pediu reunião urgente da ONU e rompeu laços diplomáticos com os EUA após bombardeio ordenado por Donald Trump contra instalações em Havana. Secretário-geral António Guterres condenou a ofensiva, classificada como violação do direito internacional. Entenda os desdobramentos da crise. - Este resumo foi útil? Resumo gerado por ferramenta de IA treinada pela redação da Editora Abril. O chanceler cubano, Bruno Rodríguez , exigiu nesta segunda-feira, 28, uma reunião “urgente” da Assembleia Geral e do Conselho de Segurança das Nações Unidas após o ataque americano contra instalações militares em Havana. “Exijo a convocação urgente da Assembleia Geral das Nações Unidas e do Conselho de Segurança, no exercício de sua responsabilidade primordial de preservar a paz e a segurança internacional”, disse Rodríguez em uma coletiva de imprensa, na qual também pediu a mobilização da comunidade internacional em apoio à ilha. O secretário-geral das Nações Unidas, António Guterres , já havia condenado, mais cedo, os ataques contra Cuba. Segundo a Casa Branca, 32 bombas lançadas por caças stealth F-35 dos Estados Unidos atingiram quatro galpões para eliminar um suposto programa cubano de drones e mísseis de ataque. O presidente Donald Trump e seus auxiliares justificaram a ação alegando que as aeronaves não tripuladas representavam um perigo iminente capaz de atingir o território americano em poucos minutos. + O ataque dos EUA a Cuba fere o direito internacional? Entenda Guterres classificou a incursão como uma “violação do direito internacional” e pediu “máxima contenção”. “A última coisa de que o nosso mundo precisa é de mais um confronto militar”, afirmou, defendendo o diálogo e a diplomacia. O momento é delicado para as Nações Unidas. Após dez anos à frente da organização, Guterres deixa na próxima quinta-feira, 31, o cargo de secretário-geral com um balanço desigual e uma instituição mergulhada em crise, em um contexto de novas guerras e questionamentos sobre o multilateralismo. O Conselho de Segurança, em pé de guerra, não conseguiu decidir quem será seu sucessor devido a divergências entre os membros com poder de veto — Estados Unidos, Reino Unido, França, Rússia e China –, e a instituição pode ficar sem liderança definida pela primeira vez na história. Rompimento diplomático Mais cedo, o chanceler Bruno Rodríguez já havia anunciado que Cuba rompeu todas as relações diplomáticas com os Estados Unidos , na sequência do ataque americano a instalações militares em Havana nesta madrugada. “Em nome do governo da República de Cuba, declaro rompidas as relações diplomáticas com os Estados Unidos da América”, afirmou ele em uma coletiva de imprensa. O chanceler cubano disse ainda que um “prazo rigoroso” seria estabelecido para que os diplomatas americanos deixem o país. Ele também negou que o governo tenha mantido qualquer contato com o Departamento de Estado dos Estados Unidos sobre o ataque ordenado por Washington contra instalações militares nesta madrugada e rejeitou a alegação do presidente Donald Trump de que o estaleiro naval em Havana — atingido por jatos F-35 — abrigava armas ofensivas. “Desminto categoricamente, refuto as mentiras do Departamento de Estado que mencionam a existência de conversas com o governo dos Estados Unidos antes, durante ou depois da pérfida agressão militar”, disse Rodríguez. “Cuba não adquiriu nem desenvolveu armas ofensivas para atacar o território dos EUA, e não o fará no futuro”, acrescentou. Não houve comentário imediato por parte da Embaixada dos Estados Unidos, que foi reaberta em 2015, após mais de cinco décadas sem relações, durante o processo de reaproximação promovido pelos então presidentes Barack Obama e Raúl Castro.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Amorim diz que ataque militar dos EUA a Cuba viola direito internacional e pode gerar 'consequências graves' | G1",
+          "url": "https://g1.globo.com/politica/noticia/2026/12/28/amorim-diz-que-ataque-militar-dos-eua-a-cuba-viola-direito-internacional-e-pode-gerar-consequencias-graves.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Mon, 28 Dec 2026 10:13:18 GMT",
+          "trecho": "O assessor especial da Presidência para assuntos internacionais, Celso Amorim, afirmou nesta segunda-feira (28) que o ataque militar dos Estados Unidos contra Cuba viola a Carta das Nações Unidas (ONU) e representa uma \"séria ameaça à paz na região\". Adicione o g1 aos Favoritos do Google Adicionar Ao comentar a ofensiva anunciada pelo presidente norte-americano Donald Trump, Amorim avaliou o cenário como o \"pior possível\" e alertou que os desdobramentos podem ser \"graves e imprevisíveis\".",
+          "completo": "O assessor especial da Presidência para assuntos internacionais, Celso Amorim, afirmou nesta segunda-feira (28) que o ataque militar dos Estados Unidos contra Cuba viola a Carta das Nações Unidas (ONU) e representa uma \"séria ameaça à paz na região\". Adicione o g1 aos Favoritos do Google Adicionar Ao comentar a ofensiva anunciada pelo presidente norte-americano Donald Trump, Amorim avaliou o cenário como o \"pior possível\" e alertou que os desdobramentos podem ser \"graves e imprevisíveis\". O assessor disse que um pronunciamento oficial da Presidência ou do Ministério das Relações Exteriores (Itamaraty) ainda será divulgado. \"Vamos esperar o que o presidente vai dizer, mas de antemão vejo uma violação da Carta da ONU e uma séria ameaça à paz na região\", declarou Amorim. O assessor de Lula também criticou o argumento apresentado pela Casa Branca para justificar a ação armada. Segundo Amorim, Trump recorreu às mesmas alegações utilizadas pelo ex-presidente George Bush durante a invasão do Iraque. \"Lendo a declaração de Trump, vejo que usa a mesma justificativa que Bush usou no Iraque, de autodefesa preventiva. Só que nesse caso e, dados os antecedentes, ela é ainda menos crível, além de não ser prevista na carta da ONU. Qualquer que seja o ângulo, é uma agressão\", afirmou. O ataque anunciado por Trump Nesta segunda, Donald Trump anunciou uma operação militar contra Cuba e declarou que as Forças Armadas americanas e o Comando Sul destruíram uma instalação militar e um estaleiro naval no Porto de Havana. De acordo com o presidente dos EUA, o alvo do chamado \"ataque de precisão\" era um programa cubano de drones e mísseis ofensivos, que poderiam ameaçar o território, navios, rotas marítimas e aeronaves norte-americanas. Trump classificou a operação como \"completamente bem-sucedida\" e ameaçou realizar ataques ainda mais severos caso o governo cubano responda com ações ofensivas. Celso Amorim, assessor de Lula para assuntos internacionais, em imagem de 2025 — Foto: Rafa Neddermeyer/PR",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Ataque dos EUA contra Cuba provoca críticas internacionais; veja",
+          "url": "https://tmc.com.br/mundo/ataque-dos-eua-contra-criticas-internacionais-veja",
+          "dominio": "tmc.com.br",
+          "data": "Mon, 28 Dec 2026 11:13:44 GMT",
+          "trecho": "(Foto: REUTERS/David Swanson) O ataque ordenado pelo presidente Donald Trump provocou reações de governos de diferentes partes do mundo. Rússia, Brasil, Irã e África do Sul condenaram a ofensiva e cobraram respeito à soberania e à autodeterminação de Cuba. [...] O governo brasileiro também criticou a ofensiva. Celso Amorim, assessor especial da Presidência da República para assuntos internacionais, afirmou ao G1 que o ataque representa uma violação da Carta das Nações Unidas e pode gerar consequências graves para a estabilidade regional. [...] Reação internacional ao ataque dos EUA O Irã também condenou a operação militar americana. O país mantém um conflito armado com os Estados Unidos desde fevereiro e tem a Rússia entre seus principais parceiros internacionais. Já a África do Sul classificou a ofensiva como um desrespeito flagrante à Carta das Nações Unidas. O posicionamento reforçou ",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Trump anuncia que EUA lançaram ataque militar a Cuba",
+          "url": "https://www.dw.com/pt-br/trump-anuncia-que-eua-lan%C3%A7aram-ataque-militar-a-cuba/live-80303215",
+          "dominio": "dw.com",
+          "data": "Mon, 28 Dec 2026 08:02:03 GMT",
+          "trecho": "Trump anuncia que EUA lançaram ataque militar a Cuba O que você precisa saber \\- Cuba exigiu respeito a sua soberania. O representante na ONU, Ernesto Soberón, classificou o ataque de \"atentado inaceitável\". \\- O ataque desta segunda-feira foi precedido, nas últimas semanas, por reportagens na imprensa americana que indicavam que Trump poderia ordenar uma operação para derrubar o governo cubano. [...] Pular a seção Representante de Cuba na ONU diz que ataque dos EUA é \"atentado inaceitável\" Representante de Cuba na ONU diz que ataque dos EUA é \"atentado inaceitável\" O representante de Cuba na ONU, Ernesto Soberón, classificou nesta segunda-feira (28/12) de um \"atentado inaceitável\" o ataque dos EUA a Cuba e ressaltou que a ilha \"não representa, de forma alguma, uma ameaça aos Estados Unidos nem a qualquer outro país\". [...] Irã chama ataque dos EUA a Cuba de \"crime\" Ele classificou o ata",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    },
+    {
+      "manchete": "'Imposto do Pecado' entrará em vigor em março; veja produtos e alíquotas",
+      "veiculo": "UOL Economia",
+      "link": "https://economia.uol.com.br/noticias/redacao/2026/12/29/imposto-do-pecado-datas-produtos.ghtm",
+      "assunto": "Imposto do Pecado entra em vigor em março com novas alíquotas",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Imposto Seletivo, conhecido como 'imposto do pecado', começará a ser cobrado em 1º de março de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "independentes": 7,
+            "oficial": false,
+            "veiculos": [
+              "francesnews.com.br",
+              "nn1.com.br",
+              "imirante.com",
+              "spdiario.com.br",
+              "UOL",
+              "g1",
+              "amazonas1.com.br",
+              "jornalcontabil.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A cobrança foi adiada de fevereiro para março após acordo homologado pelo ministro Dias Toffoli, do Supremo Tribunal Federal (STF).",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "francesnews.com.br",
+              "nn1.com.br",
+              "imirante.com",
+              "spdiario.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "A lista de produtos taxados inclui bebidas alcoólicas, refrigerantes, cigarros e veículos.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "francesnews.com.br",
+              "nn1.com.br",
+              "imirante.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "As regras foram definidas pela Lei nº 15.588/2026, sancionada em 16 de dezembro.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "francesnews.com.br",
+              "nn1.com.br",
+              "imirante.com"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Imposto Seletivo, conhecido como 'imposto do pecado', entrará em vigor em 1º de março de 2027, após ter sua cobrança adiada por decisão do STF, conforme as regras da Lei nº 15.588/2026.",
+        "ressalvas": "A decisão que homologou o adiamento ainda será analisada pelo plenário do Supremo Tribunal Federal.",
+        "lados": "",
+        "data_do_fato": "28/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, amplamente confirmada por múltiplas fontes confiáveis e detalha corretamente a nova data de vigência e as circunstâncias do adiamento do Imposto Seletivo.",
+        "ajustes": [
+          "rebaixei \"A cobrança foi adiada de fevereiro para março após…\" (só 0 veículo reconhecido entre francesnews.com.br, nn1.com.br, imirante.com, spdiario.com.br)",
+          "rebaixei \"A lista de produtos taxados inclui bebidas alcoóli…\" (só 0 veículo reconhecido entre francesnews.com.br, nn1.com.br, imirante.com)",
+          "rebaixei \"As regras foram definidas pela Lei nº 15.588/2026,…\" (só 0 veículo reconhecido entre francesnews.com.br, nn1.com.br, imirante.com)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "\"Imposto do pecado\" começa em março de 2027 e atinge cerveja, refrigerante, cigarro e carro; veja quanto será cobrado | Francês News",
+          "url": "https://francesnews.com.br/post/2026/12/28/51065-imposto-do-pecado-comeca-em-marco-de-2027-e-atinge-cerveja-refrigerante-cigarro-e-carro-veja-quanto-sera-cobrado",
+          "dominio": "francesnews.com.br",
+          "data": "Mon, 28 Dec 2026 12:40:00 GMT",
+          "trecho": "Início estava previsto para fevereiro, mas foi adiado após acordo homologado no STF; alíquotas variam conforme o produto \"Imposto do pecado\" começa em março de 2027 e atinge cerveja, refrigerante, cigarro e carro; veja quanto será cobrado Por Redação Publicado em Imposto Seletivo substituirá o IPI sobre bebidas, cigarros e veículos a partir de março de 2027 [...] O Imposto Seletivo, conhecido como imposto do pecado, começará a ser cobrado em 1º de março de 2027 sobre produtos considerados prejudiciais à saúde ou ao meio ambiente. A lista inclui bebidas alcoólicas, refrigerantes, cigarros e veículos. Criado pela reforma tributária para desestimular o consumo desses itens, o tributo teve as regras de 2027 definidas pela Lei nº 15.588/2026, sancionada no último dia 16. [...] A cobrança não significa que os preços subirão na mesma proporção, já que o novo tributo substitui o IPI sobre esses ",
+          "completo": "\"Imposto do pecado\" começa em março de 2027 e atinge cerveja, refrigerante, cigarro e carro; veja quanto será cobrado Início estava previsto para fevereiro, mas foi adiado após acordo homologado no STF; alíquotas variam conforme o produto Por Redação Publicado em Imposto Seletivo substituirá o IPI sobre bebidas, cigarros e veículos a partir de março de 2027 O Imposto Seletivo, conhecido como imposto do pecado, começará a ser cobrado em 1º de março de 2027 sobre produtos considerados prejudiciais à saúde ou ao meio ambiente. A lista inclui bebidas alcoólicas, refrigerantes, cigarros e veículos. Criado pela reforma tributária para desestimular o consumo desses itens, o tributo teve as regras de 2027 definidas pela Lei nº 15.588/2026, sancionada no último dia 16. A cobrança estava prevista para 2 de fevereiro, mas foi adiada por um acordo homologado no dia 21 pelo ministro Dias Toffoli, do Supremo Tribunal Federal (STF). O pedido partiu de entidades empresariais, que queriam mais tempo de adaptação. A decisão já está valendo, mas ainda será analisada pelo plenário da Corte. Até 28 de fevereiro, continuam em vigor tributos como PIS, Cofins e IPI. Janeiro e fevereiro serão usados para testes do novo sistema. Quer receber as principais notícias de Alagoas e do Brasil diretamente no celular? Acompanhe o canal do Francês News no WhatsApp e fique por dentro das notícias em tempo real. Entre as bebidas, a menor alíquota é a das açucaradas, como os refrigerantes, que pagarão 2,6%. A cerveja de malte terá cobrança de 4,2%, enquanto vinhos, espumantes e outros fermentados ficarão, em regra, com 8%. Para vermutes, o percentual será de 12%. A cachaça e o rum de cana serão taxados em 20%. Já uísque, vodca, gim, tequila e outros destilados terão alíquota de 24%. O cigarro terá a maior cobrança. A alíquota é de 66,7%, aplicada sobre 15% do preço nos produtos com valor tabelado, mais R$ 3,50 por maço com 20 unidades. Na prática, um maço de R$ 10 pagará cerca de R$ 4,50 de imposto. Os demais produtos de fumo serão taxados em 37,5%. Para carros de passeio, a alíquota parte de 6,3% e pode subir ou cair conforme a fonte de energia, a eficiência, a potência, a segurança e a possibilidade de reciclagem do veículo. Terão alíquota zero os carros comprados por pessoas com deficiência, por pessoas com transtorno do espectro autista e por taxistas profissionais, desde que cumpram as condições da lei. Caminhões a partir de 3,5 toneladas também ficam livres da cobrança, mas a regra não vale para picapes. A lei alcança ainda aeronaves, embarcações e apostas. A cobrança não significa que os preços subirão na mesma proporção, já que o novo tributo substitui o IPI sobre esses produtos. A cerveja, por exemplo, tem hoje IPI básico de 3,9% e passará a pagar 4,2% de Imposto Seletivo, sobre uma base de cálculo menor. Os percentuais valem para 2027. O governo federal tem até 31 de maio para enviar ao Congresso o projeto com as alíquotas que serão aplicadas a partir de 2028.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "'Imposto do pecado': nova tributação começa em março de 2027; confira quais produtos serão taxados · NN1",
+          "url": "https://nn1.com.br/2026/12/28/imposto-do-pecado-nova-tributacao-comeca-em-marco-de-2027-confira-quais-produtos-serao-taxados",
+          "dominio": "nn1.com.br",
+          "data": "Mon, 28 Dec 2026 11:05:00 GMT",
+          "trecho": "'Imposto do pecado': nova tributação começa em março de 2027; confira quais produtos serão taxados Lei sancionada pelo governo federal estabelece alíquotas para bebidas alcoólicas, refrigerantes, cigarros e veículos. Cobrança foi adiada de fevereiro para 1º de março por decisão do STF. R Por Redação · G1 · 8 min de leitura [...] De acordo com Guigem, o próprio governo federal estabeleceu as primeiras alíquotas do novo imposto buscando preservar, em média, a carga tributária atualmente existente em relação ao IPI. Um exemplo é a cerveja, que atualmente está sujeita a uma alíquota básica de IPI de 3,9% e passará a ter uma alíquota de Imposto Seletivo de 4,2%. Isso não significa, porém, que o preço da bebida terá um aumento de 4,2% ou que a diferença de 0,3 ponto percentual será automaticamente repassada ao consumidor. [...] A legislação estabelece diferentes alíquotas para bebidas açucarad",
+          "completo": "'Imposto do pecado': nova tributação começa em março de 2027; confira quais produtos serão taxados Lei sancionada pelo governo federal estabelece alíquotas para bebidas alcoólicas, refrigerantes, cigarros e veículos. Cobrança foi adiada de fevereiro para 1º de março por decisão do STF. R Por Redação · G1 · 8 min de leitura O governo federal sancionou, no dia 16 de dezembro, a Lei nº 15.588/2026, que regulamenta a cobrança do Imposto Seletivo, conhecido como “imposto do pecado”. Criado pela reforma tributária, o tributo tem como objetivo desestimular o consumo de produtos e serviços considerados prejudiciais à saúde ou ao meio ambiente, como cigarros, bebidas alcoólicas e refrigerantes. Inicialmente prevista para começar em 2 de fevereiro de 2027, a cobrança foi adiada para 1º de março. A mudança ocorreu após o ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologar, no dia 21, um acordo que estabelece mais tempo para a adaptação das empresas às novas regras tributárias. A decisão tem efeito imediato, mas ainda será submetida à análise do plenário da Corte. Como vai funcionar o Imposto Seletivo? A cobrança do Imposto Seletivo terá critérios diferentes conforme o produto ou a atividade econômica. No caso das bebidas alcoólicas, as alíquotas serão definidas de acordo com o tipo de bebida e suas características, incluindo o teor de álcool. Já para os veículos, os percentuais poderão variar conforme critérios como sustentabilidade, eficiência energética, potência do motor e segurança. O tributo será cobrado uma única vez sobre cada bem ou serviço, sem acumulação nas diferentes etapas de produção e comercialização. Embora o Imposto Seletivo tenha sido estruturado para manter uma cobrança semelhante à do Imposto sobre Produtos Industrializados (IPI), a carga tributária total de cada produto poderá aumentar ou diminuir em razão das demais mudanças previstas na reforma tributária. A partir de 2027, outros impostos também passarão por alterações. Por isso, será necessário comparar o modelo atual com o novo sistema para identificar os efeitos da mudança. Entre as principais alterações estão: - O IPI dará lugar ao Imposto Seletivo, com possibilidade de cobrança residual do antigo tributo; - PIS e Cofins serão substituídos pela Contribuição sobre Bens e Serviços (CBS); - O ICMS continuará em vigor durante o período de transição; - O IBS começará com alíquota de 0,1%, enquanto a CBS terá cobrança efetiva; - Os créditos tributários e os benefícios fiscais também passarão por mudanças. Além disso, o valor do Imposto Seletivo integrará a base de cálculo da CBS e do IBS, assim como a do ICMS durante o período de transição. Na prática, isso significa que o valor pago pelo novo tributo também será considerado no cálculo desses outros impostos. O ICMS não será substituído imediatamente. O imposto estadual continuará sendo cobrado normalmente em 2027 e 2028. A partir de 2029, começará a ser reduzido gradualmente até sua extinção, prevista para 2033, quando será integralmente substituído pelo IBS. Para identificar se a carga tributária de determinado produto ficará maior ou menor, será necessário considerar fatores como a categoria do item, o local de origem e destino da mercadoria, o regime tributário da empresa, os benefícios fiscais, os custos de aquisição e os créditos que poderão ser utilizados para abater os impostos. Imposto Seletivo vai deixar os produtos mais caros? Segundo Celso Guigem, diretor de impostos do Grupo Crowe Macro, o objetivo do Imposto Seletivo é desestimular o consumo de produtos considerados prejudiciais à saúde e ao meio ambiente. Entretanto, sua implementação faz parte de um processo mais amplo de substituição dos tributos existentes. O especialista destaca que muitos desses produtos já possuem uma carga tributária elevada no sistema atual, principalmente devido à incidência de IPI, PIS, Cofins e ICMS. De acordo com Guigem, o próprio governo federal estabeleceu as primeiras alíquotas do novo imposto buscando preservar, em média, a carga tributária atualmente existente em relação ao IPI. Um exemplo é a cerveja, que atualmente está sujeita a uma alíquota básica de IPI de 3,9% e passará a ter uma alíquota de Imposto Seletivo de 4,2%. Isso não significa, porém, que o preço da bebida terá um aumento de 4,2% ou que a diferença de 0,3 ponto percentual será automaticamente repassada ao consumidor. A explicação é que a reforma tributária também modifica a maneira como os impostos são calculados e recolhidos. Dessa forma, o impacto no preço final dependerá de fatores como: - O valor utilizado como base de cálculo do imposto; - Os créditos tributários que as empresas poderão aproveitar ao longo da cadeia produtiva; - Os custos de produção e comercialização; - A capacidade das empresas de repassar eventuais aumentos aos consumidores. Segundo o especialista, alguns produtos poderão ficar mais caros, outros manterão preços relativamente estáveis e também poderá haver redução de valores, inclusive entre a",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "'Imposto do pecado': confira o que será taxado em 2027",
+          "url": "https://imirante.com/servicos/brasil/2026/12/28/imposto-pecado-confira-sera-taxado-2027",
+          "dominio": "imirante.com",
+          "data": "Mon, 28 Dec 2026 12:05:41 GMT",
+          "trecho": "'Imposto do pecado' começa a ser cobrado em março de 2027; veja produtos e alíquotas Sancionada por Geraldo Alckmin, a legislação define as alíquotas que serão aplicadas inicialmente a produtos considerados prejudiciais à saúde ou ao meio ambiente, como cigarros, bebidas alcoólicas, bebidas açucaradas e determinados veículos. O objetivo é desestimular o consumo desses produtos por meio da tributação. [...] Quais produtos serão taxados pelo 'imposto do pecado'? Confira as principais alíquotas previstas para 2027: - Cachaça, rum e outras aguardentes produzidas a partir da cana-de-açúcar, exceto as obtidas do melaço: 20%; - Uísque, vodca, gim, tequila e outros destilados, incluindo bebidas produzidas a partir do melaço da cana: 24%; - Cigarros e cigarrilhas abrangidos pela regra específica: 66,7%, mais R$ 3,50 a cada 20 unidades; - Demais produtos fumígenos abrangidos pela legislação: 37,5%",
+          "completo": "'Imposto do pecado' começa a ser cobrado em março de 2027; veja produtos e alíquotas Nova cobrança vai atingir bebidas alcoólicas, cigarros, refrigerantes e veículos. Entenda como o tributo funciona e quais serão os possíveis impactos no bolso do consumidor. BRASIL – O governo federal sancionou, no dia 16 de dezembro, a Lei nº 15.588/2026, que estabelece as regras de cobrança do Imposto Seletivo (IS), popularmente conhecido como \"imposto do pecado\". O novo tributo começará a ser cobrado em 1º de março de 2027 e faz parte das mudanças previstas na reforma tributária. Clique aqui para seguir o canal do Imirante no WhatsApp Sancionada por Geraldo Alckmin, a legislação define as alíquotas que serão aplicadas inicialmente a produtos considerados prejudiciais à saúde ou ao meio ambiente, como cigarros, bebidas alcoólicas, bebidas açucaradas e determinados veículos. O objetivo é desestimular o consumo desses produtos por meio da tributação. Inicialmente prevista para 2 de fevereiro de 2027, a cobrança foi adiada após o ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologar, no dia 21 de dezembro, um acordo que atende a pedidos de entidades empresariais por mais tempo para adaptação às novas regras tributárias. A decisão tem efeito imediato, mas ainda deverá ser analisada pelo plenário do Supremo. Quais produtos serão taxados pelo 'imposto do pecado'? A legislação estabelece diferentes percentuais de cobrança, de acordo com a categoria e as características de cada produto. Confira as principais alíquotas previstas para 2027: - Bebidas açucaradas: 2,6%; - Cervejas de malte: 4,2%; - Vinhos, espumantes e outras bebidas fermentadas: 8%, observadas as exceções previstas na legislação; - Vermutes: 12%; - Vinhos da Madeira, do Porto e de Xerez: 16%; - Determinadas bebidas fermentadas com teor alcoólico superior a 14%: 16%; - Bebidas alcoólicas refrescantes com teor alcoólico inferior a 8%, enquadradas na categoria prevista em lei: 16%; - Cachaça, rum e outras aguardentes produzidas a partir da cana-de-açúcar, exceto as obtidas do melaço: 20%; - Uísque, vodca, gim, tequila e outros destilados, incluindo bebidas produzidas a partir do melaço da cana: 24%; - Cigarros e cigarrilhas abrangidos pela regra específica: 66,7%, mais R$ 3,50 a cada 20 unidades; - Demais produtos fumígenos abrangidos pela legislação: 37,5%; - Carros de passeio: alíquota-base de 6,3%. No caso dos cigarros e das cigarrilhas com preço de venda tabelado, a alíquota de 66,7% será aplicada sobre apenas 15% do valor pago pelo consumidor. Por exemplo, se um maço de cigarros custar R$ 10, o percentual será aplicado sobre R$ 1,50. Ao resultado, será acrescentada a cobrança fixa de R$ 3,50 a cada 20 unidades. A legislação também mantém as regras de preço mínimo para a venda de cigarros no comércio. Os produtos vão ficar mais caros? Apesar de o Imposto Seletivo ter como objetivo desestimular o consumo de determinados produtos, a aplicação do novo tributo não significa, necessariamente, um aumento imediato dos preços nas prateleiras. Segundo Celso Guigem, diretor de impostos do Grupo Crowe Macro, muitos dos produtos que serão atingidos pela medida já possuem uma carga tributária elevada. “É importante lembrar que muitos desses produtos já possuem uma carga tributária elevada no sistema atual, especialmente em razão da incidência do Imposto sobre Produtos Industrializados (IPI), do PIS, da Cofins e do ICMS”, afirma Guigem. Uma cerveja atualmente sujeita a uma alíquota básica de IPI de 3,9%, por exemplo, passará a ter uma alíquota de Imposto Seletivo de 4,2%. Isso, entretanto, não significa que o preço final do produto aumentará na mesma proporção. O impacto no bolso do consumidor dependerá de diferentes fatores, entre eles: - Base de cálculo dos impostos; - Custos de produção e comercialização; - Benefícios e créditos tributários; - Regime tributário das empresas; - Concorrência entre fabricantes; Capacidade das empresas de repassar eventuais aumentos ao consumidor. De acordo com o especialista, fabricantes poderão absorver parte ou até mesmo a totalidade de um eventual aumento da carga tributária para manter a competitividade no mercado. “O consumidor poderá encontrar produtos mais caros, outros com preços relativamente estáveis e, eventualmente, produtos com redução de preços, mesmo entre aqueles sujeitos ao Imposto Seletivo”, explica. Como será a cobrança sobre veículos? Para os carros de passeio, a legislação estabelece uma alíquota-base de 6,3%. O percentual poderá aumentar ou diminuir de acordo com as características do automóvel, considerando critérios ambientais, tecnológicos e de segurança. Entre os fatores avaliados estão: - Fonte de energia e tecnologia de propulsão; - Eficiência energética; - Potência do motor; - Segurança e tecnologias de auxílio à direção; - Capacidade de reciclagem dos materiais utilizados. Determinadas categorias terão alíquota zero, incluindo veículos adquiridos por pessoas com deficiência (PcD), pessoas com transtorn",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Imposto do pecado começa a ser cobrado em março de 2027; veja alíquotas e produtos afetados",
+          "url": "https://spdiario.com.br/noticias/politica/imposto-do-pecado-comeca-a-ser-cobrado-em-marco-de-2027-veja-aliquotas-e-produtos-afetados.html",
+          "dominio": "spdiario.com.br",
+          "data": "Mon, 28 Dec 2026 13:36:47 GMT",
+          "trecho": "O chamado “imposto do pecado”, oficialmente denominado Imposto Seletivo, começará a ser cobrado em 1º de março de 2027. A data foi adiada após decisão do ministro Dias Toffoli, do Supremo Tribunal Federal (STF), que homologou um acordo para dar mais tempo às empresas se adaptarem às regras da reforma tributária. [...] Para os carros de passeio, a alíquota inicial será de 6,3%. O percentual poderá subir ou diminuir conforme as características do automóvel. Serão considerados critérios como fonte de energia, tecnologia de propulsão, eficiência energética, potência do motor, recursos de segurança e possibilidade de reciclagem dos materiais utilizados na fabricação. [...] A partir de março, começam a valer a cobrança do Imposto Seletivo e as mudanças previstas para a CBS e o IBS, conforme o cronograma estabelecido após o adiamento. As alíquotas do Imposto Seletivo para 2028 ainda não foram d",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Cerveja e carros terão novo imposto em 2027 - Imirante.com",
+          "url": "https://imirante.com/noticias/brasil/2026/12/28/ipolitica-cerveja-carros-terao-novo-imposto-2027",
+          "dominio": "imirante.com",
+          "data": "Mon, 28 Dec 2026 11:08:06 GMT",
+          "trecho": "Cerveja, refrigerante e carros terão novo imposto em 2027; veja quanto será cobrado Conhecido como “imposto do pecado”, Imposto Seletivo começa a ser cobrado em março, com alíquotas que variam conforme o produto e suas características. Bebidas alcoólicas, refrigerantes, cigarros e veículos estão entre os produtos sujeitos à cobrança do Imposto Seletivo em 2027. [...] BRASIL – Cervejas, refrigerantes, cigarros, veículos e outros produtos passarão a ter a cobrança do Imposto Seletivo a partir de 1º de março de 2027. Conhecido como “imposto do pecado”, o tributo foi criado pela reforma tributária para desestimular o consumo de produtos e serviços considerados prejudiciais à saúde ou ao meio ambiente. [...] Como funcionará a cobrança do novo imposto? O Imposto Seletivo não substituirá o ICMS. O tributo estadual continuará sendo cobrado em 2027 e 2028 e será reduzido gradualmente a partir de ",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "'Imposto do Pecado' entrará em vigor em março; veja produtos e alíquotas",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUHhzQXJrOW9oMWEwX2dDZXB5NVV3b1NXcVRwTHNCUjVpTEZiRWlmNFhzZlJaSlNka1pEeDNvdTFaX0FMakxORlk3bl9mdURSWVJHa2Z4d0NsMVRnZVRvRTVSUzA2bTk3TTJuSXlvVi05NmJzak1EYXFHQ2FjSnBLeUR1T3pRR2kxdkRkNVFsTGFVOEdaZlNnRQ?oc=5",
+          "dominio": "economia.uol.com.br",
+          "data": "2026-12-29",
+          "trecho": "'Imposto do Pecado' entrará em vigor em março; veja produtos e alíquotas",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "'Imposto do pecado': veja quando começa a cobrança e quais produtos serão taxados",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUC1TZEJLX0tzcWpiVDdma3lFODZOTGhpaWhTQzY4V0xCdlVDM1g3dGV5a0VpT3BTcUpKVGVhMERjcEdyNmJWZjJGRWd5MVhya0x6eml3WU9Cb2hfUFJ4aEtHbmJSVks3VkllejBGcFFuUEZnYlVzVXByY3VnWFBnY21ZUVI0X3c4U0M0VjdvQlpkQm5HUi03R3ZBQ2RBalJFVk1lSjRtZko3bGN5TFQ3N1h5cVoya1JBSTA2bDU3bDV5TTZBLUwwdUZnLTlId9IB3AFBVV95cUxQQnBEVGkxY19pMnVMUnNscUM5RVJRMlFmekJIaXJhUHQwMVZFbGtlNktjd1NfX0NaSklwMUtJbmxhMVhBX1JlNFh6RmlIaF9NaUUwMnpPTjhnMF9ndDVGb0hBbGpfYWJpcnFwUXZaa051ZmNZeVo3X0pvMnlGSFc3WG1TeFl4Y2dfb2F4UGpKSFkzeGR1TnVDRkZLeDRLeVkyZ3FHazBQTVJNNHJRSEtUa0tzUlduaUoyNjF2WTUwQ0ZRdDk4cXJ1MVRxak1UcWtYLXdzMk43cFBFT1pP?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-28",
+          "trecho": "'Imposto do pecado': veja quando começa a cobrança e quais produtos serão taxados",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Imposto do Pecado começa a ser cobrado em março de 2027; veja o que muda",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQUdzNWliYVNHVWdYMlRGd0xJX0djbzg2a0UtbVZ3cHU1bnh5ZUZFMGU4c0lxMHFLZ2tSWkdCUUV6aGE0dVlWSERHWVpPZjBwRE9iSHBiREZiREFtQ0w5bnlkZUI2anh6bnhVVnRJOFU2Y1c0cm9UaFN3eUpuYzN3aU1salhiQWxCZ2VVNWs2WURsemZNNndYRXhFWUpMQQ?oc=5",
+          "dominio": "amazonas1.com.br",
+          "data": "2026-12-29",
+          "trecho": "Imposto do Pecado começa a ser cobrado em março de 2027; veja o que muda",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Imposto Seletivo adiado para março. Veja quais produtos terão nova tributação e o que muda no bolso",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWUctRHBmekxxcGJYdU52a3RzUlVNZXBJNFZCLTFjZ3k5Mjl0R05pUGtkcldTRlJ1cG4zVjdwRVJDZVdIUkJkMm1oTW5wRmxhY2ZMd1V5NnZSQlUwakFyTkh5Q2ctWkQ4VUIzRGxfek1keS1nelQ2cDNVaHVDMk5TcHVCWGNCVG1TZ0RVdXZuaEw2WmNyRm5LZTdNNUw0Q3psS0tVSU4zS3cxUFJvRlgwZEdrTHhkUVliSHEtN3NDQUU5U21zZEFLM3lxS3lJYUlBTE9F0gHYAUFVX3lxTE9NMGl6Wm5RR2RpUTdCUUhxdl9rcEVhdHdPWnhLZko5UkJiSVIxZ2lLLVNMTDY2bUVBYUVCemhmcF9iU29rbHdqZXVhcmpZcG1rMU5IdVFaOVNwV2hyZkFORFJSbTc2ODU1R19sTm5MbEQ5WE95NHhubmlmTkpjREFzLUJaXzd0UzZRcDhuNG40VDh0eE00RHhZTFBnbEdjZGNyOWZVMnZnM0JvTFNtYVZBQlF5bzFBNUNCenNiaWpfbEpQQWdscHI4YkFwNUdmci1iT1RGalhZNA?oc=5",
+          "dominio": "jornalcontabil.com.br",
+          "data": "2026-12-28",
+          "trecho": "Imposto Seletivo adiado para março. Veja quais produtos terão nova tributação e o que muda no bolso",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Com previsão de calor de quase 40ºC, Rio ainda tem 38 mil cientes da Light sem luz",
+      "veiculo": "O GLOBO",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSllWeENhU0gtZ1FHS1M4elNRWnNVeGQxRVlnSEVtV3dPbVdZMHpmZkdQZ2RuNW00VVJIV3FTU1J2ekRtQ0xfSEVWR1BYZE9wYVdBam4yZUx5YXRjSFh2RE9UWXkza1hwZXY4RUo3djZOSVBYY3A0dkhDdzgwX2xjNGlKd3VEQjFmNkFzS29xeE11MmVaY3g3VjJaVHhudm5taTc2aHQtVk56b0R4b0kxbEJqU19wdHVGSS1nN3ItNWFRRVY3OFZsQTY5WlYzWTdvRG5FMUR6TndIMnRXQjJmemtRUDN1YV9jYW9PeTFBTFRUTGp50gGDAkFVX3lxTFBzSHgwX0dRRVVtTUFyR0UtbWtxb0pBRmtEV0RscjFUVWJ3emlWelBVemt3QktXS3lqY3U0aUxobDRCNElHa0tIQk53MlJGRXdMTC1ITjBhV3hkb2d4NlhNVzNPQWtHS1ZxSFhWOFlCMnZWbnFKRTlxRWgzMU9wZjdINFY0TzhEanc4NXVuNkR3ajc2TXRVZHptSFRiLTVudXptbXhHSFNCcXgyNlNScWY5QjZGS3pUSlNFcmdzT042OXhNX3plbmxfb2pKSk5JbC13VFNCTDZBUmhZVUJKSmd4MU5MT2VvQWttYlhDcjB5MmVDR0tpRnlBUl9tU2QtYTZmWDA?oc=5",
+      "assunto": "Calor de 40 graus e milhares sem luz no Rio de Janeiro",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Rio de Janeiro enfrenta uma onda de calor com previsão de temperaturas próximas ou acima de 40ºC e milhares de imóveis sem energia elétrica atendidos pela Light.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "canalsolar.com.br",
+              "euronews.com",
+              "tribunadosertao.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "No domingo seguinte ao Natal, mais de 25 mil imóveis na capital e 30 mil no estado ainda seguiam sem luz, segundo a Defensoria Pública.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "canalsolar.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Rio de Janeiro enfrenta uma onda de calor extremo com previsão de temperaturas próximas de 40ºC e dezenas de milhares de moradores sem energia elétrica na rede da Light.",
+        "ressalvas": "O número exato de afetados varia conforme o dia e o levantamento citado (mais de 41 mil na véspera de Natal, caindo para cerca de 25 mil no domingo seguinte).",
+        "lados": "A Defensoria Pública cobra o restabelecimento imediato e o pagamento de indenizações por danos materiais e morais, enquanto a Light atribui as interrupções a eventos climáticos extremos e ao elevado número de ligações clandestinas.",
+        "data_do_fato": "28/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias recentes que apontam o calor extremo e a falta de energia em dezenas de milhares de domicílios no Rio de Janeiro.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Moradores do Rio ficam dias sem energia sob calor acima de 40°C",
+          "url": "https://canalsolar.com.br/moradores-rio-de-janeiro-sem-energia-no-calor",
+          "dominio": "canalsolar.com.br",
+          "data": "Mon, 28 Dec 2026 12:01:14 GMT",
+          "trecho": "Milhares de moradores do Rio de Janeiro atravessaram o feriado de Natal e o fim de semana sem energia elétrica em meio a uma onda de calor extremo, com temperaturas acima de 40°C. Na véspera de Natal, mais de 44 mil unidades consumidoras estavam sem luz. Diante da gravidade do cenário, a Justiça atendeu a um pedido do Nudedh (Núcleo de Defesa dos Direitos Humanos) da DPRJ (Defensoria Pública do Rio de Janeiro) e obrigou a Light a restabelecer o fornecimento na capital fluminense. [...] Segundo a ação civil pública, houve registros de imóveis que ficaram mais de quatro dias consecutivos sem energia elétrica em meio à onda de calor em que a cidade entrou no nível 5 de alerta (o mais alto da escala municipal), na quarta-feira (23). A decisão também determinou que a empresa informasse aos moradores, de forma clara e acessível, a previsão de retorno do serviço, sob pena de multa diária de R$ ",
+          "completo": "Milhares de moradores do Rio de Janeiro atravessaram o feriado de Natal e o fim de semana sem energia elétrica em meio a uma onda de calor extremo, com temperaturas acima de 40°C. Na véspera de Natal, mais de 44 mil unidades consumidoras estavam sem luz. Diante da gravidade do cenário, a Justiça atendeu a um pedido do Nudedh (Núcleo de Defesa dos Direitos Humanos) da DPRJ (Defensoria Pública do Rio de Janeiro) e obrigou a Light a restabelecer o fornecimento na capital fluminense. Segundo a ação civil pública, houve registros de imóveis que ficaram mais de quatro dias consecutivos sem energia elétrica em meio à onda de calor em que a cidade entrou no nível 5 de alerta (o mais alto da escala municipal), na quarta-feira (23). A decisão também determinou que a empresa informasse aos moradores, de forma clara e acessível, a previsão de retorno do serviço, sob pena de multa diária de R$ 500 mil em caso de descumprimento. Mesmo após a liminar, o problema persistiu durante o fim de semana: no domingo (27), mais de 25 mil imóveis na capital e 30 mil no estado ainda seguiam sem luz. Impacto e pedido de indenização Com a previsão de novas máximas de 40°C, a Defensoria alertou que a falta de energia compromete a refrigeração dos ambientes, a conservação de alimentos e medicamentos, o abastecimento de água e o funcionamento de equipamentos médicos essenciais à manutenção da vida. “É fundamental compreender que a energia elétrica não é uma mercadoria qualquer, mas um serviço público essencial e indispensável à garantia de direitos humanos fundamentais”, afirmou o subcoordenador do Nudedh, Lucas Nunes. Além do restabelecimento do serviço, a ação civil pública pede a condenação da Light à reparação dos danos materiais e morais individuais dos moradores afetados e ao pagamento de R$ 10 milhões por danos morais coletivos. O processo ocorre cerca de sete meses após a distribuidora assinar a renovação de seu contrato de concessão por mais 30 anos, em maio de 2026 (com vigência a partir de junho). O que diz a Light? Em resposta, a Light informou que reforçou as equipes nas ruas, com 1,4 mil profissionais mobilizados para atender às ocorrências diante de “eventos climáticos extremos e atípicos”. Para aliviar a carga da rede, a distribuidora afirmou ter colocado 200 geradores em contingência. Além do calor intenso, a empresa atribuiu as interrupções ao “elevado número de ligações clandestinas”, que provocam sobrecarga na rede elétrica. Segundo a concessionária, em regiões com altos índices de furto de energia, o consumo elevado e “muitas vezes perdulário” agrava o sistema em momentos de alta demanda. Com informações da Agência Brasil Todo o conteúdo do Canal Solar é resguardado pela lei de direitos autorais, e fica expressamente proibida a reprodução parcial ou total deste site em qualquer meio. Caso tenha interesse em colaborar ou reutilizar parte do nosso material, solicitamos que entre em contato através do e-mail: redacao@canalsolar.com.br.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Rio de Janeiro em alerta máximo de calor com mais de 41 mil casas sem eletricidade na véspera de Natal | Euronews",
+          "url": "https://pt.euronews.com/2026/12/24/rio-de-janeiro-em-alerta-maximo-de-calor-com-mais-de-41-mil-casas-sem-eletricidade-na-vesp",
+          "dominio": "pt.euronews.com",
+          "data": "Thu, 24 Dec 2026 14:50:34 GMT",
+          "trecho": "O Rio de Janeiro ativou, pela primeira vez, o nível máximo de alerta de calor, numa altura em que mais de 41 mil casas estavam sem luz. As temperaturas poderão ultrapassar os 40 graus durante o período de Natal, com as autoridades a alertarem para o agravamento da situação nos próximos dias. Pela primeira vez, o Rio de Janeiro ativou, na quarta-feira, 23 de dezembro, o nível 5 de alerta de calor, o mais elevado da escala criada pela prefeitura da cidade em 2024. [...] Muitos cariocas terão mais dificuldade a arrefecer as casas com ar condicionado ou ventoinhas, ou até mesmo no abastecimento de água, já que enfrenta o cenário inédito de calor extremo veio acompanhado de uma falha generalizada da energia elétrica. Mais de 41 mil casas estava sem luz no Rio de Janeiro nesta quinta-feira, véspera de Natal. Moradores de diferentes regiões da cidade relataram problemas no fornecimento desde a ",
+          "completo": "O Rio de Janeiro ativou, pela primeira vez, o nível máximo de alerta de calor, numa altura em que mais de 41 mil casas estavam sem luz. As temperaturas poderão ultrapassar os 40 graus durante o período de Natal, com as autoridades a alertarem para o agravamento da situação nos próximos dias. Pela primeira vez, o Rio de Janeiro ativou, na quarta-feira, 23 de dezembro, o nível 5 de alerta de calor, o mais elevado da escala criada pela prefeitura da cidade em 2024. Ao final da tarde, os cariocas receberam o alerta nos telemóveis. \"Calor 5 no Rio. Redobre a atenção com idosos, crianças e animais de estimação. Ofereça água, mantenha-os em local fresco e acompanhe os avisos\", lia-se na mensagem enviada pela Defesa Civil. O nível cinco é o último e o mais crítico de uma escala que mede o calor extremo. De acordo com o Instituto de Meteorologia brasileira, a máxima prevista para o dia de Natal é de 40ºC, com sensação térmica de 45ºC. A cidade atinge pela primeira vez este patamar, depois de uma subida progressiva das temperaturas já ter levado à ativação do nível 4 na terça-feira. O índice de calor, que combina a temperatura com a humidade no ar, ultrapassou os 44 graus durante pelo menos duas horas, cumprindo os critérios para a ativação do nível mais grave. A situação deverá agravar-se durante o período festivo que coincide com os primeiros dias de verão no Brasil. Segundo o Sistema Alerta Rio, as temperaturas máximas poderão ultrapassar os 40 graus entre esta quinta-feira, dia 24, e sábado, dia 26. O fenómeno atinge vários estados brasileiros e deve persistir até 1 de janeiro, dia de Ano Novo. O Natal vai ser de calor intenso na maior parte do país, com uma onda de calor que pode levar as temperaturas a até 7°C acima da média, escreve o G1. Além do calor típico do verão, as temperaturas extremas são ainda exarcebadas por influência do El Niño, marcado pelo aquecimento anormal das águas do Oceano Pacífico que altera o clima em várias partes do mundo. A ativação do nível 5 prevê a abertura de zonas climatizadas com acesso a água, incluindo parques, bibliotecas e vilas olímpicas. As autoridades também mandaram suspender todas as atividades consideradas de risco devido ao calor extremo, como a realização de eventos de média e grande dimensão e a interrupção do trabalho e atividades desportivas ao ar livre. Muitos cariocas terão mais dificuldade a arrefecer as casas com ar condicionado ou ventoinhas, ou até mesmo no abastecimento de água, já que enfrenta o cenário inédito de calor extremo veio acompanhado de uma falha generalizada da energia elétrica. Mais de 41 mil casas estava sem luz no Rio de Janeiro nesta quinta-feira, véspera de Natal. Moradores de diferentes regiões da cidade relataram problemas no fornecimento desde a quarta-feira, de acordo com o jornal O Globo. Os problemas no fornecimento de energia arrastam-se já desde o último fim de semana, quando um temporal atingiu a cidade. Ir para os atalhos de acessibilidade Notícias relacionadas",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Pontos do Rio têm falta de energia há 4 dias no calor - 23/12/2026 - Cotidiano - Folha",
+          "url": "https://www1.folha.uol.com.br/cotidiano/2026/12/pontos-do-rio-tem-falta-de-energia-ha-4-dias-em-meio-ao-nivel-severo-de-calor-acionado-pela-prefeitura.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Wed, 23 Dec 2026 16:30:00 GMT",
+          "trecho": "Pontos da cidade do Rio de Janeiro e municípios da região metropolitana estão há quatro dias sem energia elétrica, em meio ao calor constante que elevou o nível de risco térmico da capital para 4, o segundo mais grave na escala que vai até 5. O Rio entrou no nível 4 na tarde desta terça-feira (22), o que significa que o calor entre 40°C e 44°C tem previsão de permanência ou aumento por três dias seguidos.",
+          "completo": "Pontos da cidade do Rio de Janeiro e municípios da região metropolitana estão há quatro dias sem energia elétrica, em meio ao calor constante que elevou o nível de risco térmico da capital para 4, o segundo mais grave na escala que vai até 5. O Rio entrou no nível 4 na tarde desta terça-feira (22), o que significa que o calor entre 40°C e 44°C tem previsão de permanência ou aumento por três dias seguidos. O calor deve continuar, segundo o Alerta Rio, sistema meteorológico da prefeitura. A previsão para quinta (24) é de máxima de 41°C; para sexta (25), de 40°C; para sábado (26), de 42°C; e 39°C no domingo (27). Com o nível 4 vigente, a prefeitura passou a indicar nas redes sociais equipamentos públicos com água potável gratuita e ar-condicionado — bibliotecas públicas e instituições de ensino — e pontos de resfriamento, como parques. Não houve indicação de suspensão de trabalho, o que só é previsto no nível 5. A prefeitura criou o sistema de níveis de calor em 2024, após a morte de uma fã da cantora Taylor Swift por hipotermia durante o show da artista na capital fluminense, em 2023. Na ocasião, a cidade passava por onda de calor. O painel de ocorrências da Light, concessionária de energia do Rio, mostra que Guaratiba, na zona oeste, é o bairro que possui a ocorrência de interrupção de energia com o maior tempo de duração. Sem luz desde domingo (20), o local tinha 74 horas de interrupção até as 11h desta quarta (23). Pelo painel não é possível saber se a energia está interrompida em um imóvel isolado ou em condomínio. Em nota, a Light afirmou que equipes técnicas atuam neste momento na ocorrência em Guaratiba, e negou que o bairro esteja sem energia. Guaratiba costuma aparecer na lista de bairros com maior temperatura na cidade. Há relatos de falta de energia em ruas da zona norte, em bairros como Costa Barros e Ramos. A concessionária negou que haja interrupção no fornecimento nos bairros. Os casos podem ser pontuais, indicou a companhia. \"A rede elétrica opera dentro da normalidade, com volume de ocorrências e atendimentos dentro dos padrões habituais da distribuição de energia\", diz a nota. Na Tijuca, também na zona norte, uma loja de vestuário, tradicionalmente movimentada às vésperas do Natal, fechou as portas nesta quarta e pôs um cartaz com a inscrição: \"Loja fechada. Estamos com falta de energia por ineficiência da Light\". Pessoas que frequentam a loja contaram à reportagem que os funcionários trabalharam sem luz na terça, com o aparelho de ar-condicionado desligado. Segundo a Light, \"não há registro de chamado relacionado ao relato\". \"Ainda assim, uma equipe foi acionada para verificar a situação no local\", disse a empresa. O painel de ocorrências da Light indica que 19.728 unidades na cidade do Rio estavam sem energia até as 12h desta quarta, o que significa 0,74% no universo de cerca de 4,2 milhões de imóveis atendidos pela companhia. Também há relatos de falta de energia nos municípios de Nova Iguaçu e Belford Roxo, na Baixada Fluminense.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Pontos do Rio têm falta de energia há 4 dias em meio a nível calor severo acionado - Jornal de Brasília",
+          "url": "https://jornaldebrasilia.com.br/noticias/brasil/pontos-do-rio-tem-falta-de-energia-ha-4-dias-em-meio-a-nivel-calor-severo-acionado",
+          "dominio": "jornaldebrasilia.com.br",
+          "data": "Wed, 23 Dec 2026 20:11:42 GMT",
+          "trecho": "YURI EIRAS E LEONARDO VIECELI FOLHAPRESS Pontos da cidade do Rio de Janeiro e municípios da região metropolitana estão há quatro dias sem energia elétrica, em meio ao calor constante que elevou o nível de risco térmico da capital para 4, o segundo mais grave na escala que vai até 5. O Rio entrou no nível 4 na tarde desta terça-feira (22), o que significa que o calor entre 40°C e 44°C tem previsão de permanência ou aumento por três dias seguidos.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Natal de calor extremo: Rio pode bater recorde e enfrenta apagões",
+          "url": "https://www.tribunadosertao.com.br/rj-em-foco/2026/12/25/1052760-natal-de-calor-extremo-rio-pode-bater-recorde-e-enfrenta-apagoes",
+          "dominio": "tribunadosertao.com.br",
+          "data": "Fri, 25 Dec 2026 11:00:00 GMT",
+          "trecho": "Natal de calor extremo: Rio pode bater recorde e enfrenta apagões RJ em Foco Inmet prevê 40°C na capital fluminense, acima dos 39,7°C registrados em 2012; mais de 41 mil imóveis amanheceram sem energia Natal de calor extremo: Rio pode bater recorde e enfrenta apagões [...] O Rio chegou à véspera de Natal sob alerta máximo de calor, com temperaturas acima de 40°C. Justamente quando a prefeitura recomendava que a população bebesse água e procurasse ambientes frescos, mais de 41 mil imóveis amanheceram sem energia. Em muitas casas, as torneiras secaram porque as bombas das caixas-d’água dependem de eletricidade. Da Zona Norte à Zona Sul, atrasos na coleta deixaram sacos de lixo empilhados nas calçadas. Uma antevéspera de feriado difícil de esquecer. [...] Em meio ao calor extremo, Rio chega a mais de 41 mil imóveis sem luz na véspera de Natal. Nível 5 de calor: Rio atinge 36°C às 21h, mais ",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Cidade de SP não tem primeiras doses de vacina contra mpox na rede municipal nesta terça-feira",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOM3ZqeTBmV09DS2l6UVZHMUNNN2pXeW5NMUJxeGwxMEJidG9vRGwyaVRCQnp1UG13bFJWNjdIdWtPNzBtVDJqMDBEa0ZWX3lRU19kaFlZREhBbVVfSDFTT3FobXBqWjVFSF82OUY5V2dPRTNaT3hkdVlqVjIta2JHaDdJa2NfU2dLNy1OM2hBRFV1Uk1MZVU1TWJLSEluQXJBQVozVHBKNDdSWWxCNk9MMEMyQW5QalI4UHg2a2ZBbHlMN2FCS1g0TzZSNmc4TmlkYzVsU3VYYUtnQ3U0LW56aUM5TVoycklW0gH3AUFVX3lxTE5vN0RIR1FoX1JMeFRnWFplN05Dc00zanRFTWk0Y0o1Tk5qcG1HWlBUelVDblUxNHcyU2lhZG9tYUVEZF9JUGlGV3ZEN1dvY1duWWFaSXRWN0o2YVhtd2xtendWWjhiUTlVZjZ5dzYxMmFnbDM4ZEY1U0liei05TjFBb1J1OGNscjFBc09SeG5xRTVpSklNeEsxTkY1U1hCNTZOZVh0Q0Q3WThTWE1ha2c2UVdwZmk3UjdUQ2QzUUcxRHBWeHl6MzJVa3BVb1J3b2xhMUNkaldsVGxIalk2eWV2RWpELTkwSWh5SmpEcC1FUHdPcUNKLXM?oc=5",
+      "assunto": "Cidade de São Paulo fica sem doses de vacina contra mpox",
+      "editoria": "saúde e ciência",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A procura pela vacina contra a mpox seguiu alta nesta terça-feira nos serviços públicos especializados do município e do estado de São Paulo, com filas e esgotamento rápido de senhas em unidades como o Instituto Emílio Ribas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "latintimes.com",
+              "atualizanoticias.com.br",
+              "Folha",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Pelo menos dez Serviços de Atenção Especializada (SAEs) ficaram sem imunizantes na cidade, segundo o site De Olho na Fila da prefeitura.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "latintimes.com",
+              "Folha",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A Secretaria Estadual da Saúde distribuiu 3.000 frascos da vacina na segunda-feira, sendo 2.000 destinados à capital paulista.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "latintimes.com",
+              "atualizanoticias.com.br",
+              "Folha"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A vacinação é restrita a grupos prioritários, como pessoas vivendo com HIV/aids, usuários de PrEP e profissionais de laboratório.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "latintimes.com",
+              "atualizanoticias.com.br",
+              "Folha"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Serviços públicos de saúde da cidade de São Paulo enfrentaram alta demanda, filas e falta de doses da vacina contra mpox em unidades de atendimento nesta terça-feira, levando ao esgotamento rápido dos estoques distribuídos.",
+        "ressalvas": "A escassez atinge postos específicos e varia ao longo dos dias conforme novos lotes são repassados e esgotados.",
+        "lados": "",
+        "data_do_fato": "22/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias com dados consistentes sobre a situação dos postos de vacinação em São Paulo.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Brazil Records 3,379 Mpox Cases in 2026 as Vaccination Efforts Face Dose Shortages",
+          "url": "https://www.latintimes.com/brazil-mpox-vaccine-shortage-sao-paulo-waits-603336",
+          "dominio": "latintimes.com",
+          "data": "Thu, 24 Dec 2026 04:56:40 GMT",
+          "trecho": "The Briefing - Brazil's Health Ministry counts 3,379 confirmed mpox cases and five deaths in 2026. Goiás has since reported a fatality of its own. - Demand has outrun supply in São Paulo, where some people have waited up to seven hours for a shot. - Vaccination is limited to priority groups, and another 127,000 doses secured through PAHO are not expected before January. [...] Getting an mpox shot in São Paulo has become an exercise in patience. At least 10 specialized public services have run short, and waits have stretched to seven hours, NC News reported Wednesday. The squeeze comes just before New Year's Eve and Carnival, two celebrations that bring crowds into close contact. [...] Who Qualifies for a Dose The regimen calls for two doses, 28 days apart, so some São Paulo stock is being set aside for second appointments. The capital received 2,000 of the 3,000 vials sent to the state. ",
+          "completo": "Licensed vocational nurse draws a dose of the mpox vaccine Licensed vocational nurse draws a dose of the mpox vaccine Vials of the smallpox and mpox vaccine The Briefing - Brazil's Health Ministry counts 3,379 confirmed mpox cases and five deaths in 2026. Goiás has since reported a fatality of its own. - Demand has outrun supply in São Paulo, where some people have waited up to seven hours for a shot. - Vaccination is limited to priority groups, and another 127,000 doses secured through PAHO are not expected before January. Getting an mpox shot in São Paulo has become an exercise in patience. At least 10 specialized public services have run short, and waits have stretched to seven hours, NC News reported Wednesday. The squeeze comes just before New Year's Eve and Carnival, two celebrations that bring crowds into close contact. Cases Ease in Five Hard-Hit Areas Ceará, the Federal District, Minas Gerais, Rio de Janeiro and São Paulo recorded a combined 226 cases from Dec. 6 to 12, down from 441 in the week of Nov. 22, according to Health Ministry figures released Tuesday. Not every state is following that path. Infections have risen in Paraíba, Maranhão, Bahia, Pernambuco and Rio Grande do Sul, although their totals are smaller. The preliminary 2026 count is 68% below that of 2022, when the country confirmed 10,633 cases and 14 deaths. This year, São Paulo state leads with 1,024 infections, followed by Rio de Janeiro with 894 and Ceará with 486. Men account for 94.3% of patients, 44.8% are in their 30s and 33% are living with HIV. A total of 351 people have been hospitalized. The federal death count includes three in Rio de Janeiro and two in São Paulo—both men, ages 30 and 41, who died on Dec. 11 and 12 and tested positive for the clade Ib strain. On Tuesday, Goiás confirmed its first mpox death of the year, a young man with HIV who had not been vaccinated. Adding that case brings the national toll to six. Who Qualifies for a Dose The shot is not offered to the general public. Those eligible include people living with HIV, with priority for those whose CD4 count is under 200, users of HIV pre-exposure prophylaxis (PrEP) and laboratory staff who handle the virus. People ages 18 to 49 may also receive it after a high-risk exposure. The regimen calls for two doses, 28 days apart, so some São Paulo stock is being set aside for second appointments. The capital received 2,000 of the 3,000 vials sent to the state. The city's Emílio Ribas infectious disease institute vaccinated 300 people on Monday and 340 on Tuesday. Eight civil society organizations and networks have complained that unclear information on availability is sending people from one site to another. More Supply, but Not All at Once The ministry began distributing a new batch of 25,000 doses on Dec. 18, starting with 13,120 doses sent to 18 states—including 3,000 each for São Paulo and Rio de Janeiro. It has also secured an additional 127,000 doses through the Pan American Health Organization, with arrival expected from January 2027. Supply remains tight because only one laboratory holds World Health Organization prequalification. Officials are also exploring options with a Japanese manufacturer and Gavi, the vaccine alliance. The WHO does not recommend mass vaccination against mpox. Prosecutors Seek a Public Stock Tracker Pressure had been building before the latest lines. On Dec. 17, federal prosecutors in Acre issued recommendations to the ministry as part of a civil inquiry into its response. They want post-exposure vaccination guaranteed in every state, a stock dashboard updated at least weekly, a 2027 purchasing plan and a stigma-free public campaign before Carnival. The ministry has 15 days from receipt to respond. How to Protect Yourself During the Holidays Mpox passes mainly through close physical contact, particularly with lesions, scabs or secretions. Kissing, sex, shared towels or bedding and lengthy face-to-face contact can also spread the virus. Patients can transmit it from the first symptoms until their skin has fully healed. Condoms help but do not cover all exposed skin, and the ministry does not classify mpox as a sexually transmitted infection. Anyone with suspicious lesions should seek medical care. People who qualify for the vaccine may want to confirm that a site has doses before making the trip. © {{Year}} Latin Times. All rights reserved. Do not reproduce without permission.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Hospital Emílio Ribas em SP enfrenta filas de 200 pessoas por vacina contra mpox sem estoque disponível - Atualiza Notícias",
+          "url": "https://atualizanoticias.com.br/2026/12/23/hospital-emilio-ribas-em-sp-enfrenta-filas-de-200-pessoas-por-vacina-contra-mpox-sem-estoque-disponivel",
+          "dominio": "atualizanoticias.com.br",
+          "data": "Wed, 23 Dec 2026 09:28:37 GMT",
+          "trecho": "Atualizações da Secretaria de Saúde “A Secretaria de Estado da Saúde de São Paulo (SES-SP) recebeu do Ministério da Saúde 3 mil frascos da vacina contra mpox na tarde da última sexta-feira (18). A distribuição das doses aos municípios, incluindo a capital, teve início na manhã desta segunda-feira (21).” [...] Quantidade de doses destinadas a São Paulo Mpox: prevenção contra o contágio As 3 mil doses destinadas a São Paulo, conforme anunciado pelo Ministério da Saúde, fazem parte de uma nova remessa de 25 mil vacinas recebidas pelo governo federal em dezembro. O ministério esclareceu que a distribuição leva em consideração o número de casos registrados em cada estado, a necessidade de repor estoques e garantir a segunda dose para aqueles que já iniciaram a vacinação. [...] Tanto São Paulo quanto Rio de Janeiro receberão 3 mil doses cada, enquanto o Ceará terá 1,5 mil. Esses três estados c",
+          "completo": "🔴 ATENÇÃO: o imunizante contra mpox é restrito a grupos prioritários, conforme as orientações da Organização Mundial da Saúde (OMS). Esses grupos incluem pessoas imunossuprimidas e usuários de profilaxia pré-exposição (PrEP). A orientação é que esses indivíduos se isolem ao apresentarem os primeiros sintomas. (detalhes a seguir). Segundo informações da assessoria do Hospital Emílio Ribas, a instituição recebeu uma quantidade limitada da vacina nos dias 17 e 18 de novembro, mas os estoques esgotaram-se rapidamente. Até a manhã desta segunda-feira, novas remessas ainda não tinham chegado ao hospital. Na última sexta-feira, representantes do hospital se reuniram com o Ministério da Saúde e a Secretaria Estadual de Saúde para tratar da reposição das vacinas. A assessoria informou que o ministério comunicou que havia planos de enviar novas doses aos estados em breve. No entanto, não foi definido quando as novas vacinas chegarão aos locais de vacinação ou a data de distribuição do restante das 25 mil doses previamente anunciadas. Atualizações da Secretaria de Saúde Aproximadamente 200 pessoas aguardam na fila em frente ao Hospital Emílio Ribas em São Paulo para receber a vacina contra mpox. — Foto: Reprodução/TV Globo A equipe de reportagem buscou esclarecimentos com a assessoria da Secretaria Estadual da Saúde sobre quais unidades de saúde em São Paulo receberão as novas doses e a previsão de liberação. Por meio de um comunicado, a pasta informou: “A Secretaria de Estado da Saúde de São Paulo (SES-SP) recebeu do Ministério da Saúde 3 mil frascos da vacina contra mpox na tarde da última sexta-feira (18). A distribuição das doses aos municípios, incluindo a capital, teve início na manhã desta segunda-feira (21).” Na capital, espera-se que os Serviços de Atenção Especializada (SAEs) comecem imediatamente a vacinação do público elegível, que inclui pessoas vivendo com HIV/aids, independentemente da contagem de CD4, usuários de profilaxia pré-exposição ao HIV (PrEP) e profissionais de laboratório que manipulam amostras do vírus da mpox. Pessoas vivendo com HIV/aids com contagem de CD4 inferior a 200 células/mm³ têm prioridade na vacinação. Quantidade de doses destinadas a São Paulo Mpox: prevenção contra o contágio As 3 mil doses destinadas a São Paulo, conforme anunciado pelo Ministério da Saúde, fazem parte de uma nova remessa de 25 mil vacinas recebidas pelo governo federal em dezembro. O ministério esclareceu que a distribuição leva em consideração o número de casos registrados em cada estado, a necessidade de repor estoques e garantir a segunda dose para aqueles que já iniciaram a vacinação. Tanto São Paulo quanto Rio de Janeiro receberão 3 mil doses cada, enquanto o Ceará terá 1,5 mil. Esses três estados concentram 73,75% dos casos de mpox registrados no Brasil neste ano. Essa nova distribuição difere da realizada em novembro, quando a Secretaria Estadual da Saúde anunciou o envio de mil doses para São Paulo, das quais 600 foram destinadas à capital. Governo solicita mais 127 mil doses Vírus do mpox isolado em laboratório. — Foto: Matheus Oliveira/Agência Saúde DF. O ministério informou que a Organização Pan-Americana da Saúde (Opas) comunicou que o laboratório dinamarquês responsável pela fabricação da vacina indicou a disponibilidade deste novo lote. A solicitação de compra foi feita através do Fundo Rotatório da Opas, um mecanismo que permite que os países das Américas adquiram vacinas e outros insumos de saúde. O Ministério da Saúde destaca que a produção limitada do imunizante no cenário global dificulta o abastecimento. Quem pode receber a vacina? Casos de mpox no Brasil superam 3 mil e quase triplicam em 2026 A vacinação contra mpox não está disponível para toda a população. Segundo informações do Ministério da Saúde, o imunizante é destinado a grupos prioritários, de acordo com as diretrizes atualizadas na última quinta-feira (17). Podem receber a vacina pelo Sistema Único de Saúde (SUS): - Pessoas vivendo com HIV/aids, segundo critérios de avaliação do sistema imunológico; - Usuários da profilaxia pré-exposição ao HIV (PrEP); - Profissionais de laboratório que trabalham com amostras do vírus da mpox; - Pessoas entre 18 e 49 anos que tiveram contato de médio ou alto risco com casos suspeitos, prováveis ou confirmados da doença. O esquema vacinal consiste em duas doses, com intervalo de 28 dias. Aqueles que pertencem a esses grupos devem procurar sua unidade de saúde de referência para obter orientações sobre a vacinação, embora não se garanta que todas as unidades estejam aplicando a vacina. Brasil registra mais de 3 mil casos e cinco óbitos Pessoas aguardam em fila pela vacina contra mpox em São Paulo. — Foto: Reprodução/TV Globo A demanda pela vacina ocorre em meio a um aumento nos casos de mpox no país. Desde o início de novembro, foram registrados mais de 2 mil novos casos. Até setembro, o Brasil contabilizava menos de 100 casos mensais, mas em novembro esse número ultrapassou 1.500, e na primeira ",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Falta vacina de mpox nos postos de São Paulo - 23/12/2026 - Equilíbrio e Saúde - Folha",
+          "url": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/com-alta-procura-falta-vacina-contra-mpox-nos-servicos-publicos-de-sao-paulo.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Wed, 23 Dec 2026 04:00:00 GMT",
+          "trecho": "Segundo o site De Olho na Fila, faltava imunizante em pelo menos dez SAEs (Serviços de Atenção Especializada) espalhados pela cidade. A plataforma da Prefeitura de São Paulo ajuda o usuário a verificar onde há vacina disponível. [...] Na segunda-feira, a Secretaria Estadual da Saúde de São Paulo distribuiu 3.000 frascos da vacina contra mpox para a aplicação da primeira dose —2.000 foram destinados à capital paulista. Cada frasco pode render até quatro doses. Em reunião também na segunda entre a prefeitura e os serviços especializados ficou acordado que o repasse dos frascos seria feito aos poucos, conforme solicitação dos serviços. [...] Segundo a pasta, Ceará, Distrito Federal, Minas Gerais, Rio de Janeiro e São Paulo \"apresentam tendência de queda nos casos confirmados ou prováveis nas últimas semanas\". O ministro da Saúde, Alexandre Padilha, disse que desde outubro há uma alta de inf",
+          "completo": "A procura pela vacina contra a mpox seguiu alta nesta terça-feira (22) nos serviços públicos especializados do município e do estado de São Paulo. Na segunda (21), centenas de pessoas fizeram fila em frente ao Instituto Emílio Ribas, na capital paulista, em busca do imunizante, e 300 pessoas foram vacinadas; outras 340 receberam o imunizante nesta terça na unidade. Segundo o site De Olho na Fila, faltava imunizante em pelo menos dez SAEs (Serviços de Atenção Especializada) espalhados pela cidade. A plataforma da Prefeitura de São Paulo ajuda o usuário a verificar onde há vacina disponível. Em nota, a Secretaria Municipal da Saúde (SMS) afirmou que os frascos recebidos na manhã de segunda foram distribuídos aos SAEs (Serviços de Atendimento Especializado) e ao Hospital-Dia Penha. Parte desse lote é reservada para a aplicação da segunda dose da vacina contra mpox, que deve ser tomada 28 dias após a primeira. A pasta não comentou os apontamentos feitos pela reportagem, mas reforçou que a consulta sobre a disponibilidade de vacinas é feita pelo site De Olho na Fila. Nos SAEs e no HD Penha, o atendimento é feito por ordem de chegada e de acordo com a capacidade de atendimento da demanda diária. Podem se vacinar contra a mpox os grupos definidos pela OMS (Organização Mundial da Saúde) e pelo Ministério da Saúde. A prioridade é de pessoas vivendo com HIV/Aids, mais vulneráveis a formas graves da doença, e usuários de PrEP (profilaxia pré-exposição ao HIV). Técnicos de laboratório que têm contato com amostras de mpox também devem se vacinar. Na segunda-feira, a Secretaria Estadual da Saúde de São Paulo distribuiu 3.000 frascos da vacina contra mpox para a aplicação da primeira dose —2.000 foram destinados à capital paulista. Cada frasco pode render até quatro doses. Em reunião também na segunda entre a prefeitura e os serviços especializados ficou acordado que o repasse dos frascos seria feito aos poucos, conforme solicitação dos serviços. A reportagem acompanha um grupo de WhatsApp com 1.500 integrantes no qual os usuários atualizam, em tempo real, a situação dos postos de atendimento. Para citar alguns exemplos, no SAE do Jardim Mitsutani, na zona sul de São Paulo, nesta terça as senhas se esgotaram às 12h20. Em outras unidades, pacientes afirmaram ter aguardado entre cinco e sete horas na fila para se vacinar. A vacinação também ocorre nos Cries (Centros de Referência para Imunobiológicos Especiais) do Emílio Ribas e do Hospital das Clínicas, que são estaduais. No HC, as senhas se esgotaram às 14h15 desta terça; por telefone, uma funcionária disse que a distribuição seria retomada às 7h30 desta quarta (23). Em uma nota conjunta, o Fórum das ONGs/Aids do Estado de São Paulo (Foaesp), o Movimento Paulistano de Luta contra a Aids (Mopaids), o Núcleo de Pesquisa em Direitos Humanos e Saúde da População LGBT+ (Nudhes) e a APOLGBT-SP/ParadaSP (Associação da Parada do Orgulho LGBT de São Paulo) afirmam que faltam informações sobre a oferta de vacinas e pedem uma comunicação transparente com a população. As entidades exigem divulgação imediata e amplamente acessível dos locais que têm vacinas, com atualização constante dos estoques e horários de atendimento. Pedem também clareza nas informações sobre os grupos prioritários e os documentos necessários e agilidade na aquisição de vacinas e na chegada das 127 mil novas doses encomendadas pelo Ministério da Saúde. O Ministério da Saúde afirmou nesta terça que o Brasil registra 3.379 casos confirmados de mpox neste ano. Os dados foram compilados até o fim da última semana e ainda seriam consolidados. Três mortes foram registradas no Rio de Janeiro e duas em São Paulo, segundo o balanço nacional, e outro óbito em Goiás deve entrar para a estatística. Segundo a pasta, Ceará, Distrito Federal, Minas Gerais, Rio de Janeiro e São Paulo \"apresentam tendência de queda nos casos confirmados ou prováveis nas últimas semanas\". O ministro da Saúde, Alexandre Padilha, disse que desde outubro há uma alta de infecções acima do esperado, mas que é \"improvável\" que o país alcance o cenário de 2022, quando foram registrados 10.633 casos e 14 mortes.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "São Paulo hace fila por la vacuna contra la mpox a 6 semanas del Carnaval - Infobae",
+          "url": "https://www.infobae.com/america/america-latina/2026/12/24/brasil-sao-paulo-concentra-la-mayor-demanda-de-vacunas-contra-la-viruela-del-mono-antes-del-carnaval",
+          "dominio": "infobae.com",
+          "data": "Thu, 24 Dec 2026 19:51:36 GMT",
+          "trecho": "En esta ilustración, tomada el 20 de agosto de 2024, se muestra un tubo de ensayo con la etiqueta «Positivo para el virus de la viruela del simio». REUTERS/Dado Ruvic/Ilustración Los habitantes de São Paulo hacen fila desde la madrugada y recorren la ciudad más grande de Brasil para conseguir la vacuna contra la viruela del mono, a una semana de las fiestas de Año Nuevo y a seis del Carnaval. Muchos se enteran de dónde quedan frascos por grupos de WhatsApp que administran voluntarios. [...] Un cargamento de 25.000 frascos del laboratorio danés Bavarian Nordic llegó al país el 10 de diciembre, más de un mes después de que el Gobierno anunciara la compra, y el reparto a los estados comenzó el 18. La capital paulista recibió el lunes 21 una partida de 2.850 frascos, 2.000 para primeras dosis y 850 para segundas. Con ella, la secretaría municipal de Salud afirma haber acumulado 3.700 desde e",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Falta vacina contra mpox em serviços públicos de SP: alta demanda",
+          "url": "https://www.otempo.com.br/saude-e-bem-estar/2026/12/23/com-alta-procura-falta-vacina-contra-mpox-nos-servicos-publicos-de-sao-paulo",
+          "dominio": "otempo.com.br",
+          "data": "Wed, 23 Dec 2026 22:06:39 GMT",
+          "trecho": "Patrícia Pasquini/Folhapress - A procura pela vacina contra a mpox seguiu alta nesta terça-feira (22) nos serviços públicos especializados do município e do estado de São Paulo. Na segunda (21), centenas de pessoas fizeram fila em frente ao Instituto Emílio Ribas, na capital paulista, em busca do imunizante, e 300 pessoas foram vacinadas; outras 340 receberam o imunizante nesta terça na unidade. + Mpox: São Paulo confirma segunda morte pela doença em 2026 [...] Seguir no Google Segundo o site De Olho na Fila, faltava imunizante em pelo menos dez Serviços de Atenção Especializada (SAEs) espalhados pela cidade. A plataforma da Prefeitura de São Paulo ajuda o usuário a verificar onde há vacina disponível. + Brasil tem 3.379 casos de mpox e registrou cinco mortes em 2026 [...] Distribuição Na segunda-feira, a Secretaria Estadual da Saúde de São Paulo distribuiu 3.000 frascos da vacina contra",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Pix vai exigir autorização prévia para empréstimos a partir de julho.",
+    "gancho_tela": "Empréstimo no Pix",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "O Banco Central determinou que a oferta de empréstimos durante o uso do Pix vai exigir autorização prévia do usuário. A nova regra começa a valer a partir de primeiro de julho de dois mil e vinte e sete.",
+        "tela": "Empréstimo no Pix exige autorização",
+        "editoria": "economia",
+        "destaque": "1º de julho",
+        "imagens": [
+          "brazilian real banknotes",
+          "smartphone screen with pix app"
+        ],
+        "imagem_ia": "a smartphone showing a financial app screen with a money transfer icon, a wooden table in a modern brazilian office, soft afternoon light",
+        "imagem_mostra": "celular com aplicativo de pagamentos, no Brasil, nos dias de hoje",
+        "imagem_evita": "moeda estrangeira, teclado antigo, computadores dos anos noventa",
+        "contexto": "de início das novas regras do Banco Central",
+        "imagem_prompt": "brazilian real banknotes"
+      },
+      {
+        "noticia": 4,
+        "fala": "E tem mais: o secretário-geral da ONU e o governo brasileiro condenaram o ataque militar dos Estados Unidos contra instalações em Cuba. Washington afirmou que a ação eliminou um programa de mísseis, enquanto Cuba rompeu relações diplomáticas.",
+        "tela": "ONU condena ataque dos EUA a Cuba",
+        "editoria": "mundo",
+        "destaque": "",
+        "imagens": [
+          "united nations flag building",
+          "havana street cuba"
+        ],
+        "imagem_ia": "a large international conference hall with flags and empty seats, dramatic lighting, modern architecture",
+        "imagem_mostra": "prédio da Organização das Nações Unidas, nos dias de hoje",
+        "imagem_evita": "bandeira dos Estados Unidos em desfiles militares antigos",
+        "contexto": "",
+        "imagem_prompt": "united nations flag building"
+      },
+      {
+        "noticia": 3,
+        "fala": "O Imposto Seletivo, conhecido como imposto do pecado, vai entrar em vigor em primeiro de março de dois mil e vinte e sete. A cobrança foi adiada por decisão do Supremo Tribunal Federal.",
+        "tela": "Imposto do pecado começa em março",
+        "editoria": "economia",
+        "destaque": "1º de março",
+        "imagens": [
+          "brazilian national congress building",
+          "supreme court brasilia"
+        ],
+        "imagem_ia": "modern government building in brasilia under a clear blue sky, architecture photography, bright daylight",
+        "imagem_mostra": "Supremo Tribunal Federal, em Brasília, nos dias de hoje",
+        "imagem_evita": "congresso de outro país, tribunais antigos na Europa",
+        "contexto": "de início da cobrança do Imposto Seletivo",
+        "imagem_prompt": "brazilian national congress building"
+      },
+      {
+        "noticia": 2,
+        "fala": "No Brasil: o Rio de Janeiro enfrenta calor próximo de quarenta graus e milhares de imóveis sem energia na rede da Light. A Defensoria Pública cobra indenizações, e a empresa atribui as quedas a eventos climáticos e ligações clandestinas.",
+        "tela": "Calor e falta de luz no Rio",
+        "editoria": "Brasil",
+        "destaque": "40ºC",
+        "imagens": [
+          "rio de janeiro cityscape sunny",
+          "power lines electric poles"
+        ],
+        "imagem_ia": "electric power lines against a very bright sunny sky in a brazilian urban neighborhood, harsh afternoon sun",
+        "imagem_mostra": "postes de energia elétrica no Rio de Janeiro, nos dias de hoje",
+        "imagem_evita": "neve, tempestade de inverno, cidades europeias",
+        "contexto": "de temperatura prevista no Rio de Janeiro",
+        "imagem_prompt": "rio de janeiro cityscape sunny"
+      }
+    ],
+    "titulo": "Pix exigirá autorização prévia para empréstimos | Giro 60",
+    "descricao": "Banco Central muda regras para empréstimos no Pix, ONU condena ataque a Cuba e calor atinge o Rio. Confira as principais notícias do dia no Giro 60.",
+    "pergunta": "Você concorda com a nova regra do Pix? 👇",
+    "hashtags": [
+      "pix",
+      "economia",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 72,
+  "alertas": [
+    "abertura longa (11 palavras; o ideal é até 9)"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-29T18:37:32.826Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-29T18:46:18.755Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-29T18:46:18.755Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: pergunta: Remova a pergunta porque incide sobre opinião em assunto que não é de lado único ou gera viés."
+    ]
+  },
+  "aprovada_em": "2026-12-29T18:46:18.755Z",
+  "producao_pedida": "2026-12-29T18:46:18.755Z"
+}
