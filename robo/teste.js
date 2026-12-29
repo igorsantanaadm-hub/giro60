@@ -1258,6 +1258,7 @@ t('cartões: política e economia viram tela de texto e números, sem foto; o í
   assert.deepStrictEqual(d.trocas, []);
   // o roteiro pede o destaque e a frase-chave
   assert.ok(/contexto/.test(require('./prompts').ROTEIRO) && /CARTÃO/.test(require('./prompts').REVISOR_VIDEO));
+  assert.ok(require('./prompts').ROTEIRO.includes('soe como caso de polícia'));   // 28/12/2026
 });
 
 // ================================================================== dados oficiais (08/12/2026)
