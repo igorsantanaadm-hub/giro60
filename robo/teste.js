@@ -1159,6 +1159,32 @@ t('imagens: ordem do config; notícia da cena; conta própria da Cloudflare; pau
   assert.strictEqual(require('./servicos').mimeDaImagem(Buffer.from([0xff, 0xd8, 0xff, 0xe0])), 'image/jpeg');
 });
 
+t('teste do vídeo curto: alterna manhã e noite, para sozinho em 14 dias e compara os dois lados', () => {
+  const cf = Object.assign({}, cfg, { teste_curto: { ativo: true, dias: 14 }, edicoes: [{ nome: 'manhã' }, { nome: 'noite' }] });
+  const ed = (nome, dia, h) => ({ nome, publicar_em: '2027-01-' + dia + 'T' + h + ':30:00Z' }), curta = (...a) => r.edicaoCurta(cf, ...a);
+  for (const d of ['04', '05', '06']) assert.notStrictEqual(curta(ed('manhã', d, '10'), []), curta(ed('noite', d, '21'), []), 'uma curta por dia');
+  assert.notStrictEqual(curta(ed('manhã', '04', '10'), []), curta(ed('manhã', '05', '10'), []), 'troca de horário a cada dia');
+  const primeira = [{ edicao: { curto: true, publicar_em: '2027-01-04T10:30:00Z' } }];
+  assert.ok(!curta(ed('manhã', '18', '10'), primeira) && !curta(ed('noite', '18', '21'), primeira), 'acabou o prazo');
+  assert.ok(!r.edicaoCurta(Object.assign({}, cf, { teste_curto: { ativo: false } }), ed('manhã', '04', '10'), []) && !curta(Object.assign(ed('manhã', '04', '10'), { formato: 'viral' }), []));
+  const x = r.cfgDoFormato(cf, { edicao: { curto: true } });
+  assert.deepStrictEqual([x.noticias_por_giro, x.noticias_minimo, x.duracao_max_seg], [1, 1, 32]);
+  const li = (id, curto, v, s, giro = true) => ({ id, data: '2027-01-09', rede: 'instagram', giro, curto, duracao: curto ? 25 : 50, numeros: { visualizacoes: v, tempo_medio_s: s } });
+  const txt = require('./metricas').placarDoTeste([li('G270103-1', false, 9999, 9), li('G270104-1', true, 100, 10), li('G270104-2', false, 60, 10), li('G270104-3', false, 5000, 9, false)]);
+  assert.ok(/curto 100 views, assistem 40% \(1\) × completo 60 views, assistem 20% \(1\)/.test(txt) && /cedo/.test(txt), txt);
+  assert.strictEqual(require('./metricas').placarDoTeste([li('G270103-1', false, 1, 1)]), '');
+});
+
+t('abertura: corte para a 2ª imagem; cartão com foto aprovada atrás', () => {
+  const an = require('./animacao'), abre = d => [{ tipo: 'gancho', duracao: d, fotos: [{ arquivo: 'a.jpg', inicio: 0, fim: d }] }];
+  assert.deepStrictEqual(an.cortarAbertura(abre(4), { arquivo: 'b.jpg' }, 1.5)[0].fotos.map(f => [f.arquivo, f.inicio, f.fim]), [['a.jpg', 0, 1.5], ['b.jpg', 1.5, 4]]);
+  for (const [d, seg, em] of [[2, { arquivo: 'b.jpg' }, 1.5], [4, { arquivo: 'a.jpg' }, 1.5], [4, null, 1.5], [4, { arquivo: 'b.jpg' }, 0]])
+    assert.strictEqual(an.cortarAbertura(abre(d), seg, em)[0].fotos.length, 1, 'curta, repetida, sem 2ª imagem ou desligado: não corta');
+  const tela = cartao => require('./visual').htmlAnimado({ tipo: 'cena', duracao: 3, legendas: [], fotos: [], dados: { tela: 'x', destaque: '10', editoria: 'economia', indice: 1, total: 1, cartao } });
+  assert.ok(/id="fcart"/.test(tela({ icone: 'grafico', fundo: '/tmp/f.jpg' })) && /Imagem ilustrativa<\/div>/.test(tela({ icone: 'grafico', fundo: '/tmp/f.jpg' })));
+  assert.ok(!/id="fcart" src/.test(tela({ icone: 'grafico' })));
+});
+
 t('acervo por tema: tema pelas palavras, descanso de dias e imagem recusada que não volta', () => {
   const tm = require('./temas'), lista = tm.lerTemas(), ids = [];
   for (const x of lista) for (const i of x.imagens) {
@@ -1344,9 +1370,62 @@ t('menos texto [motor]: aviso curto da imagem na tela (crédito na legenda da re
   assert.ok(r.legendaRede(p, 'instagram').includes('Imagens: NASA / CC BY 2.0'));
 });
 
+t('trilhas próprias [motor]: mesma receita = mesma música; canais com músicas diferentes; sorteio evita as últimas 5', () => {
+  const co = require('./compor'), tr = require('./trilhas');
+  const a = co.receita('Giro 60', 'noticia', 1);
+  assert.deepStrictEqual(a, co.receita('Giro 60', 'noticia', 1), 'a receita não muda');
+  assert.notDeepStrictEqual(co.receita('VARzeiro', 'noticia', 1), a, 'outro canal, outra música');
+  assert.ok(co.receita('VARzeiro', 'esporte', 2).bpm >= 116, 'a paleta manda no andamento');
+  const hash = x => require('crypto').createHash('md5').update(x).digest('hex');
+  const w1 = co.wav(co.nivelar(co.renderizar(a, 2))), w2 = co.wav(co.nivelar(co.renderizar(a, 2)));
+  assert.strictEqual(hash(w1), hash(w2), 'a mesma receita gera os mesmos bytes');
+  assert.strictEqual(w1.length, 44 + Math.floor(2 * 44100) * 4, 'WAV estéreo de 16 bits, 2 s');
+  assert.ok(co.compassos(100) % 4 === 0 && co.compassos(100) * 2.4 > 55, 'trilha de ~64 s em compassos inteiros');
+  // volume parelho: média ~-20 dB, pico abaixo de -2 dB
+  const s = co.nivelar(co.renderizar(co.receita('Giro 60', 'noticia', 2), 3));
+  let q = 0, pico = 0; for (const x of s.L) { q += x * x; pico = Math.max(pico, Math.abs(x)); }
+  assert.ok(Math.abs(20 * Math.log10(Math.sqrt(q / s.L.length)) + 20) < 2.5 && pico <= Math.pow(10, -2 / 20) + 1e-6);
+  // sorteio: com a pasta de verdade, nunca repete as últimas usadas (até 5)
+  const cat = tr.lerCatalogo();
+  if (cat.length > 1) {
+    const ultimas = cat.slice(0, Math.min(5, cat.length - 1)).map(t => t.arquivo);
+    for (let i = 0; i < 20; i++) assert.ok(!ultimas.includes(tr.sortearTrilha(cat, ultimas, () => i / 20).arquivo));
+  }
+  assert.ok(cfg.trilhas && co.PALETAS[cfg.trilhas.paleta], 'config.yml → trilhas.paleta existe');
+});
+
+t('nada que envelhece [motor]: sem data na tela e sem selo manhã/noite (interruptores no config); o viral mantém o dele', () => {
+  assert.strictEqual(cfg.data_na_tela, false);
+  assert.strictEqual(cfg.serie_na_tela, false);
+  assert.strictEqual(r.cfgDoFormato(cfg, { edicao: { formato: 'viral' } }).serie_na_tela, true, 'o viral mostra "Checagem do viral"');
+  assert.strictEqual(r.cfgDoFormato(cfg, { edicao: { nome: 'manhã' } }).serie_na_tela, false);
+  // abertura sem série: mostra a editoria da 1ª notícia, na cor dela; sem rótulo, nem a caixa da data
+  const abre = v.htmlAnimado({ tipo: 'gancho', duracao: 3, legendas: [], fotos: [], dados: { tela: 'x', editoria: 'economia', serie: '', rotulo: '' } });
+  assert.ok(abre.includes('>economia</div>') && abre.includes(v.corEditoria('economia')) && !abre.includes('class="data"'));
+  assert.ok(!/manh|Resumo do dia/i.test(abre));
+  const comSelo = v.htmlAnimado({ tipo: 'gancho', duracao: 3, legendas: [], fotos: [], dados: { tela: 'x', editoria: 'economia', serie: 'Checagem do viral', rotulo: 'sex., 18/12' } });
+  assert.ok(comSelo.includes('>Checagem do viral</div>') && comSelo.includes('class="data"'), 'ligado, volta como antes');
+  const cena = v.htmlTela('cena', { tela: 'x', editoria: 'brasil', rotulo: '', indice: 1, total: 3 });
+  assert.ok(!cena.includes('class="data"'));
+  assert.ok(v.htmlTela('gancho', { tela: 'x', editoria: 'mundo', serie: '' }).includes('>mundo</div>'), 'plano B igual');
+  // o fechamento continua com o horário dos giros (não envelhece)
+  assert.ok(v.htmlAnimado({ tipo: 'fechamento', duracao: 2, legendas: [], fotos: [], dados: { rotulo: 'às 07h30 e às 18h30' } }).includes('07h30'));
+});
+
 t('quadro 0 e loop [motor]: a montagem final não escurece o começo (capa) nem o fim (o loop emenda sem preto)', () => {
   const f = require('./video').filtroImagem();
   assert.ok(!/fade/.test(f), 'sem fade na imagem');
+});
+
+t('efeitos sonoros: soam entre notícias comuns e na chamada; notícia séria cala também a abertura', () => {
+  const fx = require('./efeitos');
+  const roteiro = { gancho_fala: 'Incêndio deixa mortos', cenas: [{ noticia: 1, fala: 'Incêndio deixou catorze mortos.' },
+    { noticia: 2, fala: 'Estádio novo abre em março.' }, { noticia: 3, fala: 'Banco vende chip pelo aplicativo.' }] };
+  const cenas = [{ tipo: 'gancho', cena: -1, inicioGlobal: 0 }, { tipo: 'cena', cena: 0, inicioGlobal: 3 }, { tipo: 'cena', cena: 1, inicioGlobal: 9 },
+    { tipo: 'cena', cena: 2, inicioGlobal: 17, chamada: { inicio: 6 } }];
+  const ligado = { efeitos_sonoros: { ativo: true } };
+  assert.deepStrictEqual(fx.planejar(fx.cenasParaEfeitos(cenas, roteiro), ligado).map(e => e.som + ' ' + e.em), ['sopro 16.8', 'pop 23']);
+  assert.deepStrictEqual(fx.planejar(fx.cenasParaEfeitos(cenas, roteiro), {}), [], 'sem ligar no config, nada muda');
 });
 
 t('tela final [motor]: a despedida vai por cima da última notícia (modo junto); modo tela mantém a tela própria', () => {

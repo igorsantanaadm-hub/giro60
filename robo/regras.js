@@ -264,8 +264,20 @@ const ENVELHECE = /\b(hoje|ontem|amanha|atualmente|recentemente|agora ha pouco|a
 const oQueEnvelhece = textos => [...new Set((norm(textos.filter(Boolean).join(' ')).match(ENVELHECE) || []))];
 // As regras do config.yml valem para os giros; a checagem do viral troca algumas (config.yml → viral). Puro, testável.
 // "x" é a edição (ou a pauta, que guarda a edição): só muda quando ela é do formato viral.
+// ⏱️ TESTE DO VÍDEO CURTO (28/12/2026): por X dias, uma das 2 edições do dia sai com UMA notícia só, em 20 a 30 s, alternando
+// manhã e noite para o horário não decidir o resultado. O prazo conta da 1ª edição curta gravada; depois o teste para sozinho.
+function edicaoCurta(cfg, edicao, pautas) {
+  const t = cfg.teste_curto || {};
+  const i = (cfg.edicoes || []).findIndex(e => e.nome === (edicao || {}).nome), quando = Date.parse((edicao || {}).publicar_em);
+  if (!t.ativo || i < 0 || edicao.formato || !Number.isFinite(quando)) return false;
+  const primeira = Math.min(...(pautas || []).filter(p => p && p.edicao && p.edicao.curto).map(p => Date.parse(p.edicao.publicar_em)));
+  if (Number.isFinite(primeira) && quando - primeira >= (t.dias || 14) * 86400000) return false;
+  return (Math.floor((quando - 3 * 3600000) / 86400000) + i) % 2 === 0;   // o dia é o de Brasília
+}
 function cfgDoFormato(cfg, x) {
   const ed = x && x.edicao ? x.edicao : x;
+  if (ed && ed.curto) { const t = cfg.teste_curto || {};
+    return Object.assign({}, cfg, { noticias_por_giro: 1, noticias_minimo: 1, duracao_min_seg: t.duracao_min_seg || 18, duracao_max_seg: t.duracao_max_seg || 32 }); }
   if (ed && ed.formato === 'atemporal') return cfgAtemporal(cfg);
   if (!ed || ed.formato !== 'viral') return cfg;
   const v = cfg.viral || {};
@@ -275,6 +287,7 @@ function cfgDoFormato(cfg, x) {
     noticias_por_giro: 2, noticias_minimo: 1, cenas_por_noticia: CAPITULOS_VIRAL.length,
     candidatas_checadas: v.candidatas_checadas || 6, candidatas_extras: v.candidatas_extras || 4,
     duracao_min_seg: v.duracao_min_seg || 70, duracao_max_seg: v.duracao_max_seg || 110,
+    serie_na_tela: v.serie_na_tela != null ? v.serie_na_tela : cfg.serie_na_tela,   // o selo "Checagem do viral" não envelhece
   });
 }
 const FECHAMENTO_TELA = 'Siga o *Giro 60*';
@@ -406,6 +419,6 @@ function legendaRede(pauta, rede) {
 module.exports = { ehConfiavel, FONTES_UNICAS_CONFIAVEIS,
   norm, palavras, host, limpa, naoConta, ehOficial, ehReconhecido, RECONHECIDOS, grupoSite, nomeVeiculo, emPortugues, chaves, mesmoAssunto, relevantes,
   dec, lerRss, naoENoticia, intercalar, STATUS, aplicarRegras, fontesUsadas, escolherNoticias,
-  PALAVRAS_POR_SEG, FECHAMENTO_FALA, FECHAMENTO_TELA, SERIES, serieDaEdicao, CAPITULOS_VIRAL, PARTES_ATEMPORAL, oQueEnvelhece, cfgDoFormato, nomeDoCanal, estimarDuracao, numeros, travas,
+  PALAVRAS_POR_SEG, FECHAMENTO_FALA, FECHAMENTO_TELA, SERIES, serieDaEdicao, CAPITULOS_VIRAL, PARTES_ATEMPORAL, oQueEnvelhece, edicaoCurta, cfgDoFormato, nomeDoCanal, estimarDuracao, numeros, travas,
   legendaRede, hashtagsFinais, fontesDoGiro, fontesParaMostrar, AVISO_IA,
 };

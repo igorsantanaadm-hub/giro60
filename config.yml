@@ -53,6 +53,13 @@ revisor_tentativas: 2             # quantas vezes ele tenta corrigir o roteiro a
 redator_final: true               # 29/12/2026: última leitura do texto antes da voz; conserta português e frase sem sentido (1 pedido a mais à IA por pauta). false = desliga
 
 # ---------------------------------------------------------------- pautas
+# ⏱️ Teste do vídeo curto (28/12/2026): por 14 dias, 1 das 2 edições do dia sai com 1 notícia em 20 a 30 s, alternando manhã e
+# noite. O placar do teste vem no relatório de métricas (workflow "Métricas dos giros", tarefa relatorio). Para parar: ativo: false.
+teste_curto:
+  ativo: true
+  dias: 14
+  duracao_min_seg: 18
+  duracao_max_seg: 32
 noticias_por_giro: 5              # MÁXIMO de notícias num giro: a IA escolhe de noticias_minimo a este número, na ordem de impacto
 noticias_minimo: 3                # com menos notícias checadas do que isso, o robô volta a procurar (rodadas extras abaixo)
 candidatas_checadas: 10           # quantas notícias o robô checa, no máximo, para chegar no giro (1 crédito da Tavily cada)
@@ -133,6 +140,7 @@ fontes_ignoradas:
 # rode de novo "Instalar a recepção (Cloudflare)".
 viral:
   ligado: true
+  serie_na_tela: true             # "CHECAGEM DO VIRAL" é o nome do formato: não envelhece
   dias: [ter, qui, sab]
   publica: "12:30"
   largada: "10:37"
@@ -160,6 +168,20 @@ animacao: true
 #   modo: junto = a despedida é falada por cima da ÚLTIMA notícia, com a chamada entrando por cima (sem tela parada;
 #               o vídeo recomeça em loop sem corte seco) · tela = a tela própria antiga (marca + chamada), do tamanho da fala
 #   botao: o texto do botão que pulsa · frase: a 1ª linha da tela própria (só no modo tela)
+# O que envelhece o vídeo (18/12/2026, [motor], item 6 da auditoria): o Short continua sendo descoberto por dias,
+# e "qui., 18/12 · noite" ou "GIRO DA MANHÃ" na tela denunciam que é velho. As séries continuam no título, nas falas
+# e na legenda das redes; aqui é só a TELA.
+#   data_na_tela: a data e a edição no topo de cada notícia · serie_na_tela: o selo da série na abertura
+#   (desligado, a abertura mostra a editoria da 1ª notícia; a checagem do viral liga o dela em viral → serie_na_tela)
+# Trilhas (27/12/2026, [motor], item 7): músicas próprias feitas por código (robo/compor.js). Cada canal tem a sua
+# paleta (noticia, esporte, leve) e o nome do canal entra na receita: as músicas não se repetem entre os robôs.
+# Para gerar as que faltam: node robo/compor.js (grava em assets/trilhas/ e atualiza o catalogo.json).
+trilhas:
+  canal: Giro 60
+  paleta: noticia
+  quantas: 10
+data_na_tela: false
+serie_na_tela: false
 fechamento:
   modo: junto
   botao: SEGUE O CANAL
@@ -185,6 +207,8 @@ tentativas_imagem: 2              # quantas vezes cada imagem de IA é gerada at
 pausa_cota_imagens_horas: 4       # acabou a cota da Cloudflare: fica X horas sem tentar a IA (vai direto para as fotos de banco)
 acervo_dias: 2                    # imagens aprovadas ficam guardadas X dias: o "refazer vídeo" reaproveita e só troca as reclamadas
 descanso_imagens_dias: 5          # imagem que saiu nos últimos X dias não volta antes disso (0 = desliga)
+cartao_com_fundo: true             # foto aprovada por tema, escurecida, atrás dos cartões (false = só a cor)
+abertura_corte_seg: 1.5           # a 2ª imagem entra na abertura aos X segundos (0 = sem corte)
 # Cartões (07/12/2026): estas editorias NÃO usam foto. A tela vira um cartão com o número principal grande, a frase-chave
 # e um ícone (colunas, grafico, moeda, balanca, apito, cartoes). O ícone muda sozinho pelo assunto (ex.: STF → balança).
 # Para voltar a usar foto numa editoria, apague a linha dela.
@@ -197,6 +221,11 @@ dados_oficiais: true
 graficos: [economia]               # editorias que podem virar gráfico (false = nunca)
 mapas: [brasil]                    # editorias que podem virar mapa (false = nunca)
 video_fps: 24                     # quadros por segundo do vídeo animado (24 = cinema; mais = mais minutos do GitHub)
+# Som nos cortes (27/12/2026): um sopro suave na troca de notícia e um "pop" na chamada final. Feito por fórmula, custo zero.
+# Notícia séria (morte, crime, doença...) fica em silêncio na entrada e na saída. ativo: false = como era antes.
+efeitos_sonoros:
+  ativo: true
+  volume: 0.5                     # 0 a 1 (0.3 = quase imperceptível)
 # Voz: "gemini" (mais natural; 1 pedido por vídeo na cota grátis) ou "kokoro" (roda no servidor).
 # Se o Gemini falhar, o vídeo sai com o Kokoro (avisa no Telegram). Rode "Amostras de voz" para ouvir as opções.
 voz_motor: gemini

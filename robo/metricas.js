@@ -85,7 +85,7 @@ function postsPublicados(pautas, agora = Date.now()) {
       const quando = info.quando || p.criada_em;
       if (agora - Date.parse(quando) > DIAS_COLETA * 86400000) continue;
       lista.push({ id: p.id, rede, post: String(info.id), via: info.via || 'meta', quando, link: info.permalink || '',
-        edicao: (p.edicao && p.edicao.nome) || '', editoria: ((p.noticias || [])[0] || {}).editoria || '',
+        curto: !!(p.edicao && p.edicao.curto), giro: !!(p.edicao && !p.edicao.formato), edicao: (p.edicao && p.edicao.nome) || '', editoria: ((p.noticias || [])[0] || {}).editoria || '',
         titulo: (p.roteiro || {}).titulo || '', abertura: (p.roteiro || {}).gancho_fala || '', duracao: (p.video && p.video.duracao) || null });
     }
   }
@@ -145,6 +145,7 @@ function relatorio(linhas, agora = new Date()) {
   };
   grupo('🕗 Edição (views médias por giro):', 'edicao');
   grupo('🗂️ Editoria da 1ª notícia:', 'editoria');
+  const teste = placarDoTeste(linhas); if (teste) l.push('', teste);
   // melhores e piores
   l.push('', '🏆 Melhores:');
   for (const g of lista.slice(0, 3)) l.push('• ' + g.id + ' · ' + fmt(g.views) + ' views · ' + fmt(g.interacoes) + ' interações — ' + g.titulo);
@@ -154,6 +155,24 @@ function relatorio(linhas, agora = new Date()) {
   }
   const erros = linhas.filter(x => x.erro && String(x.data).slice(0, 10) === new Date(agora).toISOString().slice(0, 10));
   if (erros.length) l.push('', '⚠️ Sem números hoje: ' + [...new Set(erros.map(x => NOME_REDE[x.rede] + ' (' + String(x.erro).slice(0, 90) + ')'))].join('; '));
+  return l.join('\n');
+}
+
+// ⏱️ Teste do vídeo curto (28/12/2026): curto × giro completo, só com giros feitos desde o 1º curto. A mediana evita que 1 vídeo
+// que estourou decida sozinho; com menos de 10 de cada lado o texto avisa que ainda é cedo. Puro, testável.
+const mediana = v => { const x = v.slice().sort((a, b) => a - b), m = x.length >> 1; return !x.length ? null : x.length % 2 ? x[m] : (x[m - 1] + x[m]) / 2; };
+function placarDoTeste(linhas) {
+  const us = ultimas(linhas).filter(l => l.giro), num = id => String(id).slice(1), curtos = us.filter(l => l.curto).map(l => num(l.id)).sort();
+  if (!curtos.length) return '';
+  const l = ['⏱️ Teste do vídeo curto (mediana por vídeo):'];
+  let menor = Infinity;
+  for (const rede of ['instagram', 'facebook', 'tiktok', 'youtube']) {
+    const lado = curto => { const xs = us.filter(x => x.rede === rede && !!x.curto === curto && num(x.id) >= curtos[0]); menor = Math.min(menor, xs.length || Infinity);
+      const v = mediana(xs.map(x => (x.numeros || {}).visualizacoes || 0)), ps = xs.filter(x => (x.numeros || {}).tempo_medio_s > 0 && x.duracao);
+      return xs.length ? fmt(Math.round(v)) + ' views' + (ps.length ? ', assistem ' + Math.round(mediana(ps.map(x => x.numeros.tempo_medio_s / x.duracao * 100))) + '%' : '') + ' (' + xs.length + ')' : 'sem vídeo'; };
+    if (us.some(x => x.rede === rede)) l.push('• ' + NOME_REDE[rede] + ': curto ' + lado(true) + ' × completo ' + lado(false));
+  }
+  if (menor < 10) l.push('Ainda é cedo para decidir: menos de 10 vídeos em um dos lados.');
   return l.join('\n');
 }
 
@@ -227,7 +246,7 @@ async function coletar() {
   const b = process.env.BUFFER_API_KEY ? require('./buffer') : null;
   const agora = new Date().toISOString();
   for (const p of posts) {
-    const linha = { data: agora, id: p.id, rede: p.rede, post: p.post, edicao: p.edicao, editoria: p.editoria, titulo: p.titulo,
+    const linha = { data: agora, id: p.id, rede: p.rede, post: p.post, curto: p.curto, giro: p.giro, edicao: p.edicao, editoria: p.editoria, titulo: p.titulo,
       duracao: p.duracao, horas_no_ar: Math.round((Date.now() - Date.parse(p.quando)) / 3600000) };
     try {
       let bruto;
@@ -289,4 +308,4 @@ async function principal() {
 }
 
 if (require.main === module) principal();
-module.exports = { lerInsights, facebookSociais, normalizar, postsPublicados, ultimas, relatorio, lerMetricasBuffer, DIAS_COLETA };
+module.exports = { lerInsights, facebookSociais, normalizar, postsPublicados, placarDoTeste, ultimas, relatorio, lerMetricasBuffer, DIAS_COLETA };

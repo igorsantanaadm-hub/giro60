@@ -54,6 +54,9 @@ function iconeDoCartao(padrao, texto) {
 function cartaoReserva(cena) {
   return { icone: iconeDoCartao('noticia', [cena && cena.destaque, cena && cena.contexto, cena && cena.tela].join(' ')), reserva: true };
 }
+// Fundo do cartão (28/12/2026, [motor]): foto do acervo aprovado por tema, escurecida, atrás do número. Sem foto, o fundo de cor.
+const fundoDoCartao = d => d.cartao && d.cartao.fundo
+  ? `<div class="fundo-cartao"><img id="fcart" src="${arq(d.cartao.fundo)}"></div><div class="credito-ia" id="cred">Imagem ilustrativa</div>` : '';
 // A cena vira cartão? config.yml → cartoes: { editoria: ícone padrão } (ou lista de editorias). Devolve { icone } ou null.
 function cartaoDaCena(cfg, cena) {
   if (!cena) return null;
@@ -81,6 +84,9 @@ const htmlChamada = (tela, botao, estilo = '') => `<div class="chamada" id="cham
 // tamanho do número grande do cartão: quanto mais longo o texto, menor (nunca estoura a largura)
 const tamCartao = d => { const n = String(d || '').length; return n <= 8 ? 150 : n <= 12 ? 120 : n <= 18 ? 90 : 72; };
 const CSS_CARTAO = `
+.fundo-cartao{position:absolute;inset:0;overflow:hidden;z-index:-1}
+.fundo-cartao img{width:100%;height:100%;object-fit:cover;filter:brightness(.8) saturate(.85)}
+.fundo-cartao::after{content:'';position:absolute;inset:0;background:radial-gradient(circle at 50% 28%, var(--cor) -40%, rgba(7,20,40,.45) 60%),linear-gradient(rgba(7,20,40,.35),rgba(7,20,40,.8))}
 body.cartao{background:radial-gradient(circle at 50% 28%, var(--cor) 0%, rgba(0,0,0,0) 62%), linear-gradient(160deg, ${COR.noite2} 0%, ${COR.noite} 55%, #071428 100%)}
 .icone{position:absolute;left:${(SEG.esquerda + SEG.direita) / 2 - 65}px;top:300px;width:130px;height:130px;color:#fff;z-index:1}
 .icone svg{width:100%;height:100%;display:block}
@@ -165,14 +171,16 @@ function htmlTela(tipo, dados) {
     return h + AJUSTE;
   }
   h += logo(60, 60, 64);
-  h += `<div class="data">${esc(dados.rotulo || '')}</div>`;
+  if (dados.rotulo) h += `<div class="data">${esc(dados.rotulo)}</div>`;   // sem data na tela (item 6): nem a caixa
   if (tipo === 'cena' && dados.total) {
     h += '<div class="pontos">' + Array.from({ length: dados.total }, (_, i) =>
       `<i class="${i + 1 < dados.indice ? 'feito' : i + 1 === dados.indice ? 'agora' : ''}"></i>`).join('') + '</div>';
   }
   // checagem do viral: a etiqueta é o capítulo ("• O SUSTO"), não a editoria
-  const etiqueta = tipo === 'gancho' ? (dados.serie || 'Giro de notícias') : dados.capitulo ? '• ' + dados.capitulo.toUpperCase() : dados.editoria;
-  if (etiqueta) h += `<div class="etiqueta" style="background:${tipo === 'gancho' ? COR.vermelho : corEditoria(dados.editoria)}">${esc(etiqueta)}</div>`;
+  // abertura: o selo da série (se ligado) ou, sem ele, a editoria da 1ª notícia (item 6, 18/12/2026)
+  const selo = tipo === 'gancho' && !!dados.serie;
+  const etiqueta = selo ? dados.serie : tipo === 'gancho' ? dados.editoria : dados.capitulo ? '• ' + dados.capitulo.toUpperCase() : dados.editoria;
+  if (etiqueta) h += `<div class="etiqueta" style="background:${selo ? COR.vermelho : corEditoria(dados.editoria)}">${esc(etiqueta)}</div>`;
   h += `<div class="manchete" data-caber><div>${destacar(dados.tela)}</div></div>`;
   // destaque: o dado mais forte da notícia (número ou até 3 palavras), grande, em amarelo, sobre a foto
   // fonte: os veículos que confirmaram a notícia (o diferencial do canal aparecendo na tela)
@@ -352,7 +360,7 @@ function fotos(t){
   const imgs=$$('.fx'); let atual=0;
   imgs.forEach((im,k)=>{ const f=C.fotos[k]; if(!f) return;
     const op=k===0?easeOut((t+.35)/.35):(t<f.inicio?0:easeOut((t-f.inicio)/.3)); im.style.opacity=op;
-    const p=clamp((t-f.inicio)/Math.max(.5,f.fim-f.inicio+.3)); const s=k%2?1.13-.1*p:1.03+.1*p;
+    const p=clamp((t-f.inicio)/Math.max(.5,f.fim-f.inicio+.3)); const s=C.tipo==='gancho'&&k===0?1.16-.12*easeOut(t/.8)+.06*p:k%2?1.13-.1*p:1.03+.1*p;   // abertura: a imagem chega com impulso
     im.style.transform='scale('+s.toFixed(4)+')'; if(t>=f.inicio) atual=k; });
   const cr=$('#cred'); if(cr&&C.fotos[atual]) cr.textContent=C.fotos[atual].rotulo;   // só o aviso curto (o crédito vai na legenda da rede)
 }
@@ -429,6 +437,7 @@ window.setT=function(t){
   const fo=$('#fonte'); if(fo) fo.style.opacity=clamp((te-.6)/.3);
   grafico(t); mapa(t);
   if(pronta){ const lg=$('.logo'); if(lg){ const p=easeBack(t/.45); lg.style.transformOrigin='0 0'; lg.style.transform='scale('+(1.7-.7*p).toFixed(3)+')'; } }
+  const fc=$('#fcart'); if(fc) fc.style.transform='scale('+(1.04+.1*clamp(t/C.duracao)).toFixed(4)+')';
   const ic=$('.icone'); if(ic){ const p=easeBack((te-.1)/.4); ic.style.opacity=clamp((te-.1)/.2)*.92; ic.style.transform='scale('+(.5+.5*p)+')'; }
   entra($('#ctx'),.9,te,30);
   // tela final junto da última notícia: a chamada entra quando a despedida começa e o botão pulsa (como o "SEGUE O CANAL")
@@ -464,11 +473,13 @@ function htmlAnimado(cena) {
       `${esc(d.frase != null ? d.frase : 'As notícias que importam, rápido.')}<br>Todo dia ${esc(d.rotulo || 'duas vezes por dia')}.</div>`;
   } else {
     h += logo(60, 60, 64);
-    h += `<div class="data">${esc(d.rotulo || '')}</div>`;
+    if (d.rotulo) h += `<div class="data">${esc(d.rotulo)}</div>`;   // sem data na tela (item 6): nem a caixa
     if (tipo === 'cena' && d.total) h += '<div class="pontos">' + Array.from({ length: d.total }, (_, i) =>
       i + 1 < d.indice ? '<i class="feito"></i>' : i + 1 === d.indice ? '<i class="agora"><b></b></i>' : '<i></i>').join('') + '</div>';
-    const etiqueta = tipo === 'gancho' ? (d.serie || 'Giro de notícias') : d.capitulo ? '• ' + d.capitulo.toUpperCase() : d.editoria;
-    if (etiqueta) h += `<div class="etiqueta" style="opacity:0;background:${tipo === 'gancho' ? COR.vermelho : corEditoria(d.editoria)}">${esc(etiqueta)}</div>`;
+    // abertura: o selo da série (se ligado) ou, sem ele, a editoria da 1ª notícia (item 6, 18/12/2026)
+    const selo = tipo === 'gancho' && !!d.serie;
+    const etiqueta = selo ? d.serie : tipo === 'gancho' ? d.editoria : d.capitulo ? '• ' + d.capitulo.toUpperCase() : d.editoria;
+    if (etiqueta) h += `<div class="etiqueta" style="opacity:0;background:${selo ? COR.vermelho : corEditoria(d.editoria)}">${esc(etiqueta)}</div>`;
     h += `<div class="manchete" data-caber><div>${manchete}</div></div>`;
     if (d.grafico) {
       // GRÁFICO (08/12/2026): a série oficial se desenha; bolha amarela com o valor e a data seguindo a ponta da linha
@@ -514,7 +525,7 @@ function htmlAnimado(cena) {
     } else if (d.cartao) {
       // CARTÃO (07/12/2026): ícone, número grande, frase-chave e manchete, sem foto
       h = h.replace('</style>', CSS_CARTAO + '</style>').replace('<body>', `<body class="cartao" style="--cor:${corEditoria(d.editoria)}aa">`);
-      h += `<div class="icone" style="opacity:0">${ICONES[d.cartao.icone] || ICONES.grafico}</div>` +
+      h += fundoDoCartao(d) + `<div class="icone" style="opacity:0">${ICONES[d.cartao.icone] || ICONES.grafico}</div>` +
         (d.contexto ? `<div class="contexto" id="ctx" style="opacity:0">${esc(d.contexto)}</div>` : '') +
         (d.fonte ? `<div class="fonte" id="fonte">Fonte: ${esc(d.fonte)}</div>` : '') +
         (d.destaque ? `<div class="destaque" style="font-size:${tamCartao(d.destaque)}px">${esc(d.destaque)}</div>` : '');

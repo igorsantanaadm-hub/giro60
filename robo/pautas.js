@@ -174,6 +174,8 @@ function blocoNoticias(noticias) {
 }
 
 async function escrever(cfg, noticias, edicao, extra) {
+  if (edicao && edicao.curto) extra = ['VÍDEO CURTO: conte UMA notícia só, a mais forte para o público geral, em uma cena. A fala da cena tem de 30 a 45 palavras: ' +
+    'o que aconteceu, o dado principal e o que muda. Não cite as outras notícias.', extra].filter(Boolean).join('\n\n');
   if (edicao && edicao.formato === 'atemporal') return require('./atemporal').escreverAtemporal(r.cfgDoFormato(cfg, edicao), noticias, extra);
   if (edicao && edicao.formato === 'viral') return escreverViral(r.cfgDoFormato(cfg, edicao), noticias, extra);
   const schema = { type: 'OBJECT', properties: {
@@ -379,7 +381,7 @@ async function principal() {
     // 3. checagem, uma notícia por vez, até completar o giro
     let falhasIA = 0;   // checagens seguidas que falharam por causa da IA (Google sobrecarregado)
     const meta = cfg.noticias_por_giro || 5;
-    const minimo = cfg.noticias_minimo || 3;
+    let minimo = cfg.noticias_minimo || 3;
     const checadas = new Set();   // manchetes já checadas nesta rodada (as rodadas extras não repetem)
     // Notícias pedidas pelo /pauta (03/12/2026): já passaram na MESMA checagem e ainda não estragaram. Entram primeiro,
     // e escolherNoticias e o roteiro as mantêm (a IA só escolhe a posição). Nunca mais que o máximo do giro.
@@ -388,6 +390,8 @@ async function principal() {
     const pedidos = viral ? [] : (await require('./encomenda').pedidosDoGiro(cfgGiro, lerPautas(), agora)).slice(0, meta);
     const aprovadas = pedidos.map(p => Object.assign({}, p.noticia, { pedido: p.id }));
     for (const n of aprovadas) checadas.add(r.norm(n.manchete).slice(0, 70));
+    // teste do vídeo curto: checa a mesma quantidade de notícias e conta só a mais forte. Com notícia pedida, sai o giro normal.
+    if (!pedidos.length && r.edicaoCurta(cfgGiro, edicao, lerPautas())) { edicao.curto = true; minimo = 1; cfg = r.cfgDoFormato(cfg, edicao); c.log('teste: esta edição sai CURTA (1 notícia)'); }
     if (pedidos.length) c.log(pedidos.length + ' notícia(s) pedida(s) pelo /pauta entram neste giro: ' + pedidos.map(p => p.id).join(', '));
     const checarLista = async lista => { for (const x of lista) {
       if (aprovadas.length >= meta) break;

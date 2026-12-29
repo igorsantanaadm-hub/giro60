@@ -63,7 +63,8 @@ function filtroImagem() {
 }
 
 // Junta o vídeo sem som (das telas paradas OU da filmagem animada, robo/animacao.js) com a narração e a trilha
-function misturarAudio(semSom, audios, pasta, destino, trilha) {
+// efeitos: WAV só com os sons dos cortes (opcional, robo/efeitos.js)
+function misturarAudio(semSom, audios, pasta, destino, trilha, efeitos) {
   const narracao = path.join(pasta, 'narracao.wav');
   ff(['-f', 'concat', '-safe', '0', '-i', listaConcat(audios, path.join(pasta, 'audios.txt')),
     '-c', 'copy', narracao], 'juntar narração');
@@ -81,8 +82,15 @@ function misturarAudio(semSom, audios, pasta, destino, trilha) {
       '[voz]aformat=channel_layouts=stereo[voz2];' +
       '[voz2][cama]amix=inputs=2:duration=first:dropout_transition=0[mix];';
   } else filtro += '[1:a]anull[mix];';
+  let pronto = '[mix]';
+  if (efeitos) {
+    // entra depois da trilha para não ser abaixado pela voz; normalize=0 mantém voz e trilha como estavam
+    filtro += '[mix][' + args.filter(a => a === '-i').length + ':a]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[comefeitos];';
+    args.push('-i', efeitos);
+    pronto = '[comefeitos]';
+  }
   // volume parelho entre os vídeos (padrão de streaming) e fade no fim
-  filtro += '[mix]loudnorm=I=-14:TP=-1.5:LRA=11,afade=t=out:st=' + Math.max(0, total - 0.4).toFixed(2) + ':d=0.4[audio];' +
+  filtro += pronto + 'loudnorm=I=-14:TP=-1.5:LRA=11,afade=t=out:st=' + Math.max(0, total - 0.4).toFixed(2) + ':d=0.4[audio];' +
     filtroImagem();
   ff(args.concat(['-filter_complex', filtro, '-map', '[video]', '-map', '[audio]',
     '-c:v', 'libx264', '-preset', 'medium', '-crf', '23', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-level', '4.1',

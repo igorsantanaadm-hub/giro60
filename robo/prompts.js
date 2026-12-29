@@ -58,6 +58,7 @@ ESTRUTURA (flexível — siga o que as notícias pedem, não uma fórmula):
   (ex.: "Covid volta a subir: dezessete mil casos por semana." / "Seu Pix vai mudar a partir de segunda." /
   "Por que o dólar disparou hoje?").
 - gancho_tela: até 5 palavras na tela da abertura, com o número em ALGARISMOS se houver (ex.: "17 mil casos por semana").
+  Tem que dar para entender SEM SOM: diga de quem ou do que se fala ("Dezenas de milhares de vagas" → "Concursos: 30 mil vagas").
 - cenas: uma por notícia escolhida, na ordem de impacto. Cada uma com:
   noticia (o número dela na lista do pedido), editoria (a da notícia),
   fala (1 a 4 frases curtas; a principal pode ir a ~45 palavras, as rápidas ~15 a 25),
