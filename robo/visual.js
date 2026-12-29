@@ -32,6 +32,7 @@ const arq = p => 'file://' + path.resolve(p);
 // o número/dado principal (destaque) bem grande, a frase-chave (contexto), a manchete e um ícone simples. Sem foto,
 // sem gastar cota de imagem. Ícones desenhados aqui mesmo (SVG), sem biblioteca nem arquivo.
 const ICONES = {
+  noticia: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2"/><path d="M7 9h7M7 12.500h7M7 16h4"/></svg>',
   colunas: '<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"><path d="M10 34 L50 12 L90 34 Z"/><path d="M18 40v38M34 40v38M50 40v38M66 40v38M82 40v38"/><path d="M8 86h84"/></svg>',
   grafico: '<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 88h78"/><path d="M22 88V62M42 88V48M62 88V56M82 88V30"/><path d="M18 46 L40 30 L58 38 L84 14"/><path d="M70 14h14v14"/></svg>',
   moeda: '<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5"><circle cx="50" cy="50" r="38"/><text x="50" y="62" text-anchor="middle" font-size="32" font-weight="900" fill="currentColor" stroke="none" font-family="Archivo,Arial">R$</text></svg>',
@@ -48,6 +49,10 @@ function iconeDoCartao(padrao, texto) {
   if (/r\$|\breais\b|salario|preco|imposto|tarifa|conta de luz/.test(t)) return 'moeda';
   if (/%|juros|inflacao|\bpib\b|selic|dolar|bolsa|\balta\b|queda|cresc/.test(t)) return 'grafico';
   return ICONES[padrao] ? padrao : 'grafico';
+}
+// Cartão de reserva (28/12/2026): nenhuma imagem conferida serviu para a cena. Sem número forte, mostra só ícone e manchete.
+function cartaoReserva(cena) {
+  return { icone: iconeDoCartao('noticia', [cena && cena.destaque, cena && cena.contexto, cena && cena.tela].join(' ')), reserva: true };
 }
 // A cena vira cartão? config.yml → cartoes: { editoria: ícone padrão } (ou lista de editorias). Devolve { icone } ou null.
 function cartaoDaCena(cfg, cena) {
@@ -564,4 +569,4 @@ async function renderizar(telas) {
 }
 
 module.exports = { LARGURA, ALTURA, AREA_SEGURA, COR, rotuloDaImagem, repeteNoTitulo, htmlTela, htmlAnimado, palavrasDaManchete, renderizar, abrirNavegador, destacar, corEditoria,
-  cartaoDaCena, iconeDoCartao, ICONES, momentoDoNome, numeroDoDestaque, desenhoDoGrafico };
+  cartaoDaCena, cartaoReserva, iconeDoCartao, ICONES, momentoDoNome, numeroDoDestaque, desenhoDoGrafico };
