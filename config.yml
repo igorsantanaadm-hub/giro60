@@ -53,6 +53,13 @@ revisor_tentativas: 2             # quantas vezes ele tenta corrigir o roteiro a
 redator_final: true               # 29/12/2026: última leitura do texto antes da voz; conserta português e frase sem sentido (1 pedido a mais à IA por pauta). false = desliga
 
 # ---------------------------------------------------------------- pautas
+# ⏱️ Teste do vídeo curto (28/12/2026): por 14 dias, 1 das 2 edições do dia sai com 1 notícia em 20 a 30 s, alternando manhã e
+# noite. O placar do teste vem no relatório de métricas (workflow "Métricas dos giros", tarefa relatorio). Para parar: ativo: false.
+teste_curto:
+  ativo: false                    # desligado ao juntar (29/12/2026): o Igor aprovou abertura e fotos; ligar o teste é decisão dele
+  dias: 14
+  duracao_min_seg: 18
+  duracao_max_seg: 32
 noticias_por_giro: 5              # MÁXIMO de notícias num giro: a IA escolhe de noticias_minimo a este número, na ordem de impacto
 noticias_minimo: 3                # com menos notícias checadas do que isso, o robô volta a procurar (rodadas extras abaixo)
 candidatas_checadas: 10           # quantas notícias o robô checa, no máximo, para chegar no giro (1 crédito da Tavily cada)
@@ -185,6 +192,8 @@ tentativas_imagem: 2              # quantas vezes cada imagem de IA é gerada at
 pausa_cota_imagens_horas: 4       # acabou a cota da Cloudflare: fica X horas sem tentar a IA (vai direto para as fotos de banco)
 acervo_dias: 2                    # imagens aprovadas ficam guardadas X dias: o "refazer vídeo" reaproveita e só troca as reclamadas
 descanso_imagens_dias: 5          # imagem que saiu nos últimos X dias não volta antes disso (0 = desliga)
+cartao_com_fundo: true             # foto aprovada por tema, escurecida, atrás dos cartões (false = só a cor)
+abertura_corte_seg: 1.5           # a 2ª imagem entra na abertura aos X segundos (0 = sem corte)
 # Cartões (07/12/2026): estas editorias NÃO usam foto. A tela vira um cartão com o número principal grande, a frase-chave
 # e um ícone (colunas, grafico, moeda, balanca, apito, cartoes). O ícone muda sozinho pelo assunto (ex.: STF → balança).
 # Para voltar a usar foto numa editoria, apague a linha dela.

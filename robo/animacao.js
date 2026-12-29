@@ -68,6 +68,16 @@ function linhaDoTempo(segs, fotoDe, dadosDe) {
 }
 const r3 = x => Math.round(x * 1000) / 1000;
 
+// ABERTURA COM CORTE (28/12/2026, [motor]): a 2ª imagem da 1ª notícia entra por volta de 1,5 s, para a tela mudar antes de a
+// pessoa decidir passar. Só com outra imagem de verdade e sobrando pelo menos 1 s para ela. Puro, testável.
+function cortarAbertura(cenas, segunda, em = 1.5) {
+  const g = cenas[0], a = g && g.tipo === 'gancho' && g.fotos.length === 1 ? g.fotos[0] : null;
+  if (!a || !(em > 0) || !segunda || !segunda.arquivo || segunda.arquivo === a.arquivo || g.duracao < em + 1) return cenas;
+  g.fotos = [Object.assign({}, a, { fim: em }), { arquivo: segunda.arquivo, credito: segunda.credito || '', ia: !!segunda.ia, video: !!segunda.video,
+    ...(segunda.quadros ? { quadros: segunda.quadros, laco: segunda.laco, quadros_fps: segunda.quadros_fps, inteira: segunda.inteira } : {}), inicio: em, fim: g.duracao, desde: 0 }];
+  return cenas;
+}
+
 // (12/12/2026 [motor]: a contagem do número saiu; mostrava valores falsos no meio da animação.)
 
 // Quantos quadros cada cena ocupa (acumulando, para o vídeo não escorregar do áudio)
@@ -142,4 +152,4 @@ async function filmar(cenas, destino, fps = 24, abrirNavegador = v.abrirNavegado
   return destino;
 }
 
-module.exports = { palavrasComTempo, juntarFechamento, linhaDoTempo, quadrosDasCenas, filmar };
+module.exports = { cortarAbertura, palavrasComTempo, juntarFechamento, linhaDoTempo, quadrosDasCenas, filmar };

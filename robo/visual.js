@@ -54,6 +54,9 @@ function iconeDoCartao(padrao, texto) {
 function cartaoReserva(cena) {
   return { icone: iconeDoCartao('noticia', [cena && cena.destaque, cena && cena.contexto, cena && cena.tela].join(' ')), reserva: true };
 }
+// Fundo do cartão (28/12/2026, [motor]): foto do acervo aprovado por tema, escurecida, atrás do número. Sem foto, o fundo de cor.
+const fundoDoCartao = d => d.cartao && d.cartao.fundo
+  ? `<div class="fundo-cartao"><img id="fcart" src="${arq(d.cartao.fundo)}"></div><div class="credito-ia" id="cred">Imagem ilustrativa</div>` : '';
 // A cena vira cartão? config.yml → cartoes: { editoria: ícone padrão } (ou lista de editorias). Devolve { icone } ou null.
 function cartaoDaCena(cfg, cena) {
   if (!cena) return null;
@@ -81,6 +84,9 @@ const htmlChamada = (tela, botao, estilo = '') => `<div class="chamada" id="cham
 // tamanho do número grande do cartão: quanto mais longo o texto, menor (nunca estoura a largura)
 const tamCartao = d => { const n = String(d || '').length; return n <= 8 ? 150 : n <= 12 ? 120 : n <= 18 ? 90 : 72; };
 const CSS_CARTAO = `
+.fundo-cartao{position:absolute;inset:0;overflow:hidden;z-index:-1}
+.fundo-cartao img{width:100%;height:100%;object-fit:cover;filter:brightness(.8) saturate(.85)}
+.fundo-cartao::after{content:'';position:absolute;inset:0;background:radial-gradient(circle at 50% 28%, var(--cor) -40%, rgba(7,20,40,.45) 60%),linear-gradient(rgba(7,20,40,.35),rgba(7,20,40,.8))}
 body.cartao{background:radial-gradient(circle at 50% 28%, var(--cor) 0%, rgba(0,0,0,0) 62%), linear-gradient(160deg, ${COR.noite2} 0%, ${COR.noite} 55%, #071428 100%)}
 .icone{position:absolute;left:${(SEG.esquerda + SEG.direita) / 2 - 65}px;top:300px;width:130px;height:130px;color:#fff;z-index:1}
 .icone svg{width:100%;height:100%;display:block}
@@ -352,7 +358,7 @@ function fotos(t){
   const imgs=$$('.fx'); let atual=0;
   imgs.forEach((im,k)=>{ const f=C.fotos[k]; if(!f) return;
     const op=k===0?easeOut((t+.35)/.35):(t<f.inicio?0:easeOut((t-f.inicio)/.3)); im.style.opacity=op;
-    const p=clamp((t-f.inicio)/Math.max(.5,f.fim-f.inicio+.3)); const s=k%2?1.13-.1*p:1.03+.1*p;
+    const p=clamp((t-f.inicio)/Math.max(.5,f.fim-f.inicio+.3)); const s=C.tipo==='gancho'&&k===0?1.16-.12*easeOut(t/.8)+.06*p:k%2?1.13-.1*p:1.03+.1*p;   // abertura: a imagem chega com impulso
     im.style.transform='scale('+s.toFixed(4)+')'; if(t>=f.inicio) atual=k; });
   const cr=$('#cred'); if(cr&&C.fotos[atual]) cr.textContent=C.fotos[atual].rotulo;   // só o aviso curto (o crédito vai na legenda da rede)
 }
@@ -429,6 +435,7 @@ window.setT=function(t){
   const fo=$('#fonte'); if(fo) fo.style.opacity=clamp((te-.6)/.3);
   grafico(t); mapa(t);
   if(pronta){ const lg=$('.logo'); if(lg){ const p=easeBack(t/.45); lg.style.transformOrigin='0 0'; lg.style.transform='scale('+(1.7-.7*p).toFixed(3)+')'; } }
+  const fc=$('#fcart'); if(fc) fc.style.transform='scale('+(1.04+.1*clamp(t/C.duracao)).toFixed(4)+')';
   const ic=$('.icone'); if(ic){ const p=easeBack((te-.1)/.4); ic.style.opacity=clamp((te-.1)/.2)*.92; ic.style.transform='scale('+(.5+.5*p)+')'; }
   entra($('#ctx'),.9,te,30);
   // tela final junto da última notícia: a chamada entra quando a despedida começa e o botão pulsa (como o "SEGUE O CANAL")
@@ -514,7 +521,7 @@ function htmlAnimado(cena) {
     } else if (d.cartao) {
       // CARTÃO (07/12/2026): ícone, número grande, frase-chave e manchete, sem foto
       h = h.replace('</style>', CSS_CARTAO + '</style>').replace('<body>', `<body class="cartao" style="--cor:${corEditoria(d.editoria)}aa">`);
-      h += `<div class="icone" style="opacity:0">${ICONES[d.cartao.icone] || ICONES.grafico}</div>` +
+      h += fundoDoCartao(d) + `<div class="icone" style="opacity:0">${ICONES[d.cartao.icone] || ICONES.grafico}</div>` +
         (d.contexto ? `<div class="contexto" id="ctx" style="opacity:0">${esc(d.contexto)}</div>` : '') +
         (d.fonte ? `<div class="fonte" id="fonte">Fonte: ${esc(d.fonte)}</div>` : '') +
         (d.destaque ? `<div class="destaque" style="font-size:${tamCartao(d.destaque)}px">${esc(d.destaque)}</div>` : '');
