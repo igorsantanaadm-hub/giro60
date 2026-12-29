@@ -54,7 +54,8 @@ function linhaDoTempo(segs, fotoDe, dadosDe) {
     }
     const local = t - cena.inicioGlobal;
     if (s.chamada && !cena.chamada) cena.chamada = { inicio: r3(local), tela: s.chamada };   // a despedida começa aqui
-    cena.legendas.push({ texto: s.legenda, inicio: r3(local), fim: r3(local + s.duracao), palavras: palavrasComTempo(s.legenda, local, s.duracao) });
+    cena.legendas.push({ texto: s.legenda, inicio: r3(local), fim: r3(local + s.duracao), palavras: s.palavras
+      ? s.palavras.map(w => ({ p: w.p, inicio: r3(local + w.inicio), fim: r3(local + w.fim) })) : palavrasComTempo(s.legenda, local, s.duracao) });
     const foto = fotoDe(s);
     const ultima = cena.fotos[cena.fotos.length - 1];
     if (foto && foto.arquivo) {

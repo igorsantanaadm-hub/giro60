@@ -40,3 +40,5 @@ com o Jararaca e o Sabia Não? tudo o que usa a mesma conta ou a mesma chave. Es
 2. **Tavily.** Se o Giro 60 usar a mesma chave do Jararaca e do Sabia, os três somados podem passar de 1.000 créditos.
    Saída grátis: uma conta Tavily só do Giro 60 (e-mail `industria.digital.go+giro60@gmail.com`) e o segredo
    `TAVILY_API_KEY` deste repositório com a chave nova.
+
+**faster-whisper (29/12/2026, hora de cada palavra da legenda).** Grátis, sem conta e sem chave: roda no servidor do GitHub (modelo "base", ~145 MB, guardado no cache). Gasta cerca de 1 min do Actions por vídeo.
