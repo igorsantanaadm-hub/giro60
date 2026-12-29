@@ -39,6 +39,11 @@ Igor: pouca experiência com programação, constrói com IA. Portanto:
    repescagens, novo giro se o editor descartar); a checagem nunca afrouxa. Freio de emergência: `revisor: desligado`.
 7. **Notícia estraga.** Cada giro tem `vence_em` (config `validade_horas`); depois disso o robô não produz nem publica.
 
+## Redator final (29/12/2026)
+`robo/redator.js` (igual nos 5 canais, testes em `robo/teste-redator.js`): última leitura do texto antes da voz ou da arte. Limpeza pelo código + 1 pedido
+à IA, que devolve só trechos. O código recusa troca de número, nome, negação ou ressalva; o que contradiz os fatos volta para o editor (`revisor.js`).
+Mudou aqui? Leve o mesmo arquivo para os outros canais (`[motor]`). Desliga em `config.yml` → `redator_final`.
+
 ## Linha editorial (checada por código, não só por prompt)
 - **Factual e sem tomar lado, com linguagem que prende** (decisão de 25/11/2026: objetivo é crescer seguidores, público
   brasileiro geral). Frases de impacto ("isso mexe no seu bolso") só quando a checagem sustenta. Sem opinião, ironia,
