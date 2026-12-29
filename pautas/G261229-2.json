@@ -1,7 +1,7 @@
 {
   "id": "G261229-2",
   "criada_em": "2026-12-29T13:37:18.997Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "viral",
   "edicao": {
     "nome": "checagem do viral",
@@ -503,6 +503,18 @@
     {
       "ts": "2026-12-29T13:50:44.529Z",
       "acao": "revisor: refazer vídeo (curto demais: 60.5 s)"
+    },
+    {
+      "ts": "2026-12-29T14:01:23.639Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-29T14:01:23.642Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-29T14:01:23.643Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -537,7 +549,7 @@
   },
   "aprovada_em": "2026-12-29T13:40:33.719Z",
   "producao_pedida": "2026-12-29T13:50:44.529Z",
-  "estilo": "risografia",
+  "estilo": "natural",
   "revisor_video": {
     "refeitos": 1,
     "motivos": [
@@ -546,6 +558,70 @@
     "trocas": [],
     "sem_imagem": []
   },
-  "imagens_refazer": [],
-  "imagens_recusadas": []
+  "imagens_recusadas": [],
+  "video": {
+    "produzido_em": "2026-12-29T14:01:23.639Z",
+    "duracao": 59.375,
+    "tamanho_mb": 8.3,
+    "file_id": "BAACAgEAAxkDAAIBfmszvTL8BN1c_WIFMSWy2EjGSxXsAAIDCQACUIuhRYmMENJ8jLtcPQQ",
+    "telegram_msg": 382,
+    "prompts": [
+      "smartphone messaging apps",
+      "news notification screen",
+      "calendar pages",
+      "office desk planner",
+      "modern calendar mockup",
+      "social security documents"
+    ],
+    "minutos_producao": 8.9,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [
+      "curto demais: 59.4 s"
+    ],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "pixabayv:3172",
+          "banco": "video",
+          "credito": "Pixabay / Coverr-Free-Footage",
+          "ia": false,
+          "video": true,
+          "do_acervo": true
+        }
+      ],
+      [
+        {
+          "id": "pixabayv:66667",
+          "banco": "video",
+          "credito": "Pixabay / ALLDI",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        }
+      ],
+      [],
+      []
+    ],
+    "creditos": [
+      "Pixabay / Coverr-Free-Footage",
+      "Pixabay / ALLDI"
+    ],
+    "aprovado_em": "2026-12-29T14:01:23.642Z"
+  },
+  "mensagens": [
+    382
+  ],
+  "revisor_agendar": "2026-12-29T14:01:23.643Z"
 }
