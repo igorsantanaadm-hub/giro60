@@ -186,6 +186,9 @@ async function narrarEmPartes(blocos, cfg, pasta, porVez) {
 
 // ------------------------------------------------------------------ principal
 async function produzir(pauta, pasta, opcoes = {}) {
+  // redator final (29/12/2026): limpeza pelo código logo antes da voz; pega também texto ajustado à mão, placar e história
+  const rd = require('./redator');
+  if (rd.ligado(c.lerConfig())) { const f = rd.limpar(pauta.roteiro); if (f.length) c.log('redator final (código): ' + f.map(x => '"' + x.antes.slice(0, 60) + '" → "' + x.depois.slice(0, 60) + '"').join(' | ')); }
   const k = pauta.roteiro;
   const cfg = r.cfgDoFormato(c.lerConfig(), pauta);   // checagem do viral: duração própria (config.yml → viral)
   const blocos = montarBlocos(k);
