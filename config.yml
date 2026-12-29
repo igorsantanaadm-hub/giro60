@@ -56,7 +56,7 @@ redator_final: true               # 29/12/2026: última leitura do texto antes d
 # ⏱️ Teste do vídeo curto (28/12/2026): por 14 dias, 1 das 2 edições do dia sai com 1 notícia em 20 a 30 s, alternando manhã e
 # noite. O placar do teste vem no relatório de métricas (workflow "Métricas dos giros", tarefa relatorio). Para parar: ativo: false.
 teste_curto:
-  ativo: true
+  ativo: false                    # desligado ao juntar (29/12/2026): o Igor aprovou abertura e fotos; ligar o teste é decisão dele
   dias: 14
   duracao_min_seg: 18
   duracao_max_seg: 32
