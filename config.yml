@@ -50,6 +50,7 @@ reserva:
 # 🛑 Para frear o robô na hora: troque para "desligado" aqui pelo site do GitHub (lápis ✏️ → Commit changes).
 revisor: sozinho
 revisor_tentativas: 2             # quantas vezes ele tenta corrigir o roteiro antes de chamar você
+redator_final: true               # 29/12/2026: última leitura do texto antes da voz; conserta português e frase sem sentido (1 pedido a mais à IA por pauta). false = desliga
 
 # ---------------------------------------------------------------- pautas
 # ⏱️ Teste do vídeo curto (28/12/2026): por 14 dias, 1 das 2 edições do dia sai com 1 notícia em 20 a 30 s, alternando manhã e
