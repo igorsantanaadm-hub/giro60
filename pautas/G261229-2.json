@@ -1,0 +1,536 @@
+{
+  "id": "G261229-2",
+  "criada_em": "2026-12-29T13:37:18.997Z",
+  "status": "aprovada",
+  "categoria": "viral",
+  "edicao": {
+    "nome": "checagem do viral",
+    "texto": "12:30",
+    "publicar_em": "2026-12-29T15:30:00.000Z",
+    "formato": "viral",
+    "largada": "2026-12-29T13:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-29T22:37:18.997Z",
+  "tema": "Nova licença-paternidade de dez dias começa a valer com regras para ampliação.",
+  "noticias": [
+    {
+      "manchete": "Licença-paternidade de 10 dias começa a valer nesta sexta; veja quando chega a 20",
+      "veiculo": "g1 Política",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/29/licenca-paternidade-de-10-dias-comeca-a-valer-nesta-sexta-veja-quando-chega-a-20.ghtml",
+      "assunto": "Nova licença-paternidade de dez dias começa a valer com regras para ampliação.",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O presidente Luiz Inácio Lula da Silva assinou decreto que regulamenta a licença-paternidade e institui o salário-paternidade no âmbito da Previdência Social.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              6,
+              7,
+              8,
+              9
+            ],
+            "independentes": 7,
+            "oficial": true,
+            "veiculos": [
+              "gov.br",
+              "vozdepernambuco.com",
+              "oibahia.com.br",
+              "g1",
+              "Exame",
+              "InfoMoney",
+              "Correio Braziliense"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "A licença-paternidade será ampliada de cinco para dez dias a partir de 1º de janeiro de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              9
+            ],
+            "independentes": 8,
+            "oficial": true,
+            "veiculos": [
+              "gov.br",
+              "vozdepernambuco.com",
+              "oibahia.com.br",
+              "connectweek.com.br",
+              "gazetadoparana.com.br",
+              "g1",
+              "Exame",
+              "Correio Braziliense"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O período de afastamento será ampliado gradualmente para quinze dias em 2028 e vinte dias em 2029, sendo a última ampliação condicionada ao cumprimento de meta fiscal.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": true,
+            "veiculos": [
+              "gov.br",
+              "vozdepernambuco.com",
+              "oibahia.com.br",
+              "connectweek.com.br",
+              "gazetadoparana.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O salário-paternidade abrangerá novas categorias além de trabalhadores com carteira assinada, como MEIs, autônomos, empregados domésticos e desempregados com qualidade de segurado.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              8
+            ],
+            "independentes": 4,
+            "oficial": true,
+            "veiculos": [
+              "gov.br",
+              "vozdepernambuco.com",
+              "oibahia.com.br",
+              "InfoMoney"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O presidente Lula assinou decreto que regulamenta a licença-paternidade e institui o salário-paternidade, com o benefício de dez dias passando a valer a partir de 1º de janeiro de 2027.",
+        "ressalvas": "A ampliação para vinte dias em 2029 depende de condições fiscais estabelecidas em lei.",
+        "lados": "",
+        "data_do_fato": "23/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, amplamente confirmada por fontes oficiais e veiculada em múltiplos portais confiáveis, sem contradições relevantes.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Presidente Lula assina decreto que regulamenta licença-paternidade e institui salário-paternidade — Planalto",
+          "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/2026/12/presidente-lula-assina-decreto-que-regulamenta-licenca-paternidade-e-institui-salario-paternidade",
+          "dominio": "gov.br",
+          "data": "Wed, 23 Dec 2026 23:16:21 GMT",
+          "trecho": "Presidente Lula assina decreto que regulamenta licença-paternidade e institui salário-paternidade O salário-paternidade terá a mesma duração da licença-paternidade, cujo período será ampliado gradualmente para dez dias, a partir de 2027, quinze dias, a partir de 2028, e vinte dias, a partir de 2029, observada, para esta última ampliação, a condição fiscal estabelecida em lei. As novas regras entrarão em vigor em 1º de janeiro de 2027.",
+          "completo": "Notícias LICENÇA-PATERNIDADE Presidente Lula assina decreto que regulamenta licença-paternidade e institui salário-paternidade SaiuNoDou.jpeg O presidente da República, Luiz Inácio Lula da Silva, assinou, nesta quarta-feira (23/12), o decreto que regulamenta a Lei nº 15.371, de 2026, que disciplina a licença-paternidade e institui o salário-paternidade no âmbito da Previdência Social. A medida detalha as regras para a concessão e o pagamento do benefício aos segurados em caso de nascimento, adoção ou guarda judicial para fins de adoção de criança ou adolescente. O salário-paternidade terá a mesma duração da licença-paternidade, cujo período será ampliado gradualmente para dez dias, a partir de 2027, quinze dias, a partir de 2028, e vinte dias, a partir de 2029, observada, para esta última ampliação, a condição fiscal estabelecida em lei. As novas regras entrarão em vigor em 1º de janeiro de 2027. REGRAS E VIGÊNCIA — Proposto pelos ministérios da Previdência Social (MPS), da Fazenda (MF) e do Trabalho e Emprego (MTE), o decreto atualiza o Regulamento da Previdência Social e normas anteriores do setor trabalhista para garantir a aplicação prática das novas regras. Todo o conjunto de medidas entra em vigor a partir de 1º de janeiro de 2027.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Nova regra amplia licença-paternidade para dez dias a partir de janeiro de 2027 | Voz de Pernambuco",
+          "url": "https://www.vozdepernambuco.com/2026/12/nova-regra-amplia-licenca-paternidade-para-dez-dias-a-partir-de-janeiro-de-2027",
+          "dominio": "vozdepernambuco.com",
+          "data": "Sun, 27 Dec 2026 22:13:37 GMT",
+          "trecho": "Nova regra amplia licença-paternidade para dez dias a partir de janeiro de 2027 Nova regra amplia licença-paternidade para dez dias a partir de janeiro de 2027 A licença-paternidade no Brasil passará de cinco para dez dias a partir de 1º de janeiro de 2027. A mudança foi regulamentada pelo Decreto nº 13.213/2026, publicado pela Presidência da República no Diário Oficial da União, e estabelece uma ampliação gradual do período de afastamento dos trabalhadores que se tornarem pais. [...] A medida regulamenta a Lei nº 15.371/2026, que também institui o salário-paternidade no âmbito da Previdência Social. De acordo com o cronograma estabelecido, a licença será ampliada progressivamente nos próximos anos. Em 2028, o período de afastamento passará para 15 dias. Já em 2029, chegará a 20 dias. Quem terá direito ao salário-paternidade? [...] - Aplicativo Meu INSS; - Telefone 135, com atendimento d",
+          "completo": "Nova regra amplia licença-paternidade para dez dias a partir de janeiro de 2027 Nova regra amplia licença-paternidade para dez dias a partir de janeiro de 2027 A licença-paternidade no Brasil passará de cinco para dez dias a partir de 1º de janeiro de 2027. A mudança foi regulamentada pelo Decreto nº 13.213/2026, publicado pela Presidência da República no Diário Oficial da União, e estabelece uma ampliação gradual do período de afastamento dos trabalhadores que se tornarem pais. A medida regulamenta a Lei nº 15.371/2026, que também institui o salário-paternidade no âmbito da Previdência Social. De acordo com o cronograma estabelecido, a licença será ampliada progressivamente nos próximos anos. Em 2028, o período de afastamento passará para 15 dias. Já em 2029, chegará a 20 dias. Quem terá direito ao salário-paternidade? A regulamentação prevê o pagamento do salário-paternidade aos trabalhadores que possuem qualidade de segurado do Instituto Nacional do Seguro Social (INSS). Não será exigido um número mínimo de contribuições para ter acesso ao benefício. Entre as categorias contempladas estão: - Trabalhadores com carteira assinada; - Empregados domésticos; - Trabalhadores avulsos; - Contribuintes individuais, incluindo autônomos e microempreendedores individuais (MEI); - Segurados especiais, como trabalhadores rurais; - Segurados facultativos; - Desempregados que ainda mantenham a qualidade de segurado do INSS. O benefício poderá ser concedido mesmo quando a mãe também estiver recebendo o salário-maternidade. Como será realizado o pagamento? Para trabalhadores com carteira assinada, o pagamento será realizado pela empresa. Nas demais categorias, o benefício será pago diretamente pela Previdência Social, conforme as regras aplicáveis a cada segurado. Para solicitar o salário-paternidade, será necessário apresentar a certidão de nascimento da criança, o termo de adoção ou o termo de guarda judicial para fins de adoção. Durante o período de recebimento do benefício, o afastamento do trabalho ou de outras atividades remuneradas é obrigatório. Como solicitar? Os pedidos poderão ser realizados pelos seguintes canais: - Site: Meu INSS. - Aplicativo Meu INSS; - Telefone 135, com atendimento de segunda-feira a sábado, das 7h às 22h, no horário de Brasília. A ampliação será implementada gradualmente, começando em janeiro de 2027, e alcançará 20 dias de licença-paternidade em 2029.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Licença-paternidade será ampliada para 10 dias em 2027 e incluirá MEIs, autônomos e desempregados – Oi Bahia",
+          "url": "https://oibahia.com.br/2026/12/28/licenca-paternidade-sera-ampliada-para-10-dias-em-2027-e-incluira-meis-autonomos-e-desempregados",
+          "dominio": "oibahia.com.br",
+          "data": "Mon, 28 Dec 2026 15:23:44 GMT",
+          "trecho": "A licença-paternidade no Brasil será ampliada a partir de 1º de janeiro de 2027. O período de afastamento passará dos atuais cinco para dez dias, com previsão de chegar a 20 dias em 2029. O decreto que regulamenta o benefício foi assinado pelo presidente Luiz Inácio Lula da Silva na quarta-feira (23), estabelecendo também a criação do salário-paternidade como benefício da Previdência Social. [...] Décadas de espera pela ampliação Agora, 83 anos após a inclusão da licença-maternidade na CLT e 38 anos depois da previsão constitucional da licença-paternidade, o benefício passa por uma nova regulamentação, com ampliação do acesso aos trabalhadores vinculados à Previdência Social. Como será a ampliação da licença-paternidade O aumento será realizado em três etapas: - 1º de janeiro de 2027: 10 dias de licença; - 1º de janeiro de 2028: 15 dias de licença; - 1º de janeiro de 2029: 20 dias de lic",
+          "completo": "Novo salário-paternidade amplia o acesso ao benefício previdenciário, estabelece mudanças no cálculo dos pagamentos e prevê até 20 dias de afastamento em 2029. A licença-paternidade no Brasil será ampliada a partir de 1º de janeiro de 2027. O período de afastamento passará dos atuais cinco para dez dias, com previsão de chegar a 20 dias em 2029. O decreto que regulamenta o benefício foi assinado pelo presidente Luiz Inácio Lula da Silva na quarta-feira (23), estabelecendo também a criação do salário-paternidade como benefício da Previdência Social. A mudança amplia o acesso ao direito, que não ficará restrito aos trabalhadores com carteira assinada. Microempreendedores individuais (MEIs), autônomos, empregados domésticos, trabalhadores rurais, trabalhadores avulsos, contribuintes facultativos e desempregados que ainda mantenham a qualidade de segurados do Instituto Nacional do Seguro Social (INSS) também poderão solicitar o benefício. O salário-paternidade será concedido aos pais após o nascimento de filhos, adoção de crianças ou adolescentes e obtenção de guarda judicial para fins de adoção. Para ter direito, será necessário estar protegido pela Previdência Social e interromper as atividades remuneradas durante o período de afastamento. Conforme as regras apresentadas, não será exigido um número mínimo de contribuições. Décadas de espera pela ampliação A licença-maternidade foi prevista na Consolidação das Leis do Trabalho (CLT), em 1943, durante o governo de Getúlio Vargas, com duração inicial de 84 dias. Naquele período, os pais tinham direito a apenas um dia de ausência do trabalho pelo nascimento dos filhos. Em 1988, a Constituição Federal ampliou a licença-maternidade para 120 dias e estabeleceu cinco dias de licença-paternidade. Posteriormente, em 2016, o período de afastamento dos pais chegou a 20 dias para trabalhadores de empresas participantes do Programa Empresa Cidadã. Agora, 83 anos após a inclusão da licença-maternidade na CLT e 38 anos depois da previsão constitucional da licença-paternidade, o benefício passa por uma nova regulamentação, com ampliação do acesso aos trabalhadores vinculados à Previdência Social. Como será a ampliação da licença-paternidade O aumento será realizado em três etapas: - 1º de janeiro de 2027: 10 dias de licença; - 1º de janeiro de 2028: 15 dias de licença; - 1º de janeiro de 2029: 20 dias de licença. A última ampliação dependerá do cumprimento da meta fiscal do governo federal, conforme estabelece a nova legislação. Para os funcionários de empresas participantes do Programa Empresa Cidadã, o período será ainda maior: 25 dias em 2027, 30 dias em 2028 e até 35 dias em 2029. Como fica o pagamento para cada trabalhador O cálculo do salário-paternidade será feito de acordo com a categoria profissional e o histórico de contribuições previdenciárias. - MEIs: aqueles que contribuem sobre o salário mínimo receberão o valor proporcional aos dias de afastamento. Em 2027, os dez dias corresponderão a um terço do salário mínimo mensal. - Autônomos, contribuintes facultativos e desempregados segurados: o cálculo considerará as últimas 12 contribuições, apuradas em um período de até 15 meses. - Empregados domésticos: receberão com base no último salário de contribuição. - Trabalhadores rurais segurados especiais: terão direito ao salário mínimo proporcional ao período da licença. - Trabalhadores com carteira assinada: continuarão recebendo normalmente durante o afastamento. A empresa realizará o pagamento e será reembolsada pela Previdência Social, conforme as regras legais. Já os MEIs e autônomos receberão diretamente do INSS. O valor mínimo do benefício será equivalente ao salário mínimo, proporcional aos dias de afastamento, observadas as regras previdenciárias. Quanto os pais vão receber? O valor corresponde à remuneração mensal utilizada como referência, dividido proporcionalmente ao período de afastamento. Confira alguns exemplos: Salário mensal 10 dias 15 dias 20 dias --- --- --- --- R$ 2.000 R$ 666,67 R$ 1.000 R$ 1.333,33 R$ 3.000 R$ 1.000 R$ 1.500 R$ 2.000 R$ 4.000 R$ 1.333,33 R$ 2.000 R$ 2.666,67 R$ 5.000 R$ 1.666,67 R$ 2.500 R$ 3.333,33 R$ 6.000 R$ 2.000 R$ 3.000 R$ 4.000 Os valores são exemplos de cálculo proporcional e podem variar conforme a categoria profissional e as regras de contribuição de cada segurado. Pai poderá juntar a licença com as férias Outra novidade é a possibilidade de o trabalhador emendar a licença-paternidade com as férias, ampliando o período de convivência com a família. Para isso, deverá comunicar a empresa com pelo menos 30 dias de antecedência da data prevista para o parto. Em caso de nascimento prematuro, essa exigência de antecedência será dispensada. A legislação também estabelece proteção contra demissão sem justa causa desde o início da licença até um mês após o término do afastamento. Além disso, se a mãe ou o bebê precisarem permanecer internados em decorrência de complicações do parto, a licença será prorrogada pelo período da inte",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Licença-paternidade de dez dias começa em janeiro de 2027",
+          "url": "https://www.connectweek.com.br/noticia/licenca-paternidade-2027-dez-dias",
+          "dominio": "connectweek.com.br",
+          "data": "Wed, 23 Dec 2026 09:16:24 GMT",
+          "trecho": "Carreiras e Mercado de TrabalhoNotícia Licença-paternidade de dez dias começa em janeiro de 2027 Lei nº 15.371/2026 prevê ampliação gradual do período e novas regras de salário-paternidade; 20 dias em 2029 dependem da meta fiscal. Pastel seco ilustrando pai com bebê, bolsa de trabalho e calendário. Em resumo Lei nº 15.371/2026 prevê ampliação gradual do período e novas regras de salário-paternidade; 20 dias em 2029 dependem da meta fiscal. [...] A licença-paternidade será ampliada de cinco para dez dias a partir de 1º de janeiro de 2027. A mudança decorre da Lei nº 15.371/2026, publicada em abril, e foi destacada pela Fenacon em 23 de dezembro, às vésperas da entrada em vigor das regras. O novo marco disciplina a licença e cria o salário-paternidade para as categorias previstas na legislação. [...] O salário-paternidade é disciplinado por regras próprias O Ministério das Mulheres também ",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Licença-paternidade: 10 dias em 2027, até 20 em 2029",
+          "url": "https://gazetadoparana.com.br/index.php/publico/licenca-paternidade-sera-de-10-dias-a-partir-de-1-de-janeiro-de-2027",
+          "dominio": "gazetadoparana.com.br",
+          "data": "Wed, 23 Dec 2026 10:41:21 GMT",
+          "trecho": "Licença-paternidade será de 10 dias a partir de 1º de janeiro de 2027 Trabalhadores com carteira assinada que se tornarem pais terão direito a 10 dias de licença-paternidade a partir de 1º de janeiro de 2027. A ampliação também vale para casos de adoção ou obtenção de guarda judicial para fins de adoção, sem prejuízo do emprego e do salário. [...] A mudança está prevista na Lei 15.371, sancionada pelo presidente Luiz Inácio Lula da Silva em 31 de março de 2026. O texto estabelece uma ampliação gradual do período de afastamento, que poderá chegar a 20 dias em 2029, desde que o governo federal cumpra a meta fiscal prevista na Lei de Diretrizes Orçamentárias (LDO). Ampliação será gradual O aumento da licença-paternidade ocorrerá em três etapas: A partir de 1º de janeiro de 2027: 10 dias; A partir de 1º de janeiro de 2028: 15 dias;",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Licença-paternidade de 10 dias começa a valer nesta sexta; veja quando chega a 20",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUmlidzVvMUdVYjdiQWp4RU9sdmdtWmVxa2gyOXRNODJFNGt1NWtDWTdDVDh6RjZFOFRyYXBWaF85V2RkYWNzaWxOMEZpUDVTTU5BVG5qTVhoSk82cXI4aUh5dTAxNkV0ODNlal9NMU91REZzR2ZFQVMzY3cxNTYzemVWbmI1ZlRCb1lYbnFOYzBYSTZrRHVxdmEwcm1yek5haXpTcGY0X1hDWWt1RzFqd3E0MVVaNXJGLXNpM2VuWE90RDFWN1JheEFjNWk4c1pqajE2OVFRM1FqOV9pYmxN0gHuAUFVX3lxTE0xbTlUUzlfSi1UdmJWaFIyQzkwMHc4RnM5T0h2Vy1IMjVRWG93MWFpeU1kQUZCdzBoTkVjT0RMWVRmRVFnNkJBOVR0TVlyT18xdnRMWE9TLXEtdzFEVzNHbll2b01IUXlyQTBNMWtwQ3BKeXl1ZXpxMG9reDI1aldmZUVnRVhFMG44eUlLVlY5NWR4c1BJSW9uZXdWeWdDUlBMSnBtelRaeUxXbmhuSGVLSGRsUm5VQkFKb3U0X0FWVU9hTWFPV3ZRbnJORk5xZTZOajVVeHdEbTFfVmV2ZUZRZmZmUTEtNGxxdmFxSEE?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-29",
+          "trecho": "Licença-paternidade de 10 dias começa a valer nesta sexta; veja quando chega a 20",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Licença-paternidade aumenta para 10 dias em 2027; veja tudo da nova lei",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR0xpVFg5LTlFbnUwOW8wLWxBYi02aW1TT2xIU3pZZ09UTUdhLUgySzJiWXMyVFdTWlByanlJcTNPVUY2Z01HSnhVVWRyVWNNVTJYYzlsWmd3MW9RMk8xOXFYUEJScDRNbWhQMElNVHBWU2dIemlpc2hsRlEtQzNJNlFIREhpY2FWeURoS29fLXAwQ0xDME9sNkVHV3RmcFk?oc=5",
+          "dominio": "exame.com",
+          "data": "2026-12-29",
+          "trecho": "Licença-paternidade aumenta para 10 dias em 2027; veja tudo da nova lei",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Salário-paternidade começa em 2027; veja quem tem direito e como pedir",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRHI4MUlLN3h4VEZYSml6d1Y1eE9JS1FxNTNZQzdsLTlNNW15Q0txOWh2MG9ndWpwdXluV1NxUGg1bDRtTkV0aUZ3b19jR0ZVbkJfXzQxa2FoVnN1elBqOTc3S2tNNzh3aXQybnJFX2YxQlR3NlFNckpIeEl6RFFaRDVzcHFMam1lc29Ca0ZGYnFrckhyTzhGdkpXeTNoQUZhd3FFQ0NabnotSDVILXFPbmE2UVEwQdIBuwFBVV95cUxPaW1Tai1meTRWa0xscG1UUXJSY3pJME44b1NYc0NfOG5rWUx5N0psVVlnZmI2cVg0Z1dScy1ILUZVdzRTZi12NTYxa2FZRjE4S0tmMGdHRmdLUHc4czctcmdZREdKV3RkZGM3UGhkaHdSejl4TU1TUjVtUEhyWWZnVERYa01SVDdLTmlmZzZjVThsU0xLSkJmNGxNZkZSa2twaDg3N2R5V3h4M3ZTUGZPMUNPenRocWQzWEI4?oc=5",
+          "dominio": "infomoney.com.br",
+          "data": "2026-12-28",
+          "trecho": "Salário-paternidade começa em 2027; veja quem tem direito e como pedir",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Vai ser pai? Veja o que muda na licença-paternidade em 2027",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVzMzR2dGX0FicENjUFVlOWVHeFRWc3B4N2lINVVsM1hhT29FSV95MEFEMHVFZGpiR05GU0d5Z0w1Ml9tbDVpZmpwVWtkd0E1a3g0ZGY0SGowQWJRbzVWRmpiYlgxUnFFYWs3YUVpMU8xbWdMX3RRcU8yd2gwNmtmdWlhbTR3SnhvQWlWNC1hSmtsSWZFNU1pUzd1SXNuQ3JLSkR1Qy1WMmZzcFpsV3paLU0wWm9rNXFaOHRWdS0yS2xUR0R30gHKAUFVX3lxTE5Mb1ZOSE1WbUktcjN1aU5ZOUNMT3c4aS1Wbkg5dVZpYlZOa2liekhKRkhuNFBOSjRKdl9VeHdsWkZMVUQ0ME8xcFVvWGNlTXVGTGxzaXkyRVZPdWhBWHVPbkdFMTRuXzRPU3VyenRMUDcxb0tkbF9pYnMzSWtlOHF3b1BUR3IxQXpRUUxuUnM3QkVfNFFKRTF4MkdYcjZsWjJ3OUkwZnR3Q0EwYl9hY2lKNE5BZnhjRU9zR2lUSnB3VXF3RllpeVJqdUE?oc=5",
+          "dominio": "correiobraziliense.com.br",
+          "data": "2026-12-27",
+          "trecho": "Vai ser pai? Veja o que muda na licença-paternidade em 2027",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Paula Gama: Gasolina e diesel: por que abastecer pode ficar mais caro em 2027",
+      "veiculo": "UOL",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN3l4MWN5X2VzR3oyc2h3Zk9oYmhwTkI2X3poNXlTeUhqMzVTRWFtUGlIQ1d4SVRwWWdrRXdVcElYbWF4bFRnamxva3VDSG43WGdXNDRYSUZWaEdrZVB4SlZzbU5fLXYzLVJIOFd1U09vMTZSMGpJMlBEQWFxdkdsZXdHNFlQSHdaNUQtVGI3WHZkY3R5cnVhc3hfOEFJN1FvWFZuX0FQSjNWVGRQcVBWQm5MRGp3QkdEdm53VGRvVDhpdGZURldv?oc=5",
+      "assunto": "Preços da gasolina e do diesel podem subir e pesar no bolso em 2027.",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Os preços da gasolina e do diesel podem subir em 2027 devido a reajustes tributários e ao possível fim de benefícios federais.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              6,
+              7
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "diarinho.net",
+              "UOL",
+              "cm7brasil.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Conselho Nacional de Política Fazendária aprovou um novo aumento do ICMS para combustíveis com validade a partir de 1º de fevereiro de 2027.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "jornalcruzeiro.com.br",
+              "portalmais360.com.br",
+              "jornaloevangelho.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "A cobrança por litro da gasolina passará de R$ 1,57 para R$ 1,64 e a do diesel de R$ 1,17 para R$ 1,30 a partir de fevereiro.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "jornalcruzeiro.com.br",
+              "portalmais360.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Segundo o Sincombustíveis, no cenário mais pessimista o litro da gasolina poderá ficar mais de R$ 1 mais caro e o diesel R$ 2,30.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "diarinho.net"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Os preços da gasolina e do diesel podem subir em 2027 devido a previsões de reajustes de impostos, como o ICMS, e à incerteza sobre a manutenção de benefícios federais.",
+        "ressalvas": "O impacto final nas bombas depende de condições de mercado e de eventuais decisões do governo sobre a prorrogação de benefícios.",
+        "lados": "",
+        "data_do_fato": "29/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, está amplamente confirmada pelas fontes fornecidas e aborda projeções e aumentos oficiais previstos para o início de 2027.",
+        "ajustes": [
+          "rebaixei \"O Conselho Nacional de Política Fazendária aprovou…\" (só 0 veículo reconhecido entre jornalcruzeiro.com.br, portalmais360.com.br, jornaloevangelho.com.br)",
+          "rebaixei \"A cobrança por litro da gasolina passará de R$ 1,5…\" (só 0 veículo reconhecido entre jornalcruzeiro.com.br, portalmais360.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Gasolina pode subir mais de R$ 1 e diesel R$ 2,30, alerta Sincombustíveis | DIARINHO",
+          "url": "https://diarinho.net/materia/678041/Gasolina-pode-subir-mais-de-R--1-e-diesel-R--2-30--alerta-Sincombustiveis",
+          "dominio": "diarinho.net",
+          "data": "Tue, 22 Dec 2026 18:03:13 GMT",
+          "trecho": "Gasolina pode subir mais de R$ 1 e diesel R$ 2,30, alerta Sincombustíveis Reajustes de impostos e possível fim dos benefícios federais podem encarecer os produtos O Sincombustíveis fez um alerta nesta terça-feira de que os brasileiros poderão enfrentar uma alta no preço dos combustíveis já no início de 2027. No cenário mais pessimista projetado pelo sindicato, o litro da gasolina poderá ficar mais de R$ 1 mais caro, enquanto o diesel poderá acumular um aumento de aproximadamente R$ 2,30.",
+          "completo": "NA BOMBA Gasolina pode subir mais de R$ 1 e diesel R$ 2,30, alerta Sincombustíveis Reajustes de impostos e possível fim dos benefícios federais podem encarecer os produtos Franciele Marcon \\[fran@diarinho.com.br] Projeção, segundo André Heusi Machado, considera possíveis reajustes tributários para fevereiro e março (Foto: Reprodução) miniatura galeria miniatura galeria miniatura galeria miniatura galeria O Sincombustíveis fez um alerta nesta terça-feira de que os brasileiros poderão enfrentar uma alta no preço dos combustíveis já no início de 2027. No cenário mais pessimista projetado pelo sindicato, o litro da gasolina poderá ficar mais de R$ 1 mais caro, enquanto o diesel poderá acumular um aumento de aproximadamente R$ 2,30. Segundo o presidente do sindicato, André Heusi Machado, a projeção considera os reajustes tributários previstos para fevereiro e março e o possível encerramento dos benefícios concedidos pelo governo federal para conter os preços dos combustíveis. Continua depois da publicidade A partir de 1º de fevereiro, o aumento do ICMS deverá representar um acréscimo de R$ 0,07 no litro da gasolina e de R$ 0,13 no diesel. Para 1º de março, a estimativa é de uma nova alta de R$ 0,05 na gasolina e de R$ 0,02 no diesel e no etanol. Somados, os reajustes representam um aumento de aproximadamente R$ 0,12 na gasolina e de R$ 0,15 no diesel. Fim dos benefícios federais A maior preocupação do setor é a possível suspensão das medidas adotadas pelo governo federal para amenizar os impactos da instabilidade no mercado internacional de petróleo, agravada pelo conflito no Oriente Médio. Caso os benefícios não sejam renovados, a estimativa do sindicato é de uma alta adicional de R$ 0,89 no litro da gasolina, R$ 0,60 no etanol e R$ 2,12 no diesel. O preço final nas bombas, no entanto, dependerá das condições de mercado e dos custos ao longo da cadeia de abastecimento. Há 21 anos no mercado de combustíveis, André considera 2026 um dos anos mais desafiadores de sua trajetória no setor. O impacto dos reajustes pode ir muito além dos postos de combustíveis. Como o Brasil depende do transporte rodoviário, o encarecimento do diesel poderá elevar o custo do frete e, consequentemente, o preço dos alimentos, produtos industrializados e outros bens de consumo. “Isso vai dar um efeito cascata em toda a cadeia: alimentos, bens de consumo, em tudo, na verdade”, destaca André. Impacto nos postos O presidente do Sincombustíveis afirma que os postos também são afetados pelo aumento dos custos de aquisição dos combustíveis. “O empresário também está sendo penalizado. Ele não é o vilão da história”, opina. Segundo André, preços mais baixos favorecem a atividade dos postos, pois reduzem a necessidade de capital de giro e estimulam o consumo. O sindicato orienta os empresários a acompanhar as decisões do governo, preparar suas equipes, avaliar os custos operacionais e aguardar informações das distribuidoras. Franciele Marcon Franciele Marcon Fran Marcon; formada em Jornalismo pela Univali com MBA em Gestão Editorial. Escreve sobre assuntos de Geral, Polícia, Política e é responsável pelas entrevistas do \"Diz aí!\"",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "ICMS sobre gasolina, diesel e gás de cozinha sobe a partir de fevereiro de 2027",
+          "url": "https://www.jornalcruzeiro.com.br/trends/2026/12/768566-icms-sobre-gasolina-diesel-e-gas-de-cozinha-sobe-a-partir-de-fevereiro-de-2027.html",
+          "dominio": "jornalcruzeiro.com.br",
+          "data": "Tue, 22 Dec 2026 20:34:00 GMT",
+          "trecho": "ICMS sobre gasolina, diesel e gás de cozinha sobe a partir de fevereiro de 2027 ICMS sobre gasolina, diesel e gás de cozinha sobe a partir de fevereiro de 2027 O Conselho Nacional de Política Fazendária aprovou um novo aumento do ICMS para combustíveis. A medida terá validade em todo o país. Os reajustes passam a valer em 1º de fevereiro de 2027 e impactam diretamente o custo de itens essenciais. [...] A decisão oficializada no Diário Oficial da União ocorre em meio à pressão internacional sobre os preços do petróleo. O cenário reflete preocupações com a volatilidade dos derivados, conforme apontado pelo Ministério da Fazenda durante as discussões estaduais. [...] Entenda como as mudanças no ICMS afetam os preços dos combustíveis A gasolina terá um aumento de 4,5%, saltando de R$ 1,57 para R$ 1,64 por litro, enquanto o diesel sobe 11,1%, passando de R$ 1,17 para R$ 1,30 por litro. O gás ",
+          "completo": "ICMS sobre gasolina, diesel e gás de cozinha sobe a partir de fevereiro de 2027 ICMS sobre gasolina, diesel e gás de cozinha sobe a partir de fevereiro de 2027 O Conselho Nacional de Política Fazendária aprovou um novo aumento do ICMS para combustíveis. A medida terá validade em todo o país. Os reajustes passam a valer em 1º de fevereiro de 2027 e impactam diretamente o custo de itens essenciais. A decisão oficializada no Diário Oficial da União ocorre em meio à pressão internacional sobre os preços do petróleo. O cenário reflete preocupações com a volatilidade dos derivados, conforme apontado pelo Ministério da Fazenda durante as discussões estaduais. Entenda como as mudanças no ICMS afetam os preços dos combustíveis A gasolina terá um aumento de 4,5%, saltando de R$ 1,57 para R$ 1,64 por litro, enquanto o diesel sobe 11,1%, passando de R$ 1,17 para R$ 1,30 por litro. O gás de cozinha tem reajuste de 4,8%, chegando a R$ 1,54 por quilo. Estes novos patamares seguem a comparação de preços médios mensais entre fevereiro e setembro de 2026 frente ao mesmo intervalo de 2025. A Agência Nacional do Petróleo, Gás Natural e Biocombustíveis divulga os dados que fundamentam essa atualização anual do tributo. O que pode influenciar os preços finais? A subvenção federal de R$ 2,12 por litro de diesel segue em vigor por mais um mês, segundo o governo federal. Essa medida busca mitigar o impacto da importação, que supre cerca de 33% da demanda nacional pelo combustível utilizado no transporte. O auxílio adicional de R$ 1,40 por litro ao diesel importado e a desoneração da gasolina, que reduz o custo em R$ 0,89 por litro, possuem prazos limitados. O impacto fiscal das medidas para gasolina e etanol em 2026 é estimado pela Fazenda em R$ 3,6 bilhões. Não há garantia de que o repasse chegue integralmente às bombas dos postos apenas em razão da elevação das alíquotas estaduais. A continuidade dos benefícios federais dependerá de novas decisões do Congresso e do governo após o vencimento das medidas atuais em dezembro de 2026.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Ano de 2027 começa com novos custos para famílias de Pernambuco; veja o que vai pesar no bolso - Portal Mais 360",
+          "url": "https://portalmais360.com.br/2026/12/28/despesas-pernambuco-2027-reajustes-contas-familias.html",
+          "dominio": "portalmais360.com.br",
+          "data": "Mon, 28 Dec 2026 10:33:00 GMT",
+          "trecho": "Ano de 2027 começa com novos custos para famílias de Pernambuco; veja o que vai pesar no bolso Ano de 2027 começa com novos custos para famílias de Pernambuco; veja o que vai pesar no bolso (Imagem: IA) O orçamento das famílias pernambucanas começa 2027 com uma série de despesas que já têm reajustes ou mudanças na cobrança definidos. Passagens de ônibus, IPTU, pedágio, combustíveis e tarifas de água e esgoto estão entre os itens que podem pesar no bolso dos consumidores ao longo do ano. [...] Combustíveis terão aumento de imposto em fevereiro A cobrança por litro da gasolina passará de R$ 1,57 para R$ 1,64. No diesel, o imposto aumentará de R$ 1,17 para R$ 1,30 por litro. Já o gás liquefeito de petróleo (GLP), utilizado no botijão de cozinha, terá a cobrança elevada de R$ 1,47 para R$ 1,54 por quilo. Considerando um botijão de 13 quilos, a diferença no valor do imposto será de aproximada",
+          "completo": "Ano de 2027 começa com novos custos para famílias de Pernambuco; veja o que vai pesar no bolso Ano de 2027 começa com novos custos para famílias de Pernambuco; veja o que vai pesar no bolso (Imagem: IA) O orçamento das famílias pernambucanas começa 2027 com uma série de despesas que já têm reajustes ou mudanças na cobrança definidos. Passagens de ônibus, IPTU, pedágio, combustíveis e tarifas de água e esgoto estão entre os itens que podem pesar no bolso dos consumidores ao longo do ano. O impacto não ficará restrito às contas que sofrem alterações logo em janeiro. Algumas mudanças começam a valer em fevereiro, enquanto outras despesas, como energia elétrica, aluguel, planos de saúde e educação, dependem de calendários próprios, contratos e decisões regulatórias. Para o consumidor, o desafio será administrar o acúmulo desses custos. O peso de cada reajuste dependerá dos hábitos de consumo, do município onde a família mora, dos serviços utilizados e da quantidade de pessoas que dependem da mesma renda. Passagem de ônibus terá novo valor no Grande Recife Uma das mudanças mais imediatas será sentida por quem utiliza o transporte público na Região Metropolitana do Recife. A partir de 1º de janeiro de 2027, a tarifa pública do Bilhete Único passará de R$ 4,50 para R$ 5,25, um aumento de 16,67%. Os passageiros que utilizam o cartão VEM Comum terão desconto e pagarão R$ 4,95. Já a tarifa do VEM Estudante Comum será de R$ 2,47. A gratuidade para idosos e pessoas com deficiência será mantida. O reajuste foi aprovado pelo Conselho Superior de Transporte Metropolitano (CSTM), com previsão de homologação pela Agência de Regulação de Pernambuco (Arpe). IPTU terá atualização em Recife e Olinda Os proprietários de imóveis também devem ficar atentos aos tributos municipais. No Recife e em Olinda, a atualização monetária do IPTU para 2027 foi estabelecida em 4,63%, percentual relacionado à variação do IPCA no período considerado pelas administrações municipais. É importante destacar que esse índice não significa necessariamente que todos os contribuintes terão exatamente o mesmo percentual de aumento no valor final do imposto. O cálculo depende das características cadastrais de cada imóvel e das regras municipais. Na capital pernambucana, os boletos poderão ser emitidos a partir de janeiro, com vencimento da cota única e da primeira parcela previsto para 10 de fevereiro. Combustíveis terão aumento de imposto em fevereiro Outra mudança prevista para 2027 envolve os combustíveis. A partir de 1º de fevereiro, entram em vigor os novos valores do ICMS definidos pelo Conselho Nacional de Política Fazendária (Confaz). A cobrança por litro da gasolina passará de R$ 1,57 para R$ 1,64. No diesel, o imposto aumentará de R$ 1,17 para R$ 1,30 por litro. Já o gás liquefeito de petróleo (GLP), utilizado no botijão de cozinha, terá a cobrança elevada de R$ 1,47 para R$ 1,54 por quilo. Considerando um botijão de 13 quilos, a diferença no valor do imposto será de aproximadamente R$ 0,91. O aumento do ICMS não significa que o preço final dos combustíveis subirá exatamente na mesma proporção. O valor nas bombas e para o consumidor dependerá dos repasses realizados ao longo da cadeia de comercialização. Conta de água terá reajuste em municípios atendidos por concessionárias As despesas com água e esgotamento sanitário também terão mudanças em parte de Pernambuco. A Arpe homologou reajuste efetivo de 8,85% nas tarifas das concessionárias Aqua Pernambuco e Vita Sertão. A atualização alcança municípios atendidos pelas empresas privadas que assumiram serviços de saneamento em diferentes regiões do estado. Entretanto, é importante esclarecer que o percentual não representa um aumento geral para todos os consumidores pernambucanos. As tarifas dos serviços prestados diretamente pela Compesa não devem ser confundidas com os reajustes das concessionárias. Portanto, o impacto depende da empresa responsável pelo abastecimento na localidade onde o consumidor mora. IPVA 2027: o que muda para os proprietários de veículos? O IPVA também entra na lista de despesas do início do ano. Em Pernambuco, a alíquota geral para automóveis permanece em 2,4%, conforme as regras estaduais vigentes. Uma mudança importante envolve os veículos exclusivamente elétricos. A legislação aprovada em dezembro prevê a manutenção da isenção para modelos com valor de até R$ 150 mil. Para os veículos acima desse limite, haverá cobrança de 1% entre abril e dezembro de 2027, chegando a 2% em 2028. Os proprietários devem acompanhar a publicação dos valores venais e do calendário oficial pela Secretaria da Fazenda de Pernambuco (Sefaz-PE), já que o imposto varia conforme o veículo e sua base de cálculo. Energia elétrica, aluguel e educação também exigem planejamento Nem todas as despesas terão um reajuste automaticamente aplicado na virada do ano. A conta de energia da Neoenergia Pernambuco, por exemplo, tem tarifas vigentes até 28 de abril de 2027, quando está previsto o próximo ciclo de at",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Combustíveis: gasóleo ficou 38 cêntimos mais caro em 2026. O que trará 2027?",
+          "url": "https://executivedigest.sapo.pt/combustiveis-gasoleo-ficou-38-centimos-mais-caro-em-2026-o-que-trara-2027",
+          "dominio": "executivedigest.sapo.pt",
+          "data": "Wed, 23 Dec 2026 08:00:07 GMT",
+          "trecho": "A evolução ajuda a perceber a dimensão do impacto no orçamento das famílias. Por cada 50 litros, o condutor passou a pagar quase mais 20 euros no gasóleo e mais 8,70 euros na gasolina, face ao primeiro dia do ano. Estes valores comparam os preços médios de duas datas específicas e não representam o aumento da despesa anual de cada automobilista, que depende dos quilómetros percorridos, do consumo do veículo e da frequência dos abastecimentos. O que pode encarecer os combustíveis em 2027 [...] “É difícil antecipar um 2027 de combustíveis baratos”, afirma João Freitas, vice-presidente da associação, que chama a atenção para um aspeto essencial na formação dos preços: “O que conta para o preço nos postos são as cotações internacionais da gasolina e do gasóleo, isto é, o mercado de produtos refinados, e não diretamente o preço do crude.” [...] “A Europa tem gasolina a mais e gasóleo a menos ",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Gasolina e diesel vão ficar mais caros em 2027? Veja o que muda nos primeiros meses do ano",
+          "url": "https://www.jornaloevangelho.com.br/noticia/gasolina-e-diesel-vao-ficar-mais-caros-em-2027-veja-o-que-muda-nos-primeiros-meses-do-ano",
+          "dominio": "jornaloevangelho.com.br",
+          "data": "Thu, 24 Dec 2026 15:52:37 GMT",
+          "trecho": "Reajuste do ICMS está previsto para fevereiro Outra mudança importante está prevista para entrar em vigor em 1º de fevereiro de 2027, conforme os convênios aprovados pelo Conselho Nacional de Política Fazendária (Confaz). A atualização envolve os valores fixos de ICMS cobrados sobre a gasolina, o etanol anidro, o diesel, o biodiesel e o gás de cozinha. No caso do diesel, o valor aprovado passa de R$ 1,17 para R$ 1,30 por litro, representando uma diferença de R$ 0,13. [...] Entretanto, os estados informaram que estudam alternativas para reduzir o impacto dessa atualização sobre o diesel, diante das oscilações internacionais do petróleo. Quanto poderá custar a mais para abastecer? Para entender o possível impacto no orçamento, considere uma simulação na qual o reajuste de R$ 0,13 por litro do diesel seja integralmente repassado ao consumidor, sem outras alterações nos preços. [...] Por que",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Paula Gama: Gasolina e diesel: por que abastecer pode ficar mais caro em 2027",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN3l4MWN5X2VzR3oyc2h3Zk9oYmhwTkI2X3poNXlTeUhqMzVTRWFtUGlIQ1d4SVRwWWdrRXdVcElYbWF4bFRnamxva3VDSG43WGdXNDRYSUZWaEdrZVB4SlZzbU5fLXYzLVJIOFd1U09vMTZSMGpJMlBEQWFxdkdsZXdHNFlQSHdaNUQtVGI3WHZkY3R5cnVhc3hfOEFJN1FvWFZuX0FQSjNWVGRQcVBWQm5MRGp3QkdEdm53VGRvVDhpdGZURldv?oc=5",
+          "dominio": "uol.com.br",
+          "data": "2026-12-29",
+          "trecho": "Paula Gama: Gasolina e diesel: por que abastecer pode ficar mais caro em 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Gasolina e diesel podem ficar mais caros em 2027; veja quando os aumentos começam",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbVZGaFpvZkxQY0ludG9NVFZGR1FjWmhDd2VpN0xpVHFTbVBVc0RYVm9ubjVwckdRSzlZRlRvTVlWUXJVcnJ6N3RXc1h3TG1hTnNtbzBENHFzOUlBZ0lQd1VYYzE3c0k0cHFmWFBHNU9aazdaeEJPQi00TnlhblRmWkhJSE1mdGh0Mjg0SE16VVBIMU1TeEhuOHJXa0wxaVZkdUMtSm9pcUI5NWZmUnBMbHh5ZjdjT0pkdS1HUDNZS1V4QkViMERJRlIxcEVIVkJCYXp0OFRJX0VsUQ?oc=5",
+          "dominio": "cm7brasil.com",
+          "data": "2026-12-29",
+          "trecho": "Gasolina e diesel podem ficar mais caros em 2027; veja quando os aumentos começam",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "A licença paternidade muda em dois mil e vinte e sete.",
+    "gancho_tela": "Licença paternidade vai *mudar* em 2027.",
+    "titulo": "Licença paternidade muda em 2027? O que é verdade | Giro 60",
+    "descricao": "Saiba o que muda de verdade na licença e no salário paternidade a partir de dois mil e vinte e sete.",
+    "pergunta": "Você vai ser pai em dois mil e vinte e sete? 👇",
+    "hashtags": [
+      "licencapaternidade",
+      "governo",
+      "trabalhistas"
+    ],
+    "cenas": [
+      {
+        "fala": "O presidente Luiz Inácio Lula da Silva assinou um decreto que regulamenta a licença paternidade. A medida institui o salário paternidade no âmbito da Previdência Social.",
+        "tela": "Decreto muda a *licença paternidade*.",
+        "destaque": "1º de janeiro de 2027",
+        "imagens": [
+          "smartphone messaging apps",
+          "news notification screen",
+          "modern office desk"
+        ],
+        "imagem_ia": "A blurred smartphone screen showing social media notification icons in a dimly lit room.",
+        "imagem_mostra": "Um smartphone exibindo mensagens genéricas de redes sociais, em ambiente interno, sem data específica.",
+        "imagem_evita": "Pessoas reais, documentos oficiais legíveis, rostos visíveis ou logotipos de marcas.",
+        "contexto": "Início da vigência das novas regras",
+        "noticia": 2,
+        "editoria": "Brasil",
+        "capitulo": "O susto",
+        "imagem_prompt": "smartphone messaging apps"
+      },
+      {
+        "fala": "A verdade é que o benefício básico passa de cinco para dez dias a partir de primeiro de janeiro de dois mil e vinte e sete. O período será ampliado gradualmente para quinze dias em dois mil e vinte e oito e vinte dias em dois mil e vinte e nove. Essa última etapa depende do cumprimento de meta fiscal.",
+        "tela": "Prazo sobe para *dez dias*.",
+        "destaque": "10 dias",
+        "imagens": [
+          "calendar pages",
+          "office desk planner",
+          "modern calendar mockup"
+        ],
+        "imagem_ia": "A close-up shot of a modern desk calendar showing the month of January with a highlighted date.",
+        "imagem_mostra": "Um calendário de mesa genérico com páginas marcadas, em escritório iluminado, no Brasil.",
+        "imagem_evita": "Anos impressos legíveis em destaque, calendários de outros países ou cartazes políticos.",
+        "contexto": "Duração inicial do novo benefício",
+        "noticia": 2,
+        "editoria": "Brasil",
+        "capitulo": "A explicação",
+        "imagem_prompt": "calendar pages"
+      },
+      {
+        "fala": "Além de quem tem carteira assinada, o salário paternidade vai abranger novas categorias. Entre elas estão microempreendedores individuais, autônomos, empregados domésticos e desempregados que mantêm a qualidade de segurado na Previdência Social.",
+        "tela": "Novos grupos passam a ter *direito*.",
+        "destaque": "Previdência Social",
+        "imagens": [
+          "social security documents",
+          "calculator and pen",
+          "generic office workspace"
+        ],
+        "imagem_ia": "A neutral office desk with a calculator, a notepad, and a pen under soft indoor lighting.",
+        "imagem_mostra": "Mesa de escritório com calculadora e papel sem texto legível, no Brasil, em cenário atual.",
+        "imagem_evita": "Carteiras de trabalho reais abertas, rostos de trabalhadores, logotipos de órgãos governamentais.",
+        "contexto": "Âmbito de cobertura do novo salário",
+        "noticia": 2,
+        "editoria": "Brasil",
+        "capitulo": "Até onde vai",
+        "imagem_prompt": "social security documents"
+      },
+      {
+        "fala": "Para quem vai ser pai em breve, vale a pena acompanhar a regulamentação oficial. Fique atento às publicações do governo federal sobre o assunto.",
+        "tela": "Fique atento às *regras oficiais*.",
+        "destaque": "2029",
+        "imagens": [
+          "digital tablet screen",
+          "abstract tech interface",
+          "modern workspace desk"
+        ],
+        "imagem_ia": "A sleek digital tablet resting on a wooden table with a soft out-of-focus background.",
+        "imagem_mostra": "Um tablet digital exibindo tela neutra sobre uma mesa de madeira, em ambiente contemporâneo.",
+        "imagem_evita": "Aparelhos eletrônicos de marcas específicas, documentos reais ou pessoas interagindo com a tela.",
+        "contexto": "Prazo final condicionado a metas",
+        "noticia": 2,
+        "editoria": "Brasil",
+        "capitulo": "O que muda",
+        "imagem_prompt": "digital tablet screen"
+      }
+    ],
+    "fechamento_fala": "Manda esse vídeo pra quem recebeu essa história. E segue o Giro 60.",
+    "fechamento_tela": "Manda pra quem *recebeu*",
+    "serie": "Checagem do viral",
+    "formato": "viral"
+  },
+  "duracao_estimada": 68,
+  "alertas": [
+    "duração estimada de 68 s, fora da faixa de 70 a 110 s",
+    "abertura longa (11 palavras; o ideal é até 9)"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-29T13:37:18.997Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-29T13:39:49.709Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-29T13:40:14.696Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-29T13:40:33.716Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-29T13:40:33.719Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-29T13:40:33.720Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: CENA 2 (notícia 2): Remova o trecho 'A verdade é que' na primeira frase para manter o tom estritamente factual e sem julgamentos."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): duração estimada de 68 s, fora da faixa de 70 a 110 s",
+      "ficou assim (forma, não conteúdo): abertura longa (11 palavras; o ideal é até 9)",
+      "ficou assim (forma, não conteúdo): revisor: CENA 2 (notícia 2): Remova o trecho 'A verdade é que' na primeira frase para manter o tom estritamente factual e sem julgamentos."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (4 problemas)",
+      "ajustar (2 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-29T13:40:33.716Z"
+  },
+  "versao": 3,
+  "redator": {
+    "corrigiu": [],
+    "recusou": [],
+    "barrou": [],
+    "avisos": [],
+    "em": "2026-12-29T13:40:33.716Z",
+    "vez": 1
+  },
+  "aprovada_em": "2026-12-29T13:40:33.719Z",
+  "producao_pedida": "2026-12-29T13:40:33.719Z"
+}
