@@ -1,0 +1,686 @@
+{
+  "id": "G261229-1",
+  "criada_em": "2026-12-29T08:37:55.846Z",
+  "status": "video_aprovado",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2026-12-29T10:30:00.000Z",
+    "largada": "2026-12-29T08:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-29T17:37:55.846Z",
+  "tema": "Multas de trânsito terão avisos por celular a partir de 2027 · Concurso público da Educação no Amazonas abre 7,8 mil vagas · Lula pede reunião da ONU para tratar de ataques a Cuba",
+  "noticias": [
+    {
+      "manchete": "Multas de trânsito: avisos pelo celular vão substituir os enviados pelo correio em 2027; veja o que muda",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/carros/noticia/2026/12/29/multas-de-transito-avisos-pelo-celular-vao-substituir-os-enviados-pelo-correio-em-2027-veja-o-que-muda.ghtml",
+      "assunto": "Multas de trânsito terão avisos por celular a partir de 2027",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A partir de 1 de janeiro de 2027, as notificações de multas de trânsito passam a ser enviadas por meio eletrônico como regra, com a carta física virando exceção, segundo as matérias.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 6,
+            "oficial": false,
+            "veiculos": [
+              "zigg.com.br",
+              "otempo.com.br",
+              "capitalnews.com.br",
+              "jornalmantiqueira.com.br",
+              "itatiaia.com.br",
+              "g1"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Os usuários do aplicativo CNH do Brasil serão incluídos automaticamente no Sistema de Notificação Eletrônica (SNE), conforme informam as reportagens.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "zigg.com.br",
+              "otempo.com.br",
+              "capitalnews.com.br",
+              "itatiaia.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Quem não estiver cadastrado no aplicativo ou optar pelo formato impresso continuará recebendo as notificações físicas pelos Correios, segundo os órgãos de trânsito.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "zigg.com.br",
+              "otempo.com.br",
+              "capitalnews.com.br",
+              "jornalmantiqueira.com.br",
+              "itatiaia.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O motorista será considerado notificado 30 dias após a inclusão da informação no sistema eletrônico e envio da mensagem, independentemente de abrir o aplicativo.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "zigg.com.br",
+              "capitalnews.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "A partir de 1º de janeiro de 2027, os avisos e notificações de multas de trânsito passarão a ser enviados prioritariamente de forma eletrônica pelo aplicativo CNH do Brasil, tornando a carta pelos Correios uma exceção, conforme estabelecido pela Lei Federal nº 14.440/2022.",
+        "ressalvas": "O envio pelos Correios não será totalmente extinto para quem não possui cadastro ou solicitar formalmente o recebimento físico.",
+        "lados": "",
+        "data_do_fato": "2027",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por várias fontes confiáveis e relata uma mudança regulamentada com vigência para o início de 2027.",
+        "ajustes": [
+          "rebaixei \"O motorista será considerado notificado 30 dias ap…\" (só 0 veículo reconhecido entre zigg.com.br, capitalnews.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Multa de trânsito pelo app em 2027: prazo e desconto",
+          "url": "https://www.zigg.com.br/noticia/multa-de-transito-aplicativo-cnh-do-brasil-2027",
+          "dominio": "zigg.com.br",
+          "data": "Wed, 23 Dec 2026 10:28:31 GMT",
+          "trecho": "Multa de trânsito vai chegar pelo celular a partir de 1º/1; carta vira exceção A partir de 1º de janeiro de 2027, o aviso de multa de trânsito passa a chegar pelo aplicativo CNH do Brasil, e a carta vira exceção. Vale para todo o país. Quem usa o app será incluído no sistema automaticamente, sem precisar pedir. O cuidado é com o prazo: pela lei, o motorista é considerado notificado 30 dias depois que o aviso entra no sistema e a mensagem é enviada, mesmo que não abra o aplicativo. [...] O que muda em 1º de janeiro Neste texto5 tópicos A regra está na Lei 14.440, de 2022, que deixou essa parte para começar só em 2027. Hoje, receber a multa pelo celular é opcional. Em janeiro, o meio eletrônico vira o padrão. A inclusão no Sistema de Notificação Eletrônica (SNE) será feita pela Secretaria Nacional de Trânsito (Senatran). O que acontece depende da sua situação: [...] Cuidado com cobrança fa",
+          "completo": "Aplicativos Multa de trânsito vai chegar pelo celular a partir de 1º/1; carta vira exceção Quem usa o CNH do Brasil entra no sistema automaticamente. Saiba como consultar, como voltar a receber o papel e quando a multa sai 40% mais barata. Multa de trânsito vai chegar pelo celular a partir de 1º/1; carta vira exceção A partir de 1º de janeiro de 2027 , o aviso de multa de trânsito passa a chegar pelo aplicativo CNH do Brasil, e a carta vira exceção. Vale para todo o país. Quem usa o app será incluído no sistema automaticamente, sem precisar pedir. O cuidado é com o prazo: pela lei, o motorista é considerado notificado 30 dias depois que o aviso entra no sistema e a mensagem é enviada, mesmo que não abra o aplicativo. Neste texto5 tópicos O que muda em 1º de janeiro A regra está na Lei 14.440, de 2022, que deixou essa parte para começar só em 2027. Hoje, receber a multa pelo celular é opcional. Em janeiro, o meio eletrônico vira o padrão. A inclusão no Sistema de Notificação Eletrônica (SNE) será feita pela Secretaria Nacional de Trânsito (Senatran). O que acontece depende da sua situação: - Já aderiu ao SNE: nada muda. - Usa o CNH do Brasil, mas nunca aderiu: entra automaticamente. - Aderiu e depois cancelou: continua recebendo pelos Correios, segundo a Prefeitura de Curitiba. - Não tem cadastro no aplicativo: segue recebendo a carta, segundo o governo de Minas Gerais. Como ver se há multa no aplicativo Entre no CNH do Brasil com a conta gov.br, toque em Infrações e escolha entre ver as multas por infrator ou por veículo. O app é gratuito e tem versão para Android e iPhone. Montagem do Zigg com duas telas do CNH do Brasil: o menu inicial com Infrações destacado e a lista de infrações por infrator A mesma consulta existe no Portal de Serviços da Senatran, pelo computador. Nos dois lugares aparecem a autuação, a penalidade e os prazos para indicar o condutor, apresentar defesa e recorrer. Vale deixar as notificações do aplicativo ligadas e conferir se o cadastro no Detran está em dia. Como continuar recebendo a carta Quem prefere o papel pode desativar a adesão ao SNE no próprio aplicativo ou no portal da Senatran, sem perder o histórico, informa o Detran de Mato Grosso. No portal, a opção fica no bloco Infrações , em Minha Adesão ao SNE . O desconto de 40% não é automático Estar no sistema não reduz a multa sozinho. Para pagar 60% do valor, é preciso reconhecer a infração, abrir mão da defesa e do recurso e quitar até o vencimento. Quem não quer abrir mão de recorrer continua com 20% de desconto dentro do prazo. Arte do Zigg com o valor das multas: leve, R$ 88,38; média, R$ 130,16; grave, R$ 195,23; gravíssima, R$ 293,47, e quanto cada uma custa com 20% e com 40% de desconto Numa multa grave, a diferença entre os dois descontos é de R$ 39,04. Algumas infrações gravíssimas têm multiplicador e custam mais do que os valores da tabela. Há outro detalhe no Código de Trânsito: os 40% só valem se a adesão ao SNE tiver sido feita antes do envio da notificação de autuação. Para não depender da inclusão automática, dá para aderir já, em Infrações , no aviso Aderir ao SNE . Cuidado com cobrança falsa A mudança pode servir de isca para mensagens com links de pagamento. Recebeu um aviso de multa por SMS, e-mail ou WhatsApp? Não pague por ali: abra o CNH do Brasil e veja se a infração aparece. O governo também usa o WhatsApp em alguns casos, como no aviso de pedágio free flow, mas a conferência no aplicativo resolve a dúvida. 📬 O melhor da semana no Zigg, toda sexta As notícias que importam, os tutoriais novos e os apps que valem a pena. Grátis, sem spam, sai quando quiser. Foto de Jônatas Freitas Jônatas Freitas Os textos de Jônatas Freitas no Zigg são principalmente notícias, matérias e tutoriais sobre tecnologia, jogos e inteligência artificial. Mais textos de Jônatas →Siga em: Mais procurados no Downloads Avast Free Antivírus Windows Counter-Strike Windows ezyZip Online X360 Controller Emulator Windows Ver todos os downloads →",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Multas em MG terão notificação automática pelo celular em 2027",
+          "url": "https://www.otempo.com.br/cidades/2026/12/22/multas-de-transito-em-mg-passarao-a-ser-notificadas-automaticamente-pelo-celular-em-2027",
+          "dominio": "otempo.com.br",
+          "data": "Wed, 23 Dec 2026 02:44:24 GMT",
+          "trecho": "As notificações de autuações e penalidades de trânsito emitidas pelo Departamento Estadual de Trânsito de Minas Gerais (Detran-MG) passarão a ser enviadas automaticamente por meio eletrônico a partir de 1º de janeiro de 2027. Com a nova modalidade, as multas poderão ser consultadas pelo aplicativo CNH do Brasil, disponível na Google Play e na App Store, e pelo Portal de Serviços da Secretaria Nacional de Trânsito (Senatran). [...] Conforme o Detran-MG, por meio dessas ferramentas, os motoristas terão acesso às notificações de autuação, às penalidades aplicadas e aos prazos para identificação do condutor responsável, apresentação de defesa prévia e interposição de recursos. Seguir no Google [...] O Detran explica que a alteração está prevista na Lei Federal nº 14.440/2022, que modificou o artigo 282-A do Código de Trânsito Brasileiro (CTB) e estabeleceu a comunicação eletrônica como regra",
+          "completo": "As notificações de autuações e penalidades de trânsito emitidas pelo Departamento Estadual de Trânsito de Minas Gerais (Detran-MG) passarão a ser enviadas automaticamente por meio eletrônico a partir de 1º de janeiro de 2027. Com a nova modalidade, as multas poderão ser consultadas pelo aplicativo CNH do Brasil, disponível na Google Play e na App Store, e pelo Portal de Serviços da Secretaria Nacional de Trânsito (Senatran). Conforme o Detran-MG, por meio dessas ferramentas, os motoristas terão acesso às notificações de autuação, às penalidades aplicadas e aos prazos para identificação do condutor responsável, apresentação de defesa prévia e interposição de recursos. Seguir no Google O Sistema de Notificação Eletrônica (SNE) permite que os condutores reconheçam a infração e abram mão da apresentação de defesa prévia ou recurso. Nesse caso, conforme o órgão, é garantido um desconto de 40% no pagamento da multa até a data de vencimento. Os demais infratores continuam tendo direito ao desconto de 20%, também condicionado ao pagamento até o vencimento. A Secretaria Nacional de Trânsito (Senatran) prevê que os condutores e proprietários de veículos de todo o país que utilizam o aplicativo CNH do Brasil sejam incluídos automaticamente no Sistema de Notificação Eletrônica (SNE), sem necessidade de solicitar adesão. O Detran explica que a alteração está prevista na Lei Federal nº 14.440/2022, que modificou o artigo 282-A do Código de Trânsito Brasileiro (CTB) e estabeleceu a comunicação eletrônica como regra, deixando a remessa postal como exceção. \"A medida busca tornar a comunicação mais ágil, facilitar o acesso às informações e reduzir os custos com a emissão e o envio de correspondências físicas\", explica o Detran-MG. Envio pelos Correios não será extinto Apesar da adoção do envio automático por meio eletrônico, as notificações pelos Correios não serão extintas. Segundo a autarquia estadual, os motoristas que não estiverem cadastrados no aplicativo CNH do Brasil continuarão recebendo as notificações em formato impresso. O Detran-MG explica que os proprietários de veículos e condutores já cadastrados que preferirem continuar recebendo as comunicações impressas poderão solicitar a desativação do recebimento eletrônico pelo próprio aplicativo.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Multas de trânsito terão notificação eletrônica a partir de 2027 | Notícias de Campo Grande e MS - Capital News",
+          "url": "https://www.capitalnews.com.br/cotidiano/transito/multas-de-transito-terao-notificacao-eletronica-a-partir-de-2027/452193",
+          "dominio": "capitalnews.com.br",
+          "data": "Sun, 27 Dec 2026 12:45:00 GMT",
+          "trecho": "Divulgação Notificações de multas de trânsito passarão a ser digitais e automáticas a partir de 2027 Notificações de multas de trânsito passarão a ser digitais e automáticas a partir de 2027 [...] Os motoristas brasileiros deverão redobrar a atenção às notificações eletrônicas de trânsito a partir de 1º de janeiro de 2027. Com a entrada em vigor das mudanças previstas na Lei nº 14.440, de 2 de setembro de 2022, a comunicação digital passará a ser a regra para informar os condutores sobre infrações. [...] A legislação alterou o artigo 282-A do Código de Trânsito Brasileiro (CTB), estabelecendo o Sistema de Notificação Eletrônica (SNE), coordenado pela Secretaria Nacional de Trânsito (Senatran), como principal canal de comunicação. As notificações de autuação, penalidades de multa, advertências por escrito e resultados de julgamentos estarão disponíveis no aplicativo CNH do Brasil, antiga ",
+          "completo": "Divulgação Notificações de multas de trânsito passarão a ser digitais e automáticas a partir de 2027 Notificações de multas de trânsito passarão a ser digitais e automáticas a partir de 2027 Os motoristas brasileiros deverão redobrar a atenção às notificações eletrônicas de trânsito a partir de 1º de janeiro de 2027. Com a entrada em vigor das mudanças previstas na Lei nº 14.440, de 2 de setembro de 2022, a comunicação digital passará a ser a regra para informar os condutores sobre infrações. A legislação alterou o artigo 282-A do Código de Trânsito Brasileiro (CTB), estabelecendo o Sistema de Notificação Eletrônica (SNE), coordenado pela Secretaria Nacional de Trânsito (Senatran), como principal canal de comunicação. As notificações de autuação, penalidades de multa, advertências por escrito e resultados de julgamentos estarão disponíveis no aplicativo CNH do Brasil, antiga Carteira Digital de Trânsito, e no Portal de Serviços da Senatran. O acesso será realizado por meio da conta Gov.br e, no caso de empresas com frota de veículos, por certificado digital. Inclusão automática Até 31 de dezembro de 2026, a adesão ao SNE permanece voluntária. Com a mudança, proprietários de veículos e condutores habilitados serão incluídos automaticamente no sistema. Para aqueles que já utilizam o serviço, não haverá alterações. O envio de notificações pelos Correios, entretanto, não será extinto. A legislação prevê que a comunicação por remessa postal poderá ocorrer “excepcionalmente, mediante manifestação prévia e expressa” do proprietário ou condutor, conforme regulamentação do Conselho Nacional de Trânsito (Contran). Os interessados em continuar recebendo notificações impressas deverão solicitar a desativação da adesão ao SNE pelos canais oficiais da Senatran, assim que o procedimento estiver regulamentado. A regulamentação está sendo acompanhada por entidades do setor e pelo Departamento Estadual de Trânsito de Mato Grosso do Sul (Detran-MS). Atenção aos prazos Uma das principais mudanças exige atenção dos motoristas quanto aos prazos administrativos. O proprietário ou condutor será considerado notificado 30 dias após a inclusão da informação no sistema eletrônico e o envio da respectiva mensagem, mesmo que não tenha acessado o aplicativo. A partir da notificação da autuação, o motorista deverá observar os prazos para indicação do condutor infrator e apresentação de defesa prévia. Os recursos contra penalidades possuem prazos próprios, informados nas respectivas notificações. O descumprimento desses prazos poderá comprometer o direito à defesa administrativa. Desconto nas multas A inclusão automática no sistema eletrônico não garante, por si só, o desconto de 40% no pagamento das multas. Para obter o benefício, o motorista deverá reconhecer o cometimento da infração, renunciar à apresentação de defesa prévia e recurso, além de efetuar o pagamento até a data de vencimento, utilizando a guia emitida pelo aplicativo CNH do Brasil. Os condutores que optarem por contestar a infração ainda poderão obter o desconto de 20%, desde que realizem o pagamento até o vencimento. Como acessar o sistema Para acompanhar as notificações, os motoristas devem instalar o aplicativo CNH do Brasil, disponível para dispositivos Android e iOS, acessar a plataforma com a conta Gov.br e habilitar as notificações no celular. Também é importante manter os dados cadastrais atualizados junto ao Detran do respectivo Estado. O serviço pode ser acessado pelo Portal de Serviços da Senatran . Em caso de dúvidas, a Central de Serviços da Senatran disponibiliza o telefone 0800 728 2324. A orientação também é redobrar os cuidados com possíveis golpes, evitando clicar em links recebidos por SMS ou e-mail com cobranças de multas. A consulta e a emissão de guias devem ser realizadas exclusivamente pelos canais oficiais. Capital News Siga o Capital News no Google News e acompanhe nossas notícias por lá também. Siga o Capital News Receba as principais notícias de Campo Grande e do MS nas redes sociais, onde você estiver. Viu algo? Conte para a gente Envie sugestões, fotos, vídeos e reclamações pelo Reportar News e ajude a melhorar a sua cidade e o seu estado.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Indústria de Montes Claros anuncia investimento - Jornal Mantiqueira",
+          "url": "https://www.jornalmantiqueira.com.br/2026/12/24/industria-de-montes-claros-anuncia-investimento",
+          "dominio": "jornalmantiqueira.com.br",
+          "data": "Thu, 24 Dec 2026 14:35:00 GMT",
+          "trecho": "(Tribuna de Minas) Multas de trânsito terão notificações eletrônicas A partir de 1º de janeiro de 2027, as notificações de autuações e penalidades de trânsito do Departamento Estadual de Trânsito de Minas Gerais (Detran-MG) passarão a ser enviadas automaticamente por meio eletrônico aos usuários do aplicativo CNH do Brasil. A mudança segue determinação da legislação federal e estabelece o envio digital como regra, mantendo a correspondência física como alternativa. (Balcão News)",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Multas de trânsito em MG terão notificações digitais a partir de janeiro de 2027 | Rádio Itatiaia",
+          "url": "https://www.itatiaia.com.br/brasil/sudeste/mg/multas-de-transito-em-mg-terao-notificacoes-digitais-a-partir-de-janeiro-de-2027",
+          "dominio": "itatiaia.com.br",
+          "data": "Tue, 22 Dec 2026 19:50:07 GMT",
+          "trecho": "Multas de trânsito em MG terão notificações digitais a partir de janeiro de 2027 As notificações de autuações e penalidades de trânsito emitidas pelo Departamento Estadual de Trânsito de Minas Gerais (Detran-MG) passarão a ser enviadas automaticamente por meio eletrônico a partir de 1º de janeiro de 2027. A mudança segue uma determinação federal que estabelece a comunicação digital como regra, mantendo o envio de correspondências físicas como alternativa. [...] A medida vale para condutores e proprietários de veículos cadastrados no aplicativo CNH do Brasil. Segundo a Secretaria Nacional de Trânsito (Senatran), os usuários serão incluídos automaticamente no Sistema de Notificação Eletrônica (SNE), sem necessidade de solicitar adesão. [...] As notificações poderão ser consultadas pelo aplicativo CNH do Brasil ou pelo Portal de Serviços da Senatran. Os motoristas terão acesso às informaçõe",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Multas de trânsito: avisos pelo celular vão substituir os enviados pelo correio em 2027; veja o que muda",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWHpCSU1pZVAyNXc0d19rOEd6V0ZjMTQ4aHdSeGxvZzlNU1B6Tmk4ZU1GbkhNQ0lLc0owcnFSM29PUk5hSkNnaVVlbXFHMkNUWVY5eVJSN0xRWXdKUlQwREpocGtzMEtOVEF3WnFvdWlyeklwNjZUYWNpU3V3Q3piLVdwOWhXeERheDE2dEtpVUhpSnFaYnlTTlVwS19BbmpsMHN0eWpBbXlVSWVYNnlFNmtYZHEyY3BtMnpObnBublZPb3pDTmRrNm8zMlFCRjItZG5GSUtPaU9BUjZRR01KdFNnaGxOaTNZQXpR0gH6AUFVX3lxTFB6MWFYam5JRU0xTFFsSmlnUEsyLTljQXdJYmRJQ2hibUYxbllyWUd0dl9zbk9CVi1fRUk5clE3NUl2WVZLZThweUxuZ2JFdUl2Y1JyUWZvaDhQemtZbDFNZDlERU5TX0k1LTZyYURZa3pwWG9DcXZCekRWMGgxaW5CbVNVeDdjNXRGREtiMGdhblpwZHNEMW1OTnptX09FVjRFam9tdWNiUVZuWERzOEhkRFlmLWtuUzZWSjg4eVNRSDVqVW1BS0lWTHBxbnJ0WDF3MDVTa29xaExTVnNBNmlrZTNOeENVZWJPcWRvQUtFdTE4REdiRV9RWVE?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-29",
+          "trecho": "Multas de trânsito: avisos pelo celular vão substituir os enviados pelo correio em 2027; veja o que muda",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Concurso público da Educação é anunciado no Amazonas com 7,8 mil vagas; veja como se inscrever",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMXprbF9XY0xOT042OW9SbnFZT3A3RU9WY2FMX2xwaHBtMlhvSURfbllJX0hCUVR2TUZvc0JfWXRkQ1Q2OFNaeE5uZG1mT1VhcGp5dnNFWUt2ZXFxRnJLdE5DQmhNUWJiaUJQNUdJXzMyUkRUbV84VXhFRF9udFpfRU1zRTZRdWdvV3gzblR3b3Z1THlrM3lOUk9Na0lrbTQtZUFvbFBBNVNwLUY3REQ3eE5qa0M1ellvb2xiNFpha240dnRrVVRlZnFFcmtIak5wOVg1OXlldmQwbXZ4SnFWQ1V0R2pVbVFPTzVTd1hpc0xOWXpEOXgzQ0E0ZXLSAYsCQVVfeXFMTkhVMnZxMVhqZTV6TVp4ZjB3VkFsLVhyMlZsMWJ0YWphdGRvMDg1Uk1JMkJoQUtyM2lMRGcwTjQwaWNRaGstWTVqZGI5NV9CcHBJTV9LdEhUWkpMRWVnRkNPU2ZpVTVyMjI5d3VPaDRMV2hCZ1Rib08zRUF5VXhHcEh0eGJheGRqSDRMVUphLTNzR3hKZ3UtZ3F6d3JMbktXeHVndExodWhLUmRPWjVodWg0dHJnM0JhZnZzZTM3Vm5kaXlYQXBQcFNYd0JkSWdPMUFfT0hycVJabDZYVlVEX1pkQ1Uwb09FVm9vZUVqeFZqMFVaS0w4eGNhcnVYWnQycEl0cXB0QTdwd3BF?oc=5",
+      "assunto": "Concurso público da Educação no Amazonas abre 7,8 mil vagas",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Um concurso público da Educação foi anunciado no Amazonas com 7,8 mil vagas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              6,
+              8,
+              9
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "amazonashoje.com.br",
+              "grancursosonline.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A matéria do G1 detalha como se inscrever na seleção.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              6
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1,
+            "fonte_unica_confiavel": "g1"
+          }
+        ],
+        "fato_central": "Um concurso público da Educação foi anunciado no Amazonas com 7,8 mil vagas.",
+        "ressalvas": "Detalhes específicos do edital, prazos exatos e regras de inscrição dependem da leitura completa da matéria original e dos canais oficiais.",
+        "lados": "",
+        "data_do_fato": "29/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre o anúncio do concurso da educação no Amazonas com 7,8 mil vagas está confirmado por múltiplas manchetes e fontes recentes.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Concursos previstos para 2027: lista por estado e federais",
+          "url": "https://www.acheconcursos.com.br/concursos-previstos",
+          "dominio": "acheconcursos.com.br",
+          "data": "Mon, 28 Dec 2026 17:57:31 GMT",
+          "trecho": "Concursos previstos para 2027: lista por estado e federais Concursos previstos em Mato Grosso do Sul [...] Concursos previstos no Pará Concursos previstos no Amapá Concursos previstos no Amazonas - Auditor em Belém/PA: nova comissão para 60 vagas no ISS - SEDUC-PA 2026 sairá pela FGV e edital terá 2 mil vagas - Prefeitura de Belém-PA abrirá concurso para Auditor Fiscal - ALEPA: contrato com banca assinado torna edital iminente [...] Concursos previstos em Rondônia - Prefeitura de Porto Velho-RO terá concursos em 2026 com 2.678 vagas - IBADE fará concurso do IPAM de Porto Velho-RO em 2026; veja cargos Concursos previstos em Roraima - SETRABES-RR anuncia concurso com 495 vagas de níveis médio e superior para 2027 - Governo de Roraima anuncia 100 vagas nos concursos do Iater e da Femarh",
+          "completo": "Ache Concursos Concursos previstos para 2027: lista por estado e federais Concursos públicos previstos para 2027, por estado e federais: autorizações, bancas definidas e editais esperados, com as notícias mais recentes. Nos últimos 12 meses publicamos 373 notícias de concursos previstos em 26 estados e no âmbito federal. Atualizado em Últimas notícias de concursos previstos Concurso DPU: Edital pode finalmente sair em 2027? veja últimas Salário inicial de R$ 8 mil Concurso DPU: Edital pode finalmente sair em 2027? veja últimas DPU inicia os preparativos para um novo concurso de servidores, com homologação em maio de 2027. Seleção deve atender à expansão da instituição. Banco do Nordeste confirma concurso para 2027 e presidente fala em 744 vagas Concurso PF pode sair em 2027? Diretor-geral quer edital e formação ainda no ano Novas carreiras criadas Concurso PF pode sair em 2027? Diretor-geral quer edital e formação ainda no ano Concurso TJ-ES 2027: comissão formada para área de Tecnologia Último concurso foi em 2023 Concurso TJ-ES 2027: comissão formada para área de Tecnologia Edital aguarda autorização SETRABES-RR anuncia concurso com 495 vagas de níveis médio e superior para 2027 Último concurso foi em 2018 Educação do Amazonas terá concurso com 7 mil vagas e edital pode sair ainda em dezembro Concursos federais previstos Concursos previstos em São Paulo Concursos previstos no Rio de Janeiro Concursos previstos no Rio Grande do Sul Concursos previstos em Minas Gerais Concursos previstos no Espírito Santo Concursos previstos no Paraná Concursos previstos no Distrito Federal Concursos previstos em Goiás Concursos previstos em Santa Catarina Concursos previstos em Mato Grosso Concursos previstos em Mato Grosso do Sul - TJ-MS 2027: órgão forma comissão para novo edital de servidores - Polícia Penal-MS pode ter até 1.000 vagas para Policial - SED-MS 2026: Governo autoriza 2.000 vagas para professores Concursos previstos em Alagoas Concursos previstos na Bahia Concursos previstos no Ceará Concursos previstos no Maranhão Concursos previstos na Paraíba Concursos previstos em Pernambuco Concursos previstos no Piauí Concursos previstos no Rio Grande do Norte Concursos previstos no Acre - CRM-AC 2027 forma comissão para novo edital - Polícia Civil-AC com 139 vagas em 2026 define banca - ALEAC: Idecan é contratada para organizar seleção com 50 vagas - Câmara de Rio Branco-AC: Banca é definida e edital já pode sair Concursos previstos no Amapá Concursos previstos no Amazonas Concursos previstos no Pará - Auditor em Belém/PA: nova comissão para 60 vagas no ISS - SEDUC-PA 2026 sairá pela FGV e edital terá 2 mil vagas - Prefeitura de Belém-PA abrirá concurso para Auditor Fiscal - ALEPA: contrato com banca assinado torna edital iminente Concursos previstos em Rondônia - Prefeitura de Porto Velho-RO terá concursos em 2026 com 2.678 vagas - IBADE fará concurso do IPAM de Porto Velho-RO em 2026; veja cargos Concursos previstos em Roraima - SETRABES-RR anuncia concurso com 495 vagas de níveis médio e superior para 2027 - Governo de Roraima anuncia 100 vagas nos concursos do Iater e da Femarh Concursos previstos no Tocantins - PC-TO terá 452 vagas e banca Cebraspe; confira a previsão - SES-TO 2026 sairá pela FGV até agosto - PC-TO 2026: novo edital com 450 vagas é confirmado",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "CERMAM 2027: local de prova, edital e cronograma",
+          "url": "https://www.grupomedcof.com.br/blog/edital-cermam-residencia-medica",
+          "dominio": "grupomedcof.com.br",
+          "data": "Tue, 22 Dec 2026 23:26:24 GMT",
+          "trecho": "O local da prova de 10 de janeiro também já foi divulgado: a Fametro, em Manaus. Local de prova CERMAM 2027 A AREMAM publicou, em 18 de dezembro de 2026, o comunicado com o local da prova teórica. Todos os candidatos farão o exame na Faculdade Metropolitana de Manaus (Fametro), Unidade 5, na Avenida Constantino Nery, nº 1937, Chapada, Manaus/AM, CEP 69050-000. [...] Vagas ofertadas Vagas por instituição e programa Instituição Programa AC PNP Indígenas Quilombolas PcD Total --- --- --- --- --- --- --- --- UEA Cirurgia Cardiovascular 2 0 0 0 0 2 UEA Ginecologia e Obstetrícia 3 1 0 0 1 5 UEA Medicina Intensiva 1 1 0 0 1 3 UEA Pediatria 3 1 0 0 1 5 SEMSA Manaus Medicina de Família e Comunidade 14 7 1 1 6 30 [...] adendo ao edital \\\\ Retificação Como funciona a reserva de vagas? As reservas seguem a legislação estadual do Amazonas e, de forma subsidiária, os critérios do ENARE. Os percentuais",
+          "completo": "Edital AREMAM para residência médica 2026/2027 A Associação de Apoio à Residência Médica do Amazonas (AREMAM) publicou o Edital nº 001/2027 – PSURM/CERMAM . É o Processo Seletivo Unificado para ingresso nos Programas de Residência Médica do Amazonas, com 134 vagas e início dos programas em 1º de março de 2027 . Confira! A AREMAM publicou, em 11 de dezembro de 2026 , a relação definitiva dos inscritos: são 1.156 candidatos . A concorrência por programa está no post Concorrência CERMAM 2026/2027. O local da prova de 10 de janeiro também já foi divulgado: a Fametro, em Manaus. Local de prova CERMAM 2027 A AREMAM publicou, em 18 de dezembro de 2026 , o comunicado com o local da prova teórica. Todos os candidatos farão o exame na Faculdade Metropolitana de Manaus (Fametro), Unidade 5 , na Avenida Constantino Nery, nº 1937, Chapada, Manaus/AM, CEP 69050-000. O bloco e a sala são individuais. A consulta estará disponível a partir de 7 de janeiro de 2027 , em www.cermam.com.br. Orientação Horário (Amazonas) --- --- Chegada, com no mínimo 1 hora de antecedência Até as 7h Fechamento dos portões e início da prova 8h Prova de Acesso Direto 8h às 12h Prova de Pré-Requisito e Ano Adicional 8h às 9h Liberação do caderno: Acesso Direto A partir das 11h Liberação do caderno: Pré-Requisito e Ano Adicional A partir das 8h50 O candidato deve levar documento oficial de identidade original com foto e caneta de material transparente, azul ou preta. Quem perdeu o documento pode apresentar a via original do boletim de ocorrência, inclusive eletrônico. Candidatos com tempo adicional deferido terão mais 1 hora. Não haverá segunda chamada nem prova fora de Manaus. Informações gerais do edital PSURM/CERMAM 2027 O processo seletivo é organizado pela AREMAM e acompanhado pela Comissão Estadual de Residência Médica do Amazonas (CEREM-AM). As inscrições foram de 10 a 30 de novembro de 2026 , exclusivamente pelo site www.cermam.com.br . A taxa de inscrição é de R$ 450,00 , com pagamento até 1º de dezembro de 2026. A seleção terá prova objetiva em 10 de janeiro de 2027 , seguida de análise curricular. MedCof Performance Banner Isenção da taxa O pedido de isenção foi feito de 10 a 16 de novembro de 2026 , com envio do formulário e da documentação comprobatória para o e-mail cerem.am@gmail.com . O resultado definitivo saiu em 26 de novembro. Pessoas com deficiência têm gratuidade da inscrição garantida pela legislação estadual. Atenção: inscrição em uma única especialidade A principal mudança do edital AREMAM 2027 é a regra de inscrição. Cada candidato pode fazer apenas uma inscrição e escolher uma única especialidade ou área de atuação. Essa escolha vale durante todo o processo seletivo. Na prática, isso significa que: - Você não poderá alterar a especialidade depois do fim das inscrições. - A classificação, as convocações e o preenchimento de vagas remanescentes consideram somente a especialidade escolhida . - Mesmo que sobrem vagas em outra especialidade, não é permitido migrar para ela. - Por outro lado, você concorre às vagas de todas as instituições participantes que oferecem a especialidade escolhida. Instituições participantes CERMAM 2027 - Associação Adventista Norte Brasileira de Prevenção e Assistência à Saúde - Associação Hospital Padre Colombo - Centro de Ensino Superior Nilton Lins - Fundação Centro de Controle de Oncologia do Estado do Amazonas (FCECON) - Fundação de Dermatologia Tropical e Venerologia Alfredo da Matta - Fundação de Hematologia e Hemoterapia do Amazonas (HEMOAM) - Fundação de Medicina Tropical Doutor Heitor Vieira Dourado (FMT-HVD) - Fundação Hospital Adriano Jorge (FHAJ) - Fundo Municipal de Saúde de Parintins - Hospital Militar de Área de Manaus - Instituto Amazonense de Assistência Social e Saúde – Doctor D - Instituto de Oftalmologia de Manaus (IOM) / Fundação Piedade Cohen (FUNDAPI) - Secretaria Municipal de Saúde de Manaus (SEMSA) - Universidade do Estado do Amazonas (UEA) - VISION Clínica de Olhos Vagas ofertadas São 133 vagas regulares , mais 1 vaga reservada às Forças Armadas , em um total de 134 vagas . Veja a distribuição por modalidade: Modalidade Vagas --- --- Ampla concorrência 68 Pretos e pardos (PNP) 33 Indígenas 4 Quilombolas 2 Pessoas com deficiência (PcD) 26 Forças Armadas 1 Total 134 Vagas por instituição e programa Instituição Programa AC PNP Indígenas Quilombolas PcD Total --- --- --- --- --- --- --- --- FHAJ Anestesiologia 1 1 0 0 1 3 FHAJ Cirurgia Geral 2 1 0 0 1 4 FHAJ Clínica Médica 4 2 1 1 2 10 FHAJ Ortopedia e Traumatologia 0 1 0 0 1 2 FHAJ Otorrinolaringologia 0 1 0 0 1 2 FMT-HVD Dermatologia 0 1 0 0 1 2 FMT-HVD Infectologia 1 1 0 0 1 3 FMT-HVD Pediatria 2 1 1 0 1 5 FCECON Anestesiologia 0 1 0 0 1 2 FCECON Cirurgia Oncológica 0 1 0 0 1 2 FCECON\\ \\ Mastologia 0 1 0 0 1 2 FCECON Oncologia Clínica 1 1 0 0 0 2 FCECON\\ \\ Radiologia e Diagnóstico por Imagem 1 1 0 0 0 2 Associação Adventista Anestesiologia 1 1 0 0 0 2 Associação Adventista Cirurgia Geral 1 1 0 0 0 2 Associação Adventista Cl",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Diário Oficial 22/12 em 11 atos: concurso e obras",
+          "url": "https://radiocorredor.com.br/posts/o-diario-oficial-explicado-em-11-atos-22-de-dezembro",
+          "dominio": "radiocorredor.com.br",
+          "data": "Tue, 22 Dec 2026 13:00:00 GMT",
+          "trecho": "O Diário Oficial explicado em 11 atos / 22 de dezembro 1. Concurso da Educação oferece 2.650 vagas imediatas O que diz: A Secretaria de Educação publicou o Edital nº 50, de 21/12, do concurso para professor de Educação Básica, pedagogo-orientador educacional, gestor e analista em Políticas Públicas e Gestão Educacional, executado pelo Instituto Quadrix. Pelas tabelas de vagas, são 2.650 vagas imediatas: 1.879 para professor, 50 para orientador educacional, 550 para analista e 171 para gestor. [...] Somando o cadastro de reserva, o total chega a 10.604. O vencimento básico é de R$ 6.749,10 para professor e orientador, R$ 3.593,26 para gestor, R$ 3.166,42 para analista de apoio administrativo e R$ 2.374,81 para monitor em gestão educacional, além de gratificações e vale-alimentação de R$ 640,00. A isenção da inscrição pode ser pedida de 23, 24, 28, 29 e 30/12 para o magistério e em 7 e 8/0",
+          "completo": "O Diário Oficial explicado em 11 atos 22 de dezembro Arte da Rádio Corredor com o título O Diário Oficial explicado em 11 atos, DODF nº 236 de 22 de dezembro de 2026, e três destaques da edição Atualizado em 22 de dezembro de 2026: a edição extra nº 148-A, publicada na tarde desta terça-feira, muda o rito de aprovação de projetos do incentivo fiscal à cultura e abre cinco créditos suplementares que somam R$ 7,32 milhões. Os detalhes estão na seção \"Na edição extra 148-A\". A edição abre o concurso da Educação com 2.650 vagas imediatas, registra obra de R$ 24,5 milhões em São Sebastião e suspende a licitação da UPA de Arapoanga. Por Redação Rádio Corredor Rádio Corredor 22 de dezembro de 2026 A edição desta terça-feira não traz leis, decretos nem nomeações da governadora. O peso está no concurso da Secretaria de Educação, que ocupa boa parte da Seção III, e em contratos, parcerias e licitações de saúde, obras e cultura. A edição extra nº 147-A, publicada na noite de segunda-feira (21), também entra nesta coluna. Resumo da edição - Edições: DODF nº 236, de 22 de dezembro de 2026, com 150 páginas (Seção I, p. 1-29; Seção II, p. 30-50; Seção III, p. 51-150), e DODF Extra nº 147-A, de 21 de dezembro de 2026, com 47 páginas. - Governadoria: nenhuma lei ou decreto da governadora na edição ordinária. Na extra 147-A, Celina Leão assinou o Decreto nº 49.940 (Conselho de Administração do Iprev-DF) e o Decreto nº 49.941 (crédito suplementar de R$ 2,2 milhões para a Cultura). - Primeiro escalão: sem troca de secretários ou de presidentes de estatais. A Seção II traz designações de substitutos, abonos de permanência e afastamentos. - Concurso: Edital nº 50 da Educação, com 2.650 vagas imediatas e 10.604 vagas somando o cadastro de reserva. - Maior contrato do dia: R$ 24,5 milhões da Terracap para drenagem e pavimentação em São Sebastião. 1. Concurso da Educação oferece 2.650 vagas imediatas O que diz: A Secretaria de Educação publicou o Edital nº 50, de 21/12, do concurso para professor de Educação Básica, pedagogo-orientador educacional, gestor e analista em Políticas Públicas e Gestão Educacional, executado pelo Instituto Quadrix. Pelas tabelas de vagas, são 2.650 vagas imediatas: 1.879 para professor, 50 para orientador educacional, 550 para analista e 171 para gestor. Somando o cadastro de reserva, o total chega a 10.604. O vencimento básico é de R$ 6.749,10 para professor e orientador, R$ 3.593,26 para gestor, R$ 3.166,42 para analista de apoio administrativo e R$ 2.374,81 para monitor em gestão educacional, além de gratificações e vale-alimentação de R$ 640,00. A isenção da inscrição pode ser pedida de 23, 24, 28, 29 e 30/12 para o magistério e em 7 e 8/01/2027 para as carreiras de gestão. As inscrições vão de 26/01 a 08/03/2027, com taxas de R$ 80 a R$ 190. A prova objetiva do magistério está marcada para 16/05/2027 e a das carreiras de gestão, para 06/06/2027. Por que importa: O concurso alcança professores e servidores administrativos das escolas públicas. As datas do cronograma podem ser alteradas pela Secretaria de Educação e pelo Instituto Quadrix. DODF nº 236, Seção III, p. 61 (vagas nas pp. 70–71; taxas na p. 78; cronograma nas pp. 115–117) 2. Terracap contrata obra de R$ 24,5 milhões em São Sebastião O que diz: A Terracap firmou em 18/12 o Contrato nº 60/2026 com a Construtora Pollo Comércio e Incorporações Ltda. para obras de drenagem pluvial e pavimentação na Quadra 03 do Residencial dos Pequis, no Condomínio Aldeias do Cerrado, em São Sebastião. O contrato prevê pavimentação das vias em blocos intertravados, estacionamentos, meios-fios, sarjetas, calçadas, acessibilidade, plantio de grama e sinalização. O valor é de R$ 24.500.000,00, com vigência de 750 dias corridos. A licitação eletrônica nº 03/2026 foi homologada pela diretoria da Terracap em 09/12. Por que importa: É o maior valor de contrato da edição. O prazo de 750 dias leva a execução para além de 2028. O cronograma físico da obra não aparece no extrato: A apurar. DODF nº 236, Seção III, p. 149 3. Saúde abre pregão de R$ 15,1 milhões para compra de medicamentos O que diz: A Secretaria de Saúde abriu o Pregão Eletrônico por registro de preços nº 11/2027 para aquisição de medicamentos do grupo de compra específica. São 9 itens, com valor estimado de R$ 15.123.713,99. O cadastro de propostas começa em 22/12, e a abertura está marcada para 13/01/2027, às 8h30. Por que importa: O registro de preços permite compras futuras conforme a necessidade da rede. Quais medicamentos integram o grupo não é detalhado no aviso: A apurar. 4. Financeira BRB prorroga por 24 meses parceria de crédito estimada em R$ 13 milhões O que diz: A BRB Crédito, Financiamento e Investimento S/A publicou o segundo termo aditivo ao contrato Financeira BRB nº 2024/023, com a Inconta Plataforma Digital Ltda. O aditivo prorroga a vigência por 24 meses, de 19/12/2026 a 19/12/2028, e inclui cláusula de rescisão unilateral sem ônus. A parceria usa uma plataforma digital para captar e enc",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Prefeitura de Boca do Acre AM oferece 470 vagas em nova seleção",
+          "url": "https://concursosnobrasil.com/concursos/am/2026/12/24/prefeitura-de-boca-do-acre-am-oferece-470-vagas-em-nova-selecao",
+          "dominio": "concursosnobrasil.com",
+          "data": "Thu, 24 Dec 2026 11:38:51 GMT",
+          "trecho": "A abertura do processo seletivo da Prefeitura de Boca do Acre, no estado do Amazonas, consta no Edital nº 002/2026/2027 – PSS/SEMED, sob supervisão da Secretaria Municipal de Educação. O certame destina-se à rede municipal de ensino, incluindo a Educação Escolar Indígena. O edital informa 470 vagas para contratação temporária e formação de cadastro de reserva, com 94 reservadas a pessoas com deficiência. Há também cotas étnico-raciais para pessoas negras, indígenas e quilombolas. [...] Acesse o edital Recomenda-se que os interessados acessem o edital normativo completo e seus anexos no Diário Oficial dos Municípios do Amazonas. A leitura integral permite conferir polos, exigências documentais, prazos recursais e regras de posse.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Fundeb: Manaus aplica 4,98% e Amazonas registra 0% até outubro",
+          "url": "https://amazonas1.com.br/fundeb-manaus-amazonas-ensino-integral",
+          "dominio": "amazonas1.com.br",
+          "data": "Thu, 24 Dec 2026 22:34:41 GMT",
+          "trecho": "O Amazonas1 comparou os demonstrativos de Manaus e do Estado do Amazonas no Sistema de Informações sobre Orçamentos Públicos em Educação (Siope). Em ambos, o item 15 mostra o investimento declarado para ampliar a oferta de vagas até outubro.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Concurso público da Educação é anunciado no Amazonas com 7,8 mil vagas; veja como se inscrever",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMXprbF9XY0xOT042OW9SbnFZT3A3RU9WY2FMX2xwaHBtMlhvSURfbllJX0hCUVR2TUZvc0JfWXRkQ1Q2OFNaeE5uZG1mT1VhcGp5dnNFWUt2ZXFxRnJLdE5DQmhNUWJiaUJQNUdJXzMyUkRUbV84VXhFRF9udFpfRU1zRTZRdWdvV3gzblR3b3Z1THlrM3lOUk9Na0lrbTQtZUFvbFBBNVNwLUY3REQ3eE5qa0M1ellvb2xiNFpha240dnRrVVRlZnFFcmtIak5wOVg1OXlldmQwbXZ4SnFWQ1V0R2pVbVFPTzVTd1hpc0xOWXpEOXgzQ0E0ZXLSAYsCQVVfeXFMTkhVMnZxMVhqZTV6TVp4ZjB3VkFsLVhyMlZsMWJ0YWphdGRvMDg1Uk1JMkJoQUtyM2lMRGcwTjQwaWNRaGstWTVqZGI5NV9CcHBJTV9LdEhUWkpMRWVnRkNPU2ZpVTVyMjI5d3VPaDRMV2hCZ1Rib08zRUF5VXhHcEh0eGJheGRqSDRMVUphLTNzR3hKZ3UtZ3F6d3JMbktXeHVndExodWhLUmRPWjVodWg0dHJnM0JhZnZzZTM3Vm5kaXlYQXBQcFNYd0JkSWdPMUFfT0hycVJabDZYVlVEX1pkQ1Uwb09FVm9vZUVqeFZqMFVaS0w4eGNhcnVYWnQycEl0cXB0QTdwd3BF?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-29",
+          "trecho": "Concurso público da Educação é anunciado no Amazonas com 7,8 mil vagas; veja como se inscrever",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Concursos em 2027: confira mais de 8,1 mil vagas e salários de até R$ 22,9 mil",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYWhBaTBLYklMTFM2ODNLYzBuU1M4WVRSQl9saU16T25lMnI0emdxSjlRY1dqZHdZUHltU0UwN01Hd2JQa0U0TXhXc2VpX3loeU1GYXZueVo4Q2FZbFppNFVZaDdvQzRGV180TTNNOXpFdFlFci1ZWWNaOUtvdUY2NEZhU2VPSXpIQnFya1p0Um9sYkNpSExnQUx6eG9mRGhxeV96bldvdGpIVGs4WGczNWM5TdIBuAFBVV95cUxNRHRLczlkaFdyZUgxUXZhbUxaTXJJd21Lb1JlNmEyRUt2cUwybGM1dE44c3NBeXdzZTFLZkxDb0V6b1dNQk1aZ0FnQmpFWWtNNzlKS1d0WU51SXJZc2c4V0sxRHQ2UkNSSjNWcEp1b3RZRV9Ea00xX09NbFhtVWkzZHpmM1lSTEI4X1NBeDIwNGpuaWRqSGVIZEZQMHpjQjNvQ1dPWE03dFZrT0FoMi1pTjNyTzdLMm5X?oc=5",
+          "dominio": "infomoney.com.br",
+          "data": "2026-12-28",
+          "trecho": "Concursos em 2027: confira mais de 8,1 mil vagas e salários de até R$ 22,9 mil",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Saiba como se inscrever no concurso da Seduc; são mais de 7,8 mil vagas",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY0VTaHpqUjBFemJpRzlfeTR5a0JxdWNOZDFPMjY3TjFWV2Q0eU1nM01FY2QtQmcyYVZYYTR6SnZwWDFyS0pZNlhHWEt3cHFuaU5ZV0tua24weWxNSjh3OXAyM1c4MXR2YmhTa29ZQXYwUHVrMy1jNDgwR0Z2Z1J5ZnBkNGItcmJnT2ZKb1BueUNnTjVSbF9SNjAzVEZVVGFGbVFUYzdTRXcxWEU?oc=5",
+          "dominio": "amazonashoje.com.br",
+          "data": "2026-12-29",
+          "trecho": "Saiba como se inscrever no concurso da Seduc; são mais de 7,8 mil vagas",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Concurso Seduc AM: inscrições para 7,8 mil vagas abrem AMANHÃ (29)",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONkdhSFlGWlNsVTlzdEdEQ3daYzg5RWVUbFp3cE5hSHBTVDJBTmI2Y3BLaklLVG90SVpOaHZjaXhPSTBIVkIwS1JCaTBEbUxHQVMwSzRLakhtWFhjMWRFZVRZWlpHTzNVSElSR0lIcnRsSmtLRnEyaThVT0ZnMDdNYmFqMzY5dkJtczlHQUstX0JyMnI1MHpwYk9qWkN0bWNGY3c?oc=5",
+          "dominio": "blog.grancursosonline.com.br",
+          "data": "2026-12-29",
+          "trecho": "Concurso Seduc AM: inscrições para 7,8 mil vagas abrem AMANHÃ (29)",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Lula pede reunião do Conselho de Segurança da ONU para tratar de Cuba",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-pede-reuniao-do-conselho-de-seguranca-da-onu-para-tratar-de-cuba",
+      "assunto": "Lula pede reunião da ONU para tratar de ataques a Cuba",
+      "editoria": "política",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O presidente Luiz Inácio Lula da Silva pede reunião do Conselho de Segurança da ONU para tratar de Cuba, segundo manchetes de agências e portais de notícias.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              6,
+              8,
+              9
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "acritica.net",
+              "tribunadosertao.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Lula pede atualizações diárias sobre a crise entre Estados Unidos e Cuba e orientou equipe a preparar resposta diplomática em caso de invasão.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "veronoticias.com",
+              "brasil247.com",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O governo brasileiro repudiou ameaças dos EUA a Cuba e alertou para tragédia humanitária em caso de ação militar.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              5
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil"
+            ],
+            "reconhecidos": 1,
+            "fonte_unica_confiavel": "CNN Brasil"
+          }
+        ],
+        "fato_central": "O presidente Luiz Inácio Lula da Silva pediu reunião do Conselho de Segurança da ONU para tratar da crise e de ameaças de uma possível intervenção militar dos Estados Unidos em Cuba, segundo notícias e manchetes veiculadas em dezembro de 2026.",
+        "ressalvas": "A efetivação da reunião no Conselho de Segurança da ONU depende de trâmites diplomáticos internacionais.",
+        "lados": "",
+        "data_do_fato": "29/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias e manchetes fornecidas no pedido dentro do contexto temporal recente.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Lula planeja reação diplomática se os EUA invadirem Cuba | Vero Notícias",
+          "url": "https://veronoticias.com/politica/lula-planeja-reacao-diplomatica-se-os-eua-invadirem-cuba",
+          "dominio": "veronoticias.com",
+          "data": "Tue, 22 Dec 2026 14:10:10 GMT",
+          "trecho": "Lula pediu atualizações diárias sobre a crise entre Estados Unidos e Cuba e orientou a equipe de governo a preparar uma resposta diplomática em caso de invasão, segundo relatos feitos à CNN. Se a operação ocorrer, Lula pretende criticar publicamente o governo do presidente Donald Trump e avalia cobrar uma resposta da ONU. Em janeiro, ele classificou a ofensiva americana na Venezuela como violação do direito internacional.",
+          "completo": "Lula pediu atualizações diárias sobre a crise entre Estados Unidos e Cuba e orientou a equipe de governo a preparar uma resposta diplomática em caso de invasão, segundo relatos feitos à CNN. Se a operação ocorrer, Lula pretende criticar publicamente o governo do presidente Donald Trump e avalia cobrar uma resposta da ONU. Em janeiro, ele classificou a ofensiva americana na Venezuela como violação do direito internacional. A preparação ocorre em meio a relatos de que autoridades americanas discutem uma possível operação militar na ilha. Na segunda-feira (21), a China pediu aos Estados Unidos que cessem as ameaças de uso da força contra Cuba .",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Lula acompanha crise e prepara resposta a eventual agressão militar dos EUA a Cuba – Brasil 247",
+          "url": "https://www.brasil247.com/brasil/lula-acompanha-crise-e-prepara-resposta-a-eventual-agressao-militar-dos-eua-a-cuba",
+          "dominio": "brasil247.com",
+          "data": "Tue, 22 Dec 2026 12:59:44 GMT",
+          "trecho": "247 – O presidente Luiz Inácio Lula da Silva (PT) acompanha os desdobramentos de uma possível invasão armada dos Estados Unidos contra Cuba e estrutura uma resposta política caso as forças estadunidenses ataquem o país caribenho. De acordo com informações reveladas pela CNN, o chefe do Executivo brasileiro determinou o envio de relatórios diários sobre o atrito entre as duas nações e orientou auxiliares a prepararem manifestações diplomáticas imediatas se a ofensiva se confirmar. [...] A intenção de Lula inclui a apresentação pública de críticas diretas ao governo comandado por Donald Trump se tropas americanas realizarem incursões na ilha nos próximos dias. Além dos protestos bilaterais, o presidente do Brasil avalia requisitar um posicionamento formal por parte da Organização das Nações Unidas contra a ofensiva militar.",
+          "completo": "247 – O presidente Luiz Inácio Lula da Silva (PT) acompanha os desdobramentos de uma possível invasão armada dos Estados Unidos contra Cuba e estrutura uma resposta política caso as forças estadunidenses ataquem o país caribenho. De acordo com informações reveladas pela CNN, o chefe do Executivo brasileiro determinou o envio de relatórios diários sobre o atrito entre as duas nações e orientou auxiliares a prepararem manifestações diplomáticas imediatas se a ofensiva se confirmar. A intenção de Lula inclui a apresentação pública de críticas diretas ao governo comandado por Donald Trump se tropas americanas realizarem incursões na ilha nos próximos dias. Além dos protestos bilaterais, o presidente do Brasil avalia requisitar um posicionamento formal por parte da Organização das Nações Unidas contra a ofensiva militar. A determinação dá continuidade à conduta recente do petista diante da intervenção dos Estados Unidos na Venezuela, ocasião em que declarou que os bombardeios estadunidenses ultrapassaram a linha do aceitável e configuraram violação expressa do direito internacional. Essa linha de atuação reflete a nova orientação da política externa brasileira para o quarto mandato, voltada a marcar contraponto às investidas de Washington na região. Durante a cúpula do G20 sediada nos Estados Unidos, Lula já havia expressado desacordo com as diretrizes do governo norte-americano. Na estruturação da pasta das Relações Exteriores para o atual período presidencial, indicou o diplomata Audo Faleiro para exercer o cargo de chanceler, em razão do perfil focado na condução política dos temas internacionais. O Ministério das Relações Exteriores da China também se manifestou na segunda-feira (21) exigindo que os Estados Unidos interrompam as ameaças sobre o território cubano. O apelo de Pequim decorre de informações a respeito de preparativos operacionais de escalão superior das Forças Armadas americanas para executar incursões contra Cuba.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Lula monitora eventual invasão de Cuba e planeja reação política caso EUA avancem sobre ilha | Blogs | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/blogs/gustavo-uribe/politica/lula-monitora-eventual-invasao-de-cuba-e-planeja-reacao-politica-caso-eua-avancem-sobre-ilha",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Tue, 22 Dec 2026 12:50:27 GMT",
+          "trecho": "Presidente já orientou a equipe de governo a reagir com crítica diplomática a possível ataque norte-americano Lula monitora eventual invasão de Cuba e planeja reação política caso EUA avancem sobre ilha O presidente Luiz Inácio Lula da Silva na cúpula dos Líderes do G20 na Flórida O presidente reeleito Luiz Inácio Lula da Silva (PT) planeja reação política a uma eventual invasão dos Estados Unidos a Cuba. [...] Segundo relatos feitos à CNN, o presidente pediu atualizações diárias sobre a crise entre os dois países e orientou resposta diplomática caso a ameaça de concretize. O próprio petista pretende criticar a gestão de Donald Trump caso a ilha comunista seja invadida pelas tropas americanas nos próximos dias. Lula avalia cobrar, inclusive, resposta da ONU (Organização das Nações Unidas) caso a ameaça seja levada adiante. [...] No G20, nos Estados Unidos, Lula adotou postura pública de ",
+          "completo": "Lula monitora eventual invasão de Cuba e planeja reação política caso EUA avancem sobre ilha Presidente já orientou a equipe de governo a reagir com crítica diplomática a possível ataque norte-americano O presidente Luiz Inácio Lula da Silva na cúpula dos Líderes do G20 na Flórida O presidente reeleito Luiz Inácio Lula da Silva (PT) planeja reação política a uma eventual invasão dos Estados Unidos a Cuba . Segundo relatos feitos à CNN , o presidente pediu atualizações diárias sobre a crise entre os dois países e orientou resposta diplomática caso a ameaça de concretize. O próprio petista pretende criticar a gestão de Donald Trump caso a ilha comunista seja invadida pelas tropas americanas nos próximos dias. Lula avalia cobrar, inclusive, resposta da ONU (Organização das Nações Unidas) caso a ameaça seja levada adiante. Na invasão dos Estados Unidos na Venezuela , Lula adotou postura crítica. O petista afirmou que os bombardeios ultrapassaram a linha do aceitável e que se tratou de uma violação ao direito internacional. A postura do presidente brasileiro faz parte também de uma guinada na política externa de seu quarto mandato, na qual o presidente pretende consolidar seu antagonismo ao americano. No G20 , nos Estados Unidos, Lula adotou postura pública de desacordo com o atual governos dos Estados Unidos e indicou como chanceler de seu quarto mandato o diplomata Audo Faleiro , conhecido por uma postura mais política na condução dos assuntos externos. O Ministério das Relações Exteriores da China pediu aos Estados Unidos, nesta segunda-feira (21), que cessem as ameaças de uso da força contra Cuba. O posicionamento ocorre em meio a relatos de planejamento militar americano de alto nível para uma possível operação contra a nação caribenha.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Lula monitora Cuba e prepara reação à ameaça dos EUA",
+          "url": "https://quenty.com.br/resumo/22-dezembro-2026/cuba-sob-pressao-dos-eua-lula-prepara-resposta-diplomatica-mas-esbarra-nos-limites-do-brasil",
+          "dominio": "quenty.com.br",
+          "data": "Tue, 22 Dec 2026 23:04:11 GMT",
+          "trecho": "Cuba sob pressão dos EUA: Lula prepara resposta diplomática, mas esbarra nos limites do Brasil A Conversa + 2 vozes ▾ ▴ “Lula e ONU, dois que não vão fazer nada pra ajudar” “Sinceramente, sou a favor de uma intervenção dos EUA para libertar o povo cubano de vez. Já se passaram décadas de crise, fome e falta de liberdade, e cobrança diplomática na ONU nunca resolveu nada na prática.” “Vai postar textinho no twitter e ficar por isso mesmo” “Conversinha e nota de repúdio na internet ou na ONU não salvam vidas.” “Amo, tem que deixar a ditadura cair mesmo” [...] Os 2 Lados — checado A matéria - ✅ se sustenta Em abril, Lula criticou o bloqueio a Cuba e repudiou a possibilidade de intervenção dos Estados Unidos.↳ fonte: brasildefato.com.br - ❌ não se sustenta Lula prometeu proteção militar a Cuba durante sua agenda na Alemanha.↳ fonte: checamos.afp.com - ❔ não verificável O Planalto acompanha a",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Brasil repudia ameaças dos EUA a Cuba e alerta para \"tragédia humanitária\" em caso de ação militar | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/brasil-repudia-ameacas-dos-eua-a-cuba-e-alerta-para-tragedia-humanitaria-em-caso-de-acao-militar",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Thu, 24 Dec 2026 08:15:43 GMT",
+          "trecho": "Brasil repudia ameaças dos EUA a Cuba e alerta para \"tragédia humanitária\" em caso de ação militar Por fim, o governo brasileiro retoma críticas de longa data à \"paralisia\" do Conselho de Segurança da ONU e condena o enfraquecimento das organizações multilaterais. A CNN Brasil antecipou que o presidente Luiz Inácio Lula da Silva (PT) planeja uma reação política em caso de uma eventual invasão dos Estados Unidos a Cuba. Segundo relatos feitos à CNN, o presidente pediu atualizações diárias sobre a crise entre os dois países e orientou resposta diplomática caso a ameaça de concretize. [...] O próprio petista pretende criticar a gestão de Donald Trump caso a ilha comunista seja invadida pelas tropas americanas nos próximos dias. Lula avalia cobrar, inclusive, resposta da ONU (Organização das Nações Unidas) caso a ameaça seja levada adiante. O posicionamento do Itamaraty ocorre em meio a rela",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Lula pede reunião do Conselho de Segurança da ONU para tratar de Cuba",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOblpuUDd5VG9ackRvaGNUQlVrSElUN1JQY29mUjM1bUVJVzBTRnY1RGhtSV9FUzJyMzZWR1hWTzB6TUF5NXE2TjR6ZVhvZ05IemlmUmhWVFkyQUpMYVJTbXk1cXVXb1pSWDlMc1I3d3ItanMwRFlwR3laeURldjZSbEVnYlFNbExWRk9PT0tLOXBlV1dFdTZ5ZlNISVhHRURhRE5KcUN3ZXlXNWJEemdoQW1ZRHRLemVLSFM1R2xVc3NsajAyUGE5V2h4ZDY?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2026-12-29",
+          "trecho": "Lula pede reunião do Conselho de Segurança da ONU para tratar de Cuba",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Lula divulgará carta aberta a Conselho de Segurança da ONU sobre ataque a Cuba",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONXozcG14bEVLSDBBV0tCam5lWXVCYzlVQlNidHhsNTY2WW96TWxlQW1PWkM2bUI0dDQ2RFZvbU5OSGhLZFZTcDVmUEVpLVctUWJHV2lLMzFaTGNmc0d3d2JlRE5SSXIxa25EOTQtNEN1bEVVQnlDcjJHb0RCVGRKYXBmTnI4emtkQmFPdENTT0FYcmlEZmVHdjlHYXE1bWxRT25rd1pxVVJhVTVyMEFGeF9LZEZ3dmxq0gG-AUFVX3lxTE10N1NwSjRpby1lV0E3MHhGeXRhelF2SHp0eVVfb3o5TU5KZENWTEpFeUtwTnM4Tml4LXNIdzRLTUFKS3dtUWpVNDV2ekJhaWN6VWVvR1N6M3NqTDlWZ3VINXpBaF9BVXlmZVdJb1RkTmlUQ0JXeTBZWVhtWnQ4TUYxaTVKSmZGVG9idjFHVXU2bTV5TTFZdFFqS1BkdVBZbDBzSUcxTmU0ZVdwMkxOb05rWUNOazRCbVQwU0U3MGc?oc=5",
+          "dominio": "infomoney.com.br",
+          "data": "2026-12-28",
+          "trecho": "Lula divulgará carta aberta a Conselho de Segurança da ONU sobre ataque a Cuba",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Lula pede reunião urgente do Conselho de Segurança da ONU sobre Cuba",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Mb1cyc3dKWW5TU3VDX0xWNzRNdDZBNnJScW1qTzk0Ylk5VkFERGIzMW5HVHJ4aWM0N1NZcVgzdm5uLVhmMmJlRmRuMG91R0ZmaEZLNjJxanZVSXpBeW5Odk1pYXQwRUxiOGNVZFpZQWNMZnVoclo3OA?oc=5",
+          "dominio": "acritica.net",
+          "data": "2026-12-29",
+          "trecho": "Lula pede reunião urgente do Conselho de Segurança da ONU sobre Cuba",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Lula pede reunião do Conselho de Segurança da ONU para tratar de Cuba",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUHNtams4NTA0VllydlRhVVQ2NjlKWnFyZmlEeWYxVTdsWkg0a0wzTFE5RmM4b1I2dHBwVlpKZnhqU1E2ZUYxSUN5STg3RmJxd1IzSUFSOGJ4UzdsamxoV2d3eERhTDFnYVRGSFNFMVI0THpuSUVUX25QS21hbVR6cFZHb05YYkpzMjVoMXgxSy15TXc2Y2pPM1NObFc2VzczN0tMZ19PR05JeUlJQUhWaUh6Ul9zZ1lqUEpBd0ZucUlCUkh6Ni1NYw?oc=5",
+          "dominio": "tribunadosertao.com.br",
+          "data": "2026-12-29",
+          "trecho": "Lula pede reunião do Conselho de Segurança da ONU para tratar de Cuba",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    }
+  ],
+  "noticias_fora": [],
+  "roteiro": {
+    "gancho_fala": "Multa de trânsito digital começa a valer.",
+    "gancho_tela": "Multa digital em 2027",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Atenção: a partir de primeiro de janeiro de dois mil e vinte e sete, as notificações de multas de trânsito passam a ser enviadas de forma eletrônica pelo aplicativo CNH do Brasil. A carta física pelos Correios vira exceção para quem não tiver o cadastro ou optar pelo papel.",
+        "tela": "Multa de trânsito vira digital",
+        "editoria": "economia",
+        "destaque": "1º de janeiro",
+        "imagens": [
+          "smartphone screen traffic fine app",
+          "brazilian driver license application digital"
+        ],
+        "imagem_ia": "a smartphone displaying a modern traffic ticket notification app on screen, placed on a wooden table, soft indoor lighting",
+        "imagem_mostra": "celular com aplicativo de trânsito no Brasil, nos dias de hoje",
+        "imagem_evita": "carteira de motorista física antiga, documentos estrangeiros, dólares",
+        "contexto": "início das multas digitais em dois mil e vinte e sete",
+        "imagem_prompt": "smartphone screen traffic fine app"
+      },
+      {
+        "noticia": 2,
+        "fala": "E tem mais: concurso público da Educação foi anunciado no Amazonas com sete mil e oitocentas vagas. Os interessados devem acompanhar os canais oficiais para conferir prazos e regras de inscrição.",
+        "tela": "Concurso no Amazonas com 7,8 mil vagas",
+        "editoria": "Brasil",
+        "destaque": "7,8 mil vagas",
+        "imagens": [
+          "brazilian classroom desks",
+          "amazonas state school building",
+          "education public exam brazil"
+        ],
+        "imagem_ia": "a modern Brazilian school classroom with empty wooden desks and a whiteboard, bright daylight coming through large windows, clean interior",
+        "imagem_mostra": "escola pública no estado do Amazonas, Brasil, nos dias de hoje",
+        "imagem_evita": "universidade estrangeira, neve, protesto, documentos antigos",
+        "contexto": "",
+        "imagem_prompt": "brazilian classroom desks"
+      },
+      {
+        "noticia": 3,
+        "fala": "No mundo: o presidente Luiz Inácio Lula da Silva pediu reunião do Conselho de Segurança da ONU para tratar da crise e de ameaças de intervenção militar dos Estados Unidos em Cuba. O governo brasileiro repudiou as ameaças e alertou para risco de tragédia humanitária.",
+        "tela": "Lula pede reunião na ONU sobre Cuba",
+        "editoria": "política",
+        "destaque": "Conselho da ONU",
+        "imagens": [
+          "united nations security council room",
+          "un flag new york building"
+        ],
+        "imagem_ia": "the interior of a large international diplomatic assembly hall with rows of seats and microphones, professional lighting",
+        "imagem_mostra": "sala de reuniões da Organização das Nações Unidas em Nova York",
+        "imagem_evita": "parlamento nacional, protestos de rua, bandeiras partidárias",
+        "contexto": "pedido de reunião sobre a crise em Cuba",
+        "imagem_prompt": "united nations security council room"
+      }
+    ],
+    "titulo": "Multa de trânsito digital começa em 2027 | Giro 60",
+    "descricao": "Multas de trânsito passam a ser digitais em dois mil e vinte e sete, concurso no Amazonas e pedido de reunião na ONU.",
+    "pergunta": "Você prefere receber avisos de trânsito pelo celular? 👇",
+    "hashtags": [
+      "transito",
+      "educacao",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 61,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-29T08:37:55.846Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-29T08:43:06.538Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- cena 1 s"
+    },
+    {
+      "ts": "2026-12-29T08:43:17.632Z",
+      "acao": "revisor: aprovar depois de 1 correção(ões)"
+    },
+    {
+      "ts": "2026-12-29T08:43:17.635Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-29T08:43:17.636Z",
+      "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-29T08:46:24.602Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-29T08:46:24.605Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-29T08:46:24.606Z",
+      "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-29T08:47:04.458Z",
+      "acao": "agendado para 2026-12-29T10:30:00.000Z"
+    },
+    {
+      "ts": "2026-12-29T08:47:07.991Z",
+      "acao": "tiktok agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-29T10:31:41.413Z",
+      "acao": "publicado no instagram"
+    },
+    {
+      "ts": "2026-12-29T10:31:48.666Z",
+      "acao": "publicado no facebook"
+    },
+    {
+      "ts": "2026-12-29T10:31:48.668Z",
+      "acao": "publicado no youtube"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 1,
+    "passos": [
+      "ajustar (2 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-29T08:43:17.632Z"
+  },
+  "versao": 2,
+  "aprovada_em": "2026-12-29T08:43:17.635Z",
+  "producao_pedida": "2026-12-29T08:43:17.635Z",
+  "estilo": "natural",
+  "video": {
+    "produzido_em": "2026-12-29T08:46:24.602Z",
+    "duracao": 58.2,
+    "tamanho_mb": 3.4,
+    "file_id": "BAACAgEAAxkDAAIBfGszc19I3hmyv6UNG9lZrMqKG0dCAAI1CQACNpWZRV5Js9WxUZ6kPQQ",
+    "telegram_msg": 380,
+    "prompts": [],
+    "minutos_producao": 1.7,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      []
+    ],
+    "creditos": [],
+    "aprovado_em": "2026-12-29T08:46:24.605Z"
+  },
+  "mensagens": [
+    380
+  ],
+  "buffer_auto": {
+    "tiktok": {
+      "id": "6b33738b13c76ae0623144f4",
+      "quando": "2026-12-29T10:30:00.000Z",
+      "conta": "canalgiro60",
+      "criado_em": "2026-12-29T08:47:07.991Z"
+    }
+  },
+  "redes": {
+    "instagram": {
+      "id": "18032646824866463",
+      "permalink": "https://www.instagram.com/reel/Dhh3ioCtIE-/",
+      "quando": "2026-12-29T10:31:35+0000"
+    },
+    "facebook": {
+      "id": "1197425426101911",
+      "permalink": "https://www.facebook.com/reel/1197425426101911/",
+      "quando": "2026-12-29T10:31:48.666Z"
+    },
+    "youtube": {
+      "id": "EM0zDtqwJyE",
+      "permalink": "https://youtu.be/EM0zDtqwJyE",
+      "quando": "2026-12-29T10:31:48.668Z",
+      "via": "youtube"
+    }
+  }
+}
