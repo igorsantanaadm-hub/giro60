@@ -1,7 +1,7 @@
 {
   "id": "G261229-3",
   "criada_em": "2026-12-29T18:37:32.826Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -894,6 +894,18 @@
     {
       "ts": "2026-12-29T18:46:18.755Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-29T18:51:30.546Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-29T18:51:30.550Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-29T18:51:30.552Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -904,5 +916,43 @@
     ]
   },
   "aprovada_em": "2026-12-29T18:46:18.755Z",
-  "producao_pedida": "2026-12-29T18:46:18.755Z"
+  "producao_pedida": "2026-12-29T18:46:18.755Z",
+  "estilo": "natural",
+  "video": {
+    "produzido_em": "2026-12-29T18:51:30.546Z",
+    "duracao": 58.25,
+    "tamanho_mb": 3.5,
+    "file_id": "BAACAgEAAxkDAAIBf2s0ATEN9Rws8LZhCWfxUIIE0IGPAAIvCQACUIuhRV7TEgVEKtW9PQQ",
+    "telegram_msg": 383,
+    "prompts": [
+      "united nations flag building"
+    ],
+    "minutos_producao": 3.8,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "creditos": [],
+    "aprovado_em": "2026-12-29T18:51:30.550Z"
+  },
+  "mensagens": [
+    383
+  ],
+  "revisor_agendar": "2026-12-29T18:51:30.552Z"
 }

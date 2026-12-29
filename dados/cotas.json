@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-29T18:46:19.823Z",
+  "atualizado_em": "2026-12-29T18:51:31.621Z",
   "cotas": [
     {
       "nome": "Texto (Gemini)",
-      "usado": 87,
+      "usado": 97,
       "limite": null,
       "unidade": "pedidos",
       "zera_em": "2026-12-30T08:00:00.000Z",
@@ -12,7 +12,7 @@
     },
     {
       "nome": "Voz (Gemini TTS)",
-      "usado": 3,
+      "usado": 4,
       "limite": null,
       "unidade": "pedidos",
       "zera_em": "2026-12-30T08:00:00.000Z",
@@ -30,7 +30,7 @@
     },
     {
       "nome": "Fotos (Pixabay)",
-      "usado": 8,
+      "usado": 11,
       "limite": null,
       "unidade": "pedidos",
       "zera_em": null,
@@ -39,7 +39,7 @@
     }
   ],
   "producao": {
-    "ultima_ok": "2026-12-29T14:01:24.954Z",
+    "ultima_ok": "2026-12-29T18:51:31.621Z",
     "falhas_seguidas": 0,
     "ultimo_erro": ""
   }
