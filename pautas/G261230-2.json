@@ -1,7 +1,7 @@
 {
   "id": "G261230-2",
   "criada_em": "2026-12-30T18:37:22.089Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -777,6 +777,18 @@
     {
       "ts": "2026-12-30T18:47:28.110Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-30T18:54:39.031Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-30T18:54:39.034Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-30T18:54:39.036Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -804,5 +816,41 @@
     "vez": 1
   },
   "aprovada_em": "2026-12-30T18:47:28.110Z",
-  "producao_pedida": "2026-12-30T18:47:28.110Z"
+  "producao_pedida": "2026-12-30T18:47:28.110Z",
+  "estilo": "natural",
+  "video": {
+    "produzido_em": "2026-12-30T18:54:39.031Z",
+    "duracao": 50.791667,
+    "tamanho_mb": 3.2,
+    "file_id": "BAACAgEAAxkDAAIBgms1U2219JpfY9XnlVKfpt3rkUEpAAJ_DQACUIupRQmRCTpddh1PPQQ",
+    "telegram_msg": 386,
+    "prompts": [],
+    "minutos_producao": 5.7,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "creditos": [],
+    "aprovado_em": "2026-12-30T18:54:39.034Z"
+  },
+  "mensagens": [
+    386
+  ],
+  "revisor_agendar": "2026-12-30T18:54:39.036Z"
 }
