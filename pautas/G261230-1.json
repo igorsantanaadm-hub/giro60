@@ -1,0 +1,986 @@
+{
+  "id": "G261230-1",
+  "criada_em": "2026-12-30T08:37:27.422Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2026-12-30T10:30:00.000Z",
+    "largada": "2026-12-30T08:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-30T17:37:27.422Z",
+  "tema": "Mega da Virada de 2026 paga R$ 1 bilhão e prazo para apostar · Prazo para saque do abono salarial PIS/Pasep termina nesta data · Cuidados com antidepressivos durante ondas de calor extremo · Lula escolhe novo ministro para a pasta da Justica",
+  "noticias": [
+    {
+      "manchete": "Mega da Virada 2026 paga R$ 1 bi: até quando posso jogar?",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObU1LVXFNQm5OeEV2RF9scGFwN05SN09TcHlvRVlObGVaNFE0dElDWUZVX2hIcmlzajRPT0NGN1RoRjR1NHFhSGlDbDY0OWtyVWxiUGpxYTItNTRYdEVQZmZwQmJGM3pwbjRyQUFtMXRjRlJQeTJzckxmTTFweVRCV1pybHFWSVpIZks1YTNrcDhIOHFid3M1ZXpfTEtkdF9EOXUxS1ZvV1JsWVlkREHSAbwBQVVfeXFMT01GcDZaajlubTBZcVI3WHM5Z2VUZ3k0Y0VaRWZ1MHdjak8yZkNMRWowYTZqczhqMVFPZ1RQQm9DMU0wV19lYkZSUEtjUG9IenAyNEhldk0yNnpXZk84aEl0UHdnM0xFR29LbTVYclNIT3JBNC1ndGREaXl6SHlTbTJyQnF6SWVXbl9SQjA1Z2J6T3p3WEZ3SE9tRGNyOG9aVEpLei1MZWxqX216V0EzQVlGbXItRFpxaFA5cFU?oc=5",
+      "assunto": "Mega da Virada de 2026 paga R$ 1 bilhão e prazo para apostar",
+      "editoria": "Brasil",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Mega da Virada de 2026 tem prêmio estimado em R$ 1 bilhão e o prazo para apostas individuais vai até as 22h de 31 de dezembro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "deolhonews.com.br",
+              "verdesmares.com.br",
+              "otempo.com.br",
+              "nsctotal.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O sorteio do concurso especial 3.100 será realizado às 11h de 1º de janeiro de 2027 no Espaço da Sorte, em São Paulo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "deolhonews.com.br",
+              "verdesmares.com.br",
+              "otempo.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "As cotas de bolão digital podem ser adquiridas até as 9h de 1º de janeiro de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "deolhonews.com.br",
+              "otempo.com.br",
+              "nsctotal.com.br"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "A Mega da Virada de 2026 tem prêmio estimado em R$ 1 bilhão e as apostas individuais podem ser feitas até as 22h de 31 de dezembro.",
+        "ressalvas": "O valor final do prêmio pode sofrer alteração até o encerramento das apostas.",
+        "lados": "",
+        "data_do_fato": "31/12/2026",
+        "veredito": "PASSA",
+        "motivo": "Todas as informações centrais sobre o prêmio, prazos e regras da Mega da Virada 2026 estão confirmadas por múltiplas matérias recentes e oficiais.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Mega da Virada 2026 sorteia maior prêmio da história em uma semana; veja como apostar | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/seu-bolso/loterias/mega-da-virada-2026-sorteia-maior-premio-da-historia-em-uma-semana-veja-como-apostar",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Fri, 25 Dec 2026 06:10:44 GMT",
+          "trecho": "Mega da Virada 2026 sorteia maior prêmio da história em uma semana; veja como apostar Prêmio está estimado em R$ 1 bilhão; jogos podem ser feitos até às 22h de 31 de dezembro As apostas podem ser registradas até as 22h de 31 de dezembro, véspera do sorteio. O concurso especial de número 3.100 será realizado às 11h, no Espaço da Sorte, na Avenida Paulista, em São Paulo. A aposta simples, com seis dezenas, custa R$ 6. Também é possível escolher mais números em um único jogo, o que aumenta as chances de acerto, mas eleva o valor da aposta. Uma aposta com 20 dezenas, por exemplo, custa R$ 232.560. [...] Outra opção é participar de um bolão, modalidade que permite dividir o custo da aposta entre diferentes participantes. Cada integrante recebe um recibo de cota e, caso o jogo seja premiado, pode retirar individualmente a parte que lhe cabe. Os bolões organizados pelas lotéricas podem ser adqu",
+          "completo": "Mega da Virada 2026 sorteia maior prêmio da história em uma semana; veja como apostar Prêmio está estimado em R$ 1 bilhão; jogos podem ser feitos até às 22h de 31 de dezembro Beatriz Oliveira, da CNN Brasil, em São Paulo Mega da Virada A uma semana do sorteio da Mega da Virada 2026, marcado para 1º de janeiro de 2027, a expectativa é de um prêmio de R$ 1 bilhão, o maior já oferecido pelas loterias da Caixa Econômica Federal. As apostas podem ser registradas até as 22h de 31 de dezembro, véspera do sorteio. O concurso especial de número 3.100 será realizado às 11h, no Espaço da Sorte, na Avenida Paulista, em São Paulo. A aposta simples, com seis dezenas, custa R$ 6. Também é possível escolher mais números em um único jogo, o que aumenta as chances de acerto, mas eleva o valor da aposta. Uma aposta com 20 dezenas, por exemplo, custa R$ 232.560. Outra opção é participar de um bolão, modalidade que permite dividir o custo da aposta entre diferentes participantes. Cada integrante recebe um recibo de cota e, caso o jogo seja premiado, pode retirar individualmente a parte que lhe cabe. Os bolões organizados pelas lotéricas podem ser adquiridos presencialmente ou pelos canais digitais da Caixa. No caso dos bolões digitais, o prazo para compra vai até as 9h de 1º de janeiro. Diferentemente dos concursos regulares da Mega-Sena, a Mega da Virada não acumula. Isso significa que caso ninguém acerte as seis dezenas, o prêmio principal é dividido entre os apostadores que acertarem cinco números. Se não houver ganhadores nessa faixa, o valor passa para a faixa seguinte, e assim sucessivamente. A probabilidade de acertar as seis dezenas com uma aposta simples é de uma em 50.063.860. Como resgatar o prêmio? Os ganhadores têm 90 dias corridos, contados a partir da data do sorteio, para retirar o dinheiro. Prêmios de até R$ 2.259,20 podem ser resgatados em casas lotéricas credenciadas ou agências da Caixa. Acima desse valor, o pagamento é feito exclusivamente nas agências do banco, mediante apresentação de documento de identificação com CPF e do recibo original da aposta premiada. Quem fizer o jogo presencialmente deve guardar o comprovante em segurança. No caso de apostas feitas pela internet, o prêmio fica vinculado ao CPF do apostador. Curiosidades sobre a Mega da Virada Em 2025, a loteria especial pagou o prêmio recorde de R$ 1,09 bilhão. O sorteio teve seis apostas ganhadoras, e cada uma recebeu mais de R$ 181,8 milhões. Embora inúmeras combinações sejam possíveis, há alguns números que nunca foram sorteados na Mega da Virada. Com base nas edições anteriores, os números que nunca foram sorteados na história são: 07, 08, 23, 28, 39, 44, 54 e 60. Até o ano passado, o número 13 também nunca havia aparecido. Já para quem pretende apostar nos números que mais apareceram, o 10 foi sorteado cinco vezes, nos anos de 2009, 2010, 2017, 2018 e 2022. Na sequência, o próximo queridinho é o número 5, que apareceu em 2014, 2016, 2018 e 2022. Algumas cidades são mais sortudas do que outras, como é o caso de São Paulo – cidade mais populosa do país –, que encabeçava a lista com 12 apostas premiadas no município, segundo dados da Caixa Econômica Federal compilados até 2024. Na sequência, aparece Brasília, com oito premiados. Atrás estão Rio de Janeiro e Belo Horizonte, com cinco e quatro bilhetes vencedores, respectivamente. Já quando se observam os resultados por estado, depois de São Paulo, a Bahia é a região mais sortuda, com três ganhadores em Euclides da Cunha e Salvador. Belém aparece na sequência, com dois vencedores, assim como o município mineiro de Carmo do Cajuru.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Mega da Virada muda sorteio para 1º de janeiro e prêmio chega a R$ 1 bilhão; veja prazos - DEOLHO NEWS",
+          "url": "https://deolhonews.com.br/mega-virada-2026-premio-1-bilhao-sorteio-1-janeiro-prazos",
+          "dominio": "deolhonews.com.br",
+          "data": "Wed, 23 Dec 2026 10:30:00 GMT",
+          "trecho": "A Mega da Virada 2026 prêmio sorteio já movimenta apostadores em todo o país: o concurso especial 3100 tem prêmio estimado de R$ 1 bilhão, valor que ainda pode crescer até o fim das vendas, e traz uma mudança importante no calendário. Desta vez, o sorteio não será na noite de 31 de dezembro, e sim às 11h de 1º de janeiro de 2027, no Espaço da Sorte, em São Paulo. [...] Serviço: Mega da Virada 2026 - Concurso: 3100, prêmio estimado de R$ 1 bilhão, podendo crescer. - Apostas individuais: até as 22h de 31/12; cotas de bolão digital: até as 9h de 1º/1. - Sorteio: 11h de 1º de janeiro de 2027, no Espaço da Sorte (SP). - Preço da aposta simples: R$ 6. Resgate: até 90 dias após o sorteio. - Jogo responsável: aposte apenas o que pode perder, sem promessa de ganho.",
+          "completo": "A Mega da Virada 2026 prêmio sorteio já movimenta apostadores em todo o país: o concurso especial 3100 tem prêmio estimado de R$ 1 bilhão, valor que ainda pode crescer até o fim das vendas, e traz uma mudança importante no calendário. Desta vez, o sorteio não será na noite de 31 de dezembro, e sim às 11h de 1º de janeiro de 2027, no Espaço da Sorte, em São Paulo. Como é tradição, o prêmio principal da Mega da Virada não acumula: se ninguém acertar as seis dezenas, o valor é dividido entre os acertadores da quina e, na sequência, das demais faixas, na proporção de 90% para a sena, 5% para a quina e 5% para a quadra, conforme as regras da Caixa. Por isso, mesmo sem ganhador máximo, todo o prêmio é distribuído. Prazos: até quando dá para apostar - Apostas individuais: até as 22h de 31 de dezembro, em lotéricas, aplicativo, portal Loterias Caixa e internet banking dos bancos credenciados. - Cotas de bolão digital: podem ser compradas até as 9h de 1º de janeiro. - Sorteio: às 11h de 1º de janeiro de 2027, no Espaço da Sorte, em São Paulo. - Aposta simples: R$ 6, com seis dezenas; a chance de acertar a sena é de 1 em 50.063.860. Vale lembrar que a probabilidade de ganhar o prêmio máximo é muito pequena, mesmo com apostas múltiplas ou bolões. A recomendação é encarar a aposta como entretenimento, definir um valor que não comprometa o orçamento e nunca apostar dinheiro destinado a contas, alimentação ou outras despesas essenciais. Não existe fórmula, número da sorte garantido ou promessa de ganho. Cuidado com golpes e bolões falsos Com o prêmio bilionário, também crescem as tentativas de golpe. Use somente os canais oficiais da Caixa e lotéricas credenciadas, desconfie de bolões oferecidos por desconhecidos, sites que imitam páginas oficiais e mensagens prometendo prêmio sem aposta. Ninguém ganha na loteria sem ter apostado: se receber aviso de prêmio de um concurso em que você não jogou, é golpe. Quem apostar em lotérica deve guardar bem o comprovante original e escrever nome e CPF no verso, medida que ajuda a identificar o dono do bilhete em caso de perda. Prêmios podem ser resgatados em até 90 dias após o sorteio; depois desse prazo, o valor prescreve. Serviço: Mega da Virada 2026 - Concurso: 3100, prêmio estimado de R$ 1 bilhão, podendo crescer. - Apostas individuais: até as 22h de 31/12; cotas de bolão digital: até as 9h de 1º/1. - Sorteio: 11h de 1º de janeiro de 2027, no Espaço da Sorte (SP). - Preço da aposta simples: R$ 6. Resgate: até 90 dias após o sorteio. - Jogo responsável: aposte apenas o que pode perder, sem promessa de ganho. Enquanto o sorteio não chega, confira os horários dos shoppings de Salvador e da RMS na véspera e no Natal e a programação do Festival Virada Salvador para planejar o fim de ano. Leia também - Natal em Salvador e RMS: veja horários dos shoppings na véspera e no feriado - Metrô Salvador–Lauro terá 10 novos trens em contrato de R$ 674,4 milhões - Mpox na Bahia: casos em Lauro e Camaçari e como se prevenir Fontes: Gazeta do Paraná e Bancários TB. Siga o DEOLHO NEWS no Instagram e compartilhe esta matéria com quem vai acompanhar o sorteio.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Mega da Virada 2026: confira prazo para realizar apostas - Negócios - Diário do Nordeste",
+          "url": "https://diariodonordeste.verdesmares.com.br/negocios/mega-da-virada-2026-confira-prazo-para-realizar-apostas-1.3814070",
+          "dominio": "diariodonordeste.verdesmares.com.br",
+          "data": "Sat, 26 Dec 2026 11:00:36 GMT",
+          "trecho": "A Mega da Virada 2026 será realizada no dia 1º de janeiro de 2027, às 11hs, com um prêmio estimado em R$ 1 bilhão. As apostas podem ser realizadas até a véspera da data, no dia 31 de dezembro de 2026. Para concorrer no concurso especial nº 3100 é preciso realizar as apostas até às 22 horas do último dia do ano. Elas podem ser feitas de forma presencial, em lotéricas espalhadas por todo o Brasil, ou de maneira virtual, seja no site ou no aplicativo das Loterias Caixa.",
+          "completo": "A Mega da Virada 2026 será realizada no dia 1º de janeiro de 2027, às 11hs, com um prêmio estimado em R$ 1 bilhão. As apostas podem ser realizadas até a véspera da data, no dia 31 de dezembro de 2026 . Para concorrer no concurso especial nº 3100 é preciso realizar as apostas até às 22 horas do último dia do ano. Elas podem ser feitas de forma presencial, em lotéricas espalhadas por todo o Brasil, ou de maneira virtual, seja no site ou no aplicativo das Loterias Caixa. Quanto custa fazer a aposta? A aposta simples custa R$ 6 e, nela, o apostador escolhe seis números de 1 a 60. Se quiser adicionar mais números, o valor pago varia. Veja valores: - 6 números - R$ 6; - 7 números - R$ 42; - 8 números - R$ 168; - 9 números - R$ 504; - 10 números - R$ 1.260; - 11 números - R$ 2.772; - 12 números - R$ 5.544; - 13 números - R$ 10.296; - 14 números - R$ 18.018; - 15 números - R$ 30.030; - 16 números - R$ 48.048; - 17 números - R$ 74.256; - 18 números - R$ 111.384; - 19 números - R$ 162.792; - 20 números - R$ 232.560. Sobre a Mega da Virada Na Mega da Virada, assim como nos concursos regulares da Mega-Sena, há diferentes faixas de premiação. A principal delas é a Sena, com o acerto das seis dezenas, seguida pela Quina, para quem acerta cinco números, e a Quadra, com quatro acertos. No concurso especial o prêmio não acumula. Se ninguém acertar as seis dezenas, o valor é redistribuído entre os acertadores da quina. Se ainda assim não houver ganhadores, o prêmio segue sendo dividido entre as faixas seguintes. Logo, nesse sorteio os valores pagos na Quina e na Quadra tendem a ser mais altos do que nos concursos regulares. No caso da Quina e da Quadra, os valores exatos a serem recebidos só são definidos após o sorteio, pois dependem do número de apostas vencedoras em cada faixa. Em edições anteriores da Mega da Virada, prêmios de quina chegaram a dezenas de milhões de reais quando não houve ganhadores na Sena. Já a quadra costuma pagar valores menores, mas ainda assim acima dos concursos tradicionais, podendo render alguns milhares de reais por aposta premiada. Como fazer a aposta? As apostas podem ser realizadas em lotéricas de todo o País ou online. No segundo caso, elas podem ser feitas pelos seguintes meios: - Internet Banking (IBC), disponível para clientes Caixa; - Aplicativos da Loterias Caixa, disponíveis para baixar em sistema Android e IOS; - Portal oficial da Loterias Caixa. Quais são as chances de ganhar A probabilidade de ganhar, segundo a Caixa Econômica, varia conforme a quantidade de números apostados . Com uma aposta simples, de seis dezenas, a chance de acertar a sena é de uma em mais de 50 milhões. Ao marcar mais números, essa probabilidade aumenta, mas o custo também cresce. Desde 2009, ano da criação da Mega da Virada, 135 apostas já acertaram as seis dezenas. Ainda assim, pelas estatísticas, os prêmios mais frequentes são os da Quina e da Quadra. Assuntos Relacionados",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Ainda dá tempo de apostar na Mega da Virada? Veja como fazer",
+          "url": "https://www.otempo.com.br/loterias/2026/12/24/ainda-da-tempo-de-apostar-na-mega-da-virada-veja-como-fazer-seu-jogo-no-natal",
+          "dominio": "otempo.com.br",
+          "data": "Thu, 24 Dec 2026 23:00:01 GMT",
+          "trecho": "Ainda dá tempo de apostar na Mega da Virada 2026! As apostas individuais seguem abertas até as 22h de 31 de dezembro, e as cotas de bolões oficiais podem ser compradas até as 9h de 1º de janeiro. A Caixa Econômica Federal estima o prêmio em mais de R$ 1 bilhão, e o sorteio será às 11h de 1º de janeiro de 2027.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Até que horas dá para apostar na Mega da Virada 2026? Jogos vão até 22h e bolões online até 9h do dia do sorteio - NSC Total",
+          "url": "https://www.nsctotal.com.br/loterias/ate-que-horas-da-para-apostar-na-mega-da-virada-2026-jogos-vao-ate-22h-e-boloes-online-ate-9h-do-dia-do-sorteio",
+          "dominio": "nsctotal.com.br",
+          "data": "Tue, 29 Dec 2026 11:07:00 GMT",
+          "trecho": "O prazo para apostar na Mega da Virada 2026 está chegando ao fim. Os jogos individuais podem ser registrados até as 22h de quinta-feira (31). Já as cotas de bolões online ficam disponíveis até as 9h de sexta-feira (1º), dia do sorteio, que tem prêmio estimado em mais de R$ 1 bilhão. Desde quarta-feira (16), todos os concursos da Mega-Sena passaram a concorrer exclusivamente ao concurso 3.100 da Mega da Virada.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Abono Salarial PIS/Pasep 2026: prazo para saque termina hoje; veja como receber",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/30/abono-salarial-pispasep-2026-prazo-para-saque-termina-hoje-veja-como-receber.ghtml",
+      "assunto": "Prazo para saque do abono salarial PIS/Pasep termina nesta data",
+      "editoria": "economia",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O prazo regular para o saque do abono salarial do PIS/Pasep de 2026 (ano-base 2024) termina em 30 de dezembro de 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8,
+              9
+            ],
+            "independentes": 8,
+            "oficial": false,
+            "veiculos": [
+              "horabrasil.com.br",
+              "francesnews.com.br",
+              "dol.com.br",
+              "Globo",
+              "metrovalenoticias.com.br",
+              "Folha",
+              "band.com.br",
+              "curtamais.com.br"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "Segundo levantamento do Ministério do Trabalho e Emprego (MTE), centenas de milhares de trabalhadores ainda não haviam sacado os valores disponíveis, somando mais de R$ 263 milhões.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              8
+            ],
+            "independentes": 6,
+            "oficial": false,
+            "veiculos": [
+              "horabrasil.com.br",
+              "francesnews.com.br",
+              "dol.com.br",
+              "Globo",
+              "metrovalenoticias.com.br",
+              "band.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O valor do benefício varia de R$ 136 a R$ 1.621, dependendo dos meses trabalhados no ano-base.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "horabrasil.com.br",
+              "francesnews.com.br",
+              "dol.com.br",
+              "metrovalenoticias.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Para ter direito, é necessário estar cadastrado no PIS/Pasep há pelo menos cinco anos, ter trabalhado formalmente por pelo menos 30 dias em 2024 e ter recebido remuneração média mensal de até R$ 2.766.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "francesnews.com.br",
+              "dol.com.br",
+              "metrovalenoticias.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O prazo para o saque do abono salarial do PIS/Pasep referente a 2026 termina nesta quarta-feira, 30 de dezembro de 2026, segundo informações divulgadas pelo Ministério do Trabalho e Emprego e matérias veiculadas.",
+        "ressalvas": "Há divergência pontual de datas mencionadas em um dos textos sobre um comunicado do MTE, mas o encerramento geral do calendário ocorre em 30 de dezembro conforme a maioria das fontes.",
+        "lados": "",
+        "data_do_fato": "30/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por várias fontes oficiais e jornalísticas recentes, sem extrapolações.",
+        "ajustes": [
+          "rebaixei \"O valor do benefício varia de R$ 136 a R$ 1.621, d…\" (só 0 veículo reconhecido entre horabrasil.com.br, francesnews.com.br, dol.com.br, metrovalenoticias.com.br)",
+          "rebaixei \"Para ter direito, é necessário estar cadastrado no…\" (só 0 veículo reconhecido entre francesnews.com.br, dol.com.br, metrovalenoticias.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "PIS/Pasep: prazo para sacar o abono salarial termina nesta semana | Hora Brasil",
+          "url": "https://www.horabrasil.com.br/2026/12/28/pis-pasep-prazo-para-sacar-o-abono-salarial-termina-nesta-semana",
+          "dominio": "horabrasil.com.br",
+          "data": "Mon, 28 Dec 2026 00:00:00 GMT",
+          "trecho": "PIS/Pasep: prazo para sacar o abono salarial termina nesta semana O calendário de pagamentos do PIS/Pasep 2026 termina nesta semana, encerrando o período regular de retirada do abono salarial referente ao ano-base de 2024. Os trabalhadores que ainda possuem valores disponíveis devem consultar a situação do benefício e procurar os canais de pagamento das instituições financeiras responsáveis. [...] O encerramento do calendário ocorre em meio às alterações no expediente bancário de fim de ano. Por isso, quem precisa realizar a retirada presencialmente deve verificar os horários de atendimento das agências e evitar deixar o procedimento para os últimos dias. Qual é o prazo final para sacar o PIS/Pasep? O calendário oficial disponibilizado pelo Ministério do Trabalho e pela Caixa Econômica Federal estabelece o dia 30 de dezembro como data de encerramento dos pagamentos. [...] Entretanto, um ",
+          "completo": "PIS/Pasep: prazo para sacar o abono salarial termina nesta semana O calendário de pagamentos do PIS/Pasep 2026 termina nesta semana, encerrando o período regular de retirada do abono salarial referente ao ano-base de 2024. Os trabalhadores que ainda possuem valores disponíveis devem consultar a situação do benefício e procurar os canais de pagamento das instituições financeiras responsáveis. O abono salarial pode alcançar R$ 1.621, dependendo da quantidade de meses trabalhados durante o ano-base. Em novembro, o Ministério do Trabalho e Emprego (MTE) informou que mais de 276 mil trabalhadores ainda não haviam recebido os valores disponibilizados. O encerramento do calendário ocorre em meio às alterações no expediente bancário de fim de ano. Por isso, quem precisa realizar a retirada presencialmente deve verificar os horários de atendimento das agências e evitar deixar o procedimento para os últimos dias. Qual é o prazo final para sacar o PIS/Pasep? O calendário oficial disponibilizado pelo Ministério do Trabalho e pela Caixa Econômica Federal estabelece o dia 30 de dezembro como data de encerramento dos pagamentos. Entretanto, um comunicado divulgado pelo próprio MTE em novembro informa que o prazo termina nesta segunda-feira (28). Diante da divergência entre as informações oficiais, a recomendação é que os trabalhadores com valores disponíveis realizem a retirada o quanto antes. A Resolução Codefat nº 1.032/2025 estabelece que o calendário anual do abono salarial seja encerrado no último dia útil bancário. Onde retirar o dinheiro do PIS/Pasep? Os pagamentos são realizados por duas instituições financeiras, conforme o vínculo empregatício considerado para a concessão do benefício: - Caixa Econômica Federal: trabalhadores vinculados a empregadores contribuintes do PIS; - Banco do Brasil: trabalhadores vinculados a empregadores contribuintes do Pasep. Na Caixa, os valores podem ser disponibilizados diretamente em contas bancárias ou em contas de poupança social digital movimentadas pelo Caixa Tem. Também existem alternativas de saque presencial, conforme a situação do trabalhador. No Banco do Brasil, o recebimento pode ocorrer por crédito em conta ou pelos demais canais autorizados pela instituição. Como verificar se ainda tenho dinheiro disponível? Os trabalhadores podem consultar o aplicativo Carteira de Trabalho Digital ou o Portal Emprega Brasil utilizando a conta Gov.br. As plataformas apresentam informações sobre a habilitação, o valor do benefício e o banco responsável pelo pagamento. Quem tiver dúvidas sobre o direito ao abono salarial também pode procurar o atendimento do Ministério do Trabalho pelo telefone 158. Problemas relacionados exclusivamente à retirada do dinheiro devem ser esclarecidos junto à instituição financeira responsável.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Prazo para sacar abono salarial do PIS/Pasep 2026 termina em 30 de dezembro | Francês News",
+          "url": "https://francesnews.com.br/post/2026/12/24/50813-prazo-para-sacar-abono-salarial-do-pispasep-2026-termina-em-30-de-dezembro",
+          "dominio": "francesnews.com.br",
+          "data": "Thu, 24 Dec 2026 18:00:00 GMT",
+          "trecho": "Prazo para sacar abono salarial do PIS/Pasep 2026 termina em 30 de dezembro Trabalhadores brasileiros têm até o próximo dia 30 de dezembro para sacar o abono salarial do PIS/Pasep referente ao calendário de 2026. De acordo com levantamento divulgado nesta semana pelo Ministério do Trabalho e Emprego (MTE), cerca de R$ 263,3 milhões ainda permanecem disponíveis para retirada na Caixa Econômica Federal e no Banco do Brasil. [...] Quem tem direito ao benefício O valor do benefício é proporcional ao tempo de serviço no ano-base, variando entre R$ 136 e R$ 1.621, conforme a quantidade de meses trabalhados. Como consultar e sacar A verificação de saldo disponível pode ser realizada pelo aplicativo Carteira de Trabalho Digital ou pelo portal Gov.br. A instituição responsável pelo pagamento varia conforme o vínculo empregatício: [...] - PIS (Caixa Econômica Federal): voltado aos trabalhadores da",
+          "completo": "Prazo para sacar abono salarial do PIS/Pasep 2026 termina em 30 de dezembro Os valores contemplam quem trabalhou formalmente em 2024 e profissionais que tiveram parcelas de anos anteriores liberadas após revisão cadastral Por Redação Francês News Publicado em Os valores contemplam quem trabalhou formalmente em 2024 e profissionais que tiveram parcelas de anos anteriores liberadas após revisão cadastral Trabalhadores brasileiros têm até o próximo dia 30 de dezembro para sacar o abono salarial do PIS/Pasep referente ao calendário de 2026. De acordo com levantamento divulgado nesta semana pelo Ministério do Trabalho e Emprego (MTE) , cerca de R$ 263,3 milhões ainda permanecem disponíveis para retirada na Caixa Econômica Federal e no Banco do Brasil . Os valores contemplam quem trabalhou formalmente em 2024 e profissionais que tiveram parcelas de anos anteriores liberadas após revisão cadastral. Até 21 de dezembro, o governo federal havia efetuado 26,6 milhões de pagamentos , totalizando R$ 33,16 bilhões . Quem tem direito ao benefício Para receber o abono salarial em 2026, é necessário cumprir os seguintes requisitos: - estar cadastrado no PIS/Pasep há pelo menos cinco anos; - ter recebido remuneração média mensal de até R$ 2.766 em 2024; - ter exercido atividade com carteira assinada ou como servidor público por, no mínimo, 30 dias no ano-base; - ter os dados informados corretamente pelo empregador no eSocial . O valor do benefício é proporcional ao tempo de serviço no ano-base, variando entre R$ 136 e R$ 1.621 , conforme a quantidade de meses trabalhados. Como consultar e sacar A verificação de saldo disponível pode ser realizada pelo aplicativo Carteira de Trabalho Digital ou pelo portal Gov.br . A instituição responsável pelo pagamento varia conforme o vínculo empregatício: - PIS (Caixa Econômica Federal): voltado aos trabalhadores da iniciativa privada. O crédito pode ocorrer em conta bancária ou pelo aplicativo Caixa Tem . Também há opção de saque em agências, caixas eletrônicos e casas lotéricas, de acordo com as regras da instituição. - Pasep (Banco do Brasil): destinado aos servidores públicos. O pagamento pode ser feito por crédito em conta, transferência via TED ou Pix . Quem não recebeu automaticamente deve procurar uma agência do banco. 📲 Quer saber tudo o que acontece no Brasil e no mundo? Siga o canal do Francês News no WhatsApp.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Abono salarial: trabalhadores têm até 30 de dezembro para receber benefício • DOL",
+          "url": "https://dol.com.br/noticias/brasil/971706/abono-salarial-trabalhadores-tem-ate-30-de-dezembro-para-receber-beneficio",
+          "dominio": "dol.com.br",
+          "data": "Wed, 23 Dec 2026 10:59:37 GMT",
+          "trecho": "Imagem ilustrativa da notícia Abono salarial: trabalhadores têm até 30 de dezembro para receber benefício Milhares de brasileiros ainda não retiraram o dinheiro do abono salarial PIS/Pasep referente ao ano-base 2024. O prazo regular para realizar o saque termina em 30 de dezembro de 2026, e quem tem direito precisa ficar atento para não deixar o benefício pendente.",
+          "completo": "Imagem ilustrativa da notícia Abono salarial: trabalhadores têm até 30 de dezembro para receber benefício Milhares de brasileiros ainda não retiraram o dinheiro do abono salarial PIS/Pasep referente ao ano-base 2024. O prazo regular para realizar o saque termina em 30 de dezembro de 2026, e quem tem direito precisa ficar atento para não deixar o benefício pendente. De acordo com dados do Ministério do Trabalho e Emprego (MTE), aproximadamente 265,1 mil trabalhadores ainda não haviam sacado os valores disponíveis. Ao todo, são R$ 291,1 milhões à espera dos beneficiários. O pagamento pode chegar a R$ 1.621, conforme o período trabalhado durante 2024. Quem exerceu atividade formal durante os 12 meses do ano recebe o valor integral. Já para quem trabalhou por menos tempo, a quantia é calculada proporcionalmente, começando em R$ 136 para um mês de serviço. Confira quem pode receber o PIS/Pasep em 2026 O abono salarial é destinado aos trabalhadores que atendem às condições estabelecidas pelo programa. Para ter acesso ao dinheiro neste calendário, é necessário: - Estar cadastrado no PIS/Pasep há pelo menos cinco anos; - Ter trabalhado com carteira assinada por, no mínimo, 30 dias em 2024; - Ter recebido remuneração média mensal de até R$ 2.766 no ano-base; - Ter as informações trabalhistas enviadas corretamente pelo empregador por meio do eSocial ou da RAIS. O cumprimento dessas exigências é fundamental para que o trabalhador tenha direito ao benefício. Veja como consultar se o dinheiro está disponível Quem ainda não sabe se tem algum valor para receber pode fazer a verificação diretamente pelo celular. O procedimento é gratuito e não exige comparecimento a uma agência bancária. Basta acessar o aplicativo Carteira de Trabalho Digital, entrar com a conta gov.br e procurar a opção “Benefícios”. Em seguida, é necessário selecionar “Abono Salarial”. Nesse espaço, o trabalhador consegue consultar a situação do benefício, o valor liberado e as informações sobre o pagamento. Também é possível realizar a consulta pelo portal gov.br. Onde receber o dinheiro do abono salarial? A instituição responsável pelo pagamento depende do vínculo profissional do beneficiário. No caso dos trabalhadores da iniciativa privada, que recebem o PIS, o pagamento é feito pela Caixa Econômica Federal. O dinheiro pode ser depositado em conta, disponibilizado pelo Caixa Tem ou retirado nos canais de atendimento do banco, conforme as condições de pagamento. Para os servidores públicos vinculados ao Pasep, a instituição responsável é o Banco do Brasil. O valor pode ser recebido por crédito em conta, transferência bancária, Pix ou diretamente nas agências. Perdi o prazo de dezembro. Ainda posso receber? Quem não conseguir sacar o abono salarial até 30 de dezembro não deve considerar o dinheiro perdido definitivamente. Entretanto, será necessário aguardar a abertura de um procedimento administrativo do Ministério do Trabalho para solicitar a reemissão do pagamento. Por isso, a recomendação é consultar a Carteira de Trabalho Digital o quanto antes e verificar se existe algum valor disponível para retirada. PIS/Pasep 2027: pagamentos começam em fevereiro Os trabalhadores que tiveram atividade formal durante 2025 também devem ficar atentos ao próximo calendário do benefício. Para 2027, a consulta às informações do abono salarial está prevista para começar em 5 de fevereiro. Já os pagamentos terão início em 15 de fevereiro e seguirão um cronograma organizado de acordo com o mês de nascimento dos beneficiários, com liberações previstas até agosto. Quer saber mais notícias do Brasil? Acesse nosso canal no WhatsApp No próximo calendário, poderão receber o abono os trabalhadores que tiveram remuneração média mensal de até R$ 2.874 em 2025, desde que também atendam aos demais critérios exigidos pelo programa. Assim, quem ainda não consultou o benefício referente a 2024 deve aproveitar os últimos dias do prazo regular para verificar se tem dinheiro disponível. Seja sempre o primeiro a ficar bem informado, entre no nosso canal de notícias no WhatsApp e Telegram. Para mais informações sobre os canais do WhatsApp e seguir outros canais do DOL. Acesse: dol.com.br/n/828815. Quer receber mais notícias como essa? Cadastre seu email e comece o dia com as notícias selecionadas pelo nosso editor Conteúdo Relacionado 0 Comentário(s) IMPORTANTE: Os comentários não representam a opinião do Diário Online. Os textos escritos são de inteira responsabilidade dos autores. Exibir mais comentários",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Prazo para sacar abono salarial do PIS/Pasep termina dia 30; veja se tem dinheiro a receber",
+          "url": "https://valorinveste.globo.com/mercados/brasil-e-politica/programas-sociais/noticia/2026/12/23/prazo-para-sacar-abono-salarial-do-pispasep-termina-dia-30-veja-se-tem-dinheiro-a-receber.ghtml",
+          "dominio": "valorinveste.globo.com",
+          "data": "Wed, 23 Dec 2026 10:00:00 GMT",
+          "trecho": "Prazo para sacar abono salarial do PIS/Pasep termina dia 30; veja se tem dinheiro a receber Atualizado Os trabalhadores que têm direito ao abono salarial do PIS/Pasep de 2026 e ainda não retiraram o dinheiro têm até a próxima quarta-feira (30) para fazer o saque. Segundo levantamento divulgado nesta quarta-feira (23) pelo Ministério do Trabalho e Emprego (MTE), cerca de R$ 263,3 milhões ainda estão disponíveis na Caixa e no Banco do Brasil, referentes a 239.683 pagamentos. [...] Como consultar se há dinheiro a receber? É possível verificar se tem direito ao benefício, o valor a receber, a data de pagamento e o banco responsável pelo depósito. Quem já teve o direito reconhecido não precisa fazer uma nova solicitação para receber o dinheiro dentro do calendário vigente. Como sacar o abono salarial? Os pagamentos são feitos pela Caixa, no caso dos trabalhadores da iniciativa privada (PIS), ",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Abono salarial: prazo para sacar até R$ 1.621 do PIS/Pasep termina na quarta (30) – Metrovale Notícias",
+          "url": "https://metrovalenoticias.com.br/noticias/abono-salarial-pis-pasep-prazo-saque-30-dezembro-2812",
+          "dominio": "metrovalenoticias.com.br",
+          "data": "Mon, 28 Dec 2026 10:20:00 GMT",
+          "trecho": "Termina nesta quarta-feira (30) o prazo para sacar o abono salarial do PIS/Pasep referente ao ano-base 2024. Segundo o Ministério do Trabalho e Emprego (MTE), 239.683 trabalhadores ainda não haviam retirado o dinheiro, o que soma cerca de R$ 263,3 milhões parados na Caixa e no Banco do Brasil. [...] O valor vai de R$ 136 a R$ 1.621, proporcional aos meses trabalhados em 2024. Tem direito quem trabalhou com carteira assinada por pelo menos 30 dias naquele ano, ganhou em média até R$ 2.766 por mês e está inscrito no PIS/Pasep há pelo menos cinco anos. Também é preciso que o empregador tenha informado os dados corretamente no eSocial. Quem já teve o pagamento aprovado não precisa fazer nenhum pedido extra.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Prazo do PIS/Pasep termina nesta quarta com 239 mil saques pendentes; veja como consultar e receber",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTjBrZ0F4M01hN2FYbVVlZWRkNXo3OXFqMl9xQV9rbEhRT2J0V09PNnkwSDA1bFNmQlZkNElSeG40bmlNRTdYaXJPeVZiZW45b3BfNEM2UWJvTlNlZm9XWlNLYkpBZFhkelpuT0pWNHFYejVCdEF6MU04MEhxRWlkS2xJY0pENXZOVklmcVdhZUItS0V4VTFyRlZoeWN4ejd1OFc0NjZobEQ1UGotN2s2azlkV1dRUGVZZG9LOVVnRTBHNEhQNEN6NnprV1lvTkdNUUl2X1pGVXp6VV8tTFYwRXRXWQ?oc=5",
+          "dominio": "folha.uol.com.br",
+          "data": "2026-12-30",
+          "trecho": "Prazo do PIS/Pasep termina nesta quarta com 239 mil saques pendentes; veja como consultar e receber",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Tem direito ao abono salarial? Veja onde consultar pelo celular",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTcwYXduZWtSdW9UenNrcnJFck90dHByVVdlRDA1Wl9zNUlsTEs3ZVdVYlFBRTlBMEhkMkxHdVRCNE5LSzBGRi11VHphcWQ0cHJab1QyWkZMQ214LWNMVzlmMFdrWjVIeGR4VkZ4em1HX29WdlBIbmtLTUt4Z2ZwZ0dyQmk4a0ZYYzV2a2w4ZExHQWhxblVkQnRfSUpfb0M3M1VpUjNSOGJrU0dV0gGyAUFVX3lxTFBORVlmdTlDZDRvNFlFc28tS0RoeHJTbEdadTV3RWtnY2NSd1BtbTNEVlpla0x5LVNfa3Yzcm0zRi1BLWhHamF2RVNVb3lTRHRPQmVqUEk5RnZjRExNVkhFWlpXekFqN2NuZTAzUWptR0pEZmZYVUhZLUJsTVBGbkNmenA3ODJDVUZRemFmU3VNUVFSd19aV2V6N192bzNTRERGRHVkZzRUaEVBeGViUWhFaVE?oc=5",
+          "dominio": "infomoney.com.br",
+          "data": "2026-12-30",
+          "trecho": "Tem direito ao abono salarial? Veja onde consultar pelo celular",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Prazo final: 240 mil trabalhadores podem perder o Abono Salarial 2026",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZGFQTkVSNjhMY2QtaktpNDk5dmhOcjI0aGlSeFRTYm9VeThjMDFXamp1ZHZzRWF6OGZjVWlLRms1NWFPZHF5LTBnbENCYTFtdC1UQ2Q0Tl90R1dYa0ZaLXJvRGE0TWVWdW1DWXFMTm9XRVRabmw5ZGxGR1BCWVBhTVBZQTRyV1lGb09YRzctX2NjRHQwUDVCVUZYRVVjRHlrMUZDRVQyZw?oc=5",
+          "dominio": "band.com.br",
+          "data": "2026-12-29",
+          "trecho": "Prazo final: 240 mil trabalhadores podem perder o Abono Salarial 2026",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Mais de 10 mil trabalhadores em Goiás ainda não sacaram o PIS/Pasep; prazo termina nesta quarta (30)",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84ZlhIRTd1eWdhdmM0bG5lZFBKQWNQdmY1MVNVSHk0MkRnSjhLTEtDbUctMEZoMGhucV9XSlM2QWpseksyWmxMOEhzM3VtNzVYYURPbjNsLVVGbzF1amlhS0NSb0VmUQ?oc=5",
+          "dominio": "curtamais.com.br",
+          "data": "2026-12-29",
+          "trecho": "Mais de 10 mil trabalhadores em Goiás ainda não sacaram o PIS/Pasep; prazo termina nesta quarta (30)",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Por que quem toma antidepressivos e outros remédios psiquiátricos deve redobrar os cuidados durante ondas de calor",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMEpEeHdPOGJPWjdXN0lSc2FwSEx1MnRjXzNyVUJrd0RyclJoNmlfR3ZwM2FJZ0ZpbmpaM3lpZFhLRmg3VG14RUJmWGhSdHJweGhZWXNDY0VDcjdrYWoyaEw4SUdDN3NyOGVCMGhfQTFwZ1ZIZUJfSWxFSE9jbzdQeXc1M05JTDF0VjJoZU5QcmJ6TzdWRlA2UXRaNTFIaHhmNXpBZXhnYWRzOGljOEpDbFh6c0vSAcMBQVVfeXFMT21yR1pQcko3ZzJiallqMlJxSTNQR3NDZENWeW1wZGg0V0xabU9zSmJWUVpYc2EwbkxQWmdYbURMTmcwUWZ4NHBVajlHNF9LWFVObjVmeW1xLV84akJJRlJYZEZKcDU0bEdOZmtvT1JUN1FZWVFJVHY4c2o5aXF5SWducnRBNWJWTUxIRGsxeXdRNG1tb3IyeXBkWTJnUlB2V0VVYjlIRzNZYTFEYUF0RHE5YjNHaTRKbWYwREUtNFBFN05B?oc=5",
+      "assunto": "Cuidados com antidepressivos durante ondas de calor extremo",
+      "editoria": "saúde e ciência",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Ministério da Saúde aponta que o uso de antidepressivos, antipsicóticos, remédios para pressão alta e diuréticos está associado a maior risco de insolação e alterações na resposta térmica no calor extremo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "segurosunimed.com.br",
+              "em.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Especialistas orientam que eventuais ajustes ou interrupções nesses medicamentos durante o verão devem ser avaliados exclusivamente pelo médico responsável.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "em.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Ministério da Saúde estendeu o alerta de calor extremo para 953 municípios até o dia 31 de dezembro de 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "band.com.br",
+              "ndmais.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Ministério da Saúde e especialistas alertam que o uso de antidepressivos, antipsicóticos e outros medicamentos exige cuidados redobrados durante a onda de calor extremo que atinge o Brasil em dezembro de 2026.",
+        "ressalvas": "Ajustes na medicação exigem avaliação médica e não devem ser feitos por conta própria.",
+        "lados": "",
+        "data_do_fato": "28/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central e as principais afirmações sobre os riscos dos medicamentos psiquiátricos e de pressão no calor extremo estão confirmados pelas matérias recentes de dezembro de 2026.",
+        "ajustes": [
+          "rebaixei \"Especialistas orientam que eventuais ajustes ou in…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Calor extremo: quais cuidados tomar e quando procurar ajuda - Cuidado Presente - Seguros Unimed",
+          "url": "https://cuidadopresente.segurosunimed.com.br/calor-extremo-quais-cuidados-tomar-e-quando-procurar-ajuda",
+          "dominio": "cuidadopresente.segurosunimed.com.br",
+          "data": "Mon, 28 Dec 2026 14:33:10 GMT",
+          "trecho": "Quem corre mais risco no calor extremo? Como cuidar de idosos no calor? Não espere que a pessoa idosa peça água. Deixe um copo à vista, ofereça com frequência e observe se há sonolência, tontura ou confusão. Se ela mora sozinha, ligue ou faça uma visita todos os dias durante a onda de calor. Quem usa remédio contínuo precisa de cuidado extra? Sim. O uso de remédios para pressão alta, diuréticos, antidepressivos e antipsicóticos está associado a maior risco de insolação. [...] Alguns medicamentos psiquiátricos também pedem atenção. Antipsicóticos podem ter efeito potencializado e dificultar o controle da temperatura do corpo. Além disso, alguns antidepressivos, como os inibidores seletivos da recaptação de serotonina (ISRS), podem afetar a capacidade corporal de regular a temperatura e aumentar o suor. Não pare nem mude a dose por conta própria: pergunte ao médico ou ao farmacêutico se o ",
+          "completo": "Quem não comentou sobre o calor desse final de ano ou buscou alternativas de como fugir dele? Com temperaturas chegando na faixa dos 40ºC e sensação térmica quase batendo os 50ºC, a população brasileira enfrenta um verão atípico. E esse calor gera outras consequências, como o cansaço. Começa com uma moleza, uma dor de cabeça, aquela vontade de não fazer nada. Quase sempre, água, sombra e descanso resolvem. Mas, no calor extremo, o corpo pode perder a capacidade de se resfriar. Em dezembro de 2026, o Instituto Nacional de Meteorologia (Inmet) emitiu alerta de grande perigo por onda de calor em vários estados, prorrogado até o dia 29. A boa notícia: a maior parte dos danos pode ser evitada, segundo a Organização Mundial da Saúde (OMS). E muitos dos cuidados são simples. O calor extremo tem a ver com o El Niño? Sim, mas o El Niño não é a única causa. O fenômeno é o aquecimento acima da média das águas do Pacífico Equatorial e muda as chuvas e as temperaturas em várias regiões do Brasil. Onde chove menos e o ar quente permanece por mais tempo, o calor ganha força. O episódio atual é o mais forte desde o início dos registros, em 1950, segundo a Organização Meteorológica Mundial (OMM). E ele acontece em um planeta já mais quente, o que pode intensificar os extremos. No Sudeste e no Centro-Oeste, porém, o efeito varia mais de um episódio para outro, segundo o Inmet. Como o El Niño afeta a saúde? O El Niño pode afetar a saúde de forma indireta, pelo calor, pela seca e pelas chuvas fortes. No calor extremo, o Ministério da Saúde alerta para insolação, desidratação e piora de doenças do coração e da respiração. Quem trabalha ao ar livre também precisa de atenção redobrada. Os primeiros sinais de alerta são: - transpiração excessiva - fraqueza - tontura - náuseas - dor de cabeça - cãibras musculares - diarreia. A exposição prolongada ao calor extremo também pode ser um ponto de atenção para agravar condições de saúde mental, como ansiedade e depressão. Quando a onda de calor vai acabar? Não há uma data única para todo o país. Para o Inmet, uma onda de calor tem máximas de pelo menos 5°C acima da média por cinco dias seguidos, e ela pode durar dias ou semanas. O alerta vermelho em vigor vai até 29 de dezembro, mas pode ser prorrogado. Já o El Niño deve seguir forte ou muito forte até março de 2027, o que pede atenção durante todo o verão. O que fazer em dias de calor extremo? Hidratação, sombra e pausa são a base do cuidado. O Ministério da Saúde recomenda: - Beber água com regularidade , mesmo sem sede, e evitar álcool e cafeína. - Evitar o sol das 10h às 16h e deixar atividades ao ar livre para o começo da manhã ou o fim da tarde. - Usar roupas leves, claras e folgadas e protetor solar com FPS 30 ou mais. - Preferir refeições leves , com frutas, verduras e saladas. - Buscar um lugar fresco nas horas mais quentes. Shoppings e centros comunitários podem servir de refúgio. - Fazer pausas à sombra , principalmente quem trabalha ao ar livre. Quanta água beber no calor? A OMS sugere cerca de um copo de 250 ml por hora e pelo menos 2 a 3 litros por dia. É uma referência geral para adultos. Quem tem doença nos rins ou no coração, ou recebeu orientação para limitar líquidos, deve seguir o que o médico indicou. Como refrescar a casa? Feche janelas e cortinas enquanto estiver mais quente lá fora e abra tudo à noite, quando o ar refrescar. Desligue os aparelhos que não estiver usando, porque eles também aquecem o ambiente. Ventilador ajuda ou piora no calor extremo? O ventilador ajuda abaixo de 40 °C. Acima disso, segundo a OMS, ele pode aquecer o corpo, porque sopra um ar mais quente do que a pele. Nesse caso, prefira um ambiente climatizado ou outro lugar fresco. Com ar-condicionado, a OMS sugere ajustar para 27 °C e ligar também um ventilador. O ambiente parece cerca de 4 °C mais fresco, e o gasto de energia com refrigeração pode cair até 70%. Quem corre mais risco no calor extremo? O calor afeta todo mundo, mas alguns grupos adoecem mais rápido. O Ministério da Saúde destaca crianças, idosos, gestantes, pessoas com doenças renais, cardíacas, respiratórias ou de circulação, diabéticos e população em situação de rua. Como cuidar de crianças e bebês no calor? Ofereça água várias vezes ao dia: crianças têm dificuldade de reconhecer a sede. Bebês com menos de 6 meses que só mamam no peito não devem receber água por conta própria. Ofereça o peito mais vezes e converse com o pediatra. E uma regra sem exceção: nunca deixe crianças ou animais sozinhos no carro, nem por poucos minutos. Como cuidar de idosos no calor? Não espere que a pessoa idosa peça água. Deixe um copo à vista, ofereça com frequência e observe se há sonolência, tontura ou confusão. Se ela mora sozinha, ligue ou faça uma visita todos os dias durante a onda de calor. Quem usa remédio contínuo precisa de cuidado extra? Sim. O uso de remédios para pressão alta, diuréticos, antidepressivos e antipsicóticos está associado a maior risco de insolação. Alguns medicamentos ps",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Governo aponta El Niño mais forte em 75 anos e estende alerta a 950 cidades | Band",
+          "url": "https://www.band.com.br/nacional/brasil/governo-aponta-el-nino-mais-forte-em-75-anos-e-estende-alerta-a-950-cidades",
+          "dominio": "band.com.br",
+          "data": "Mon, 28 Dec 2026 16:35:13 GMT",
+          "trecho": "Governo aponta El Niño mais forte em 75 anos e estende alerta a 950 cidades Cuidados com medicamentos e sinais de socorro O relatório do Ministério da Saúde traz um alerta específico sobre o uso de medicamentos contínuos durante ondas de calor. Certos fármacos podem alterar a regulação da temperatura corporal ou agravar a desidratação. Fármacos como diuréticos, laxantes, inibidores da ECA, bloqueadores dos receptores de angiotensina (BRA), anticolinérgicos, antipsicóticos e lítio exigem acompanhamento profissional e hidratação reforçada. [...] - Exaustão por Calor: Cansaço intenso, fraqueza, tontura, náuseas e suor excessivo. A recomendação é mover a pessoa para um local fresco, aplicar compressas úmidas e oferecer água caso a vítima esteja consciente e conseguindo engolir. [...] - Golpe de Calor (Insolação Grave): Caracterizado por febre corporal acima de 40°C, confusão mental, comporta",
+          "completo": "Governo aponta El Niño mais forte em 75 anos e estende alerta a 950 cidades Calor extremo deve continuar até fevereiro; governo federal alerta para cuidados com medicamentos e saúde dos idosos Fernanda Pereira Neves, Gabriel Marques Fernanda Pereira Neves, Gabriel Marques • Governo aponta El Niño mais forte em 75 anos e estende alerta a 950 cidades Reprodução O Ministério da Saúde emitiu um alerta projetando uma aceleração drástica das ondas de calor no Brasil durante as festividades do Réveillon. O relatório divulgado nesta segunda-feira (28) aponta que o fenômeno El Niño registrado na temporada 2026-2027 é o mais intenso desde o início das medições modernas, em 1950. Continua depois da publicidade Diante do quadro crítico, o sistema de vigilância estendeu o mapa de risco, prevendo que o número de municípios em alerta saltará de 483 nesta segunda-feira para 953 no dia 31 de dezembro —uma alta de aproximadamente 97% em apenas quatro dias. A escalada do calor excessivo ameaça pressionar os serviços de urgência do Sistema Único de Saúde (SUS), especialmente nas regiões densamente povoadas, exigindo medidas imediatas de prevenção e contingência. El Niño histórico e salto nos dias sob calor extremo As projeções da Administração Oceânica e Atmosférica dos Estados Unidos (NOAA) indicam 98% de probabilidade de que o fenômeno se mantenha em intensidade forte ou muito forte entre dezembro de 2026 e fevereiro de 2027. O cenário global reflete esse aquecimento: de janeiro a setembro de 2026, a temperatura média do planeta ficou 1,47°C acima dos níveis pré-industriais (1850-1900). Continua depois da publicidade No Brasil, os dados do Instituto Nacional de Meteorologia (Inmet) mostram que o impacto do aquecimento global e do El Niño é acumulativo. O ano de 2024 foi registrado como o mais quente da história do país desde 1961, com temperatura média 0,79°C acima da média histórica. O estudo destaca ainda uma transformação estrutural no clima brasileiro: - 1961 a 1990: O Brasil registrava uma média de 7 dias por ano sob o efeito de ondas de calor. - 2011 a 2020: O indicador disparou para 52 dias por ano expostos a temperaturas excessivas. A combinação entre o El Niño recorde, o aquecimento global acumulado, bloqueios atmosféricos de alta pressão (que retêm o ar quente e seco) e a urbanização acelerada sem arborização adequada amplifica a exposição da população aos riscos térmicos. Alertas no Réveillon e concentração no Sudeste O Painel de Calor Extremo do Ministério da Saúde, que monitora diariamente os 5.570 municípios brasileiros e gera previsões para até quatro dias subsequentes, indica que o avanço das temperaturas na virada do ano afetará com mais severidade a região Sudeste. Continua depois da publicidade Na comparação entre a segunda-feira (28) e a véspera de Ano Novo (31), o cenário evolui da seguinte forma: - Situação em 28 de dezembro: 483 municípios sob alerta (323 em nível severo e 160 em nível baixo). A Região Sudeste responde por 65% dos alertas severos do dia. - Previsão para 31 de dezembro: 953 municípios sob alerta (10 em nível extremo, 721 em nível severo e 222 em nível baixo). A Região Sudeste concentrará 56% de todos os alertas severos do país. A classificação de calor severo indica risco concreto de adoecimento, alta nas internações e aumento expressivo na busca por atendimento médico, exigindo resposta prioritária das equipes locais no mesmo dia. O nível extremo representa perigo excepcional com potencial de causar óbitos evitáveis. Refluxo nos hospitais do Rio e mortalidade em idosos Os efeitos práticos das elevadas temperaturas já são contabilizados pelas redes municipais de saúde. Dados da Secretaria Municipal de Saúde do Rio de Janeiro revelam que, entre os dias 19 e 24 de dezembro de 2026, a capital fluminense registrou 4.086 atendimentos de urgência possivelmente associados ao excesso de calor —um volume 31,1% superior à mediana esperada para o período. Continua depois da publicidade Estimativas históricas produzidas pela Fiocruz e pela Universidade Federal da Bahia (UFBA), cobrindo o período de 2000 a 2019, indicam que cerca de 120 mil mortes sem causas externas no Brasil são atribuíveis ao calor (representando 0,6% do total de óbitos no país). Desse contingente, aproximadamente 80% das vítimas tinham 65 anos ou mais, apresentando agravamento de complicações respiratórias e renais. R$ 9,8 bilhões em investimentos e Força Nacional Para enfrentar a frequência crescente de desastres climáticos, o governo federal estrutura o plano AdaptaSUS, que prevê R$ 9,8 bilhões em investimentos em resiliência climática para a rede de saúde até 2035, desdobrados em 27 metas e 93 ações estratégicas. Entre as medidas operacionais já implementadas pelo Ministério da Saúde destacam-se: Continua depois da publicidade 1. Centros de Informação em Saúde e Clima: Estruturação de centros de inteligência em 13 cidades estratégicas distribuídas pelas cinco regiões do país, com coordenação da Fiocruz no bioma amazônico para",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Calor extremo eleva risco de desidratação; veja como se proteger",
+          "url": "https://www.em.com.br/bem-viver/2026/12/7560241-calor-extremo-eleva-risco-de-desidratacao-veja-como-se-proteger.html",
+          "dominio": "em.com.br",
+          "data": "Mon, 28 Dec 2026 09:18:00 GMT",
+          "trecho": "Calor extremo eleva risco de desidratação; veja como se proteger Vulnerabilidade de idosos Leia Mais Além da boca seca e do menor volume de urina, sintomas como quedas, sonolência, prisão de ventre e alterações repentinas de comportamento indicam desidratação. Remédios como anti-hipertensivos, diuréticos, antidepressivos e antipsicóticos alteram respostas térmicas e só devem receber ajustes com prescrição médica. [...] “O uso de determinados anti-hipertensivos, diuréticos, antidepressivos e antipsicóticos também pode interferir na resposta do organismo ao calor. Eventuais ajustes nas medicações durante o verão devem ser avaliados pelo médico responsável, sem alterações ou interrupções por conta própria”, disse.",
+          "completo": "ALERTA Calor extremo eleva risco de desidratação; veja como se proteger Especialistas ensinam a identificar os primeiros sinais de alerta em crianças e idosos e mostram dicas simples para manter o corpo hidratado 28/12/2026 09:18 compartilhe Temperaturas acima da média afetam o Brasil com a atuação do El Niño, fenômeno previsto para atingir intensidade máxima até o fim de janeiro de 2027. Diante desse quadro, o Ministério da Saúde aponta a desidratação como um dos principais perigos decorrentes do calor. Fique por dentro das notícias que importam para você! O organismo amplia a transpiração para conter a elevação térmica corporal, segundo o clínico-geral Alfredo Salim Helito, do Sírio-Libanês. A água atua como elemento primordial no consumo diário . “A água é fundamental para a reposição dos líquidos, enquanto bebidas que contêm sais minerais, como os isotônicos, podem contribuir para repor elementos perdidos durante a transpiração intensa”, explica. Leia Mais - Desidratação: como se proteger do calor intenso dos últimos dias - 7 riscos do calor extremo para a saúde e como se proteger deles - Altas temperaturas aumentam risco de 'golpe de calor' Pessoas com diabetes descompensada demandam atenção pelo aumento no volume urinário. Da mesma forma, pacientes cardíacos ou renais com restrição hídrica precisam manter as recomendações dos médicos responsáveis pelo acompanhamento. Sinais de alerta no organismo A sede funciona como aviso inicial , embora a ingestão regular de água antes dessa manifestação ajude na prevenção. A reposição insuficiente de líquidos pode provocar: - tontura, sonolência e queda de pressão; - dificuldade para permanecer em pé; - confusão mental e desmaios, condições que demandam atendimento médico imediato. Levantamento da Fiocruz e da UFBA indicou maior índice de internações por insuficiência renal durante períodos de calor intenso no território nacional. No grupo de crianças com até dez anos, as gastroenterites representaram o motivo mais frequente de hospitalizações provocadas por altas temperaturas. Vulnerabilidade de idosos Pessoas idosas concentram menor volume de água no corpo e demoram a perceber a sede. A geriatra Kelem Cabral explica que o envelhecimento reduz a produção de suor e retarda a dissipação do calor, tornando indispensável a oferta constante de líquidos por cuidadores e parentes. Leia Mais Além da boca seca e do menor volume de urina, sintomas como quedas, sonolência, prisão de ventre e alterações repentinas de comportamento indicam desidratação. Remédios como anti-hipertensivos, diuréticos, antidepressivos e antipsicóticos alteram respostas térmicas e só devem receber ajustes com prescrição médica. “O uso de determinados anti-hipertensivos, diuréticos, antidepressivos e antipsicóticos também pode interferir na resposta do organismo ao calor. Eventuais ajustes nas medicações durante o verão devem ser avaliados pelo médico responsável, sem alterações ou interrupções por conta própria”, disse. Atenção com bebês e crianças Crianças pequenas apresentam perda rápida de líquidos pelo metabolismo acelerado e pela imaturidade na regulação da temperatura. A pediatra Lucilia Faria esclarece que bebês em aleitamento materno exclusivo dispensam água adicional. “Para os bebês em aleitamento materno exclusivo, não é necessário oferecer água, pois o leite materno já contém toda a água de que precisam. A orientação é amamentar com mais frequência, em livre demanda”, aconselha. Para os que já iniciaram alimentos sólidos, a água deve ser distribuída ao longo do dia. Fraldas secas por mais de três a quatro horas, choro sem lágrimas e irritação compõem sinais de alerta. Respiração acelerada, olhos fundos, moleira rebaixada, recusa de qualquer líquido e convulsões exigem socorro hospitalar urgente. Siga nosso canal no WhatsApp e receba notícias relevantes para o seu dia A médica recomenda evitar sol direto entre 10h e 16h, priorizar espaços arejados ou climatizados e vestir os pequenos com roupas leves e claras.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Calor extremo: 953 municípios entram em alerta até o Ano Novo; Ministério da Saúde aponta riscos com bebês, remédios de pressão e antialérgicos",
+          "url": "https://ndmais.com.br/tempo/calor-extremo-953-cidades-alerta-ano-novo",
+          "dominio": "ndmais.com.br",
+          "data": "Tue, 29 Dec 2026 00:06:45 GMT",
+          "trecho": "Quais cuidados adotar para evitar problemas de saúde durante o calor intenso? - Beber água ao longo do dia, mesmo sem sentir sede, salvo orientação médica em contrário; - Usar roupas leves, claras e folgadas; - Permanecer em ambientes frescos, ventilados e com sombra; - Evitar sair nos horários de temperaturas mais elevadas; - Tomar banhos e utilizar toalhas úmidas para refrescar o corpo; - Evitar atividades físicas intensas nos períodos mais quentes; - Reforçar a hidratação durante a prática de exercícios; - Nunca deixar crianças ou animais sozinhos dentro de veículos. [...] Idosos estão entre os grupos mais vulneráveis aos riscos do calor extremo no BrasilIdosos estão entre os grupos mais vulneráveis aos riscos do calor extremo no BrasilFoto: Reprodução/Emeis/ND Mais Idosos, principalmente os acamados ou que vivem sozinhos, também precisam de acompanhamento frequente. A recomendação é ",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Calor extremo: Ministério da Saúde reforça recomendações | G1",
+          "url": "https://g1.globo.com/saude/noticia/2026/12/28/calor-extremo-no-pais-ministerio-da-saude-reforca-orientacoes-para-populacao-se-proteger-veja-quais.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Mon, 28 Dec 2026 15:21:55 GMT",
+          "trecho": "Cuidados gerais Para reduzir os riscos de desidratação e agravamento de quadros clínicos, o Ministério da Saúde recomenda medidas simples no dia a dia: - beber água ao longo do dia, mesmo sem sentir sede - ficar em ambientes frescos, ventilados e com sombra - evitar sair nos horários mais quentes, dando preferência ao início da manhã ou ao fim da tarde - optar por roupas leves, claras e folgadas - refrescar o corpo com banhos, água fresca ou toalhas úmidas",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Lula escolhe Marco Aurélio para assumir o Ministério da Justiça",
+      "veiculo": "Poder360",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWEVtRWlwT0NTNExnN2dIYi1wYURSUXMyX3NOX0p5Y0tGdnc3bU5fNGQ0QjlNNGJSNjFkbGp0N3hsU0lvQkVuVWxRSkxyNUdqZHlHdTF0dHFYZG5tX2xHSHhQUVVhSVZPNTB6Uzk2UEp1bFFUUldwb1VtZDR6a29xV2ZfYVMtVVo2N3U3M0VXdDhHUC1ZMmVDOFU1cUpVQms2WTRacGwyOWtFdw?oc=5",
+      "assunto": "Lula escolhe novo ministro para a pasta da Justica",
+      "editoria": "política",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O presidente Luiz Inácio Lula da Silva escolheu o advogado Marco Aurélio de Carvalho para assumir o Ministério da Justiça no seu novo mandato a partir de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              7
+            ],
+            "independentes": 6,
+            "oficial": false,
+            "veiculos": [
+              "Folha",
+              "atarde.com.br",
+              "brasil247.com",
+              "diariodaregiao.com.br",
+              "Poder360",
+              "jota.info"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "A decisão foi comunicada ao atual ocupante da pasta, Wellington César Lima e Silva, em dezembro de 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Folha",
+              "atarde.com.br",
+              "portalaz.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A escolha de Marco Aurélio de Carvalho gera resistências por parte de alguns ministros do STF e lideranças políticas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              8
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Folha",
+              "portalaz.com.br",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O presidente Luiz Inácio Lula da Silva escolheu o advogado Marco Aurélio de Carvalho, coordenador do Grupo Prerrogativas, para assumir o Ministério da Justiça a partir de 2027, substituindo o atual ministro Wellington César Lima e Silva.",
+        "ressalvas": "A oficialização e o anúncio formal podem ocorrer de forma gradual ou em datas distintas conforme o veículo.",
+        "lados": "De um lado, o PT e entidades de advogados apoiam a indicação de Marco Aurélio de Carvalho; de outro, há resistências relatadas por parte de integrantes do STF e lideranças do Congresso.",
+        "data_do_fato": "29/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas fontes confiáveis e recentes, atendendo a todos os critérios de checagem do Giro 60.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Marco Aurélio Carvalho será ministro da Justiça - 29/12/2026 - Painel - Folha",
+          "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-bate-o-martelo-escolhe-marco-aurelio-para-justica-e-comunica-decisao-a-atual-ministro.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Tue, 29 Dec 2026 14:23:00 GMT",
+          "trecho": "Lula bate o martelo, escolhe Marco Aurélio para Justiça e comunica decisão a atual ministro - Com escolha, presidente envia recado a ministros do STF que resistiam ao nome do advogado - Presidente fez o convite há dez dias, mas só comunicou decisão a Wellington Lima e Silva no último domingo (27) [...] Brasília O presidente Lula bateu o martelo e o advogado e coordenador do grupo Prerrogativas, Marco Aurélio Carvalho, será o futuro ministro da Justiça no Lula 4. O convite foi feito há dez dias, mas mantido sob sigilo até que Lula informasse a decisão ao atual ocupante da pasta, o ministro Wellington Lima e Silva. Wellington foi avisado no último domingo (27) que não permanecerá no cargo no novo mandato do petista. [...] Marco Aurélio coordenou a campanha de Lula em São Paulo, é aliado e homem de confiança do presidente e recebeu apoio massivo do PT nos últimos dias para ocupar a cadeira.",
+          "completo": "Editado por Fábio Zanini, espaço traz notícias e bastidores da política. Com Carlos Petrocilo e Gabriela Echenique Recurso exclusivo para assinantes assine ou faça login Governo Lula Lula bate o martelo, escolhe Marco Aurélio para Justiça e comunica decisão a atual ministro - Com escolha, presidente envia recado a ministros do STF que resistiam ao nome do advogado - Presidente fez o convite há dez dias, mas só comunicou decisão a Wellington Lima e Silva no último domingo (27) Brasília O presidente Lula bateu o martelo e o advogado e coordenador do grupo Prerrogativas, Marco Aurélio Carvalho, será o futuro ministro da Justiça no Lula 4. O convite foi feito há dez dias, mas mantido sob sigilo até que Lula informasse a decisão ao atual ocupante da pasta, o ministro Wellington Lima e Silva. Wellington foi avisado no último domingo (27) que não permanecerá no cargo no novo mandato do petista. A escolha de Marco Aurélio dá recados aos ministros do STF (Supremo Tribunal Federal) que resistiam ao nome do advogado para o cargo, entre eles, Cristiano Zanin e Flávio Dino. Interlocutores de Lula afirmam que ele quis reafirmar a competência que tem como presidente da República e nomear o nome de sua confiança para o cargo. O mesmo ocorreu quando Lula decidiu adiar a indicação do novo ministro da Suprema Corte para 2027 em meio aos palpites de integrantes da Corte. Marco Aurélio coordenou a campanha de Lula em São Paulo, é aliado e homem de confiança do presidente e recebeu apoio massivo do PT nos últimos dias para ocupar a cadeira. Uma das primeiras missões do novo ministro será construir uma proposta de reforma do Judiciário e, para isso, terá que fazer uma boa articulação com os tribunais superiores. Procurado pelo Painel, Marco Aurélio não quis se manifestar. LINK PRESENTE: Gostou deste texto? Assinante pode liberar sete acessos gratuitos de qualquer link por dia. Basta clicar no F azul abaixo. Tópicos relacionados Leia tudo sobre o tema e siga: sua assinatura pode valer ainda mais Você já conhece as vantagens de ser assinante da Folha? Além de ter acesso a reportagens e colunas, você conta com newsletters exclusivas (conheça aqui). Também pode baixar nosso aplicativo gratuito na Apple Store ou na Google Play para receber alertas das principais notícias do dia. A sua assinatura nos ajuda a fazer um jornalismo independente e de qualidade. Obrigado! sua assinatura vale muito Mais de 180 reportagens e análises publicadas a cada dia. Um time com mais de 200 colunistas e blogueiros. Um jornalismo profissional que fiscaliza o poder público, veicula notícias proveitosas e inspiradoras, faz contraponto à intolerância das redes sociais e traça uma linha clara entre verdade e mentira. Quanto custa ajudar a produzir esse conteúdo? ASSINE POR R$ 1,90 NO 1º MÊS Endereço da página - https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-bate-o-martelo-escolhe-marco-aurelio-para-justica-e-comunica-decisao-a-atual-ministro.shtml",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Lula define advogado Marco Aurélio de Carvalho como futuro ministro da Justiça",
+          "url": "https://atarde.com.br/politica/lula-define-advogado-marco-aurelio-de-carvalho-como-futuro-ministro-da-justica-1413694",
+          "dominio": "atarde.com.br",
+          "data": "Thu, 24 Dec 2026 00:25:32 GMT",
+          "trecho": "Lula define advogado Marco Aurélio de Carvalho como futuro ministro da Justiça Indicação ocorre em meio à articulação do governo para avançar com uma reforma do Judiciário O advogado Marco Aurélio de Carvalho foi escolhido pelo presidente Luiz Inácio Lula da Silva (PT) para assumir o Ministério da Justiça a partir de 2027. Integrante do núcleo político mais próximo do petista, ele deverá substituir Wellington César Lima e Silva e terá entre as principais missões conduzir a proposta de reforma do Judiciário defendida pelo governo. [...] A escolha ainda deve ser anunciada oficialmente nos próximos dias. Segundo informações do Estadão, Lula ainda não teve uma conversa definitiva com o atual titular da pasta sobre a substituição. O presidente está em repouso durante o feriado de Natal e deve retornar a Brasília apenas na sexta-feira, 25. Políticaem primeira mão! Entre no canal do WhatsApp. [",
+          "completo": "POLÍTICA Lula define advogado Marco Aurélio de Carvalho como futuro ministro da Justiça Indicação ocorre em meio à articulação do governo para avançar com uma reforma do Judiciário Luan Julião Luan Julião Advogado Marco Aurélio de Carvalho O advogado Marco Aurélio de Carvalho foi escolhido pelo presidente Luiz Inácio Lula da Silva (PT) para assumir o Ministério da Justiça a partir de 2027. Integrante do núcleo político mais próximo do petista, ele deverá substituir Wellington César Lima e Silva e terá entre as principais missões conduzir a proposta de reforma do Judiciário defendida pelo governo. A escolha ainda deve ser anunciada oficialmente nos próximos dias. Segundo informações do Estadão, Lula ainda não teve uma conversa definitiva com o atual titular da pasta sobre a substituição. O presidente está em repouso durante o feriado de Natal e deve retornar a Brasília apenas na sexta-feira, 25. Política em primeira mão! Entre no canal do WhatsApp. A indicação coloca no comando do ministério um advogado que possui ligação direta com o presidente e atua na defesa de seu filho, Fábio Luís Lula da Silva, conhecido como Lulinha. Para assumir a função, Carvalho terá de deixar o escritório de advocacia do qual faz parte. A escolha também ocorre em meio às discussões sobre mudanças no funcionamento do Judiciário. Lula busca um nome de sua confiança para dar sequência à reforma do setor, proposta que ganhou força após a crise envolvendo revelações de relações entre ministros da Corte e o banqueiro Daniel Vorcaro, do Banco Master. Grupo Prerrogativas articulou apoio à indicação A chegada de Carvalho ao ministério também foi defendida publicamente por integrantes da comunidade jurídica. Pouco mais de 70 advogados, defensores e procuradores assinaram uma carta encaminhada em apoio ao coordenador do Grupo Prerrogativas, coletivo fundado e liderado pelo advogado. Entre os signatários estão os criminalistas Antônio Carlos de Almeida Castro, conhecido como Kakay, e Roberto Podval. Este último já atuou na defesa de Daniel Vorcaro e também representa a empresária Roberta Luchsinger, amiga de Lulinha. Leia Também: POLÍTICA Futura ministra da Igualdade Racial promete ampliar combate ao racismo Futura ministra da Igualdade Racial promete ampliar combate ao racismo imagem POLÍTICA Deyvid Bacelar celebra escolha de Rui Costa e destaca compromisso com a Bahia Deyvid Bacelar celebra escolha de Rui Costa e destaca compromisso com a Bahia imagem NOVA MODALIDADE Salvador irá receber 1ª escada rolante urbana do Brasil em 2027 Salvador irá receber 1ª escada rolante urbana do Brasil em 2027 imagem No documento, os juristas destacaram a atuação de Carvalho à frente do grupo e sua capacidade de articulação entre profissionais do Direito. “Marco Aurélio demonstrou liderança e capacidade de articular profissionais de diferentes trajetórias em torno de compromissos comuns”. Criado em oposição à Operação Lava Jato, o Grupo Prerrogativas ganhou projeção durante o período em que Lula foi condenado por corrupção passiva e lavagem de dinheiro e permaneceu preso por 580 dias. Posteriormente, o coletivo também se posicionou contra o governo do ex-presidente Jair Bolsonaro (PL), além de apoiar as campanhas e a gestão petista. Ministério da Justiça terá atribuições reduzidas Carvalho deverá assumir uma estrutura diferente da atualmente existente. Com a aprovação da proposta de emenda à Constituição (PEC) e a criação do Ministério da Segurança Pública, parte das atribuições hoje concentradas na Justiça será transferida para a nova pasta, que ficará sob o comando do vice-presidente Geraldo Alckmin. O controle do sistema prisional, as políticas penais e as ações de combate ao crime estarão entre as responsabilidades do Ministério da Segurança Pública. A reorganização deixará a pasta da Justiça com um conjunto mais restrito de competências. Entre as atribuições que permanecerão sob responsabilidade de Carvalho estão a elaboração de propostas para a reforma do Judiciário, a defesa do consumidor, as políticas sobre drogas, as garantias constitucionais, a ordem econômica e a cooperação jurídica internacional. Outra estrutura que ficará sob sua gestão é a Agência Brasileira de Inteligência (Abin), recentemente transferida da Casa Civil para o Ministério da Justiça.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Lula deve anunciar Marco Aurélio de Carvalho como ministro da Justiça | Portal AZ",
+          "url": "https://www.portalaz.com.br/noticia/politica/101023/lula-deve-anunciar-marco-aurelio-de-carvalho-como-ministro-da-justica",
+          "dominio": "portalaz.com.br",
+          "data": "Thu, 24 Dec 2026 20:40:00 GMT",
+          "trecho": "Lula deve anunciar Marco Aurélio de Carvalho como ministro da Justiça Ele substituirá Wellington César Lima e Silva, atual titular da pasta. Redação, O presidente Luiz Inácio Lula da Silva (PT) deve anunciar, após o Natal, o advogado Marco Aurélio de Carvalho como novo ministro da Justiça para o quarto mandato, que começa em janeiro de 2027. Ele substituirá Wellington César Lima e Silva, atual titular da pasta. Marco Aurélio de Carvalho [...] O presidente do Senado, Davi Alcolumbre (União Brasil-AP), também manifestou oposição à indicação. Segundo informações divulgadas pelo Metrópoles, ele pretende comunicar a Lula que não receberá o futuro ministro caso a nomeação seja oficializada. Apesar das resistências, mais de 70 juristas e representantes de diferentes setores assinaram uma manifestação de apoio à escolha do advogado para comandar a pasta. Ministério da Justiça será dividido [...]",
+          "completo": "Lula deve anunciar Marco Aurélio de Carvalho como ministro da Justiça Ele substituirá Wellington César Lima e Silva, atual titular da pasta. Redação , O presidente Luiz Inácio Lula da Silva (PT) deve anunciar, após o Natal, o advogado Marco Aurélio de Carvalho como novo ministro da Justiça para o quarto mandato, que começa em janeiro de 2027. Ele substituirá Wellington César Lima e Silva, atual titular da pasta. Marco Aurélio de Carvalho A escolha já teria sido definida pelo presidente, mas o anúncio oficial deverá ocorrer somente em janeiro, segundo informações divulgadas pelo Poder360. Lula pretende apresentar os integrantes do novo governo gradualmente. - Participe do nosso grupo de WhatsApp - Participe do nosso grupo de Telegram - Confira os jogos e classificação dos principais campeonatos Marco Aurélio de Carvalho é coordenador do Grupo Prerrogativas, coletivo de advogados e juristas que ganhou projeção nacional por críticas à Operação Lava Jato. Ele também participou da coordenação da campanha de reeleição de Lula em São Paulo e integra o círculo de aliados próximos do presidente. O advogado atua ainda na defesa de Fábio Luís Lula da Silva, conhecido como Lulinha, filho mais velho do presidente. Para assumir o ministério, deverá deixar suas atividades no escritório de advocacia. Resistência à indicação A escolha de Marco Aurélio enfrenta resistência de integrantes do Supremo Tribunal Federal (STF) e de lideranças do Congresso Nacional. Entre os ministros que teriam ressalvas ao nome estão Alexandre de Moraes e Flávio Dino. O presidente do Senado, Davi Alcolumbre (União Brasil-AP), também manifestou oposição à indicação. Segundo informações divulgadas pelo Metrópoles, ele pretende comunicar a Lula que não receberá o futuro ministro caso a nomeação seja oficializada. Apesar das resistências, mais de 70 juristas e representantes de diferentes setores assinaram uma manifestação de apoio à escolha do advogado para comandar a pasta. Ministério da Justiça será dividido A chegada de Marco Aurélio ocorrerá em meio à reorganização da estrutura do governo federal. Lula pretende separar as atribuições do atual Ministério da Justiça e Segurança Pública, criando uma pasta exclusiva para a área de Segurança Pública, que ficará sob o comando do vice-presidente Geraldo Alckmin (PSB). Com a divisão, o Ministério da Justiça ficará responsável por áreas como defesa do consumidor, políticas sobre drogas, garantias constitucionais, cooperação jurídica internacional e reforma do Judiciário. A Agência Brasileira de Inteligência (Abin) também ficará vinculada à pasta. Já a nova estrutura de Segurança Pública concentrará atribuições relacionadas ao combate ao crime, ao sistema prisional e às políticas penais. Fonte: Com informações do Poder 360 Comente Aviso de leilão 23 e 24",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Em vitória do PT e da advocacia, Lula escolhe Marco Aurélio de Carvalho para o Ministério da Justiça – Brasil 247",
+          "url": "https://www.brasil247.com/brasil/lula-decide-escolher-marco-aurelio-para-o-ministerio-da-justica",
+          "dominio": "brasil247.com",
+          "data": "Wed, 23 Dec 2026 23:34:09 GMT",
+          "trecho": "247 – O presidente Luiz Inácio Lula da Silva (PT) escolheu o advogado Marco Aurélio de Carvalho para assumir o comando do Ministério da Justiça durante o quarto mandato do petista. A oficialização da escolha deve ocorrer somente em janeiro de 2027. A oficialização deve ocorrer nos próximos dias. O jurista tem se mantido em silêncio sobre a indicação, mas a notícia já está sendo confirmada. [...] A escolha para o Ministério da Justiça representa uma vitória do PT, que apoiou Marco Aurélio de forma praticamente unânime. A ida do jurista para a pasta significa também uma conquista de toda a advocacia, em razão das defesas das prerrogativas dos advogados por meio do Grupo Prerrogativas, coordenado por ele. [...] Com experiência e bom trânsito no Poder Judiciário, Marco Aurélio de Carvalho tem um de seus apoios mais importantes, que é o do ministro Gilmar Mendes, decano do Supremo Tribunal Fe",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Marco Aurélio de Carvalho será ministro da Justiça no quarto mandato de Lula | Diário da Região",
+          "url": "https://www.diariodaregiao.com.br/m/marco-aurelio-de-carvalho-sera-ministro-da-justica-no-lula-4.1796265041405",
+          "dominio": "diariodaregiao.com.br",
+          "data": "Thu, 24 Dec 2026 03:00:00 GMT",
+          "trecho": "Política Marco Aurélio de Carvalho será ministro da Justiça no Lula 4 Advogado do grupo Prerrogativas defende Fábio Luís, o Lulinha, filho do presidente Marco Aurélio: apoio de advogados, defensores e procuradores O presidente Luiz Inácio Lula da Silva escolheu o advogado Marco Aurélio de Carvalho para assumir o Ministério da Justiça no próximo mandato que começa em 2027. Carvalho defende Fábio Luís Lula da Silva, o Lulinha, filho do presidente. [...] Na Casa Civil, o presidente confirmou Camilo Santana (PT-CE), que já era dado como certo no cargo há um mês. A lista também inclui os deputados federais Guilherme Boulos (PT-SP), na Secretaria-Geral da Presidência, e Reginaldo Lopes (PT-MG), que chefiará a Secretaria de Comunicação Social. [...] Lula também definiu novas estruturas em sua Esplanada, como o Ministério dos Direitos e Proteção à Pessoa Idosa, que será comandado pela deputada f",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Lula escolhe Marco Aurélio para assumir o Ministério da Justiça",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWEVtRWlwT0NTNExnN2dIYi1wYURSUXMyX3NOX0p5Y0tGdnc3bU5fNGQ0QjlNNGJSNjFkbGp0N3hsU0lvQkVuVWxRSkxyNUdqZHlHdTF0dHFYZG5tX2xHSHhQUVVhSVZPNTB6Uzk2UEp1bFFUUldwb1VtZDR6a29xV2ZfYVMtVVo2N3U3M0VXdDhHUC1ZMmVDOFU1cUpVQms2WTRacGwyOWtFdw?oc=5",
+          "dominio": "poder360.com.br",
+          "data": "2026-12-29",
+          "trecho": "Lula escolhe Marco Aurélio para assumir o Ministério da Justiça",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Saiba quem é Marco Aurélio de Carvalho, escolhido por Lula para o Ministério da Justiça",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNm5vaWJCdmd3Q1ROTEhJSmNYWlVwRHo0RzIzUlFOajdPSnJkZ1ZFOW5Ca2VaeTY5MUQ5YnNrTUxRZTBHWWo3dXo3aU5UdXg2MzlYWDhmdDlJUWd4VlJUbmpLSXRBdnk3eGI1SWpBNmx6MW13elRwc2JnRENuRmZNRkVnSElZU0Z0LV9NUWdtdHJmWlhpQnk3WUJaaEF0aVBiOXFSdFlVcXVnOW91VVVlNGpTcW1UellMMGc?oc=5",
+          "dominio": "jota.info",
+          "data": "2026-12-29",
+          "trecho": "Saiba quem é Marco Aurélio de Carvalho, escolhido por Lula para o Ministério da Justiça",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Ministros do STF criticam Marco Aurélio Carvalho como escolha de Lula para o Ministério da Justiça",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcnlkQk54dVQ1R0stdE1YOXZLQm1WT1p5UVJaalZaOHI2c1JtaXlIdHBGWHFYQ01zNjA4clZqSWxWMWp3NHlic1pUY2h6dHJaSmRCS2xSNG5tWnZ4dG02OUJCTTlyLTRrUGJuTFNIQldtZlV6UUhlVkZTVnNWWFhScVByYmxEdWh4OTlYQi1URmRoQV9FTW1kMkNJc1R3QlY0Z2FXbllRNEdUR2kxRjNvdmhyU1Jkb01tMVdoMVJFMzVfV19xOGQ4UnBTeHh1S3cyN1NwVWRjYXN2cml1c09yQlREVFRKY3lqeVlsMUF3?oc=5",
+          "dominio": "cnnbrasil.com.br",
+          "data": "2026-12-29",
+          "trecho": "Ministros do STF criticam Marco Aurélio Carvalho como escolha de Lula para o Ministério da Justiça",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Cotado para o Ministério da Justiça, Marco Aurélio Carvalho terá desafio de articular reforma do Judiciário se assumir pasta",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQU3VFaGNsNlNlR3R3bjI5cHpZeHN0QldpSktyMnYxLTA5Sy1XdGJlM1VaSEY2U0hxNURqaDJKX0g5aTlyckJiSXRidHN1TWhGTk9Zbm5DN0hkRGExMWRfWjhBWDJBMnhUMUdFNHNDQzRKLXZEaEVZdnJpc2FaLVhlakowMnJnOXRsLTlfb3pVQm1pY0ViNzc3MGpxY1pYUzlsSTNzMWdwWDRRUHpaVFVZWkJab3FQbFRoYUVSSm5sQ3A1NGtRcy1uSE5SZEkyV0l1bGxuNUZwWFZjU1lENmNQdnZhb1JyWU5LQmU4dTdwN01Ba0t4NGpKX3RHcTlQSTFyRFpwVFNYbTFXTVdmUGdIY213Z0lSeHc5Wk5N0gGqAkFVX3lxTE05YTFNcDlxZnQyYVlEbDhsdEdTdFRQWGxpWGhDTVRHNERZT01PZFk0bnJVNF8zRzJHeW45VzNpWVNHam94a0NzMWFqUzVhck81NkRZU29FLTVWWm0wVm9aU0Fidk1PSy1aUlNjcW5zODJXbDU3RnFaSk1fek1mX2wtOVBMM00yTEI4UFdXWS1MM05zcXJIQkhYTXB1RWdoTHM1eVpfR1dPd1NzejBvRVE3MGd2M0hJMVlveHlLdXh6ODBUWjc5aVNpekotd0JZU3BHVjIzbXlZcW9yT1JFQ2huZDlHdzJ2NTQ3NnJzTnRYWHpJcjRzT1M4WjZEbWMxVFhnMVU5S3l6QjhpUzVycGhIcmdtNXU0RzNGNkgyYkZNNTVQZ0NpN2M5OFE?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-29",
+          "trecho": "Cotado para o Ministério da Justiça, Marco Aurélio Carvalho terá desafio de articular reforma do Judiciário se assumir pasta",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Mais de 60 contas recém-criadas em plataforma apostaram em ataque dos EUA a Cuba horas antes de ação militar, diz empresa",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOZDlRSGRqQnNFWC0tNlpZd0stbVdoU2xlTGp2NE0xWWFrWWhRaVNWM1RvaW9vcS1QS3dlSmpWOWh3OHJScV9na1dDelQxQUpBWmdOc0lzOEtHdHF1SjFtS2RYZ1dEczNsbVZObHZhamZtQmQxa3NZN0JkMTAxOXNOQ1NxSzNlQnpTNlRNdWsxQTYwSnpLdGs2d0pGQkxBRXl0ZlhTSWxqenN1OUlvOUR1YnZzZ1Bzd1JCckh6dnllOWhmcFg0aHNlT0IyOXlkNk5CSTlkR0xuWTVCV0s3eGxQU3NsVXhQTHpyUE5WVjh0QjZmaWZwVGVzYk1hc3VxWkMzUHfSAZACQVVfeXFMUFI4c01qbmFjZ2dHYzdnYzlCVDctV1BLY2VOdTkxbUg5WmpaNG45SWRwRW5JeU1XanFlVmsyc29STUxLMVk1TVlabzZzSy1aMENBM1lPenBqYldTTXZic2wzM0ZuUEZJR1ZPNUNNLXRyanlFaDNUb1ZPMGdnb0pWcnlackxmMGdqSk93VGVhTTM4aWV5ZUlQdkMxSmxQa0k3RXlfTl9PNGo3RGJKYkxVUUxPSUUtSlVFVS05NXBkWEFiSWdzNUlHdjhqc01LWFNKTkZvd013MjIzcXlyUjdOYzhzOXdxLVpXUjFwYjIxRTZJeklxLWh1UGJwbHowbWM4MldZcXpPU2l1LXN1c1VfSFY?oc=5",
+      "assunto": "Contas em plataforma apostaram em ataque dos EUA a Cuba antes da ação",
+      "editoria": "mundo",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Mais de 60 contas recém-criadas na plataforma Polymarket apostaram em um ataque dos EUA a Cuba horas antes da ação militar, segundo relatório da empresa de análise BETINT.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9
+            ],
+            "independentes": 7,
+            "oficial": false,
+            "veiculos": [
+              "sapo.pt",
+              "revistaforum.com.br",
+              "gate.com",
+              "g1",
+              "tvsimbrasil.com.br",
+              "investing.com",
+              "observador.pt"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Os utilizadores das 61 contas apostaram cerca de 17 mil dólares, com ganhos potenciais que ascendiam a aproximadamente 143 mil dólares.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "sapo.pt",
+              "revistaforum.com.br",
+              "gate.com"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Muitas destas contas foram abertas menos de uma hora antes de efetuarem a primeira aposta.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "sapo.pt",
+              "revistaforum.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O Departamento de Defesa dos Estados Unidos recusou comentar as conclusões da investigação por se tratar de um relatório de uma entidade não oficial.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "sapo.pt",
+              "revistaforum.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "A Polymarket declarou que cumpre a lei e que dispõe de mecanismos para detetar transações baseadas em informação privilegiada, colaborando com as autoridades.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "sapo.pt",
+              "revistaforum.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Segundo a empresa de análise BETINT, 61 contas recém-criadas na plataforma de apostas Polymarket apostaram na possibilidade de um ataque militar dos Estados Unidos a Cuba pouco antes da operação.",
+        "ressalvas": "Trata-se de um relatório de uma empresa privada de análise (BETINT); o vazamento de informação confidencial ainda não foi oficialmente comprovado por autoridades governamentais.",
+        "lados": "",
+        "data_do_fato": "28/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas matérias e fontes jornalísticas com base em relatório divulgado recentemente.",
+        "ajustes": [
+          "rebaixei \"Os utilizadores das 61 contas apostaram cerca de 1…\" (só 0 veículo reconhecido entre sapo.pt, revistaforum.com.br, gate.com)",
+          "rebaixei \"Muitas destas contas foram abertas menos de uma ho…\" (só 0 veículo reconhecido entre sapo.pt, revistaforum.com.br)",
+          "rebaixei \"O Departamento de Defesa dos Estados Unidos recuso…\" (só 0 veículo reconhecido entre sapo.pt, revistaforum.com.br)",
+          "rebaixei \"A Polymarket declarou que cumpre a lei e que dispõ…\" (só 0 veículo reconhecido entre sapo.pt, revistaforum.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Quem sabia do ataque a Cuba? Dezenas de apostas levantam suspeitas de acesso a informação confidencial - 24 Notícias",
+          "url": "https://24noticias.sapo.pt/atualidade/artigos/quem-sabia-do-ataque-a-cuba-dezenas-de-apostas-levantam-suspeitas-de-acesso-a-informacao-confidencial",
+          "dominio": "24noticias.sapo.pt",
+          "data": "Tue, 29 Dec 2026 12:51:14 GMT",
+          "trecho": "Dezenas de contas recentemente criadas na plataforma de apostas Polymarket terão antecipado o ataque militar dos Estados Unidos a Cuba, levantando suspeitas sobre a eventual utilização de informação militar confidencial para obter benefícios financeiros. Segundo investigação da BETINT, empresa especializada na análise do setor das apostas, foram identificadas 61 contas com comportamentos considerados suspeitos. [...] Muitas destas contas foram abertas menos de uma hora antes de efetuarem a primeira aposta, que, em vários casos, terá sido também a única. No conjunto, os utilizadores destas 61 contas terão apostado cerca de 17 mil dólares na possibilidade de uma intervenção militar norte-americana em Cuba. Na manhã de segunda-feira, os ganhos potenciais ascendiam a aproximadamente 143 mil dólares. Vários apostadores terão conseguido levantar os ganhos antes de a plataforma encerrar a apost",
+          "completo": "Dezenas de contas recentemente criadas na plataforma de apostas Polymarket terão antecipado o ataque militar dos Estados Unidos a Cuba, levantando suspeitas sobre a eventual utilização de informação militar confidencial para obter benefícios financeiros. Segundo investigação da BETINT, empresa especializada na análise do setor das apostas, foram identificadas 61 contas com comportamentos considerados suspeitos. Muitas destas contas foram abertas menos de uma hora antes de efetuarem a primeira aposta, que, em vários casos, terá sido também a única. No conjunto, os utilizadores destas 61 contas terão apostado cerca de 17 mil dólares na possibilidade de uma intervenção militar norte-americana em Cuba. Na manhã de segunda-feira, os ganhos potenciais ascendiam a aproximadamente 143 mil dólares. Vários apostadores terão conseguido levantar os ganhos antes de a plataforma encerrar a aposta. “O comportamento de apostas analisado na nossa investigação é compatível com transações baseadas em segredos de segurança nacional e deve ser investigado até às últimas consequências”, afirmou a BETINT, numa publicação no seu blogue. A confirmarem-se as suspeitas, o episódio poderá constituir mais um caso de aproveitamento de informação militar confidencial para obtenção de ganhos financeiros, suscitando preocupações tanto sobre a utilização de informação privilegiada como sobre a segurança nacional. Polymarket garante ter mecanismos para detetar apostas suspeitas À Reuters, um porta-voz da plataforma garantiu que a empresa cumpre a legislação e defendeu que a imposição de restrições às apostas sobre acontecimentos geopolíticos não impede conflitos nem elimina a instabilidade económica que estes provocam. O Departamento de Defesa dos Estados Unidos recusou comentar as conclusões da investigação, por se tratar de um relatório elaborado por uma entidade não oficial. A Polymarket assegura que dispõe de mecanismos destinados a identificar e impedir transações baseadas em informação privilegiada e que colabora com as autoridades e entidades reguladoras, nomeadamente através da denúncia de contas suspeitas. A empresa garante ainda que impede os utilizadores norte-americanos de acederem à sua plataforma offshore não regulamentada, na qual foram realizadas as apostas em causa. Em Portugal, a Polymarket encontra-se bloqueada desde o início de 2026, por decisão do Serviço de Regulação e Inspeção de Jogos, devido à ausência de uma licença para operar no país.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Polymarket. Contas apostaram no ataque a Cuba minutos antes",
+          "url": "https://sapo.pt/artigo/polymarket-contas-apostaram-no-ataque-a-cuba-minutos-antes-6b336c018a37cc8e25a0d9c2",
+          "dominio": "sapo.pt",
+          "data": "Tue, 29 Dec 2026 08:13:25 GMT",
+          "trecho": "Polymarket. Contas apostaram no ataque a Cuba minutos antes - Tensões geopolíticas internacionais despertam interesse em apostas na Polymarket, com contas criando apostas antes do ataque dos EUA a Cuba. - A BETINT identificou 61 contas suspeitas, apostando cerca de 17 mil dólares na possibilidade do ataque, com potenciais ganhos de 143 mil dólares. - O Polymarket nega irregularidades, afirmando cumprir a lei, enquanto o Departamento de Defesa dos EUA não comenta o relatório da BETINT. [...] Partilhar Dezenas de contas recém-criadas no site de apostas Polymarket terão feito apostas de que iria haver um ataque militar dos EUA a Cuba, pouco antes de este ocorrer, obtendo ganhos potenciais elevados. A conclusão é de uma empresa de análise, a BETINT, que identificou 61 contas com atividade considerada suspeita na plataforma que foi bloqueada em Portugal. [...] No total, as 61 contas terão apo",
+          "completo": "Polymarket. Contas apostaram no ataque a Cuba minutos antes Polymarket. Contas apostaram no ataque a Cuba minutos antesCréditos:SOPA Images/LightRocket via Gett Saiba mais. Conteúdo Esta voz foi gerada com recurso a inteligência artificial, a partir do resumo do artigo original. Embora esta tecnologia tenha sido concebida para ser útil e precisa, pode conter erros. Feedback Se consideras que o áudio não está claro ou não reflete bem o conteúdo, envia o teu feedback. A tua opinião é importante para ajudar a melhorar esta funcionalidade! - Tensões geopolíticas internacionais despertam interesse em apostas na Polymarket, com contas criando apostas antes do ataque dos EUA a Cuba. - A BETINT identificou 61 contas suspeitas, apostando cerca de 17 mil dólares na possibilidade do ataque, com potenciais ganhos de 143 mil dólares. - O Polymarket nega irregularidades, afirmando cumprir a lei, enquanto o Departamento de Defesa dos EUA não comenta o relatório da BETINT. Saiba mais. Conteúdo Este resumo foi criado com recurso a inteligência artificial. Embora esta tecnologia tenha sido concebida para ser útil e precisa, pode conter erros ou não captar todas as nuances importantes do artigo. Feedback Se consideras que o resumo não está claro ou não reflete bem o conteúdo, envia o teu feedback. A tua opinião é importante para ajudar a melhorar esta funcionalidade! Partilhar Várias contas criadas no site de apostas Polymarket apostaram que haveria um ataque militar dos EUA em Cuba, levantaram os ganhos e foram fechadas, denuncia uma empresa de análise deste setor. Acompanhe aqui a atualidade sobre as tensões geopolíticas internacionais Dezenas de contas recém-criadas no site de apostas Polymarket terão feito apostas de que iria haver um ataque militar dos EUA a Cuba, pouco antes de este ocorrer, obtendo ganhos potenciais elevados. A conclusão é de uma empresa de análise, a BETINT, que identificou 61 contas com atividade considerada suspeita na plataforma que foi bloqueada em Portugal. Segundo a BETINT, muitas destas contas foram criadas menos de uma hora antes de realizarem a primeira e, em vários casos, única aposta. Uma delas terá sido aberta menos de duas horas antes do ataque e apostou 1.127 dólares, apenas 70 minutos antes de o Presidente norte-americano, Donald Trump, anunciar a operação. No total, as 61 contas terão apostado cerca de 17 mil dólares na possibilidade de um ataque dos EUA a Cuba. De acordo com a empresa, no início de segunda-feira os ganhos potenciais ascendiam a aproximadamente 143 mil dólares. Vários utilizadores terão levantado os ganhos antes de o Polymarket fechar essa aposta. “O comportamento de apostas analisado na nossa investigação é compatível com transações baseadas em segredos de segurança nacional e deve ser investigado até às últimas consequências”, afirmou a BETINT numa publicação no seu blogue. A confirmarem-se, as suspeitas juntam-se a outros episódios recentes em que outros apostadores podem ter conseguido tirar benefícios de eventual informação militar confidencial, o que não só lança receios de abuso de informação privilegiada como levanta preocupações sobre eventuais riscos para a segurança nacional. Contactado pela Reuters, o Polymarket não respondeu diretamente a estas alegações em específico. Um porta-voz afirmou, contudo, que a empresa cumpre a lei e defendeu que restringir as apostas geopolíticas não impede conflitos nem elimina a volatilidade económica que estes provocam. Já o Departamento de Defesa dos EUA recusou comentar, dado que se trata de um relatório produzido por uma entidade não oficial (a BETINT). O site está bloqueado em Portugal, desde o início deste ano, depois de ter sido banido pelo Serviço de Regulação e Inspeção de Jogos devido à falta de licença para operar. Este caso denunciado pela BETINT surge depois de um júri norte-americano ter considerado um militar das forças especiais, Gannon Van Dyke, culpado de fraude eletrónica relacionada com apostas no Polymarket sobre a captura do líder venezuelano Nicolás Maduro, em janeiro. O júri absolveu-o, porém, das acusações relacionadas com utilização de informação privilegiada. O Polymarket garante ter mecanismos para detetar e impedir transações com informação privilegiada e acrescenta que coopera com as autoridades e entidades reguladoras, incluindo através da denúncia de contas suspeitas. A empresa assegura, também, que bloqueia o acesso de utilizadores norte-americanos à sua plataforma offshore não regulamentada, onde foram realizadas as apostas em causa.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Apostas em cima da hora no Polymarkt sobre ataque a Cuba geram suspeitas nos EUA - Revista Fórum",
+          "url": "https://revistaforum.com.br/global/apostas-polymarkt-ataque-cuba-suspeitas",
+          "dominio": "revistaforum.com.br",
+          "data": "Mon, 28 Dec 2026 18:24:13 GMT",
+          "trecho": "Por: Henrique RodriguesPublicado: 28/12/2026 - às 15h24 5 min de leitura Covardia lucrativa Apostas em cima da hora no Polymarkt sobre ataque a Cuba geram suspeitas nos EUA Muitas contas foram geradas nos momentos que antecederam a ação. Todas elas fizeram apostas únicas bem na hora que Trump autorizava o bombardeio Adicionar aos Favoritos no Google Trump Rubio Hegseth [...] Um relatório divulgado pela empresa de análise BETINT lançou um alerta grave sobre possíveis vazamentos de inteligência em Washington ao identificar dezenas de perfis criados de última hora que previram, com precisão cirúrgica, o bombardeio autorizado pelo presidente Donald Trump contra o território cubano. O levantamento aponta que 61 novas contas foram abertas na plataforma offshore com um único propósito: apostar na iminência de uma ofensiva militar dos EUA contra Cuba. [...] No total, o grupo injetou cerca de US$",
+          "completo": "Por: Henrique RodriguesPublicado: 28/12/2026 - às 15h24 5 min de leitura Covardia lucrativa Apostas em cima da hora no Polymarkt sobre ataque a Cuba geram suspeitas nos EUA Muitas contas foram geradas nos momentos que antecederam a ação. Todas elas fizeram apostas únicas bem na hora que Trump autorizava o bombardeio Adicionar aos Favoritos no Google Trump Rubio Hegseth Enquanto jatos F-35 norte-americanos se preparavam para despejar bombas sobre o porto de Havana, em Cuba, na madrugada desta segunda-feira (28), uma movimentação silenciosa e altamente lucrativa já acontecia longe dos radares militares, nos servidores da plataforma de previsões Polymarket. Um relatório divulgado pela empresa de análise BETINT lançou um alerta grave sobre possíveis vazamentos de inteligência em Washington ao identificar dezenas de perfis criados de última hora que previram, com precisão cirúrgica, o bombardeio autorizado pelo presidente Donald Trump contra o território cubano. O levantamento aponta que 61 novas contas foram abertas na plataforma offshore com um único propósito: apostar na iminência de uma ofensiva militar dos EUA contra Cuba. O padrão de comportamento acendeu o sinal vermelho entre especialistas em segurança. Grande parte desses perfis registrou sua primeira e exclusiva operação menos de uma hora após o cadastro no site. Em um dos casos mais emblemáticos detalhados pela investigação, um usuário criou a conta a menos de duas horas do início do ataque e aplicou US$ 1.127 exatamente 70 minutos antes do anúncio oficial da Casa Branca. No total, o grupo injetou cerca de US$ 17 mil em previsões favoráveis à ação armada. Com a confirmação do bombardeio, o retorno potencial estimado no início da manhã já beirava os US$ 143 mil, uma multiplicação superior a oito vezes o valor investido em questão de minutos. Chamou a atenção dos analistas também a pressa em garantir o lucro: diversas dessas contas realizaram o saque antecipado dos recursos antes mesmo que a própria Polymarket encerrasse e liquidasse oficialmente o mercado. Diante das evidências, a BETINT não poupou críticas ao cenário revelado pelos dados e cobrou apuração rigorosa das autoridades competentes. Em comunicado publicado em seu blog, a empresa afirmou que o padrão identificado em sua análise é compatível com a negociação ilegal de segredos de segurança nacional e defendeu que o episódio seja investigado em sua totalidade. O caso expõe uma vulnerabilidade crescente que vai além da especulação financeira e atinge o coração do aparelho militar norte-americano. A transformação de operações bélicas e decisões geopolíticas de alto risco em ativos negociáveis na internet cria um incentivo direto para o vazamento de informações confidenciais por agentes com acesso privilegiado a planos de defesa. O episódio desta segunda-feira não é um caso isolado, o que amplia a pressão sobre o governo de Donald Trump e sobre os órgãos de inteligência num momento de escalada militar unilateral dos EUA em diversas frentes. A suspeita de que o mercado de previsões esteja servindo de balcão de negócios para segredos militares já rendeu desdobramentos concretos na Justiça norte-americana recentemente. Em janeiro, um júri condenou o soldado das forças especiais Ganon van Dyke por fraude eletrônica em um caso diretamente ligado a apostas na mesma Polymarket. O militar havia lucrado ao apostar na operação que resultou na captura do presidente venezuelano Nicolás Maduro, ação que também gerou fortes críticas internacionais contra Washington. Embora van Dyke tenha sido absolvido da acusação específica de uso de informações privilegiadas, a condenação por fraude acendeu o alerta sobre o alcance da plataforma dentro das próprias Forças Armadas. Diante da nova denúncia envolvendo o bombardeio em Havana, o silêncio predominou entre os envolvidos diretos. Procurada, a Polymarket não respondeu imediatamente aos pedidos de posicionamento. Já o Departamento de Defesa dos EUA adotou uma postura evasiva, limitando-se a declarar que não comenta pesquisas ou relatórios produzidos por organizações externas. Historicamente, a plataforma tem tentado se blindar das críticas argumentando que mantém mecanismos robustos de detecção e prevenção contra o uso de informações privilegiadas, além de colaborar com forças policiais e órgãos reguladores, inclusive encaminhando registros de contas suspeitas às autoridades. A empresa também sustenta que bloqueia o acesso de cidadãos norte-americanos à sua versão offshore, não regulamentada nos EUA, que foi exatamente o ambiente onde as apostas sobre o ataque a Cuba foram registradas nesta segunda-feira. No entanto, a eficácia dessas barreiras já vinha sendo questionada em Washington. Em outubro deste ano, a agência Reuters revelou que a Commodity Futures Trading Commission (CFTC) abriu uma investigação para apurar se a Polymarket violou um acordo firmado em 2022 que proibia explicitamente a plataforma de permitir o acesso de usuários localizados em território norte-a",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "61 novas contas da Polymarket apostaram ~$17K em um ataque dos EUA a Cuba antes do ataque; pagamento esperado: US$ 143 mil | Gate News",
+          "url": "https://www.gate.com/pt-br/news/detail/61-new-polymarket-accounts-bet-17k-on-us-strike-on-cuba-before-attack-26550925",
+          "dominio": "gate.com",
+          "data": "Tue, 29 Dec 2026 00:53:43 GMT",
+          "trecho": "Soft Staking Ganhe recompensas com stakings flexíveis Centro de riqueza VIP 9% APR em USDT por tempo limitado Fundo Quantitativo Estratégias quant de alto nível tag GUSD Retornos confiáveis de RWAs do Tesouro Empréstimo de criptomoedas Sem taxa Penhore uma criptomoeda para pegar outra emprestado Centro de empréstimos Centro de empréstimos integrado Praça Compartilhe ideias e descubra opiniões em alta Live Análise especializada em tempo real moments live Bate-papo",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Novas contas apostaram em ataque dos EUA a Cuba dias antes de ação militar, mostra relatório | Gate News",
+          "url": "https://www.gate.com/pt-br/news/detail/new-accounts-bet-on-us-strike-on-cuba-days-before-military-action-report-26562666",
+          "dominio": "gate.com",
+          "data": "Tue, 29 Dec 2026 13:41:09 GMT",
+          "trecho": "Pagar com USD USD Compra e venda Hot Visa, Mastercard, SEPA e mais P2P Sem taxa Negociação flexível e sem taxas Cartão da Gate Pague com criptomoedas no mundo todo Lançamento CandyDrop Colete candies para ganhar airdrops Launchpool Staking rápido, ganhe novos tokens em potencial HODLer Airdrop Possua GT em hold e ganhe airdrops massivos de graça Gate IPOs Desbloqueie o acesso completo a IPO de ações globais Investimento Soft Staking [...] Ganhe recompensas com stakings flexíveis Centro de riqueza VIP 3.9% APR em USDT por tempo limitado Fundo Quantitativo Estratégias quant de alto nível tag GUSD Retornos confiáveis de RWAs do Tesouro Empréstimo de criptomoedas Sem taxa Penhore uma criptomoeda para pegar outra emprestado Centro de empréstimos Centro de empréstimos integrado Praça Compartilhe ideias e descubra opiniões em alta Live Análise especializada em tempo real moments live Bate-papo ",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Mais de 60 contas recém-criadas em plataforma apostaram em ataque dos EUA a Cuba horas antes de ação militar, diz empresa",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOZDlRSGRqQnNFWC0tNlpZd0stbVdoU2xlTGp2NE0xWWFrWWhRaVNWM1RvaW9vcS1QS3dlSmpWOWh3OHJScV9na1dDelQxQUpBWmdOc0lzOEtHdHF1SjFtS2RYZ1dEczNsbVZObHZhamZtQmQxa3NZN0JkMTAxOXNOQ1NxSzNlQnpTNlRNdWsxQTYwSnpLdGs2d0pGQkxBRXl0ZlhTSWxqenN1OUlvOUR1YnZzZ1Bzd1JCckh6dnllOWhmcFg0aHNlT0IyOXlkNk5CSTlkR0xuWTVCV0s3eGxQU3NsVXhQTHpyUE5WVjh0QjZmaWZwVGVzYk1hc3VxWkMzUHfSAZACQVVfeXFMUFI4c01qbmFjZ2dHYzdnYzlCVDctV1BLY2VOdTkxbUg5WmpaNG45SWRwRW5JeU1XanFlVmsyc29STUxLMVk1TVlabzZzSy1aMENBM1lPenBqYldTTXZic2wzM0ZuUEZJR1ZPNUNNLXRyanlFaDNUb1ZPMGdnb0pWcnlackxmMGdqSk93VGVhTTM4aWV5ZUlQdkMxSmxQa0k3RXlfTl9PNGo3RGJKYkxVUUxPSUUtSlVFVS05NXBkWEFiSWdzNUlHdjhqc01LWFNKTkZvd013MjIzcXlyUjdOYzhzOXdxLVpXUjFwYjIxRTZJeklxLWh1UGJwbHowbWM4MldZcXpPU2l1LXN1c1VfSFY?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-30",
+          "trecho": "Mais de 60 contas recém-criadas em plataforma apostaram em ataque dos EUA a Cuba horas antes de ação militar, diz empresa",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Por que 61 contas apostaram no ataque a Cuba antes do anúncio",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNkY0X2xUMXdQZU41am91Zm9WbFQyRWMzM0FmTVgtZ05PR182dTN0S1VnTWZiOUZ1aVc1bVowUW1CMXNYeVBEalBSNXRvLXdiWVBiMk52TmwyN1FiOXZ1OXpqTmt1QzQ5WGV6Rkd5WjRDTW1FR2ZtSkFzSF9oeUVUcHVLSjdKUzJUcXRYYjNURWZGRzRTVjY2bTJpN3ItYjJKaFZ0cjlHS3VtQUtoR3FCbGNwYkZnUQ?oc=5",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "2026-12-30",
+          "trecho": "Por que 61 contas apostaram no ataque a Cuba antes do anúncio",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Apostas suspeitas no ataque a Cuba são sinalizadas no Polymarket",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNazNpV3lMY1RHZFhtOU8tMkhOYXdwQTJienZSZHc0bEFTb1UtckZBSm1RU2Vnbi1TcmlRd01ibHZabGhESzd1MjN0aldfamNzTnkxcHJIRVlERkNhSmdDN2lyOF9ZdXVJQmRXbWdkZm1kcTdpbXp6SmxDOVFORFJNUXg2VDBFdEM4S3BXOS1GSmM1cWZsZ1gwSzdJcWVBVzZwYnVOWUhsNGJMWVg5alFiWGNtN19jZw?oc=5",
+          "dominio": "br.investing.com",
+          "data": "2026-12-28",
+          "trecho": "Apostas suspeitas no ataque a Cuba são sinalizadas no Polymarket",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Contas recém-criadas na Polymarket terão apostado em ataque dos EUA a Cuba antes da operação militar",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOEhxczFBQndoVTNUR3RLTDZaeWhLdEliVVFTcUpIQkFzVHBzX0xFOFNTdWlkaDRLN3JRYm9wVDdUb0dUQmNoeWdYelJSamRqa2ktejhkdXhvU05oeVAzNERXaWZYTmtrNmFXSHZmWVdCUUFFZklyQm5wdXhkN2FpYXlhT3p5SWoxelR3ZUFGak55cHdQNHA0S3RhUUl2dGRuUGRKcDJrbGNiY01hM2NubGNITE0zcFpLNmxrZ3NvLThiVDdrWUZrd29KVjRENGM?oc=5",
+          "dominio": "observador.pt",
+          "data": "2026-12-29",
+          "trecho": "Contas recém-criadas na Polymarket terão apostado em ataque dos EUA a Cuba antes da operação militar",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Mega da Virada chega a um bilhão de reais.",
+    "gancho_tela": "Mega da Virada: R$ 1 bilhão",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Atenção: o prêmio da Mega da Virada subiu e foi estimado em um bilhão de reais. As apostas individuais podem ser feitas até as vinte e duas horas de trinta e um de dezembro.",
+        "tela": "Mega da Virada: R$ 1 bilhão",
+        "editoria": "Brasil",
+        "destaque": "R$ 1 bi",
+        "imagens": [
+          "brazilian lottery ticket",
+          "lottery machine with balls"
+        ],
+        "imagem_ia": "a lottery ticket in Brazil with a Brazilian Real currency symbol and festive New Year lights in the background, close up",
+        "imagem_mostra": "volante de aposta da Mega da Virada no Brasil, nos dias de hoje",
+        "imagem_evita": "loteria dos Estados Unidos, Powerball, dólares americanos",
+        "contexto": "de prêmio estimado na Mega da Virada",
+        "imagem_prompt": "brazilian lottery ticket"
+      },
+      {
+        "noticia": 2,
+        "fala": "E tem mais: o prazo para o saque do abono salarial do PIS-Pasep de dois mil e vinte e seis termina nesta quarta-feira. Mais de duzentos e sessenta e três milhões de reais ainda não foram sacados.",
+        "tela": "Prazo do PIS-Pasep termina hoje",
+        "editoria": "economia",
+        "destaque": "R$ 263 mi",
+        "imagens": [
+          "smartphone banking app screen",
+          "brazilian real banknotes"
+        ],
+        "imagem_ia": "a smartphone screen showing a banking application with a cash deposit icon, on a wooden table, soft indoor lighting",
+        "imagem_mostra": "aplicativo de banco em smartphone no Brasil nos dias de hoje",
+        "imagem_evita": "caixa eletrônico antigo, extrato impresso em papel de farmácia",
+        "contexto": "não sacados do abono salarial",
+        "imagem_prompt": "smartphone banking app screen"
+      },
+      {
+        "noticia": 3,
+        "fala": "Olha só: o Ministério da Saúde alerta que o uso de antidepressivos e remédios para pressão exige cuidado redobrado na onda de calor extremo que atinge novecentos e cinquenta e três municípios.",
+        "tela": "Alerta de calor e remédios",
+        "editoria": "saúde e ciência",
+        "destaque": "953 municípios",
+        "imagens": [
+          "thermometer showing high temperature",
+          "medication pills on a table"
+        ],
+        "imagem_ia": "a digital thermometer showing a high temperature reading next to a glass of water on a table, sunny day light",
+        "imagem_mostra": "termômetro marcando temperatura alta no Brasil em dias de calor",
+        "imagem_evita": "neve, casacos de inverno, termômetro em graus Fahrenheit",
+        "contexto": "sob alerta de calor extremo do ministério",
+        "imagem_prompt": "thermometer showing high temperature"
+      },
+      {
+        "noticia": 5,
+        "fala": "Na política: o presidente Luiz Inácio Lula da Silva escolheu o advogado Marco Aurélio de Carvalho para comandar o Ministério da Justiça a partir de dois mil e vinte e sete.",
+        "tela": "Novo ministro da Justiça",
+        "editoria": "política",
+        "destaque": "Marco Aurélio",
+        "imagens": [
+          "brazilian national congress building",
+          "brasilia federal capital city"
+        ],
+        "imagem_ia": "the facade of a government ministry building in Brasilia with the Brazilian flag in front, sunny day",
+        "imagem_mostra": "prédio oficial em Brasília, nos dias de hoje",
+        "imagem_evita": "Casa Blanca, Capitólio dos Estados Unidos",
+        "contexto": "escolhido para o Ministério da Justiça",
+        "imagem_prompt": "brazilian national congress building"
+      }
+    ],
+    "titulo": "Mega da Virada atinge um bilhão de reais | Giro 60",
+    "descricao": "Confira as principais notícias desta manhã de terça-feira, incluindo o prêmio recorde da Mega da Virada e o fim do prazo do PIS-Pasep.",
+    "pergunta": "Você já fez sua aposta para a Mega da Virada? 👇",
+    "hashtags": [
+      "megadavirada",
+      "economia",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 66,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-30T08:37:27.422Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-30T08:43:53.890Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-30T08:44:45.740Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-30T08:45:38.766Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-30T08:45:38.769Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-30T08:45:38.770Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (1 problema)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-30T08:45:38.766Z"
+  },
+  "versao": 3,
+  "redator": {
+    "corrigiu": [],
+    "recusou": [],
+    "barrou": [],
+    "avisos": [],
+    "em": "2026-12-30T08:45:38.766Z",
+    "vez": 1
+  },
+  "aprovada_em": "2026-12-30T08:45:38.769Z",
+  "producao_pedida": "2026-12-30T08:45:38.769Z"
+}
