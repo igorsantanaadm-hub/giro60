@@ -1,7 +1,7 @@
 {
   "id": "G261230-1",
   "criada_em": "2026-12-30T08:37:27.422Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -955,6 +955,18 @@
     {
       "ts": "2026-12-30T08:45:38.770Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-30T08:51:00.454Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-30T08:51:00.458Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-30T08:51:00.459Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -982,5 +994,56 @@
     "vez": 1
   },
   "aprovada_em": "2026-12-30T08:45:38.769Z",
-  "producao_pedida": "2026-12-30T08:45:38.769Z"
+  "producao_pedida": "2026-12-30T08:45:38.769Z",
+  "estilo": "papel3d",
+  "video": {
+    "produzido_em": "2026-12-30T08:51:00.454Z",
+    "duracao": 57,
+    "tamanho_mb": 7.2,
+    "file_id": "BAACAgEAAxkDAAIBgWs0xfO7TT8xXDvr-HVY2ArYEqPZAAIQDAACUIupRatX5sVenAT0PQQ",
+    "telegram_msg": 385,
+    "prompts": [
+      "brazilian lottery ticket",
+      "thermometer showing high temperature",
+      "medication pills on a table"
+    ],
+    "minutos_producao": 3.9,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [
+        {
+          "id": "tema:wikimedia:File:Esplanada dos Ministérios em 2018.jpg",
+          "banco": "temas",
+          "credito": "Edilson Rodrigues/Agência Senado / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      []
+    ],
+    "creditos": [
+      "Edilson Rodrigues/Agência Senado / CC BY 2.0 (imagem adaptada)"
+    ],
+    "aprovado_em": "2026-12-30T08:51:00.458Z"
+  },
+  "mensagens": [
+    385
+  ],
+  "revisor_agendar": "2026-12-30T08:51:00.459Z"
 }
