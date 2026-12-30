@@ -967,6 +967,14 @@
     {
       "ts": "2026-12-30T08:51:00.459Z",
       "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-30T08:51:33.868Z",
+      "acao": "agendado para 2026-12-30T10:30:00.000Z"
+    },
+    {
+      "ts": "2026-12-30T08:51:37.640Z",
+      "acao": "tiktok agendado pelo Buffer"
     }
   ],
   "descartes_edicao": 0,
@@ -1045,5 +1053,16 @@
   "mensagens": [
     385
   ],
-  "revisor_agendar": "2026-12-30T08:51:00.459Z"
+  "agendado": "2026-12-30T10:30:00.000Z",
+  "youtube_pendente": {
+    "quando": "2026-12-30T10:30:00.000Z"
+  },
+  "buffer_auto": {
+    "tiktok": {
+      "id": "6b34c619929979eff7b09cb1",
+      "quando": "2026-12-30T10:30:00.000Z",
+      "conta": "canalgiro60",
+      "criado_em": "2026-12-30T08:51:37.640Z"
+    }
+  }
 }
