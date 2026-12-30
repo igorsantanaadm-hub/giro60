@@ -797,6 +797,18 @@
     {
       "ts": "2026-12-30T18:55:24.147Z",
       "acao": "tiktok agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-30T21:32:30.321Z",
+      "acao": "publicado no instagram"
+    },
+    {
+      "ts": "2026-12-30T21:32:38.822Z",
+      "acao": "publicado no facebook"
+    },
+    {
+      "ts": "2026-12-30T21:32:38.826Z",
+      "acao": "publicado no youtube"
     }
   ],
   "descartes_edicao": 0,
@@ -860,16 +872,30 @@
   "mensagens": [
     386
   ],
-  "agendado": "2026-12-30T21:30:00.000Z",
-  "youtube_pendente": {
-    "quando": "2026-12-30T21:30:00.000Z"
-  },
   "buffer_auto": {
     "tiktok": {
       "id": "6b35539cefeef029ca349a54",
       "quando": "2026-12-30T21:30:00.000Z",
       "conta": "canalgiro60",
       "criado_em": "2026-12-30T18:55:24.147Z"
+    }
+  },
+  "redes": {
+    "instagram": {
+      "id": "17983250909984421",
+      "permalink": "https://www.instagram.com/reel/Dhln-6ehQnS/",
+      "quando": "2026-12-30T21:32:23+0000"
+    },
+    "facebook": {
+      "id": "1494229535506313",
+      "permalink": "https://www.facebook.com/reel/1494229535506313/",
+      "quando": "2026-12-30T21:32:38.822Z"
+    },
+    "youtube": {
+      "id": "KdQ8S_UIIxk",
+      "permalink": "https://youtu.be/KdQ8S_UIIxk",
+      "quando": "2026-12-30T21:32:38.826Z",
+      "via": "youtube"
     }
   }
 }
