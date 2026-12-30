@@ -1,0 +1,808 @@
+{
+  "id": "G261230-2",
+  "criada_em": "2026-12-30T18:37:22.089Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2026-12-30T21:30:00.000Z",
+    "largada": "2026-12-30T18:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-31T03:37:22.089Z",
+  "tema": "Novas regras do MEI para 2027 trazem mudanças no faturamento e perdão de dívidas · Inmet emite alerta de grande perigo para onda de calor até janeiro · Nova lei mantém Bolsa Família para trabalhadores rurais contratados por safra · Lula sanciona lei que cria alerta no celular para pessoas desaparecidas",
+  "noticias": [
+    {
+      "manchete": "Aumento no faturamento, perdão das dívidas e mais: veja tudo o que muda para o MEI em 2027",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/30/tudo-o-que-muda-para-o-mei-em-2027.ghtml",
+      "assunto": "Novas regras do MEI para 2027 trazem mudanças no faturamento e perdão de dívidas",
+      "editoria": "economia",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A partir de 1 de janeiro de 2027, o teto de faturamento anual do MEI passa a ser de R$ 110 mil, com previsão de subir para R$ 140 mil em 2028, conforme estabelecido pela Lei Complementar nº 238/2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Terra",
+              "sdbr.app",
+              "R7",
+              "antihype.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A partir de 2027, o microempreendedor individual poderá contratar até dois funcionários registrados.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "Terra",
+              "sdbr.app",
+              "R7",
+              "bombabomba.com.br",
+              "antihype.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A Lei Complementar nº 238/2026 prevê a remissão de débitos federais e previdenciários de MEIs constituídos até 13 de outubro de 2026, condicionado ao pagamento em dia das contribuições dos seis meses seguintes.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "Terra",
+              "sdbr.app",
+              "R7",
+              "bombabomba.com.br",
+              "antihype.com.br"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "A partir de 2027, novas regras para o MEI estabelecidas pela Lei Complementar nº 238/2026 trazem o aumento do teto de faturamento para R$ 110 mil, a permissão para contratar até dois funcionários e o perdão de dívidas previdenciárias anteriores a outubro de 2026.",
+        "ressalvas": "O perdão de dívidas exige o pagamento em dia das contribuições dos primeiros seis meses de 2027, e débitos estaduais e municipais como ICMS e ISS ficam de fora do benefício.",
+        "lados": "",
+        "data_do_fato": "01/01/2027",
+        "veredito": "PASSA",
+        "motivo": "As informações sobre as mudanças do MEI para 2027 previstas na Lei Complementar nº 238/2026 estão amplamente confirmadas e detalhadas nas fontes recentes fornecidas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "E agora, MEI? Conheça as mudanças que entram em vigor em 2027",
+          "url": "https://www.terra.com.br/economia/meu-negocio/e-agora-mei-conheca-as-mudancas-que-entram-em-vigor-em-2027,7c9efab99be0731bf961e4a37afaa2b0fx2u9efy.html",
+          "dominio": "terra.com.br",
+          "data": "Mon, 28 Dec 2026 19:00:15 GMT",
+          "trecho": "E agora, MEI? Conheça as mudanças que entram em vigor em 2027 Novo limite de faturamento, possibilidade de contratar dois funcionários e perdão de dívidas estão entre as medidas A partir de 2027, novas regras da Lei Complementar nº 238/2026 trarão mudanças cruciais para o MEI: o teto de faturamento anual sobe para R$ 110 mil (com previsão de R$ 140 mil em 2028), será permitida a contratação de até dois funcionários e haverá remissão de débitos federais anteriores a outubro de 2026. As novidades também incluem facilidades na emissão de documentos fiscais e ampliação dos limites para contratação em compras públicas, exigindo maior planejamento e controle financeiro. [...] O ano de 2027 começa com mudanças importantes para os Microempreendedores Individuais (MEIs). As novas regras ampliam o limite de faturamento anual, permitem a contratação de até dois funcionários e estabelecem condições ",
+          "completo": "E agora, MEI? Conheça as mudanças que entram em vigor em 2027 Novo limite de faturamento, possibilidade de contratar dois funcionários e perdão de dívidas estão entre as medidas Resumo A partir de 2027, novas regras da Lei Complementar nº 238/2026 trarão mudanças cruciais para o MEI: o teto de faturamento anual sobe para R$ 110 mil (com previsão de R$ 140 mil em 2028), será permitida a contratação de até dois funcionários e haverá remissão de débitos federais anteriores a outubro de 2026. As novidades também incluem facilidades na emissão de documentos fiscais e ampliação dos limites para contratação em compras públicas, exigindo maior planejamento e controle financeiro. O ano de 2027 começa com mudanças importantes para os Microempreendedores Individuais (MEIs). As novas regras ampliam o limite de faturamento anual, permitem a contratação de até dois funcionários e estabelecem condições para o perdão de determinadas dívidas com a União. Também há novidades relacionadas à emissão de documentos fiscais e à participação em compras públicas. As medidas fazem parte da Lei Complementar nº 238/2026 e de normas complementares publicadas em outubro deste ano. De acordo com Zique Dib, professor do curso de Ciências Contábeis da Faculdade Anhanguera, as alterações representam uma oportunidade de reorganização e crescimento para os pequenos negócios, mas exigem atenção às obrigações fiscais e ao controle financeiro. \"O aumento do limite de faturamento, por exemplo, não significa que o empreendedor possa deixar de acompanhar suas receitas. É importante registrar todas as entradas, separar as despesas pessoais das empresariais e verificar periodicamente se a atividade continua atendendo aos critérios de enquadramento como MEI\", orienta. Limite de faturamento sobe para R$ 110 mil Uma das mudanças mais aguardadas é a atualização do teto de faturamento anual, que estava em R$ 81 mil desde 2018. A partir de 1º de janeiro de 2027, o limite passa a ser de R$ 110 mil, o equivalente a uma média de R$ 9.166,67 por mês. Em 2028, haverá uma nova ampliação, para R$ 140 mil anuais. O valor mensal é uma referência para o planejamento, mas o limite é calculado sobre a receita bruta acumulada no ano. Isso significa que o empreendedor pode ter meses com faturamento maior e outros com faturamento menor, desde que respeite o teto anual. Para quem abrir um MEI ao longo de 2027, o limite será proporcional ao período de atividade, considerando R$ 9.166,67 por mês. MEI poderá contratar até dois funcionários Outra alteração é a ampliação do número de empregados permitidos. A partir de 2027, o microempreendedor poderá manter até dois funcionários registrados, em vez de apenas um. Os trabalhadores deverão receber pelo menos um salário-mínimo ou o piso salarial da categoria profissional, com cumprimento das obrigações trabalhistas e previdenciárias. A mudança pode ajudar negócios que precisam ampliar a capacidade de atendimento ou produção, mas também exige planejamento. Antes de contratar, o empreendedor deve considerar os custos com salários, encargos, férias, décimo terceiro salário e demais direitos previstos na legislação trabalhista. Perdão de dívidas com a União: quem pode ser beneficiado? A Lei Complementar nº 238/2026 também prevê a remissão de débitos federais de responsabilidade de MEIs, inscritos ou não em Dívida Ativa da União, constituídos até 13 de outubro de 2026. A medida abrange débitos relacionados à contribuição previdenciária do regime, além de juros, multas e encargos associados. O benefício, porém, tem condições. Para manter o perdão, o empreendedor deverá pagar em dia as contribuições com vencimento nos seis meses seguintes à entrada em vigor da lei. Quem já quitou valores anteriormente não terá direito à restituição. Débitos estaduais e municipais também não estão incluídos na medida. Mudanças na emissão de notas fiscais A rotina fiscal dos microempreendedores também passa por ajustes. Uma das novidades previstas é a possibilidade de utilizar a Declaração Anual Simplificada do MEI (DASN-SIMEI) como documento fiscal eletrônico nas vendas de produtos e na prestação de serviços para pessoas físicas que sejam consumidoras finais. A medida não representa uma dispensa geral da emissão de notas fiscais. Nas operações com pessoas jurídicas, por exemplo, continuam valendo as obrigações aplicáveis a cada tipo de atividade. Para os serviços, permanece disponível a Nota Fiscal de Serviço eletrônica (NFS-e) de padrão nacional. Já nas operações com mercadorias e em determinadas prestações de transporte, a regulamentação prevê a utilização da Nota Fiscal Fácil (NFF). Mais oportunidades para vender ao governo Outra frente de mudança envolve a participação dos pequenos negócios em compras públicas. A partir de 2027, o limite por serviço no Contrata+Brasil passará de R$ 13.098,41 para R$ 32.746,06. A plataforma conecta microempreendedores a órgãos públicos em diferentes áreas de atuação, ampliando as possibilidades de contratação pelo pode",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "MEI em 2027: novo limite de R$ 110 mil e mudanças | SDBR",
+          "url": "https://sdbr.app/mei-em-2027-novo-limite-faturamento-mudancas",
+          "dominio": "sdbr.app",
+          "data": "Tue, 29 Dec 2026 15:01:14 GMT",
+          "trecho": "O MEI em 2027 terá um limite maior de faturamento, poderá contratar até dois funcionários e contará com o perdão de parte das dívidas previdenciárias. As mudanças começam em 1º de janeiro e afetam uma categoria com quase 18 milhões de empreendedores no Brasil, segundo dados da Receita Federal citados pelo Sebrae em 29 de dezembro de 2026. [...] Resumo: o que o MEI precisa fazer agora O MEI em 2027 terá novas possibilidades de crescimento. Até 31 de dezembro, confira as pendências ligadas ao perdão de dívidas. Em janeiro, atenção ao prazo de reenquadramento e ao pagamento do DAS. Consulte todos os detalhes no comunicado oficial do Sebrae sobre o MEI em 2027. Para começar o ano com as vendas e as finanças organizadas, conheça os sistemas da SDBR.",
+          "completo": "O MEI em 2027 terá um limite maior de faturamento, poderá contratar até dois funcionários e contará com o perdão de parte das dívidas previdenciárias. As mudanças começam em 1º de janeiro e afetam uma categoria com quase 18 milhões de empreendedores no Brasil, segundo dados da Receita Federal citados pelo Sebrae em 29 de dezembro de 2026. As novidades fazem parte do programa Prospera MEI, do governo federal, e da implementação da reforma tributária. Como a primeira verificação recomendada pelo Sebrae deve ser feita até 31 de dezembro de 2026, vale organizar o negócio ainda nesta semana. Confira o que muda e quais datas colocar no calendário. Novo limite de faturamento do MEI em 2027 O teto anual passa de R$ 81 mil, em 2026, para R$ 110 mil em 2027 , um aumento de 35,8%. Para 2028, há previsão de nova ampliação, para R$ 140 mil por ano. A mudança foi estabelecida pela Lei Complementar nº 238/2026, sancionada em outubro, e está condicionada às previsões orçamentárias da legislação. O valor de 2027 equivale a uma média de R$ 9.166,67 por mês, mas o limite é anual. - Quem abrir o negócio ao longo de 2027 terá um teto proporcional ao número de meses de funcionamento. - O faturamento considera a receita bruta, sem descontar custos e despesas. - O MEI Caminhoneiro mantém seu limite específico de R$ 251,6 mil por ano. Por isso, no controle diário, considere o valor total de cada venda, sem descontar o que foi pago ao fornecedor. Quem saiu do MEI poderá voltar? Sim, para parte dos empreendedores que foram desenquadrados por excesso de receita. Segundo a Receita Federal, o procedimento depende do faturamento registrado em 2026: - Acima de R$ 81 mil e até R$ 97,2 mil: o reenquadramento será automático a partir de 1º de janeiro. - Acima de R$ 97,2 mil e até R$ 110 mil: será preciso solicitar o reenquadramento entre 4 e 29 de janeiro de 2027 , pelo Portal do Simples Nacional. A medida contempla quem comunicou o desenquadramento por excesso de receita, como era obrigatório, e atende aos demais requisitos legais. Negócios abertos durante 2026 devem observar os limites proporcionais ao período de atividade. O retorno ao MEI não elimina eventuais obrigações tributárias causadas pelo excesso de faturamento em 2026. Contratação de até dois funcionários Hoje, o MEI pode ter no máximo um empregado. A partir de 2027, poderá contratar até dois empregados , remunerados com um salário-mínimo ou com o piso salarial da categoria profissional. A possibilidade ajuda quem precisa aumentar a produção ou melhorar o atendimento. Antes de contratar, porém, o Sebrae orienta avaliar se o faturamento comporta salários, férias, 13º salário, Fundo de Garantia do Tempo de Serviço (FGTS) e demais encargos trabalhistas. Projete esses custos para vários meses antes de fazer a contratação. Perdão de dívidas do MEI: quem tem direito e quais são as condições Serão perdoadas as dívidas referentes à contribuição previdenciária do MEI vencidas até 13 de outubro de 2026 , incluindo juros, multas e encargos relacionados. Em regra, o cancelamento será automático e gratuito, inclusive para os débitos abrangidos que estejam parcelados. O que fica de fora - Débitos de ICMS e ISS não entram no benefício. - Não haverá devolução de valores já pagos. - Quem discute esses débitos na Justiça deverá desistir da ação e apresentar requerimento para obter o cancelamento. Como manter o benefício Quem continuar enquadrado como MEI deverá pagar em dia as guias dos meses de janeiro a junho de 2027, com vencimentos entre fevereiro e julho. O Sebrae orienta verificar, até 31 de dezembro de 2026 , se os débitos estão devidamente registrados nos sistemas da Receita Federal e se existem declarações anuais pendentes. A consulta à baixa dos débitos no Portal Regularize está prevista para 10 de janeiro de 2027, conforme data indicada pela Procuradoria-Geral da Fazenda Nacional (PGFN). Notas fiscais e pagamento do DAS Em 2026, o MEI está dispensado, em regra, de emitir notas fiscais nas operações destinadas a pessoas físicas. Em 2027, poderá utilizar a Declaração Anual Simplificada do MEI (DASN-SIMEI) como documento fiscal eletrônico nas vendas de produtos e na prestação de serviços ao consumidor final pessoa física não inscrita no CNPJ. A regra foi regulamentada pelo Decreto nº 13.140/2026 e pela Resolução nº 195/2026 do Comitê Gestor do Simples Nacional. Nas operações com pessoas jurídicas, continuam valendo as regras específicas de emissão de notas fiscais. Por isso, registre de forma separada as vendas para consumidores e para empresas. O pagamento mensal continua sendo feito por uma única guia, o DAS-MEI. O MEI não precisará recolher separadamente o Imposto sobre Bens e Serviços (IBS) e a Contribuição Social sobre Bens e Serviços (CBS): juntos, os dois tributos representarão R$ 1 por mês na composição do DAS em 2027. A contribuição previdenciária continuará sendo de 5% do salário mínimo para o MEI convencional e de 12% para o MEI Caminhoneiro. A guia deve ser paga até o dia 20 d",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "E agora, MEI? Conheça as mudanças que entram em vigor em 2027 – R7 Notícias",
+          "url": "https://noticias.r7.com/portal-edicase/e-agora-mei-conheca-as-mudancas-que-entram-em-vigor-em-2027-28122026",
+          "dominio": "noticias.r7.com",
+          "data": "Mon, 28 Dec 2026 19:05:55 GMT",
+          "trecho": "E agora, MEI? Conheça as mudanças que entram em vigor em 2027 Novo limite de faturamento, possibilidade de contratar dois funcionários e perdão de dívidas estão entre as medidas Uma das mudanças mais aguardadas é a atualização do teto de faturamento anual, que estava em R$ 81 mil desde 2018. A partir de 1º de janeiro de 2027, o limite passa a ser de R$ 110 mil, o equivalente a uma média de R$ 9.166,67 por mês. Em 2028, haverá uma nova ampliação, para R$ 140 mil anuais. [...] O valor mensal é uma referência para o planejamento, mas o limite é calculado sobre a receita bruta acumulada no ano. Isso significa que o empreendedor pode ter meses com faturamento maior e outros com faturamento menor, desde que respeite o teto anual. Para quem abrir um MEI ao longo de 2027, o limite será proporcional ao período de atividade, considerando R$ 9.166,67 por mês. MEI poderá contratar até dois funcionár",
+          "completo": "E agora, MEI? Conheça as mudanças que entram em vigor em 2027 Novo limite de faturamento, possibilidade de contratar dois funcionários e perdão de dívidas estão entre as medidas Portal EdiCase Do R7 O ano de 2027 começa com mudanças importantes para os Microempreendedores Individuais (MEIs). As novas regras ampliam o limite de faturamento anual, permitem a contratação de até dois funcionários e estabelecem condições para o perdão de determinadas dívidas com a União. Também há novidades relacionadas à emissão de documentos fiscais e à participação em compras públicas. As medidas fazem parte da Lei Complementar nº 238/2026 e de normas complementares publicadas em outubro deste ano. De acordo com Zique Dib, professor do curso de Ciências Contábeis da Faculdade Anhanguera, as alterações representam uma oportunidade de reorganização e crescimento para os pequenos negócios, mas exigem atenção às obrigações fiscais e ao controle financeiro. “O aumento do limite de faturamento, por exemplo, não significa que o empreendedor possa deixar de acompanhar suas receitas. É importante registrar todas as entradas, separar as despesas pessoais das empresariais e verificar periodicamente se a atividade continua atendendo aos critérios de enquadramento como MEI”, orienta. Limite de faturamento sobe para R$ 110 mil Uma das mudanças mais aguardadas é a atualização do teto de faturamento anual, que estava em R$ 81 mil desde 2018. A partir de 1º de janeiro de 2027, o limite passa a ser de R$ 110 mil, o equivalente a uma média de R$ 9.166,67 por mês. Em 2028, haverá uma nova ampliação, para R$ 140 mil anuais. O valor mensal é uma referência para o planejamento, mas o limite é calculado sobre a receita bruta acumulada no ano. Isso significa que o empreendedor pode ter meses com faturamento maior e outros com faturamento menor, desde que respeite o teto anual. Para quem abrir um MEI ao longo de 2027, o limite será proporcional ao período de atividade, considerando R$ 9.166,67 por mês. MEI poderá contratar até dois funcionários Outra alteração é a ampliação do número de empregados permitidos. A partir de 2027, o microempreendedor poderá manter até dois funcionários registrados, em vez de apenas um. Os trabalhadores deverão receber pelo menos um salário-mínimo ou o piso salarial da categoria profissional, com cumprimento das obrigações trabalhistas e previdenciárias. A mudança pode ajudar negócios que precisam ampliar a capacidade de atendimento ou produção, mas também exige planejamento. Antes de contratar, o empreendedor deve considerar os custos com salários, encargos, férias, décimo terceiro salário e demais direitos previstos na legislação trabalhista. Perdão de dívidas com a União: quem pode ser beneficiado? A Lei Complementar nº 238/2026 também prevê a remissão de débitos federais de responsabilidade de MEIs, inscritos ou não em Dívida Ativa da União, constituídos até 13 de outubro de 2026. A medida abrange débitos relacionados à contribuição previdenciária do regime, além de juros, multas e encargos associados. O benefício, porém, tem condições. Para manter o perdão, o empreendedor deverá pagar em dia as contribuições com vencimento nos seis meses seguintes à entrada em vigor da lei. Quem já quitou valores anteriormente não terá direito à restituição. Débitos estaduais e municipais também não estão incluídos na medida. Mudanças na emissão de notas fiscais A rotina fiscal dos microempreendedores também passa por ajustes. Uma das novidades previstas é a possibilidade de utilizar a Declaração Anual Simplificada do MEI (DASN-SIMEI) como documento fiscal eletrônico nas vendas de produtos e na prestação de serviços para pessoas físicas que sejam consumidoras finais. A medida não representa uma dispensa geral da emissão de notas fiscais. Nas operações com pessoas jurídicas, por exemplo, continuam valendo as obrigações aplicáveis a cada tipo de atividade. Para os serviços, permanece disponível a Nota Fiscal de Serviço eletrônica (NFS-e) de padrão nacional. Já nas operações com mercadorias e em determinadas prestações de transporte, a regulamentação prevê a utilização da Nota Fiscal Fácil (NFF). Mais oportunidades para vender ao governo Outra frente de mudança envolve a participação dos pequenos negócios em compras públicas. A partir de 2027, o limite por serviço no Contrata+Brasil passará de R$ 13.098,41 para R$ 32.746,06. A plataforma conecta microempreendedores a órgãos públicos em diferentes áreas de atuação, ampliando as possibilidades de contratação pelo poder público. O que o MEI deve fazer para se preparar? Com as mudanças, o planejamento financeiro e a organização dos registros se tornam ainda mais importantes. O primeiro passo é acompanhar o faturamento ao longo do ano e manter o controle das receitas, guardando notas fiscais, comprovantes e registros das vendas e dos serviços prestados. Também é recomendável conferir a situação cadastral e eventuais pendências tributárias nos canais oficiais, manter o pagamento mensal do DAS ",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "MEI: confira o que muda em 2027 e conheça os principais prazos - Bomba Bomba",
+          "url": "https://bombabomba.com.br/mei-confira-o-que-muda-em-2027-e-conheca-os-principais-prazos",
+          "dominio": "bombabomba.com.br",
+          "data": "Tue, 29 Dec 2026 13:18:47 GMT",
+          "trecho": "MEI: confira o que muda em 2027 e conheça os principais prazos Entre as principais novidades estão a ampliação do limite de faturamento anual, a possibilidade de contratação de um segundo funcionário, o perdão de dívidas previdenciárias e a simplificação de obrigações fiscais. As medidas fazem parte do programa Prospera MEI, do governo federal, e do processo de implementação da reforma tributária. [...] • Em 2026: cobrança de débitos previdenciários em atraso, acrescidos de juros, multas e encargos. • Em 2027: perdão das dívidas referentes à contribuição previdenciária do MEI vencidas até 13 de outubro de 2026, incluindo juros, multas e encargos relacionados. [...] • Fevereiro a julho: vencimento das seis contribuições mensais que devem ser pagas em dia para a manutenção do perdão de dívidas. • 31 de maio: prazo final para entrega da declaração anual de faturamento referente a 2026.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "O que muda em 2027 no salário, MEI, Pix, INSS e imposto",
+          "url": "https://antihype.com.br/c/negocios/o-que-muda-em-2027-pix-mei-salario-minimo-inss-imposto",
+          "dominio": "antihype.com.br",
+          "data": "Sat, 26 Dec 2026 07:05:55 GMT",
+          "trecho": "MEI fatura até R$ 110 mil e ganha perdão de dívida A Lei Complementar 238 leva o limite anual do MEI de R$ 81 mil para R$ 110 mil em 2027 e R$ 140 mil em 2028. O número de funcionários permitidos passa de um para dois. A guia mensal, chamada DAS, fica em R$ 88,15, R$ 92,15 ou R$ 93,15 conforme a atividade (o caminhoneiro tem conta própria). [...] Dívidas antigas do MEI com o INSS, até a data de corte de 13 de outubro de 2026, serão perdoadas. A condição é pagar em dia as contribuições de janeiro a junho de 2027, com boletos que vencem de fevereiro a julho. ICMS e ISS atrasados, impostos de estado e município, ficam fora do perdão. A medida entra em vigor em 1º de janeiro de 2027 e prevê o perdão automático das dívidas, sem necessidade de solicitação pelo empreendedor à Procuradoria-Geral da Fazenda Nacional (PGFN). [...] Presidente Lula sorri ao microfone diante de painel sobre os novos ",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Inmet: alerta de grande perigo para onda de calor vai até 2 de janeiro",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-alerta-de-grande-perigo-para-onda-de-calor-vai-ate-2-de-janeiro",
+      "assunto": "Inmet emite alerta de grande perigo para onda de calor até janeiro",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Instituto Nacional de Meteorologia (Inmet) emitiu um aviso vermelho de grande perigo devido a uma onda de calor que atinge diversos estados e o Distrito Federal.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "independentes": 9,
+            "oficial": false,
+            "veiculos": [
+              "brasildefato.com.br",
+              "meionews.com",
+              "soubrasilia.com",
+              "Terra",
+              "espacodopovo.com.br",
+              "Agência Brasil",
+              "Poder360",
+              "g1",
+              "transmissaopolitica.com.br"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "Segundo o Inmet, o alerta de grande perigo para onda de calor vai até 2 de janeiro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              6,
+              7,
+              8,
+              9
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "Poder360",
+              "g1",
+              "transmissaopolitica.com.br"
+            ],
+            "reconhecidos": 3
+          }
+        ],
+        "fato_central": "O Instituto Nacional de Meteorologia (Inmet) emitiu um aviso de grande perigo para onda de calor que deve durar até 2 de janeiro.",
+        "ressalvas": "A quantidade exata de estados e municípios afetados varia conforme as atualizações dos avisos emitidos pelo Inmet em diferentes datas.",
+        "lados": "",
+        "data_do_fato": "30/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre o alerta de grande perigo de onda de calor do Inmet com validade estendida está confirmado pelas manchetes e matérias recentes.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Onda de calor coloca 15 estados e DF sob aviso de grande perigo; Rio pode ter 40°C | Brasil de Fato",
+          "url": "https://www.brasildefato.com.br/2026/12/24/onda-de-calor-coloca-15-estados-e-df-sob-aviso-de-grande-perigo-rio-pode-ter-40c",
+          "dominio": "brasildefato.com.br",
+          "data": "Thu, 24 Dec 2026 14:27:16 GMT",
+          "trecho": "Uma massa de ar quente mantém grande parte do país sob onda de calor no feriado de Natal e deve prolongar as temperaturas elevadas até o dia 1º de janeiro, com registros entre 5°C e 7°C acima da média climatológica em áreas das cinco regiões. O Instituto Nacional de Meteorologia (Inmet) emitiu aviso de grande perigo — o nível mais alto da escala de risco do órgão — válido até as 18h da próxima segunda-feira (28) para o Distrito Federal e 15 estados.",
+          "completo": "Uma massa de ar quente mantém grande parte do país sob onda de calor no feriado de Natal e deve prolongar as temperaturas elevadas até o dia 1º de janeiro, com registros entre 5°C e 7°C acima da média climatológica em áreas das cinco regiões. O Instituto Nacional de Meteorologia (Inmet) emitiu aviso de grande perigo — o nível mais alto da escala de risco do órgão — válido até as 18h da próxima segunda-feira (28) para o Distrito Federal e 15 estados. A lista do comunicado oficial do Inmet divulgado na quarta-feira (23) inclui Alagoas, Bahia, Ceará, Espírito Santo, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Paraíba, Pernambuco, Piauí, Rio de Janeiro, São Paulo e Tocantins, além do Distrito Federal. Levantamentos publicados por veículos como Folha de S.Paulo e UOL apontam ainda áreas do Rio Grande do Norte sob monitoramento. O órgão lembra que o aviso atinge regiões específicas desses territórios, e a relação completa de municípios pode ser consultada em seu portal. De acordo com a Organização Meteorológica Mundial (OMM), uma onda de calor é caracterizada quando as temperaturas máximas diárias superam em 5°C ou mais a média mensal por pelo menos cinco dias consecutivos em uma área ampla. Segundo a Climatempo, o fenômeno atual está associado a um sistema de alta pressão atmosférica que dificulta a formação de nuvens de chuva e favorece o aquecimento contínuo, com destaque para o Sudeste e o Centro-Oeste. Rio em nível máximo e recordes em São Paulo No Rio de Janeiro (RJ), a prefeitura colocou a cidade pela primeira vez no Nível de Calor 5 às 17h35 de quarta-feira (23), após o município registrar índices de calor extremos acima de 44°C por ao menos duas horas. Na terça-feira (22), a capital fluminense havia entrado no nível 4 pela segunda vez desde fevereiro de 2025. Segundo o Sistema Alerta Rio, entre esta quinta-feira (24) e sábado (26), ventos em médios e altos níveis devem manter as máximas acima dos 40°C, sem previsão de chuva. A Climatempo projeta 39°C na véspera e no dia de Natal e até 40°C no sábado (26). Para atender a população no ponto facultativo desta quinta-feira (24), a Prefeitura do Rio montou operação especial das 9h às 16h em cerca de 40 Clínicas da Família e postos de saúde como pontos de hidratação, além de abrir parques, vilas olímpicas, bibliotecas, museus e Naves do Conhecimento como espaços de resfriamento. O show previsto para sexta-feira (25) em Copacabana, com Alcione, Jorge Aragão e Zeca Pagodinho, seguia mantido até a noite de quarta-feira (23). Em São Paulo (SP), os termômetros atingiram 35,2°C na quarta-feira (23) e superaram o recorde do ano pelo segundo dia consecutivo, segundo dados citados pela Folha de S.Paulo. Para esta quinta-feira (24), o Centro de Gerenciamento de Emergências Climáticas (CGE) da prefeitura prevê mínima de 22°C, máxima de 35°C — com sensação térmica superior — e umidade mínima de 35%. Na sexta-feira (25), dia de Natal, a previsão indica mínima de 23°C, máxima de 36°C, umidade em torno de 30% e possibilidade de chuva isolada e rápida no fim da tarde. A Organização Mundial da Saúde (OMS) aponta que índices de umidade abaixo de 60% já trazem riscos à saúde humana. Previsão nas regiões e máximas nas capitais No Sul, cidades de Santa Catarina como Joinville, Jaraguá do Sul e Blumenau podem marcar até 39°C nesta quinta-feira (24), enquanto Florianópolis pode chegar a 37°C, conforme a Folha de S.Paulo. Até sexta-feira (25), o Inmet prevê chuvas concentradas no extremo sul do Rio Grande do Sul e em áreas da Região Norte, com precipitações isoladas e irregulares nas demais regiões. A partir de sábado (26), a tendência é de queda nas temperaturas no território gaúcho e redução das anomalias em Santa Catarina, enquanto o Paraná segue com marcas acima da média. No Nordeste e em Minas Gerais, o calor extremo já vinha sendo registrado desde a primeira metade de dezembro. Em 17 de dezembro, 16 estações do Inmet marcaram 40°C ou mais, com pico de 41,5°C em Oeiras (PI). Episódios de onda de calor foram confirmados no oeste da Bahia e no norte mineiro, chegando a 11 dias consecutivos em Barreiras (BA) e a 8,6°C acima da média em Salinas (MG). Na semana do Natal, a previsão indica predomínio de tempo quente e seco no interior nordestino e na região do Matopiba — que abrange Maranhão, Tocantins, Piauí e Bahia. Entre 23 e 25 de dezembro, as maiores temperaturas máximas previstas pelo Inmet entre as capitais são: 40°C: Rio de Janeiro (RJ) 39°C: Cuiabá (MT) e Teresina (PI) 38°C: Porto Alegre (RS) e São Paulo (SP) 37°C: Boa Vista (RR) e Florianópolis (SC) 36°C: Campo Grande (MS) e Curitiba (PR) 35°C: Belém (PA), Belo Horizonte (MG), Goiânia (GO), Manaus (AM), Palmas (TO) e Vitória (ES) 34°C: Macapá (AP), Porto Velho (RO) e Rio Branco (AC) 33°C: Fortaleza (CE), João Pessoa (PB), Natal (RN) e São Luís (MA) 32°C: Aracaju (SE), Brasília (DF), Maceió (AL), Recife (PE) e Salvador (BA) Sinais de alerta e cuidados com a saúde O Ministério da Saúde e as secretarias muni",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Inmet emite novo aviso de grande perigo para para o Piauí e mais 14 estados | Notícias",
+          "url": "https://www.meionews.com/noticias/inmet-emite-novo-aviso-de-grande-perigo-para-para-o-piaui-e-mais-14-estados-584879",
+          "dominio": "meionews.com",
+          "data": "Mon, 28 Dec 2026 18:15:47 GMT",
+          "trecho": "- Inmet emite novo aviso vermelho de grande perigo por onda de calor que atinge 14 estados e 2.387 municípios, incluindo o Piauí, a partir da meia-noite desta quarta-feira (30). - O nível vermelho representa o grau mais alto de perigo na escala do Inmet, com risco à saúde devido à persistência de temperaturas 5°C acima da média por mais de cinco dias. [...] Onda de calor deve persistir até o início de janeiro Desde o dia 23 de dezembro, o Inmet vem emitindo avisos de grande perigo devido à permanência das altas temperaturas em diferentes regiões do país. O alerta anterior, iniciado no domingo (27), termina nesta terça-feira (29). [...] De acordo com a Climatempo, a previsão é de que a onda de calor continue pelo menos até sexta-feira (1º de janeiro). De forma geral, os meteorologistas caracterizam uma onda de calor quando as temperaturas permanecem pelo menos 5°C acima da média por cinco",
+          "completo": "- Inmet emite novo aviso vermelho de grande perigo por onda de calor que atinge 14 estados e 2.387 municípios, incluindo o Piauí, a partir da meia-noite desta quarta-feira (30). - O nível vermelho representa o grau mais alto de perigo na escala do Inmet, com risco à saúde devido à persistência de temperaturas 5°C acima da média por mais de cinco dias. - A onda de calor persiste desde 23 de dezembro, e a Climatempo prevê que as temperaturas extremas continuem pelo menos até 1º de janeiro em diversas regiões do país. - A combinação entre calor e umidade pode favorecer temporais típicos de verão com rajadas de vento e granizo, enquanto outras áreas terão tempo seco do norte de São Paulo ao Nordeste. O Instituto Nacional de Meteorologia (Inmet) emitiu um novo aviso vermelho de grande perigo devido à onda de calor que atinge boa parte do Brasil desde a semana do Natal. O alerta inclui o Piauí e outros 14 estados, além do Distrito Federal , e abrange 2.387 municípios. O aviso começa à meia-noite desta quarta-feira (30) e permanece válido até as 23h59 do mesmo dia. O nível vermelho representa o grau mais alto de perigo na escala do Inmet . Piauí está entre os estados sob alerta de grande perigo No Piauí, o aviso indica risco à saúde em razão da persistência das temperaturas elevadas. Segundo o Inmet, as regiões afetadas podem registrar temperaturas 5°C acima da média por um período superior a cinco dias . Além do Piauí, o alerta abrange áreas da Bahia, Ceará, Espírito Santo, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Paraíba, Paraná, Pernambuco, Rio de Janeiro, São Paulo, Tocantins e Distrito Federal. Onda de calor deve persistir até o início de janeiro Desde o dia 23 de dezembro, o Inmet vem emitindo avisos de grande perigo devido à permanência das altas temperaturas em diferentes regiões do país. O alerta anterior, iniciado no domingo (27), termina nesta terça-feira (29). De acordo com a Climatempo, a previsão é de que a onda de calor continue pelo menos até sexta-feira (1º de janeiro) . De forma geral, os meteorologistas caracterizam uma onda de calor quando as temperaturas permanecem pelo menos 5°C acima da média por cinco dias consecutivos ou mais. Calor pode provocar temporais em algumas regiões A previsão também aponta diferenças nas condições do tempo pelo país. Em parte das regiões afetadas, a combinação entre o calor e a umidade disponível na atmosfera pode favorecer a formação de temporais típicos de verão, com possibilidade de rajadas de vento e queda de granizo . Em outras áreas, a tendência é de predomínio do tempo seco, principalmente em uma faixa que se estende do norte de São Paulo até regiões do Nordeste. Tópicos",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Onda de calor no DF: Inmet emite aviso de grande perigo",
+          "url": "https://soubrasilia.com/onda-de-calor-df-inmet-grande-perigo-natal",
+          "dominio": "soubrasilia.com",
+          "data": "Thu, 24 Dec 2026 09:32:59 GMT",
+          "trecho": "Inmet emite aviso de grande perigo de onda de calor para o DF no Natal O que o Inmet registrou para o DF O aviso foi emitido às 12h25 de 23/12 e abrange 17 unidades da federação, entre elas Goiás, Minas Gerais, São Paulo e o Distrito Federal. A microrregião do Entorno de Brasília está na lista. O Jornal de Brasília noticiou o alerta antes e cita o dia 1º de janeiro como fim; o registro do Inmet consultado na manhã de 24/12 marca 28/12. [...] O que fazer para se proteger O golpe de calor é emergência. Confusão mental, convulsão ou desmaio pedem o SAMU, pelo 192, sem esperar a melhora. Quem viaja nos próximos dias encontra mais um cuidado em como levar remédios na mala sem expô-los ao calor do carro, e a preparação da rede de saúde para a estação quente está em plano da Secretaria de Saúde para o El Niño, calor e estiagem. O Inmet atualiza o aviso se o período mudar. A conferência é no por",
+          "completo": "Inmet emite aviso de grande perigo de onda de calor para o DF no Natal Aviso vermelho do Inmet vale até segunda (28), às 18h: máximas de 32 a 34 °C em Brasília e cuidados para crianças e idosos. Céu de Brasília ao entardecer, com nuvens escuras e faixa laranja no horizonte atrás de árvores Neste texto3 tópicos O Distrito Federal está sob aviso de grande perigo do Inmet para onda de calor desde quarta-feira (23), com vigência até segunda-feira (28), às 18h. O registro do instituto fala em temperatura 5 °C acima da média por mais de cinco dias. Na prática, o Natal e o fim de semana seguinte entram no período de maior risco para crianças, idosos e quem tem doença do coração, do rim ou da respiração. O aviso é de nível vermelho, o mais alto da escala de cores do Inmet. O que o Inmet registrou para o DF O aviso foi emitido às 12h25 de 23/12 e abrange 17 unidades da federação, entre elas Goiás, Minas Gerais, São Paulo e o Distrito Federal. A microrregião do Entorno de Brasília está na lista. O Jornal de Brasília noticiou o alerta antes e cita o dia 1º de janeiro como fim; o registro do Inmet consultado na manhã de 24/12 marca 28/12. O texto do aviso resume o perigo assim: \"Risco à saúde. Temperatura 5ºC acima da média por período maior do que 5 dias\". A única instrução é procurar a Defesa Civil, pelo telefone 199. Quanto vai fazer em Brasília até segunda A previsão do Inmet para a capital traz máximas de 32 a 34 °C e mínimas de 19 a 21 °C ao longo do período: Dia Mínima Máxima Umidade do ar --- --- --- --- Quinta, 24 19 °C 32 °C 40% a 90% Sexta, 25 (Natal) 20 °C 33 °C 25% a 80% Sábado, 26 20 °C 33 °C 30% a 70% Domingo, 27 20 °C 33 °C 30% a 85% Segunda, 28 21 °C 34 °C 30% a 90% O dia mais seco é o Natal, com umidade mínima de 25%. O aviso de baixa umidade que o Inmet mantém até sexta (25) não inclui o DF. O que fazer para se proteger O guia do Ministério da Saúde sobre ondas de calor manda \"beber água regularmente, mesmo quando não se sente sede\" e evitar álcool e bebidas com cafeína. As demais orientações são: - deixar as atividades ao ar livre para a manhã cedo ou o fim da tarde; - usar roupa leve, de cor clara e tecido que deixe o corpo transpirar; - manter crianças, idosos e gestantes em ambiente fresco e com líquido à mão; - preferir refeição leve, com fruta e salada; - quem tem doença crônica deve observar os sintomas e ajustar a medicação só com orientação médica. O golpe de calor é emergência. Confusão mental, convulsão ou desmaio pedem o SAMU, pelo 192, sem esperar a melhora. Quem viaja nos próximos dias encontra mais um cuidado em como levar remédios na mala sem expô-los ao calor do carro, e a preparação da rede de saúde para a estação quente está em plano da Secretaria de Saúde para o El Niño, calor e estiagem. O Inmet atualiza o aviso se o período mudar. A conferência é no portal do instituto, e a Defesa Civil atende pelo 199. Mais em Saúde Ver todas Homem leva um lenço de papel ao nariz Copo de água sobre mesa branca em ambiente interno Céu limpo e seco sobre paisagem do cerrado Mais lidas da semana últimos 7 diasFachada e colunas da Arena Mané Garrincha, em Brasília, com a placa do portão 04, ala oeste Recrutador com prancheta entrevista jovem candidata em escritório Dia de Sorte loterias Caixa",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Inmet faz novo alerta de grande perigo para calor extremo; veja regiões atingidas",
+          "url": "https://www.terra.com.br/noticias/previsao-do-tempo/inmet-faz-novo-alerta-de-grande-perigo-para-calor-extremo-veja-regioes-atingidas,476dd1164631a7637c8fdc605aefd9aahnpkhubh.html",
+          "dominio": "terra.com.br",
+          "data": "Mon, 28 Dec 2026 18:35:41 GMT",
+          "trecho": "Inmet faz novo alerta de grande perigo para calor extremo; veja regiões atingidas O calor intenso que atinge diferentes regiões do Brasil deve continuar nos últimos dias de 2026 e já exige atenção redobrada da população. O Instituto Nacional de Meteorologia (Inmet) emitiu um novo alerta vermelho de grande perigo para onda de calor, com previsão de temperaturas muito acima da média em diversas partes do país. [...] O aviso mais recente amplia a área de atenção e inclui municípios de 15 estados e do Distrito Federal. Em algumas localidades, os termômetros podem alcançar 40°C ou até ultrapassar essa marca, aumentando os riscos à saúde. A situação preocupa especialmente quem pretende viajar ou aproveitar as comemorações de Réveillon ao ar livre, já que a previsão indica que o calor persistirá durante a virada do ano. [...] Até quando vai durar a onda de calor no Brasil? A previsão é de que a",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Onda de calor: 106,4 milhões sob alerta de grande perigo",
+          "url": "https://espacodopovo.com.br/onda-de-calor-dezembro-2026",
+          "dominio": "espacodopovo.com.br",
+          "data": "Wed, 23 Dec 2026 18:49:13 GMT",
+          "trecho": "Onda de calor: 106,4 milhões vivem em cidades sob alerta de grande perigo; Rio está em Calor 5 Um levantamento do Espaço do Povo, com base na estimativa de população residente de 2026 do Instituto Brasileiro de Geografia e Estatística (IBGE) e na lista de municípios do aviso do Instituto Nacional de Meteorologia (Inmet), mostra que 106,4 milhões de pessoas — 49,7% da população brasileira — vivem nas 2.257 cidades sob alerta de grande perigo por onda de calor. O aviso, o mais alto da escala do órgão, vale até as 18h de segunda-feira (28) e alcança 16 estados e o Distrito Federal. [...] Quem está sob o alerta de grande perigo O aviso do Inmet, o nível mais alto da escala do órgão, começou a valer às 12h25 de quarta-feira (23) e segue até as 18h de segunda-feira (28). Ele abrange 2.257 municípios em 16 estados e no Distrito Federal, onde vivem 106,4 milhões de pessoas, segundo o levantament",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Inmet: alerta de grande perigo para onda de calor vai até 2 de janeiro",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUTBKeFB0Qzc1azVRVnBCcmZvQ2VQZFNnRDhuN3BXb3pmUUwtZE4xT3B2bGZVWmliTml6cWJDaWJ5dU5jZEhCRFh2cmxPaHRJTGZnVlRnWmhVclpGbVhIMzNKZDM0Y2hXVEZsNjdDbV9xSGpDa3BVaDdOVllzTGdJZDhFUXZ0enBZUDlOLXFtNGI3U1BJa3gxdWpFWF9kWVI0dXMyTzMzZEtkX1FnLWhPdTJqUTRCOU1xaWZNT09YVkJkNVhwSWtVeTRjbVM?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2026-12-30",
+          "trecho": "Inmet: alerta de grande perigo para onda de calor vai até 2 de janeiro",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Onda de calor deve durar até 2 de janeiro em 10 Estados e no DF",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZzZQbHlxXy10SXBzeWl1dnpkVGNDeFI5VldKU3FqLXljMUtpdVhTOWp0cTFpX0JoUkRqa3hRYnltMDJMam9hcWtwSmd4Z0doTVlIa0p2ZmJCdUdsT2wySE5ZR3RoTm1zQ2NQNjJmS2REUU5Ma2ljLUxiMU9iczliNEl0VkxVRGk3WWNHTUNFTlpaNTdwR3JnZzFVT2hJVC1zQnVjc2E2VUo?oc=5",
+          "dominio": "poder360.com.br",
+          "data": "2026-12-30",
+          "trecho": "Onda de calor deve durar até 2 de janeiro em 10 Estados e no DF",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Alerta de grande perigo do Inmet prevê onda de calor até janeiro nas cidades do Sul do Rio e Costa Verde",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOM1BiSkNqX3BMWWQtVzAyenhETmtGZExWYndsY3Raa1FZaUJZVm15NjlqOGNSY3NwN08yY1dxOURBb0tZMld3a21pOGMzWS1CVWJ5U1ZzbEVIV0pEbjdLR2ZQWmp5UmNJNGZMVzRxbHJ3MFp4THd3cWdwMkUxQzNEZ25yaWc0b2lTOW56MFBkYjhteXJXQlhKVFctWVYxdXNPWUFUMlRmVmVZUkpRSVBzX0lwdGFPbzkwSXRiXzlpb1V5MElNNjB1MUI1ZnNjQzFKai1xa0g0SFZFVlNJbUNLSmVZdkFJVVpiT0Z3YTBzalBnRzV4TTNibVdMLXhIQlRwMjdHYS14Z9IBlgJBVV95cUxPR24xQ3gwemhjc09MQ050TzVzVWU4UzBvLURrclRIVWdURFp3dEkxLWNfMXUxdlVkQ2ZDU2w0MTlaLUVMYXdZS1ExSzVhSVlOUUg1d1ZJcnNYbUpadHMwblVpSlZmQjhxdkFyNUhHR2RGR2JnN1UwWmREc081X0dIWk1zeDBZWlNvTG9xTEo2ZEJ1UU5zV2Y5WWFKV04zQkxNMGljeGJyekJYeTY4Zko4N3ktLVZBRlFmWnM2cm9qWE4xNTZtT1ZpTUNiN19ub0o2RkQyRFNPSzZESjZWcFJHYTA3cHR0bDNFYVZzUF84b0RzMWFJYlZ1Z0xyY2x5NVVfZ096bF9ydm5VWmxFdFBLNlp4YWNLUQ?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-30",
+          "trecho": "Alerta de grande perigo do Inmet prevê onda de calor até janeiro nas cidades do Sul do Rio e Costa Verde",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Inmet mantém alerta vermelho para onda de calor até 2 de janeiro",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV2kyZml0WnZLOHBJaXJyWHJwX1hfbXM2RXRKNXRVbGNwNTRHcVRRZktLdDNvVThoS21tRUI5QXB2ejM1U2RIZmNpTDVwRTQ2QUxvd1lpZURmc2NwX1g0SnBTYnBGLWgxaEZHaUh0bzRhTk5iUTIwaFRITTZHNGRBOVhBWkpBZTluNlZkYmJmZTRlblpwRTgxM251clJwek5wM2NJbzF3?oc=5",
+          "dominio": "transmissaopolitica.com.br",
+          "data": "2026-12-30",
+          "trecho": "Inmet mantém alerta vermelho para onda de calor até 2 de janeiro",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Lei garante Bolsa Família a trabalhador rural contratado por safra",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-garante-bolsa-familia-trabalhador-rural-contratado-por-safra",
+      "assunto": "Nova lei mantém Bolsa Família para trabalhadores rurais contratados por safra",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Congresso Nacional promulgou a Lei nº 15.600/2026, que exclui a remuneração de contratos de safra do cálculo da renda familiar utilizado para manutenção do Bolsa Família.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "francesnews.com.br",
+              "Globo"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A medida decorre da derrubada pelo Congresso do veto integral do presidente Luiz Inácio Lula da Silva ao projeto original.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "francesnews.com.br",
+              "Globo"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A lei determina a criação de um campo específico no eSocial para o registro dessas informações voltado à gestão do Bolsa Família.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "francesnews.com.br",
+              "Globo"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Congresso Nacional promulgou a Lei nº 15.600/2026, que garante a manutenção do Bolsa Família a trabalhadores rurais contratados por safra, excluindo essa remuneração do cálculo de renda familiar.",
+        "ressalvas": "A dispensa de prestação de informações pelo empregador para fins de manutenção do benefício ocorre enquanto o governo não criar o módulo específico do eSocial.",
+        "lados": "O setor produtivo e parlamentares argumentam que a lei incentiva a formalização do trabalho temporário sem penalizar os beneficiários, enquanto o governo havia vetado a proposta apontando vício de inconstitucionalidade e ausência de estimativa de impacto orçamentário.",
+        "data_do_fato": "29/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central é recente, relevante e está amplamente confirmado por múltiplas matérias com base na publicação oficial da lei e na ação do Congresso.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Trabalhadores da safra poderão manter o Bolsa Família | Francês News",
+          "url": "https://francesnews.com.br/post/2026/12/29/51172-trabalhadores-da-safra-poderao-manter-o-bolsa-familia",
+          "dominio": "francesnews.com.br",
+          "data": "Tue, 29 Dec 2026 10:45:00 GMT",
+          "trecho": "Trabalhadores da safra poderão manter o Bolsa Família Trabalhadores rurais contratados temporariamente para atividades de safra poderão manter benefícios sociais, como o Bolsa Família, sem que a remuneração decorrente dessa modalidade de contratação seja incluída no cálculo da renda familiar para manutenção do benefício. A medida consta na Lei nº 15.600/2026, publicada no Diário Oficial da União desta terça-feira (29), após a derrubada do veto presidencial pelo Congresso Nacional. [...] A legislação altera as normas que regulamentam o trabalho rural e o Programa Bolsa Família, considerando o caráter temporário dos contratos de safra. A mudança tem impacto potencial em estados como Alagoas, onde a atividade sucroenergética movimenta o mercado de trabalho rural durante os períodos de colheita. [...] O que muda para os trabalhadores A nova legislação estabelece um tratamento específico para",
+          "completo": "Trabalhadores da safra poderão manter o Bolsa Família Lei exclui remuneração de contratos de safra do cálculo da renda familiar utilizado para manutenção de benefícios sociais Por Redação Francês News Publicado em Remuneração dos contratos de safra terá tratamento específico no cálculo da renda familiar. Trabalhadores rurais contratados temporariamente para atividades de safra poderão manter benefícios sociais, como o Bolsa Família, sem que a remuneração decorrente dessa modalidade de contratação seja incluída no cálculo da renda familiar para manutenção do benefício. A medida consta na Lei nº 15.600/2026, publicada no Diário Oficial da União desta terça-feira (29), após a derrubada do veto presidencial pelo Congresso Nacional. A legislação altera as normas que regulamentam o trabalho rural e o Programa Bolsa Família, considerando o caráter temporário dos contratos de safra. A mudança tem impacto potencial em estados como Alagoas, onde a atividade sucroenergética movimenta o mercado de trabalho rural durante os períodos de colheita. O que muda para os trabalhadores A remuneração recebida por meio de contrato de safra não será considerada na apuração da renda familiar por pessoa para a manutenção dos benefícios sociais que o trabalhador já recebe. A medida não se estende automaticamente a outros contratos temporários, incluindo aqueles firmados com base na Lei nº 6.019/1974. A legislação também determina a criação de um campo específico no eSocial para o registro dessas informações, que ficarão disponíveis à gestão do Bolsa Família. A possibilidade de conciliar emprego e assistência social já foi abordada pelo Francês News em reportagem sobre as regras de manutenção do Bolsa Família após a contratação com carteira assinada. A nova legislação estabelece um tratamento específico para o contrato de safra. Os demais requisitos de elegibilidade dos programas sociais continuam aplicáveis. Leia também: - Alagoas tem mais famílias no Bolsa Família do que trabalhadores com carteira assinada - Bolsa Família pode ser mantido após emprego com carteira assinada; veja as regras Quer receber as principais notícias de Alagoas e do Brasil diretamente no celular? Acompanhe o canal do Francês News no WhatsApp e fique por dentro das notícias em tempo real.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Congresso promulga lei para manter Bolsa Família a safristas",
+          "url": "https://globorural.globo.com/agricultura/noticia/2026/12/congresso-promulga-lei-para-manter-bolsa-familia-a-safristas.ghtml",
+          "dominio": "globorural.globo.com",
+          "data": "Tue, 29 Dec 2026 16:06:24 GMT",
+          "trecho": "Congresso promulga lei para manter Bolsa Família a safristas Remuneração por trabalho temporário no agro não entrará no cálculo para concessão e manutenção do benefício O Congresso Nacional promulgou nesta terça-feira (29/12) a lei 15.600/2026, que regulariza a contratação de safristas, os trabalhadores temporários essenciais em algumas culturas, como laranja e café, e mantém o acesso deles a benefícios sociais, como o Bolsa Família. [...] ​A nova lei exclui a remuneração obtida em contratos de safra do cálculo da renda familiar mensal utilizada para a concessão e manutenção no Bolsa Família e em outros benefícios sociais. Ou seja, os trabalhadores rurais beneficiários do Bolsa Família não terão o auxílio retirado em função da atividade temporária. [...] A expectativa do setor produtivo é que a lei permita a formalização do trabalho temporário, com salário compatível à atividade e com ca",
+          "completo": "Congresso promulga lei para manter Bolsa Família a safristas Remuneração por trabalho temporário no agro não entrará no cálculo para concessão e manutenção do benefício Por Rafael Walendorff — Brasília Atualizado Parlamentares derrubaram veto de Lula a projeto que beneficia safristas O Congresso Nacional promulgou nesta terça-feira (29/12) a lei 15.600/2026, que regulariza a contratação de safristas, os trabalhadores temporários essenciais em algumas culturas, como laranja e café, e mantém o acesso deles a benefícios sociais, como o Bolsa Família. A lei foi publicada no Diário Oficial da União após deputados e senadores derrubarem, em 17 de dezembro, o veto integral do presidente Luiz Inácio Lula da Silva ao projeto 715/2023, que havia sido aprovado em maio deste ano pela Câmara dos Deputados. A proposta era uma das prioridades da Frente Parlamentar da Agropecuária (FPA) nos últimos anos. O texto original é de autoria do deputado Zé Vitor (PL-MG), que será o próximo presidente da bancada. Leia mais “Isso gera qualificação de mão de obra, aproximação das pessoas ao mercado de trabalho e garante segurança aos produtores rurais que possam empregar sem o risco de se manterem na clandestinidade ou da informalidade”, disse o parlamentar após a derrubada do veto no Congresso. ​A nova lei exclui a remuneração obtida em contratos de safra do cálculo da renda familiar mensal utilizada para a concessão e manutenção no Bolsa Família e em outros benefícios sociais. Ou seja, os trabalhadores rurais beneficiários do Bolsa Família não terão o auxílio retirado em função da atividade temporária. A expectativa do setor produtivo é que a lei permita a formalização do trabalho temporário, com salário compatível à atividade e com carteira assinada, e a manutenção do benefício social ao trabalhador. Para garantir o controle e o cruzamento de dados, a lei determina que os contratos de safra sejam registrados em um campo específico no eSocial, que será acessível à gestão do Bolsa Família. Enquanto o governo não criar esse módulo específico do eSocial, o empregador estará dispensado de prestar informações relativas ao contrato de safra, somente para fins de manutenção dos benefícios sociais. Diversos setores têm reclamado da falta de trabalhadores, da existência de vagas em aberto por longos períodos e da dificuldade de contratação por conta do risco de perda do acesso a esses benefícios. O diretor executivo da Associação Nacional dos Exportadores de Sucos Cítricos (CitrusBR), Ibiapaba Netto, disse que a promulgação da lei representa um avanço para a formalização e a conformidade trabalhista do setor, com foco inicial em pequenos e médios citricultores que enfrentam dificuldades para contratar mão de obra. Segundo ele, a proposta não foi pensada para atender aos grandes grupos ou às associadas da entidade, que já adotam contratações por tempo indeterminado, assumindo os custos correspondentes, mas representa uma ferramenta adicional que também poderá ser testada por empresas maiores. \"É um grande ganho, principalmente para pequenos e médios citricultores que têm dificuldade de contratar mão de obra. Futuramente, grandes grupos podem testar esse modelo de contratação, caso entendam necessário. É uma ferramenta a mais, então isso é muito bom”, afirmou à reportagem. O presidente do Conselho Nacional do Café (CNC), Silas Brasileiro, afirmou, após a derrubada do veto pelo Congresso, que a lei “demonstra que proteção social e trabalho formal não são caminhos opostos, mas instrumentos complementares para promover dignidade, desenvolvimento e prosperidade no campo”. Veto de Lula O projeto de lei 715/2023 havia sido aprovado pela Câmara em junho de 2024. O Senado concluiu a análise em dezembro de 2025 e o texto voltou para a avaliação dos deputados. A proposta foi aprovada definitivamente em maio deste ano, no esforço para votação de pautas do setor agropecuário, que ficou conhecido como o Dia do Agro. O texto, no entanto, foi vetado integralmente pelo presidente Lula. Para o governo, a proposta apresentava “vício de inconstitucionalidade” e contrariava o interesse público. A avaliação do Planalto é que ao alterar os critérios materiais de elegibilidade e de permanência para acesso a benefícios sociais para os safristas, o projeto criaria uma “despesa obrigatória de caráter continuado com a ausência da devida apresentação de estimativa de impacto orçamentário e financeiro, da identificação da origem dos recursos para o seu custeio, da demonstração da respectiva compensação e, consequentemente, a falta de comprovação de que a despesa não afetaria as metas de resultados fiscais”. O veto foi derrubado pelo Congresso Nacional. “Isso vai dar uma legalidade para pessoas, tanto pessoa física quanto pessoa jurídica, do setor produtivo do agronegócio, para a colheita da laranja em São Paulo, para a colheita da uva e da maçã em Santa Catarina e no Rio Grande do Sul, para a colheita da fruticultura no Vale do São Francisco. Ali no Estado da Bahia, nós ",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Bolsa Família amplia proteção social e fortalece a garantia de direitos nos últimos quatro anos — Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome",
+          "url": "https://www.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-familia-amplia-protecao-social-e-fortalece-a-garantia-de-direitos-nos-ultimos-quatro-anos",
+          "dominio": "gov.br",
+          "data": "Wed, 23 Dec 2026 18:55:14 GMT",
+          "trecho": "Bolsa Família amplia proteção social e fortalece a garantia de direitos nos últimos quatro anos A retomada do Bolsa Família também envolveu mudanças na estrutura dos benefícios, com o objetivo de recompor o poder de compra das famílias e fortalecer a proteção social. Entre março de 2023 e agosto de 2026, os valores passaram por reajuste de 15,04%, considerando a inflação acumulada no período. Com isso, o benefício por pessoa foi atualizado de R$ 142 para R$ 164. [...] O fortalecimento da gestão descentralizada foi outro eixo importante da atuação da Senarc. A ampliação dos recursos destinados aos estados e municípios, a formação dos trabalhadores e o apoio técnico às equipes contribuíram para qualificar a execução do Bolsa Família em todo o território nacional. [...] No campo da qualificação profissional, mais de 31 mil trabalhadores e trabalhadoras participaram de ações de capacitação, ",
+          "completo": "Notícias Balanço Bolsa Família amplia proteção social e fortalece a garantia de direitos nos últimos quatro anos Foto: Lyon Santos / MDS Foto: Lyon Santos / MDS Nos últimos quatro anos, o Programa Bolsa Família ampliou a proteção social das famílias brasileiras, avançou no acompanhamento das condicionalidades de saúde e educação e fortaleceu a gestão descentralizada. Desde 2023, o Governo Federal, por meio do Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome (MDS), transferiu mais de R$ 619 bilhões às famílias beneficiárias. No período, o índice de acompanhamento da frequência escolar chegou a 90,79%, enquanto os recursos destinados à gestão do programa nos estados e municípios alcançaram R$ 877 milhões em 2026. Para a secretária nacional de Renda de Cidadania, Eliane Aquino, os resultados refletem um esforço conjunto. “A reconstrução do Bolsa Família foi um trabalho coletivo, que exigiu compromisso, diálogo e articulação entre os diferentes níveis de governo. Agora, nosso desafio é dar continuidade a esse processo, aprimorar o que já foi construído e garantir que o programa esteja cada vez mais próximo das famílias que precisam dele. É esse o nosso desafio: não deixar ninguém para trás”, declarou. Esse é o nosso desafio: não deixar ninguém para trás” secretária nacional de Renda de Cidadania, Eliane Aquino Mais proteção de renda para as famílias A retomada do Bolsa Família também envolveu mudanças na estrutura dos benefícios, com o objetivo de recompor o poder de compra das famílias e fortalecer a proteção social. Entre março de 2023 e agosto de 2026, os valores passaram por reajuste de 15,04%, considerando a inflação acumulada no período. Com isso, o benefício por pessoa foi atualizado de R$ 142 para R$ 164. A recomposição alcançou ainda os benefícios adicionais, que ampliam a atenção a públicos específicos. O Benefício Primeira Infância passou de R$ 150 para R$ 173 por criança de até seis anos, enquanto o Benefício Variável Familiar aumentou de R$ 50 para R$ 58, destinado a crianças e adolescentes, gestantes e nutrizes. O benefício mínimo por família, por sua vez, passou de R$ 600 para R$ 691. Desde 2023, os repasses do Bolsa Família ultrapassaram R$ 619 bilhões, com média mensal superior a R$ 13,7 bilhões. No mesmo período, a Senarc também aprimorou os critérios de seleção e permanência das famílias, com atenção prioritária àquelas que têm crianças, adolescentes e gestantes, além do aperfeiçoamento dos mecanismos de identificação de renda e focalização do atendimento. Outro instrumento de destaque foi o aperfeiçoamento da Regra de Proteção, que permite às famílias que aumentam sua renda continuar recebendo 50% do benefício por um determinado período, desde que atendam aos critérios estabelecidos. Entre março de 2023 e outubro de 2026, mais de 6,4 milhões de famílias deixaram o Programa após a identificação de renda acima do limite permitido ou a conclusão do período da Regra de Proteção. Acompanhamento das condicionalidades O fortalecimento das condicionalidades também marcou o período, com avanços no acompanhamento das famílias beneficiárias nas áreas de saúde e educação. Na educação, a taxa de acompanhamento da frequência escolar de crianças e adolescentes de 4 a 18 anos incompletos passou de 70,02%, em 2023, para 90,79% em 2026. O resultado representa 2,2 milhões de estudantes a mais com frequência registrada, totalizando mais de 16 milhões de acompanhados em todo o país. Na saúde, o acompanhamento de mulheres e crianças de zero a seis anos avançou de 78,22%, em 2023, para 83,11% no primeiro semestre de 2026. Nesse período, o número de crianças acompanhadas chegou a 5,2 milhões, ante 4,9 milhões em 2023. Entre as mulheres beneficiárias, o índice de acompanhamento alcançou 90,56%. Para qualificar esse trabalho, o MDS também investiu na integração entre assistência social, saúde e educação, promovendo seminários, oficinas e espaços de diálogo com as equipes municipais. Ao todo, 3.856 municípios participaram de um diagnóstico sobre os desafios relacionados ao acompanhamento das condicionalidades na Primeira Infância. A iniciativa permitiu ouvir os profissionais que atuam diretamente nos territórios e identificar dificuldades que precisam ser enfrentadas para ampliar o acesso das crianças aos serviços de saúde e educação. A articulação intersetorial também avançou com o registro de 5.070 comissões no Sistema de Gestão do Programa Bolsa Família (SIGPBF), abrangendo 91% dos municípios e o Distrito Federal. Além disso, foram realizados 14 seminários estaduais intersetoriais em 12 unidades da Federação. As iniciativas buscam aproximar as políticas públicas e aprimorar a identificação e o acompanhamento das famílias que precisam de atenção. Gestão descentralizada e apoio técnico O fortalecimento da gestão descentralizada foi outro eixo importante da atuação da Senarc. A ampliação dos recursos destinados aos estados e municípios, a formação dos trabalhadores e o apoio técnico às equi",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Entrega de poços fortalece abastecimento de água e produção agroecológica em 60 propriedades rurais de Sobradinho (DF)",
+          "url": "https://www.gov.br/codevasf/pt-br/assuntos/noticias/2026/entrega-de-pocos-fortalece-abastecimento-de-agua-e-producao-agroecologica-em-60-propriedades-rurais-de-sobradinho-df",
+          "dominio": "gov.br",
+          "data": "Wed, 23 Dec 2026 19:00:16 GMT",
+          "trecho": "Entrega de poços fortalece abastecimento de água e produção agroecológica em 60 propriedades rurais de Sobradinho (DF) Ele ressaltou que, durante visitas técnicas ao assentamento, foram identificadas condições de vulnerabilidade hídrica e social, o que reforçou a importância da implantação dos sistemas para atender às necessidades das famílias e contribuir para o desenvolvimento das atividades produtivas. Francisca Regina de Almeida, presidente da CSE-REPAL, destacou a importância do apoio institucional para fortalecer a produção agrícola e gerar renda na própria comunidade. [...] “Queremos produzir não apenas para nossa subsistência, mas também para comercializar e fornecer para outros mercados e gerar renda. Assim, não precisamos mais sair da comunidade para trabalhar. Nosso objetivo é que os investimentos venham da nossa própria produção e da renda que conseguimos gerar”, afirmou. Águ",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Produtor agrcola cobra mais subveno para seguro - 17/09/2017 - Mercado - Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mercado/2017/09/1919017-produtor-agricola-cobra-mais-subvencao-para-seguro.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Sun, 27 Dec 2026 21:44:00 GMT",
+          "trecho": "Produtor agrcola cobra mais subveno para seguro Atualmente, o governo libera at R$ 72 mil por CPF ou CNPJ para a contratao de proteo da safra. RECURSOS Para o setor, seria necessrio R$ 1 bilho para garantir que os pequenos e mdios produtores pudessem aderir proteo. Neste ano, est prevista a liberao de R$ 400 milhes. E, por enquanto, menos de R$ 120 milhes chegaram aos produtores, que garantiram a contratao de cerca de 20 mil aplices.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Lula sanciona lei que cria alerta no celular para ajudar a localizar pessoas desaparecidas",
+      "veiculo": "g1 Política",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/30/lula-sanciona-lei-que-cria-alerta-no-celular-para-ajudar-a-localizar-pessoas-desaparecidas.ghtml",
+      "assunto": "Lula sanciona lei que cria alerta no celular para pessoas desaparecidas",
+      "editoria": "política",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O presidente Luiz Inácio Lula da Silva sancionou lei que cria alerta no celular para ajudar a localizar pessoas desaparecidas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "cartacapital.com.br",
+              "R7",
+              "UOL",
+              "fanf1.com.br"
+            ],
+            "reconhecidos": 3
+          }
+        ],
+        "fato_central": "O presidente Luiz Inácio Lula da Silva sancionou lei que cria alerta no celular para ajudar a localizar pessoas desaparecidas.",
+        "ressalvas": "As matérias completas fornecidas no contexto tratam de outros assuntos (queimaduras, Interpol e Polícia Civil do Amapá), mas os títulos das fontes 4, 5, 6 e 7 confirmam exatamente o fato central.",
+        "lados": "",
+        "data_do_fato": "30/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas manchetes explícitas das fontes fornecidas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Lula sanciona lei de atenção e amparo às vítimas de queimaduras",
+          "url": "https://www.congressoemfoco.com.br/noticia/132844/lula-sanciona-lei-de-atencao-e-amparo-as-vitimas-de-queimaduras",
+          "dominio": "congressoemfoco.com.br",
+          "data": "Tue, 29 Dec 2026 13:40:18 GMT",
+          "trecho": "Entrar Publicidade Receba notícias do Congresso em Foco: SAÚDE Congresso em Foco 29/12/2026 10:40 O presidente Luiz Inácio Lula da Silva (PT) sancionou o projeto de lei 4.558/2019, de autoria do deputado Marreca Filho (Podemos-MA), que assegura às vítimas de queimaduras assistência integral pelo Sistema Único de Saúde (SUS) durante todo o processo de recuperação. Publicada nesta terça-feira (29) no Diário Oficial da União, a lei entra em vigor em 30 dias. [...] Texto sancionado garante tratamento das sequelas de queimaduras pelo Sistema Único de Saúde. Vetos presidenciais Lula vetou dois dispositivos do projeto que asseguravam às vítimas com sequelas de queimaduras a realização de avaliação biopsicossocial para determinar a existência e o grau de deficiência. Caso constatada a deficiência, os pacientes teriam acesso aos mesmos direitos assegurados às demais pessoas com deficiência. [...]",
+          "completo": "Entrar Publicidade Receba notícias do Congresso em Foco: SAÚDE Congresso em Foco 29/12/2026 10:40 O presidente Luiz Inácio Lula da Silva (PT) sancionou o projeto de lei 4.558/2019, de autoria do deputado Marreca Filho (Podemos-MA), que assegura às vítimas de queimaduras assistência integral pelo Sistema Único de Saúde (SUS) durante todo o processo de recuperação. Publicada nesta terça-feira (29) no Diário Oficial da União, a lei entra em vigor em 30 dias. Pacientes terão direito aos recursos disponíveis e necessários à reabilitação física e estética, além de assistência psicológica, educacional e profissional, com o objetivo de favorecer sua reintegração à sociedade. O atendimento pelo SUS deverá ocorrer sem qualquer tipo de discriminação, com a garantia de tratamento das sequelas de qualquer natureza decorrentes de queimaduras e a disponibilização dos recursos necessários às particularidades de cada caso. Texto sancionado garante tratamento das sequelas de queimaduras pelo Sistema Único de Saúde. Vetos presidenciais Lula vetou dois dispositivos do projeto que asseguravam às vítimas com sequelas de queimaduras a realização de avaliação biopsicossocial para determinar a existência e o grau de deficiência. Caso constatada a deficiência, os pacientes teriam acesso aos mesmos direitos assegurados às demais pessoas com deficiência. O presidente seguiu recomendação do Ministério dos Direitos Humanos e da Cidadania. Na mensagem encaminhada ao Congresso Nacional, argumentou que o texto \"atribuiria caráter exclusivamente clínico a uma avaliação que deve considerar os impedimentos de longo prazo em interação com as barreiras sociais\". Segundo a justificativa, a redação aprovada pelos parlamentares poderia gerar insegurança jurídica e tratamento diferenciado entre pessoas com deficiência. Caberá ao Congresso Nacional decidir sobre a manutenção dos vetos. Tramitação Inicialmente voltado a pessoas com sequelas graves de queimaduras, o projeto teve seu alcance ampliado durante a tramitação na Câmara dos Deputados. Em agosto de 2023, os deputados aprovaram um substitutivo da relatora, deputada Silvia Cristina (PP-RO), que estendeu a garantia de assistência integral a todas as vítimas, independentemente da gravidade das lesões. Em maio de 2025, o Senado aprovou nova versão do projeto, elaborada pelo senador Nelsinho Trad (PSD-MS), que estendia a obrigação de assistência integral aos planos de saúde e garantia expressamente a realização de cirurgias plásticas reparadoras nos casos de comprometimento funcional. O plenário da Câmara seguiu o parecer de Silvia Cristina e rejeitou o substitutivo do Senado no último dia 8. A relatora avaliou que o texto dos senadores \"pode implicar significativa redução do alcance dessas medidas\", especialmente no tratamento de alterações estéticas. Com a rejeição, seguiu à sanção o texto aprovado pelos deputados em 2023. Tags Temas LEIA MAIS",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Interpol cria alerta para rastrear dinheiro do crime em 196 países; Brasil foi o primeiro a responder | G1",
+          "url": "https://g1.globo.com/fantastico/noticia/2026/12/27/interpol-cria-alerta-para-rastrear-dinheiro-do-crime-em-196-paises-brasil-foi-o-primeiro-a-responder.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Mon, 28 Dec 2026 01:53:58 GMT",
+          "trecho": "Como funciona a difusão prateada? Com o novo mecanismo, a informação pode ser compartilhada simultaneamente com os 196 países integrantes da Interpol. A ferramenta entrou em operação em janeiro de 2025. Foi a primeira nova modalidade de difusão criada pela organização em cerca de 20 anos. Segundo a organização, a medida busca dificultar que criminosos continuem utilizando recursos obtidos ilegalmente mesmo depois de serem identificados ou presos. [...] Brasileiros procurados pela Interpol A Interpol mantém um núcleo especializado na localização de fugitivos de alto risco, com a participação de 17 países, incluindo o Brasil. Um dos casos envolve o assassinato de Sandra Maria, em julho de 2022, no centro de São Paulo. A filha da vítima, de apenas oito meses, foi encontrada no berço, ao lado do corpo da mãe, depois de passar aproximadamente dois dias e meio sem alimentação e cuidados, segun",
+          "completo": "Por dentro da Interpol: como age o grupo que combate a máfia mais perigosa do mundo Por dentro da Interpol: como age o grupo que combate a máfia mais perigosa do mundo Adicione o g1 aos Favoritos do Google Adicionar A difusão vermelha da Interpol é um alerta internacional utilizado para localizar pessoas procuradas pela Justiça que fugiram para outros países. Com o tempo, a organização percebeu que, além de encontrar os criminosos, era necessário rastrear o dinheiro e os bens escondidos por eles no exterior. Para isso, a Organização Internacional de Polícia Criminal (Interpol) criou um novo mecanismo: a difusão prateada , que permite às autoridades policiais compartilhar informações sobre patrimônios suspeitos de origem criminosa com os 196 países integrantes da organização. Em seus primeiros 18 meses de funcionamento, foram emitidas mais de 200 difusões prateadas, que ajudaram a identificar pelo menos 35 milhões de euros em ativos de origem criminosa, segundo a Interpol. A primeira solicitação foi feita pela Itália, em uma investigação envolvendo um integrante da máfia siciliana. O Brasil foi o primeiro país a responder. No último episódio da série \"Por Dentro da Interpol\", o Fantástico mostrou como funcionam os diferentes tipos de alertas internacionais e o grupo especial criado para combater a 'Ndrangheta, organização criminosa italiana com atuação em dezenas de países, incluindo o Brasil. Por dentro da Interpol: como age o grupo que combate a máfia mais perigosa do mundo — Foto: Reprodução/Fantástico Como funciona a difusão prateada? Antes da criação da difusão prateada, uma investigação que buscasse informações sobre o patrimônio de um suspeito no exterior precisava encaminhar solicitações separadas aos países onde os bens poderiam estar. Com o novo mecanismo, a informação pode ser compartilhada simultaneamente com os 196 países integrantes da Interpol. A ferramenta entrou em operação em janeiro de 2025. Foi a primeira nova modalidade de difusão criada pela organização em cerca de 20 anos. Segundo a organização, a medida busca dificultar que criminosos continuem utilizando recursos obtidos ilegalmente mesmo depois de serem identificados ou presos. \"Muitas vezes as polícias têm sucesso na investigação, prendem os responsáveis, mas, como eles ainda têm acesso aos recursos financeiros, eles voltam a praticar os atos criminosos\", afirmou Valdecy Urquiza, secretário-geral da Interpol. Máfia italiana movimentou milhões no Brasil A primeira difusão prateada envolveu uma investigação italiana sobre Giuseppe Calvaruso , apontado como integrante da máfia siciliana. Calvaruso foi preso em 2021, ao desembarcar em Palermo, na Sicília, depois de passar dois anos em Natal, no Rio Grande do Norte. Segundo as investigações, ele utilizava o Brasil para lavar dinheiro da máfia por meio da compra de imóveis e da criação de empresas de fachada. As autoridades brasileiras descobriram que o grupo chegou a movimentar cerca de R$ 300 milhões no país. Pietro Ladogana , apontado como um dos testas de ferro de Calvaruso, está preso no Brasil pelo assassinato de um homem que ameaçou denunciar o esquema criminoso. \"A primeira difusão prateada foi pedida pela Itália. Era sobre um mafioso, envolvido em muitos crimes. E o Brasil foi o primeiro país a responder\", afirmou Nick Court, diretor-assistente do Centro de Crimes Financeiros e Anticorrupção da Interpol. Segundo Court, o novo mecanismo já apresentou resultados. \"Nos primeiros 18 meses, nós tivemos mais de 200 difusões prateadas. E foram identificados, pelo menos, 35 milhões de euros em ativos de origem criminosa.\" Interpol combate presença da 'Ndrangheta em 85 países A Interpol mantém uma operação internacional contra a 'Ndrangheta , máfia originária da Calábria, no sul da Itália, com presença identificada em 85 países. A organização é conhecida por sua estrutura baseada em laços familiares, que dificulta a infiltração de investigadores. Em 2020, a Interpol e a Itália criaram um projeto para localizar integrantes da máfia espalhados pelo mundo. A iniciativa levou à prisão de Rocco Morabito , apontado como um dos chefes da organização, e Vincenzo Pasquino , responsável por parte das operações no Brasil. Os dois foram presos em João Pessoa, na Paraíba, e extraditados para a Itália. A colaboração de Pasquino com as autoridades italianas ajudou a revelar detalhes do tráfico internacional de drogas e desencadeou operações policiais nos dois países: Mafiúsi e Conexão Paraíba, no Brasil, e Samba, na Itália. As investigações também revelaram que o esquema de tráfico ligado a Nicola e Patrick Assisi continuava funcionando após a prisão dos dois, em 2019. O controle havia passado para a mulher de Patrick e um advogado. Segundo o delegado da Polícia Federal Eduardo Verza, a cooperação internacional permitiu identificar um sistema paralelo de movimentação de milhões de euros e dólares, sem utilização dos bancos. O projeto de cooperação contra a 'Ndrangheta reúne 25 países e completou seis a",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Pessoas desaparecidas no Amapá: Polícia faz alerta para o Natal | G1",
+          "url": "https://g1.globo.com/ap/amapa/noticia/2026/12/25/neste-natal-falta-alguem-a-mesa-campanha-no-ap-alerta-para-o-desaparecimento-de-pessoas.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Fri, 25 Dec 2026 17:16:43 GMT",
+          "trecho": "O órgão divulgou um card com a identificação de oito pessoas desaparecidas e destacou a frase: “Neste Natal, falta alguém à mesa”. As idades variam entre 13 anos (uma adolescente) e 60 anos (um idoso). Você sabia? O Amapá registrou 265 desaparecimentos no primeiro semestre de 2026 e tem a 3ª maior taxa do país, segundo o Sistema Nacional de Informações de Segurança Pública. O índice equivale a 56 casos para cada 100 mil habitantes (entenda mais abaixo). [...] 📞Como comunicar um desaparecimento O boletim de ocorrência pode ser feito em qualquer delegacia do Estado. Quanto mais informações sobre a pessoa desaparecida, melhor. Cada detalhe ajuda a traçar a rota da pessoa desaparecida. Redes sociais também são usadas na busca, já que muitas vezes a pessoa deixa pistas ou contatos. [...] É importante levar uma foto recente à delegacia para que a polícia possa divulgar um card público. Se o r",
+          "completo": "Campanha da Polícia Civil do Amapá alerta para o desaparecimento de pessoas — Foto: Polícia Civil/Divulgação Adicione o g1 aos Favoritos do Google Adicionar O momento de comunhão que marca as celebrações de Natal contrasta, para algumas famílias, com a dor da saudade e a incerteza sobre o paradeiro de entes queridos desaparecidos. O espaço ocupado na ceia por essas pessoas dá lugar a um vazio à mesa, como alerta uma campanha lançada pela Polícia Civil nesta quinta-feira (24). O órgão divulgou um card com a identificação de oito pessoas desaparecidas e destacou a frase: “Neste Natal, falta alguém à mesa” . As idades variam entre 13 anos (uma adolescente) e 60 anos (um idoso). Você sabia? O Amapá registrou 265 desaparecimentos no primeiro semestre de 2026 e tem a 3ª maior taxa do país, segundo o Sistema Nacional de Informações de Segurança Pública. O índice equivale a 56 casos para cada 100 mil habitantes (entenda mais abaixo). Veja a lista de desaparecidos: 1. Manuela de Lima Araújo, 13 anos 2. José Otávio Moraes da Conceição, 60 anos 3. Alberino Ferreira Alves, 47 anos 4. Raimundo Rodrigues Costa, 59 anos 5. Edson Neves, 47 anos 6. Wellington da Luz de Araujo, 28 anos 7. Camile Vitoria da Conceição Silva, 26 anos 8. Gerson Luiz da Silva e Silva, 35 anos ⚠️Quem tiver informações sobre o paradeiro de alguma dessas pessoas pode entrar em contato pelo número (96) 99170-4302 . O sigilo é garantido. Amapá tem a terceira maior taxa do país, com 265 pessoas desaparecidas Amapá tem a terceira maior taxa do país, com 265 pessoas desaparecidas Leia mais: Neste Natal, falta alguém à mesa Cada desaparecimento carrega uma história e aumenta a expectativa pela chegada de uma notícia. Entre os casos está o da jovem Camile Vitoria da Conceição Silva, de 26 anos. Ela sumiu durante uma viagem entre a Ilha de Chaves, no interior do Pará, e o Amapá. No dia 20 de outubro, o caso completou um ano. Amanda Sabrine Silva, irmã de Camile, lembra com carinho dos momentos compartilhados entre as duas — e esse amor a mantém confiante até hoje. “Para mim é angustiante, é uma dor muito grande. A saudade também é enorme, mas eu não perco a esperança de encontrar minha irmã e poder abraçá-la novamente. Precisamos manter essa esperança no coração. Ainda assim, é muito angustiante, porque as perguntas continuam sendo as mesmas. Todos os dias me questiono e me culpo por talvez não ter chegado ao píer no horário, já que só eu poderia confirmar se ela realmente chegou ou não”, lamenta Amanda. Camile Vitória desapareceu no dia 20 de outubro — Foto: Audrey Ariadne/Arquivo pessoal Outro nome que aparece no card divulgado é o do idoso Raimundo Rodrigues Costa, de 59 anos, que desapareceu em 10 de fevereiro da Comunidade Terapêutica Despertar, em Macapá, após um surto ligado a um quadro de abstinência de álcool. Raimundo estava internado na unidade e os parentes tratam o caso como suspeita de negligência. Eles acreditam que o paciente tenha ficado sozinho durante o surto e conseguido fugir. Paciente foge de clínica de reabilitação — Foto: Reprodução Taxa de desaparecimento no Amapá De acordo com a Polícia Civil, a maioria dos registros ocorre em Macapá, onde há mais moradores. A idade média dos desaparecidos é de 26 anos. Segundo a polícia, a maioria dos casos foi solucionada, mas o número preocupa. Cada desaparecimento tem uma história e o aumento acompanha mais registros de boletins de ocorrência. Antes, muitas famílias acreditavam que era preciso esperar 24 horas para registrar o desaparecimento. Hoje, a orientação é agir imediatamente, o que aumenta as chances de localização. 📞Como comunicar um desaparecimento O boletim de ocorrência pode ser feito em qualquer delegacia do Estado. Quanto mais informações sobre a pessoa desaparecida, melhor. Cada detalhe ajuda a traçar a rota da pessoa desaparecida. Redes sociais também são usadas na busca, já que muitas vezes a pessoa deixa pistas ou contatos. É importante levar uma foto recente à delegacia para que a polícia possa divulgar um card público. Se o registro não for feito por um familiar, é preciso apresentar um documento assinado por parente de 1º grau da família autorizando a divulgação da imagem. Quando há suspeita de que a pessoa saiu do estado, a Polícia Civil trabalha em conjunto com outras unidades da federação para tentar a localização. VÍDEOS com as notícias do Amapá",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Lula sanciona lei que cria alerta por celular para localizar desaparecidos",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWDdKSldJTE52SDRYbWFEXzhKUDJ5WHRTV0tMMTRZYy1KRm5meGFGV3MtcDR4RElCVUswQ0dtcWdyaFNJdnlUSkZrcFZHWFY1dnB4cjhOLTZlLVV3d09pY2NWZHctMU5VZVRwRFZjWHlhMktMVTJwaEF5Z0lyY3BWYTZHNTd4LUs0cWNObG10V2dfbkNjRUxieDlyM3p3VW1Sbm1LWi03WTJEbFhLTWxsOEM4UDM2VDA?oc=5",
+          "dominio": "cartacapital.com.br",
+          "data": "2026-12-30",
+          "trecho": "Lula sanciona lei que cria alerta por celular para localizar desaparecidos",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 5,
+          "titulo": "Alerta Pri: Lula sanciona lei que cria alerta de celular sobre pessoas desaparecidas",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRGVlVW1XcWt5OWhTbFFOTmtiZzJRU2hQazRRYzZ4ZG1RaXNuQW5rdWRxeXdoaFgwUGVIbEt6VjF0cjB1ZVJCTXhNR3E3RlFVR2tIR0QtVzZSRUNiaTZUNkJCVWRENGhjQW1yMDVIaVJ1ZkxpSWlNeVlOX2JxT3MySTNobzFaTTczcnZwQVhIR0kxVnFma2RuZHJmTHZueHZMUWpWcXFWUFNWdjB4N2lyMXdpLUlzOE9FRjJLQjhR?oc=5",
+          "dominio": "r7.com",
+          "data": "2026-12-30",
+          "trecho": "Alerta Pri: Lula sanciona lei que cria alerta de celular sobre pessoas desaparecidas",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "Lula sanciona sistema de alerta gratuito por celular para encontrar desaparecidos",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ2k4bkhZNjNSVUlPU1A4VWtPT29oVzNlRUVMUGZNWkN1QTV6dHlHcV9jRmdJZllSMGVhQWxocVUxaV9rNUptenRoeVdmUUdhaUJmdEZBam5IMVZXb1ozRm01RXNzSUs2VmxPaG5PQ2RjcHNveExOWUFNc29yVnFRODZOMU1EaUFOanFxSS04TXkyN2I4eEloM0xtN2hESlJ2ZnJMZG90MW1RR2lOVzduc2Z3?oc=5",
+          "dominio": "redetv.uol.com.br",
+          "data": "2026-12-30",
+          "trecho": "Lula sanciona sistema de alerta gratuito por celular para encontrar desaparecidos",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Sancionada lei que cria alerta no celular para ajudar a localizar pessoas desaparecidas",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU3AybDVaZFgyRDB4Z3BmeWo2N3RHRHNpbWhNdlVZNWVVREdtM0h1eVY0UnlheWV2elZiVjgzblJWU1VfZXJTbktKbUJFMXhlSFByQWROR2xjOGJlRWNCSENXOXJlT29TNWFhWHhGU3p4NXdKNHoza2FwcUFxSUVGZ0JzXzNTcUx4UlJHU0RyYXVMcVpxenJ2bkRwNXhWUXg2ZnMtWVQ2T2REb3ktVWdHSjk4UlNjb3c3U0NYNg?oc=5",
+          "dominio": "fanf1.com.br",
+          "data": "2026-12-30",
+          "trecho": "Sancionada lei que cria alerta no celular para ajudar a localizar pessoas desaparecidas",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Trump defende ataque a Cuba em discurso para aliados; Cuba chama ataque de 'agressão covarde'",
+      "veiculo": "g1 Mundo",
+      "link": "https://g1.globo.com/mundo/ao-vivo/operacao-militar-eua-cuba.ghtml",
+      "assunto": "Trump defende ataque a Cuba e governo cubano repudia ação",
+      "editoria": "mundo",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O presidente dos EUA, Donald Trump, defendeu um ataque militar contra Cuba realizado na madrugada desta segunda-feira, afirmando que a ação destruiu um programa clandestino de drones e mísseis no Porto de Havana.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "Folha",
+              "ig.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O governo cubano condenou a ofensiva, classificando-a como uma violação do direito internacional e da soberania nacional, além de prometer resistência.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "ig.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Donald Trump ameaçou realizar novos ataques e aplicar uma força sem precedentes caso Cuba decida retaliar.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "Folha",
+              "Agência Brasil",
+              "g1"
+            ],
+            "reconhecidos": 4
+          }
+        ],
+        "fato_central": "O presidente dos EUA, Donald Trump, defendeu um ataque militar de precisão contra instalações em Cuba nesta segunda-feira (28), enquanto o governo cubano repudiou a ação e prometeu resistir.",
+        "ressalvas": "Não há balanço oficial consolidado sobre mortos ou feridos divulgado pelas autoridades cubanas.",
+        "lados": "Os Estados Unidos sustentam que o ataque foi necessário para eliminar um programa secreto de armas e drones que ameaçava o território americano; o governo cubano condena a ação como uma agressão criminosa e violação do direito internacional.",
+        "data_do_fato": "28/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia está atualizada, amplamente respaldada por múltiplas fontes confiáveis e relata fatos recentes sem extrapolações.",
+        "ajustes": [
+          "rebaixei \"O governo cubano condenou a ofensiva, classificand…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Trump diz que não espera novos ataques a Cuba | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/open-banking-65-dos-brasileiros-estao-dispostos-a-compartilhar-seus-dados/][",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Mon, 28 Dec 2026 09:53:21 GMT",
+          "trecho": "Trump diz que não espera novos ataques a Cuba Ataque ocorreu durante a madrugada Na madrugada desta segunda-feira, Trump afirmou que os EUA lançaram um “ataque de precisão contra Cuba para eliminar seu programa de drones e mísseis ofensivos”. Em publicação na rede social Truth Social, Trump afirmou que as Forças Americanas destruíram instalações militares e um estaleiro naval no Porto de Havana, onde, de acordo com o republicano, o governo cubano vinha construindo, montando e testando drones de ataque. [...] O presidente americano também voltou a criticar o governo cubano, acusando as autoridades da ilha de promoverem a repressão contra a população desde a Revolução Cubana, em 1959. “Os Estados Unidos estão prontos, dispostos e aptos a ajudar Cuba a ser livre, feliz e próspera”, afirmou. Os ataques tiveram início às 3h, horário de Cuba (4h, em Brasília) e atingiram quatro armazéns em Hav",
+          "completo": "Trump diz que não espera novos ataques a Cuba Apesar da afirmação, presidente americano afirmou, em entrevista ao Wall Street Journal, que uma eventual retaliação cubana poderia resultar em uma resposta Presidente dos EUA, Donald Trump, discursa em Doral, na Flórida O presidente dos EUA, Donald Trump, afirmou que não espera novos ataques a Cuba, após o país ter atingido instalações em Havana que, segundo ele, faziam parte de um programa cubano de drones e mísseis. “Bem, não estamos buscando isso”, disse Trump ao The Wall Street Journal durante uma entrevista na manhã desta segunda-feira (28), ao ser questionado sobre a possibilidade de ataques adicionais. O presidente ressaltou que a postura dos EUA pode mudar caso Cuba tente retaliar: “Se houver uma resposta — o que não deveria acontecer...”. Ataque ocorreu durante a madrugada Na madrugada desta segunda-feira, Trump afirmou que os EUA lançaram um “ataque de precisão contra Cuba para eliminar seu programa de drones e mísseis ofensivos”. Em publicação na rede social Truth Social, Trump afirmou que as Forças Americanas destruíram instalações militares e um estaleiro naval no Porto de Havana, onde, de acordo com o republicano, o governo cubano vinha construindo, montando e testando drones de ataque. O presidente americano afirmou que os armamentos poderiam representar uma ameaça direta aos Estados Unidos, incluindo embarcações, aeronaves e rotas marítimas do país. “Nosso ataque a Cuba foi um sucesso completo e todas as armas ofensivas, que eram muitas, foram eliminadas e destruídas”, declarou Trump. O presidente americano também ameaçou realizar novos ataques contra a ilha caso Havana promova uma retaliação contra os Estados Unidos. “Se Cuba fizer qualquer movimento ofensivo contra os EUA, um ataque muito mais poderoso e severo será lançado contra ela. Estamos prontos para o combate!”, acrescentou. Na publicação, Trump divulgou duas imagens que supostamente mostram equipamentos relacionados ao programa de drones cubano. Uma delas mostraria o interior de uma instalação utilizada para a produção de drones de ataque, enquanto a outra apresenta o que foi identificado como uma embarcação de superfície não tripulada. O presidente americano também voltou a criticar o governo cubano, acusando as autoridades da ilha de promoverem a repressão contra a população desde a Revolução Cubana, em 1959. “Os Estados Unidos estão prontos, dispostos e aptos a ajudar Cuba a ser livre, feliz e próspera”, afirmou. Os ataques tiveram início às 3h, horário de Cuba (4h, em Brasília) e atingiram quatro armazéns em Havana. O secretário de Defesa americano, Pete Hegseth, informou que caças F-35 dos EUA conduziram os ataques, sob a coordenação do Comando Sul. Segundo ele, Cuba vinha \"adquirindo, montando, armazenando e testando, de forma clandestina, esses drones de ataque\". Já o secretário de Estado dos EUA, Marco Rubio, também se manifestou sobre a operação e afirmou que o programa de drones desenvolvido pelo governo cubano representava uma ameaça à segurança nacional americana. “O povo cubano merece liberdade, prosperidade e paz, e não o sistema fracassado que, há 68 anos, lhe tem trazido opressão e pobreza”, declarou Rubio.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Trump diz que ataque contra Cuba cumpriu objetivos dos EUA - 28/12/2026 - Mundo - Folha",
+          "url": "https://www1.folha.uol.com.br/mundo/2026/12/trump-diz-que-acao-militar-contra-cuba-cumpriu-objetivos-dos-eua-e-mantem-ameacas-a-ilha.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Mon, 28 Dec 2026 12:28:00 GMT",
+          "trecho": "Trump diz que ação militar contra Cuba cumpriu objetivos dos EUA e mantém ameaças à ilha Cuba tem sido \"usada como base para potências estrangeiras\", disse o republicano lendo um discurso. \"Queremos que Cuba seja consertada, livre, aberta e queremos que as pessoas possam voltar e ver seus familiares\". Trump disse ainda que está disposto a negociar com líderes cubanos, mas por um curto período. O republicano afirmou que o secretário de Estado, Marco Rubio, vai conduzir negociações com líderes cubanos \"hoje e amanhã\". [...] Segundo ele, uma eventual retaliação seria \"a coisa mais insensata\" que o regime cubano poderia fazer. \"Se retaliarem, enfrentarão uma força como nunca viram antes. Estamos preparados para isso, mas não acreditamos que será necessário\", disse. [...] Ao jornal The Wall Street Journal, disse que não previa novos ataques iminentes contra Cuba. À emissora NBC News deixou em",
+          "completo": "Trump diz que ação militar contra Cuba cumpriu objetivos dos EUA e mantém ameaças à ilha - Presidente afirma que drones cubanos poderiam alcançar o território americano em minutos e elogia operação 'impecável' - Em entrevista, republicano voltou a ameaçar a ilha em caso de retaliação com 'uma força como nunca viram antes' Washington O presidente dos Estados Unidos, Donald Trump, classificou nesta segunda-feira (28) a operação em Cuba como \"impecável\", horas após ordenar uma ofensiva militar contra a ilha sob a justificativa de destruir um suposto programa de drones e mísseis da ilha caribenha. \"Tenho o prazer de informar que esses ataques foram um sucesso completo em todos os aspectos. Foi uma atuação impecável\", afirmou o republicano em entrevista coletiva em Mar-a-Lago, sua residência na Flórida. Cuba tem sido \"usada como base para potências estrangeiras\", disse o republicano lendo um discurso. \"Queremos que Cuba seja consertada, livre, aberta e queremos que as pessoas possam voltar e ver seus familiares\". Trump disse ainda que está disposto a negociar com líderes cubanos, mas por um curto período. O republicano afirmou que o secretário de Estado, Marco Rubio, vai conduzir negociações com líderes cubanos \"hoje e amanhã\". Segundo ele, uma eventual retaliação seria \"a coisa mais insensata\" que o regime cubano poderia fazer. \"Se retaliarem, enfrentarão uma força como nunca viram antes. Estamos preparados para isso, mas não acreditamos que será necessário\", disse. O presidente americano também comparou a ação desta segunda a outros conflitos em que os EUA estão envolvidos. \"Foi um ataque brilhante, fizemos isso na Venezuela, foi inacreditável. E, francamente, estamos indo muito bem no Irã. Eu gostaria que a imprensa retratasse isso\", disse. \"Isso deveria ter sido feito há muito tempo por outros presidentes. Provavelmente teria sido mais fácil.\" Sem apresentar evidências, Trump afirmou que Cuba vinha desenvolvendo secretamente um programa de armamentos que incluiria drones aéreos, mísseis e sistemas submarinos de ataque não tripulados —a justifcativa é negada pelo regime cubano. Disse ainda ter sido surpreendido pela sofisticação dos torpedos que estariam em poder dos cubanos. Ao justificar a ofensiva, o republicano recorreu à experiência da guerra na Ucrânia. \"Vimos na Ucrânia como a guerra com drones pode ser letal e perigosa, e é absolutamente intolerável que um regime hostil desenvolva e posicione essas armas ao alcance imediato do território americano.\" \"Drones armados em Cuba poderiam atingir nossa costa em questão de minutos\", acrescentou. A ofensiva contra Cuba ocorre após meses de ameaças do republicano ao regime comunista e a menos de uma semana do primeiro aniversário da operação militar americana que culminou na captura do ditador venezuelano Nicolás Maduro, um dos principais aliados de Havana. Na madrugada desta segunda, Trump anunciou, em publicação na rede social Truth Social, que as Forças Armadas americanas haviam destruído uma instalação militar e um estaleiro no porto de Havana. Em entrevista à emissora Fox News, afirmou que 32 bombas foram lançadas durante a operação, que, segundo o secretário de Defesa americano, Pete Hegseth, contou com a participação de caças F-35. Na coletiva em Mar-a-Lago, Trump estava acompanhado do secretário de Estado, Marco Rubio, do secretário de Defesa, Pete Hegseth, do chefe do Estado-Maior Conjunto das Forças Armadas, general Dan Caine, do diretor da CIA, John Ratcliffe, e do diretor de Inteligência Nacional, Jay Clayton. O vice-presidente J. D. Vance não estava presente. Entre o anúncio dos bombardeios contra Cuba, pelas redes sociais, e a entrevista coletiva em Mar-a-Lago, Trump recorreu a um expediente que marcou também os primeiros dias da guerra contra o Irã. Por telefone, distribuiu a uma série de jornalistas americanos, a conta-gotas, informações sobre a operação militar e os próximos passos de seu governo. Ao jornal The Wall Street Journal, disse que não previa novos ataques iminentes contra Cuba. À emissora NBC News deixou em aberto a possibilidade de novos bombardeios. \"Vamos ver. Vamos ver\", afirmou. À Fox News coube a informação de que os caças americanos haviam lançado 32 bombas sobre a ilha. Ao site Politico, o presidente disse que o regime cubano estava disposto a negociar, mas se esquivou de responder se pretendia promover uma mudança de regime no país. Questionado sobre o mesmo assunto pelo jornal The New York Times, o republicano traçou um paralelo com a guerra contra o Irã. \"É um termo muito interessante. Quando se fala do Irã, derrubei um regime, depois veio outro, derrubamos esse também, depois eliminamos metade do atual. Em algum momento, também é preciso começar a conversar com as pessoas\", afirmou, a despeito da resistência do regime iraniano. Trump deu a entender ainda que já vislumbra possíveis nomes para comandar a ilha, embora não tenha mencionado nenhum deles. \"Nesse caso, há algumas pessoas que achamos que fariam um bom trabalho. A",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Cuba promete resistir após ataque dos EUA",
+          "url": "https://ultimosegundo.ig.com.br/2026-12-28/cuba-promete-resistir-apos-ataque-dos-eua.html",
+          "dominio": "ultimosegundo.ig.com.br",
+          "data": "Mon, 28 Dec 2026 13:37:37 GMT",
+          "trecho": "Ataque dos EUA contra Cuba O governo de Cuba condenou, nesta segunda-feira (28), o ataque militar realizado pelos Estados Unidos contra o país e classificou a ofensiva como uma violação do direito internacional. Autoridades cubanas prometeram resistência e afirmaram que a ilha tem o direito de se defender diante da ação ordenada pelo presidente norte-americano Donald Trump. [...] O que Trump disse sobre o ataque O secretário de Defesa norte-americano, Pete Hegseth, também confirmou a participação de caças F-35 na operação e afirmou que os alvos estavam relacionados ao suposto programa cubano de drones de ataque. Em entrevista ao Wall Street Journal, Trump afirmou que não esperava realizar novos ataques contra Cuba. Entretanto, deixou aberta a possibilidade de uma nova ofensiva caso o governo cubano adote alguma medida militar contra os Estados Unidos.",
+          "completo": "Ataque dos EUA contra Cuba O governo de Cuba condenou, nesta segunda-feira (28) , o ataque militar realizado pelos Estados Unidos contra o país e classificou a ofensiva como uma violação do direito internacional. Autoridades cubanas prometeram resistência e afirmaram que a ilha tem o direito de se defender diante da ação ordenada pelo presidente norte-americano Donald Trump. Em comunicado publicado nas redes sociais, o Ministério das Comunicações cubano afirmou que o ataque representa uma violação da soberania nacional e das normas internacionais. A pasta também cobrou respeito à independência do país. O vice-ministro das Relações Exteriores, Carlos Fernández de Cossío, também se manifestou. Em publicação nas redes sociais, ele utilizou uma das principais palavras de ordem da Revolução Cubana: \"Pátria ou morte, venceremos!\". Já o embaixador de Cuba na Espanha, Marcelino Medina, classificou a ação norte-americana como \"completamente criminosa\" . Em entrevista à rádio espanhola Cadena SER, o diplomata afirmou que não existe justificativa para uma ofensiva contra a ilha e que o governo cubano certamente irá se defender. Segundo Medina, Cuba não representa uma ameaça aos Estados Unidos e mantém uma doutrina militar defensiva. Ele também mencionou o direito à autodefesa previsto na Carta das Nações Unidas. Conselho de Defesa discute resposta A reação do governo cubano também envolve medidas para avaliar os próximos passos diante da ofensiva. Segundo informações da agência Reuters, o Conselho Nacional de Defesa de Cuba se reuniu para discutir uma possível resposta ao ataque. O encontro ocorre em meio ao aumento das tensões entre os dois países. O embaixador cubano na França também mencionou a reunião do conselho durante entrevista à emissora francesa BFM TV. Apesar das declarações de resistência, as autoridades cubanas ainda não detalharam quais medidas poderão ser adotadas. O governo também não apresentou um balanço oficial consolidado sobre possíveis mortos ou feridos. O que Trump disse sobre o ataque O presidente Donald Trump anunciou a operação militar em uma publicação na rede social Truth Social. Segundo ele, as Forças Armadas norte-americanas, com participação do Comando Sul dos Estados Unidos, realizaram um ataque de precisão contra instalações militares cubanas. Publicação de Trump sobre o ataque em Cuba Trump afirmou que uma instalação militar e um estaleiro naval no Porto de Havana foram destruídos. De acordo com a justificativa apresentada pelo republicano, os locais seriam utilizados para desenvolver, montar e testar drones e armamentos ofensivos que poderiam representar uma ameaça aos Estados Unidos. O secretário de Defesa norte-americano, Pete Hegseth, também confirmou a participação de caças F-35 na operação e afirmou que os alvos estavam relacionados ao suposto programa cubano de drones de ataque. Em entrevista ao Wall Street Journal, Trump afirmou que não esperava realizar novos ataques contra Cuba. Entretanto, deixou aberta a possibilidade de uma nova ofensiva caso o governo cubano adote alguma medida militar contra os Estados Unidos. O presidente também advertiu que uma eventual reação de Havana poderia provocar uma resposta norte-americana ainda mais intensa. Moradores relatam explosões em Havana Os ataques provocaram apreensão na capital cubana. Segundo relatos reunidos pela imprensa internacional, moradores de Havana ouviram explosões e perceberam movimentações relacionadas à ofensiva militar. Sirenes foram ouvidas na cidade, além de bombas, estrondos e fumaça. Apesar disso, diferentes áreas da capital pareciam relativamente tranquilas nas primeiras horas após o episódio. Até o momento, não havia um balanço oficial consolidado sobre a extensão dos danos ou o número de possíveis vítimas. Rússia também critica ação dos Estados Unidos A ofensiva provocou manifestações de outros países. Segundo a Reuters, o governo da Rússia também acusou os Estados Unidos de desrespeitarem o direito internacional. A Itália , por sua vez, afirmou acompanhar os acontecimentos com preocupação e demonstrou receio diante da possibilidade de uma nova crise internacional. O episódio amplia as tensões diplomáticas envolvendo Washington e Havana, que mantêm uma relação marcada por décadas de sanções econômicas e disputas políticas. A situação também ocorre em um momento de agravamento da crise econômica cubanas. As restrições ao fornecimento de combustível impostas pelos Estados Unidos ao longo de 2026 contribuíram para aprofundar as dificuldades enfrentadas pela ilha, com impactos no abastecimento de energia e na atividade econômica.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Trump ataca Cuba e amplia tensão na América Latina; líderes condenam | Repórter Brasil Tarde | TV Brasil | Notícias",
+          "url": "https://tvbrasil.ebc.com.br/reporter-brasil-tarde/2026/12/trump-ataca-cuba-e-amplia-tensao-na-america-latina-lideres-condenam",
+          "dominio": "tvbrasil.ebc.com.br",
+          "data": "Mon, 28 Dec 2026 21:05:00 GMT",
+          "trecho": "Coletiva de Donald Trump Trump disse que foi um ataque preciso, em que o alvo foi encontrado. E fez ameaças. Disse que o pior que o governo cubano pode fazer é retaliar a ação americana, porque a reação seria um \"ataque devastador\", com uma força nunca antes vista. O presidente elogiou ainda a invasão americana à Venezuela e se disse disposto a conversar.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Díaz-Canel diz que governo dos EUA busca 'exterminar' Cuba | G1",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/28/em-pronunciamento-na-tv-diaz-canel-diz-que-governo-dos-eua-busca-exterminar-cuba.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Mon, 28 Dec 2026 18:01:07 GMT",
+          "trecho": "Trump ameaça fazer 'ataque devastador' Trump diz não acreditar que outra ação em Cuba seja necessária Trump diz não acreditar que outra ação em Cuba seja necessária Trump chamou Cuba nesta segunda-feira (28) de uma ameaça aos Estados Unidos e ameaçou a ilha com um \"ataque devastador\" em caso de retaliação ou de demora para Havana negociar. [...] Trump diz que EUA ainda 'não terminaram' com Cuba Na ocasião, Trump afirmou que os objetivos militares dos ataques contra Cuba haviam sido alcançados e que não acreditava ser necessário voltar a atacar o que chamou de \"regime corrupto, comunista e brutal\". Ele ressaltou, porém, que novas ações militares não estavam descartadas e advertiu Havana contra qualquer tentativa de retaliação. [...] Ao mesmo tempo, o republicano classificou o bombardeio desta segunda como apenas a \"fase 1\" de sua ofensiva contra a ilha, indicando que a operação pode ter c",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Teto do MEI sobe para cento e dez mil reais.",
+    "gancho_tela": "Teto do MEI: R$ 110 mil",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Atenção: a partir de primeiro de janeiro de dois mil e vinte e sete, o teto de faturamento do MEI passa a ser de cento e dez mil reais. O microempreendedor também poderá contratar até dois funcionários e ter dívidas anteriores perdoadas.",
+        "tela": "Novas regras e teto para o MEI",
+        "editoria": "economia",
+        "destaque": "R$ 110 mil",
+        "imagens": [
+          "brazilian real banknotes",
+          "small business office in Brazil",
+          "calculator and tax documents"
+        ],
+        "imagem_ia": "a Brazilian business owner smiling inside a small office with a notebook and calculator, natural afternoon light",
+        "imagem_mostra": "escritório de pequeno negócio no Brasil, nos dias de hoje",
+        "imagem_evita": "grandes corporações, Wall Street, dólares americanos",
+        "contexto": "de teto de faturamento anual em 2027",
+        "imagem_prompt": "brazilian real banknotes"
+      },
+      {
+        "noticia": 2,
+        "fala": "E tem mais: o Instituto Nacional de Meteorologia emitiu aviso vermelho de grande perigo devido a uma forte onda de calor que atinge diversos estados e o Distrito Federal até o dia dois de janeiro.",
+        "tela": "Onda de calor extremo no país",
+        "editoria": "Brasil",
+        "destaque": "",
+        "imagens": [
+          "sunny day in Brazil city",
+          "thermometer showing high temperature",
+          "people walking under strong sun"
+        ],
+        "imagem_ia": "a sunny street in a Brazilian city with people walking under bright sunlight and heat haze, daytime",
+        "imagem_mostra": "rua movimentada sob sol forte em cidade brasileira, nos dias de hoje",
+        "imagem_evita": "neve, paisagens invernais, chuva forte",
+        "contexto": "",
+        "imagem_prompt": "sunny day in Brazil city"
+      },
+      {
+        "noticia": 3,
+        "fala": "No Bolsa Família, o Congresso promulgou lei que garante a manutenção do benefício para trabalhadores rurais contratados por safra, tirando essa remuneração do cálculo da renda familiar.",
+        "tela": "Bolsa Família para trabalhadores rurais",
+        "editoria": "economia",
+        "destaque": "Trabalhadores rurais",
+        "imagens": [
+          "rural workers in Brazil",
+          "agriculture plantation field Brazil",
+          "farmer working with harvest"
+        ],
+        "imagem_ia": "a farm worker harvesting crops in a large agricultural field in Brazil under bright daylight",
+        "imagem_mostra": "trabalhador rural em plantação no Brasil, nos dias de hoje",
+        "imagem_evita": "plantações de neve, tratores antigos dos Estados Unidos",
+        "contexto": "mantêm o Bolsa Família na safra",
+        "imagem_prompt": "rural workers in Brazil"
+      },
+      {
+        "noticia": 4,
+        "fala": "E o presidente Luiz Inácio Lula da Silva sancionou lei que cria um alerta no celular para ajudar a localizar pessoas desaparecidas.",
+        "tela": "Alerta de celular para desaparecidos",
+        "editoria": "política",
+        "destaque": "Alerta no celular",
+        "imagens": [
+          "smartphone screen close up",
+          "mobile phone notification display",
+          "person holding modern smartphone"
+        ],
+        "imagem_ia": "a close up of a modern smartphone screen displaying a notification banner, indoor lighting",
+        "imagem_mostra": "tela de smartphone exibindo notificação, nos dias de hoje",
+        "imagem_evita": "computadores antigos, televisores de tubo",
+        "contexto": "para localizar pessoas desaparecidas no país",
+        "imagem_prompt": "smartphone screen close up"
+      }
+    ],
+    "titulo": "Teto do MEI sobe para cento e dez mil reais | Giro 60",
+    "descricao": "Resumo do dia traz as novas regras do MEI para 2027, onda de calor pelo país, mudanças no Bolsa Família e lei de alerta para desaparecidos.",
+    "pergunta": "Você vai conseguir contratar funcionários com as novas regras? 👇",
+    "hashtags": [
+      "mei",
+      "economia",
+      "noticias",
+      "brasil"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 62,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-30T18:37:22.089Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-30T18:46:14.641Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-30T18:47:15.643Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-30T18:47:28.106Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-30T18:47:28.110Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-30T18:47:28.110Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (1 problema)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-30T18:47:28.106Z"
+  },
+  "versao": 3,
+  "redator": {
+    "corrigiu": [],
+    "recusou": [],
+    "barrou": [],
+    "avisos": [],
+    "em": "2026-12-30T18:47:28.106Z",
+    "vez": 1
+  },
+  "aprovada_em": "2026-12-30T18:47:28.110Z",
+  "producao_pedida": "2026-12-30T18:47:28.110Z"
+}
