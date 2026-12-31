@@ -237,3 +237,9 @@
 ## 31/12/2026 — legendas sem aviso de IA
 - Pedido do Igor: saiu "Vídeo narrado por IA" das legendas de todas as redes e do resumo da semana. Ficam a checagem, as fontes e os créditos.
 - A marcação oficial de IA continua ligada no TikTok e no YouTube. No Instagram e no Facebook o robô não manda marcação: a frase era o único aviso.
+
+## 31/12/2026 — voz, montagem e publicação vêm da fábrica (teste de 3 dias)
+- `voz.js`, `video.js`, `meta.js`, `buffer.js` e `youtube_envio.js` viraram ligações: o código mora na fábrica (pasta `robos/`). Aqui fica só o que é do Giro 60 (nome, segredos, categoria, estilo da voz, legenda).
+- Conferido sem publicar nada: 156 testes e 35 situações com internet simulada, código antigo contra novo, tudo igual (o MP4 montado saiu idêntico).
+- **Teste:** 31/12/2026 a 02/01/2027. Olhar em cada edição: voz, volume, legenda e o post nas 4 redes. Só depois os outros canais.
+- **Se der problema:** desfazer o PR desta mudança (botão "Revert" no GitHub). Volta tudo como era; não precisa mexer na fábrica.
