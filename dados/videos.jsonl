@@ -373,3 +373,4 @@
 {"video_id":"G261230-2","data":"2026-12-30T21:32:38.826Z","status":"publicado","rede":"youtube","url":"https://youtu.be/KdQ8S_UIIxk","via":"youtube_api","titulo":"Teto do MEI sobe para cento e dez mil reais | Giro 60"}
 {"video_id":"G261231-1","data":"2026-12-31T08:47:43.126Z","status":"aguardando_aprovacao","categoria":"giro","duracao":55.5,"gancho":"Ataques em Cuba cancelam voos internacionais.","titulo":"Voos para Cuba cancelados após restrições | Giro 60","cenas":3,"imagens":5,"minutos_producao":5.3,"trilha":"propria-pulso.mp3"}
 {"video_id":"G261231-1","data":"2026-12-31T08:47:43.128Z","status":"aprovado","titulo":"Voos para Cuba cancelados após restrições | Giro 60","duracao":55.5,"edicao":"manhã"}
+{"video_id":"G261231-1","data":"2026-12-31T08:48:16.755Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-31T10:30:00.000Z","titulo":"Voos para Cuba cancelados após restrições | Giro 60"}
