@@ -1148,7 +1148,7 @@ t('foto da matéria: Agência Brasil, Senado e Câmara com crédito da casa; Reu
 t('imagens: ordem do config; notícia da cena; conta própria da Cloudflare; pausa quando a cota acaba', () => {
   assert.deepStrictEqual(pr.ordemImagens({}, 0), pr.ORDEM_PADRAO);
   assert.ok(pr.ORDEM_PADRAO.indexOf('pixabay') === pr.ORDEM_PADRAO.length - 2, 'Pixabay é o último banco antes da IA');
-  assert.deepStrictEqual(pr.ordemImagens({ imagens: 'banco' }, 1), ['agencias', 'temas', 'openverse', 'wikimedia', 'pixabay'], 'sem IA e sem vídeo fora da 1ª parte');
+  assert.deepStrictEqual(pr.ordemImagens({ imagens: 'banco' }, 1), ['agencias', 'temas', 'openverse', 'wikimedia', 'nasa', 'pixabay'], 'sem IA e sem vídeo fora da 1ª parte');
   assert.deepStrictEqual(pr.ordemImagens({ ordem_imagens: ['ia', 'pixabay', 'video'], fundo_video: false }, 0), ['ia', 'pixabay']);
   assert.deepStrictEqual(cfg.ordem_imagens, pr.ORDEM_PADRAO, 'o config.yml segue a ordem pedida (Pixabay por último antes da IA)');
   assert.strictEqual(cfg.tentativas_imagem, 2);

@@ -181,7 +181,8 @@ fechamento:
 #   pixabay   = Pixabay (segredo PIXABAY_API_KEY)
 #   ia        = imagem gerada por IA (Cloudflare; na tela: "Imagem ilustrativa")
 # Nada passou: foto genérica da editoria. O crédito (autor e licença) aparece na tela e na legenda das redes.
-ordem_imagens: [agencias, temas, video, openverse, wikimedia, pixabay, ia]
+#   nasa      = fotos da NASA (grátis, sem chave), para espaço, clima e ciência (31/12/2026)
+ordem_imagens: [agencias, temas, video, openverse, wikimedia, nasa, pixabay, ia]
 imagens: ia                       # "ia" = pode usar imagem de IA (na posição da ordem acima); "banco" = nunca usa IA
 fundo_video: true                 # 1ª parte de cada notícia com vídeo de banco no fundo (Pixabay), quando houver um que passe na conferência
 passos_imagem: 4                  # qualidade da imagem de IA (4 = padrão; 8 = máximo, gasta o dobro da cota)

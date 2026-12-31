@@ -210,7 +210,30 @@ async function pixabayVideo(termo) {
 }
 
 // Bancos disponíveis (nome no config.yml → função). Sem a chave do Pixabay, os dois do Pixabay ficam de fora.
-const BANCOS = { agencias, openverse, wikimedia, pixabay, video: pixabayVideo };
+// ------------------------------------------------------------------ NASA (sem chave; veio do Sabia Não em 31/12/2026)
+// Só serve para notícia de espaço, clima e ciência: a foto precisa ter o assunto no título ou nas palavras-chave.
+// Foto da NASA é de domínio público; as que citam terceiros (ESA, Getty, agências...) ficam de fora.
+const TERCEIROS_NASA = /copyright|©|\besa\b|getty|associated press|\bap photo|reuters|\bafp\b/i;
+function lerNasa(json, termo) {
+  const lista = [];
+  for (const it of ((json && json.collection) || {}).items || []) {
+    const d = (it.data || [])[0] || {};
+    const link = ((it.links || []).find(l => /~(thumb|small|medium)\.jpg$/i.test(l.href || '')) || {}).href;
+    if (!d.nasa_id || d.media_type !== 'image' || !link) continue;
+    if (TERCEIROS_NASA.test([d.photographer, d.secondary_creator, String(d.description || '').slice(0, 2000)].join(' '))) continue;
+    if (!fotoServe([semHtml(d.title)].concat(d.keywords || []).join(', '), termo)) continue;
+    lista.push({ id: 'nasa:' + d.nasa_id, banco: 'nasa', tipo: 'foto', url: link.replace(/~\w+\.jpg$/i, '~large.jpg'),
+      miniatura: link.replace(/~\w+\.jpg$/i, '~medium.jpg'), licenca: 'domínio público', credito: creditoComLicenca('NASA' + (d.center ? ' ' + d.center : ''), 'domínio público') });
+  }
+  return lista;
+}
+async function nasa(termo) {
+  const r = await c.buscar('https://images-api.nasa.gov/search?media_type=image&page_size=20&q=' + encodeURIComponent(termo), { headers: UA }, 30000);
+  if (!r.ok) throw new Error('NASA HTTP ' + r.status);
+  return lerNasa(await r.json(), termo);
+}
+
+const BANCOS = { agencias, openverse, wikimedia, nasa, pixabay, video: pixabayVideo };
 const bancoDisponivel = nome => !!BANCOS[nome] && (!['pixabay', 'video'].includes(nome) || !!process.env.PIXABAY_API_KEY);
 
 async function baixar(url, destino, maxMB = 40) {
@@ -285,4 +308,4 @@ async function buscarFoto(termo, destino, evitar = new Set(), editoria) {
 }
 
 module.exports = { baixar, buscarImagem, buscarFoto, fotoServe, termosDeBusca, escolherArquivoDeVideo, reservaDaEditoria, licencaLivre, nomeLicenca,
-  creditoComLicenca, fotoDaMateria, agenciaDe, bancoDisponivel, BANCOS, AGENCIAS, USO };
+  creditoComLicenca, fotoDaMateria, agenciaDe, bancoDisponivel, lerNasa, BANCOS, AGENCIAS, USO };

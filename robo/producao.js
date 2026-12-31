@@ -101,7 +101,7 @@ function calcularZoom(segs) {
 // Ordem em que o robô procura cada imagem (config.yml → ordem_imagens; padrão abaixo). A 1ª que passar na
 // conferência da IA (comparada com a NOTÍCIA) fica. "video" só vale na 1ª parte de cada notícia (fundo_video);
 // "ia" sai da lista com "imagens: banco". Puro, testável.
-const ORDEM_PADRAO = ['agencias', 'temas', 'video', 'openverse', 'wikimedia', 'pixabay', 'ia'];
+const ORDEM_PADRAO = ['agencias', 'temas', 'video', 'openverse', 'wikimedia', 'nasa', 'pixabay', 'ia'];
 function ordemImagens(cfg, n) {
   let ordem = Array.isArray(cfg.ordem_imagens) && cfg.ordem_imagens.length ? cfg.ordem_imagens.map(x => String(x).trim()) : ORDEM_PADRAO.slice();
   if (cfg.imagens === 'banco') ordem = ordem.filter(x => x !== 'ia');
