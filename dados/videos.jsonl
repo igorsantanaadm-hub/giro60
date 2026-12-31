@@ -385,3 +385,4 @@
 {"video_id":"G261231-2","data":"2026-12-31T15:31:54.674Z","status":"publicado","rede":"youtube","url":"https://youtu.be/2MOF5hI6N00","via":"youtube_api","titulo":"Mega da Virada de um bilhão | Giro 60"}
 {"video_id":"G261231-3","data":"2026-12-31T18:53:12.405Z","status":"aguardando_aprovacao","categoria":"giro","duracao":47.5,"gancho":"Atenção: mudanças na Mega da Virada e alta nas internações.","titulo":"Mega da Virada muda horário e covid preocupa | Giro 60","cenas":4,"imagens":3,"minutos_producao":5.2,"trilha":"propria-pulso.mp3"}
 {"video_id":"G261231-3","data":"2026-12-31T18:53:12.407Z","status":"aprovado","titulo":"Mega da Virada muda horário e covid preocupa | Giro 60","duracao":47.5,"edicao":"noite"}
+{"video_id":"G261231-3","data":"2026-12-31T18:53:40.825Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-31T21:30:00.000Z","titulo":"Mega da Virada muda horário e covid preocupa | Giro 60"}
