@@ -1,7 +1,7 @@
 {
   "id": "G261231-1",
   "criada_em": "2026-12-31T08:37:27.327Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -895,6 +895,18 @@
     {
       "ts": "2026-12-31T08:41:03.662Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-31T08:47:43.125Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-31T08:47:43.128Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-31T08:47:43.130Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -921,5 +933,95 @@
     "vez": 1
   },
   "aprovada_em": "2026-12-31T08:41:03.662Z",
-  "producao_pedida": "2026-12-31T08:41:03.662Z"
+  "producao_pedida": "2026-12-31T08:41:03.662Z",
+  "estilo": "aquarela",
+  "video": {
+    "produzido_em": "2026-12-31T08:47:43.125Z",
+    "duracao": 55.5,
+    "tamanho_mb": 14.4,
+    "file_id": "BAACAgEAAxkDAAIBjGs2Fq4CWcnu6vDBQep2ZBCU4fV7AAIKCgACbiOxRdkdpclLBGQOPQQ",
+    "telegram_msg": 396,
+    "prompts": [
+      "airplane at airport runway",
+      "control tower aviation",
+      "airplane at airport runway",
+      "marathon runners in street",
+      "running race hot weather",
+      "marathon runners in street"
+    ],
+    "minutos_producao": 5.3,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "pixabayv:3586",
+          "banco": "video",
+          "credito": "Pixabay / Life-Of-Vids",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "pixabay:9231459",
+          "banco": "pixabay",
+          "credito": "Pixabay / Mollyroselee",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:256f962c-fe89-4c17-a703-a833b592f8ef",
+          "banco": "openverse",
+          "credito": "jeffk / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [],
+      [
+        {
+          "id": "pixabayv:15748",
+          "banco": "video",
+          "credito": "Pixabay / anncapictures",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "openverse:f2981935-802f-4cae-9d5f-7c55aa297ab8",
+          "banco": "openverse",
+          "credito": "JohnSeb / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Pixabay / Life-Of-Vids (imagem adaptada)",
+      "Pixabay / Mollyroselee (imagem adaptada)",
+      "jeffk / CC BY 2.0 (imagem adaptada)",
+      "Pixabay / anncapictures (imagem adaptada)",
+      "JohnSeb / CC BY 2.0 (imagem adaptada)"
+    ],
+    "aprovado_em": "2026-12-31T08:47:43.128Z"
+  },
+  "mensagens": [
+    396
+  ],
+  "revisor_agendar": "2026-12-31T08:47:43.130Z"
 }
