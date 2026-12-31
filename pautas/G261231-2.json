@@ -410,6 +410,10 @@
     {
       "ts": "2026-12-31T13:39:25.061Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-31T13:42:38.652Z",
+      "acao": "revisor: refazer vídeo (curto demais: 56.3 s)"
     }
   ],
   "descartes_edicao": 0,
@@ -441,5 +445,16 @@
     "vez": 1
   },
   "aprovada_em": "2026-12-31T13:39:25.061Z",
-  "producao_pedida": "2026-12-31T13:39:25.061Z"
+  "producao_pedida": "2026-12-31T13:42:38.652Z",
+  "estilo": "natural",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "curto demais: 56.3 s"
+    ],
+    "trocas": [],
+    "sem_imagem": []
+  },
+  "imagens_refazer": [],
+  "imagens_recusadas": []
 }
