@@ -93,7 +93,7 @@ limpo e os segredos existirem; senão, Telegram + artefato para subir à mão. R
 regras e o cartão deste canal; `longo.js` é igual nos 3 robôs; `palco-kit`, `palco-receita` e `diretor` são cópias da fábrica (mude lá e copie).
 
 ## Peças da fábrica (fase 1, 25/12/2026)
-`robo/{cotas,aviso,youtube,fabrica,estilos}.js` são só ligações: o código mora em `github.com/igorsantanaadm-hub/fabrica`, pasta `robos/`
+`robo/{cotas,aviso,youtube,fabrica,estilos}.js` e, desde 31/12/2026 (fase 2, em teste até 02/01/2027), `robo/{voz,video,meta,buffer,youtube_envio}.js` são só ligações: o código mora em `github.com/igorsantanaadm-hub/fabrica`, pasta `robos/`
 (com `encena/` e `papel3d/`), e o `npm ci` baixa a versão presa ao commit do `package.json`. Para mudar uma peça, leia o `robos/README.md` de lá.
 
 ## Convenções
