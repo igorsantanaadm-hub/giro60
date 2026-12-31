@@ -1,7 +1,7 @@
 {
   "id": "G261231-3",
   "criada_em": "2026-12-31T18:37:39.119Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -888,6 +888,18 @@
     {
       "ts": "2026-12-31T18:46:48.372Z",
       "acao": "revisor: refazer vídeo (no vídeo: A narração fala Covid-ninze no segundo 24.)"
+    },
+    {
+      "ts": "2026-12-31T18:53:12.403Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-31T18:53:12.407Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-31T18:53:12.410Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -920,7 +932,7 @@
   },
   "aprovada_em": "2026-12-31T18:40:00.580Z",
   "producao_pedida": "2026-12-31T18:46:48.372Z",
-  "estilo": "risografia",
+  "estilo": "natural",
   "revisor_video": {
     "refeitos": 1,
     "motivos": [
@@ -929,6 +941,76 @@
     "trocas": [],
     "sem_imagem": []
   },
-  "imagens_refazer": [],
-  "imagens_recusadas": []
+  "imagens_recusadas": [],
+  "video": {
+    "produzido_em": "2026-12-31T18:53:12.403Z",
+    "duracao": 47.5,
+    "tamanho_mb": 5.5,
+    "file_id": "BAACAgEAAxkDAAIBj2s2pJe-TC6_-GWNLuxC65dcAigUAAK8CAACbiO5RUrsW0FpGMLzPQQ",
+    "telegram_msg": 399,
+    "prompts": [
+      "hospital waiting room Brazil",
+      "elderly health check",
+      "white house washington dc",
+      "medical laboratory microscope",
+      "blood test tube science"
+    ],
+    "minutos_producao": 5.2,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [
+        {
+          "id": "tema:wikimedia:File:Hospital corridor of Sir Ganga Ram Hospital.jpg",
+          "banco": "temas",
+          "credito": "Nalbarian / CC BY-SA 4.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        }
+      ],
+      [],
+      [
+        {
+          "id": "pixabayv:262188",
+          "banco": "video",
+          "credito": "Pixabay / Kost9n4",
+          "ia": false,
+          "video": true,
+          "do_acervo": true
+        },
+        {
+          "id": "openverse:f2d30018-65aa-458a-b9ca-accd31e05a7b",
+          "banco": "openverse",
+          "credito": "tyfn / CC BY-SA 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": true
+        }
+      ]
+    ],
+    "creditos": [
+      "Nalbarian / CC BY-SA 4.0",
+      "Pixabay / Kost9n4",
+      "tyfn / CC BY-SA 2.0"
+    ],
+    "aprovado_em": "2026-12-31T18:53:12.407Z"
+  },
+  "mensagens": [
+    399
+  ],
+  "revisor_agendar": "2026-12-31T18:53:12.410Z"
 }
