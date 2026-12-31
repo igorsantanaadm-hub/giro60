@@ -243,3 +243,6 @@
 - Conferido sem publicar nada: 156 testes e 35 situações com internet simulada, código antigo contra novo, tudo igual (o MP4 montado saiu idêntico).
 - **Teste:** 31/12/2026 a 02/01/2027. Olhar em cada edição: voz, volume, legenda e o post nas 4 redes. Só depois os outros canais.
 - **Se der problema:** desfazer o PR desta mudança (botão "Revert" no GitHub). Volta tudo como era; não precisa mexer na fábrica.
+
+## 31/12/2026 — tela dos vídeos longos sem "narração por IA"
+- Pedido do Igor: a frase saiu da tela dos vídeos longos, como já tinha saído das legendas. A marcação oficial de IA do YouTube continua ligada.
