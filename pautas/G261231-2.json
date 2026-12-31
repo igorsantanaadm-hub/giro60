@@ -1,0 +1,445 @@
+{
+  "id": "G261231-2",
+  "criada_em": "2026-12-31T13:37:27.848Z",
+  "status": "aprovada",
+  "categoria": "viral",
+  "edicao": {
+    "nome": "checagem do viral",
+    "texto": "12:30",
+    "publicar_em": "2026-12-31T15:30:00.000Z",
+    "formato": "viral",
+    "largada": "2026-12-31T13:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-31T22:37:27.848Z",
+  "tema": "Datas, regras e prazos para o sorteio do prêmio da Mega da Virada",
+  "noticias": [
+    {
+      "manchete": "Quando será o sorteio da Mega da Virada 2026?",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/loterias/noticia/2026/12/31/quando-sera-o-sorteio-da-mega-da-virada-2026.ghtml",
+      "assunto": "Datas, regras e prazos para o sorteio do prêmio da Mega da Virada",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O sorteio da Mega da Virada 2026 será realizado às 11h do dia 1º de janeiro de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "band.com.br",
+              "araraquaraagora.com",
+              "jovempan.com.br",
+              "fatosonline.com.br"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "As apostas para a Mega da Virada podem ser feitas até as 22h de 31 de dezembro de 2026.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "araraquaraagora.com",
+              "jovempan.com.br",
+              "fatosonline.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O prêmio estimado para esta edição da Mega da Virada é de R$ 1 bilhão.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "araraquaraagora.com",
+              "jovempan.com.br",
+              "fatosonline.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A aposta simples de seis números na Mega da Virada tem probabilidade de acerto de uma em 50.063.860.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "araraquaraagora.com",
+              "fatosonline.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O prêmio da Mega da Virada não acumula; se não houver acertadores das seis dezenas, o valor é pago aos acertadores da quina, e assim por diante.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "clicrbs.com.br",
+              "jovempan.com.br"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O sorteio da Mega da Virada 2026 ocorrerá às 11h de 1º de janeiro de 2027, com apostas abertas até as 22h de 31 de dezembro de 2026 e prêmio estimado em R$ 1 bilhão.",
+        "ressalvas": "O valor do prêmio é uma estimativa e pode sofrer alterações até a data do sorteio conforme o volume de arrecadação.",
+        "lados": "",
+        "data_do_fato": "01/01/2027",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, amplamente corroborada por múltiplas fontes confiáveis sobre o calendário e as regras do concurso especial da Caixa.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Mega da Virada tem prêmio estimado em R$ 1 bilhão e movimenta casas lotéricas de Passo Fundo e região | Passo Fundo",
+          "url": "https://gauchazh.clicrbs.com.br/passo-fundo/geral/noticia/2026/12/mega-da-virada-tem-premio-estimado-em-r-1-bilhao-e-movimenta-casas-lotericas-de-passo-fundo-e-regiao-cmya6t0n400s3017uz3uazv7m.html",
+          "dominio": "gauchazh.clicrbs.com.br",
+          "data": "Wed, 30 Dec 2026 13:45:36 GMT",
+          "trecho": "Programe-se para a Mega da Virada - Até quando apostar: até as 22h de 31 de dezembro tanto nas casas lotéricas quanto pelos canais digitais da Caixa - Prazo para comprar cotas de bolões: até as 9h de 1º de janeiro, pelo portal Loterias Caixa - Sorteio: às 11h de 1º de janeiro de 2027, com transmissão ao vivo no YouTube da Caixa.",
+          "completo": "Bruno Todeschini / Grupo RBS A expectativa de começar 2027 com R$ 1 bilhão na conta tem movimentado as casas lotéricas de Passo Fundo e região . O prêmio está em disputa na Mega da Virada 2027 e pode aumentar até o sorteio, previsto para as 11h da próxima sexta-feira (1º) . O concurso, que chega à 18ª edição, é um dos mais aguardados do calendário das loterias brasileiras. Em entrevista ao programa Nosso Norte , da Gaúcha Passo Fundo 101.9 , o superintendente da Caixa Econômica Federal no norte gaúcho, Ricardo Trollio, alertou que as apostas podem ser feitas até as 22h de 31 de dezembro tanto nas casas lotéricas quanto pelos canais digitais da Caixa. Segundo ele, a procura sempre cresce na reta final do ano , acompanhando o aumento da expectativa pelo prêmio milionário. A estimativa inicial da Mega da Virada é calculada a partir da parcela dos recursos arrecadados nos concursos da Mega-Sena ao longo do ano. O volume de apostas realizadas em dezembro também influencia o valor final , o que faz com que a Caixa possa atualizar o prêmio em disputa até a data do sorteio. — No ano passado, por exemplo, a estimativa começou em R$ 850 milhões e foi ampliada até ultrapassar R$ 1 bilhão — lembrou ele. Em Passo Fundo , são 10 casas lotéricas. No Brasil, a rede conta com mais de 13 mil unidades. Na edição anterior, 79% das apostas foram realizadas presencialmente, enquanto as demais foram feitas pelos canais digitais. Sorteio será no dia 1º de janeiro Neimar De Cesero / Grupo RBS Uma das novidades desta edição é a mudança na data do sorteio . Tradicionalmente realizado em 31 de dezembro, o concurso será realizado às 11h de 1º de janeiro de 2027. De acordo com Trollio, a alteração busca facilitar a organização diante do grande volume de apostas e evitar que pessoas deixem de participar por causa das filas nas lotéricas no último dia do ano. Também haverá uma possibilidade extra para quem esquecer de apostar: será possível comprar cotas de bolões pelo portal Loterias Caixa até as 9h de 1º de janeiro, duas horas antes do sorteio. Uma das alternativas mais procuradas pelos apostadores é participar de bolões , modalidade que permite reunir várias pessoas para apostar em uma quantidade maior de dezenas, dividindo os custos e, caso haja premiação, também o valor recebido. Na aposta simples , com seis números, a chance de acertar as seis dezenas é de uma em aproximadamente 50 milhões. Com sete números, a probabilidade passa para uma em cerca de sete milhões. Já com oito dezenas, chega a uma em aproximadamente 1,7 milhão. O custo também aumenta : a aposta simples custa R$ 6, enquanto a de sete números custa R$ 42 e a de oito dezenas, R$ 108. Só recebe o prêmio quem tem o recibo da aposta, alerta superintendente Segundo o representante da Caixa, os bolões servem para quem deseja participar de jogos com mais números sem precisar arcar sozinho com o valor total. A orientação, porém, é evitar apostas informais sem qualquer comprovação . Nos bolões oficiais da Caixa, é possível registrar de duas a 100 cotas, com emissão de um recibo individual para cada participante . Assim, caso o jogo seja premiado, cada apostador pode procurar uma agência da Caixa e receber diretamente a parte correspondente à sua cota. — A Caixa só paga para quem tem o recibo da aposta . Não vale fotografia, xerox ou mensagem dizendo que você participou de um grupo e ganhou — alerta Trollio. O superintendente também recomenda que os apostadores escrevam o nome completo e o CPF no verso do bilhete . Como o comprovante é inicialmente considerado um documento ao portador, a identificação ajuda a proteger o titular em caso de perda ou roubo. Outro cuidado é utilizar exclusivamente os canais oficiais da Caixa , já que aumentam nesta época do ano as tentativas de golpes envolvendo links falsos e supostos bolões. Prêmio não acumula na Mega da Virada Jeff Botega / Grupo RBS Diferente dos concursos regulares da Mega-Sena, a Mega da Virada não acumula . Isso significa que, caso ninguém acerte as seis dezenas, o prêmio principal será destinado aos apostadores que acertarem cinco números. Se também não houver ganhadores nessa faixa, o valor passa para a quadra, e assim sucessivamente. Segundo Trollio, 90% da arrecadação destinada à premiação é direcionada à faixa principal , o que explica a diferença expressiva entre o prêmio da sena e os valores pagos nas demais faixas. Outra curiosidade é que em nenhuma das edições anteriores o prêmio principal ficou com apenas um ganhador . O menor número de vencedores foi dois, enquanto o maior chegou a 52 apostas premiadas. Existe estratégia para acertar os números? Para quem tenta encontrar uma combinação que aumente as chances de ganhar, o representante da Caixa lembra que todas as dezenas têm exatamente a mesma probabilidade de serem sorteadas . É comum que apostadores recorram a levantamentos sobre os números que mais apareceram em edições anteriores. Na história da Mega da Virada, as dezenas 10 e 33 foram as mais sorteadas , apare",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Prazo e documentos para resgatar prêmio da Mega da Virada na Caixa",
+          "url": "https://www.band.com.br/economia/loterias/prazo-e-documentos-para-resgatar-premio-da-mega-da-virada-na-caixa",
+          "dominio": "band.com.br",
+          "data": "Thu, 24 Dec 2026 17:00:00 GMT",
+          "trecho": "Prazo e documentos para resgatar prêmio da Mega da Virada na Caixa Da redação • Os acertadores da Mega da Virada 2026 têm 90 dias corridos a partir do sorteio para resgatar o prêmio, conforme as normas da Caixa Econômica Federal. Como o concurso especial 3100 será realizado em 1º de janeiro de 2027, às 11h (horário de Brasília), quem ganhar valores brutos acima de R$ 2.428,80 precisa comparecer pessoalmente a uma agência da Caixa com documento original de identidade com foto, CPF e o recibo da aposta premiada. Continua depois da publicidade [...] Onde receber valores acima de R$ 2.428,80 e o prazo de pagamento Continua depois da publicidade Faixa do prêmio (valor bruto) Onde resgatar Prazo de liberação --- --- --- Até R$ 2.428,80 Casas lotéricas, agências da Caixa ou via Pix (apenas apostas digitais) Imediato na lotérica ou agência De R$ 2.428,81 a R$ 9.999,99 Exclusivamente em agências ",
+          "completo": "Prazo e documentos para resgatar prêmio da Mega da Virada na Caixa Valores acima de R$ 2.428,80 exigem ida a uma agência do banco, e o direito ao dinheiro prescreve em 90 dias corridos Da redação Da redação • Os acertadores da Mega da Virada 2026 têm 90 dias corridos a partir do sorteio para resgatar o prêmio, conforme as normas da Caixa Econômica Federal. Como o concurso especial 3100 será realizado em 1º de janeiro de 2027, às 11h (horário de Brasília), quem ganhar valores brutos acima de R$ 2.428,80 precisa comparecer pessoalmente a uma agência da Caixa com documento original de identidade com foto, CPF e o recibo da aposta premiada. Continua depois da publicidade A regra separa os pagamentos por faixa de valor para dar segurança à operação bancária e evitar filas desnecessárias nas casas lotéricas. Entender em qual categoria o seu bilhete se encaixa impede deslocamentos inúteis e protege o dinheiro contra a prescrição legal. Onde receber valores acima de R$ 2.428,80 e o prazo de pagamento O local de saque depende diretamente do valor bruto sorteado. Prêmios brutos de até R$ 2.428,80 (equivalentes a R$ 1.700,16 líquidos) podem ser retirados em qualquer uma das mais de 13 mil casas lotéricas credenciadas no país ou nas agências da Caixa. Quem busca saber onde receber um prêmio acima de R$ 2 mil deve observar esse teto atualizado: qualquer quantia entre R$ 2.000,01 e R$ 2.428,80 brutos ainda pode ser paga na lotérica, mas valores a partir de R$ 2.428,81 exigem ida exclusiva a uma agência bancária da instituição. A liberação do dinheiro na agência segue duas velocidades distintas. Para premiações entre R$ 2.428,81 e R$ 9.999,99, a Caixa efetua o pagamento no mesmo dia da conferência dos documentos. Já os valores iguais ou superiores a R$ 10.000,00 obedecem a um prazo mínimo de dois dias úteis, contados a partir da apresentação do ganhador na agência, período usado pelo banco para validar a autenticidade da aposta e concluir a liquidação financeira. Continua depois da publicidade Faixa do prêmio (valor bruto) Onde resgatar Prazo de liberação --- --- --- Até R$ 2.428,80 Casas lotéricas, agências da Caixa ou via Pix (apenas apostas digitais) Imediato na lotérica ou agência De R$ 2.428,81 a R$ 9.999,99 Exclusivamente em agências da Caixa Mesmo dia após validação Igual ou acima de R$ 10.000,00 Exclusivamente em agências da Caixa Mínimo de dois dias úteis após a solicitação Na prática, essa divisão atinge quase todos os acertadores da sena e da quina da Mega da Virada, que costumam superar com folga o teto das lotéricas. Mesmo quem acerta a quadra precisa conferir o rateio oficial divulgado pela Caixa após o sorteio, pois o valor exato define se o saque será feito no balcão da lotérica ou na mesa de atendimento do banco. Documentos obrigatórios e cuidados com o bilhete físico Para receber qualquer prêmio nas agências da Caixa, o ganhador precisa apresentar dois itens indispensáveis: um documento oficial de identidade original com foto e CPF , como RG ou Carteira Nacional de Habilitação (CNH), e o recibo original da aposta premiada. Fotos no celular ou cópias simples não substituem o papel emitido pelo terminal lotérico. Quem registra o jogo presencialmente precisa redobrar a atenção com a guarda do papel. O bilhete físico funciona como um título ao portador, o que significa que qualquer pessoa com a posse do comprovante pode tentar sacar o dinheiro. Por isso, a Caixa recomenda preencher nome completo, número do documento de identidade e CPF no verso logo após a conferência, tornando o bilhete nominal. A mesma orientação vale para cada participante de um bolão oficial, que recebe um recibo individual de cota e faz o resgate de forma independente. Continua depois da publicidade O procedimento muda para quem joga pelo portal Loterias Caixa, pelo aplicativo Loterias Caixa ou pelo Internet Banking. Nessas plataformas, o bilhete nasce vinculado ao CPF do apostador, o que elimina o risco de perda do papel. Desde novembro de 2026, a Caixa passou a permitir o resgate via Pix diretamente na área \"Minhas Apostas\" para prêmios digitais de até R$ 2.428,80, substituindo a antiga transferência para o Mercado Pago. Para quantias digitais acima desse limite, o apostador continua obrigado a ir a uma agência da Caixa com documento original, CPF e o comprovante da aposta. Prazo de 90 dias e o destino do dinheiro não retirado O calendário é rígido e não admite prorrogação. Segundo o Decreto-Lei nº 204/1967, todos os prêmios das loterias federais prescrevem em 90 dias corridos a contar da data do sorteio. Na Mega da Virada 2026, que pela primeira vez acontece na manhã de 1º de janeiro de 2027 no Espaço da Sorte, em São Paulo, a contagem começa imediatamente após a extração das seis dezenas e se encerra na virada de março para abril de 2027. Quando o prazo termina sem que o ganhador compareça, o direito ao saque é extinto definitivamente. Conforme determina a Lei nº 13.756/2018, a Caixa transfere o montante ao Tesouro Nacional para apl",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Mega da Virada: qual é a chance real de ganhar e o que muda com 7 números",
+          "url": "https://araraquaraagora.com/noticia/68858/mega-da-virada-qual-e-a-chance-real-de-ganhar-e-o-que-muda-com-7-numeros",
+          "dominio": "araraquaraagora.com",
+          "data": "Mon, 28 Dec 2026 14:00:00 GMT",
+          "trecho": "Mega da Virada: qual é a chance real de ganhar e o que muda com 7 números O prêmio estimado é de R$ 1 bilhão, e a data mudou: o sorteio não será na noite do dia 31, e sim em 1º de janeiro de 2027, às 11h, em São Paulo. As apostas vão até as 22h de 31 de dezembro, segundo a Caixa.",
+          "completo": "Mega da virada Mega da Virada: qual é a chance real de ganhar e o que muda com 7 números Aposta simples tem 1 chance em 50 milhões; veja as contas, a ideia que nasceu em Madri e o bolão que comprou liberdade em 1881 Pessoas de costas em fila diante de uma casa lotérica, com placas azuis de Loterias Quem marca seis números na Mega da Virada tem 1 chance em 50.063.860 . É mais difícil do que adivinhar, às cegas, o nome de uma pessoa sorteada entre todos os moradores do Estado de São Paulo. O prêmio estimado é de R$ 1 bilhão , e a data mudou: o sorteio não será na noite do dia 31, e sim em 1º de janeiro de 2027, às 11h , em São Paulo. As apostas vão até as 22h de 31 de dezembro, segundo a Caixa. A seguir, veja o tamanho real do desafio, o que muda para quem marca sete dezenas e três histórias que pouca gente conhece: a do filósofo que enriqueceu com um furo na loteria, a do bolão que comprou a liberdade de duas mulheres escravizadas e a da noite de chuva em que nasceu a Mega da Virada. O tamanho de 1 em 50 milhões O número é tão grande que perde o sentido. Algumas comparações ajudam a trazê-lo para o chão: - Araraquara: o Censo de 2022 contou 242.228 moradores. Seria preciso juntar cerca de 207 cidades desse tamanho e sortear uma única pessoa. - Estado de São Paulo: são 44,4 milhões de habitantes. Nem o Estado inteiro chega aos 50 milhões de combinações. - Cara ou coroa: é mais fácil tirar cara 25 vezes seguidas (1 em 33,5 milhões) do que acertar as seis dezenas. Agora em tempo. Quem fizesse um jogo diferente por semana levaria cerca de 960 mil anos para passar por todas as combinações. A nossa espécie, o Homo sapiens, existe há cerca de 300 mil. Os prêmios menores são menos cruéis. Com a aposta simples, a chance de acertar a quina é de 1 em 154.518, e a da quadra , de 1 em 2.332. E com 7 números? Marcar sete dezenas é o mesmo que fazer, de uma vez, todos os jogos de seis que cabem ali. São 7 jogos . Por isso, o preço e a chance se multiplicam por sete. A tabela oficial mostra a escada: - 6 números: R$ 6, chance de 1 em 50.063.860 - 7 números: R$ 42, chance de 1 em 7.151.980 - 8 números: R$ 168, chance de 1 em 1.787.995 - 10 números: R$ 1.260, chance de 1 em 238.399 - 15 números: R$ 30.030, chance de 1 em 10.003 - 20 números: R$ 232.560, chance de 1 em 1.292 Não existe desconto escondido. Sete números custam o mesmo que sete jogos simples diferentes, e a chance de levar o prêmio principal também é a mesma . A diferença aparece só se a sorte vier. Quem marca sete dezenas e acerta as seis sorteadas leva, de quebra, seis quinas , porque os outros jogos embutidos no volante também têm cinco números certos. Dá para comprar todas as combinações? A conta é simples: 50.063.860 jogos a R$ 6 custam R$ 300.383.160 . Para um prêmio de R$ 1 bilhão, parece negócio. Não é. Fazendo um jogo por segundo, sem dormir, seriam mais de um ano e meio de digitação. E há a divisão. No ano passado, seis apostas acertaram e cada uma levou quase R$ 182 milhões , bem menos do que o custo de fechar o volante inteiro. Mas um grupo já fez isso, no século 18, na França. O filósofo Voltaire e o matemático La Condamine perceberam uma falha na loteria ligada aos títulos do governo: papéis quase sem valor davam direito a bilhetes baratíssimos, com a mesma chance dos caros. O grupo comprou títulos em massa e passou a ganhar com frequência. Foi assim que Voltaire ficou rico, conta um estudo da Universidade Yale. A Mega-Sena não tem essa brecha. Aqui, quem dobra o gasto dobra a chance, e nada além disso. O bolão de 1881 que comprou a liberdade Loteria é coisa antiga no Brasil. Em 1784 , o governador de Minas pediu uma para terminar a Casa de Câmara e Cadeia de Vila Rica, atual Ouro Preto. O prédio hoje é o Museu da Inconfidência, lembra um estudo do Ipea. Quase cem anos depois, São Paulo fez a sua para erguer o Monumento do Ipiranga . O primeiro prêmio, de mil contos de réis, saiu em 26 de fevereiro de 1881 para um bilhete vendido em Pelotas (RS). Metade dele era de um bolão de sete pessoas pobres, que tinham dado mil-réis cada uma. Duas eram escravizadas. Uma era Clarinda , de uns 16 anos. A outra, Josepha Campos , era lavadeira e tinha 58. A primeira providência de ambas foi comprar a própria alforria. Josepha ainda libertou parentes e uma amiga com os dois filhos, e se casou com João, de mais de 70 anos, também alforriado. O final é um alerta que segue atual. O dinheiro do casal ficou nas mãos dos antigos senhores, nomeados procuradores, e em poucos anos quase tudo tinha sumido. A história foi reconstituída pela historiadora Beatriz Ana Loner, com base em cartórios e jornais da época. Mega da Virada abre apostas com prêmio estimado em R$ 1 bilhão Por que o ano começa em 1º de janeiro? Ele já começou em março A Mega da Virada nasceu debaixo de um guarda-chuva Em 2007, um funcionário da Caixa, Paulo Eduardo Toncovitch, foi a Madri ver de perto El Gordo , a loteria de Natal da Espanha. O sorteio acontece todo dia 22 de dezembro, em uma tradição que v",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Mega da Virada 2026: como apostar no concurso da Caixa com prêmio estimado em R$ 1 bi",
+          "url": "https://jovempan.com.br/brasil/mega-da-virada-2026-como-apostar-no-concurso-da-caixa-com-premio-estimado-em-r-1-bi",
+          "dominio": "jovempan.com.br",
+          "data": "Sat, 26 Dec 2026 09:00:00 GMT",
+          "trecho": "Mega da Virada 2026: como apostar no concurso da Caixa com prêmio estimado em R$ 1 bi As vendas vão até as 22h de 31 de dezembro de 2026 (horário de Brasília), e o sorteio será realizado às 11h do dia 1º de janeiro de 2027, no Espaço da Sorte, na Avenida Paulista, em São Paulo. O rateio do valor destinado a prêmios segue as regras do concurso especial: 90% para a sena (seis acertos), 5% para a quina e 5% para a quadra. Caso não haja ganhadores na faixa principal, o valor é redistribuído entre as faixas seguintes.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Mega da Virada 2027 tem prêmio de R$ 1 bilhão e prazo até o réveillon - Fatos Online",
+          "url": "https://fatosonline.com.br/mega-da-virada-2027-tem-premio-de-r-1-bilhao-e-prazo-ate-o-reveillon",
+          "dominio": "fatosonline.com.br",
+          "data": "Sun, 27 Dec 2026 19:15:07 GMT",
+          "trecho": "Mega da Virada 2027 tem prêmio de R$ 1 bilhão e prazo até o réveillon Economia Sorteio acontece no dia 1º de janeiro e apostas podem ser feitas pela internet ou nas lotéricas até às 22h do dia 31 A Mega da Virada 2026, sorteio especial com prêmio estimado em R$ 1 bilhão, ocorrerá dia 1º de janeiro de 2027 às 11h. Para concorrer, é preciso apostar até as 22h de 31 de dezembro de 2026. O concurso é o de número 3100. [...] O sorteio pode ser feito de forma presencial, em lotéricas, ou via internet usando o aplicativo ou o site da Loterias Caixa. A chance de conseguir a sena com uma aposta simples é de uma em mais de 50 milhões, conforme a Caixa Econômica. Desde que o evento começou, em 2009, 135 apostas já acertaram os seis números da Mega da Virada. A premiação mais frequente, contudo, fica nas faixas da quina e da quadra.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Réveillon na praia: veja como proteger seu celular durante os shows da virada",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/31/reveillon-na-praia-veja-como-proteger-seu-celular-durante-os-shows-da-virada.ghtml",
+      "assunto": "Dicas práticas de segurança para proteger o celular durante o Réveillon",
+      "editoria": "tecnologia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Especialistas e autoridades recomendam cuidados práticos como o uso de doleiras e atenção aos pertences para proteger celulares e evitar furtos durante as comemorações de Réveillon na praia.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              6
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "techtudo.com.br",
+              "rj.gov.br",
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A Prefeitura de Maricá orienta sobre medidas de segurança e proíbe o uso de garrafas e copos de vidro nos polos de festa do Réveillon 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": true,
+            "veiculos": [
+              "rj.gov.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Matérias e orientações oficiais trazem dicas de segurança e prevenção para proteger celulares e evitar furtos e danos durante as festas de Réveillon na praia.",
+        "ressalvas": "As dicas de tecnologia e segurança variam conforme a preferência de cada veículo de imprensa.",
+        "lados": "",
+        "data_do_fato": "31/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias e manchetes recentes sobre os cuidados com o celular no Réveillon.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Vai passar o Réveillon na praia? Veja 9 cuidados para proteger seu celular",
+          "url": "https://www.techtudo.com.br/listas/2026/12/vai-passar-o-reveillon-na-praia-veja-9-cuidados-para-proteger-seu-celular-edmobile.ghtml",
+          "dominio": "techtudo.com.br",
+          "data": "Wed, 30 Dec 2026 03:00:00 GMT",
+          "trecho": "Vai passar o Réveillon na praia? Veja 9 cuidados para proteger seu celular 1. Evite deixar o aparelho exposto ao sol 2. Use uma doleira para evitar furtos 3. Faça backup 4. Ative os recursos de localização 5. Proteja o celular da areia 6. Cuidado com a água 7. Proteja o celular com capinha e película 8. Use cordões de pulso ou pescoço 9. Tenha o número do IMEI anotado [...] 1. Evite deixar o aparelho exposto ao sol Se aparecer um aviso de temperatura, desligue o celular, leve-o para um lugar fresco e espere. Não use o cooler para acelerar o processo, porque a mudança brusca pode causar condensação dentro do aparelho. O TechTudo já reuniu outros cuidados com o celular no calor do verão. [...] 2. Use uma doleira para evitar furtos Doleira fica por baixo da roupa e mantém celular e dinheiro junto ao corpo — Foto: Reprodução/Loja Montebello/Mercado Livre Na hora do mergulho, não enterre o ap",
+          "completo": "Vai passar o Réveillon na praia? Veja 9 cuidados para proteger seu celular Sol forte, areia, água do mar e furtos ameaçam o aparelho na virada do ano; veja como fazer backup, ativar o rastreamento e escolher acessórios para evitar prejuízos Passar o Réveillon na praia exige alguns cuidados com o celular. O calor da tarde, a areia, a água do mar e a aglomeração durante a queima de fogos aumentam o risco de superaquecimento, arranhões, danos por líquido e furtos. Nem os modelos resistentes à água escapam: a certificação IP68 dos aparelhos Galaxy, por exemplo, é baseada em testes com água doce, e a própria Samsung não recomenda o uso na praia ou na piscina. Boa parte da proteção pode ser preparada antes de sair de casa, com ajustes gratuitos no sistema e acessórios simples, como doleira, capinha e cordão. Algumas medidas precisam ser tomadas com antecedência. O backup de um celular Android pode levar até 24 horas para ser concluído, segundo o Google, e recursos como o Localizador e o Buscar iPhone só ajudam se forem ativados antes da perda do aparelho. Também é importante anotar o número do IMEI fora do telefone, já que ele é usado no boletim de ocorrência e no pedido de bloqueio à operadora. A seguir, confira nove cuidados para proteger o celular no Réveillon na praia, do sol da tarde à volta para casa. Réveillon na praia expõe o celular ao sol, à areia, à água do mar e a furtos — Foto: Reprodução/Pexels (Andrea Piacquadio) ➡️ Canal do TechTudo no WhatsApp: acompanhe as principais notícias, tutoriais e reviews 📝Que funções devo usar no celular Samsung? Participe do Fórum do TechTudo Vai passar o Réveillon na praia? Veja 9 cuidados para proteger seu celular No índice a seguir, confira todos os assuntos que serão abordados ao longo desta lista. 1. Evite deixar o aparelho exposto ao sol 2. Use uma doleira para evitar furtos 3. Faça backup 4. Ative os recursos de localização 5. Proteja o celular da areia 6. Cuidado com a água 7. Proteja o celular com capinha e película 8. Use cordões de pulso ou pescoço 9. Tenha o número do IMEI anotado 1. Evite deixar o aparelho exposto ao sol Quem chega cedo para garantir lugar na areia costuma passar a tarde inteira sob o sol, e o celular vai junto. A Apple recomenda usar o iPhone em ambientes com temperatura entre 0 °C e 35 °C, limite que pode ser ultrapassado em dias quentes de verão. Quando o aparelho esquenta demais, o carregamento fica lento ou é interrompido, a tela escurece, o sinal perde força e o flash da câmera pode ser desativado. O calor excessivo também pode encurtar de forma permanente a vida útil da bateria. Aviso de temperatura aparece quando o celular esquenta demais e precisa esfriar — Foto: Reprodução/Integral Na praia, guarde o telefone na sombra, dentro da bolsa, em vez de deixá-lo sobre a canga ou a cadeira. Grave os vídeos mais longos no fim da tarde e evite jogar ou carregar o aparelho debaixo do sol, atividades que geram ainda mais calor. Se aparecer um aviso de temperatura, desligue o celular, leve-o para um lugar fresco e espere. Não use o cooler para acelerar o processo, porque a mudança brusca pode causar condensação dentro do aparelho. O TechTudo já reuniu outros cuidados com o celular no calor do verão. 2. Use uma doleira para evitar furtos A doleira é uma bolsa fina, com elástico e zíper, usada na cintura por baixo da roupa. Ela mantém o celular junto ao corpo e fora da vista, enquanto o bolso de trás e a sacola aberta facilitam a ação de criminosos no empurra-empurra da virada. Antes de comprar, confira as medidas, já que telefones grandes, principalmente com capinha, podem não caber nas versões mais estreitas. O item faz parte da lista do TechTudo de acessórios para um Réveillon mais seguro. Para funcionar, ela precisa ficar escondida. O escritor de viagens norte-americano Rick Steves alerta que a pochete usada por cima da roupa não cumpre o mesmo papel, porque os ladrões já imaginam que os objetos de valor estejam ali. Deixe um cartão e algum dinheiro em outro bolso, para não abrir a doleira a cada compra, e coloque o celular em um saquinho plástico, que protege contra o suor. Doleira fica por baixo da roupa e mantém celular e dinheiro junto ao corpo — Foto: Reprodução/Loja Montebello/Mercado Livre Na hora do mergulho, não enterre o aparelho na areia nem o esconda sob a canga. Combine um revezamento com os amigos, para que alguém sempre tome conta dos pertences, ou leve o telefone com você em uma capa impermeável. 3. Faça backup Se o celular for furtado ou cair no mar, é o backup que permite recuperar fotos, contatos e configurações em outro aparelho. Não deixe a tarefa para o dia 31, porque a cópia depende de uma boa conexão Wi-Fi e pode demorar, principalmente quando há muitos vídeos na galeria. Veja como fazer o backup manual: - Android: abra as “Configurações” e toque em “Google” e em “Todos os serviços”. Na seção “Backup e restauração”, entre em “Backup” e selecione “Fazer backup agora”; - iPhone: conecte o aparelho ao Wi-Fi, abra os “A",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Checklist de viagem de réveillon: o que resolver no celular antes de chegar ao aeroporto | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/negocios/checklist-de-viagem-de-reveillon-o-que-resolver-no-celular-antes-de-chegar-ao-aeroporto",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Wed, 30 Dec 2026 11:00:53 GMT",
+          "trecho": "Checklist de viagem de réveillon: o que resolver no celular antes de chegar ao aeroporto 5. Atualize os aplicativos e reforce a segurança do celular Antes de sair, confira se o sistema operacional e os aplicativos estão atualizados. Ative o bloqueio de tela por senha ou biometria e evite compartilhar códigos de autenticação recebidos por SMS ou notificações. Outros cuidados importantes: - Ativar a autenticação em duas etapas nos serviços que oferecem esse recurso - Conferir se os aplicativos bancários são os oficiais - Evitar acessar contas financeiras em redes Wi-Fi públicas sem proteção [...] - Não clicar em links recebidos por mensagens sobre supostos problemas com passagens ou reservas - Ativar ferramentas de localização e bloqueio remoto do aparelho - Fazer backup de fotos, contatos e arquivos importantes - Anotar os canais oficiais de atendimento dos bancos e das companhias aéreas ",
+          "completo": "Logo Inter. Checklist de viagem de réveillon: o que resolver no celular antes de chegar ao aeroporto Fazer o check-in, baixar documentos e reservas, organizar os meios de pagamento e conferir a conexão com a internet são algumas das tarefas que ajudam a evitar imprevistos durante a alta temporada de fim de ano Organização financeira é uma das etapas mais importantes antes de viajar A viagem de réveillon começa antes de sair de casa. Em um período de maior movimento nos aeroportos, deixar documentos, passagens, reservas e meios de pagamento organizados no celular pode economizar tempo e reduzir o risco de problemas no embarque e no destino. A preparação também envolve conferir as regras da companhia aérea, verificar a validade dos documentos e garantir que aplicativos importantes funcionem mesmo sem conexão com a internet. Para quem vai viajar ao exterior, é importante organizar o acesso ao dinheiro em moeda estrangeira e avaliar alternativas de pagamento. A Global Account do Inter, por exemplo, é uma conta digital em dólar que pode ser acessada pelo Super App e permite movimentar saldo e fazer compras internacionais com cartão de débito físico ou virtual, conforme as condições do produto. A seguir, confira um checklist prático do que resolver no celular antes de seguir para o aeroporto. 1. Faça o check-in e salve o cartão de embarque O primeiro passo é acessar o aplicativo ou o site oficial da companhia aérea para conferir os dados do voo e realizar o check-in dentro do prazo estabelecido pela empresa. Depois de emitir o cartão de embarque, salve o documento no celular. Se o aplicativo permitir, adicione-o à carteira digital do aparelho. Também vale fazer uma captura de tela como alternativa de consulta, embora seja importante manter o documento original disponível no aplicativo. Antes de sair de casa, confira: - Nome completo dos passageiros e correspondência com os documentos - Número do voo, data e horário de partida - Aeroporto e terminal de embarque - Portão de embarque, quando já estiver disponível - Assento escolhido e eventuais conexões - Regras para despacho de bagagem e horário-limite para apresentação O portão e outros dados operacionais podem mudar. Por isso, mesmo com o cartão salvo, consulte os painéis do aeroporto e as notificações da companhia aérea. 2. Organize os documentos e as reservas em uma pasta digital Não deixe para procurar passagens, comprovantes e documentos no meio das mensagens ou dos e-mails. Crie uma pasta no celular com os arquivos necessários para a viagem e, se possível, mantenha uma cópia segura na nuvem. Para viagens nacionais, confira se o documento de identificação está válido e em boas condições. Para viagens internacionais, verifique as exigências do país de destino, incluindo passaporte, visto, validade mínima do documento e eventuais comprovantes solicitados pelas autoridades migratórias. A pasta digital pode reunir: - Passagem aérea e cartões de embarque - Documento de identificação e passaporte - Vistos e autorizações de viagem, quando exigidos - Reservas de hospedagem e comprovantes de transporte - Ingressos de passeios e atrações - Apólice e contatos do seguro-viagem - Endereços e telefones de emergência - Receitas e documentos médicos necessários Uma foto ou cópia digital do passaporte não substitui o documento original quando ele é exigido para a identificação. Em viagens com crianças e adolescentes, confira também as regras específicas de autorização, principalmente quando o menor viajar sozinho ou sem um dos responsáveis. 3. Baixe mapas, tradutores e outros aplicativos para usar offline A conexão com a internet pode falhar durante o deslocamento, no aeroporto ou na chegada ao destino. Por isso, vale antecipar os downloads e testar os aplicativos antes de sair. Entre as providências recomendadas estão: - Baixar mapas da cidade e das regiões que serão visitadas - Salvar endereços de hotéis, aeroportos e pontos de encontro - Instalar ou atualizar o aplicativo de tradução - Baixar o aplicativo da companhia aérea - Conferir os aplicativos de transporte e mobilidade disponíveis no destino - Salvar contatos importantes e números de emergência - Baixar ingressos, reservas e comprovantes que possam ser consultados sem internet Também é recomendável verificar como ativar o roaming internacional da operadora brasileira ou contratar um plano de dados, chip ou eSIM compatível com o país de destino. Não deixe essa configuração para depois do desembarque. 4. Confira o dinheiro disponível e organize os meios de pagamento A organização financeira é uma das etapas mais importantes antes de viajar. O ideal é não depender de um único meio de pagamento: tenha alternativas para compras, alimentação, transporte e eventuais emergências. Para viagens internacionais, compare as condições de cartões de crédito, cartões de débito internacionais e dinheiro em espécie. Observe a cotação utilizada, o spread, o Imposto sobre Operações Financeiras (IOF) e eventuais tarifas. A Global Accoun",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Maricá orienta público sobre cuidados durante o Réveillon 2027 - Prefeitura de Maricá",
+          "url": "https://www.marica.rj.gov.br/noticia/marica-orienta-publico-sobre-cuidados-durante-o-reveillon-2027",
+          "dominio": "marica.rj.gov.br",
+          "data": "Mon, 28 Dec 2026 17:18:17 GMT",
+          "trecho": "A Prefeitura de Maricá reforça as orientações de segurança e boas práticas para moradores e visitantes que vão acompanhar a programação gratuita do Réveillon 2027, entre quinta-feira (31/12) e domingo (3/1), nos polos da Barra de Maricá, Itaipuaçu, Ponta Negra e Araçatiba. [...] Entre os principais cuidados estão a atenção aos pertences pessoais, a identificação de crianças e o respeito à proibição de entrada, circulação e venda de bebidas em garrafas ou copos de vidro nas áreas dos eventos, conforme a Lei Municipal nº 3.388/2023. A orientação é evitar deixar celulares, carteiras e dinheiro à mostra ou em bolsos traseiros, dando preferência a pochetes e bolsas fechadas, mantidas junto ao corpo. Também é recomendado não levar objetos cortantes ou perfurantes. [...] “Estamos realizando um amplo planejamento operacional, com atuação integrada das forças de segurança, para que moradores e vi",
+          "completo": "A Prefeitura de Maricá reforça as orientações de segurança e boas práticas para moradores e visitantes que vão acompanhar a programação gratuita do Réveillon 2027, entre quinta-feira (31/12) e domingo (3/1), nos polos da Barra de Maricá, Itaipuaçu, Ponta Negra e Araçatiba. Entre os principais cuidados estão a atenção aos pertences pessoais, a identificação de crianças e o respeito à proibição de entrada, circulação e venda de bebidas em garrafas ou copos de vidro nas áreas dos eventos, conforme a Lei Municipal nº 3.388/2023. A orientação é evitar deixar celulares, carteiras e dinheiro à mostra ou em bolsos traseiros, dando preferência a pochetes e bolsas fechadas, mantidas junto ao corpo. Também é recomendado não levar objetos cortantes ou perfurantes. Quem quiser levar bebidas deve utilizar latas ou garrafas plásticas (PET), pois não haverá pontos de troca nos acessos. Também será possível adquirir bebidas nos pontos de venda credenciados. A Prefeitura recomenda ainda evitar coolers rígidos de grande porte, mesas e cadeiras, dando preferência a bolsas térmicas pequenas e maleáveis. “Estamos realizando um amplo planejamento operacional, com atuação integrada das forças de segurança, para que moradores e visitantes possam aproveitar o Réveillon de Maricá com segurança e tranquilidade. Pedimos que todos redobrem a atenção com seus pertences, respeitem as regras de acesso aos eventos e sigam as orientações dos agentes de segurança. A colaboração da população é fundamental para uma celebração organizada e segura”, destacou o secretário de Segurança Cidadã, Julio Veras. As famílias que forem aos shows com crianças devem procurar as equipes da Secretaria de Assistência Social nos locais dos eventos para realizar a identificação infantil, com informações do responsável e telefone de contato. Para facilitar o deslocamento até os polos, a recomendação é utilizar os ônibus gratuitos, os Vermelhinhos, da Empresa Pública de Transportes (EPT), que terão rotas especiais, linhas extras e horários ampliados, inclusive durante a madrugada. Em caso de mal-estar, perda de documentos ou outras ocorrências, os frequentadores podem procurar as equipes de apoio ou a viatura mais próxima. O Centro Integrado de Operações de Segurança Pública (CIOSP) também estará disponível pelo telefone e WhatsApp (21) 96809-1516. Operação integrada O planejamento para os quatro dias de festa reúne diferentes serviços municipais e forças de segurança. A estrutura contará com monitoramento por torres, unidades móveis de atendimento, reforço na iluminação pública e postos médicos nos polos, além de equipes extras nos hospitais. Também haverá Tendas Lilás na Barra de Maricá e em Araçatiba, com orientação e acolhimento às mulheres. As áreas reservadas às pessoas com deficiência terão acompanhamento, enquanto as equipes de Trânsito atuarão nas interdições e no ordenamento viário.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Vai viajar no Réveillon? Aprenda 5 truques do Android para evitar perrengues — Minha Operadora",
+          "url": "https://www.minhaoperadora.com.br/2026/12/vai-viajar-no-reveillon-aprenda-5-truques-do-android-para-evitar-perrengues.html",
+          "dominio": "minhaoperadora.com.br",
+          "data": "Fri, 25 Dec 2026 19:21:40 GMT",
+          "trecho": "O Minha Operadora não iria deixar você na mão! Por isso, separamos cinco dessas dicas especiais e explicamos a seguir. Dá uma olhada! 1. Mantenha o celular apto a receber alertas de emergência Para iniciar a nossa lista, um truque básico de todo viajante: informação útil acessível a qualquer momento. Procure saber de que forma funciona no seu smartphone, mas mantenha o smartphone apto a receber alertas de emergência da região para onde você vai viajar. [...] Nisso estão incluídos alertas de temporal, quedas de energia, quedas bruscas no nível de umidade, etc. É sempre importante ter ciência do que está acontecendo à sua volta, sobretudo se você vai viajar com crianças e/ou idosos. Fica a dica! 2. Deixe o SOS de emergência ativado Desconhecido de muitas pessoas, o SOS de Emergência é uma verdadeira ferramenta de sobrevivência em situações de risco. [...] Para ativá-lo basta ir em Configur",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "BPRE da PMCE reforça fiscalização nas rodovias estaduais durante a Operação Réveillon 2027 - Polícia Militar",
+          "url": "https://www.pm.ce.gov.br/2026/12/30/bpre-da-pmce-reforca-fiscalizacao-nas-rodovias-estaduais-durante-a-operacao-reveillon-2027",
+          "dominio": "pm.ce.gov.br",
+          "data": "Wed, 30 Dec 2026 15:08:39 GMT",
+          "trecho": "BPRE da PMCE reforça fiscalização nas rodovias estaduais durante a Operação Réveillon 2027 30 de dezembro de 2026 - 12:08 A PMCE orienta os condutores a realizarem a revisão dos veículos antes de viajar, respeitarem os limites de velocidade, utilizarem o cinto de segurança, não utilizarem o celular ao volante e, principalmente, não dirigirem após consumir bebidas alcoólicas. A atenção e a responsabilidade de cada motorista são fundamentais para que as comemorações de fim de ano ocorram com segurança. Assessoria de Comunicação da PMCE",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Réveillon na praia: veja como proteger seu celular durante os shows da virada",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaTZ0TnhpTENGWDR4OWwwbENQQ0p6cEJuSFlzc1ZoRnFnbWN5bm14TmRTYktqS1hPSzJuWThZVmVHV29lOXRiNzBZYk1VY1ByZjU3R3lqZHVDbkRJODhPYVZVU3RrNFBZUkxZWUUyRmFQQlRoR18tN3hLSV9hc0JUYTktVFFwdHFiZl9QWW9VVGVTVGpWX3NjQ3c5RzNrQXpfTjRMVFBRc3NxYTZiTlJGS2JuZzlFWkxldGsxY1NHNlZYaEtURnkwOW1WOUwyUWhxZHZ3QkhodVZwazhQS2pBakVn0gHwAUFVX3lxTE1FdjBVYjhWT3I4empnYm5DNnVQQV9zb2NfZUdZTG5hcWVaaVJZNUpJbEQ4cUF6UmJUUVN0Z0hsMHo3RU1WRkd1TXBFRG0zcTh3dVlIOWtTR2xvR2xHZkVKb3liM0VZUy0zV0R3bFZSZHVNV3JmSnN5NzhpbEhSVEptRDQ3Nlc3d0FFMTIxR01fb0ZJeURJTG9CcHRKSm5tbUswcUhKYjV1c1Y1UER6a0lqeDFLTGhuMWVmenJnbGlSQjhGTGhQZmlaU2dJNFhUZ3hQbHhJb3BwY3dmOW9Gel9sVFlqT0lDV2owc0dqVjZVUA?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-31",
+          "trecho": "Réveillon na praia: veja como proteger seu celular durante os shows da virada",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Mega da Virada vai pagar um bilhão?",
+    "gancho_tela": "Prêmio da Mega de *um bilhão*?",
+    "titulo": "Mega da Virada de um bilhão | Giro 60",
+    "descricao": "Saiba o valor real, as regras e os horários oficiais para o sorteio da Mega da Virada.",
+    "pergunta": "Você já fez sua aposta para o sorteio? 👇",
+    "hashtags": [
+      "megadavirada",
+      "loteria",
+      "economia"
+    ],
+    "cenas": [
+      {
+        "fala": "Circula nas redes a informação sobre o valor recorde do sorteio da Mega da Virada deste ano. A estimativa chamou a atenção de apostadores em todo o país que planejam fazer seus jogos.",
+        "tela": "Sorteio com prêmio de *um bilhão*",
+        "destaque": "R$ 1 bilhão",
+        "imagens": [
+          "lottery ticket",
+          "lottery machine",
+          "money prize"
+        ],
+        "imagem_ia": "A realistic close-up of a lottery terminal showing digital numbers on a screen with blurred lottery balls in the background.",
+        "imagem_mostra": "Bilhete de loteria e números em painel eletrônico no Brasil",
+        "imagem_evita": "Outros jogos de azar ou cassinos estrangeiros",
+        "contexto": "Valor estimado do prêmio",
+        "noticia": 2,
+        "editoria": "economia",
+        "capitulo": "O susto",
+        "imagem_prompt": "lottery ticket"
+      },
+      {
+        "fala": "O sorteio da Mega da Virada vinte vinte e seis vai ser realizado às onze horas do dia primeiro de janeiro de dois mil e vinte e sete. O prêmio estimado é de um bilhão de reais. As apostas ficam abertas até as vinte e duas horas do dia trinta e um de dezembro.",
+        "tela": "Apostas até o dia *trinta e um*",
+        "destaque": "22h",
+        "imagens": [
+          "lottery shop",
+          "clock face",
+          "calendar date"
+        ],
+        "imagem_ia": "A realistic shot of a clock showing near ten in the evening next to a lottery slip on a wooden table.",
+        "imagem_mostra": "Relógio marcando o horário limite e bilhete de loteria no Brasil",
+        "imagem_evita": "Relógios digitais com formato estrangeiro ou de outros países",
+        "contexto": "Horário limite para apostar",
+        "noticia": 2,
+        "editoria": "economia",
+        "capitulo": "A explicação",
+        "imagem_prompt": "lottery shop"
+      },
+      {
+        "fala": "O prêmio da Mega da Virada não acumula. Se ninguém acertar as seis dezenas, o dinheiro vai para quem acertar a quina, e assim por diante. A aposta simples de seis números tem probabilidade de acerto de uma em cinquenta milhões sessenta e três mil oitocentos e sessenta.",
+        "tela": "Prêmio *não acumula* para o próximo",
+        "destaque": "1 em 50.063.860",
+        "imagens": [
+          "lottery balls",
+          "numbered balls",
+          "probability math"
+        ],
+        "imagem_ia": "A close-up of numbered lottery spheres inside a transparent rotating drum.",
+        "imagem_mostra": "Bolas numeradas de sorteio de loteria oficial no Brasil",
+        "imagem_evita": "Bolas de bingo ou de outros tipos de jogos recreativos",
+        "contexto": "Chance de acerto da aposta simples",
+        "noticia": 2,
+        "editoria": "economia",
+        "capitulo": "Até onde vai",
+        "imagem_prompt": "lottery balls"
+      },
+      {
+        "fala": "O valor final do prêmio pode mudar até a data do sorteio conforme o volume de arrecadação. Fique atento aos horários oficiais para registrar sua aposta antes do prazo final.",
+        "tela": "Valor pode *mudar* até o sorteio",
+        "destaque": "01/01/2027",
+        "imagens": [
+          "calendar page",
+          "new year date",
+          "financial chart"
+        ],
+        "imagem_ia": "A calendar page showing the first day of January with a pen marking the date.",
+        "imagem_mostra": "Calendário destacando o primeiro dia de janeiro no Brasil",
+        "imagem_evita": "Calendários de outros anos ou feriados estrangeiros",
+        "contexto": "Data oficial do sorteio",
+        "noticia": 2,
+        "editoria": "economia",
+        "capitulo": "O que muda",
+        "imagem_prompt": "calendar page"
+      }
+    ],
+    "fechamento_fala": "Manda esse vídeo pra quem recebeu essa história. E segue o Giro 60.",
+    "fechamento_tela": "Manda pra quem *recebeu*",
+    "serie": "Checagem do viral",
+    "formato": "viral"
+  },
+  "duracao_estimada": 76,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-31T13:37:27.848Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-31T13:39:00.448Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-31T13:39:15.884Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2026-12-31T13:39:25.058Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2026-12-31T13:39:25.061Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-31T13:39:25.061Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: CENA 1 (notícia 2): A cena repete a informação sobre o valor do prêmio já abordada na abertura e detalhada na cena seguinte sem acrescentar novos fatos."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: CENA 1 (notícia 2): A cena repete a informação sobre o valor do prêmio já abordada na abertura e detalhada na cena seguinte sem acrescentar novos fatos."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (1 problema)",
+      "ajustar (1 problema)",
+      "aprovar"
+    ],
+    "em": "2026-12-31T13:39:25.058Z"
+  },
+  "versao": 3,
+  "redator": {
+    "corrigiu": [],
+    "recusou": [],
+    "barrou": [],
+    "avisos": [],
+    "em": "2026-12-31T13:39:25.058Z",
+    "vez": 1
+  },
+  "aprovada_em": "2026-12-31T13:39:25.061Z",
+  "producao_pedida": "2026-12-31T13:39:25.061Z"
+}
