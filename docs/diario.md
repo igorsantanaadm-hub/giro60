@@ -233,3 +233,9 @@
 - A hora de cada palavra era calculada pelo tamanho dela (erro típico de 0,2 s, até 1 s). Agora o faster-whisper (grátis, no próprio servidor) escuta cada trecho: `robo/palavras.js` + `ferramentas/palavras.py`. O texto na tela segue sendo o do roteiro.
 - Falhou o faster-whisper: usa as pausas do áudio (`sincronia.js`), e o vídeo sai igual. +2 testes. Falta ver o primeiro vídeo no Actions.
 - O vídeo longo em tela cheia (`robo/longo`, desligado) continua com as pausas.
+
+## 31/12/2026 — voz, montagem e publicação vêm da fábrica (teste de 3 dias)
+- `voz.js`, `video.js`, `meta.js`, `buffer.js` e `youtube_envio.js` viraram ligações: o código mora na fábrica (pasta `robos/`). Aqui fica só o que é do Giro 60 (nome, segredos, categoria, estilo da voz, legenda).
+- Conferido sem publicar nada: 156 testes e 35 situações com internet simulada, código antigo contra novo, tudo igual (o MP4 montado saiu idêntico).
+- **Teste:** 31/12/2026 a 02/01/2027. Olhar em cada edição: voz, volume, legenda e o post nas 4 redes. Só depois os outros canais.
+- **Se der problema:** desfazer o PR desta mudança (botão "Revert" no GitHub). Volta tudo como era; não precisa mexer na fábrica.
