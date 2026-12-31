@@ -1,0 +1,219 @@
+{
+  "id": "P261230-2305",
+  "pedido": "Companhias aéreas cancelam voos para Havana após restrições no espaço aéreo em Cuba",
+  "origem": "telegram",
+  "pedida_em": "2026-12-31T02:05:29.703Z",
+  "vence_em": "2027-01-01T02:05:29.703Z",
+  "status": "checada",
+  "execucao": "52883475735",
+  "manchete": "Companhias aéreas cancelam voos para Havana após restrições no espaço aéreo em Cuba",
+  "assunto": "Companhias aéreas cancelam voos para Havana por restrições em Cuba",
+  "editoria": "mundo",
+  "checada_em": "2026-12-31T02:05:35.549Z",
+  "motivo": "",
+  "noticia": {
+    "manchete": "Companhias aéreas cancelam voos para Havana após restrições no espaço aéreo em Cuba",
+    "veiculo": "UOL",
+    "link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/ceu-de-cuba-fica-vazio-apos-ataques-dos-eua-e-restricoes-ao-espaco-aereo.htm",
+    "assunto": "Companhias aéreas cancelam voos para Havana por restrições em Cuba",
+    "editoria": "mundo",
+    "nota": 10,
+    "violencia": false,
+    "checagem": {
+      "afirmacoes": [
+        {
+          "texto": "Companhias aéreas cancelaram voos para Havana após restrições no espaço aéreo em Cuba devido a ataques dos Estados Unidos.",
+          "status": "CONFIRMADO",
+          "fontes": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            8
+          ],
+          "independentes": 3,
+          "oficial": false,
+          "veiculos": [
+            "UOL",
+            "passageirodeprimeira.com",
+            "Folha",
+            "investing.com",
+            "Terra"
+          ],
+          "reconhecidos": 2
+        },
+        {
+          "texto": "A Administração Federal de Aviação dos Estados Unidos (FAA) proibiu companhias aéreas e pilotos norte-americanos de voar na região de informação de voo de Havana.",
+          "status": "CONFIRMADO",
+          "fontes": [
+            1,
+            2,
+            3
+          ],
+          "independentes": 2,
+          "oficial": false,
+          "veiculos": [
+            "UOL",
+            "passageirodeprimeira.com",
+            "Folha"
+          ],
+          "reconhecidos": 1
+        },
+        {
+          "texto": "A American Airlines cancelou todos os voos de e para Cuba.",
+          "status": "CONFIRMADO",
+          "fontes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "independentes": 2,
+          "oficial": false,
+          "veiculos": [
+            "UOL",
+            "passageirodeprimeira.com",
+            "Folha",
+            "investing.com"
+          ],
+          "reconhecidos": 1
+        },
+        {
+          "texto": "O Grupo Lufthansa suspendeu voos sobre o espaço aéreo de Havana por pelo menos 24 horas.",
+          "status": "CONFIRMADO",
+          "fontes": [
+            1,
+            2,
+            3,
+            5
+          ],
+          "independentes": 2,
+          "oficial": false,
+          "veiculos": [
+            "UOL",
+            "passageirodeprimeira.com",
+            "Folha"
+          ],
+          "reconhecidos": 1
+        },
+        {
+          "texto": "A Agência da União Europeia para a Segurança da Aviação (EASA) recomendou que as companhias aéreas evitem operar no espaço aéreo cubano.",
+          "status": "CONFIRMADO",
+          "fontes": [
+            1,
+            3
+          ],
+          "independentes": 1,
+          "oficial": false,
+          "veiculos": [
+            "UOL",
+            "Folha"
+          ],
+          "reconhecidos": 1,
+          "fonte_unica_confiavel": "UOL"
+        }
+      ],
+      "fato_central": "Companhias aéreas internacionais cancelaram voos para Havana e suspenderam operações no espaço aéreo de Cuba após ataques e restrições impostas pelos Estados Unidos.",
+      "ressalvas": "A situação do espaço aéreo e os horários de restrição estão sujeitos a atualizações contínuas das autoridades de aviação.",
+      "lados": "",
+      "data_do_fato": "28/12/2026",
+      "veredito": "PASSA",
+      "motivo": "O fato central está amplamente confirmado por múltiplas fontes confiáveis de notícias, com dados recentes e consistentes sobre o cancelamento de voos e restrições no espaço aéreo cubano.",
+      "ajustes": []
+    },
+    "fontes": [
+      {
+        "n": 1,
+        "titulo": "Céu de Cuba fica vazio após ataques dos EUA e restrições ao espaço aéreo",
+        "url": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/ceu-de-cuba-fica-vazio-apos-ataques-dos-eua-e-restricoes-ao-espaco-aereo.htm",
+        "dominio": "noticias.uol.com.br",
+        "data": "Mon, 28 Dec 2026 12:18:47 GMT",
+        "trecho": "Céu de Cuba fica vazio após ataques dos EUA e restrições ao espaço aéreo Por Gianluca Lo Nostro 28 Dez (Reuters) - Companhias aéreas, incluindo Lufthansa e American Airlines, cancelaram voos para Cuba nesta segunda-feira ou afirmaram que vão ​evitar seu espaço aéreo depois que os Estados ​Unidos realizaram ataques em Havana, prejudicando o transporte aéreo para uma ilha que já enfrenta uma grave escassez de combustível de aviação. [...] A American Airlines informou que cancelou todos ​os voos de e para Cuba programados para esta segunda-feira e que estava trabalhando para redirecioná-los. O fechamento ‌do espaço aéreo também estava afetando voos com destino à Venezuela, Jamaica e México, bem como aqueles que passam por esses países, segundo a ‌companhia. A Southwest Airlines também alertou para ‌possíveis atrasos e cancelamentos de voos devido ao fechamento do espaço aéreo cubano. [...] ",
+        "completo": "Céu de Cuba fica vazio após ataques dos EUA e restrições ao espaço aéreo Por Gianluca Lo Nostro 28 Dez (Reuters) - Companhias aéreas, incluindo Lufthansa e American Airlines, cancelaram voos para Cuba nesta segunda-feira ou afirmaram que vão ​evitar seu espaço aéreo depois que os Estados ​Unidos realizaram ataques em Havana, prejudicando o transporte aéreo para uma ilha que já enfrenta uma grave escassez de combustível de aviação. A Administração Federal de Aviação dos Estados ​Unidos (FAA) informou que proibiu ⁠companhias aéreas e ​pilotos norte-americanos de voar na região de informação de ⁠voo de Havana, citando riscos associados a ​atividades militares em andamento. As restrições, publicadas em um aviso aos aeronavegantes (NOTAM), estavam previstas para expirar às 16h (horário de Brasília) desta segunda-feira. A ‌Agência da União Europeia para a Segurança ‌da Aviação (EASA) ​também recomendou que as companhias aéreas evitem operar no espaço aéreo cubano e alertou para o risco de que os efeitos dos ataques norte-americanos se ‌estendam aos espaços aéreos de países vizinhos. A mais recente interrupção agrava um ano já difícil para o transporte aéreo em Cuba, onde a grave escassez de combustível de aviação obrigou companhias aéreas internacionais, incluindo a canadense WestJet, a Air France-KLM e a Iberia, a suspender seus serviços para a ilha. O governo Trump tem como alvo o setor de energia de Cuba, permitindo que apenas remessas relativamente pequenas ‌de combustível cheguem ao setor privado da ilha, em um programa destinado a enfraquecer o governo cubano. A American Airlines informou que cancelou todos ​os voos de e para Cuba programados para esta segunda-feira e que estava trabalhando para redirecioná-los. O fechamento ‌do espaço aéreo também estava afetando voos com destino à Venezuela, Jamaica e México, bem como aqueles que passam por esses países, segundo a ‌companhia. A Southwest Airlines também alertou para ‌possíveis atrasos e cancelamentos de voos devido ao fechamento do espaço aéreo cubano. O grupo alemão Lufthansa informou ⁠que suas companhias aéreas, que incluem a principal empresa aérea da Alemanha, além da Swiss e da Austrian Airlines, suspenderam os voos sobre o espaço aéreo cubano por pelo menos 24 horas. A companhia aérea espanhola Air Europa, por sua vez, ​afirmou que estava mantendo, ​por enquanto, seus cinco voos semanais entre Madri e Havana, embora possa fazer ajustes dependendo dos acontecimentos. A companhia informou que estava considerando oferecer condições flexíveis de reserva aos passageiros afetados. O serviço Pequim-Madri-Havana da Air China havia concluído sua viagem de ida e volta mais recente antes dos ataques. O próximo voo estava programado para 30 de dezembro, embora ainda não estivesse ⁠claro se seria realizado. (Reportagem de Gianluca Lo Nostro; reportagem adicional de Casey Hall, Anshuman ​Tripathy, Thomas Seythal, Inti Landauro e David Latona)",
+        "manchete": false
+      },
+      {
+        "n": 2,
+        "titulo": "Mais companhias aéreas cancelam voos para Cuba após tensões na região",
+        "url": "https://passageirodeprimeira.com/mais-companhias-aereas-cancelam-voos-para-cuba-apos-tensoes-na-regiao",
+        "dominio": "passageirodeprimeira.com",
+        "data": "Tue, 29 Dec 2026 18:20:27 GMT",
+        "trecho": "- Companhias aéreas internacionais cancelaram voos para Cuba devido a tensões na região - American Airlines suspendeu todos os voos com origem e destino em Cuba nesta terça-feira - Air Europa cancelou voos programados para Cuba, mantendo apenas cinco voos semanais de Madri - Delta Air Lines flexibilizou remarcação de viagens com origem ou conexão em Havana até 30 de dezembro - Passageiros devem verificar status de voos e condições de reembolso com as companhias aéreas <!--THE END-- [...] Até o momento, as seguintes companhias aéreas anunciaram alterações em suas operações: - Grupo Lufthansa: suspendeu todos os voos sobre o espaço aéreo de Havana por, pelo menos, 24 horas; - Southwest Airlines: emitiu um alerta sobre possíveis atrasos e cancelamentos de voos para diferentes destinos da região, incluindo Havana; - Caribbean Airlines: anunciou a suspensão temporária dos voos entre Trinidad ",
+        "completo": "- Companhias aéreas internacionais cancelaram voos para Cuba devido a tensões na região - American Airlines suspendeu todos os voos com origem e destino em Cuba nesta terça-feira - Air Europa cancelou voos programados para Cuba, mantendo apenas cinco voos semanais de Madri - Delta Air Lines flexibilizou remarcação de viagens com origem ou conexão em Havana até 30 de dezembro - Passageiros devem verificar status de voos e condições de reembolso com as companhias aéreas <!--THE END-- - Leitura: 2 minutos Em meio às tensões em Cuba, mais companhias aéreas internacionais cancelaram seus voos ou anunciaram mudanças de rotas nesta terça-feira (29). A Administração Federal de Aviação dos Estados Unidos (FAA) estabeleceu restrições temporárias às operações de aeronaves e pilotos norte-americanos no espaço aéreo cubano. Companhias aéreas afetadas Até o momento, as seguintes companhias aéreas anunciaram alterações em suas operações: - American Airlines: cancelou todos os voos com origem e destino em Cuba programados para hoje. As operações envolvendo Venezuela, Jamaica e México também foram afetadas; - Air Europa: cancelou todos os voos para Cuba programados para hoje e terça-feira (29). Anteriormente, a empresa avisou que manteria os cinco voos semanais da rota Madri-Havana; - Grupo Lufthansa: suspendeu todos os voos sobre o espaço aéreo de Havana por, pelo menos, 24 horas; - Southwest Airlines: emitiu um alerta sobre possíveis atrasos e cancelamentos de voos para diferentes destinos da região, incluindo Havana; - Caribbean Airlines: anunciou a suspensão temporária dos voos entre Trinidad e Havana; - Wingo: cancelou o voo entre a Cidade do Panamá e Havana programado para 28 de dezembro; - Delta Air Lines: cancelou voos entre Miami e Havana. A companhia também flexibilizou a remarcação de viagens com origem ou conexão em Havana, Grand Cayman, Kingston e Montego Bay, entre 29 e 30 de dezembro; - Aeromexico: cancelou todos os voos programados de e para Havana em 28 de dezembro e flexibilizou a remarcação para viagens entre 29 e 30 de dezembro, com possibilidade de remarcação até 3 de janeiro de 2027. Orientações aos passageiros Os passageiros com viagens programadas para Cuba ou outros destinos do Caribe devem acompanhar o status de seus voos pelos canais oficiais das companhias aéreas. Em caso de cancelamentos, recomendamos consultar as condições de reembolso e remarcação disponibilizados por cada uma das empresas. Vale lembrar que as companhias aéreas estão oferecendo opções de remarcação com mais flexibilidade para um novo voo, mas as condições podem variar de acordo com as regras de cada uma. Entre agora para o nosso Canal no WhatsApp e tenha todas as notícias em primeira mão! 📲",
+        "manchete": false
+      },
+      {
+        "n": 3,
+        "titulo": "Companhias aéreas cancelam voos para Cuba após ataque - 28/12/2026 - Mundo - Folha",
+        "url": "https://www1.folha.uol.com.br/mundo/2026/12/ataque-dos-eua-a-cuba-leva-companhias-aereas-a-cancelar-voos-para-a-ilha.shtml",
+        "dominio": "folha.uol.com.br",
+        "data": "Mon, 28 Dec 2026 11:22:00 GMT",
+        "trecho": "Ataque dos EUA a Cuba leva companhias aéreas a cancelar voos para a ilha Gianluca Lo Nostro Reuters Companhias aéreas, incluindo Lufthansa e American Airlines, cancelaram voos para Cuba nesta segunda-feira (28) e anunciaram que evitarão seu espaço aéreo depois que os Estados Unidos realizaram ataques em Havana. A medida prejudica o transporte aéreo de uma ilha que já enfrenta grave escassez de combustível de aviação. [...] A FAA (Administração Federal de Aviação dos Estados Unidos) informou que proibiu companhias aéreas e pilotos americanos de voar na região de informação de voo de Havana, citando riscos associados a atividades militares em andamento. As restrições, publicadas em um aviso aos aeronavegantes, estavam previstas para expirar às 16h (horário de Brasília) desta segunda. [...] O grupo alemão Lufthansa informou que suas companhias aéreas, incluindo a principal empresa aérea da ",
+        "completo": "Ataque dos EUA a Cuba leva companhias aéreas a cancelar voos para a ilha - American Airlines, Lufthansa e Air Europa cancelam voos após ofensiva militar americana em Havana - Embaixada dos EUA pede que americanos em Cuba permaneçam abrigados diante da escalada militar Gianluca Lo Nostro Reuters Companhias aéreas, incluindo Lufthansa e American Airlines, cancelaram voos para Cuba nesta segunda-feira (28) e anunciaram que evitarão seu espaço aéreo depois que os Estados Unidos realizaram ataques em Havana. A medida prejudica o transporte aéreo de uma ilha que já enfrenta grave escassez de combustível de aviação. A FAA (Administração Federal de Aviação dos Estados Unidos) informou que proibiu companhias aéreas e pilotos americanos de voar na região de informação de voo de Havana, citando riscos associados a atividades militares em andamento. As restrições, publicadas em um aviso aos aeronavegantes, estavam previstas para expirar às 16h (horário de Brasília) desta segunda. A EASA (Agência da União Europeia para a Segurança da Aviação) também recomendou que as companhias aéreas evitassem operar no espaço aéreo cubano. O órgão alertou para o risco de que os efeitos dos ataques americanos se estendessem aos espaços aéreos de países vizinhos. A mais recente interrupção agrava um ano já difícil para o transporte aéreo em Cuba. A grave escassez de combustível de aviação obrigou companhias internacionais, incluindo a canadense WestJet, a Air France-KLM e a Iberia, a suspender seus serviços para a ilha. O governo Trump tem como alvo o setor energético de Cuba, permitindo que apenas remessas relativamente pequenas de combustível cheguem ao setor privado da ilha, em um programa destinado a enfraquecer o governo cubano. A American Airlines informou que cancelou todos os voos de e para Cuba programados para esta segunda-feira e que trabalhava para redirecioná-los. Segundo a companhia, o fechamento do espaço aéreo também afetava voos com destino à Venezuela, à Jamaica e ao México, além daqueles que passam por esses países. A Southwest Airlines também alertou para possíveis atrasos e cancelamentos de voos devido ao fechamento do espaço aéreo cubano. O grupo alemão Lufthansa informou que suas companhias aéreas, incluindo a principal empresa aérea da Alemanha, a Swiss e a Austrian Airlines, suspenderam os voos sobre o espaço aéreo cubano por pelo menos 24 horas. A espanhola Air Europa também informou que cancelou os voos com destino a Havana programados para partir de Madri nesta segunda-feira e na terça-feira (29). A companhia disse que avaliava oferecer condições flexíveis de remarcação aos passageiros afetados. O serviço Pequim-Madri-Havana da Air China havia concluído sua viagem de ida e volta mais recente antes dos ataques. O próximo voo está programado para quarta-feira (30), mas ainda não há confirmação se será realizado. EUA ORIENTAM CIDADÃOS A BUSCAR ABRIGO EM CUBA APÓS BOMBARDEIOS O governo dos Estados Unidos pediu que todos os cidadãos americanos em Cuba permanecessem abrigados e fora de vista depois que o presidente Donald Trump afirmou, nesta segunda-feira, que aviões militares americanos haviam bombardeado instalações militares em Havana. \"Diante do aumento das tensões em Cuba, todos os cidadãos americanos no país devem permanecer abrigados e fora de vista. O ambiente de segurança em Cuba é complexo, imprevisível e pode mudar rapidamente\", afirmou a Embaixada dos Estados Unidos em Cuba em um alerta de segurança publicado nesta segunda-feira. Tópicos relacionados Leia tudo sobre o tema e siga: sua assinatura pode valer ainda mais Você já conhece as vantagens de ser assinante da Folha? Além de ter acesso a reportagens e colunas, você conta com newsletters exclusivas (conheça aqui). Também pode baixar nosso aplicativo gratuito na Apple Store ou na Google Play para receber alertas das principais notícias do dia. A sua assinatura nos ajuda a fazer um jornalismo independente e de qualidade. Obrigado! sua assinatura vale muito Mais de 180 reportagens e análises publicadas a cada dia. Um time com mais de 200 colunistas e blogueiros. Um jornalismo profissional que fiscaliza o poder público, veicula notícias proveitosas e inspiradoras, faz contraponto à intolerância das redes sociais e traça uma linha clara entre verdade e mentira. Quanto custa ajudar a produzir esse conteúdo? ASSINE POR R$ 1,90 NO 1º MÊS Endereço da página - https://www1.folha.uol.com.br/mundo/2026/12/ataque-dos-eua-a-cuba-leva-companhias-aereas-a-cancelar-voos-para-a-ilha.shtml",
+        "manchete": false
+      },
+      {
+        "n": 4,
+        "titulo": "Céu de Cuba fica vazio após ataques dos EUA e restrições ao espaço aéreo Por Reuters",
+        "url": "https://br.investing.com/news/stock-market-news/ceu-de-cuba-fica-vazio-apos-ataques-dos-eua-e-restricoes-ao-espaco-aereo-2161586",
+        "dominio": "br.investing.com",
+        "data": "Mon, 28 Dec 2026 12:18:47 GMT",
+        "trecho": "Por Gianluca Lo Nostro 28 Dez (Reuters) - Companhias aéreas, incluindo Lufthansa e American Airlines, cancelaram voos para Cuba nesta segunda-feira ou afirmaram que vão evitar seu espaço aéreo depois que os Estados Unidos realizaram ataques em Havana, prejudicando o transporte aéreo para uma ilha que já enfrenta uma grave escassez de combustível de aviação. [...] A American Airlines informou que cancelou todos os voos de e para Cuba programados para esta segunda-feira e que estava trabalhando para redirecioná-los. O fechamento do espaço aéreo também estava afetando voos com destino à Venezuela, Jamaica e México, bem como aqueles que passam por esses países, segundo a companhia. A Southwest Airlines também alertou para possíveis atrasos e cancelamentos de voos devido ao fechamento do espaço aéreo cubano. [...] O grupo alemão Lufthansa informou que suas companhias aéreas, que incluem a pri",
+        "completo": "",
+        "manchete": false
+      },
+      {
+        "n": 5,
+        "titulo": "EUA atacam Cuba: companhias aéreas suspendem voos",
+        "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/ataques-dos-eua-esvaziam-ceu-de-cuba-e-levam-companhias-a-mudar-rotas.ghtm",
+        "dominio": "noticias.uol.com.br",
+        "data": "Mon, 28 Dec 2026 13:07:11 GMT",
+        "trecho": "Companhias aéreas suspendem voos para Cuba após ataque dos EUA O que foi decidido O Grupo Lufthansa suspendeu por pelo menos 24 horas os voos sobre o espaço aéreo da região de Havana. A empresa disse que adotou a medida por precaução e afirmou que cumpre as restrições de sobrevoo impostas por autoridades norte-americanas. [...] Companhias como American Airlines cancelaram voos de e para Cuba e começaram a redirecionar passageiros. A empresa afirmou que o fechamento do espaço aéreo cubano também afetava rotas para Venezuela, Jamaica e México, além de voos que passam por esses países. A Southwest Airlines alertou para possíveis atrasos e cancelamentos devido às restrições. O movimento ocorreu enquanto sites de monitoramento do tráfego aéreo mostravam a maior parte das empresas evitando o espaço aéreo cubano. [...] Impacto no transporte aéreo da ilha A Air Europa disse que mantinha, por enq",
+        "completo": "",
+        "manchete": false
+      },
+      {
+        "n": 6,
+        "titulo": "FAA flexibiliza restrições sobre Cuba e mantém limite no leste; Rutaca cancela voos",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZEl5N2Nyc3NrQm85ZEt1dkxTcFpBYXdEdGlYZTBkd25mZk9VQk4xMHNOOXRfZGJMcFdBYWlvVlN6aV9zZTNCZ1pvUktvMGxwN0lXcWMtclJ0RXg1V2FId0ZJV0lJNjI2R2swcGhTZzhGalVlY3RhMFdWZm5ocUdiSlZKS0VST21SdWt5RlMxcTN4OTRydF9KRHRvenhDSHRJZjQyRjlxQmtOYjdvNVlFazNOQWRGMXFvQjhCemVn?oc=5",
+        "dominio": "gazetadopovo.com.br",
+        "data": "2026-12-29",
+        "trecho": "FAA flexibiliza restrições sobre Cuba e mantém limite no leste; Rutaca cancela voos",
+        "completo": "",
+        "manchete": true
+      },
+      {
+        "n": 7,
+        "titulo": "Copa Airlines cancela voos para Cuba após restrições dos EUA",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lbi00cVBIVUF5SS1kQUJSYkZWT2xyNTJMd2JDcEhiYjE5eEtaemR1M21PRzBnOElTNFYwX3F2YU9UdjByVVVobFNxNWtDTzlsSUJQbkZPOHpFTWxTVC1adGlPNmFQSldIM3Y2Y3UtU19oOWxrY2c?oc=5",
+        "dominio": "istoe.com.br",
+        "data": "2026-12-29",
+        "trecho": "Copa Airlines cancela voos para Cuba após restrições dos EUA",
+        "completo": "",
+        "manchete": true
+      },
+      {
+        "n": 8,
+        "titulo": "Ataque provoca cancelamento de voos e restrições no espaço aéreo de Cuba",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTXFCdmJ3MHNiOHN3c2pHd25VZWtRcm45aWotNVFkbWtIU1UwOFd3dEhPajRjQmVfSG9JZXUycWg3Q3Nvc2NHclRJV1JqZmxHckxfSFpha3N6NS1DaFlrZ2lZRE9aV1hfQ1Q1UkZJanJYUjZsSmZ2Ul94QlppR1ljRHBXZ19CdElENnhVbTFod2hpTG42ZHJ2N0h2blVCMkNRVElDdnJvMno4WUNRNmFZcTVRVWZpSjdiRGpCMVZ6UjRyaXRlTE4zampab0gybEJuVU9SamFGZVlGMUZfdFlrb2djbE45NXM1b01hZF9IVQ?oc=5",
+        "dominio": "terra.com.br",
+        "data": "2026-12-29",
+        "trecho": "Ataque provoca cancelamento de voos e restrições no espaço aéreo de Cuba",
+        "completo": "",
+        "manchete": true
+      },
+      {
+        "n": 9,
+        "titulo": "Copa Airlines retoma voos para Cuba; outras companhias mantêm suspensões",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMm5ERFZtOWJWWUVocXBUbzlvV0RoUmdhVHAwWDV0Y19zek1tZDAxcmFSVjEzdkhLTkdiWGRvNW81ZTJwOVBKZjlBLXhRODJmTGdTWE5MUlZvdk9idEZPTVlYejQzc1hxYk1zVUROcTVsX3hnSzJrbkt1NFVJV1ZQbTNCYURxbGJnYm8zbjFENzdRZFk3VFZtSnpZWHRzd3ZZVFFyRWlfZHlDQjgt?oc=5",
+        "dominio": "itatiaia.com.br",
+        "data": "2026-12-30",
+        "trecho": "Copa Airlines retoma voos para Cuba; outras companhias mantêm suspensões",
+        "completo": "",
+        "manchete": true
+      }
+    ]
+  }
+}
