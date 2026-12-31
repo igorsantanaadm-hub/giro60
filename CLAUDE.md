@@ -54,8 +54,8 @@ Mudou aqui? Leve o mesmo arquivo para os outros canais (`[motor]`). Desliga em `
 - Cada notícia: fato central confirmado por **2 veículos independentes** ou **1 fonte oficial** (.gov.br, .leg.br, .jus.br…).
   Texto de agência republicado em vários sites conta como 1 veículo (`regras.js → aplicarRegras`).
 - Imagens: foto da matéria (agências públicas), fotos livres (Openverse, Wikimedia) e de banco, todas conferidas por IA contra a notícia. Na tela vai só o aviso curto ("Imagem ilustrativa", "Vídeo ilustrativo"); autor e licença vão na legenda das redes, linha "Imagens:" (revisto em 18/12/2026); política e economia usam cartão de texto+número (`cartoes` no config.yml). **Imagem gerada por IA é permitida** (decisão do Igor
-  em 28/11/2026, revogando a regra anterior), desde que **marcada na tela como "Imagem gerada por IA"** e com a marcação de IA
-  ligada nas redes (YouTube, TikTok e Meta exigem rótulo em conteúdo realista sintético). Rosto de pessoa real: **foto real** com licença que permite o uso
+  em 28/11/2026, revogando a regra anterior), com a marcação de IA
+  ligada no YouTube e no TikTok; na tela vai só "Imagem ilustrativa" (31/12/2026, pedido do Igor). Rosto de pessoa real: **foto real** com licença que permite o uso
   pode (revisto em 28/11/2026); **gerado por IA, nunca** (deepfake: as plataformas punem).
 - Legenda da narração palavra por palavra (a palavra falada acende) e telas animadas (decisão de 28/11/2026).
 - Números por extenso na fala, em algarismos na tela. Fechamento fixo no código (`FECHAMENTO_FALA`).

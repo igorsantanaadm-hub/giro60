@@ -812,7 +812,7 @@ t('animação: na página, $ (um elemento) nunca é usado como lista', () => {
   assert.strictEqual(errados, null, 'use $$ para lista: ' + (errados || []).join(', '));
 });
 
-t('imagem de IA: descrição da cena + foco de cada termo; estilo proíbe rosto reconhecível e texto; tela diz "gerada por IA"', () => {
+t('imagem de IA: descrição da cena + foco de cada termo; estilo proíbe rosto reconhecível e texto; tela diz só "Imagem ilustrativa"', () => {
   const im = require('./imagens');
   const cena = { imagem_ia: 'a supermarket aisle with price tags', imagens: ['supermarket prices', 'shopping cart'] };
   assert.strictEqual(im.promptDaImagem(cena, 0), 'a supermarket aisle with price tags');
@@ -821,7 +821,7 @@ t('imagem de IA: descrição da cena + foco de cada termo; estilo proíbe rosto 
   assert.ok(/no recognizable faces/.test(im.ESTILO) && /No text/.test(im.ESTILO));
   const h = v.htmlAnimado({ tipo: 'cena', duracao: 3, legendas: [], fotos: [{ arquivo: '/tmp/a.jpg', credito: '', ia: true, inicio: 0, fim: 3 }],
     dados: { tela: 'x', indice: 1, total: 1 } });
-  assert.ok(h.includes('"rotulo":"Imagem gerada por IA"') && h.includes('>Imagem gerada por IA<'), 'a página sabe que a imagem é de IA e mostra o aviso');
+  assert.ok(h.includes('"rotulo":"Imagem ilustrativa"') && !h.includes('gerada por IA'), 'imagem de IA sem aviso na tela (31/12)');
   assert.ok(h.includes('class="sombra cima"'), 'tela cheia: imagem no fundo com escurecimento');
   assert.strictEqual(cfg.imagens, 'ia');
   const k = pa.arrumarRoteiro({ cenas: [{ noticia: 1, imagens: ['a'], imagem_ia: '' }] }, pautaTeste().noticias, r.serieDaEdicao('manhã'));
@@ -1369,7 +1369,8 @@ t('gráfico e mapa nas telas animadas: linha de referência no número da fala, 
 });
 
 t('menos texto [motor]: aviso curto da imagem na tela (crédito na legenda da rede) e selo que repete o título some', () => {
-  assert.strictEqual(v.rotuloDaImagem({ ia: true, credito: '' }), 'Imagem gerada por IA');
+  assert.strictEqual(v.rotuloDaImagem({ ia: true, credito: '' }), 'Imagem ilustrativa');
+  assert.deepStrictEqual(require('./revisor').noticiasComIA([[{ ia: true }], [], [{ ia: false }, { ia: true }], null]), [1, 3], 'o revisor sabe onde há imagem de IA');
   assert.strictEqual(v.rotuloDaImagem({ video: true, credito: 'Pixabay/ana' }), 'Vídeo ilustrativo');
   assert.strictEqual(v.rotuloDaImagem({ credito: 'NASA / CC BY 2.0' }), 'Imagem ilustrativa');
   assert.ok(v.repeteNoTitulo('Gasolina chega a *R$ 6,41* o litro', 'R$ 6,41'));
@@ -1379,9 +1380,9 @@ t('menos texto [motor]: aviso curto da imagem na tela (crédito na legenda da re
   const repete = foto('Gasolina chega a *R$ 6,41*', { credito: 'Pixabay/ana' }), nao = foto('Gasolina sobe de novo', { credito: 'NASA / CC BY 2.0' });
   assert.ok(!repete.includes('class="destaque"') && nao.includes('class="destaque"'), 'selo só quando o título não mostra o número');
   assert.ok(!repete.includes('Pixabay/ana') && !nao.includes('CC BY'), 'autor e licença não vão para a tela');
-  assert.ok(foto('x', { ia: true }).includes('>Imagem gerada por IA<'), 'imagem de IA sempre marcada na tela');
-  // o plano B (telas paradas) também marca a imagem de IA
-  assert.ok(v.htmlTela('cena', { tela: 'x', imagem: '/tmp/a.jpg', credito: '', ia: true, indice: 1, total: 2 }).includes('Imagem gerada por IA'));
+  assert.ok(foto('x', { ia: true }).includes('>Imagem ilustrativa<') && !foto('x', { ia: true }).includes('gerada por IA'));
+  // o plano B (telas paradas) mostra o mesmo texto
+  assert.ok(v.htmlTela('cena', { tela: 'x', imagem: '/tmp/a.jpg', credito: '', ia: true, indice: 1, total: 2 }).includes('Imagem ilustrativa'));
   // o cartão é o desenho do número: lá o número grande fica mesmo repetindo o título
   assert.ok(v.htmlAnimado({ tipo: 'cena', duracao: 3, legendas: [], fotos: [], dados: { tela: 'Corte de *R$ 7 bi*', destaque: 'R$ 7 bi', cartao: { icone: 'moeda' }, indice: 1, total: 2 } }).includes('class="destaque"'));
   // e o crédito completo continua na legenda das redes

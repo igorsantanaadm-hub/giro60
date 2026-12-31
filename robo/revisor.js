@@ -202,15 +202,21 @@ function fatosPorPosicao(pauta) {
 const comoCena = texto => String(texto).replace(/not[íi]cia\s*(\d+)/gi, 'cena $1');
 
 // ------------------------------------------------------------------ o revisor ASSISTE o vídeo (IA)
+// Em que notícias há imagem de IA (a tela não diz mais; 31/12/2026). O revisor precisa saber: rosto real em imagem de IA é proibido.
+function noticiasComIA(imagensPorCena) {
+  return (imagensPorCena || []).map((l, i) => ((l || []).some(f => f && f.ia) ? i + 1 : 0)).filter(Boolean);
+}
+
 // Sobe o MP4 para o Gemini (grátis, mesma chave), pede a opinião de editor e apaga o arquivo.
 // Falhou? Reserva: o Groq olha 3 quadros de cada notícia (sem som). Nada funcionou? Devolve um aviso "não conseguiu assistir".
-async function assistirVideo(cfg, pauta, mp4, segs) {
+async function assistirVideo(cfg, pauta, mp4, segs, imagensPorCena) {
+  const deIA = noticiasComIA(imagensPorCena);
   const { blocoNoticias } = require('./pautas');
   const k = pauta.roteiro || {};
   const pedido = ['FATOS CHECADOS (na ordem do vídeo):', blocoNoticias(fatosPorPosicao(pauta)), '', 'ROTEIRO:',
     'ABERTURA: "' + k.gancho_fala + '" | tela "' + k.gancho_tela + '"']
     .concat((k.cenas || []).map((x, i) => 'NOTÍCIA ' + (i + 1) + ': "' + x.fala + '" | tela "' + x.tela + '"' + (x.destaque ? ' | destaque "' + x.destaque + '"' : '')))
-    .concat(['', require('./estilos').avisoAoRevisor(pauta.estilo), 'LINHA DO TEMPO:'], linhaDoTempo(segs, k)).join('\n');
+    .concat(['', require('./estilos').avisoAoRevisor(pauta.estilo), 'IMAGENS FEITAS POR IA: ' + (deIA.length ? 'notícia ' + deIA.join(', ') + (deIA.includes(1) ? ' (e a abertura)' : '') : 'nenhuma'), 'LINHA DO TEMPO:'], linhaDoTempo(segs, k)).join('\n');
   const schema = { type: 'OBJECT', properties: {
     problemas: { type: 'ARRAY', items: { type: 'STRING' } },
     trocar_imagem: { type: 'ARRAY', items: { type: 'OBJECT', properties: { noticia: { type: 'INTEGER' }, termos: { type: 'STRING' } }, required: ['noticia', 'termos'] } },
@@ -227,7 +233,7 @@ async function assistirVideo(cfg, pauta, mp4, segs) {
     const erro = e.message.slice(0, 120);
     if (s.groqPronto(cfg) && cfg.groq_modelo_visao) {
       c.log('revisor: o Gemini não assistiu (' + erro + '); o Groq vai olhar quadros do vídeo');
-      try { return await olharQuadros(cfg, pauta, mp4, segs); }
+      try { return await olharQuadros(cfg, pauta, mp4, segs, deIA); }
       catch (e2) { return { problemas: [], trocas: [], avisos: ['o revisor não conseguiu assistir o vídeo (Gemini: ' + erro + ' · Groq: ' + e2.message.slice(0, 100) + ')'] }; }
     }
     return { problemas: [], trocas: [], avisos: ['o revisor não conseguiu assistir o vídeo (' + erro + ')'] };
@@ -236,7 +242,7 @@ async function assistirVideo(cfg, pauta, mp4, segs) {
 
 // Reserva do "assistir": tira 3 quadros de cada notícia (FFmpeg) e pergunta ao Groq se a imagem combina com a notícia.
 // Não ouve o som: a sincronia da legenda e a voz ficam só com a checagem técnica.
-async function olharQuadros(cfg, pauta, mp4, segs) {
+async function olharQuadros(cfg, pauta, mp4, segs, deIA = []) {
   const fs = require('fs'), os = require('os'), path = require('path');
   const { execFileSync } = require('child_process');
   const { blocoNoticias } = require('./pautas');
@@ -257,7 +263,7 @@ async function olharQuadros(cfg, pauta, mp4, segs) {
       return arq;
     });
     const pedido = 'FATOS CHECADOS:\n' + blocoNoticias([noticia]) + '\n\nNARRAÇÃO DESTA PARTE: "' + cena.fala + '"\nTEXTO DA TELA: "' + cena.tela + '"' +
-      (cena.destaque ? '\nDESTAQUE: "' + cena.destaque + '"' : '') + '\n\nAs 3 imagens são quadros desta parte do vídeo, em ordem.';
+      (cena.destaque ? '\nDESTAQUE: "' + cena.destaque + '"' : '') + (deIA.includes(i + 1) ? '\nHá imagem feita por IA nesta parte.' : '') + '\n\nAs 3 imagens são quadros desta parte do vídeo, em ordem.';
     const v = await s.groq(cfg, P.REVISOR_QUADROS, require('./estilos').avisoAoRevisor(pauta.estilo) + '\n' + pedido, schema, 'Revisor (quadros da notícia ' + (i + 1) + ')', quadros);
     olhadas++;
     for (const p of v.problemas || []) problemas.push('no vídeo (cena ' + (i + 1) + '): ' + String(p).slice(0, 200));
@@ -371,4 +377,4 @@ function textoDecisao(d, m) {
 }
 
 module.exports = { MODOS, modo, GRAVE, localizar, decidirPauta, decidirSemRevisor, aplicarTextoSeguro, cortarNoticias, decidirVideo,
-  linhaDoTempo, faixasDasCenas, fatosPorPosicao, comoCena, cenasComImagemRuim, assistirVideo, olharQuadros, leituraFinal, redatorFinal, revisarPauta, textoDecisao };
+  linhaDoTempo, noticiasComIA, faixasDasCenas, fatosPorPosicao, comoCena, cenasComImagemRuim, assistirVideo, olharQuadros, leituraFinal, redatorFinal, revisarPauta, textoDecisao };

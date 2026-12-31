@@ -246,3 +246,8 @@
 
 ## 31/12/2026 — tela dos vídeos longos sem "narração por IA"
 - Pedido do Igor: a frase saiu da tela dos vídeos longos, como já tinha saído das legendas. A marcação oficial de IA do YouTube continua ligada.
+
+## 31/12/2026 — tela sem "Imagem gerada por IA"
+- Pedido do Igor: a imagem de IA agora mostra "Imagem ilustrativa".
+- O revisor não cobra mais a frase: agora o código conta a ele em que notícias há imagem de IA, e rosto que parece real nelas continua barrado.
+- A marcação oficial de IA continua ligada no TikTok e no YouTube. No Instagram e no Facebook não há mais aviso de IA nenhum vindo do robô.
