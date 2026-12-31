@@ -884,6 +884,10 @@
     {
       "ts": "2026-12-31T18:40:00.580Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-31T18:46:48.372Z",
+      "acao": "revisor: refazer vídeo (no vídeo: A narração fala Covid-ninze no segundo 24.)"
     }
   ],
   "descartes_edicao": 0,
@@ -915,5 +919,16 @@
     "vez": 1
   },
   "aprovada_em": "2026-12-31T18:40:00.580Z",
-  "producao_pedida": "2026-12-31T18:40:00.580Z"
+  "producao_pedida": "2026-12-31T18:46:48.372Z",
+  "estilo": "risografia",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: A narração fala Covid-ninze no segundo 24."
+    ],
+    "trocas": [],
+    "sem_imagem": []
+  },
+  "imagens_refazer": [],
+  "imagens_recusadas": []
 }
