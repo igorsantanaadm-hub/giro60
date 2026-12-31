@@ -357,7 +357,9 @@ function travas(roteiro, noticias, cfg) {
 // ------------------------------------------------------------------ legenda de cada rede
 // Instagram, Facebook e TikTok: link na legenda NÃO abre, então as fontes vão só com o nome do veículo.
 // YouTube: o título vai em campo próprio (não repete) e os links abrem, então as fontes vão com o link.
-const AVISO_IA = 'Vídeo narrado por IA. Cada notícia foi checada em 2 veículos (ou fonte oficial) antes da publicação. Imagens ilustrativas.';
+// 31/12/2026 (pedido do Igor): nenhuma legenda traz mais "narrado por IA". A marcação oficial de IA
+// do TikTok e do YouTube continua SEMPRE ligada; a Meta não recebe marcação do robô (no Instagram e no Facebook a frase era o único aviso).
+const AVISO_IA = 'Cada notícia foi checada em 2 veículos (ou fonte oficial) antes da publicação. Imagens ilustrativas.';
 const TAG_MARCA = 'giro60';
 const LIMITE_LEGENDA = { youtube: 5000, instagram: 2200, facebook: 2200, tiktok: 2200 };
 

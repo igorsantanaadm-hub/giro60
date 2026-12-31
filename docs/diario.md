@@ -233,3 +233,7 @@
 - A hora de cada palavra era calculada pelo tamanho dela (erro típico de 0,2 s, até 1 s). Agora o faster-whisper (grátis, no próprio servidor) escuta cada trecho: `robo/palavras.js` + `ferramentas/palavras.py`. O texto na tela segue sendo o do roteiro.
 - Falhou o faster-whisper: usa as pausas do áudio (`sincronia.js`), e o vídeo sai igual. +2 testes. Falta ver o primeiro vídeo no Actions.
 - O vídeo longo em tela cheia (`robo/longo`, desligado) continua com as pausas.
+
+## 31/12/2026 — legendas sem aviso de IA
+- Pedido do Igor: saiu "Vídeo narrado por IA" das legendas de todas as redes e do resumo da semana. Ficam a checagem, as fontes e os créditos.
+- A marcação oficial de IA continua ligada no TikTok e no YouTube. No Instagram e no Facebook o robô não manda marcação: a frase era o único aviso.
