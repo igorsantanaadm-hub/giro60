@@ -67,11 +67,11 @@ function cartaoDaCena(cfg, cena) {
 }
 // MENOS TEXTO NA TELA (12/12/2026, [motor], item 4 da auditoria; decisão do Igor):
 // - na tela vai só o AVISO CURTO da imagem; autor, banco e licença vão na legenda das redes (regras.js → legendaRede,
-//   linha "Imagens: ..."). "Imagem gerada por IA" continua SEMPRE na tela (as redes exigem).
+//   linha "Imagens: ..."). A imagem de IA também diz só "Imagem ilustrativa" (31/12/2026, pedido do Igor).
 // - o selo amarelo do número some quando o título já mostra o mesmo número (o número aparecia duas vezes).
 function rotuloDaImagem(f) {
   if (!f) return '';
-  return f.ia ? 'Imagem gerada por IA' : f.video ? 'Vídeo ilustrativo' : 'Imagem ilustrativa';
+  return f.video ? 'Vídeo ilustrativo' : 'Imagem ilustrativa';
 }
 function repeteNoTitulo(tela, destaque) {
   const n = x => String(x || '').replace(/\*/g, '').toLowerCase().replace(/\s+/g, ' ').trim();

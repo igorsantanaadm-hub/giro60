@@ -121,7 +121,7 @@ function contextoDaCena(pauta, cena) {
 }
 
 // Imagem n de uma cena: percorre a ordem_imagens (bancos com conferência; IA conferida) e devolve
-// { arquivo, credito, id, banco, video?, ia?, conferida } ou null. A de IA vem marcada (ia: true): a tela diz "Imagem gerada por IA".
+// { arquivo, credito, id, banco, video?, ia?, conferida } ou null. A de IA vem marcada (ia: true); a tela diz só "Imagem ilustrativa".
 async function imagemDaCena(pauta, cena, n, termo, destino, usadas, cfg = c.lerConfig(), ultima = new Map()) {
   const ctx = contextoDaCena(pauta, cena);
   const conta = { feitas: 0 };
@@ -345,7 +345,7 @@ async function produzir(pauta, pasta, opcoes = {}) {
     await v.renderizar(segsVideo.map((s, i) => {
       const foto = fotoDoSegmento(s);
       const img = foto && !foto.video ? foto : null;
-      return { html: v.htmlTela(s.tipo, Object.assign(dadosDe(s), { legenda: s.legenda, imagem: img && img.arquivo, credito: img && img.credito, ia: !!(img && img.ia) })),   // ia: o plano B também marca "Imagem gerada por IA"
+      return { html: v.htmlTela(s.tipo, Object.assign(dadosDe(s), { legenda: s.legenda, imagem: img && img.arquivo, credito: img && img.credito, ia: !!(img && img.ia) })),
         destino: (s.tela_png = path.join(pasta, 'tela' + String(i).padStart(2, '0') + '.png')) };
     }));
     segsVideo.forEach(s => { s.tela = s.tela_png; });
@@ -455,7 +455,7 @@ async function principal() {
     if (decisao && decisao.acao === 'aprovar') {
       // tecnicamente limpo: o revisor ASSISTE o vídeo (imagem e som) antes de decidir
       c.log('revisor: assistindo o vídeo');
-      const visao = await rv.assistirVideo(cfg, pauta, res.mp4, res.segs);
+      const visao = await rv.assistirVideo(cfg, pauta, res.mp4, res.segs, res.imagensPorCena);
       decisao = rv.decidirVideo(pauta, res, cfg, new Date(), visao);
       c.log('revisor do vídeo: ' + decisao.acao + (decisao.motivos.length ? ' — ' + decisao.motivos.join(' | ').slice(0, 300) : ''));
     }
