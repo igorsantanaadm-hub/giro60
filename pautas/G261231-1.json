@@ -1,0 +1,925 @@
+{
+  "id": "G261231-1",
+  "criada_em": "2026-12-31T08:37:27.327Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2026-12-31T10:30:00.000Z",
+    "largada": "2026-12-31T08:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2026-12-31T17:37:27.327Z",
+  "tema": "Contribuição mensal do MEI terá aumento em 2027 · Companhias aéreas cancelam voos para Havana por restrições em Cuba",
+  "noticias": [
+    {
+      "manchete": "Companhias aéreas cancelam voos para Havana após restrições no espaço aéreo em Cuba",
+      "veiculo": "UOL",
+      "link": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/ceu-de-cuba-fica-vazio-apos-ataques-dos-eua-e-restricoes-ao-espaco-aereo.htm",
+      "assunto": "Companhias aéreas cancelam voos para Havana por restrições em Cuba",
+      "editoria": "mundo",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Companhias aéreas cancelaram voos para Havana após restrições no espaço aéreo em Cuba devido a ataques dos Estados Unidos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              8
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "passageirodeprimeira.com",
+              "Folha",
+              "investing.com",
+              "Terra"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A Administração Federal de Aviação dos Estados Unidos (FAA) proibiu companhias aéreas e pilotos norte-americanos de voar na região de informação de voo de Havana.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "passageirodeprimeira.com",
+              "Folha"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A American Airlines cancelou todos os voos de e para Cuba.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "passageirodeprimeira.com",
+              "Folha",
+              "investing.com"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Grupo Lufthansa suspendeu voos sobre o espaço aéreo de Havana por pelo menos 24 horas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "passageirodeprimeira.com",
+              "Folha"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A Agência da União Europeia para a Segurança da Aviação (EASA) recomendou que as companhias aéreas evitem operar no espaço aéreo cubano.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "Folha"
+            ],
+            "reconhecidos": 1,
+            "fonte_unica_confiavel": "UOL"
+          }
+        ],
+        "fato_central": "Companhias aéreas internacionais cancelaram voos para Havana e suspenderam operações no espaço aéreo de Cuba após ataques e restrições impostas pelos Estados Unidos.",
+        "ressalvas": "A situação do espaço aéreo e os horários de restrição estão sujeitos a atualizações contínuas das autoridades de aviação.",
+        "lados": "",
+        "data_do_fato": "28/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por múltiplas fontes confiáveis de notícias, com dados recentes e consistentes sobre o cancelamento de voos e restrições no espaço aéreo cubano.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Céu de Cuba fica vazio após ataques dos EUA e restrições ao espaço aéreo",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/28/ceu-de-cuba-fica-vazio-apos-ataques-dos-eua-e-restricoes-ao-espaco-aereo.htm",
+          "dominio": "noticias.uol.com.br",
+          "data": "Mon, 28 Dec 2026 12:18:47 GMT",
+          "trecho": "Céu de Cuba fica vazio após ataques dos EUA e restrições ao espaço aéreo Por Gianluca Lo Nostro 28 Dez (Reuters) - Companhias aéreas, incluindo Lufthansa e American Airlines, cancelaram voos para Cuba nesta segunda-feira ou afirmaram que vão ​evitar seu espaço aéreo depois que os Estados ​Unidos realizaram ataques em Havana, prejudicando o transporte aéreo para uma ilha que já enfrenta uma grave escassez de combustível de aviação. [...] A American Airlines informou que cancelou todos ​os voos de e para Cuba programados para esta segunda-feira e que estava trabalhando para redirecioná-los. O fechamento ‌do espaço aéreo também estava afetando voos com destino à Venezuela, Jamaica e México, bem como aqueles que passam por esses países, segundo a ‌companhia. A Southwest Airlines também alertou para ‌possíveis atrasos e cancelamentos de voos devido ao fechamento do espaço aéreo cubano. [...] ",
+          "completo": "Céu de Cuba fica vazio após ataques dos EUA e restrições ao espaço aéreo Por Gianluca Lo Nostro 28 Dez (Reuters) - Companhias aéreas, incluindo Lufthansa e American Airlines, cancelaram voos para Cuba nesta segunda-feira ou afirmaram que vão ​evitar seu espaço aéreo depois que os Estados ​Unidos realizaram ataques em Havana, prejudicando o transporte aéreo para uma ilha que já enfrenta uma grave escassez de combustível de aviação. A Administração Federal de Aviação dos Estados ​Unidos (FAA) informou que proibiu ⁠companhias aéreas e ​pilotos norte-americanos de voar na região de informação de ⁠voo de Havana, citando riscos associados a ​atividades militares em andamento. As restrições, publicadas em um aviso aos aeronavegantes (NOTAM), estavam previstas para expirar às 16h (horário de Brasília) desta segunda-feira. A ‌Agência da União Europeia para a Segurança ‌da Aviação (EASA) ​também recomendou que as companhias aéreas evitem operar no espaço aéreo cubano e alertou para o risco de que os efeitos dos ataques norte-americanos se ‌estendam aos espaços aéreos de países vizinhos. A mais recente interrupção agrava um ano já difícil para o transporte aéreo em Cuba, onde a grave escassez de combustível de aviação obrigou companhias aéreas internacionais, incluindo a canadense WestJet, a Air France-KLM e a Iberia, a suspender seus serviços para a ilha. O governo Trump tem como alvo o setor de energia de Cuba, permitindo que apenas remessas relativamente pequenas ‌de combustível cheguem ao setor privado da ilha, em um programa destinado a enfraquecer o governo cubano. A American Airlines informou que cancelou todos ​os voos de e para Cuba programados para esta segunda-feira e que estava trabalhando para redirecioná-los. O fechamento ‌do espaço aéreo também estava afetando voos com destino à Venezuela, Jamaica e México, bem como aqueles que passam por esses países, segundo a ‌companhia. A Southwest Airlines também alertou para ‌possíveis atrasos e cancelamentos de voos devido ao fechamento do espaço aéreo cubano. O grupo alemão Lufthansa informou ⁠que suas companhias aéreas, que incluem a principal empresa aérea da Alemanha, além da Swiss e da Austrian Airlines, suspenderam os voos sobre o espaço aéreo cubano por pelo menos 24 horas. A companhia aérea espanhola Air Europa, por sua vez, ​afirmou que estava mantendo, ​por enquanto, seus cinco voos semanais entre Madri e Havana, embora possa fazer ajustes dependendo dos acontecimentos. A companhia informou que estava considerando oferecer condições flexíveis de reserva aos passageiros afetados. O serviço Pequim-Madri-Havana da Air China havia concluído sua viagem de ida e volta mais recente antes dos ataques. O próximo voo estava programado para 30 de dezembro, embora ainda não estivesse ⁠claro se seria realizado. (Reportagem de Gianluca Lo Nostro; reportagem adicional de Casey Hall, Anshuman ​Tripathy, Thomas Seythal, Inti Landauro e David Latona)",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Mais companhias aéreas cancelam voos para Cuba após tensões na região",
+          "url": "https://passageirodeprimeira.com/mais-companhias-aereas-cancelam-voos-para-cuba-apos-tensoes-na-regiao",
+          "dominio": "passageirodeprimeira.com",
+          "data": "Tue, 29 Dec 2026 18:20:27 GMT",
+          "trecho": "- Companhias aéreas internacionais cancelaram voos para Cuba devido a tensões na região - American Airlines suspendeu todos os voos com origem e destino em Cuba nesta terça-feira - Air Europa cancelou voos programados para Cuba, mantendo apenas cinco voos semanais de Madri - Delta Air Lines flexibilizou remarcação de viagens com origem ou conexão em Havana até 30 de dezembro - Passageiros devem verificar status de voos e condições de reembolso com as companhias aéreas <!--THE END-- [...] Até o momento, as seguintes companhias aéreas anunciaram alterações em suas operações: - Grupo Lufthansa: suspendeu todos os voos sobre o espaço aéreo de Havana por, pelo menos, 24 horas; - Southwest Airlines: emitiu um alerta sobre possíveis atrasos e cancelamentos de voos para diferentes destinos da região, incluindo Havana; - Caribbean Airlines: anunciou a suspensão temporária dos voos entre Trinidad ",
+          "completo": "- Companhias aéreas internacionais cancelaram voos para Cuba devido a tensões na região - American Airlines suspendeu todos os voos com origem e destino em Cuba nesta terça-feira - Air Europa cancelou voos programados para Cuba, mantendo apenas cinco voos semanais de Madri - Delta Air Lines flexibilizou remarcação de viagens com origem ou conexão em Havana até 30 de dezembro - Passageiros devem verificar status de voos e condições de reembolso com as companhias aéreas <!--THE END-- - Leitura: 2 minutos Em meio às tensões em Cuba, mais companhias aéreas internacionais cancelaram seus voos ou anunciaram mudanças de rotas nesta terça-feira (29). A Administração Federal de Aviação dos Estados Unidos (FAA) estabeleceu restrições temporárias às operações de aeronaves e pilotos norte-americanos no espaço aéreo cubano. Companhias aéreas afetadas Até o momento, as seguintes companhias aéreas anunciaram alterações em suas operações: - American Airlines: cancelou todos os voos com origem e destino em Cuba programados para hoje. As operações envolvendo Venezuela, Jamaica e México também foram afetadas; - Air Europa: cancelou todos os voos para Cuba programados para hoje e terça-feira (29). Anteriormente, a empresa avisou que manteria os cinco voos semanais da rota Madri-Havana; - Grupo Lufthansa: suspendeu todos os voos sobre o espaço aéreo de Havana por, pelo menos, 24 horas; - Southwest Airlines: emitiu um alerta sobre possíveis atrasos e cancelamentos de voos para diferentes destinos da região, incluindo Havana; - Caribbean Airlines: anunciou a suspensão temporária dos voos entre Trinidad e Havana; - Wingo: cancelou o voo entre a Cidade do Panamá e Havana programado para 28 de dezembro; - Delta Air Lines: cancelou voos entre Miami e Havana. A companhia também flexibilizou a remarcação de viagens com origem ou conexão em Havana, Grand Cayman, Kingston e Montego Bay, entre 29 e 30 de dezembro; - Aeromexico: cancelou todos os voos programados de e para Havana em 28 de dezembro e flexibilizou a remarcação para viagens entre 29 e 30 de dezembro, com possibilidade de remarcação até 3 de janeiro de 2027. Orientações aos passageiros Os passageiros com viagens programadas para Cuba ou outros destinos do Caribe devem acompanhar o status de seus voos pelos canais oficiais das companhias aéreas. Em caso de cancelamentos, recomendamos consultar as condições de reembolso e remarcação disponibilizados por cada uma das empresas. Vale lembrar que as companhias aéreas estão oferecendo opções de remarcação com mais flexibilidade para um novo voo, mas as condições podem variar de acordo com as regras de cada uma. Entre agora para o nosso Canal no WhatsApp e tenha todas as notícias em primeira mão! 📲",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Companhias aéreas cancelam voos para Cuba após ataque - 28/12/2026 - Mundo - Folha",
+          "url": "https://www1.folha.uol.com.br/mundo/2026/12/ataque-dos-eua-a-cuba-leva-companhias-aereas-a-cancelar-voos-para-a-ilha.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Mon, 28 Dec 2026 11:22:00 GMT",
+          "trecho": "Ataque dos EUA a Cuba leva companhias aéreas a cancelar voos para a ilha Gianluca Lo Nostro Reuters Companhias aéreas, incluindo Lufthansa e American Airlines, cancelaram voos para Cuba nesta segunda-feira (28) e anunciaram que evitarão seu espaço aéreo depois que os Estados Unidos realizaram ataques em Havana. A medida prejudica o transporte aéreo de uma ilha que já enfrenta grave escassez de combustível de aviação. [...] A FAA (Administração Federal de Aviação dos Estados Unidos) informou que proibiu companhias aéreas e pilotos americanos de voar na região de informação de voo de Havana, citando riscos associados a atividades militares em andamento. As restrições, publicadas em um aviso aos aeronavegantes, estavam previstas para expirar às 16h (horário de Brasília) desta segunda. [...] O grupo alemão Lufthansa informou que suas companhias aéreas, incluindo a principal empresa aérea da ",
+          "completo": "Ataque dos EUA a Cuba leva companhias aéreas a cancelar voos para a ilha - American Airlines, Lufthansa e Air Europa cancelam voos após ofensiva militar americana em Havana - Embaixada dos EUA pede que americanos em Cuba permaneçam abrigados diante da escalada militar Gianluca Lo Nostro Reuters Companhias aéreas, incluindo Lufthansa e American Airlines, cancelaram voos para Cuba nesta segunda-feira (28) e anunciaram que evitarão seu espaço aéreo depois que os Estados Unidos realizaram ataques em Havana. A medida prejudica o transporte aéreo de uma ilha que já enfrenta grave escassez de combustível de aviação. A FAA (Administração Federal de Aviação dos Estados Unidos) informou que proibiu companhias aéreas e pilotos americanos de voar na região de informação de voo de Havana, citando riscos associados a atividades militares em andamento. As restrições, publicadas em um aviso aos aeronavegantes, estavam previstas para expirar às 16h (horário de Brasília) desta segunda. A EASA (Agência da União Europeia para a Segurança da Aviação) também recomendou que as companhias aéreas evitassem operar no espaço aéreo cubano. O órgão alertou para o risco de que os efeitos dos ataques americanos se estendessem aos espaços aéreos de países vizinhos. A mais recente interrupção agrava um ano já difícil para o transporte aéreo em Cuba. A grave escassez de combustível de aviação obrigou companhias internacionais, incluindo a canadense WestJet, a Air France-KLM e a Iberia, a suspender seus serviços para a ilha. O governo Trump tem como alvo o setor energético de Cuba, permitindo que apenas remessas relativamente pequenas de combustível cheguem ao setor privado da ilha, em um programa destinado a enfraquecer o governo cubano. A American Airlines informou que cancelou todos os voos de e para Cuba programados para esta segunda-feira e que trabalhava para redirecioná-los. Segundo a companhia, o fechamento do espaço aéreo também afetava voos com destino à Venezuela, à Jamaica e ao México, além daqueles que passam por esses países. A Southwest Airlines também alertou para possíveis atrasos e cancelamentos de voos devido ao fechamento do espaço aéreo cubano. O grupo alemão Lufthansa informou que suas companhias aéreas, incluindo a principal empresa aérea da Alemanha, a Swiss e a Austrian Airlines, suspenderam os voos sobre o espaço aéreo cubano por pelo menos 24 horas. A espanhola Air Europa também informou que cancelou os voos com destino a Havana programados para partir de Madri nesta segunda-feira e na terça-feira (29). A companhia disse que avaliava oferecer condições flexíveis de remarcação aos passageiros afetados. O serviço Pequim-Madri-Havana da Air China havia concluído sua viagem de ida e volta mais recente antes dos ataques. O próximo voo está programado para quarta-feira (30), mas ainda não há confirmação se será realizado. EUA ORIENTAM CIDADÃOS A BUSCAR ABRIGO EM CUBA APÓS BOMBARDEIOS O governo dos Estados Unidos pediu que todos os cidadãos americanos em Cuba permanecessem abrigados e fora de vista depois que o presidente Donald Trump afirmou, nesta segunda-feira, que aviões militares americanos haviam bombardeado instalações militares em Havana. \"Diante do aumento das tensões em Cuba, todos os cidadãos americanos no país devem permanecer abrigados e fora de vista. O ambiente de segurança em Cuba é complexo, imprevisível e pode mudar rapidamente\", afirmou a Embaixada dos Estados Unidos em Cuba em um alerta de segurança publicado nesta segunda-feira. Tópicos relacionados Leia tudo sobre o tema e siga: sua assinatura pode valer ainda mais Você já conhece as vantagens de ser assinante da Folha? Além de ter acesso a reportagens e colunas, você conta com newsletters exclusivas (conheça aqui). Também pode baixar nosso aplicativo gratuito na Apple Store ou na Google Play para receber alertas das principais notícias do dia. A sua assinatura nos ajuda a fazer um jornalismo independente e de qualidade. Obrigado! sua assinatura vale muito Mais de 180 reportagens e análises publicadas a cada dia. Um time com mais de 200 colunistas e blogueiros. Um jornalismo profissional que fiscaliza o poder público, veicula notícias proveitosas e inspiradoras, faz contraponto à intolerância das redes sociais e traça uma linha clara entre verdade e mentira. Quanto custa ajudar a produzir esse conteúdo? ASSINE POR R$ 1,90 NO 1º MÊS Endereço da página - https://www1.folha.uol.com.br/mundo/2026/12/ataque-dos-eua-a-cuba-leva-companhias-aereas-a-cancelar-voos-para-a-ilha.shtml",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Céu de Cuba fica vazio após ataques dos EUA e restrições ao espaço aéreo Por Reuters",
+          "url": "https://br.investing.com/news/stock-market-news/ceu-de-cuba-fica-vazio-apos-ataques-dos-eua-e-restricoes-ao-espaco-aereo-2161586",
+          "dominio": "br.investing.com",
+          "data": "Mon, 28 Dec 2026 12:18:47 GMT",
+          "trecho": "Por Gianluca Lo Nostro 28 Dez (Reuters) - Companhias aéreas, incluindo Lufthansa e American Airlines, cancelaram voos para Cuba nesta segunda-feira ou afirmaram que vão evitar seu espaço aéreo depois que os Estados Unidos realizaram ataques em Havana, prejudicando o transporte aéreo para uma ilha que já enfrenta uma grave escassez de combustível de aviação. [...] A American Airlines informou que cancelou todos os voos de e para Cuba programados para esta segunda-feira e que estava trabalhando para redirecioná-los. O fechamento do espaço aéreo também estava afetando voos com destino à Venezuela, Jamaica e México, bem como aqueles que passam por esses países, segundo a companhia. A Southwest Airlines também alertou para possíveis atrasos e cancelamentos de voos devido ao fechamento do espaço aéreo cubano. [...] O grupo alemão Lufthansa informou que suas companhias aéreas, que incluem a pri",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "EUA atacam Cuba: companhias aéreas suspendem voos",
+          "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/28/ataques-dos-eua-esvaziam-ceu-de-cuba-e-levam-companhias-a-mudar-rotas.ghtm",
+          "dominio": "noticias.uol.com.br",
+          "data": "Mon, 28 Dec 2026 13:07:11 GMT",
+          "trecho": "Companhias aéreas suspendem voos para Cuba após ataque dos EUA O que foi decidido O Grupo Lufthansa suspendeu por pelo menos 24 horas os voos sobre o espaço aéreo da região de Havana. A empresa disse que adotou a medida por precaução e afirmou que cumpre as restrições de sobrevoo impostas por autoridades norte-americanas. [...] Companhias como American Airlines cancelaram voos de e para Cuba e começaram a redirecionar passageiros. A empresa afirmou que o fechamento do espaço aéreo cubano também afetava rotas para Venezuela, Jamaica e México, além de voos que passam por esses países. A Southwest Airlines alertou para possíveis atrasos e cancelamentos devido às restrições. O movimento ocorreu enquanto sites de monitoramento do tráfego aéreo mostravam a maior parte das empresas evitando o espaço aéreo cubano. [...] Impacto no transporte aéreo da ilha A Air Europa disse que mantinha, por enq",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "FAA flexibiliza restrições sobre Cuba e mantém limite no leste; Rutaca cancela voos",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZEl5N2Nyc3NrQm85ZEt1dkxTcFpBYXdEdGlYZTBkd25mZk9VQk4xMHNOOXRfZGJMcFdBYWlvVlN6aV9zZTNCZ1pvUktvMGxwN0lXcWMtclJ0RXg1V2FId0ZJV0lJNjI2R2swcGhTZzhGalVlY3RhMFdWZm5ocUdiSlZKS0VST21SdWt5RlMxcTN4OTRydF9KRHRvenhDSHRJZjQyRjlxQmtOYjdvNVlFazNOQWRGMXFvQjhCemVn?oc=5",
+          "dominio": "gazetadopovo.com.br",
+          "data": "2026-12-29",
+          "trecho": "FAA flexibiliza restrições sobre Cuba e mantém limite no leste; Rutaca cancela voos",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Copa Airlines cancela voos para Cuba após restrições dos EUA",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lbi00cVBIVUF5SS1kQUJSYkZWT2xyNTJMd2JDcEhiYjE5eEtaemR1M21PRzBnOElTNFYwX3F2YU9UdjByVVVobFNxNWtDTzlsSUJQbkZPOHpFTWxTVC1adGlPNmFQSldIM3Y2Y3UtU19oOWxrY2c?oc=5",
+          "dominio": "istoe.com.br",
+          "data": "2026-12-29",
+          "trecho": "Copa Airlines cancela voos para Cuba após restrições dos EUA",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Ataque provoca cancelamento de voos e restrições no espaço aéreo de Cuba",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTXFCdmJ3MHNiOHN3c2pHd25VZWtRcm45aWotNVFkbWtIU1UwOFd3dEhPajRjQmVfSG9JZXUycWg3Q3Nvc2NHclRJV1JqZmxHckxfSFpha3N6NS1DaFlrZ2lZRE9aV1hfQ1Q1UkZJanJYUjZsSmZ2Ul94QlppR1ljRHBXZ19CdElENnhVbTFod2hpTG42ZHJ2N0h2blVCMkNRVElDdnJvMno4WUNRNmFZcTVRVWZpSjdiRGpCMVZ6UjRyaXRlTE4zampab0gybEJuVU9SamFGZVlGMUZfdFlrb2djbE45NXM1b01hZF9IVQ?oc=5",
+          "dominio": "terra.com.br",
+          "data": "2026-12-29",
+          "trecho": "Ataque provoca cancelamento de voos e restrições no espaço aéreo de Cuba",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Copa Airlines retoma voos para Cuba; outras companhias mantêm suspensões",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMm5ERFZtOWJWWUVocXBUbzlvV0RoUmdhVHAwWDV0Y19zek1tZDAxcmFSVjEzdkhLTkdiWGRvNW81ZTJwOVBKZjlBLXhRODJmTGdTWE5MUlZvdk9idEZPTVlYejQzc1hxYk1zVUROcTVsX3hnSzJrbkt1NFVJV1ZQbTNCYURxbGJnYm8zbjFENzdRZFk3VFZtSnpZWHRzd3ZZVFFyRWlfZHlDQjgt?oc=5",
+          "dominio": "itatiaia.com.br",
+          "data": "2026-12-30",
+          "trecho": "Copa Airlines retoma voos para Cuba; outras companhias mantêm suspensões",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "pedido": "P261230-2305",
+      "n": 1
+    },
+    {
+      "manchete": "MEI terá contribuição mensal maior em 2027; veja os novos valores",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/31/mei-tera-contribuicao-mensal-maior-em-2027-veja-os-novos-valores.ghtml",
+      "assunto": "Contribuição mensal do MEI terá aumento em 2027",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A contribuição previdenciária do Microempreendedor Individual (MEI) passará de R$ 81,05 para R$ 87,15 por mês em 2027 devido ao reajuste do salário mínimo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              6,
+              8
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "jd1noticias.com",
+              "bemparana.com.br",
+              "proddigital.com.br",
+              "g1",
+              "jornalcontabil.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O salário mínimo subirá de R$ 1.621 para R$ 1.743 em 2027.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "jd1noticias.com",
+              "bemparana.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Para o MEI Caminhoneiro, a parcela destinada ao INSS passará de R$ 194,52 para R$ 209,16.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "jd1noticias.com",
+              "bemparana.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O limite anual de faturamento do MEI passará de R$ 81 mil para R$ 110 mil em 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3,
+              4,
+              7
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "proddigital.com.br",
+              "bntonline.com.br",
+              "Exame"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "A contribuição previdenciária mensal do Microempreendedor Individual (MEI) aumentará de R$ 81,05 para R$ 87,15 em 2027, acompanhando o reajuste do salário mínimo.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "2027",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias e pelas manchetes oficiais recentes de dezembro de 2026.",
+        "ajustes": [
+          "rebaixei \"O salário mínimo subirá de R$ 1.621 para R$ 1.743 …\" (só 0 veículo reconhecido entre jd1noticias.com, bemparana.com.br)",
+          "rebaixei \"Para o MEI Caminhoneiro, a parcela destinada ao IN…\" (só 0 veículo reconhecido entre jd1noticias.com, bemparana.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Reajuste do salário mínimo aumenta contribuição previdenciária do MEI | JD1 Notícias",
+          "url": "https://www.jd1noticias.com/economia/2026/12/24/reajuste-do-salario-minimo-aumenta-contribuicao-previdenciaria-do-mei.html",
+          "dominio": "jd1noticias.com",
+          "data": "Thu, 24 Dec 2026 21:54:00 GMT",
+          "trecho": "Arrecadação Reajuste do salário mínimo aumenta contribuição previdenciária do MEI Parcela previdenciária aumenta de R$ 81,05 para R$ 87,15 mensais, enquanto caminhoneiros terão recolhimento de R$ 209,16 A contribuição previdenciária dos microempreendedores individuais (MEIs) passará de R$ 81,05 para R$ 87,15 por mês em 2027, acompanhando o reajuste do salário mínimo, que subirá de R$ 1.621 para R$ 1.743. O aumento será de R$ 6,10 mensais. [...] MEI Caminhoneiro Para o MEI Caminhoneiro, modalidade destinada aos transportadores autônomos de cargas, a contribuição previdenciária corresponde a 12% do salário mínimo. Com o reajuste de 2027, a parcela destinada ao INSS passará de R$ 194,52 para R$ 209,16. Considerando os valores de ICMS e ISS atualmente aplicáveis, o pagamento mensal ficará entre R$ 209,16 e R$ 215,16, conforme a atividade exercida e a incidência dos tributos. Quando começa a ",
+          "completo": "Arrecadação Reajuste do salário mínimo aumenta contribuição previdenciária do MEI Parcela previdenciária aumenta de R$ 81,05 para R$ 87,15 mensais, enquanto caminhoneiros terão recolhimento de R$ 209,16 A contribuição previdenciária dos microempreendedores individuais (MEIs) passará de R$ 81,05 para R$ 87,15 por mês em 2027, acompanhando o reajuste do salário mínimo, que subirá de R$ 1.621 para R$ 1.743. O aumento será de R$ 6,10 mensais. Segundo o Serviço Brasileiro de Apoio às Micro e Pequenas Empresas (Sebrae), a contribuição do MEI corresponde a 5% do salário mínimo e é recolhida por meio do Documento de Arrecadação do Simples Nacional (DAS-MEI), que também reúne os demais tributos devidos pelo empreendedor, conforme a atividade econômica exercida. “A criação do MEI foi revolucionária para consolidar o empreendedorismo como uma política de Estado, pois há proteção e ao mesmo tempo incentivos para que o talento seja um meio real de garantir o sustento e iniciar uma empresa”, afirma o presidente do Sebrae, Décio Lima. MEI Caminhoneiro Para o MEI Caminhoneiro, modalidade destinada aos transportadores autônomos de cargas, a contribuição previdenciária corresponde a 12% do salário mínimo. Com o reajuste de 2027, a parcela destinada ao INSS passará de R$ 194,52 para R$ 209,16. Considerando os valores de ICMS e ISS atualmente aplicáveis, o pagamento mensal ficará entre R$ 209,16 e R$ 215,16, conforme a atividade exercida e a incidência dos tributos. Quando começa a cobrança do novo valor? O reajuste será aplicado ao DAS referente a janeiro de 2027, com vencimento em fevereiro. A guia com vencimento em 20 de janeiro, referente a dezembro de 2026, ainda será calculada com base no salário mínimo de R$ 1.621. O pagamento deve ser feito até o dia 20 do mês seguinte ao período de apuração. Se não houver expediente bancário nessa data, o prazo será prorrogado para o primeiro dia útil subsequente. A guia pode ser emitida gratuitamente pelo Portal do Empreendedor, pelo Portal do Simples Nacional ou pelo aplicativo MEI, da Receita Federal. O Sebrae também oferece uma ferramenta gratuita para emissão do DAS-MEI em seu portal e aplicativo. Benefícios garantidos pela contribuição O pagamento regular do DAS-MEI garante ao empreendedor acesso à proteção previdenciária, incluindo aposentadoria por idade, salário-maternidade, auxílio por incapacidade temporária (antigo auxílio-doença) e aposentadoria por incapacidade permanente (antiga aposentadoria por invalidez). Os dependentes também podem ter direito à pensão por morte e ao auxílio-reclusão, desde que sejam cumpridos os requisitos legais para cada benefício. A contribuição é obrigatória mesmo nos meses em que o negócio não registra faturamento, enquanto o MEI permanecer ativo. A inadimplência pode gerar multas e juros, comprometer o acesso aos benefícios previdenciários e levar à inscrição dos débitos em dívida ativa. Para evitar atrasos e o acúmulo de dívidas, o Sebrae orienta os empreendedores a incluírem o reajuste no planejamento financeiro de 2027, organizarem o fluxo de caixa e reservarem mensalmente os recursos necessários para cumprir as obrigações tributárias. JD1 No Celular Acompanhe em tempo real todas as notícias do Portal, clique aqui e acesse o canal do JD1 Notícias no WhatsApp e fique por dentro dos acontecimentos também pelo nosso grupo, acesse o convite.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "MEIs terão um novo valor de contribuição mensal à Previdência Social em 2027: R$ 87,15",
+          "url": "https://bemparana.com.br/noticias/economia/meis-terao-um-novo-valor-de-contribuicao-mensal-a-previdencia-social-em-2027-r-8715",
+          "dominio": "bemparana.com.br",
+          "data": "Fri, 25 Dec 2026 21:16:04 GMT",
+          "trecho": "mei contribuicao Em 2027, a contribuição previdenciária do microempreendedor individual (MEI) será de R$ 87,15 por mês. Com o reajuste do salário mínimo, que passará de R$ 1.621 para R$ 1.743, a parcela destinada ao Instituto Nacional do Seguro Social (INSS) subirá de R$ 81,05 para R$ 87,15, um acréscimo de R$ 6,10 por mês. O novo salário mínimo foi oficializado pelo Decreto nº 13.219, de 23 de dezembro de 2026, publicado em edição extra do Diário Oficial da União (DOU). [...] MEI Caminhoneiro Para o MEI Caminhoneiro, modalidade destinada aos transportadores autônomos de cargas enquadrados na categoria, a contribuição previdenciária corresponde a 12% do salário mínimo. Com o reajuste previsto para 2027, a parcela destinada ao INSS passará de R$ 194,52 para R$ 209,16. Considerando os valores de ICMS e ISS atualmente aplicáveis, a contribuição mensal ficará entre R$ 209,16 e R$ 215,16, dep",
+          "completo": "mei contribuicao Em 2027, a contribuição previdenciária do microempreendedor individual (MEI) será de R$ 87,15 por mês. Com o reajuste do salário mínimo, que passará de R$ 1.621 para R$ 1.743, a parcela destinada ao Instituto Nacional do Seguro Social (INSS) subirá de R$ 81,05 para R$ 87,15, um acréscimo de R$ 6,10 por mês. O novo salário mínimo foi oficializado pelo Decreto nº 13.219, de 23 de dezembro de 2026, publicado em edição extra do Diário Oficial da União (DOU). A contribuição previdenciária do MEI corresponde a 5% do salário mínimo e é recolhida por meio do Documento de Arrecadação do Simples Nacional (DAS-MEI). A guia também reúne os demais tributos devidos pelo empreendedor, conforme a atividade econômica exercida. Em 2027, permanecem os valores de R$ 1 referentes ao Imposto sobre Circulação de Mercadorias e Serviços (ICMS) e de R$ 5 relativos ao Imposto Sobre Serviços (ISS), conforme o enquadramento tributário do negócio. Confira os valores da contribuição mensal, considerando o INSS e os tributos atualmente aplicáveis: - Comércio e indústria: R$ 88,15 (INSS + ICMS); - Prestação de serviços: R$ 92,15 (INSS + ISS); - Comércio e serviços: R$ 93,15 (INSS + ICMS + ISS). Com a implementação da Reforma Tributária, a Lei Complementar nº 214/2025 também prevê novos valores fixos referentes à Contribuição sobre Bens e Serviços (CBS) e ao Imposto sobre Bens e Serviços (IBS) para os microempreendedores individuais. A incidência e a cobrança dos novos tributos, inicialmente previstas para janeiro, foram adiadas para 1º de março de 2027, conforme comunicado conjunto da Receita Federal e do Comitê Gestor do IBS. MEI Caminhoneiro Para o MEI Caminhoneiro, modalidade destinada aos transportadores autônomos de cargas enquadrados na categoria, a contribuição previdenciária corresponde a 12% do salário mínimo. Com o reajuste previsto para 2027, a parcela destinada ao INSS passará de R$ 194,52 para R$ 209,16. Considerando os valores de ICMS e ISS atualmente aplicáveis, a contribuição mensal ficará entre R$ 209,16 e R$ 215,16, dependendo da atividade exercida e da incidência dos tributos. Quando começa a cobrança do novo valor? O reajuste será aplicado ao DAS referente a janeiro de 2027, com vencimento em fevereiro. A guia que vence em 20 de janeiro, relativa a dezembro de 2026, ainda terá como base de cálculo o salário mínimo de R$ 1.621. O pagamento deve ser efetuado até o dia 20 do mês seguinte ao período de apuração. Caso não haja expediente bancário nessa data, o prazo é prorrogado para o primeiro dia útil subsequente. A emissão da guia pode ser feita gratuitamente pelo Portal do Empreendedor, pelo Portal do Simples Nacional ou pelo aplicativo MEI, da Receita Federal. O Sebrae também disponibiliza uma ferramenta gratuita para emissão do DAS-MEI em seu portal e pelo aplicativo da instituição. Proteção previdenciária e planejamento financeiro O pagamento regular do DAS-MEI permite ao microempreendedor individual ter acesso a benefícios previdenciários, como aposentadoria por idade, salário-maternidade, auxílio por incapacidade temporária (antigo auxílio-doença) e aposentadoria por incapacidade permanente (antiga aposentadoria por invalidez). Os dependentes também podem ter direito à pensão por morte e ao auxílio-reclusão, desde que atendidos os requisitos legais de concessão de cada benefício. O pagamento do DAS é obrigatório mesmo nos meses em que o negócio não registra faturamento, enquanto o MEI permanecer ativo. A inadimplência pode gerar multas e juros, comprometer o acesso à proteção previdenciária e resultar na inscrição dos débitos em dívida ativa. Para evitar atrasos e o acúmulo de dívidas, o Sebrae orienta os empreendedores a incorporarem o reajuste ao planejamento financeiro de 2027, organizarem o fluxo de caixa e reservarem mensalmente os recursos necessários para cumprir suas obrigações tributárias. Conte com o Sebrae Os microempreendedores individuais que tiverem dúvidas sobre o recolhimento do DAS, a regularização de débitos ou a gestão financeira de seus negócios podem contar com o atendimento gratuito do Sebrae, pelo telefone 0800 570 0800 ou nas unidades da instituição em todo o país. Também podem acessar o Guia do MEI, disponibilizado pela instituição, que reúne informações sobre formalização, regularização, obrigações fiscais e gestão empresarial, além de ferramentas, consultorias e capacitações.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "MEI 2027: o que muda, quem pode ser, limite e valor mensal",
+          "url": "https://proddigital.com.br/gov/mei-2027",
+          "dominio": "proddigital.com.br",
+          "data": "Mon, 28 Dec 2026 11:25:51 GMT",
+          "trecho": "O que muda no MEI em 2027? Em 2027, o limite anual do MEI sobe de R$ 81 mil para R$ 110 mil, o número de empregados permitidos passa de um para dois e as dívidas antigas de INSS com a União são perdoadas. A contribuição mensal também aumenta, porque acompanha o salário mínimo. [...] Quanto o MEI paga por mês em 2027? A reforma tributária aumenta a guia do MEI? A reforma tributária acrescenta R$ 1 por mês à guia, referente aos novos tributos CBS e IBS. A cobrança começaria em janeiro, mas foi adiada para 1º de março de 2027. O MEI continua pagando valor fixo, sem porcentagem sobre as vendas.",
+          "completo": "O MEI 2027 terá limite de faturamento de R$ 110 mil por ano, até dois empregados e guia mensal a partir de R$ 88,15. As novas regras valem a partir de 1º de janeiro. Quem saiu do MEI por faturar demais em 2026 também pode voltar, mas em alguns casos o pedido precisa ser feito até 29 de janeiro. Veja a seguir o que muda, quem pode se formalizar, quanto custa e quais prazos merecem atenção. O que muda no MEI em 2027? Em 2027, o limite anual do MEI sobe de R$ 81 mil para R$ 110 mil, o número de empregados permitidos passa de um para dois e as dívidas antigas de INSS com a União são perdoadas. A contribuição mensal também aumenta, porque acompanha o salário mínimo. O limite, os empregados e o perdão estão na Lei Complementar nº 238/2026. Compare: --- --- --- Regra Em 2026 Em 2027 Limite de faturamento por ano R$ 81 mil R$ 110 mil Média mensal para quem abre durante o ano R$ 6.750 R$ 9.166,67 Empregados 1 Até 2 INSS na guia mensal R$ 81,05 R$ 87,15 Venda para pessoa física sem CNPJ Nota dispensada Documento fiscal exigido, e a declaração anual pode cumprir esse papel O teto de R$ 81 mil estava parado desde 2018. Nesse período, os preços subiram, e muitos negócios passaram do limite sem crescer de fato: vendiam a mesma quantidade, por um valor maior. A correção abre espaço para esses empreendedores continuarem formalizados sem migrar para um regime mais caro. A mudança pesa mais para dois grupos: quem segurava as vendas no fim do ano para não estourar o teto e quem precisava de uma segunda pessoa na equipe, mas não podia registrá-la. O que é MEI e como funciona? MEI é a sigla de Microempreendedor Individual, uma categoria de empresa para quem trabalha por conta própria e fatura até o limite definido em lei. Ao se formalizar, a pessoa recebe um CNPJ, pode emitir nota fiscal e passa a contribuir para o INSS. No dia a dia, o MEI tem três compromissos principais: - pagar a guia mensal, chamada DAS; - registrar quanto faturou em cada mês; - entregar uma declaração por ano, a DASN-Simei. A guia tem valor fixo. Quem faturou R$ 2 mil ou R$ 8 mil no mês paga a mesma quantia, e ela é devida mesmo quando não houve venda. Se você ainda tem dúvida sobre o cadastro da empresa, veja o que é CNPJ e para que ele serve. Qual é a diferença entre MEI, autônomo e microempresa? O autônomo trabalha como pessoa física, sem CNPJ. O MEI tem CNPJ e paga um valor fixo por mês. A microempresa (ME) também tem CNPJ, mas pode faturar até R$ 360 mil por ano e, no Simples Nacional, paga imposto conforme o faturamento. O autônomo que presta serviço com frequência costuma ganhar com a formalização, porque a contribuição ao INSS fica menor e ele passa a emitir nota para empresas. Já a microempresa é o passo seguinte para quem cresceu, quer ter sócio ou exerce uma atividade fora da lista do MEI. Em troca, ela tem mais obrigações e precisa de contador. Quem pode ser MEI em 2027? Pode ser MEI quem trabalha por conta própria, fatura até R$ 110 mil por ano, exerce uma atividade permitida e não participa de outra empresa. É preciso cumprir todos os requisitos ao mesmo tempo: - não ter sócio; - não ser sócio, titular ou administrador de outra empresa; - não ter filial; - ter, no máximo, dois empregados; - ter 18 anos ou mais, ou ser emancipado a partir dos 16. Estrangeiros também podem se formalizar, desde que tenham documento migratório e conta gov.br. Quem não pode ser MEI? Não pode ser MEI o servidor público federal em atividade, quem já é sócio de outra empresa e quem exerce uma ocupação fora da lista oficial. Servidores estaduais e municipais precisam consultar o estatuto do próprio cargo, segundo o Portal do Empreendedor. Quais profissões podem ser MEI? Podem ser MEI apenas as profissões que estão na lista oficial de ocupações permitidas, como cabeleireiro, eletricista, artesão, doceiro e vendedor de roupas. Cada pessoa escolhe uma ocupação principal e pode incluir até 15 secundárias. Profissões regulamentadas por conselho, como advogado, médico, psicólogo e engenheiro, ficam de fora. Nesses casos, o caminho costuma ser abrir outro tipo de empresa. Antes do cadastro, confira a lista de profissões do MEI e confirme a sua no Portal do Empreendedor, porque a relação pode mudar. Qual é o limite de faturamento do MEI em 2027? O limite do MEI em 2027 é de R$ 110 mil por ano. Não existe teto por mês: você pode faturar R$ 15 mil em dezembro e R$ 5 mil em janeiro, desde que a soma do ano não passe do limite. O cálculo usa o faturamento bruto, ou seja, tudo o que entrou com vendas e serviços antes de descontar as despesas. Pix, dinheiro e cartão contam da mesma forma, com ou sem nota fiscal. Veja o caso de uma confeiteira que vende R$ 9 mil por mês e gasta R$ 4 mil com ingredientes e embalagens. O lucro dela é de R$ 5 mil, mas o que conta para o limite são os R$ 9 mil. Em 12 meses, são R$ 108 mil: ela ficaria fora do MEI em 2026, mas cabe no teto de 2027. O valor de R$ 140 mil também foi aprovado, mas só vale a partir de 1º de janeiro de 2028. Como fica o limi",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "DAS do MEI sobe para até R$ 93,15 em 2027 — BnT Online",
+          "url": "https://bntonline.com.br/das-do-mei-sobe-para-ate-93-15-em-2027",
+          "dominio": "bntonline.com.br",
+          "data": "Sat, 26 Dec 2026 20:58:37 GMT",
+          "trecho": "DAS do MEI sobe para até R$ 93,15 em 2027 A contribuição mensal do Microempreendedor Individual (MEI) terá novo valor em 2027, podendo chegar a R$ 93,15. O reajuste acompanha o salário mínimo e impacta a guia de janeiro, que vence em 22 de fevereiro. O teto de faturamento anual também passa a R$ 110 mil. DAS do MEI sobe para até R$ 93,15 em 2027 [...] Reajuste acompanha o salário mínimo A contribuição mensal do MEI é calculada com base no salário mínimo vigente. Com o aumento previsto para 2027, o valor do DAS varia conforme a atividade do empreendedor. Para a maioria das ocupações, o percentual é de 5% sobre o mínimo, acrescido de valores fixos de ICMS ou ISS, dependendo do setor. [...] Impacto para os microempreendedores O reajuste do DAS impacta diretamente o orçamento dos MEIs, que precisam se planejar para o novo valor. Apesar do aumento, a contribuição continua sendo uma das formas",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Guia do MEI ficará mais cara em 2027 e pode chegar a R$ 94,15 por mês - Associação Comercial e Industrial de Araçatuba",
+          "url": "https://aciara.com.br/guia-do-mei-ficara-mais-cara-em-2027-pode-chegar-94-15-por-mes",
+          "dominio": "aciara.com.br",
+          "data": "Fri, 25 Dec 2026 23:01:11 GMT",
+          "trecho": "Guia do MEI ficará mais cara em 2027 e pode chegar a R$ 94,15 por mês O boleto mensal pago pelos microempreendedores individuais (MEI) ficará mais caro em 2027 e pode chegar a R$ 94,15 por mês. O principal motivo é o reajuste do salário mínimo, que serve de base para a contribuição ao INSS incluída na guia. A guia também passará a reunir tributos criados pela reforma tributária, o que afeta o planejamento financeiro de quem atua como MEI. [...] Reajuste do piso eleva a contribuição Em 23 de dezembro, o governo federal publicou o decreto que fixa o piso nacional em R$ 1.743. A mudança representa uma alta de R$ 122, ou 7,52%, em relação ao valor anterior. O reajuste do salário mínimo é o principal fator por trás do aumento do boleto do MEI em 2027. [...] A relação entre os dois valores é direta. A contribuição ao INSS, que compõe a guia, equivale a 5% do salário mínimo. Por isso, quando o ",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "MEI terá contribuição mensal maior em 2027; veja os novos valores",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWlBfMXd4RnNzbHM2dWxpczQ5QnpWWWJIcVBrMm1jVnl6TDZ4cUxlZnNwVzRZU3RZMFVXUGsxV0Z5UlFWbEJCNUxGZ0kxa185dXVkQlRoQXAwMERJbmVleTFyREhfMVhxREVsT0hfMl8ybE9YV2JrZnBPa0Rjam1Wc05KY1RtSWVLYTc3RHl1SmxVRkRVZDI3M09jN3JLdVRGSFpTU2pqOWhoUG1SNEVEV3ZiTHdvZjktOVBBRkkxN1NBcFZ0YVHSAdQBQVVfeXFMUFRDZkdIYW5qOXlpVjNwcThBS0VfYzJTS1hKRjJXODNJbkZUSGRVN0ZLcHlBWHNjd0tZeURDeWpIS2Q2Y0xhRm1lbmtmU2J0WWdEQVFoLVQwY3dfNkRkRjJHME5xZXZLNzhTRzducnVudmRqUDl4WGN6V1pXbVBIMGZiT01UcHBzZ0VQU093dDMzVWtybFl5UWVQajc5ZHo3RG9ZQ29oOXlaU2NuUGdaTjhneFJvX21BTWJ2UFd2NG94NnNFQXRJbWRyWEltRC10OEVzWkU?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-31",
+          "trecho": "MEI terá contribuição mensal maior em 2027; veja os novos valores",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "MEI terá novo limite de faturamento e perdão de dívidas em 2027; veja as regras",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbDBvbHZMbjQza1VrSmVMTE9MclRsUWhPeUR5eGpFVDRJb3RTQ1k2TlpScjZNaVA2RDNZNFdOamlHQ0N5c1BWWDUzbk9NN3ZqdktJek40T0hBdWdDY1FHblhSU2hHOVNVbDBQTW1iVmV6RFhKNVAzeGFXNnEtLWZMWHRxUVJUcnN5MWxmbFpTR3JpSHlJeUs5WVdOLVpucVZIT0w0ZFV2QjZ3QQ?oc=5",
+          "dominio": "exame.com",
+          "data": "2026-12-30",
+          "trecho": "MEI terá novo limite de faturamento e perdão de dívidas em 2027; veja as regras",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Contribuição do MEI maior em 2027. Veja novo valor a desembolsar",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdTlRcjIyUnhiT1dqWEFRUWE2bEZxRnhPMm9ZeElYV0ozRUdCVjVtYngzUmFYTWlnUGZ5Zl9BdmhxakJVLTBTM1RrNWt2X1lJOVZ3Nnp0a3k3LTREcjVQTmlFcW45STV0Njl4S3VoN0hnT3FpVnhGSU1QNy14RTAtTWVWTkZDMFZrX1FwRU5vUEZoQ0MyZWk0TjA2VjVwakF3ZHBBRNIBqgFBVV95cUxQUGVOR2JpeVEyVFlBem1qQlBfUzViSndaU1VKMGNjY2hick5ZTTZSWTBXWHZ4enRpRE9heEZQWmltZTZmdjZwRnE3WUZYbC1KdzRlVmFIZkVUMlUtUGpsdjRmMmFLa3AwZk9DYnY1ZkVjYndrM1pWTVFabHRQRWhjUE9pVnlacTRJc2VFWkhaV2RSempGT19SRFdMWG54YlBuV3RSS0xkNlRFQQ?oc=5",
+          "dominio": "jornalcontabil.com.br",
+          "data": "2026-12-29",
+          "trecho": "Contribuição do MEI maior em 2027. Veja novo valor a desembolsar",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Maior contratação da história do Remo, Picco tem futuro observado por clubes argentinos",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ05aeGtDRDB4NVF3aVJxaDk4dERub09iMkpfVVRkT2QwQlVCMjhoMG1mMDVzLTkxS2lXc3dsNnR5OWxpV2U0X2x4dlZQaHFtVkpFT2RvWWl1cjZEMnVkT2dWbV9BQkZrQ1ZtaGUxSzd5QmpHVjVJUi1fbFVteVVGTUlwdnRXaDF5XzE1elZDcmFDdkNzREhoUl9vb0RPT05wYlJ0M2w5UEdpeVQ1ejctdUF3V0piak8ySFJqVQ?oc=5",
+          "dominio": "diariodopara.com.br",
+          "data": "2026-12-29",
+          "trecho": "Maior contratação da história do Remo, Picco tem futuro observado por clubes argentinos",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "São Silvestre sob calor intenso: como o corpo reage ao exercício em altas temperaturas e quais sinais de alerta não ignorar",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQMkNiaE1YNVA1TXlOWUF5SWkyYjB6WGU1eTlBZHdLdUh5MlpoVE1jdE40RWl4U0gtUDY3QlZZNGMwQ3VUajI4T2lJZ1pxUm5CTUx0RWlsMGJOdUZaNTVXMVFla1YxenMxaWNJS0txNWNYbGVncGZoWGFmUFhtT3hCRWg0T3hzUVVaU3diM01Kbmc1WEtQbFJDT1U2WDZySE8zRWhSQVdTNlZjU3ZuRTNKQWpyZjBHUmVpQzhRQ3BlTURxVktMNjFXa2ZmRWJmaUdPTXVVWVE3MUZXTmpPME5hbkZBOHFsUVlrMTVka2VTVmpkZmNnenROU2tHeDRPa29tbkxZUdIBkwJBVV95cUxQNjJzMDBpczVuem1pSGxRT2dOZHNtd0M5Qi1vODl0NVJkZE9uVGZ4OXpMY3hSVTV6NnBwQXZmVF9aY0lYYjYxV1JMTGJQRTRBMS1RZlZCRTFuMWJhQmswbGlwNU0xNVBib2FZRzRIWUJLQ0JjUlN2SjM0Uzk0UmhKSlBPUkIxaUlkVm1fTHBsVFhkRnNuTTYxZmpmcFR3SXJPUVBCZ21LRDByV2R5X3EyTjd2MWp5c1FoT29LTUl1SUtBcVN0aFZ4d1k1OTZia2Q3aGZtUzNSeVNSOFVUZm1ZLW5rTG5fQlBmNTlvRXpqemRXcURybTZEb0tXUE5IOHJES3RVU3M5ZnJBTnFaVkxsaFhGNA?oc=5",
+      "assunto": "Cuidados com o corpo e calor intenso na Corrida de São Silvestre",
+      "editoria": "saúde e ciência",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Especialistas e autoridades recomendam cuidados especiais com o calor intenso, hidratação e atenção aos sinais do corpo para os participantes da Corrida de São Silvestre.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "band.com.br",
+              "Terra",
+              "viva.com.br",
+              "bnewssaopaulo.com.br",
+              "Metrópoles"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "A organização antecipou as largadas em quase duas horas devido à onda de calor, com a primeira prevista para as 5h50.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "band.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A Defesa Civil de São Paulo orientou a manter hidratação constante, usar roupas e calçados adequados, respeitar os limites do corpo e procurar atendimento em caso de mal-estar.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              4,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "bnewssaopaulo.com.br",
+              "Metrópoles"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Especialistas e órgãos oficiais recomendam cuidados com a hidratação, uso de roupas adequadas e atenção aos limites do corpo diante do calor intenso previsto para a Corrida de São Silvestre, realizada em São Paulo.",
+        "ressalvas": "A antecipação exata da largada foi confirmada apenas por uma das fontes.",
+        "lados": "",
+        "data_do_fato": "31/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre os cuidados com o calor na São Silvestre está amplamente confirmado pelas fontes e é atual.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Médica dá dicas para correr a São Silvestre sob calor extremo",
+          "url": "https://www.band.com.br/saude/medica-da-dicas-para-correr-a-sao-silvestre-sob-calor-extremo",
+          "dominio": "band.com.br",
+          "data": "Tue, 29 Dec 2026 17:10:37 GMT",
+          "trecho": "Médica dá dicas para correr a São Silvestre sob calor extremo • Quem vai correr a São Silvestre nesta quinta-feira (31), em São Paulo, precisa redobrar os cuidados com o calor. Boa hidratação, atenção aos sinais do corpo e água na nuca estão entre as recomendações da médica Camila Romano, especialista em medicina do esporte, em entrevista à Rádio Bandeirantes. Continua depois da publicidade A organização antecipou as largadas em quase duas horas por causa da onda de calor. A primeira está prevista para as 5h50. A corrida tem 15 quilômetros. [...] Reduza o ritmo se o corpo pedir A médica orienta o corredor a respeitar a percepção de esforço. Se o coração estiver muito acelerado ou houver mal-estar, a recomendação é diminuir o ritmo, mesmo que isso mude o plano de prova. Molhar a nuca ajuda a resfriar o corpo O suor é um dos mecanismos do corpo para liberar calor, mas funciona pior em ambi",
+          "completo": "Médica dá dicas para correr a São Silvestre sob calor extremo Especialista recomenda molhar a nuca, reduzir o ritmo se preciso e não estrear gel de carboidrato na prova Marco Antônio Sabino Marco Antônio Sabino • Quem vai correr a São Silvestre nesta quinta-feira (31), em São Paulo, precisa redobrar os cuidados com o calor. Boa hidratação, atenção aos sinais do corpo e água na nuca estão entre as recomendações da médica Camila Romano, especialista em medicina do esporte, em entrevista à Rádio Bandeirantes. Continua depois da publicidade A organização antecipou as largadas em quase duas horas por causa da onda de calor. A primeira está prevista para as 5h50. A corrida tem 15 quilômetros. Reduza o ritmo se o corpo pedir A médica orienta o corredor a respeitar a percepção de esforço . Se o coração estiver muito acelerado ou houver mal-estar, a recomendação é diminuir o ritmo, mesmo que isso mude o plano de prova. Molhar a nuca ajuda a resfriar o corpo O suor é um dos mecanismos do corpo para liberar calor, mas funciona pior em ambiente quente e úmido. Por isso, molhar o corpo durante a corrida ajuda bastante, segundo Camila. Continua depois da publicidade Se houver pouca água, a prioridade deve ser a nuca . Em várias provas, há caminhão-pipa e distribuição de esponjas para os atletas. Cuidado com gel e energético na São Silvestre O gel de carboidrato só deve ser usado por quem já treinou com o produto, porque pode causar até diarreia. “O que eu não aconselho é experimentar um gel pela primeira vez numa prova”, disse a médica à Rádio Bandeirantes. Os energéticos também pedem atenção. A cafeína acelera o coração, que já trabalha mais rápido no calor. A refeição antes da prova deve ser leve, e o horário precisa ser bem ajustado. Continua depois da publicidade Para quem treina em esteira ou academia, a orientação é garantir um local ventilado ou com ar-condicionado e fazer pausas para beber água.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "São Silvestre 2026: saiba como evitar lesões e fraturas no dia da corrida",
+          "url": "https://www.terra.com.br/vida-e-estilo/move-clube/saude/sao-silvestre-2026-saiba-como-evitar-lesoes-e-fraturas-no-dia-da-corrida,d603acc81228c0a7ae1ed89a937a7243uwyx109b.html",
+          "dominio": "terra.com.br",
+          "data": "Tue, 29 Dec 2026 08:00:07 GMT",
+          "trecho": "São Silvestre 2026: saiba como evitar lesões e fraturas no dia da corrida Especialistas recomendam manter velocidade planejada, dispensar calçados novos e evitar remédios antes da largada Para evitar lesões na São Silvestre, corredores devem usar calçados já testados, vestir roupas leves e aquecer antes da largada. É essencial controlar o ritmo nas subidas e descidas, hidratar-se com moderação conforme a sede e não tomar anti-inflamatórios para mascarar dores. O surgimento de pontadas agudas ou perda de força exige parada imediata. Após os 15 km, caminhar ajuda a reduzir os batimentos de forma gradual, garantindo uma prova segura sob o calor intenso. [...] Corredores da São Silvestre devem manter ritmo moderado e calçados habituais para prevenir fraturas e lesões musculares no percurso de 15 quilômetros. A disputa ocorre na manhã desta quinta-feira, 31, na capital paulista, reunindo part",
+          "completo": "São Silvestre 2026: saiba como evitar lesões e fraturas no dia da corrida Especialistas recomendam manter velocidade planejada, dispensar calçados novos e evitar remédios antes da largada Resumo Para evitar lesões na São Silvestre, corredores devem usar calçados já testados, vestir roupas leves e aquecer antes da largada. É essencial controlar o ritmo nas subidas e descidas, hidratar-se com moderação conforme a sede e não tomar anti-inflamatórios para mascarar dores. O surgimento de pontadas agudas ou perda de força exige parada imediata. Após os 15 km, caminhar ajuda a reduzir os batimentos de forma gradual, garantindo uma prova segura sob o calor intenso. Corredores da São Silvestre devem manter ritmo moderado e calçados habituais para prevenir fraturas e lesões musculares no percurso de 15 quilômetros. A disputa ocorre na manhã desta quinta-feira, 31, na capital paulista, reunindo participantes sob condições de calor intenso. - Você já nos segue nas redes sociais? O Terra Esportes está presente no Tiktok, no Youtube e no Instagram. Tudo para te manter informado de um jeito diferente e divertido. Siga nosso perfil, curta e compartilhe! Antes do início do trajeto, a preparação imediata requer um aquecimento dinâmico de cinco a dez minutos com trote leve e exercícios de mobilidade articular. Especialistas recomendam que a vestimenta priorize tecidos respiráveis e leves, combinados com protetor solar, óculos de sol e boné para diminuir o desgaste térmico. Quais cuidados tomar com os calçados na largada? O participante precisa correr apenas com calçados previamente testados durante os treinos, sem estrear modelos no dia da prova. O uso inédito de super tênis com placa de carbono modifica a distribuição de carga nas articulações e eleva a chance de fascite plantar, tendinopatias e fraturas ósseas por estresse. Como administrar o ritmo durante o trajeto? A velocidade deve ser reduzida nos trechos íngremes e controlada nas descidas para poupar a musculatura dos membros inferiores. Tentar sustentar o mesmo tempo por quilômetro na subida da Avenida Brigadeiro Luís Antônio gera fadiga precoce, enquanto acelerar em declives sobrecarrega o quadríceps. Como hidratar o organismo sem correr riscos? A ingestão de água e repositores de eletrólitos deve atender à sede do atleta nos postos oficiais, sem consumo excessivo de líquidos que possa derrubar o nível de sódio sanguíneo. O uso de medicamentos anti-inflamatórios para mascarar dores é contraindicado, já que essas substâncias podem provocar complicações renais e estomacais. Quando o corredor deve interromper a atividade? A presença de pontadas agudas, perda de força muscular, inchaço articular ou sensação de instabilidade ao pisar exige a parada imediata e a procura por socorro. Iinsistir na corrida com dores persistentes agrava danos físicos e retarda a recuperação funcional. Logo após cruzar a linha de chegada na Avenida Paulista, o atleta deve continuar caminhando por alguns minutos para diminuir os batimentos cardíacos gradativamente antes do repouso. TerrAI Este conteúdo contou com o apoio de Inteligência Artificial na produção do texto ou na apuração das informações, sob supervisão da equipe de jornalistas do Terra.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "São Silvestre: 6 cuidados essenciais nos treinos para se proteger do calor",
+          "url": "https://viva.com.br/estilo-de-vida/sao-silvestre-6-cuidados-essenciais-nos-treinos-para-se-proteger-do-calor.html",
+          "dominio": "viva.com.br",
+          "data": "Sat, 26 Dec 2026 19:10:00 GMT",
+          "trecho": "São Silvestre: 6 cuidados essenciais nos treinos para se proteger do calor Para garantir uma participação segura, especialistas recomendam aumentar a carga de treinos gradualmente, monitorar os sinais do corpo, manter a hidratação, cuidar da alimentação, evitar treinar em horários de pico de calor e respeitar períodos de descanso entre as sessões. [...] Seis dicas para o treino ao ar livre 1. Evolua a carga com calma: o volume e a intensidade dos treinos devem crescer de forma gradual. Acelerar esse processo aumenta o risco de sobrecarga tanto muscular quanto circulatória. 2. Monitore os sinais do corpo: observe o nível de cansaço, a sensação de peso nas pernas e outras reações após cada sessão. O objetivo é permitir a adaptação física sem acumular desgaste. [...] 5. Fuja do pico de calor: priorize horários mais amenos para treinar e aplique protetor solar em todas as atividades externas",
+          "completo": "São Silvestre: 6 cuidados essenciais nos treinos para se proteger do calor Corredores devem estar atentos aos sinais do corpo e ao clima quente durante os treinos para a maior corrida de rua da América Latina. Fabiana Holtz Por Fabiana Holtz Paulo Pinto/Agência Brasil Se proteger do calor é essencial para um bom resultado na corrida, dizem os especialistas - Paulo Pinto/Agência Brasil Corredores se preparam para a São Silvestre e enfrentam altas temperaturas que exigem atenção redobrada durante os treinos ao ar livre. A falta de preparo pode levar a problemas de saúde e comprometer o desempenho na corrida. A Sociedade Brasileira de Angiologia e de Cirurgia Vascular e a Sociedade Brasileira de Medicina do Exercício e do Esporte alertam sobre os riscos de sobrecarga muscular e problemas circulatórios, enfatizando a importância de um planejamento adequado para a prova. Para garantir uma participação segura, especialistas recomendam aumentar a carga de treinos gradualmente, monitorar os sinais do corpo, manter a hidratação, cuidar da alimentação, evitar treinar em horários de pico de calor e respeitar períodos de descanso entre as sessões. São Paulo - Para os corredores que se preparam para a principal corrida de rua da América Latina, a São Silvestre, entrar nessa reta final de treinos pede muita atenção aos alertas do corpo, principalmente diante das altas temperaturas registradas recentemente. Em meio a contagem regressiva para a corrida que movimentará as ruas de São Paulo na manhã de 31 de dezembro, atletas profissionais e amadores intensificam a rotina de treinos ao ar livre. Leia também Embora a prática ofereça ganhos comprovados para a saúde e o bem-estar, a Sociedade Brasileira de Angiologia e de Cirurgia Vascular (SBACV) e a Sociedade Brasileira de Medicina do Exercício e do Esporte (SBMEE) alertam que encarar os 15 quilômetros da prova sob o sol do verão brasileiro exige planejamento. Sem preparo adequado, o esforço pode resultar em sobrecarga muscular, problemas circulatórios e desconfortos que comprometem o desempenho. Confira a seguir as orientações dos especialistas para treinar em segurança, mesmo debaixo de um sol escaldante. Seis dicas para o treino ao ar livre 1. Evolua a carga com calma: o volume e a intensidade dos treinos devem crescer de forma gradual. Acelerar esse processo aumenta o risco de sobrecarga tanto muscular quanto circulatória. 2. Monitore os sinais do corpo: observe o nível de cansaço, a sensação de peso nas pernas e outras reações após cada sessão. O objetivo é permitir a adaptação física sem acumular desgaste. 3. Antecipe a hidratação: reponha água e eletrólitos antes, durante e depois das corridas, testando essa estratégia nos dias mais quentes. A prática mantém a hidratação, regula a temperatura corporal, evita cãibras e preserva o conforto das pernas. 4. Mantenha a alimentação testada: aposte em refeições equilibradas no dia a dia e experimente fontes leves de carboidratos e proteínas nos treinos longos para sustentar a energia até o 15º quilômetro. A regra de ouro é não testar novidades na véspera nem no dia da prova. 5. Fuja do pico de calor: priorize horários mais amenos para treinar e aplique protetor solar em todas as atividades externas. Além do mal-estar térmico, queimaduras solares atrapalham o conforto durante a competição. 6. Fortaleça e descanse: exercícios para pernas, quadril e core são fundamentais para sustentar a mecânica da corrida nos quilômetros finais. Tão importante quanto treinar é respeitar as pausas de recuperação entre as sessões. Comentários Política de comentários Este espaço visa ampliar o debate sobre o assunto abordado na notícia, democrática e respeitosamente. Não são aceitos comentários anônimos nem que firam leis e princípios éticos e morais ou que promovam atividades ilícitas ou criminosas. Assim, comentários caluniosos, difamatórios, preconceituosos, ofensivos, agressivos, que usam palavras de baixo calão, incitam a violência, exprimam discurso de ódio ou contenham links são sumariamente deletados. Agora Últimas notícias Looks e tendências Réveillon 2027: looks e tendências para cada tipo de festa e dicas de economia As comemorações do réveillon pedem produções leves e confortáveis - Adobe Stock Novela das seis Lá na Minha Terra tem primeira noite entre Damaso e Ismália Vilã Ismália vai manipular e se envolver romanticamente com Damaso - Globo Tradições Já preparou seu ritual de Ano Novo? Saiba por que seguimos superstições Na reta final de dezembro, esses costumes voltam à rotina de milhões de brasileiros - Adobe Stock Novela das sete Por Você tem declaração de Aroldo para Vanessa e Ano-Novo na Vila Maravilha Aroldo se declara a Vanessa na novela - Globo Novela das nove 'Quem Ama Cuida': Brigitte depõe contra Pilar e Ademir se torna suspeito Ademir é intimado a depor como investigado pela morte de Arthur - Globo Música Aos 91, Alaíde Costa fecha trilogia com novo disco e celebra reconhecimento Alaíde Costa festeja a nova e bem-sucedida",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Calor extremo leva corredores a pedir mudança no horário da São Silvestre",
+          "url": "https://www.bnewssaopaulo.com.br/noticias/politica/calor-extremo-leva-corredores-a-pedir-mudanca-no-horario-da-sao-silvestre.html",
+          "dominio": "bnewssaopaulo.com.br",
+          "data": "Sun, 27 Dec 2026 19:30:00 GMT",
+          "trecho": "A Defesa Civil de São Paulo orientou os participantes a manterem a hidratação durante todo o percurso, utilizarem roupas e calçados adequados e respeitarem os limites do corpo. Em caso de mal-estar, a recomendação é procurar atendimento médico imediatamente.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "São Silvestre: onda de calor faz corredores pedirem antecipação da largada",
+          "url": "https://www.metropoles.com/sao-paulo/sao-silvestre-onda-de-calor-faz-corredores-pedirem-antecipacao-da-largada",
+          "dominio": "metropoles.com",
+          "data": "Sun, 27 Dec 2026 16:43:00 GMT",
+          "trecho": "São Silvestre: onda de calor faz corredores pedirem antecipação da largada Segundo a Defesa Civil de São Paulo, “as informações referentes ao horário e organização são de responsabilidade dos organizadores do evento”. A Defesa Civil orienta os atletas “a manterem hidratação constante durante todo o percurso, utilizarem roupas e calçados adequados e respeitarem o limite do corpo”. “Em caso de qualquer mal-estar, procurar imediatamente um posto de atendimento médico”, disse. Receba no seu email as notícias de Metrópoles SP Frequência de envio: Diário Ver todas",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Réveillon na praia: veja como proteger seu celular durante os shows da virada",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/31/reveillon-na-praia-veja-como-proteger-seu-celular-durante-os-shows-da-virada.ghtml",
+      "assunto": "Dicas de segurança para proteger o celular durante o Réveillon",
+      "editoria": "tecnologia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Especialistas e órgãos oficiais recomendam cuidados com a segurança e a proteção de celulares durante as festas de Réveillon na praia, incluindo o uso de doleiras, backup e atenção contra furtos e calor excessivo.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              6
+            ],
+            "independentes": 3,
+            "oficial": true,
+            "veiculos": [
+              "techtudo.com.br",
+              "rj.gov.br",
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A Prefeitura de Maricá divulgou orientações para o Réveillon 2027 proibindo a entrada e circulação de recipientes de vidro e recomendando o uso de pochetes e bolsas fechadas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": true,
+            "veiculos": [
+              "rj.gov.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O BPRE da Polícia Militar do Ceará reforçou a fiscalização nas rodovias estaduais durante a Operação Réveillon 2027 e orientou motoristas a não usarem o celular ao volante.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              5
+            ],
+            "independentes": 1,
+            "oficial": true,
+            "veiculos": [
+              "ce.gov.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Veículos de imprensa e órgãos oficiais publicaram recomendações sobre como proteger o celular e garantir a segurança durante as comemorações e viagens de Réveillon.",
+        "ressalvas": "As dicas de proteção variam conforme o veículo e o órgão, sendo conselhos de prevenção e não fatos políticos ou criminais pontuais.",
+        "lados": "",
+        "data_do_fato": "31/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia principal trata de orientações e dicas sazonais válidas e amplamente confirmadas pelas fontes fornecidas para a data de Réveillon.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Vai passar o Réveillon na praia? Veja 9 cuidados para proteger seu celular",
+          "url": "https://www.techtudo.com.br/listas/2026/12/vai-passar-o-reveillon-na-praia-veja-9-cuidados-para-proteger-seu-celular-edmobile.ghtml",
+          "dominio": "techtudo.com.br",
+          "data": "Wed, 30 Dec 2026 03:00:00 GMT",
+          "trecho": "Vai passar o Réveillon na praia? Veja 9 cuidados para proteger seu celular 1. Evite deixar o aparelho exposto ao sol 2. Use uma doleira para evitar furtos 3. Faça backup 4. Ative os recursos de localização 5. Proteja o celular da areia 6. Cuidado com a água 7. Proteja o celular com capinha e película 8. Use cordões de pulso ou pescoço 9. Tenha o número do IMEI anotado [...] 1. Evite deixar o aparelho exposto ao sol Aviso de temperatura aparece quando o celular esquenta demais e precisa esfriar — Foto: Reprodução/Integral Na praia, guarde o telefone na sombra, dentro da bolsa, em vez de deixá-lo sobre a canga ou a cadeira. Grave os vídeos mais longos no fim da tarde e evite jogar ou carregar o aparelho debaixo do sol, atividades que geram ainda mais calor. [...] Se aparecer um aviso de temperatura, desligue o celular, leve-o para um lugar fresco e espere. Não use o cooler para acelerar o ",
+          "completo": "Vai passar o Réveillon na praia? Veja 9 cuidados para proteger seu celular Sol forte, areia, água do mar e furtos ameaçam o aparelho na virada do ano; veja como fazer backup, ativar o rastreamento e escolher acessórios para evitar prejuízos Passar o Réveillon na praia exige alguns cuidados com o celular. O calor da tarde, a areia, a água do mar e a aglomeração durante a queima de fogos aumentam o risco de superaquecimento, arranhões, danos por líquido e furtos. Nem os modelos resistentes à água escapam: a certificação IP68 dos aparelhos Galaxy, por exemplo, é baseada em testes com água doce, e a própria Samsung não recomenda o uso na praia ou na piscina. Boa parte da proteção pode ser preparada antes de sair de casa, com ajustes gratuitos no sistema e acessórios simples, como doleira, capinha e cordão. Algumas medidas precisam ser tomadas com antecedência. O backup de um celular Android pode levar até 24 horas para ser concluído, segundo o Google, e recursos como o Localizador e o Buscar iPhone só ajudam se forem ativados antes da perda do aparelho. Também é importante anotar o número do IMEI fora do telefone, já que ele é usado no boletim de ocorrência e no pedido de bloqueio à operadora. A seguir, confira nove cuidados para proteger o celular no Réveillon na praia, do sol da tarde à volta para casa. Réveillon na praia expõe o celular ao sol, à areia, à água do mar e a furtos — Foto: Reprodução/Pexels (Andrea Piacquadio) ➡️ Canal do TechTudo no WhatsApp: acompanhe as principais notícias, tutoriais e reviews 📝Que funções devo usar no celular Samsung? Participe do Fórum do TechTudo Vai passar o Réveillon na praia? Veja 9 cuidados para proteger seu celular No índice a seguir, confira todos os assuntos que serão abordados ao longo desta lista. 1. Evite deixar o aparelho exposto ao sol 2. Use uma doleira para evitar furtos 3. Faça backup 4. Ative os recursos de localização 5. Proteja o celular da areia 6. Cuidado com a água 7. Proteja o celular com capinha e película 8. Use cordões de pulso ou pescoço 9. Tenha o número do IMEI anotado 1. Evite deixar o aparelho exposto ao sol Quem chega cedo para garantir lugar na areia costuma passar a tarde inteira sob o sol, e o celular vai junto. A Apple recomenda usar o iPhone em ambientes com temperatura entre 0 °C e 35 °C, limite que pode ser ultrapassado em dias quentes de verão. Quando o aparelho esquenta demais, o carregamento fica lento ou é interrompido, a tela escurece, o sinal perde força e o flash da câmera pode ser desativado. O calor excessivo também pode encurtar de forma permanente a vida útil da bateria. Aviso de temperatura aparece quando o celular esquenta demais e precisa esfriar — Foto: Reprodução/Integral Na praia, guarde o telefone na sombra, dentro da bolsa, em vez de deixá-lo sobre a canga ou a cadeira. Grave os vídeos mais longos no fim da tarde e evite jogar ou carregar o aparelho debaixo do sol, atividades que geram ainda mais calor. Se aparecer um aviso de temperatura, desligue o celular, leve-o para um lugar fresco e espere. Não use o cooler para acelerar o processo, porque a mudança brusca pode causar condensação dentro do aparelho. O TechTudo já reuniu outros cuidados com o celular no calor do verão. 2. Use uma doleira para evitar furtos A doleira é uma bolsa fina, com elástico e zíper, usada na cintura por baixo da roupa. Ela mantém o celular junto ao corpo e fora da vista, enquanto o bolso de trás e a sacola aberta facilitam a ação de criminosos no empurra-empurra da virada. Antes de comprar, confira as medidas, já que telefones grandes, principalmente com capinha, podem não caber nas versões mais estreitas. O item faz parte da lista do TechTudo de acessórios para um Réveillon mais seguro. Para funcionar, ela precisa ficar escondida. O escritor de viagens norte-americano Rick Steves alerta que a pochete usada por cima da roupa não cumpre o mesmo papel, porque os ladrões já imaginam que os objetos de valor estejam ali. Deixe um cartão e algum dinheiro em outro bolso, para não abrir a doleira a cada compra, e coloque o celular em um saquinho plástico, que protege contra o suor. Doleira fica por baixo da roupa e mantém celular e dinheiro junto ao corpo — Foto: Reprodução/Loja Montebello/Mercado Livre Na hora do mergulho, não enterre o aparelho na areia nem o esconda sob a canga. Combine um revezamento com os amigos, para que alguém sempre tome conta dos pertences, ou leve o telefone com você em uma capa impermeável. 3. Faça backup Se o celular for furtado ou cair no mar, é o backup que permite recuperar fotos, contatos e configurações em outro aparelho. Não deixe a tarefa para o dia 31, porque a cópia depende de uma boa conexão Wi-Fi e pode demorar, principalmente quando há muitos vídeos na galeria. Veja como fazer o backup manual: - Android: abra as “Configurações” e toque em “Google” e em “Todos os serviços”. Na seção “Backup e restauração”, entre em “Backup” e selecione “Fazer backup agora”; - iPhone: conecte o aparelho ao Wi-Fi, abra os “A",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Checklist de viagem de réveillon: o que resolver no celular antes de chegar ao aeroporto | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/economia/money/negocios/checklist-de-viagem-de-reveillon-o-que-resolver-no-celular-antes-de-chegar-ao-aeroporto",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Wed, 30 Dec 2026 11:00:53 GMT",
+          "trecho": "Checklist de viagem de réveillon: o que resolver no celular antes de chegar ao aeroporto 5. Atualize os aplicativos e reforce a segurança do celular Antes de sair, confira se o sistema operacional e os aplicativos estão atualizados. Ative o bloqueio de tela por senha ou biometria e evite compartilhar códigos de autenticação recebidos por SMS ou notificações. Outros cuidados importantes: - Ativar a autenticação em duas etapas nos serviços que oferecem esse recurso - Conferir se os aplicativos bancários são os oficiais - Evitar acessar contas financeiras em redes Wi-Fi públicas sem proteção [...] - Não clicar em links recebidos por mensagens sobre supostos problemas com passagens ou reservas - Ativar ferramentas de localização e bloqueio remoto do aparelho - Fazer backup de fotos, contatos e arquivos importantes - Anotar os canais oficiais de atendimento dos bancos e das companhias aéreas ",
+          "completo": "Logo Inter. Checklist de viagem de réveillon: o que resolver no celular antes de chegar ao aeroporto Fazer o check-in, baixar documentos e reservas, organizar os meios de pagamento e conferir a conexão com a internet são algumas das tarefas que ajudam a evitar imprevistos durante a alta temporada de fim de ano Organização financeira é uma das etapas mais importantes antes de viajar A viagem de réveillon começa antes de sair de casa. Em um período de maior movimento nos aeroportos, deixar documentos, passagens, reservas e meios de pagamento organizados no celular pode economizar tempo e reduzir o risco de problemas no embarque e no destino. A preparação também envolve conferir as regras da companhia aérea, verificar a validade dos documentos e garantir que aplicativos importantes funcionem mesmo sem conexão com a internet. Para quem vai viajar ao exterior, é importante organizar o acesso ao dinheiro em moeda estrangeira e avaliar alternativas de pagamento. A Global Account do Inter, por exemplo, é uma conta digital em dólar que pode ser acessada pelo Super App e permite movimentar saldo e fazer compras internacionais com cartão de débito físico ou virtual, conforme as condições do produto. A seguir, confira um checklist prático do que resolver no celular antes de seguir para o aeroporto. 1. Faça o check-in e salve o cartão de embarque O primeiro passo é acessar o aplicativo ou o site oficial da companhia aérea para conferir os dados do voo e realizar o check-in dentro do prazo estabelecido pela empresa. Depois de emitir o cartão de embarque, salve o documento no celular. Se o aplicativo permitir, adicione-o à carteira digital do aparelho. Também vale fazer uma captura de tela como alternativa de consulta, embora seja importante manter o documento original disponível no aplicativo. Antes de sair de casa, confira: - Nome completo dos passageiros e correspondência com os documentos - Número do voo, data e horário de partida - Aeroporto e terminal de embarque - Portão de embarque, quando já estiver disponível - Assento escolhido e eventuais conexões - Regras para despacho de bagagem e horário-limite para apresentação O portão e outros dados operacionais podem mudar. Por isso, mesmo com o cartão salvo, consulte os painéis do aeroporto e as notificações da companhia aérea. 2. Organize os documentos e as reservas em uma pasta digital Não deixe para procurar passagens, comprovantes e documentos no meio das mensagens ou dos e-mails. Crie uma pasta no celular com os arquivos necessários para a viagem e, se possível, mantenha uma cópia segura na nuvem. Para viagens nacionais, confira se o documento de identificação está válido e em boas condições. Para viagens internacionais, verifique as exigências do país de destino, incluindo passaporte, visto, validade mínima do documento e eventuais comprovantes solicitados pelas autoridades migratórias. A pasta digital pode reunir: - Passagem aérea e cartões de embarque - Documento de identificação e passaporte - Vistos e autorizações de viagem, quando exigidos - Reservas de hospedagem e comprovantes de transporte - Ingressos de passeios e atrações - Apólice e contatos do seguro-viagem - Endereços e telefones de emergência - Receitas e documentos médicos necessários Uma foto ou cópia digital do passaporte não substitui o documento original quando ele é exigido para a identificação. Em viagens com crianças e adolescentes, confira também as regras específicas de autorização, principalmente quando o menor viajar sozinho ou sem um dos responsáveis. 3. Baixe mapas, tradutores e outros aplicativos para usar offline A conexão com a internet pode falhar durante o deslocamento, no aeroporto ou na chegada ao destino. Por isso, vale antecipar os downloads e testar os aplicativos antes de sair. Entre as providências recomendadas estão: - Baixar mapas da cidade e das regiões que serão visitadas - Salvar endereços de hotéis, aeroportos e pontos de encontro - Instalar ou atualizar o aplicativo de tradução - Baixar o aplicativo da companhia aérea - Conferir os aplicativos de transporte e mobilidade disponíveis no destino - Salvar contatos importantes e números de emergência - Baixar ingressos, reservas e comprovantes que possam ser consultados sem internet Também é recomendável verificar como ativar o roaming internacional da operadora brasileira ou contratar um plano de dados, chip ou eSIM compatível com o país de destino. Não deixe essa configuração para depois do desembarque. 4. Confira o dinheiro disponível e organize os meios de pagamento A organização financeira é uma das etapas mais importantes antes de viajar. O ideal é não depender de um único meio de pagamento: tenha alternativas para compras, alimentação, transporte e eventuais emergências. Para viagens internacionais, compare as condições de cartões de crédito, cartões de débito internacionais e dinheiro em espécie. Observe a cotação utilizada, o spread, o Imposto sobre Operações Financeiras (IOF) e eventuais tarifas. A Global Accoun",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Maricá orienta público sobre cuidados durante o Réveillon 2027 - Prefeitura de Maricá",
+          "url": "https://www.marica.rj.gov.br/noticia/marica-orienta-publico-sobre-cuidados-durante-o-reveillon-2027",
+          "dominio": "marica.rj.gov.br",
+          "data": "Mon, 28 Dec 2026 17:18:17 GMT",
+          "trecho": "A Prefeitura de Maricá reforça as orientações de segurança e boas práticas para moradores e visitantes que vão acompanhar a programação gratuita do Réveillon 2027, entre quinta-feira (31/12) e domingo (3/1), nos polos da Barra de Maricá, Itaipuaçu, Ponta Negra e Araçatiba. [...] Entre os principais cuidados estão a atenção aos pertences pessoais, a identificação de crianças e o respeito à proibição de entrada, circulação e venda de bebidas em garrafas ou copos de vidro nas áreas dos eventos, conforme a Lei Municipal nº 3.388/2023. A orientação é evitar deixar celulares, carteiras e dinheiro à mostra ou em bolsos traseiros, dando preferência a pochetes e bolsas fechadas, mantidas junto ao corpo. Também é recomendado não levar objetos cortantes ou perfurantes. [...] “Estamos realizando um amplo planejamento operacional, com atuação integrada das forças de segurança, para que moradores e vi",
+          "completo": "A Prefeitura de Maricá reforça as orientações de segurança e boas práticas para moradores e visitantes que vão acompanhar a programação gratuita do Réveillon 2027, entre quinta-feira (31/12) e domingo (3/1), nos polos da Barra de Maricá, Itaipuaçu, Ponta Negra e Araçatiba. Entre os principais cuidados estão a atenção aos pertences pessoais, a identificação de crianças e o respeito à proibição de entrada, circulação e venda de bebidas em garrafas ou copos de vidro nas áreas dos eventos, conforme a Lei Municipal nº 3.388/2023. A orientação é evitar deixar celulares, carteiras e dinheiro à mostra ou em bolsos traseiros, dando preferência a pochetes e bolsas fechadas, mantidas junto ao corpo. Também é recomendado não levar objetos cortantes ou perfurantes. Quem quiser levar bebidas deve utilizar latas ou garrafas plásticas (PET), pois não haverá pontos de troca nos acessos. Também será possível adquirir bebidas nos pontos de venda credenciados. A Prefeitura recomenda ainda evitar coolers rígidos de grande porte, mesas e cadeiras, dando preferência a bolsas térmicas pequenas e maleáveis. “Estamos realizando um amplo planejamento operacional, com atuação integrada das forças de segurança, para que moradores e visitantes possam aproveitar o Réveillon de Maricá com segurança e tranquilidade. Pedimos que todos redobrem a atenção com seus pertences, respeitem as regras de acesso aos eventos e sigam as orientações dos agentes de segurança. A colaboração da população é fundamental para uma celebração organizada e segura”, destacou o secretário de Segurança Cidadã, Julio Veras. As famílias que forem aos shows com crianças devem procurar as equipes da Secretaria de Assistência Social nos locais dos eventos para realizar a identificação infantil, com informações do responsável e telefone de contato. Para facilitar o deslocamento até os polos, a recomendação é utilizar os ônibus gratuitos, os Vermelhinhos, da Empresa Pública de Transportes (EPT), que terão rotas especiais, linhas extras e horários ampliados, inclusive durante a madrugada. Em caso de mal-estar, perda de documentos ou outras ocorrências, os frequentadores podem procurar as equipes de apoio ou a viatura mais próxima. O Centro Integrado de Operações de Segurança Pública (CIOSP) também estará disponível pelo telefone e WhatsApp (21) 96809-1516. Operação integrada O planejamento para os quatro dias de festa reúne diferentes serviços municipais e forças de segurança. A estrutura contará com monitoramento por torres, unidades móveis de atendimento, reforço na iluminação pública e postos médicos nos polos, além de equipes extras nos hospitais. Também haverá Tendas Lilás na Barra de Maricá e em Araçatiba, com orientação e acolhimento às mulheres. As áreas reservadas às pessoas com deficiência terão acompanhamento, enquanto as equipes de Trânsito atuarão nas interdições e no ordenamento viário.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Vai viajar no Réveillon? Aprenda 5 truques do Android para evitar perrengues — Minha Operadora",
+          "url": "https://www.minhaoperadora.com.br/2026/12/vai-viajar-no-reveillon-aprenda-5-truques-do-android-para-evitar-perrengues.html",
+          "dominio": "minhaoperadora.com.br",
+          "data": "Fri, 25 Dec 2026 19:21:40 GMT",
+          "trecho": "O Minha Operadora não iria deixar você na mão! Por isso, separamos cinco dessas dicas especiais e explicamos a seguir. Dá uma olhada! 1. Mantenha o celular apto a receber alertas de emergência Para iniciar a nossa lista, um truque básico de todo viajante: informação útil acessível a qualquer momento. Procure saber de que forma funciona no seu smartphone, mas mantenha o smartphone apto a receber alertas de emergência da região para onde você vai viajar. [...] Nisso estão incluídos alertas de temporal, quedas de energia, quedas bruscas no nível de umidade, etc. É sempre importante ter ciência do que está acontecendo à sua volta, sobretudo se você vai viajar com crianças e/ou idosos. Fica a dica! 2. Deixe o SOS de emergência ativado Desconhecido de muitas pessoas, o SOS de Emergência é uma verdadeira ferramenta de sobrevivência em situações de risco. [...] Para ativá-lo basta ir em Configur",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "BPRE da PMCE reforça fiscalização nas rodovias estaduais durante a Operação Réveillon 2027 - Polícia Militar",
+          "url": "https://www.pm.ce.gov.br/2026/12/30/bpre-da-pmce-reforca-fiscalizacao-nas-rodovias-estaduais-durante-a-operacao-reveillon-2027",
+          "dominio": "pm.ce.gov.br",
+          "data": "Wed, 30 Dec 2026 15:08:39 GMT",
+          "trecho": "BPRE da PMCE reforça fiscalização nas rodovias estaduais durante a Operação Réveillon 2027 30 de dezembro de 2026 - 12:08 A PMCE orienta os condutores a realizarem a revisão dos veículos antes de viajar, respeitarem os limites de velocidade, utilizarem o cinto de segurança, não utilizarem o celular ao volante e, principalmente, não dirigirem após consumir bebidas alcoólicas. A atenção e a responsabilidade de cada motorista são fundamentais para que as comemorações de fim de ano ocorram com segurança. Assessoria de Comunicação da PMCE",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Réveillon na praia: veja como proteger seu celular durante os shows da virada",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaTZ0TnhpTENGWDR4OWwwbENQQ0p6cEJuSFlzc1ZoRnFnbWN5bm14TmRTYktqS1hPSzJuWThZVmVHV29lOXRiNzBZYk1VY1ByZjU3R3lqZHVDbkRJODhPYVZVU3RrNFBZUkxZWUUyRmFQQlRoR18tN3hLSV9hc0JUYTktVFFwdHFiZl9QWW9VVGVTVGpWX3NjQ3c5RzNrQXpfTjRMVFBRc3NxYTZiTlJGS2JuZzlFWkxldGsxY1NHNlZYaEtURnkwOW1WOUwyUWhxZHZ3QkhodVZwazhQS2pBakVn?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2026-12-31",
+          "trecho": "Réveillon na praia: veja como proteger seu celular durante os shows da virada",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "O perigo não começa à meia-noite: como proteger seu pet durante o Réveillon",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT2ZPY1p3U3BiZjNtM1YtWEFZT3lURk9keWR5cW9qNEhhaUNvdFB5WEFHRThOSjZLdXd2MnF6M2FCVjhGLUVaclhpbzZhekFNYl9iWktfYVh2OFFVWTYzaHZjVHFFczN6R19GblRzbUhwMEdKLWRuVGFuUTVMNXMwRjdBUlRXMlotcEIwaTZtc002UQ?oc=5",
+          "dominio": "tribunadejundiai.com.br",
+          "data": "2026-12-29",
+          "trecho": "O perigo não começa à meia-noite: como proteger seu pet durante o Réveillon",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "EUA orientam americanos a deixar Cuba após ataque",
+      "veiculo": "g1 Mundo",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/31/eua-orientam-americanos-a-deixar-cuba-apos-ataque.ghtml",
+      "assunto": "EUA orientam americanos a deixar Cuba após ataque",
+      "editoria": "mundo",
+      "nota": 9,
+      "violencia": true,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Departamento de Estado dos EUA elevou o alerta de viagem para Cuba para o nível 3, recomendando que americanos reconsiderem viagens após um ataque militar dos EUA na ilha.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "CNN Brasil",
+              "movimentoeconomico.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A Embaixada dos Estados Unidos em Havana orientou cidadãos americanos a permanecerem onde estão e manterem um perfil discreto devido ao aumento das tensões.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "CNN Brasil",
+              "Terra",
+              "movimentoeconomico.com.br"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O presidente Donald Trump afirmou que os EUA realizaram um ataque de precisão contra instalações militares e um estaleiro naval em Havana para eliminar um programa de drones e mísseis.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "CNN Brasil",
+              "Terra"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O presidente cubano, Miguel Díaz-Canel, repudiou a operação, classificando-a como uma agressão injustificada, e afirmou que deixou uma pessoa ferida.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "CNN Brasil"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "O governo dos Estados Unidos elevou o alerta de viagem para Cuba para o nível 3, recomendando que cidadãos americanos reconsiderem visitas ao país e permaneçam onde estão após um ataque aéreo militar contra Havana na segunda-feira.",
+        "ressalvas": "Nenhuma ressalva relevante.",
+        "lados": "Os Estados Unidos sustentam que o ataque destruiu armas ofensivas e drones que ameaçavam a segurança nacional americana. Cuba condena o bombardeio como uma agressão não justificada que viola o direito internacional, afirmando que o país não possui armas ofensivas contra os EUA.",
+        "data_do_fato": "28/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, amplamente confirmada por múltiplas fontes confiáveis com detalhes precisos sobre o alerta de viagem e o ataque militar.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Governo dos EUA recomenda que americanos 'reconsiderem' viagem a Cuba após ataque | G1",
+          "url": "https://g1.globo.com/mundo/noticia/2026/12/29/governo-dos-eua-recomenda-que-americanos-reconsiderem-viagem-a-cuba-apos-ataque.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Tue, 29 Dec 2026 04:39:41 GMT",
+          "trecho": "Adicionar O Departamento de Estado dos EUA elevou seu alerta de viagem para Cuba para o nível 3 nesta segunda-feira (28), recomendando aos americanos que reconsiderem seus planos de visita, devido à instabilidade, criminalidade e fornecimento instável de energia elétrica. O segundo nível mais alto de alerta do departamento, em uma escala de quatro níveis, também citou a proibição de viagens turísticas dos EUA a Cuba. [...] Como foi o ataque \"Por decisão minha, as Forças Armadas dos Estados Unidos e o Comando Sul lançaram um ataque de precisão contra Cuba para eliminar seu programa de drones e mísseis ofensivos. (...) Cuba não pode acumular e armazenar armas poderosas sem sofrer retaliações ou consequências\", afirmou Trump na Truth Social. ➡️O último ataque armado contra Cuba patrocinado pelos Estados Unidos foi a Invasão da Baía dos Porcos, em abril de 1961, durante o governo do presiden",
+          "completo": "O presidente dos Estados Unidos, Donald Trump, concede uma entrevista coletiva em Mar-a-Lago após os EUA atacarem instalações militares e destruírem drones de ataque em Havana, capital de Cuba — Foto: Eric Lee/Reuters Adicione o g1 aos Favoritos do Google Adicionar O Departamento de Estado dos EUA elevou seu alerta de viagem para Cuba para o nível 3 nesta segunda-feira (28), recomendando aos americanos que reconsiderem seus planos de visita, devido à instabilidade, criminalidade e fornecimento instável de energia elétrica. O segundo nível mais alto de alerta do departamento, em uma escala de quatro níveis, também citou a proibição de viagens turísticas dos EUA a Cuba. A decisão do governo norte-americano foi tomada após um ataque dos EUA contra a ilha da América Central. Trump anunciou em suas redes sociais na madrugada de segunda o bombardeio contra Cuba. Ele prometeu ataques mais amplos e \"severos\" contra o país em caso de retaliação. Segundo Trump, uma ação militar como a desta segunda \"era necessária há muito tempo por outros presidentes\". \"Cuba era, há muitos e muitos anos, o pior e mais violento lugar. (...) Esse não era um perigo remoto e teórico, a milhares de quilômetros de distância\", disse. Entenda os três pilares que sustentam o poder em Cuba Entenda os três pilares que sustentam o poder em Cuba Como foi o ataque Trump anunciou o ataque ainda durante a madrugada em sua rede social. Na declaração, ele afirmou que a operação envolveu \"ataques aéreos de precisão\" contra uma instalação militar e um estaleiro naval no porto de Havana, realizada por jatos F-35 do Comando Sul das Forças Armadas dos EUA. Ao todo, 32 bombas foram lançadas. \"Por decisão minha, as Forças Armadas dos Estados Unidos e o Comando Sul lançaram um ataque de precisão contra Cuba para eliminar seu programa de drones e mísseis ofensivos. (...) Cuba não pode acumular e armazenar armas poderosas sem sofrer retaliações ou consequências\", afirmou Trump na Truth Social. ➡️O último ataque armado contra Cuba patrocinado pelos Estados Unidos foi a Invasão da Baía dos Porcos, em abril de 1961, durante o governo do presidente John F. Kennedy. A invasão fracassou. O presidente de Cuba, Miguel Díaz-Canel, repudiou a operação dos EUA, que classificou como covarde. Segundo ele, o ataque foi limitado e deixou uma pessoa ferida. Díaz-Canel afirmou ainda que buscará evitar uma escalada militar contra Washington, mas assegurou que o Exército cubano está de prontidão. \"O Governo Revolucionário agiu com firmeza, responsabilidade e prudência para não dar pretextos a uma escalada militar, mas advertiu os Estados Unidos de que responderá com força a qualquer agressão, no exercício do direito à legítima defesa, previsto no direito internacional\". \"As Forças Armadas Revolucionárias estão em completa prontidão para o combate, preparadas para repelir qualquer agressão\". Miguel Díaz-Canel discursa em ato em frente à embaixada dos EUA em Havana, nesta segunda-feira (28) — Foto: YAMIL LAGE / AFP O que Trump alegou? Trump disse que o objetivo foi eliminar o programa cubano de drones e mísseis que, segundo ele, representava uma ameaça à segurança nacional dos EUA. Segundo ele, as instalações atingidas eram utilizadas pelo governo cubano para construir, montar e testar drones de ataque aéreos e anfíbios. \"Todas as armas ofensivas, que eram muitas, foram eliminadas e destruídas\", acrescentou. Uma foto divulgada pela agência de notícias AFP mostrou uma grande coluna de fumaça subindo sobre uma instalações militar no porto da capital cubana na madrugada de segunda, após o ataque dos EUA. (Veja abaixo) Em entrevista ao jornal \"The New York Times\", o líder norte-americano frisou que tropas terrestres não foram utilizadas contra a ilha caribenha na operação militar desta segunda . Cuba confirmou que instalações no porto de Havana foram atacadas pelos EUA e chamou o bombardeio de \"agressão não justificada e flagrante violação da lei internacional e da cartilha da ONU\". Outros países também repudiaram o ataque. O secretário de Guerra dos EUA, Pete Hegseth, disse que o ataque teve como alvo drones de ataque aéreos e marítimos. Ele compartilhou em suas redes sociais imagens do que seriam drones armazenados em galpões. Segundo ele, os equipamentos representavam uma ameaça aos EUA. \"Os ataques cirúrgicos desta noite a um estaleiro naval em Havana, Cuba, destruíram armas ofensivas, especificamente drones de ataque aéreos e marítimos, que ameaçavam os Estados Unidos\", declarou. \\ Reportagem em atualização",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "\"Cenário complexo\": Embaixada dos EUA pede que americanos em Cuba se refugiem em casa | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/cenario-complexo-embaixada-dos-eua-pede-que-americanos-em-cuba-se-refugiem-em-casa",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Mon, 28 Dec 2026 13:11:10 GMT",
+          "trecho": "\"Cenário complexo\": Embaixada dos EUA pede que americanos em Cuba se refugiem em casa Ataque ocorreu na madrugada desta segunda (28) Trump afirmou que o ataque tinha como objetivo eliminar o \"programa ofensivo de drones e mísseis\" de Cuba. Mundo reage após ataque dos EUA contra Cuba; veja declarações de líderes e países \"Nosso ataque a Cuba foi completamente bem-sucedido, e todas as armas ofensivas, que eram muitas, foram eliminadas e destruídas\", escreveu Trump em uma publicação nas redes sociais. [...] Ele disse ao Wall Street Journal nesta segunda-feira que não espera novos ataques. O porto de Havana fica a apenas 90 milhas (cerca de 145 quilômetros) da costa da Flórida. O secretário de Defesa, Pete Hegseth, afirmou que o ataque foi realizado por caças F-35 americanos. Segundo autoridades dos Estados Unidos, a operação partiu de fora do espaço aéreo cubano. O presidente cubano, Miguel",
+          "completo": "\"Cenário complexo\": Embaixada dos EUA pede que americanos em Cuba se refugiem em casa Órgão pede que, diante do aumento das tensões em Cuba, todos os cidadãos americanos no país devem permanecer onde estão e evitar serem vistos A Embaixada dos Estados Unidos em Havana está orientando todos os cidadãos americanos em Cuba a permanecerem onde estão , alertando que o cenário de segurança é “complexo” e pode “mudar rapidamente” . “Diante do aumento das tensões em Cuba, todos os cidadãos americanos no país devem permanecer onde estão e evitar serem vistos”, informou a embaixada na rede social X. A publicação orientou os cidadãos americanos a evitarem aglomerações e manifestações, e a “manterem um perfil discreto” . A Embaixada também recomenda que os cidadãos mantenham seus documentos de viagem em dia. Os serviços consulares de rotina não estão disponíveis; americanos que precisarem de assistência de emergência podem entrar em contato com a embaixada por telefone ou e-mail. Ataque ocorreu na madrugada desta segunda (28) Moradores de Havana disseram à CNN que foram acordados por várias explosões fortes nas primeiras horas desta segunda-feira (28), depois que os Estados Unidos lançaram o que o presidente Donald Trump chamou de \"ataque de precisão contra Cuba\". Trump afirmou que o ataque tinha como objetivo eliminar o \"programa ofensivo de drones e mísseis\" de Cuba. Mundo reage após ataque dos EUA contra Cuba; veja declarações de líderes e países \"Nosso ataque a Cuba foi completamente bem-sucedido, e todas as armas ofensivas, que eram muitas, foram eliminadas e destruídas\", escreveu Trump em uma publicação nas redes sociais. Trump afirmou que o ataque tinha como objetivo destruir as capacidades cubanas de drones e mísseis para proteger os Estados Unidos. \"Destruímos a instalação militar e o estaleiro naval no porto de Havana, onde o regime cubano vinha construindo, montando e testando vários drones de ataque, tanto anfíbios quanto aéreos, que poderiam ameaçar diretamente os Estados Unidos\", afirmou Trump. Ele disse ao Wall Street Journal nesta segunda-feira que não espera novos ataques. O porto de Havana fica a apenas 90 milhas (cerca de 145 quilômetros) da costa da Flórida. O secretário de Defesa, Pete Hegseth, afirmou que o ataque foi realizado por caças F-35 americanos . Segundo autoridades dos Estados Unidos, a operação partiu de fora do espaço aéreo cubano. O presidente cubano, Miguel Díaz-Canel, condenou os ataques americanos contra Havana e os classificou como \"injustificados\" . \"Cuba não adquiriu nem desenvolveu armas ofensivas para atacar o território dos Estados Unidos e não fará isso no futuro\", afirmou em uma publicação nas redes sociais. \"As Forças Armadas Revolucionárias estão totalmente prontas para o combate e preparadas para repelir qualquer agressão\", acrescentou. O vice-ministro das Relações Exteriores de Cuba, Carlos Fernández de Cossio, um dos primeiros integrantes do governo a reagir aos ataques, demonstrou resistência ao escrever no X: \"Pátria ou morte, venceremos!\" O Ministério das Comunicações de Cuba afirmou que o ataque \"viola o direito internacional\" e pediu respeito à soberania do país. Os Estados Unidos alertaram Cuba contra qualquer retaliação e disseram às autoridades cubanas que, neste momento, não estão previstos novos ataques, a menos que Cuba reaja. \"Se Cuba realizar qualquer ação ofensiva contra os Estados Unidos, um ataque muito mais poderoso e severo será lançado contra o país\", advertiu Trump.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "EUA orientam americanos a reconsiderar viagens a Cuba devido à instabilidade | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/eua-orientam-americanos-a-reconsiderar-viagens-a-cuba-devido-a-instabilidade",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Tue, 29 Dec 2026 05:46:35 GMT",
+          "trecho": "EUA orientam americanos a reconsiderar viagens a Cuba devido à instabilidade Em meio ao ataque, Departamento de Estado americano elevou o nível de alerta em relação às visitas ao país para o nível três, o segundo mais alto Timothy Sim, da Reuters Departamento de Estado dos EUA em Washington [...] O Departamento de Estado dos EUA elevou, na noite de segunda-feira (28), o nível de alerta para viagens a Cuba para o Nível 3, recomendando que os americanos reconsiderem seus planos de visitar o país. A orientação baseia-se em fatores como instabilidade, criminalidade e o fornecimento instável de energia elétrica. O alerta — o segundo mais alto em uma escala de quatro níveis — também menciona a proibição imposta pelos EUA a viagens de turismo para Cuba. [...] O presidente Donald Trump afirmou que aeronaves militares americanas bombardearam instalações militares em Havana, capital de Cuba, na ma",
+          "completo": "EUA orientam americanos a reconsiderar viagens a Cuba devido à instabilidade Em meio ao ataque, Departamento de Estado americano elevou o nível de alerta em relação às visitas ao país para o nível três, o segundo mais alto Timothy Sim, da Reuters Departamento de Estado dos EUA em Washington O Departamento de Estado dos EUA elevou, na noite de segunda-feira (28), o nível de alerta para viagens a Cuba para o Nível 3, recomendando que os americanos reconsiderem seus planos de visitar o país. A orientação baseia-se em fatores como instabilidade, criminalidade e o fornecimento instável de energia elétrica. O alerta — o segundo mais alto em uma escala de quatro níveis — também menciona a proibição imposta pelos EUA a viagens de turismo para Cuba. O presidente Donald Trump afirmou que aeronaves militares americanas bombardearam instalações militares em Havana, capital de Cuba, na madrugada de segunda-feira, com o objetivo de destruir drones e outros armamentos. Trump declarou que o país — governado por um regime comunista e adversário de longa data dos EUA — representava uma \"ameaça direta\" aos Estados Unidos. O presidente cubano, Miguel Díaz-Canel, afirmou que Cuba não possui armas ofensivas destinadas a atacar o território americano e classificou a justificativa de Trump como um pretexto difamatório para uma agressão militar.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "EUA pedem que seus cidadãos em Cuba permaneçam onde estão e fora de vista",
+          "url": "https://www.terra.com.br/noticias/mundo/eua-pedem-que-seus-cidadaos-em-cuba-permanecam-onde-estao-e-fora-de-vista,763a28131a8e28ccbff4c8faf8918bfe8owexnxh.html",
+          "dominio": "terra.com.br",
+          "data": "Mon, 28 Dec 2026 13:04:50 GMT",
+          "trecho": "EUA pedem que seus cidadãos em Cuba permaneçam onde estão e fora de vista O governo dos Estados Unidos recomendou que seus cidadãos em Cuba permaneçam onde estão e fora de vista, após o presidente Donald Trump declarar que aviões norte-americanos bombardearam alvos militares em Havana. Em alerta de segurança oficial, a embaixada justificou a medida afirmando que o cenário no país caribenho tornou-se altamente tenso, complexo e imprevisível, exigindo cautela imediata devido ao risco de mudanças rápidas na situação local. [...] O ‌governo dos Estados Unidos instou todos os cidadãos norte-americanos em Cuba a ⁠permanecer onde ‌estão e fora de vista, ‌depois que ‌o presidente ⁠norte-americano, Donald Trump, afirmou, nesta segunda-feira, que aviões de guerra dos ‌EUA bombardearam instalações ‌militares em ⁠Havana, ⁠capital de Cuba. [...] \"Dadas ⁠as tensões ‌elevadas ‌em Cuba, todos os cidadão",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Após ataque, EUA eleva para nível 3 alerta de segurança para viagens a Cuba",
+          "url": "https://movimentoeconomico.com.br/internacional/2026/12/29/apos-ataque-eua-eleva-para-nivel-3-alerta-de-seguranca-para-viagens-a-cuba",
+          "dominio": "movimentoeconomico.com.br",
+          "data": "Tue, 29 Dec 2026 15:32:24 GMT",
+          "trecho": "EUA elevam alerta para viagens a Cuba A nova orientação recomenda que cidadãos dos Estados Unidos reconsiderem viagens à ilha. O comunicado menciona fatores como instabilidade, criminalidade, problemas no fornecimento de energia elétrica e restrições impostas pelo próprio governo norte-americano às atividades turísticas no país. O nível 2, que recomenda maior cautela aos viajantes, estava em vigor desde maio de 2025. A mudança ocorre em um momento de agravamento das relações diplomáticas e militares entre os dois países. [...] A Embaixada dos Estados Unidos em Havana também emitiu um alerta de segurança recomendando que cidadãos norte-americanos permaneçam em suas residências, evitem manifestações e aglomerações e mantenham planos de emergência. Os serviços consulares de rotina foram suspensos até 1º de janeiro de 2027, enquanto os atendimentos emergenciais continuam disponíveis.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Ataques em Cuba cancelam voos internacionais.",
+    "gancho_tela": "Voos para Cuba cancelados",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Companhias aéreas cancelaram voos para Havana. A decisão ocorre após restrições impostas pelos Estados Unidos no espaço aéreo cubano. A American Airlines cancelou todos os voos de e para o país, enquanto a Agência da União Europeia recomendou evitar a região.",
+        "tela": "Voos para Havana cancelados",
+        "editoria": "mundo",
+        "destaque": "Havana",
+        "imagens": [
+          "airplane at airport runway",
+          "control tower aviation"
+        ],
+        "imagem_ia": "an airplane parked at an airport boarding gate under bright daylight, modern terminal window in the foreground",
+        "imagem_mostra": "avião comercial em aeroporto internacional",
+        "imagem_evita": "helicóptero militar, caça a jato",
+        "contexto": "após restrições no espaço aéreo",
+        "imagem_prompt": "airplane at airport runway"
+      },
+      {
+        "noticia": 2,
+        "fala": "E no bolso: a contribuição previdenciária do Microempreendedor Individual vai subir para oitenta e sete reais e quinze centavos em dois mil e vinte e sete. O valor acompanha o reajuste do salário mínimo. O limite anual de faturamento passará para cento e dez mil reais.",
+        "tela": "MEI: nova taxa em 2027",
+        "editoria": "economia",
+        "destaque": "R$ 87,15",
+        "imagens": [
+          "brazilian real banknotes",
+          "calculator and money bills"
+        ],
+        "imagem_ia": "a close up of brazilian real banknotes and a calculator on a wooden desk, soft office lighting",
+        "imagem_mostra": "cédulas de real e calculadora no Brasil",
+        "imagem_evita": "dólar, euro, notas estrangeiras",
+        "contexto": "novo valor da contribuição mensal em 2027",
+        "imagem_prompt": "brazilian real banknotes"
+      },
+      {
+        "noticia": 4,
+        "fala": "No esporte: especialistas recomendam cuidados com a hidratação e atenção aos limites do corpo durante o calor intenso na Corrida de São Silvestre, em São Paulo. A Defesa Civil orienta manter hidratação constante e procurar atendimento em caso de mal-estar.",
+        "tela": "Calor na São Silvestre",
+        "editoria": "saúde e ciência",
+        "destaque": "São Silvestre",
+        "imagens": [
+          "marathon runners in street",
+          "running race hot weather"
+        ],
+        "imagem_ia": "runners on a city street in Brazil during a sunny day, drinking water from plastic cups, wide angle lens",
+        "imagem_mostra": "corredores de rua sob sol forte em São Paulo",
+        "imagem_evita": "competição de inverno, neve, pista coberta",
+        "contexto": "cuidados com hidratação no calor intenso",
+        "imagem_prompt": "marathon runners in street"
+      }
+    ],
+    "titulo": "Voos para Cuba cancelados após restrições | Giro 60",
+    "descricao": "Companhias aéreas cancelam voos para Havana, MEI terá novo valor em dois mil e vinte e sete e cuidados na São Silvestre.",
+    "pergunta": "Você vai participar de alguma corrida de rua? 👇",
+    "hashtags": [
+      "cuba",
+      "mei",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 62,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-31T08:37:27.327Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-31T08:40:47.376Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2026-12-31T08:41:03.659Z",
+      "acao": "revisor: aprovar depois de 1 correção(ões)"
+    },
+    {
+      "ts": "2026-12-31T08:41:03.662Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-31T08:41:03.662Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 1,
+    "passos": [
+      "ajustar (6 problemas)",
+      "aprovar"
+    ],
+    "em": "2026-12-31T08:41:03.659Z"
+  },
+  "versao": 2,
+  "redator": {
+    "corrigiu": [],
+    "recusou": [],
+    "barrou": [],
+    "avisos": [],
+    "em": "2026-12-31T08:41:03.659Z",
+    "vez": 1
+  },
+  "aprovada_em": "2026-12-31T08:41:03.662Z",
+  "producao_pedida": "2026-12-31T08:41:03.662Z"
+}
