@@ -1,7 +1,7 @@
 {
   "id": "G270101-2",
   "criada_em": "2027-01-01T18:37:15.321Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "noite",
@@ -841,6 +841,18 @@
     {
       "ts": "2027-01-01T18:39:39.918Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2027-01-01T18:44:37.764Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2027-01-01T18:44:37.769Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2027-01-01T18:44:37.772Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -865,5 +877,42 @@
     "vez": 1
   },
   "aprovada_em": "2027-01-01T18:39:39.918Z",
-  "producao_pedida": "2027-01-01T18:39:39.918Z"
+  "producao_pedida": "2027-01-01T18:39:39.918Z",
+  "estilo": "natural",
+  "video": {
+    "produzido_em": "2027-01-01T18:44:37.764Z",
+    "duracao": 55.166667,
+    "tamanho_mb": 3.4,
+    "file_id": "BAACAgEAAxkDAAIBkWs39BRjrNqgV9hbp3zfUVW5dRDUAAKECgACVYHARY_ln0nkssGKPQQ",
+    "telegram_msg": 401,
+    "prompts": [
+      "london street view uk"
+    ],
+    "minutos_producao": 2.9,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-pulso.mp3",
+      "id": "propria-pulso",
+      "titulo": "Pulso — eletrônico, baixo pulsando, bumbo reto (110 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      []
+    ],
+    "creditos": [],
+    "aprovado_em": "2027-01-01T18:44:37.769Z"
+  },
+  "mensagens": [
+    401
+  ],
+  "revisor_agendar": "2027-01-01T18:44:37.772Z"
 }
