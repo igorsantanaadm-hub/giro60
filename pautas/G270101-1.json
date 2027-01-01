@@ -1,0 +1,755 @@
+{
+  "id": "G270101-1",
+  "criada_em": "2027-01-01T08:37:14.275Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2027-01-01T10:30:00.000Z",
+    "largada": "2027-01-01T08:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2027-01-01T17:37:14.275Z",
+  "tema": "Novo salário mínimo de R$ 1.743 muda regras de benefícios · LCI e LCA passam a pagar Imposto de Renda a partir desta sexta · Especialistas alertam sobre risco de choque térmico ao nadar",
+  "noticias": [
+    {
+      "manchete": "Salário mínimo de R$ 1.743 passa a valer: o que muda no INSS, PIS/Pasep e outros benefícios",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/economia/noticia/2027/01/01/salario-minimo-o-que-muda.ghtml",
+      "assunto": "Novo salário mínimo de R$ 1.743 muda regras de benefícios",
+      "editoria": "economia",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O salário mínimo de 2027 passa a ser de R$ 1.743 a partir de 1º de janeiro, conforme o Decreto nº 13.219.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "independentes": 9,
+            "oficial": false,
+            "veiculos": [
+              "jhonnycazoni.com",
+              "Globo",
+              "paranashop.com.br",
+              "kallmaxgomes.com.br",
+              "imprensa24h.com.br",
+              "Folha",
+              "SBT News",
+              "portelaonline.com.br",
+              "t.co"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O reajuste do salário mínimo representa um aumento de R$ 122 em relação ao valor de R$ 1.621 de 2026, equivalente a cerca de 7,5%.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "jhonnycazoni.com",
+              "Globo",
+              "paranashop.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O piso dos benefícios do INSS, como aposentadorias, pensões e o BPC/Loas, passa a ter o valor mínimo de R$ 1.743 por mês.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              8
+            ],
+            "independentes": 7,
+            "oficial": false,
+            "veiculos": [
+              "jhonnycazoni.com",
+              "Globo",
+              "paranashop.com.br",
+              "kallmaxgomes.com.br",
+              "imprensa24h.com.br",
+              "Folha",
+              "portelaonline.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A contribuição previdenciária básica mensal do MEI (5% do salário mínimo) passa para R$ 87,15.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Globo",
+              "paranashop.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O decreto fixa o salário mínimo diário em R$ 58,10.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Globo",
+              "paranashop.com.br",
+              "imprensa24h.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O salário mínimo nacional passa a valer R$ 1.743 a partir de 1º de janeiro de 2027, alterando o piso de benefícios do INSS e o valor de referência para diversas categorias.",
+        "ressalvas": "O reajuste do mínimo não se aplica integralmente de forma automática para quem recebe acima do piso previdenciário.",
+        "lados": "",
+        "data_do_fato": "01/01/2027",
+        "veredito": "PASSA",
+        "motivo": "O fato central sobre o novo salário mínimo de R$ 1.743 e suas repercussões está amplamente confirmado por múltiplas fontes oficiais e jornalísticas.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Salário mínimo 2027 de R$ 1.743: o que muda nos benefícios",
+          "url": "https://jhonnycazoni.com/blog/salario-minimo-1743-2027-beneficios-atelados",
+          "dominio": "jhonnycazoni.com",
+          "data": "Sat, 26 Dec 2026 11:03:09 GMT",
+          "trecho": "Salário mínimo 2027 de R$ 1.743: o que muda nos benefícios O salário mínimo de 2027 será de R$ 1.743, conforme confirmado pelo Ministério do Planejamento e Orçamento em 11 de dezembro de 2026. O valor sobe R$ 122 em relação aos R$ 1.621 de 2026, um reajuste de cerca de 7,5%. O valor ainda será oficializado por decreto, mas é ele que já serve de referência para os benefícios e para o orçamento do ano que vem. [...] O mínimo não mexe só no salário de quem ganha o piso. Ele é a referência de uma série de benefícios e pagamentos — e é aí que o reajuste pesa no bolso de milhões de brasileiros. O que passa a valer R$ 1.743 O piso dos benefícios do INSS acompanha o mínimo: aposentadorias, pensões por morte, auxílios e o BPC/Loas, pago a idosos e pessoas com deficiência de baixa renda, passam a ter como valor mínimo R$ 1.743 por mês. Quem recebe o piso do INSS sente o reajuste já no pagamento de",
+          "completo": "Voltar ao blog Finanças Pessoais Salário mínimo 2027 de R$ 1.743: o que muda nos benefícios O salário mínimo de 2027 será de R$ 1.743, conforme confirmado pelo Ministério do Planejamento e Orçamento em 11 de dezembro de 2026. O valor sobe R$ 122 em relação aos R$ 1.621 de 2026, um reajuste de cerca de 7,5%. O valor ainda será oficializado por decreto, mas é ele que já serve de \\[…] Notas de real brasileiro de R$ 2 e R$ 50 O salário mínimo de 2027 será de R$ 1.743, conforme confirmado pelo Ministério do Planejamento e Orçamento em 11 de dezembro de 2026. O valor sobe R$ 122 em relação aos R$ 1.621 de 2026, um reajuste de cerca de 7,5%. O valor ainda será oficializado por decreto, mas é ele que já serve de referência para os benefícios e para o orçamento do ano que vem. O mínimo não mexe só no salário de quem ganha o piso. Ele é a referência de uma série de benefícios e pagamentos — e é aí que o reajuste pesa no bolso de milhões de brasileiros. O que passa a valer R$ 1.743 O piso dos benefícios do INSS acompanha o mínimo: aposentadorias, pensões por morte, auxílios e o BPC/Loas, pago a idosos e pessoas com deficiência de baixa renda, passam a ter como valor mínimo R$ 1.743 por mês. Quem recebe o piso do INSS sente o reajuste já no pagamento de janeiro. O seguro-desemprego também usa o mínimo como piso: nenhuma parcela pode ser menor que R$ 1.743. E o abono salarial PIS/Pasep, que começa a ser pago em fevereiro de 2027, tem como teto exatamente um salário mínimo — quem trabalhou os 12 meses de 2025 recebe R$ 1.743. O que o reajuste não muda sozinho Nem todo valor atrelado ao mínimo sobe na mesma proporção de forma automática. O teto do seguro-desemprego, por exemplo, é calculado por faixas sobre a média salarial do trabalhador, e só o piso é garantido em R$ 1.743. Já contribuições e limites que usam o mínimo como base — como a contribuição do MEI, que é de 5% do salário mínimo — sobem junto: a guia mensal do MEI passa de cerca de R$ 81 para cerca de R$ 87. Também vale lembrar que o reajuste do mínimo não é aumento real garantido para todo mundo: ele repõe a inflação e incorpora o crescimento da economia, mas o poder de compra depende de quanto os preços sobem em 2027. Com o IPCA-15 fechando 2026 em 5,08% no acumulado de 12 meses, acima do teto da meta, a inflação segue como o principal risco para o bolso. O que fazer com o reajuste. Para quem recebe o piso, o aumento de R$ 122 por mês soma R$ 1.464 no ano. A melhor forma de aproveitar é tratar esse valor como renda nova: quitar uma dívida cara, completar a reserva de emergência ou começar um investimento automático, antes que o dinheiro se perca no consumo do dia a dia. Para aplicar na sua vida financeira Antes de escolher um título, um ativo ou o destino de uma receita, vale enxergar quanto da sua renda realmente sobra. No e-book Renda Não É Patrimônio eu mostro esse passo anterior: o Raio-X Financeiro, o mês que realmente custa e o destino da margem. São sete capítulos, exercícios e um plano de 90 dias. Conteúdo educativo. Não é recomendação de investimento.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Salário mínimo 2027: Novo valor de R$ 1.743 é oficializado | Rede globo",
+          "url": "https://redeglobo.globo.com/rpc/noticia/salario-minimo-2027-novo-valor-sera-de-r-1743-em-janeiro-veja-o-que-muda.ghtml",
+          "dominio": "redeglobo.globo.com",
+          "data": "Mon, 28 Dec 2026 13:10:24 GMT",
+          "trecho": "O que muda com o aumento do salário mínimo em 2027? O novo valor serve de referência para diferentes benefícios trabalhistas, previdenciários e sociais. Aposentados e pensionistas que recebem um salário mínimo passarão a receber R$ 1.743. Para quem recebe acima do piso nacional, o reajuste segue regras próprias, considerando a inflação medida pelo INPC. Portanto, o aumento não será necessariamente de 7,5% para todos os beneficiários. [...] O Benefício de Prestação Continuada, destinado a idosos com 65 anos ou mais e pessoas com deficiência que atendem aos critérios legais, também será de R$ 1.743 mensais. O benefício é vinculado ao salário mínimo nacional e não exige contribuição prévia ao INSS, mas depende do cumprimento dos critérios de acesso. [...] O reajuste também altera o valor mínimo do seguro-desemprego, que não poderá ser inferior a R$ 1.743 em 2027. O valor recebido por cada t",
+          "completo": "Com reajuste de 7,5%, o salário mínimo 2027 passa para R$ 1.743 em janeiro, elevando também aposentadorias do INSS, BPC e a contribuição mensal dos MEIs. — Foto: Magnific/gavergani Adicione o Rede Globo aos Favoritos do Google Adicionar O salário mínimo de 2027 será de R$ 1.743 , um aumento de R$ 122 em relação ao valor de R$ 1.621, pago em 2026. O reajuste de aproximadamente 7,5% começa a valer em 1º de janeiro de 2027 em todo o Brasil, incluindo o Paraná. O novo valor foi oficializado pelo governo federal por meio do Decreto nº 13.219, publicado em 23 de dezembro de 2026, no Diário Oficial da União. Além de beneficiar trabalhadores que recebem o piso nacional, o aumento também altera valores de aposentadorias, pensões, Benefício de Prestação Continuada (BPC), seguro-desemprego e contribuições de microempreendedores individuais (MEIs). Qual será o valor do salário mínimo em 2027? Com o reajuste, o salário mínimo nacional passa de R$ 1.621 para R$ 1.743 mensais. O decreto também estabelece o valor de R$ 58,10 por dia e R$ 8,30 por hora a partir de janeiro . Em 16 de dezembro de 2027, o valor por hora passará a R$ 8,72, conforme as regras de jornada previstas na legislação. Quando o novo salário mínimo começa a ser pago? O novo salário mínimo entra em vigor no dia 1º de janeiro de 2027 . Para trabalhadores que recebem o salário mensal no início do mês seguinte, o primeiro pagamento com o reajuste será feito em fevereiro de 2027, referente ao trabalho realizado em janeiro. Já aposentados e pensionistas do INSS que recebem até um salário mínimo terão os pagamentos referentes a janeiro realizados entre 25 de janeiro e 5 de fevereiro de 2027, conforme o número final do benefício. Como é calculado o aumento do salário mínimo? O reajuste do salário mínimo considera dois fatores principais: - Inflação: a variação acumulada do Índice Nacional de Preços ao Consumidor (INPC), que foi de 4,89% nos 12 meses encerrados em novembro de 2026. - Crescimento da economia: o resultado do Produto Interno Bruto (PIB) de dois anos antes, com ganho real limitado a 2,5% pela legislação vigente. A combinação desses fatores resultou no novo salário mínimo de R$ 1.743 para 2027. A política de valorização busca preservar o poder de compra dos trabalhadores e permitir aumentos acima da inflação, respeitando os limites estabelecidos pelas regras fiscais. O que muda com o aumento do salário mínimo em 2027? O novo valor serve de referência para diferentes benefícios trabalhistas, previdenciários e sociais. Aposentados e pensionistas que recebem um salário mínimo passarão a receber R$ 1.743. Para quem recebe acima do piso nacional, o reajuste segue regras próprias, considerando a inflação medida pelo INPC. Portanto, o aumento não será necessariamente de 7,5% para todos os beneficiários. O Benefício de Prestação Continuada, destinado a idosos com 65 anos ou mais e pessoas com deficiência que atendem aos critérios legais, também será de R$ 1.743 mensais. O benefício é vinculado ao salário mínimo nacional e não exige contribuição prévia ao INSS, mas depende do cumprimento dos critérios de acesso. O reajuste também altera o valor mínimo do seguro-desemprego, que não poderá ser inferior a R$ 1.743 em 2027. O valor recebido por cada trabalhador depende da média salarial anterior à demissão e das faixas de cálculo estabelecidas pelo Ministério do Trabalho e Emprego. O abono salarial também é afetado pelo reajuste. Em 2027, trabalhadores que cumprirem os requisitos do programa poderão receber até R$ 1.743. O pagamento é proporcional à quantidade de meses trabalhados no ano-base. Para os microempreendedores individuais, a contribuição previdenciária básica mensal, equivalente a 5% do salário mínimo, passará de R$ 81,05 para R$ 87,15. Dependendo da atividade, ainda serão acrescentados os valores de ICMS e/ou ISS ao Documento de Arrecadação do Simples Nacional (DAS). Salário mínimo no Paraná: valor é diferente do piso regional? Sim. O Paraná possui um piso salarial regional, que é diferente do salário mínimo nacional. O valor de R$ 1.743 será válido em todo o Brasil a partir de janeiro de 2027. Já o piso regional paranaense atende determinadas categorias profissionais que não possuem piso definido em lei federal, convenção ou acordo coletivo. Em 2026, os valores do piso regional do Paraná variam de R$ 2.105,34 a R$ 2.407,90, conforme o grupo profissional. O valor do piso regional paranaense para 2027 ainda depende de definição específica. Portanto, o reajuste nacional não significa que todas as categorias do estado passarão a receber R$ 1.743. Salário mínimo passa a ser de R$ 1.743 a partir de janeiro de 2027 Salário mínimo passa a ser de R$ 1.743 a partir de janeiro de 2027",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "O que muda no Paraná em 2027: salário, MEI e imóveis | Paranashop",
+          "url": "https://www.paranashop.com.br/post/virou-o-ano-o-que-muda-para-o-paranaense-em-2027-29-12",
+          "dominio": "paranashop.com.br",
+          "data": "Wed, 30 Dec 2026 05:17:34 GMT",
+          "trecho": "Salário mínimo sobe para R$ 1.743 e alcança benefícios do INSS A mudança tem efeito direto para trabalhadores que recebem o piso nacional e para benefícios previdenciários e assistenciais vinculados a esse valor. Aposentadorias e pensões do INSS equivalentes a um salário mínimo passam a ter o piso de R$ 1.743. O Benefício de Prestação Continuada (BPC), pago a idosos com 65 anos ou mais e pessoas com deficiência que atendam aos critérios legais de renda e avaliação, também corresponde a um salário mínimo. [...] Há uma diferença importante para quem recebe acima do piso previdenciário: o reajuste de 7,53% não é aplicado automaticamente a todos os benefícios. Esses valores seguem o índice de correção previdenciária correspondente, enquanto o novo salário mínimo estabelece o valor mínimo mensal. O calendário de pagamento também merece atenção: o benefício referente a janeiro será depositado ",
+          "completo": "O calendário vira, mas algumas mudanças chegam junto com o primeiro dia do ano e mexem diretamente no bolso, na rotina dos pequenos negócios e na documentação de imóveis. Em 2027, o paranaense começa janeiro com novo salário mínimo nacional, teto maior para o Microempreendedor Individual (MEI) e a ampliação do Cadastro Imobiliário Brasileiro, conhecido popularmente como “CPF do imóvel”. No Paraná, também há uma reforma administrativa aprovada pela Assembleia Legislativa e um novo piso regional ainda à espera de definição. O guia reúne o que já está confirmado, o que começa a valer em 1º de janeiro e o que ainda exige acompanhamento oficial. A apuração foi atualizada em 29 de dezembro de 2026. A principal recomendação é separar mudanças já formalizadas em lei ou decreto de medidas cuja etapa final depende de publicação oficial. Salário mínimo sobe para R$ 1.743 e alcança benefícios do INSS O salário mínimo nacional passa de R$ 1.621 para R$ 1.743 a partir de 1º de janeiro de 2027. O reajuste é de R$ 122, equivalente a 7,53%, e foi oficializado pelo Decreto nº 13.219, publicado no Diário Oficial da União em 23 de dezembro. O valor diário corresponde a R$ 58,10. A mudança tem efeito direto para trabalhadores que recebem o piso nacional e para benefícios previdenciários e assistenciais vinculados a esse valor. Aposentadorias e pensões do INSS equivalentes a um salário mínimo passam a ter o piso de R$ 1.743. O Benefício de Prestação Continuada (BPC), pago a idosos com 65 anos ou mais e pessoas com deficiência que atendam aos critérios legais de renda e avaliação, também corresponde a um salário mínimo. Há uma diferença importante para quem recebe acima do piso previdenciário: o reajuste de 7,53% não é aplicado automaticamente a todos os benefícios. Esses valores seguem o índice de correção previdenciária correspondente, enquanto o novo salário mínimo estabelece o valor mínimo mensal. O calendário de pagamento também merece atenção: o benefício referente a janeiro será depositado no fim de janeiro e início de fevereiro, conforme o número final do benefício. Para quem trabalha com carteira assinada, o novo valor vale para o trabalho realizado a partir de janeiro. Na prática, o salário de janeiro costuma ser pago na folha de fevereiro. O reajuste também influencia o valor mínimo de benefícios como o seguro-desemprego, respeitadas as regras próprias de cálculo. MEI: limite anual sobe para R$ 110 mil em 2027 Os microempreendedores individuais terão um teto de faturamento maior no ano-calendário de 2027. A Lei Complementar nº 238, de 21 de outubro de 2026, estabeleceu limite de receita bruta anual de R$ 110 mil para o MEI em 2027. A regra representa uma ampliação em relação ao teto anterior de R$ 81 mil. Na média, o novo limite equivale a R$ 9.166,67 por mês, mas a referência legal é anual: o empreendedor precisa acompanhar a receita bruta acumulada no ano, e não tratar a média mensal como um teto isolado. Para quem abrir o MEI ao longo de 2027, o limite será proporcional, calculado em R$ 9.166,67 por mês de atividade, considerando frações de mês como mês inteiro. A mesma lei prevê limite de R$ 140 mil para o ano-calendário de 2028. Portanto, o valor de R$ 110 mil é específico para 2027. Receita bruta não é lucro: entram na conta as vendas e os serviços faturados pelo negócio, antes da dedução de despesas. O aumento do teto não elimina a necessidade de pagar o Documento de Arrecadação do Simples Nacional (DAS), entregar a declaração anual e respeitar as demais condições de enquadramento. Com o salário mínimo em R$ 1.743, a contribuição previdenciária básica do MEI comum, correspondente a 5% do piso, passa a R$ 87,15. Conforme a atividade, são acrescentados R$ 1 de ICMS, R$ 5 de ISS ou ambos. O MEI caminhoneiro tem contribuição previdenciária calculada em 12% do mínimo. “CPF do imóvel” chega aos demais municípios do Paraná O Cadastro Imobiliário Brasileiro (CIB), chamado de “CPF do imóvel”, amplia sua implantação em janeiro de 2027. Curitiba, por ser capital, entrou na primeira etapa, iniciada em 2026. A partir de janeiro de 2027, a integração alcança os demais municípios brasileiros. No Paraná, isso representa os outros 398 municípios, conforme o cronograma nacional e a contagem divulgada pela imprensa regional. O CIB é um identificador único para cada imóvel urbano ou rural. O código integra informações cadastrais de prefeituras, cartórios e órgãos públicos ao Sistema Nacional de Gestão de Informações Territoriais (Sinter). A Receita Federal explica que os dados dos imóveis urbanos são enviados pelos cadastros municipais; para imóveis rurais, a identificação se relaciona às bases do Incra e do Cadastro Nacional de Imóveis Rurais. Para o proprietário de imóvel urbano, a orientação prática é manter os dados cadastrais atualizados na prefeitura. A integração é feita pelos órgãos responsáveis, e a regra não significa que todos os donos de casas, apartamentos e terrenos tenham de correr ao cartório ou pagar uma taxa para ",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Salário mínimo 2027 será R$ 1.743: o que muda no INSS e BPC | Kallmax Gomes",
+          "url": "https://kallmaxgomes.com.br/salario-minimo-2027-inss-bpc",
+          "dominio": "kallmaxgomes.com.br",
+          "data": "Fri, 25 Dec 2026 09:11:35 GMT",
+          "trecho": "- O salário mínimo de 2027 é de R$ 1.743, pelo Decreto 13.219/2026, publicado em edição extra do Diário Oficial da União em 23/12/2026. - Benefícios do INSS de um salário mínimo e o BPC/LOAS passam para R$ 1.743, sem precisar pedir nada. - Quem ganha acima do piso terá reajuste pela inflação. O índice oficial ainda não saiu até 25/12/2026. - O pagamento de janeiro, com o valor novo, começa em 25 de janeiro para quem ganha até o mínimo.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Salário mínimo 2027 será de R$ 1.743 a partir de 1º de janeiro, define decreto - IMPRENSA 24h",
+          "url": "https://imprensa24h.com.br/salario-minimo-2027-1743-decreto",
+          "dominio": "imprensa24h.com.br",
+          "data": "Fri, 25 Dec 2026 16:09:23 GMT",
+          "trecho": "Salário mínimo 2027 será de R$ 1.743 a partir de 1º de janeiro, define decreto Além do valor mensal, o decreto fixa o salário mínimo diário em R$ 58,10 e o valor por hora em R$ 7,92. As novas quantias passam a valer para trabalhadores, aposentados, pensionistas e beneficiários que têm o piso nacional como referência. O que muda com o novo piso Quem recebe um salário mínimo terá o reajuste aplicado já na folha referente a janeiro de 2027. Benefícios previdenciários e assistenciais vinculados ao piso também acompanham o novo valor, conforme as regras de cada programa.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Salário mínimo sobe para R$ 1.743 nesta sexta (1º) e muda aposentadorias do INSS",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTnJ6cXR5N0IwWWZIaDNyemZPVnJBZ1RrUVBhel94UU93UnYzV2wyMlc1VThxenRtMTk4Q1NBc3BhOEhoQTIzVUdlYWVhb25MTE0xdzJRYUk5VVVMV0NtSkRqalNLd1BDS05GdWNCOU16Vl9fZnZ3YXhHWFhNeW5VS01mZlZlMlJ4c3duX3YwbFZfakFRbGl1b3VjeUhVUndZS1FweThKcW1tUTFpYnZuN3B6a21WOE1kRDQzR1BJaFQzUE9HTU1N?oc=5",
+          "dominio": "folha.uol.com.br",
+          "data": "2027-01-01",
+          "trecho": "Salário mínimo sobe para R$ 1.743 nesta sexta (1º) e muda aposentadorias do INSS",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Novo salário mínimo de R$ 1.743 entra em vigor nesta sexta (1º)",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOckx3N3RDQlJVQjBQU0xsYTREWWY1Qmt4dlhsbGNnY0hicTFzNWRwTjRHdDRIb00xRkNXTThJb1F2RGxPdHZYbVpOdk1CbWtEVGRuLXp1bnpmNkxYUjBwTkg4MmE3Sm9IeXF6VlFYOXBJQUNFNTZuYnlWTDk2VVlZNy1QSVFmNlppcHgyRm1RTVJyNUxfZjZwSkgwNURFVjhPUG5qZXBR?oc=5",
+          "dominio": "sbtnews.sbt.com.br",
+          "data": "2026-12-31",
+          "trecho": "Novo salário mínimo de R$ 1.743 entra em vigor nesta sexta (1º)",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "SALÁRIO MÍNIMO DE R$ 1.743 COMEÇA A VALER NESTA SEXTA-FEIRA (1º); VEJA O QUE MUDA NOS BENEFÍCIOS",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVzJPcnUycE8wOTFKYWdjOFRZZzhpSVpDcUtxWGpDUGxGa1RZOEJ0T2RYTkl3SElXdnNPUEVNdFI3c1pGMm1nNmFWd2tSd2JIOXNQQTZhc0VFY1NCOGFURFllejNUSzlOb3NXMlNCSHNSR0lUSXdaU0p5WjNYMGJnZU5SRlpDV3drNDk0MlROd0ZxTXE1QUEzREJOV1JvYlZnd2dmZ01EOGJobUU0Ylhvc0JDRUQ1U25sMkRiT2xkaDNGSHpTOGdPWE0yUkx0ajQ?oc=5",
+          "dominio": "portelaonline.com.br",
+          "data": "2027-01-01",
+          "trecho": "SALÁRIO MÍNIMO DE R$ 1.743 COMEÇA A VALER NESTA SEXTA-FEIRA (1º); VEJA O QUE MUDA NOS BENEFÍCIOS",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Salário mínimo de 2027 será R$ 1.743: quem recebe o reajuste e quando o dinheiro cai — Portal Lopes Lage",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Yay1MMDBfNXFKOEwzOWFjSnUwcF9aLUZFZlB3S3NHSFVBbFdwdEZVMjA4SnVjTHBoQzVB?oc=5",
+          "dominio": "t.co",
+          "data": "2026-12-31",
+          "trecho": "Salário mínimo de 2027 será R$ 1.743: quem recebe o reajuste e quando o dinheiro cai — Portal Lopes Lage",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "LCI e LCA pagam IR a partir desta sexta (1º); veja o que muda nos papéis",
+      "veiculo": "UOL Economia",
+      "link": "https://economia.uol.com.br/noticias/redacao/2027/01/01/lci-e-lca-terao-imposto-de-5-em-2027-veja-quem-segue-isento.ghtm",
+      "assunto": "LCI e LCA passam a pagar Imposto de Renda a partir desta sexta",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A partir de 1 de janeiro de 2027, novos investimentos em LCI, LCA, CRI, CRA e LIG passam a ter cobrança de Imposto de Renda de 5% sobre os rendimentos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "blogdominard.com.br",
+              "bahiaemponto.com",
+              "regionalmt.com.br",
+              "radiofandango.com.br",
+              "UOL",
+              "Agência Brasil"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A mudança faz parte do pacote de ajuste fiscal do governo federal e está prevista na Lei nº 15.588/2026.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "blogdominard.com.br",
+              "bahiaemponto.com",
+              "regionalmt.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Investimentos feitos e integralizados até 31 de dezembro de 2026 continuam isentos de Imposto de Renda, mesmo que vencam em 2027 ou anos seguintes.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "blogdominard.com.br",
+              "bahiaemponto.com",
+              "regionalmt.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "A partir desta sexta-feira (1º de janeiro de 2027), novas aplicações em LCI, LCA e outros títulos de renda fixa passam a ter cobrança de 5% de Imposto de Renda sobre os rendimentos, conforme previsto na Lei nº 15.588/2026.",
+        "ressalvas": "Aplicações emitidas até dezembro de 2026, mas pagas apenas em janeiro de 2027, não têm direito à isenção.",
+        "lados": "",
+        "data_do_fato": "01/01/2027",
+        "veredito": "PASSA",
+        "motivo": "Fato recente, confirmado por múltiplas fontes e amparado legalmente conforme descrito nas matérias.",
+        "ajustes": [
+          "rebaixei \"A mudança faz parte do pacote de ajuste fiscal do …\" (só 0 veículo reconhecido entre blogdominard.com.br, bahiaemponto.com, regionalmt.com.br)",
+          "rebaixei \"Investimentos feitos e integralizados até 31 de de…\" (só 0 veículo reconhecido entre blogdominard.com.br, bahiaemponto.com, regionalmt.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "LCI e LCA passam a ter cobrança de Imposto de Renda de 5% a partir de janeiro de 2027 - Blog do Minard",
+          "url": "https://blogdominard.com.br/2026/12/lci-e-lca-passam-a-ter-cobranca-de-imposto-de-renda-de-5-a-partir-de-janeiro-de-2027",
+          "dominio": "blogdominard.com.br",
+          "data": "Wed, 30 Dec 2026 15:00:31 GMT",
+          "trecho": "Nova tributação também alcança CRI, CRA e LIG, mas investimentos feitos até 31 de dezembro de 2026 continuam isentos Investidores que aplicarem dinheiro em Letras de Crédito Imobiliário (LCI), Letras de Crédito do Agronegócio (LCA) e outros títulos de renda fixa a partir desta sexta-feira (1º de janeiro) passarão a pagar 5% de Imposto de Renda sobre os rendimentos. A mudança faz parte do pacote de ajuste fiscal do governo federal e está prevista na Lei nº 15.588/2026. [...] Como fica a cobrança A alíquota será fixa em 5%, independentemente do tempo em que o dinheiro permanecer investido. Em uma aplicação de R$ 50 mil que gere R$ 6 mil de rendimento, por exemplo, o investidor pagará R$ 300 de imposto e ficará com R$ 5,7 mil de lucro líquido. Com a mudança, a rentabilidade das LCIs e LCAs será reduzida, mas esses investimentos ainda poderão apresentar vantagens em comparação com outras mod",
+          "completo": "Nova tributação também alcança CRI, CRA e LIG, mas investimentos feitos até 31 de dezembro de 2026 continuam isentos Investidores que aplicarem dinheiro em Letras de Crédito Imobiliário (LCI), Letras de Crédito do Agronegócio (LCA) e outros títulos de renda fixa a partir desta sexta-feira (1º de janeiro) passarão a pagar 5% de Imposto de Renda sobre os rendimentos. A mudança faz parte do pacote de ajuste fiscal do governo federal e está prevista na Lei nº 15.588/2026. A nova cobrança também se aplica aos Certificados de Recebíveis Imobiliários (CRI), Certificados de Recebíveis do Agronegócio (CRA) e às Letras Imobiliárias Garantidas (LIG), investimentos que até então contavam com isenção para pessoas físicas, desde que atendidos os requisitos legais. A tributação será descontada diretamente na fonte e incidirá apenas sobre os rendimentos, sem atingir o valor inicialmente aplicado. Investimentos antigos continuam isentos Quem já investiu nesses títulos não será afetado pela mudança, desde que a aplicação tenha sido emitida e integralizada, ou seja, efetivamente paga, até 31 de dezembro de 2026. A isenção será mantida mesmo que o investimento vença em 2027 ou nos anos seguintes. A proteção também vale para títulos negociados posteriormente no mercado secundário. Por outro lado, aplicações emitidas até o fim de dezembro, mas cujo pagamento seja realizado somente em janeiro de 2027, não terão direito à isenção. Como fica a cobrança A alíquota será fixa em 5%, independentemente do tempo em que o dinheiro permanecer investido. Em uma aplicação de R$ 50 mil que gere R$ 6 mil de rendimento, por exemplo, o investidor pagará R$ 300 de imposto e ficará com R$ 5,7 mil de lucro líquido. Com a mudança, a rentabilidade das LCIs e LCAs será reduzida, mas esses investimentos ainda poderão apresentar vantagens em comparação com outras modalidades de renda fixa. Nos Certificados de Depósito Bancário (CDBs), por exemplo, o Imposto de Renda segue uma tabela regressiva, com alíquotas que variam de 15% a 22,5%, conforme o prazo da aplicação. Outros investimentos continuam isentos A nova regra não elimina a isenção de Imposto de Renda de modalidades como debêntures incentivadas e Letras de Crédito do Desenvolvimento (LCD), desde que cumpridas as exigências legais. Também permanecem as regras de isenção dos rendimentos distribuídos por Fundos de Investimento Imobiliário (FIIs) e Fiagro para pessoas físicas. Entretanto, esses fundos passarão a recolher 5% de imposto sobre os rendimentos de novos títulos adquiridos nas modalidades atingidas pela mudança, o que poderá reduzir os valores disponíveis para distribuição aos cotistas. Atenção antes de investir Especialistas recomendam que os investidores comparem a rentabilidade líquida das aplicações antes de escolher onde colocar o dinheiro. Prazo, possibilidade de resgate, risco de crédito e garantias também devem ser considerados. LCIs, LCAs e CDBs contam, em regra, com a proteção do Fundo Garantidor de Créditos (FGC), limitada a R$ 250 mil por CPF ou CNPJ, por instituição financeira ou conglomerado, respeitadas as regras do fundo. Já CRIs e CRAs não possuem essa cobertura. A legislação também prevê outra mudança a partir de abril de 2027: o aumento da alíquota da Contribuição Social sobre o Lucro Líquido (CSLL) de determinadas instituições financeiras, de 20% para 25%. A medida poderá influenciar os custos dos bancos e as condições oferecidas em operações de crédito, como financiamentos imobiliários e de veículos. Eventuais repasses aos consumidores, no entanto, dependerão de outros fatores, como juros, inadimplência e concorrência entre as instituições. Fonte: Agência Brasil.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "LCI, LCA e outros títulos passam a ter IR de 5% a partir de 2027 – Bahia em Ponto",
+          "url": "https://www.bahiaemponto.com/lci-lca-e-outros-titulos-passam-a-ter-ir-de-5-a-partir-de-2027",
+          "dominio": "bahiaemponto.com",
+          "data": "Wed, 30 Dec 2026 09:20:16 GMT",
+          "trecho": "A partir desta sexta-feira (1º), quem investir em novas Letras de Crédito Imobiliário (LCI), Letras de Crédito do Agronegócio (LCA) e outros títulos de renda fixa passará a pagar 5% de Imposto de Renda sobre os rendimentos. A cobrança atinge também os Certificados de Recebíveis Imobiliários (CRI), os Certificados de Recebíveis do Agronegócio (CRA) e as Letras Imobiliárias Garantidas (LIG), que até então eram isentos para pessoas físicas, desde que cumpridos os requisitos legais.",
+          "completo": "LCI, LCA e outros títulos passam a ter IR de 5% a partir de 2027 A partir desta sexta-feira (1º), quem investir em novas Letras de Crédito Imobiliário (LCI), Letras de Crédito do Agronegócio (LCA) e outros títulos de renda fixa passará a pagar 5% de Imposto de Renda sobre os rendimentos. A cobrança atinge também os Certificados de Recebíveis Imobiliários (CRI), os Certificados de Recebíveis do Agronegócio (CRA) e as Letras Imobiliárias Garantidas (LIG), que até então eram isentos para pessoas físicas, desde que cumpridos os requisitos legais. A mudança está prevista na Lei 15.588/2026, publicada no Diário Oficial da União em 16 de dezembro, que instituiu o pacote de ajuste fiscal do governo. O imposto será retido diretamente na fonte e incidirá apenas sobre os ganhos, e não sobre o valor investido. A nova regra não vale para todos os papéis. Títulos emitidos e integralizados, ou seja, efetivamente pagos pelo investidor, até 31 de dezembro de 2026 continuam isentos, inclusive quando forem negociados depois no mercado secundário. Para ter direito à proteção, é preciso que a emissão e a integralização tenham ocorrido dentro desse prazo. Um título emitido em dezembro, mas pago somente em janeiro de 2027, por exemplo, não se enquadra na regra de transição. Com o fim da isenção, a rentabilidade líquida das novas aplicações cai e a disputa com produtos de renda fixa que já pagam IR, como os Certificados de Depósito Bancário (CDB), tende a mudar. Especialistas recomendam que o investidor compare os ganhos já descontados os impostos e avalie também riscos, prazos e a possibilidade de resgate antes de decidir onde aplicar. Os cinco papéis afetados fazem parte da renda fixa. As LCI são emitidas por instituições financeiras para captar recursos para o setor imobiliário, e as LCA funcionam de forma parecida, mas direcionam os recursos ao agronegócio. Os CRI e os CRA são lastreados em recebíveis, como parcelas de imóveis e aluguéis no primeiro caso e operações do agronegócio no segundo. Já as LIG são emitidas por instituições financeiras para financiar o setor imobiliário e contam com uma carteira de ativos adicional dada em garantia aos investidores. Com informações de Agência Brasil.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda - REGIONAL MT - A notícia ao seu alcance!",
+          "url": "https://www.regionalmt.com.br/2026/12/30/lci-e-lca-passam-a-pagar-ir-de-5-em-2027-veja-o-que-muda",
+          "dominio": "regionalmt.com.br",
+          "data": "Wed, 30 Dec 2026 12:42:37 GMT",
+          "trecho": "ECONOMIA LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda A partir desta sexta-feira (1º), quem investir em novas Letras de Crédito Imobiliário (LCI), Letras de Crédito do Agronegócio (LCA) e outros títulos de renda fixa terá de pagar 5% de Imposto de Renda (IR) sobre os rendimentos. A alíquota também alcançará Certificados de Recebíveis Imobiliários (CRI), Certificados de Recebíveis do Agronegócio (CRA) e Letras Imobiliárias Garantidas (LIG).",
+          "completo": "ECONOMIA LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda A partir desta sexta-feira (1º), quem investir em novas Letras de Crédito Imobiliário (LCI), Letras de Crédito do Agronegócio (LCA) e outros títulos de renda fixa terá de pagar 5% de Imposto de Renda (IR) sobre os rendimentos. A alíquota também alcançará Certificados de Recebíveis Imobiliários (CRI), Certificados de Recebíveis do Agronegócio (CRA) e Letras Imobiliárias Garantidas (LIG). A mudança está prevista na Lei 15.588/2026, publicada no Diário Oficial da União em 16 de dezembro e que instituiu o pacote de ajuste fiscal do governo. A cobrança será feita diretamente na fonte e incidirá apenas sobre os ganhos. A nova regra não atinge todos os investimentos dessas modalidades. Os títulos emitidos e integralizados (efetivamente pagos pelo investidor) até 31 de dezembro de 2026 continuarão isentos, mesmo que sejam negociados posteriormente no mercado secundário, quando os papéis trocam de donos. O fim da isenção reduz a rentabilidade líquida das novas aplicações e pode alterar a concorrência entre esses papéis com investimentos de renda fixa que já pagam IR, como Certificados de Depósito Bancário (CDB). Especialistas recomendam que os investidores comparem os ganhos depois dos impostos e considerem também os riscos, os prazos e a possibilidade de resgate antes de escolher onde aplicar o dinheiro. Quais títulos serão taxados? A nova tributação alcança cinco modalidades de investimento que eram isentas de Imposto de Renda para pessoas físicas, desde que atendidos os requisitos legais: - letra de Crédito Imobiliário (LCI): título emitido por instituições financeiras para captar recursos destinados ao financiamento do setor imobiliário; - letra de Crédito do Agronegócio (LCA): funciona de maneira semelhante à LCI, mas os recursos são direcionados ao financiamento de atividades do agronegócio; - certificado de Recebíveis Imobiliários(CRI): título vinculado a pagamentos futuros de operações do setor imobiliário, como parcelas de imóveis e aluguéis; - certificado de Recebíveis do Agronegócio (CRA): investimento lastreado em recebíveis de operações do agronegócio; - letra Imobiliária Garantida (LIG): título emitido por instituições financeiras para financiar o setor imobiliário, com uma carteira de ativos adicionais destinada a garantir o pagamento aos investidores. Esses papéis fazem parte da renda fixa. Ao investir, a pessoa disponibiliza recursos para financiar atividades econômicas e recebe, em troca, uma remuneração conforme as condições contratadas. Quem já investiu será afetado? Não. A regra de transição preserva a isenção dos títulos que tenham sido emitidos e integralizados até 31 de dezembro de 2026. Isso significa que quem já possui uma LCI, LCA, CRI, CRA ou LIG dentro dessas condições continuará recebendo os rendimentos sem pagar o novo imposto, mesmo que o vencimento aconteça em 2027 ou depois. A proteção também vale se o título for vendido posteriormente no mercado secundário, ambiente em que investidores negociam papéis que já foram emitidos. É importante observar que os dois requisitos precisam ser cumpridos: emissão e integralização até o fim de 2026. Um título emitido em dezembro, mas pago somente em janeiro de 2027, por exemplo, não se enquadra na regra de transição. Como será a cobrança? O imposto terá alíquota fixa de 5%, independentemente do prazo da aplicação. A retenção será feita diretamente na fonte, no momento previsto para o pagamento dos rendimentos. A cobrança incidirá exclusivamente sobre o ganho obtido, e não sobre o valor total investido. Veja um exemplo: - valor aplicado: R$ 50 mil; - rendimento bruto: R$ 6 mil; - imposto de Renda (5%): R$ 300; - rendimento líquido: R$ 5,7 mil; - valor final da aplicação: R$ 55,7 mil. Nesse caso, o investidor pagará R$ 300 de imposto e ficará com R$ 5,7 mil de rendimento. Quanto vai render? A nova tributação reduz o retorno líquido das aplicações, mas não significa que LCI e LCA deixarão de ser vantajosas. Para entender o impacto, é preciso comparar os títulos com outros investimentos, especialmente os CDBs, que pagam Imposto de Renda segundo uma tabela regressiva. No caso dos CDBs, as alíquotas variam conforme o prazo: - até 180 dias: 22,5%; - de 181 a 360 dias: 20%; - de 361 a 720 dias: 17,5%; - acima de 720 dias: 15%. Considerando investimentos com prazo superior a 720 dias, um CDB que remunera 100% do CDI, sujeito à alíquota de 15%, oferece retorno líquido de aproximadamente 85% do CDI. Para alcançar resultado semelhante, uma LCI ou LCA – sujeita ao novo imposto de 5% – precisaria pagar cerca de 89,5% do CDI. A comparação, entretanto, depende das taxas oferecidas, do prazo, da liquidez e do risco de crédito de cada aplicação. Investimentos com isenção Nem todos os investimentos de renda fixa perderão o benefício fiscal. Entre os títulos que continuam isentos de Imposto de Renda para pessoas físicas, desde que cumpridos os requisitos legais, estão: - debêntures incentivadas: tít",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda – Radio Fandango FM 102.5",
+          "url": "https://www.radiofandango.com.br/2026/12/30/lci-e-lca-passam-a-pagar-ir-de-5-em-2027-veja-o-que-muda",
+          "dominio": "radiofandango.com.br",
+          "data": "Wed, 30 Dec 2026 14:58:57 GMT",
+          "trecho": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda A partir desta sexta-feira (1º), quem investir em novas Letras de Crédito Imobiliário (LCI), Letras de Crédito do Agronegócio (LCA) e outros títulos de renda fixa terá de pagar 5% de Imposto de Renda (IR) sobre os rendimentos. A alíquota também alcançará Certificados de Recebíveis Imobiliários (CRI), Certificados de Recebíveis do Agronegócio (CRA) e Letras Imobiliárias Garantidas (LIG). [...] Como será a cobrança? Nesse caso, o investidor pagará R$ 300 de imposto e ficará com R$ 5,7 mil de rendimento. Quanto vai render? A nova tributação reduz o retorno líquido das aplicações, mas não significa que LCI e LCA deixarão de ser vantajosas. Para entender o impacto, é preciso comparar os títulos com outros investimentos, especialmente os CDBs, que pagam Imposto de Renda segundo uma tabela regressiva. No caso dos CDBs, as alíquotas vari",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "LCI e LCA pagam IR a partir desta sexta (1º); veja o que muda nos papéis",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOGZsQWhHTGFBYTlYNEktdVdVVFVrNUpyRTNJTDBnZkxpQmVtcWozT2k3YTJoQnRBbm5QakZHN3h3UTBOZWVwZFZBMUhPZHRwNUFKcTZpRjZGcjk0RkJyeVhLdGh2eVhnODdxRmpwTmZsN2NDTjJjN2xPZHkzRFNpNzJ5UEVBZ0d1Q2NpaW5HOUFrWTljR0hnN0NrMlVUN0hRTFRyODlabUoxUzVtQVg2T2hrM0NHSUdKaGlCZg?oc=5",
+          "dominio": "economia.uol.com.br",
+          "data": "2027-01-01",
+          "trecho": "LCI e LCA pagam IR a partir desta sexta (1º); veja o que muda nos papéis",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 6,
+          "titulo": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMVA4b3Y0bEo3bWdSTmR5QWxQNEx0ZWdFNlNBSUpUVjFTWWlFX1hNbjdvOEhwV2xRX1c3N21KdnlwZkNTajV0d2JPUUQwVUVERVVMUjdtdjlNenZvbUhQZ0NwcFRSbU0ya2xYUFlQY25hVXMwU09Ld1dCamZMUzRNajI5UUloRHNwclROcThLMjlIZlVOdnJIdHlWOTl6MkltbE9oUkJtSDRNMFlfam1QcXln?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2026-12-30",
+          "trecho": "LCI e LCA passam a pagar IR de 5% em 2027; veja o que muda",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Entrar na água fria com o corpo quente pode provocar choque térmico; saiba como se proteger",
+      "veiculo": "UOL Notícias",
+      "link": "https://www1.folha.uol.com.br/equilibrio/2027/01/entrar-na-agua-fria-com-o-corpo-quente-pode-provocar-choque-termico-saiba-como-se-proteger.shtml",
+      "assunto": "Especialistas alertam sobre risco de choque térmico ao nadar",
+      "editoria": "saúde e ciência",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Entrar na água fria do mar com o corpo quente e desidratado após exposição ao calor extremo pode provocar choque térmico, vasoconstrição e sobrecarga no coração, elevando o risco de infartos e arritmias.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "Terra",
+              "tribunadosertao.com.br",
+              "agendadopoder.com.br",
+              "correio24horas.com.br",
+              "katavnews.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Dois banhistas, identificados como Ediberto Bastos Tinoco, de 63 anos, e Paulo Cesar Vieira do Nascimento, de 49, morreram após sofrerem mal súbito na Praia da Marina, em Armação dos Búzios (RJ), no domingo (27), com um intervalo de 22 minutos entre os atendimentos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Terra",
+              "agendadopoder.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Instituto Médico Legal (IML) de Cabo Frio apontou choque térmico e mal súbito em ambas as ocorrências registradas em Búzios.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Terra",
+              "agendadopoder.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Especialistas recomendam medidas de prevenção como entrar na água de forma gradual, molhar partes do corpo aos poucos, manter a hidratação e evitar a exposição prolongada ao sol nos horários mais quentes.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "Terra",
+              "tribunadosertao.com.br",
+              "agendadopoder.com.br",
+              "correio24horas.com.br"
+            ],
+            "reconhecidos": 2
+          }
+        ],
+        "fato_central": "Especialistas alertam que a transição brusca do calor extremo para a água fria do mar pode causar choque térmico e sobrecarga cardíaca, contexto reforçado pelo laudo do IML que confirmou mortes por mal súbito decorrentes de choque térmico em dois banhistas em Búzios.",
+        "ressalvas": "O choque térmico atua como um gatilho para eventos graves, como infartos e arritmias, especialmente em pessoas com predisposição ou problemas cardíacos prévios.",
+        "lados": "",
+        "data_do_fato": "27/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias com detalhes oficiais de laudos e especialistas recentes, sem extrapolações.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Calor extremo provoca mortes em Búzios e acende alerta sobre choque térmico no mar",
+          "url": "https://www.terra.com.br/vida-e-estilo/move-clube/calor-extremo-provoca-mortes-em-buzios-e-acende-alerta-sobre-choque-termico-no-mar,aae1fec733419e7636229788a4e57c45197n7eru.html",
+          "dominio": "terra.com.br",
+          "data": "Wed, 30 Dec 2026 15:06:46 GMT",
+          "trecho": "Calor extremo provoca mortes em Búzios e acende alerta sobre choque térmico no mar Duas mortes por choque térmico e mal súbito na Praia da Marina, em Búzios (RJ), acenderam um alerta médico sobre os perigos da transição do calor extremo para a água fria. Sob sensação térmica de 40 °C, as vítimas sofreram paradas cardiovasculares ao mergulhar. Especialistas explicam que a mudança brusca de temperatura contrai os vasos e dispara adrenalina, sobrecarregando o coração. O choque atua como gatilho fatal para infartos ou arritmias, exigindo hidratação e aclimatação gradual no mar. [...] Reação atua como gatilho para outros eventos Se a maior parte dos banhistas sai da água bem, o que explica casos fatais como os de Búzios? De modo geral, o perigo está no problema prévio que o choque térmico desperta. \"O choque térmico, por si só, não é uma causa de óbito. Ele é o gatilho para outro evento, como",
+          "completo": "Calor extremo provoca mortes em Búzios e acende alerta sobre choque térmico no mar Contraste entre o calor intenso e a água fria faz a pressão subir e o coração disparar, favorecendo infartos ou arritmias em quem tem doenças cardíacas Resumo Duas mortes por choque térmico e mal súbito na Praia da Marina, em Búzios (RJ), acenderam um alerta médico sobre os perigos da transição do calor extremo para a água fria. Sob sensação térmica de 40 °C, as vítimas sofreram paradas cardiovasculares ao mergulhar. Especialistas explicam que a mudança brusca de temperatura contrai os vasos e dispara adrenalina, sobrecarregando o coração. O choque atua como gatilho fatal para infartos ou arritmias, exigindo hidratação e aclimatação gradual no mar. Dois homens morreram no domingo (27) depois de passar mal ao entrar na Praia da Marina , em Armação dos Búzios , no Rio de Janeiro. Ediberto Bastos Tinoco , 63, e Paulo Cesar Vieira do Nascimento , 49, chegaram a ser retirados da água pelos bombeiros, mas não resistiram. As equipes foram acionadas para os dois atendimentos em um intervalo de apenas 22 minutos, em trechos separados por cerca de um quilômetro. A suspeita inicial era de afogamento, mas o cenário mudou na segunda-feira (28). O Instituto Médico Legal de Cabo Frio apontou choque térmico no mar e mal súbito em ambas as ocorrências. Naquele domingo, a sensação térmica na cidade bateu 40 °C e o município estava sob alerta vermelho do Instituto Nacional de Meteorologia para onda de calor. Embora a proximidade entre os casos chame a atenção, não há indícios de ligação entre as vítimas além das condições climáticas daquele dia. Foi justamente a combinação entre o calor extremo na areia e a entrada na água fria que acendeu o alerta médico sobre o que pode ter acontecido. Como o choque térmico no mar sobrecarrega o coração Antes mesmo do primeiro mergulho, o calor já obriga o organismo a trabalhar dobrado . Para tentar se resfriar, o corpo dilata os vasos da pele e elimina líquido pelo suor, o que tende a derrubar a pressão. Com menos volume circulando, o coração precisa acelerar para garantir que o sangue continue chegando a todos os órgãos. A desidratação piora ainda mais esse quadro, já que o suor também retira água do sangue. Com menos líquido nos vasos, o coração bombeia um volume menor a cada batida e aumenta o ritmo para compensar. Por isso, quem passa horas sob o sol sem beber água costuma entrar no mar com os batimentos acelerados, muitas vezes sem notar. Se uma arritmia surgir nesse momento, o fluxo sanguíneo cai drasticamente. Água fria provoca descarga de adrenalina No calor, os vasos sanguíneos estão dilatados e mais largos. Quando o banhista entra de repente na água fria, eles se estreitam em questão de segundos. O sangue passa a correr por um espaço mais apertado, a pressão sobe de forma brusca e o coração precisa fazer muito mais força para bombear. Ao mesmo tempo, o organismo interpreta o frio súbito como uma ameaça e libera adrenalina, em uma reação parecida com um susto. O coração, que já estava em esforço por causa do sol, dispara ainda mais. É exatamente esse conjunto de reações que os médicos chamam de choque térmico. Na maioria das vezes, o susto passa em poucos minutos e só se torna fatal quando provoca um afogamento ou uma alteração grave no ritmo cardíaco . A água gelada pode deixar a respiração ofegante e fora de controle, fazendo com que a pessoa aspire líquido se estiver com a cabeça submersa, mesmo sabendo nadar. No caso do coração, o órgão acaba recebendo sinais contraditórios. Enquanto a adrenalina manda acelerar, o contato da água fria com o rosto ativa um reflexo que pede para desacelerar. \"É como pisar no freio e no acelerador ao mesmo tempo. A maioria das pessoas saudáveis se recupera em poucos minutos, mas, em quem tem uma doença cardíaca, isso pode favorecer uma arritmia\" , explicou Elzo Mattar , diretor do Departamento de Hipertensão Arterial da Sociedade Brasileira de Cardiologia, ao portal G1. Reação atua como gatilho para outros eventos Se a maior parte dos banhistas sai da água bem, o que explica casos fatais como os de Búzios? De modo geral, o perigo está no problema prévio que o choque térmico desperta. \"O choque térmico, por si só, não é uma causa de óbito. Ele é o gatilho para outro evento, como um infarto ou uma arritmia, que pode levar à morte\" , afirmou Ricardo Kazunori , cirurgião cardiovascular da BP, A Beneficência Portuguesa de São Paulo . O infarto figura entre as hipóteses mais prováveis nesses episódios. Quando o coração acelera demais, ele exige uma quantidade maior de sangue, mas artérias parcialmente obstruídas podem não dar conta dessa demanda. Uma pessoa sedentária consegue conviver com esse bloqueio sem sentir sintomas em repouso, manifestando o problema apenas em situações extremas. A aceleração súbita também pode provocar arritmias graves em quem já tem predisposição, impedindo o bombeamento adequado. Existe ainda o risco de o pico de pressão romper a parede da aor",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Calor recorde: entrar no mar gelado em dias muito quentes oferece riscos?",
+          "url": "https://www.tribunadosertao.com.br/vida-e-saude/2026/12/26/1053185-calor-recorde-entrar-no-mar-gelado-em-dias-muito-quentes-oferece-riscos",
+          "dominio": "tribunadosertao.com.br",
+          "data": "Sat, 26 Dec 2026 13:35:00 GMT",
+          "trecho": "Calor recorde: entrar no mar gelado em dias muito quentes oferece riscos? Vida e Saúde Especialistas explicam como evitar o choque térmico e a desidratação durante períodos de altas temperaturas Calor recorde: entrar no mar gelado em dias muito quentes oferece riscos? [...] Com o calor intenso, um banho de mar costuma ser uma das alternativas de quem está no litoral para aliviar as altas temperaturas. Mas há riscos ao sair de um ambiente com sensação térmica acima de 40°C e entrar em uma água que, muitas vezes, está abaixo dos 18°C? O GLOBO conversou com especialistas, que esclareceram mitos e verdades sobre o tema. Existe risco de choque térmico? [...] — Essa vasoconstrição pode alterar a perfusão de órgãos nobres, principalmente do cérebro, levando a hipotensão, abalos musculares, sensação de desmaio, tontura e, em casos extremos, até ao risco de afogamento. Molhar parte do corpo antes",
+          "completo": "Vida e Saúde Calor recorde: entrar no mar gelado em dias muito quentes oferece riscos? Especialistas explicam como evitar o choque térmico e a desidratação durante períodos de altas temperaturas Calor recorde: entrar no mar gelado em dias muito quentes oferece riscos? O Brasil enfrenta uma intensa onda de calor em meio a um alerta vermelho de “grande perigo” do Instituto Nacional de Meteorologia (Inmet), que abrange mais de dez estados e permanece vigente até as 18h da próxima segunda-feira. Na quinta-feira, 291 cidades — 16 delas capitais — registraram a véspera de Natal mais quente desde o início das medições oficiais. A cidade do Rio de Janeiro permanecia ontem no nível 5 de calor, o mais alto da escala, alcançado pela primeira vez na última quarta-feira. A previsão para este sábado é de temperaturas ainda mais elevadas, com máxima de 41°C, o que pode fazer do dia 26 o mais quente do ano. Com o calor intenso, um banho de mar costuma ser uma das alternativas de quem está no litoral para aliviar as altas temperaturas. Mas há riscos ao sair de um ambiente com sensação térmica acima de 40°C e entrar em uma água que, muitas vezes, está abaixo dos 18°C? O GLOBO conversou com especialistas, que esclareceram mitos e verdades sobre o tema. Existe risco de choque térmico? O cardiologista Alexsandro Fagundes, professor da Universidade do Estado da Bahia (Uneb) e ex-presidente da Sociedade Brasileira de Arritmia Cardíaca (Sobrac), explica que há risco ao mudar repentinamente a temperatura corporal, como pode ocorrer ao entrar no mar gelado em dias muito quentes: — O choque térmico é um conjunto de alterações que podem acontecer no corpo diante de uma exposição abrupta a uma mudança de temperatura. Isso pode ocorrer ao entrar diretamente na água gelada em um dia de exposição intensa ao calor, com sensação térmica acima de 40°C, especialmente nos estados do Sudeste, onde a temperatura da água do mar costuma ser mais baixa. Quais são os sinais de choque térmico? Os riscos estão relacionados a um fenômeno chamado vasoconstrição, que é o estreitamento dos vasos sanguíneos em resposta à exposição repentina a temperaturas mais baixas. Esse mecanismo fisiológico ajuda a evitar a perda de calor, mas pode elevar a pressão arterial e alterar a perfusão — o fluxo de sangue — em órgãos importantes, explica o cardiologista: — Essa vasoconstrição pode alterar a perfusão de órgãos nobres, principalmente do cérebro, levando a hipotensão, abalos musculares, sensação de desmaio, tontura e, em casos extremos, até ao risco de afogamento. Molhar parte do corpo antes de entrar ajuda? É seguro mergulhar direto? Fagundes afirma que alguns cuidados ajudam a reduzir o risco de choque térmico em dias de calor intenso. Um deles é molhar partes do corpo antes de mergulhar, para evitar uma mudança brusca de temperatura: — É importante tomar alguns cuidados para fazer essa mudança de temperatura de forma gradativa. Vale a pena molhar o corpo aos poucos. Estar bem hidratado também ajuda a evitar essa complicação. Além disso, jamais entre na água em locais sem vigilância ou sem alguém por perto que possa prestar socorro caso aconteça alguma coisa no mar. Crianças e idosos são mais vulneráveis à desidratação? Marcelo Franken, cardiologista do Hospital Israelita Albert Einstein, em São Paulo, também destaca a importância de manter a hidratação nos dias de calor intenso. Ele explica que a perda de líquidos pode afetar a pressão arterial: — O corpo humano tende a manter a temperatura constante entre 36°C e 37°C. Quando as temperaturas se elevam, o organismo aciona mecanismos de resfriamento, como a transpiração. Em excesso e sem reposição adequada de líquidos, ela pode levar à desidratação. A desidratação diminui a pressão arterial, reduz a capacidade do organismo de levar sangue e nutrientes a todos os tecidos e provoca alterações nos eletrólitos do sangue. Isso pode causar sonolência, confusão mental e desmaios. Em casos mais graves, pode levar a arritmias, insuficiência renal, AVC e infarto. Nesse contexto, o especialista ressalta que crianças e idosos são, de fato, mais vulneráveis à desidratação: — Idosos sentem menos sede e muitas vezes não têm iniciativa para beber água. Crianças pequenas também só repõem as perdas de líquidos se alguém lhes oferecer água. Além disso, pessoas com doenças crônicas vivem em um equilíbrio delicado, com poucas reservas, e o calor intenso pode provocar desequilíbrios.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Dois banhistas morrem ao sofrer choque térmico na mesma praia em Búzios - Agenda do Poder",
+          "url": "https://agendadopoder.com.br/dois-banhistas-morrem-apos-sofrer-choque-termico-na-mesma-praia-em-buzios",
+          "dominio": "agendadopoder.com.br",
+          "data": "Tue, 29 Dec 2026 00:13:24 GMT",
+          "trecho": "A onda de calor que atinge a Região dos Lagos acendeu um alerta sobre os riscos da mudança brusca de temperatura após a morte de dois banhistas na Praia da Marina, em Armação dos Búzios, neste domingo (27). As vítimas sofreram mal súbito após entrarem no mar, em ocorrências registradas com intervalo de apenas 22 minutos. Os homens foram identificados como Ediberto Bastos Tinoco, de 63 anos, e Paulo Cesar Vieira do Nascimento, de 49. Ambos foram retirados da água, mas morreram ainda na praia. [...] Búzios está sob alerta vermelho de calor Segundo o Inmet, essa classificação indica riscos à saúde associados a temperaturas 5°C acima da média por um período superior a cinco dias. Mudança brusca de temperatura oferece riscos O médico Caio Jorge explica que a exposição prolongada ao sol durante períodos de calor intenso favorece a perda de água e sais minerais pelo suor. Entre as possíveis con",
+          "completo": "A onda de calor que atinge a Região dos Lagos acendeu um alerta sobre os riscos da mudança brusca de temperatura após a morte de dois banhistas na Praia da Marina, em Armação dos Búzios, neste domingo (27). As vítimas sofreram mal súbito após entrarem no mar, em ocorrências registradas com intervalo de apenas 22 minutos. Os homens foram identificados como Ediberto Bastos Tinoco, de 63 anos, e Paulo Cesar Vieira do Nascimento, de 49. Ambos foram retirados da água, mas morreram ainda na praia. Os corpos foram encaminhados ao Instituto Médico Legal (IML) de Cabo Frio, que confirmou, na tarde desta segunda-feira (28), a ocorrência de choque térmico e mal súbito nos dois casos. Mortes ocorreram a um quilômetro de distância O Corpo de Bombeiros recebeu o primeiro chamado às 11h25. Às 11h47, a corporação foi novamente acionada para atender outra ocorrência, a aproximadamente um quilômetro do primeiro local. Segundo testemunhas, os dois homens apresentaram sinais de mal-estar após entrarem na água. De acordo com a Polícia Militar, os episódios foram inicialmente registrados como afogamentos, mas posteriormente classificados como casos de mal súbito. A hipótese é de que a diferença entre a temperatura ambiente e a da água do mar tenha provocado uma reação no organismo das vítimas. Búzios está sob alerta vermelho de calor Armação dos Búzios está entre os municípios da Região dos Lagos incluídos no alerta vermelho de grande perigo para onda de calor, emitido pelo Instituto Nacional de Meteorologia (Inmet). O aviso entrou em vigor às 8h45 de domingo, quando a sensação térmica no município chegou a 40°C, e permanece válido até as 23h59 desta terça-feira (29). Segundo o Inmet, essa classificação indica riscos à saúde associados a temperaturas 5°C acima da média por um período superior a cinco dias. Mudança brusca de temperatura oferece riscos O médico Caio Jorge explica que a exposição prolongada ao sol durante períodos de calor intenso favorece a perda de água e sais minerais pelo suor. Entre as possíveis consequências estão desidratação, queda da pressão arterial, tontura e desmaios. O especialista também chama atenção para os perigos de entrar em águas frias após permanecer muito tempo exposto a temperaturas elevadas. “A mudança brusca de temperatura pode provocar vasoconstrição, alterações na frequência cardíaca e na pressão arterial, além de dificultar o controle da respiração”, explicou. Saiba como reduzir os riscos Entre as recomendações para evitar problemas de saúde durante os dias de calor intenso estão: - Beber água regularmente; - Evitar o consumo excessivo de bebidas alcoólicas; - Procurar locais com sombra; - Evitar a exposição prolongada ao sol; - Entrar gradualmente na água; - Não entrar no mar ao apresentar sinais de mal-estar. O médico reforça a importância de buscar assistência diante de sintomas que possam indicar alterações no funcionamento do organismo. “Caso apresente tontura, mal-estar ou queda da pressão arterial, procure atendimento médico e não entre no mar”, orientou. Com informações do g1.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Choque térmico no mar: o que pode ter causado o mal súbito que matou dois banhistas em Búzios | Jornal Correio",
+          "url": "https://www.correio24horas.com.br/saude/choque-termico-no-mar-o-que-pode-ter-causado-o-mal-subito-que-matou-dois-banhistas-em-buzios-1226",
+          "dominio": "correio24horas.com.br",
+          "data": "Wed, 30 Dec 2026 13:10:27 GMT",
+          "trecho": "Choque térmico pode desencadear infarto e arritmia Em entrevista ao g1, o diretor do Departamento de Hipertensão Arterial da Sociedade Brasileira de Cardiologia e professor da Faculdade Estadual de Medicina de São José do Rio Preto, Elzo Mattar, explicou que o choque térmico pode provocar reações diferentes no organismo. O contato com a água fria também pode alterar os mecanismos que controlam os batimentos cardíacos. [...] Como entrar no mar com mais segurança? A recomendação dos especialistas é evitar mudanças bruscas de temperatura e preparar o corpo antes de entrar na água. A hidratação deve começar ainda na areia, com pausas na sombra e evitando longos períodos de exposição ao sol, principalmente nos horários de maior calor. [...] Nadar acompanhado e respeitar os próprios limites são outras medidas importantes. Tontura, palpitação, dor no peito e falta de ar são sinais de alerta: a ",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Choque térmico em Búzios: laudo explica morte de banhistas | katavNews",
+          "url": "https://katavnews.com.br/noticia/laudo-aponta-choque-termico-em-mortes-de-dois-banhistas-em-buzios",
+          "dominio": "katavnews.com.br",
+          "data": "Wed, 30 Dec 2026 02:46:32 GMT",
+          "trecho": "Laudo aponta choque térmico em mortes de dois banhistas em Búzios Especialistas ouvidos pelas reportagens explicam que ficar muito tempo exposto ao calor e entrar de forma repentina na água fria pode provocar alterações bruscas na pressão arterial e nos batimentos cardíacos, sobrecarregando o coração. Com informações de Google Notícias e A Tarde (BA). Texto produzido com auxílio de inteligência artificial a partir dos veículos citados, com revisão automatizada. Saiba como trabalhamos · Viu um erro? Avise",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 3
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Ano Novo 2027: veja a virada no Brasil e no mundo",
+      "veiculo": "g1 Mundo",
+      "link": "https://g1.globo.com/mundo/ao-vivo/ano-novo-2027.ghtml",
+      "assunto": "Cobertura das festas de Ano Novo 2027 no Brasil e no mundo",
+      "editoria": "mundo",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Cidades em diferentes regiões do Brasil preparam festas gratuitas, shows e queima de fogos para marcar a chegada do Ano Novo de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "Metrópoles"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A Esplanada dos Ministérios em Brasília terá festa gratuita de Réveillon em 31 de dezembro com shows de Léo Santana e Gabriela Rocha.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3,
+              4
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles",
+              "R7"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O Festival Virada da Band 2027 terá transmissões nas noites de 30 e 31 de dezembro.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "horabrasil.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Cidades brasileiras preparam programações de shows e queima de fogos para celebrar a chegada do Ano Novo de 2027.",
+        "ressalvas": "Alguns horários e programações locais ainda podem sofrer alterações ou não foram totalmente detalhados.",
+        "lados": "",
+        "data_do_fato": "31/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, com fatos confirmados por múltiplas matérias sobre as programações oficiais de Ano Novo.",
+        "ajustes": [
+          "rebaixei \"O Festival Virada da Band 2027 terá transmissões n…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Réveillon 2027: veja a programação das festas gratuitas pelo Brasil | G1",
+          "url": "https://g1.globo.com/turismo-e-viagem/noticia/2026/12/30/reveillon-2027-veja-a-programacao-de-shows-e-festas-gratuitas-pelo-brasil.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Wed, 30 Dec 2026 06:00:00 GMT",
+          "trecho": "Fogos marcam a chegada do Ano Novo em Copacabana, no Rio de Janeiro. — Foto: AP /Leo Correa Adicione o g1 aos Favoritos do Google Adicionar Fogos de artifício, shows gratuitos e festas vão marcar as comemorações pela chegada de 2027 em cidades de diferentes regiões do Brasil, na quinta-feira (31). [...] 🎆 Goiás: antiga capital do estado, a Cidade de Goiás vai ter uma programação da virada de ano integrada com o aniversário de 300 anos do município. A programação vai de 31 de dezembro a 2 de janeiro e conta com shows, cortejos, apresentações musicais e espetáculo de luzes e fogos. Já Mairipotaba, a 100 quilômetros de Goiânia, terá três dias de shows gratuitos para celebrar a chegada de 2027. Às margens do Rio Araguaia, Aruanã também terá programação musical para a virada. [...] 🎆 Mato Grosso do Sul: cinco cidades de Mato Grosso do Sul anunciaram festas públicas para celebrar a chegada d",
+          "completo": "Fogos marcam a chegada do Ano Novo em Copacabana, no Rio de Janeiro. — Foto: AP /Leo Correa Adicione o g1 aos Favoritos do Google Adicionar Fogos de artifício, shows gratuitos e festas vão marcar as comemorações pela chegada de 2027 em cidades de diferentes regiões do Brasil, na quinta-feira (31). Entre os destaques estão as festas de Copacabana, no Rio de Janeiro, e da Avenida Paulista, em São Paulo, que terão apresentações musicais e queima de fogos. Na capital fluminense, a expectativa é reunir mais de 2,5 milhões de pessoas. No Nordeste, Salvador e Fortaleza terão shows de artistas como Ivete Sangalo, Alceu Valença e Bell Marques. Em Florianópolis, Ana Castela e Sorriso Maroto estão entre as atrações confirmadas. Além das capitais, municípios do interior e do litoral também prepararam comemorações abertas ao público. Megapalco do réveillon de Copacabana recebe a turnê \"O Maior Encontro do Samba\" Megapalco do réveillon de Copacabana recebe a turnê \"O Maior Encontro do Samba\" O g1 reuniu uma seleção das principais festas gratuitas de réveillon pelo país: 🎆 Alagoas: em Maceió, estão previstas comemorações gratuitas na orla marítima e no bairro Benedito Bentes. No interior, municípios como Coruripe, Penedo, Minador no Negrão e Piaçabuçu também terão shows na noite da virada. 🎆 Amapá: seis prefeituras afirmaram que vão fazer festa, mas quatro não têm programação, atrações e horários confirmados, inclusive a capital Macapá. Apenas Oiapoque e Tartarugalzinho apontaram apresentação de aparelhagem e outros eventos. 🎆 Bahia: o Festival Virada Salvador, organizado pela Prefeitura de Salvador, vai contar com 25 atrações. A festa começa no dia 30 de dezembro e vai até 3 de janeiro, na Arena O canto da Cidade. Para o réveillon, os shows confirmados são Parangolé, Matheus e Kauan, Ivete Sangalo, Bell Marques e Dennis. A entrada é gratuita, mas quem prefere um espaço personalizado pode comprar os ingressos do lounge, vendidos a partir de R$ 210. 🎆 Ceará: em Fortaleza, a programação gratuita inicia dia 30 e terá artistas como Ivete Sangalo e Alceu Valença. Os shows ocorrem em três locais e haverá queima de fogos silenciosos. Para o réveillon, estão confirmados Martinho da Vila e Mart'nália, Alok, Natanzinho Lima, Luísa Sonza, Rey Vaqueiro e Diogo Nogueira. A queima de fogos no Aterro da Praia de Iracema, palco da festa da virada, durou 15 minutos e funcionou de forma automática, disparada por sons de músicas clássicas e populares. — Foto: Alex Costa/Agência Diário 🎆 Espírito Santo: um total de 11 cidades do estado vão contar com festas de réveillon gratuitas com shows e queima de fogos. A capital terá duas festas públicas simultâneas com shows e queima de fogos na noite da virada. Na Orla de Camburi, na altura da Avenida Adalberto Simão Nader, o grupo Pele Morena abre a programação às 21h, seguido pelo cantor Netto Brito às 23h. Já na Ilha das Caieiras, a festa começa às 21h com Samba Crioulo, e o grupo Kamisa 10 comanda o show da virada. 🎆 Goiás: antiga capital do estado, a Cidade de Goiás vai ter uma programação da virada de ano integrada com o aniversário de 300 anos do município. A programação vai de 31 de dezembro a 2 de janeiro e conta com shows, cortejos, apresentações musicais e espetáculo de luzes e fogos. Já Mairipotaba, a 100 quilômetros de Goiânia, terá três dias de shows gratuitos para celebrar a chegada de 2027. Às margens do Rio Araguaia, Aruanã também terá programação musical para a virada. 🎆 Mato Grosso: Cuiabá, Chapada dos Guimarães e Barra do Garças anunciaram festas gratuitas para a virada de 2027, com atrações regionais e artistas conhecidos nacionalmente. Algumas das atrações confirmadas são Dilsinho e Matheus e Kauan. 🎆 Mato Grosso do Sul: cinco cidades de Mato Grosso do Sul anunciaram festas públicas para celebrar a chegada de 2027, são elas Bonito, Chapadão do Sul, Bodoquena, Brasilândia e Costa Rica. A programação inclui shows sertanejos, apresentações de artistas regionais e queima de fogos de artifício. Fogos de artifício na virada. — Foto: Julia Cherem Fotografia/Divulgação 🎆 Minas Gerais: Belo Horizonte terá opções gratuitas para quem deseja celebrar a chegada de 2027. Na capital, a programação inclui eventos públicos na orla da Lagoa da Pampulha e na Praça da Liberdade, com shows e atrações especiais para a virada. 🎆 Paraíba: na capital paraibana, são duas opções gratuitas. O Réveillon de João Pessoa conta com shows de Elba Ramalho, Rafa & Pipo Marques, Mirandinha e convidados, Ramon Schnayder e Orquestra Sanhauá de Frevos. Já a festa no Parque das Três Ruas, vai ter o show de Yuri Carvalho, a partir das 23h. 🎆 Pernambuco: em Recife, a prefeitura promove o Réveillon na orla do Pina que vai ter três dias de comemorações com shows de Ludmilla, Zé Vaqueiro, Nattan, Xand Avião e Claudia Leitte. Em Olinda, a celebração conta com cortejos tradicionais de frevo e queima de fogos descentralizada. Em Fernando de Noronha, a festa de réveillon gratuita vai ser na Praia do Porto de Santo An",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Festival Virada da Band 2027: confira como assistir ao vivo | Hora Brasil",
+          "url": "https://www.horabrasil.com.br/2026/12/30/festival-virada-da-band-2027-confira-como-assistir-ao-vivo",
+          "dominio": "horabrasil.com.br",
+          "data": "Wed, 30 Dec 2026 00:00:00 GMT",
+          "trecho": "Festival Virada da Band 2027: confira como assistir ao vivo A Band terá uma programação especial para as comemorações de Ano Novo. O Festival Virada da Band 2027 aparece na grade da emissora em duas noites consecutivas, com transmissões previstas para esta quarta-feira (30) e quinta-feira (31). A atração integra a cobertura televisiva das festas de Réveillon, oferecendo ao público uma alternativa para acompanhar apresentações musicais e celebrar a chegada do novo ano sem sair de casa.",
+          "completo": "Festival Virada da Band 2027: confira como assistir ao vivo A Band terá uma programação especial para as comemorações de Ano Novo. O Festival Virada da Band 2027 aparece na grade da emissora em duas noites consecutivas, com transmissões previstas para esta quarta-feira (30) e quinta-feira (31). A atração integra a cobertura televisiva das festas de Réveillon, oferecendo ao público uma alternativa para acompanhar apresentações musicais e celebrar a chegada do novo ano sem sair de casa. Que horas começa o Festival Virada da Band? De acordo com as grades de programação divulgadas pela imprensa especializada, o Festival Virada da Band está previsto para os seguintes horários: - Quarta-feira (30): das 22h30 à meia-noite; - Quinta-feira (31): das 22h20 às 2h de sexta-feira (1º). Os horários seguem o horário de Brasília e correspondem à programação anunciada para a Band em São Paulo. Alterações poderão ocorrer conforme a região e a duração das atrações. A emissora ainda não detalhou a relação completa de artistas e apresentações que integrarão cada transmissão. Onde assistir ao Festival Virada da Band ao vivo? O público poderá acompanhar o especial pela Band, na televisão aberta. A emissora também disponibiliza seu sinal ao vivo gratuitamente pela internet, por meio do site oficial e do aplicativo Bandplay. Para acompanhar a programação online, basta acessar o sinal ao vivo da Band ou procurar o aplicativo Bandplay, disponível para dispositivos compatíveis. Festival Virada Salvador terá shows gratuitos Entre as principais festas de Réveillon do país está o Festival Virada Salvador, que acontecerá entre 30 de dezembro e 3 de janeiro, na Arena O Canto da Cidade, localizada no bairro da Boca do Rio. Na edição anterior, a Band realizou a cobertura das apresentações do festival baiano. Entretanto, os detalhes sobre quais artistas e shows estarão presentes na transmissão deste ano ainda precisam ser divulgados pela emissora. A programação presencial de Salvador reúne artistas de diferentes estilos musicais, incluindo axé, sertanejo, pagode, arrocha e música eletrônica. Réveillon 2027 terá especiais na televisão aberta Além da Band, outras emissoras prepararam atrações para a última noite de 2026. A Globo exibirá o Show da Virada, diretamente de Copacabana; o SBT terá um especial musical de Luiza Possi; e a Record apresentará uma edição comemorativa do Canta Comigo Teen.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Onde passar o Ano-Novo em Brasília: veja opções de festas na capital",
+          "url": "https://www.metropoles.com/entretenimento/onde-passar-o-ano-novo-em-brasilia-veja-opcoes-de-festas-na-capital",
+          "dominio": "metropoles.com",
+          "data": "Sat, 26 Dec 2026 05:00:00 GMT",
+          "trecho": "Onde passar o Ano-Novo em Brasília: veja opções de festas na capital Os brasilienses podem escolher entre diferentes eventos para curtir a virada do ano no Distrito Federal Brasília terá festas gratuitas e particulares para marcar a chegada de 2027, com programação musical que vai do samba ao sertanejo, passando pelo axé, rock e música eletrônica. As opções incluem eventos em espaços públicos, clubes e casas de shows do Distrito Federal, com atrações para diferentes públicos. [...] Confira as opções: Réveillon Praça dos Orixás 2027 Local: Praça dos Orixás (Prainha), às margens do Lago Paranoá Horário: 30/12, às 16h; 31/12, às 14h Entrada gratuita Réveillon Deboxe Imperium, com Hugo & Guilherme Local: Arena Mané Garrincha Horário: 22h Ingressos aqui Réveillon 31 do Doze, com Doze por Oito Local: Arena Mané Garrincha – Portão M Horário: 21h Ingressos aqui",
+          "completo": "Entretenimento Onde passar o Ano-Novo em Brasília: veja opções de festas na capital Os brasilienses podem escolher entre diferentes eventos para curtir a virada do ano no Distrito Federal foto colorida de Léo Santana no Anhangabaú durante Virada Cultural de SP de 2024 - Metrópoles Brasília terá festas gratuitas e particulares para marcar a chegada de 2027, com programação musical que vai do samba ao sertanejo, passando pelo axé, rock e música eletrônica. As opções incluem eventos em espaços públicos, clubes e casas de shows do Distrito Federal, com atrações para diferentes públicos. A Esplanada dos Ministérios será palco da festa gratuita de Réveillon do Distrito Federal, no dia 31 de dezembro. A programação terá shows do cantor Léo Santana, conhecido por sucessos do axé e do pagode baiano, e da cantora gospel Gabriela Rocha. A celebração será realizada na região central de Brasília, mas os horários das apresentações ainda não foram divulgados. A Praça dos Orixás, na Prainha, também terá programação gratuita nos dias 30 e 31 de dezembro, com shows de Samba da Tia Zélia, Breno Alves, Samba da Passarinha e outros artistas do DF. A festa terá ainda rituais de religiões de matriz africana e a tradicional entrega dos balaios de Iemanjá e Oxum à meia-noite. Entre as opções pagas está o Réveillon Deboxe Imperium, com shows da dupla sertaneja Hugo & Guilherme, além de Brenno Paixão, Douglas Sutra, DJ Tubas, Vinicius Cavalcante e Vini Santos DJ. O evento será realizado na Arena Mané Garrincha. Entre no canal de WhatsApp do Metrópoles Entretenimento Na virada do ano, a arena também recebe o Réveillon 31 do Doze, que terá show do grupo Doze por Oito. O evento começa às 21h, com entrada pelo portão M. Outra alternativa é o Réveillon de Axé, que aposta nos ritmos brasileiros. A festa contará com apresentações de Samba da Tia Zélia, Breno Alves e Patacori. O evento será realizado no Complexo Em Casa, no Parque da Cidade, a partir das 20h. Para quem prefere o rock, o Galpão 17, no Guará, prepara uma programação especial para a virada do ano, com apresentações musicais, open food e open bar. Enquanto isso, em Samambaia Sul, a Villa Butiquim promove uma festa com com DJ Vinny, DJ Santini e Luiz Marcelo e Matheus. Confira as opções: Réveillon na Esplanada dos Ministérios, com Léo Santana e Gabriela Rocha Local: Esplanada dos Ministérios Horário: ainda não divulgado Entrada: gratuita Réveillon Praça dos Orixás 2027 Local: Praça dos Orixás (Prainha), às margens do Lago Paranoá Horário: 30/12, às 16h; 31/12, às 14h Entrada gratuita Réveillon Deboxe Imperium, com Hugo & Guilherme Local: Arena Mané Garrincha Horário: 22h Ingressos aqui Réveillon 31 do Doze, com Doze por Oito Local: Arena Mané Garrincha – Portão M Horário: 21h Ingressos aqui Réveillon Infinito, com Surra de Modão, Grupo Tá Na Medida e DJs locais Local: Contexto Bar Horário: 21h Ingressos aqui Réveillon do Iate Local: Iate Clube de Brasília Horário: 21h Ingressos aqui Réveillon de Axé, com Samba da Tia Zélia, Breno Alves e Patacori Local: Complexo Em Casa (Parque da Cidade) Horário: 20h Ingressos aqui Uma Virada Fora do Eixo Local: Complexo Fora do Eixo Horário: 20h Ingressos aqui Réveillon Galpão 17 Local: Galpão 17 Horário: 20h30 Ingressos aqui Réveillon VBQ, com DJ Vinny, DJ Santini e Luiz Marcelo e Matheus Local: Villa Butiquim Horário: 20h Ingressos aqui Réveillon Temporâneo, com Rock Beats, DJ Flávio Fatboy e Bloco Eduardo e Mônica Local: AABB – Setor de Clubes Sul Horário: 22h Ingressos aqui Réveillon Texxas Prime, com Wilian Dias Local: Texxas Bar Horário: 19h Ingressos aqui Réveillon Eletrônico Local: Anexo BZ Horário: 22h Ingressos aqui Réveillon CASSAB Local: Clube de Associados Suboficiais e Sargentos da Aeronáutica de Brasília (CASSAB) Horário: 22h Ingressos aqui Réveillon Eletrônico Local: Anexo BZ Horário: 22h Ingressos aqui",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Ano-Novo em Brasília: confira festas, shows e opções para celebrar a chegada de 2027 – R7 Notícias",
+          "url": "https://noticias.r7.com/brasilia/ano-novo-em-brasilia-confira-festas-shows-e-opcoes-para-celebrar-a-chegada-de-2027-14122026",
+          "dominio": "noticias.r7.com",
+          "data": "Tue, 29 Dec 2026 18:42:46 GMT",
+          "trecho": "Ano-Novo em Brasília: confira festas, shows e opções para celebrar a chegada de 2027 LEIA AQUI O RESUMO DA NOTÍCIA Quem vai passar o Réveillon em Brasília terá diferentes opções para celebrar a chegada de 2027 sem sair da capital. A programação reúne festas em espaços tradicionais, apresentações musicais, DJs e eventos com propostas variadas, que vão do samba e pagode ao sertanejo e à música eletrônica. [...] Hugo & Guilherme O Estádio Mané Garrincha recebe o Réveillon Deboxe Imperium, com show da dupla Hugo & Guilherme. A festa combina música sertaneja, cultura automotiva e grandes estruturas de iluminação, painéis de LED e efeitos especiais para celebrar a chegada de 2027. - Onde: Estádio Mané Garrincha - Quando: 31 de dezembro - Horário: 22h - Valor: a partir de R$ 130 [...] Reveillon de Axé A virada de ano no Complexo Em Casa terá muito samba e música brasileira, com apresentações de",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Salário mínimo sobe para mil setecentos e quarenta e três reais.",
+    "gancho_tela": "Mínimo: R$ 1.743",
+    "cenas": [
+      {
+        "noticia": 1,
+        "fala": "Salário mínimo agora é de mil setecentos e quarenta e três reais a partir de hoje. O piso dos benefícios do INSS e o valor diário também foram atualizados pelo governo.",
+        "tela": "Novo salário mínimo de R$ 1.743",
+        "editoria": "economia",
+        "destaque": "R$ 1.743",
+        "imagens": [
+          "brazilian real banknotes",
+          "wallet with money"
+        ],
+        "imagem_ia": "A close up of brazilian real banknotes on a wooden table, soft morning light, realistic photography.",
+        "imagem_mostra": "Notas de real brasileiro sobre uma mesa, nos dias de hoje",
+        "imagem_evita": "Dólar, euros, moedas estrangeiras, gráficos de bolsa",
+        "contexto": "como novo valor do salário mínimo",
+        "imagem_prompt": "brazilian real banknotes"
+      },
+      {
+        "noticia": 2,
+        "fala": "E tem mais: investimentos em renda fixa como LCI e LCA passam a ter cobrança de cinco por cento de Imposto de Renda sobre os rendimentos para novas aplicações a partir de hoje.",
+        "tela": "Imposto de Renda em LCI e LCA",
+        "editoria": "economia",
+        "destaque": "5%",
+        "imagens": [
+          "financial chart on computer screen",
+          "bank investment application"
+        ],
+        "imagem_ia": "A modern smartphone screen showing investment charts in a dark room with blue light, realistic photography.",
+        "imagem_mostra": "Aplicativo de investimentos em celular, no Brasil",
+        "imagem_evita": "Bolsa de valores de Nova York, cédulas de dólar",
+        "contexto": "de imposto sobre nova renda fixa",
+        "imagem_prompt": "financial chart on computer screen"
+      },
+      {
+        "noticia": 3,
+        "fala": "Especialistas alertam que a transição brusca entre o calor extremo e a água fria do mar pode causar choque térmico e sobrecarga no coração. O alerta reforça casos recentes registrados em Búzios.",
+        "tela": "Alerta de choque térmico no mar",
+        "editoria": "saúde e ciência",
+        "destaque": "Choque térmico",
+        "imagens": [
+          "sunbathing on brazilian beach",
+          "ocean waves under strong sun"
+        ],
+        "imagem_ia": "A sunny beach in Brazil with gentle waves, bright daylight, realistic photography.",
+        "imagem_mostra": "Praia brasileira ensolarada com ondas, nos dias de hoje",
+        "imagem_evita": "Neve, inverno, hospitais, estetoscópios",
+        "contexto": "risco ao entrar na água fria",
+        "imagem_prompt": "sunbathing on brazilian beach"
+      }
+    ],
+    "titulo": "Salário mínimo sobe para R$ 1.743 | Giro 60",
+    "descricao": "O novo salário mínimo de R$ 1.743 entra em vigor nesta sexta-feira junto com novas regras para renda fixa. Veja os detalhes no Giro 60.",
+    "pergunta": "Você sentiu o impacto dos novos preços no começo do ano? 👇",
+    "hashtags": [
+      "salariominimo",
+      "economia",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 51,
+  "alertas": [
+    "abertura longa (11 palavras; o ideal é até 9)"
+  ],
+  "historico": [
+    {
+      "ts": "2027-01-01T08:37:14.275Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2027-01-01T08:42:53.501Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2027-01-01T08:43:09.617Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- abertura"
+    },
+    {
+      "ts": "2027-01-01T08:43:54.129Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2027-01-01T08:43:54.132Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2027-01-01T08:43:54.132Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: abertura: Troque \"Salário mínimo sobe para mil setecentos e quarenta e três reais.\" por uma frase que resuma o fato mais forte ou cite mais de um assunto para evitar tom de lista."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): abertura longa (11 palavras; o ideal é até 9)",
+      "ficou assim (forma, não conteúdo): revisor: abertura: Troque \"Salário mínimo sobe para mil setecentos e quarenta e três reais.\" por uma frase que resuma o fato mais forte ou cite mais de um assunto para evitar tom de lista."
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (3 problemas)",
+      "ajustar (2 problemas)",
+      "aprovar"
+    ],
+    "em": "2027-01-01T08:43:54.129Z"
+  },
+  "versao": 3,
+  "redator": {
+    "corrigiu": [],
+    "recusou": [],
+    "barrou": [],
+    "avisos": [],
+    "em": "2027-01-01T08:43:54.129Z",
+    "vez": 1
+  },
+  "aprovada_em": "2027-01-01T08:43:54.132Z",
+  "producao_pedida": "2027-01-01T08:43:54.132Z"
+}
