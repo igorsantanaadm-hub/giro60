@@ -1,7 +1,7 @@
 {
   "id": "G270101-1",
   "criada_em": "2027-01-01T08:37:14.275Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -719,6 +719,18 @@
     {
       "ts": "2027-01-01T08:43:54.132Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2027-01-01T08:49:21.318Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2027-01-01T08:49:21.323Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2027-01-01T08:49:21.325Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -751,5 +763,73 @@
     "vez": 1
   },
   "aprovada_em": "2027-01-01T08:43:54.132Z",
-  "producao_pedida": "2027-01-01T08:43:54.132Z"
+  "producao_pedida": "2027-01-01T08:43:54.132Z",
+  "estilo": "quadrinho",
+  "video": {
+    "produzido_em": "2027-01-01T08:49:21.318Z",
+    "duracao": 45.333008,
+    "tamanho_mb": 14.7,
+    "file_id": "BAACAgEAAxkDAAIBkGs3aJCQX2LnhqociZSYEWfCNqeJAAKKCgACbiPBRfmNAzreVrM9PQQ",
+    "telegram_msg": 400,
+    "prompts": [
+      "sunbathing on brazilian beach",
+      "ocean waves under strong sun"
+    ],
+    "minutos_producao": 2.8,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [
+        {
+          "id": "tema:openverse:b8b8293f-8fc2-4282-b907-4b51a9d24b88",
+          "banco": "temas",
+          "credito": "rawpixel / CC0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ],
+      [],
+      [
+        {
+          "id": "pixabayv:159600",
+          "banco": "video",
+          "credito": "Pixabay / ninosouza",
+          "ia": false,
+          "video": true,
+          "do_acervo": false
+        },
+        {
+          "id": "pixabay:1751455",
+          "banco": "pixabay",
+          "credito": "Pixabay / 12019",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "rawpixel / CC0",
+      "Pixabay / ninosouza (imagem adaptada)",
+      "Pixabay / 12019 (imagem adaptada)"
+    ],
+    "aprovado_em": "2027-01-01T08:49:21.323Z"
+  },
+  "mensagens": [
+    400
+  ],
+  "revisor_agendar": "2027-01-01T08:49:21.325Z"
 }
