@@ -1,0 +1,869 @@
+{
+  "id": "G270101-2",
+  "criada_em": "2027-01-01T18:37:15.321Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "noite",
+    "texto": "18:30",
+    "publicar_em": "2027-01-01T21:30:00.000Z",
+    "largada": "2027-01-01T18:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2027-01-02T03:37:15.321Z",
+  "tema": "Mais de 42 mil imoveis ficam sem luz no Rio de Janeiro · Novas regras para cartões de crédito entram em vigor em janeiro · Reino Unido proíbe venda de cigarros para quem completar 18 anos",
+  "noticias": [
+    {
+      "manchete": "Primeira manhã de 2027 tem mais de 42 mil imóveis sem luz no Rio; número dobrou em 12 horas",
+      "veiculo": "O GLOBO",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZjh5WEl0SkI4R0x0S25Ncm5TcGFmSERmdzZIUExvRlZrNERtcTJwZE43blhJQ2V5UWwxTTgtNktXY0xfSmhVT1ZXamQxcGhOcDBsaVlLT1dqTDBXdktCQ3VLNmlpZ3FOSWo4QXE5TEJYa3QzRmFBeDUxNXJXZUliZWk0OERSRi1CUUZCMXVsd1BrdWlpUjExWmFibXRLUWFjSWdON25VRUk0TGRseWdKNlVmLWZXQ1VhdkVWbWNGRDhIbldDdndvd1I5Y1VpWE5DZWxJeGt5ZS1MRTQ40gHrAUFVX3lxTE16ZGZvZUk5WEJuWWpkWVRFVWpNYWlpMllCLWExZkVoYnZDME9nanFqc2dSWTk3Q3VlVWxKVXZ3ay14NFhfSUtoeHZGbUk2TU9mUXBjSmFWZ0RoSHJwWlhYT1BYQVNZN2d5aG0tYkphMm1BbjBrbFFza2JsT0t4ZG1OdnlvVDl5bEJxTVBtRTZ5OVNrZFBxT1RmUHlmOVowOEdEWjQxYmRKbU1VelNmYlM0RkpDWS1DWUZpZFRHVzVFSU55NC1rUnV3MUh6Wm80SEMwc1pIMThmZUZVaXFtaUk4Q0JnZEd5TFhxZGM?oc=5",
+      "assunto": "Mais de 42 mil imoveis ficam sem luz no Rio de Janeiro",
+      "editoria": "Brasil",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Mais de 42 mil imóveis ficaram sem luz no Rio de Janeiro na primeira manhã de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              6,
+              7,
+              8,
+              9
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "Correio Braziliense",
+              "UOL",
+              "tribunadosertao.com.br",
+              "diariodorio.com"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A Light afirmou que o uso intenso de aparelhos de ar-condicionado está sobrecarregando a rede elétrica e provocando danos em equipamentos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Globo",
+              "mancheterio.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A Justiça do Rio de Janeiro determinou que a Light restabeleça a energia elétrica dos imóveis afetados, com previsão de multa diária em caso de descumprimento.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "revistasapiencias.com.br",
+              "mancheterio.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "Mais de 42 mil imóveis amanheceram sem luz no Rio de Janeiro no primeiro dia de 2027, em meio a uma crise de energia atribuída pela concessionária Light ao calor intenso.",
+        "ressalvas": "Algumas matérias de contexto detalham dados coletados em dezembro de 2026, mas as manchetes de 01/01/2027 confirmam a continuidade e o patamar atual da crise.",
+        "lados": "A concessionária Light atribui os problemas à sobrecarga na rede pelo calor recorde, enquanto moradores protestam contra os apagões e a Defensoria Pública cobra medidas judiciais.",
+        "data_do_fato": "01/01/2027",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias e manchetes recentes do dia 01/01/2027.",
+        "ajustes": [
+          "rebaixei \"A Justiça do Rio de Janeiro determinou que a Light…\" (só 0 veículo reconhecido entre revistasapiencias.com.br, mancheterio.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Mais de 40 mil residências amanhecem sem luz no Rio em meio à onda de calor extremo",
+          "url": "https://cbn.globo.com/rio-de-janeiro/noticia/2026/12/29/mais-de-40-mil-residencias-amanhecem-sem-luz-no-rio-em-meio-a-onda-de-calor-extremo.ghtml",
+          "dominio": "cbn.globo.com",
+          "data": "Tue, 29 Dec 2026 09:00:00 GMT",
+          "trecho": "Mais de 40 mil residências amanhecem sem luz no Rio em meio à onda de calor extremo Copacabana e Ipanema são os bairros mais afetados, com 21 mil imóveis sem energia elétrica. Mais de 42 mil clientes da capital fluminense estão sem energia elétrica na manhã de hoje. A maioria dessas pessoas já enfrenta interrupções no fornecimento há três ou quatro dias. Entre os bairros afetados estão Leme, Copacabana, Ipanema, na Zona Sul do Rio, e Vila Isabel, na Zona Norte. A situação ocorre em meio à onda de calor que atinge o Rio. Hoje, a previsão é de que a temperatura chegue a 37º na cidade. [...] Hoje, o dia ainda é difícil para moradores, empresários e turistas da região. Na Zona Sul, hotéis estão tendo que encontrar alternativas e até contratar geradores para não deixarem os clientes desabastecidos. Bares e restaurantes também são impactados. Equipes da Light atuam em vários pontos da cidade, ",
+          "completo": "Mais de 40 mil residências amanhecem sem luz no Rio em meio à onda de calor extremo Copacabana e Ipanema são os bairros mais afetados, com 21 mil imóveis sem energia elétrica. Atualizado Bairros do Rio ficam sem luz no dia mais quente do ano. Capa do áudio - CBN Rio Mais de 42 mil clientes da capital fluminense estão sem energia elétrica na manhã de hoje. A maioria dessas pessoas já enfrenta interrupções no fornecimento há três ou quatro dias. Entre os bairros afetados estão Leme, Copacabana, Ipanema, na Zona Sul do Rio, e Vila Isabel, na Zona Norte. A situação ocorre em meio à onda de calor que atinge o Rio. Hoje, a previsão é de que a temperatura chegue a 37º na cidade. A Light afirma que o uso intenso de aparelhos de ar-condicionado está sobrecarregando a rede elétrica e provocando danos em equipamentos. Segundo a concessionária, o consumo de energia bateu recorde histórico, e o número de ocorrências está 140% acima da média. A empresa atribui 83% dos problemas registrados à sobrecarga na rede. Ontem, no Leme, um bueiro pegou fogo enquanto funcionários da Light atuavam na região. Horas, depois, em Ipanema, outro bueiro pegou fogo, deixando o entorno sem energia. Hoje, o dia ainda é difícil para moradores, empresários e turistas da região. Na Zona Sul, hotéis estão tendo que encontrar alternativas e até contratar geradores para não deixarem os clientes desabastecidos. Bares e restaurantes também são impactados. Equipes da Light atuam em vários pontos da cidade, mas ainda não há previsão de reestabelecimento total do fornecimento de luz. A concessionária afirma que mobilizou dois mil profissionais e cerca de 350 geradores para tentar normalizar o serviço. A empresa também orienta os clientes que tiveram prejuízos com as interrupções a procurar os canais de atendimento para solicitar ressarcimento. Nos últimos dias, moradores de diferentes regiões relataram longos períodos sem luz. Alguns dos moradores estão sem luz desde o natal, e perderam itens da ceia que foram comprados às vésperas das celebrações de fim de ano. Mais recente Próxima 46 mil unidades do Rio seguem com falta de luz em meio à onda de calor; comércio registra prejuízos",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Justiça do Rio manda Light restabelecer luz em mais de 41 mil imóveis - Revista Sapiências",
+          "url": "https://revistasapiencias.com.br/justica-do-rio-manda-light-restabelecer-luz-em-mais-de-41-mil-imoveis",
+          "dominio": "revistasapiencias.com.br",
+          "data": "Sat, 26 Dec 2026 11:37:15 GMT",
+          "trecho": "Em resumo: A Justiça do Rio de Janeiro determinou que a Light restabeleça a energia elétrica dos mais de 41 mil imóveis que permanecem sem luz na capital. A decisão, tomada em ação civil pública da Defensoria Pública, prevê multa diária de R$ 500 mil se a concessionária não normalizar o serviço em até 24 horas. O caso ocorre em meio a uma onda de calor extremo na cidade, que atingiu o nível máximo de alerta da prefeitura. [...] O fato Após dias de falhas no fornecimento de energia em diferentes bairros do Rio de Janeiro, a Defensoria Pública do Estado ajuizou uma ação civil pública contra a Light. O pedido foi apresentado ao Tribunal de Justiça do Rio de Janeiro na sexta-feira, 25 de dezembro, e tem como foco a situação dos moradores que seguem sem energia elétrica, muitos deles desde a véspera de Natal. [...] De acordo com o painel de ocorrências emergenciais da própria concessionária, ",
+          "completo": "Decisão em ação da Defensoria Pública fixa multa diária de R$ 500 mil se fornecimento não for normalizado em 24 horas na capital fluminense Editor: André L. Guimarães Revisão jurídica: Dra. Mariana Rodrigues Valle Guimarães OAB/RJ 205702 Em resumo: A Justiça do Rio de Janeiro determinou que a Light restabeleça a energia elétrica dos mais de 41 mil imóveis que permanecem sem luz na capital. A decisão, tomada em ação civil pública da Defensoria Pública, prevê multa diária de R$ 500 mil se a concessionária não normalizar o serviço em até 24 horas. O caso ocorre em meio a uma onda de calor extremo na cidade, que atingiu o nível máximo de alerta da prefeitura. O fato Após dias de falhas no fornecimento de energia em diferentes bairros do Rio de Janeiro, a Defensoria Pública do Estado ajuizou uma ação civil pública contra a Light. O pedido foi apresentado ao Tribunal de Justiça do Rio de Janeiro na sexta-feira, 25 de dezembro, e tem como foco a situação dos moradores que seguem sem energia elétrica, muitos deles desde a véspera de Natal. De acordo com o painel de ocorrências emergenciais da própria concessionária, às 8h03 havia 41.036 unidades consumidoras sem luz na capital, distribuídas em 2.679 ocorrências . Cerca de 16,4 mil clientes já estavam há mais de 12 horas sem energia. Bairros como Cascadura, Penha, Tijuca, Recreio dos Bandeirantes e Deodoro concentravam o maior número de casos prolongados. Em algumas regiões, havia registros de falta de luz se aproximando de quatro dias seguidos. Os problemas começaram após um temporal atingir a cidade no fim de semana anterior e se agravaram com o forte calor. A prefeitura do Rio declarou Nível 5 de calor , o mais alto da escala municipal. O que diz a decisão O juiz Luis André Bruzzi Ribeiro determinou que a Light restabeleça o fornecimento de energia elétrica aos consumidores afetados na capital fluminense. A decisão fixa um prazo de 24 horas para a solução da falta de luz nas unidades atingidas. Caso a concessionária não cumpra a ordem, foi estabelecida multa de R$ 500 mil por dia . O pedido da Defensoria Pública enfatiza que a falta de energia, especialmente em meio à onda de calor extremo, coloca milhares de pessoas em situação considerada indigna e de risco à saúde e à integridade física e psíquica. Além do restabelecimento da energia, a ação pede que o prazo para normalização seja informado de forma clara às pessoas afetadas, garantindo transparência sobre quando o serviço será restituído. Até o momento relatado, a Light informou em nota que \"se manifestará nos autos do processo\". O que diz a lei A discussão está ligada a direitos básicos previstos na legislação brasileira: - O fornecimento de energia elétrica é um serviço público essencial , prestado por concessionárias sob fiscalização do poder público. - O Código de Defesa do Consumidor protege usuários de serviços públicos, exigindo que sejam prestados com qualidade, segurança e continuidade, salvo situações excepcionais devidamente justificadas. - Em ações civis públicas, como a proposta pela Defensoria, o objetivo é defender direitos coletivos , quando um grande número de pessoas é afetado pelo mesmo problema. A decisão judicial analisa, nesse contexto, se houve falha na prestação do serviço e se a situação atual expõe a população a riscos desproporcionais, especialmente diante do calor extremo reconhecido pelo próprio poder público. O que isso muda para você Para quem mora na área atendida pela Light no município do Rio de Janeiro e está sem luz: - A decisão judicial determina o restabelecimento do fornecimento de energia em até 24 horas para as unidades afetadas. - Em caso de descumprimento pela concessionária, incide multa diária de R$ 500 mil , que funciona como pressão econômica para que a ordem seja cumprida. - A ação também busca garantir que as pessoas sejam informadas de forma clara sobre o prazo para o retorno da energia, o que ajuda no planejamento de famílias e comércios. A decisão, porém, não significa que qualquer interrupção breve de energia estará automaticamente coberta por essa ordem. O foco são os casos prolongados e massivos descritos na ação, em um contexto de forte calor e risco à saúde. Quem enfrentar problemas específicos ou posteriores poderá, em regra, recorrer aos canais de atendimento da concessionária, aos órgãos de defesa do consumidor ou buscar orientação jurídica sobre medidas individuais ou coletivas adequadas ao seu caso. Para entender os termos - Ação civil pública: processo usado para defender interesses coletivos, como de moradores de uma cidade inteira afetados por um mesmo problema. - Tutela provisória de urgência: medida adotada pelo juiz para dar uma resposta rápida quando há risco de dano grave antes do fim do processo. - Concessionária de serviço público: empresa privada que recebe do poder público a autorização para prestar serviços essenciais, como energia, seguindo regras e obrigações específicas. - Serviço essencial: serviço considerado indispensável à vida ",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Apagões deixam mais de 42 mil clientes sem luz no Rio em meio ao calor extremo | Rádio Manchete Rio",
+          "url": "https://mancheterio.com.br/apagoes-deixam-mais-de-42-mil-clientes-sem-luz-no-rio-em-meio-ao-calor-extremo",
+          "dominio": "mancheterio.com.br",
+          "data": "Tue, 29 Dec 2026 11:54:56 GMT",
+          "trecho": "Mais de 42 mil clientes ainda enfrentam problemas no fornecimento de energia elétrica na área de concessão da Light no Rio de Janeiro. Para tentar normalizar o serviço, a empresa mobilizou cerca de 2 mil profissionais e 350 geradores. A crise ocorre em meio à onda de calor que atingiu a capital e também afeta o abastecimento de água em bairros da Zona Oeste. [...] Na segunda-feira (28), às 21h08, o painel de ocorrências da concessionária registrava 42.690 unidades consumidoras sem energia em toda a área atendida no estado. Somente na cidade do Rio, eram 37.448 imóveis sem luz. O sistema também contabilizava 2.594 ocorrências na área de concessão, sendo 1.668 na capital.",
+          "completo": "Mais de 42 mil clientes ainda enfrentam problemas no fornecimento de energia elétrica na área de concessão da Light no Rio de Janeiro. Para tentar normalizar o serviço, a empresa mobilizou cerca de 2 mil profissionais e 350 geradores. A crise ocorre em meio à onda de calor que atingiu a capital e também afeta o abastecimento de água em bairros da Zona Oeste. Na segunda-feira (28), às 21h08, o painel de ocorrências da concessionária registrava 42.690 unidades consumidoras sem energia em toda a área atendida no estado. Somente na cidade do Rio, eram 37.448 imóveis sem luz. O sistema também contabilizava 2.594 ocorrências na área de concessão, sendo 1.668 na capital. Em Santa Cruz, na Zona Oeste, moradores das localidades de Jesuítas e Cantos do Rio fizeram um protesto contra a falta de água e energia. Pneus foram incendiados e um trecho da Avenida Brasil chegou a ser interditado. A Polícia Militar informou que o 27º BPM acompanhou a manifestação e liberou a via. Na Zona Sul, a explosão de um bueiro na Avenida Princesa Isabel, em Copacabana, provocou interrupções no fornecimento de energia em parte do bairro e no Leme. A ocorrência também afetou semáforos e causou transtornos no trânsito. Moradores relataram outros episódios de explosões na região. Na Zona Oeste, moradores da Rua das Margaridas, em Vila Valqueire, denunciam quedas frequentes de energia desde dezembro. Uma moradora afirma que foram registradas cerca de 75 interrupções em cinco dias. Um abaixo-assinado organizado pela vizinhança já reunia 133 assinaturas. Segundo os relatos, as oscilações prejudicam o funcionamento de aparelhos e afetam principalmente idosos, crianças e pessoas com deficiência. Na Zona Norte, moradores de Manguinhos e Benfica também realizaram protestos contra os apagões. As interrupções, segundo relatos, atingem comunidades e conjuntos habitacionais da região desde 15 de dezembro. Uma manifestação na Avenida Leopoldo Bulhões provocou alterações nos itinerários de 12 linhas de ônibus. A Defensoria Pública do Estado do Rio conseguiu uma liminar na Justiça que determinou o restabelecimento da energia nas áreas afetadas em até 24 horas. Como a instituição avaliou que a decisão não foi cumprida, pediu o aumento da multa diária de R$ 500 mil para R$ 5 milhões. O que diz a Light A concessionária atribui os problemas à sobrecarga na rede, agravada pelo calor e pelo aumento recorde no consumo de energia. Segundo a empresa, o volume de ocorrências está 140% acima da média e, durante o período de temperaturas extremas, a sobrecarga respondeu por 83% dos defeitos registrados. A Light informou que 50 geradores serão instalados em Copacabana e outros 50 em Ipanema. A empresa também relacionou parte das falhas à incidência de ligações clandestinas e ao furto de cabos. De acordo com a concessionária, essas regiões apresentam quatro vezes mais problemas operacionais do que outras áreas. A empresa afirma ainda que iniciou a renovação da rede de alta tensão na Ilha do Governador, no Cachambi e na Grande Tijuca. O plano prevê investimentos de R$ 10 bilhões para obras em toda a área de concessão nos próximos anos. Abastecimento de água A falta de energia também compromete o funcionamento de sistemas de bombeamento e afeta o abastecimento em Santa Cruz. A Rio+Saneamento informou que realiza intervenções na rede, como substituição de registros, instalação de equipamentos e interligações. A concessionária também reforçou o atendimento com caminhões-pipa. Como pedir ressarcimento Clientes que tiveram prejuízos por causa das interrupções podem solicitar ressarcimento à Light pelos canais oficiais: Agência Virtual: agenciavirtual.light.com.br WhatsApp: (21) 99981-6059 Aplicativo: Light Clientes Telefone: 0800 021 0196 Facebook: @lightclientes",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Crise de energia deixa ao menos 42 mil imóveis sem luz no Rio - TV Prefeito",
+          "url": "https://tvprefeito.com/crise-de-energia-deixa-ao-menos-42-mil-imoveis-sem-luz-no-rio",
+          "dominio": "tvprefeito.com",
+          "data": "Tue, 29 Dec 2026 09:48:25 GMT",
+          "trecho": "Crise de energia deixa ao menos 42 mil imóveis sem luz no Rio Às 21h08, o painel de ocorrências da Light apontava 37.448 unidades consumidoras sem energia elétrica no município do Rio. Em toda a área de concessão da empresa no estado, o número chegava a 42.690. O sistema também registrava 1.668 ocorrências na capital e 2.594 em toda a área atendida pela concessionária. [...] O que dizem as concessionárias A empresa também atribuiu possíveis oscilações no abastecimento ao aumento do consumo durante períodos de calor intenso e às interrupções no fornecimento de energia, que podem comprometer os sistemas de bombeamento. Para reduzir os impactos, a concessionária reforçou a frota de caminhões-pipa. A Light não respondeu a respeito das faltas de luz em Copacabana e Santa Cruz. O espaço segue aberto. [...] Em nota sobre as demais demandas, a Light afirmou que está empenhando esforços para rest",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Crise de energia deixa ao menos 42 mil imóveis sem luz no Rio | Rio de Janeiro | O Dia",
+          "url": "https://odia.ig.com.br/rio-de-janeiro/2026/12/7335323-crise-de-energia-deixa-ao-menos-42-mil-imoveis-sem-luz-no-rio.html",
+          "dominio": "odia.ig.com.br",
+          "data": "Mon, 28 Dec 2026 21:19:00 GMT",
+          "trecho": "Fogo sai de bueiro antes de explosão na Princesa Isabel, em CopacabanaDivulgação Redes Sociais [...] (28). Moradores atearam fogo em pneus para bloquear a via e cobrar uma solução para os problemas no abastecimento. Às 21h08, o painel de ocorrências da Light apontava 37.448 unidades consumidoras sem energia elétrica no município do Rio. Em toda a área de concessão da empresa no estado, o número chegava a 42.690. O sistema também registrava 1.668 ocorrências na capital e 2.594 em toda a área atendida pela concessionária. segunda-feira [...] As interrupções no fornecimento ocorrem em meio a uma onda de calor que levou o município do Rio ao nível 5 do Protocolo de Calor, o mais alto da escala municipal, em 23 de dezembro. A situação também afeta o abastecimento de água em bairros da Zona Oeste, onde moradores relatam dificuldades para receber o serviço.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Número sobe e Rio chega a 42 mil imóveis sem energia no primeiro dia de 2027",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcHJZZm1HdFN6Rk9kRThqNjRjUFVIb1hLWWJVX2VrVEx1WkNhbDRwNDZZQ1JGX01mOHVmVkhnYjBjTGdkMGMtcGIzZTJKaFFQeFZMT2pLUmRmQ2k1cDlJSHd1Um04aGZjNnFSSXQ1SFV6M21INkV5VWpZaVFTQ0hreUk5RXcwQVB4VHZmQzlBTFlDUldWTUZJVjRDcTI3bHVpbEVrVUgxbUNtRFVPaTNNeG4ybzFTUWJaOTZjbDJfaFVxUGNBTnVV0gHMAUFVX3lxTE9YUUw0cEdEaFUzbmpMLWs1QTZyWmVpTWticng5LXg4WkVrZnBkUHkyZHN0V2s3SUtuVnc2OW9CX2Y0dmV4UUQxX3JZWGZzOTlua1h2NjRqM3lsUHFwcG5ZQldsUUJ5b3hMalJScHY0Uk4xOXl3VlZXOG4wM3J1ME5GaThER2NqTWgxaEZRUUkweGlnZDJLdFFqWThhWElDYThDRnl3U2FzdXhZb0doVDMtaTBYb1lrVlVpVGl2Y2tTZkVXTEJPeTBJcklTNw?oc=5",
+          "dominio": "correiobraziliense.com.br",
+          "data": "2027-01-01",
+          "trecho": "Número sobe e Rio chega a 42 mil imóveis sem energia no primeiro dia de 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Número de imóveis sem luz dobra no Rio na virada e atinge 42 mil endereços",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQa1dZOTJTWDM3TzBQUEs2dUJBYnpIWmdsV2RtN05Zd1VCU0REQnF1QTdZN0JuUEJ1clNJN29jbDVpRmtnMlQ5YjBEekNEa1NmTFUtc0pqYXk5SDhuNUJOX1dHM2xsOUtiY0pJazVGUWM1SUxMTS1QcDAxTEswSzFKZFZXS1BFRFkyLTJhb2VPb1plS2d4U2ZlajlMQ2UzZlZyRzJieEMzT1AzcFN4Yk5kWW5uMlFhOEd3c3JidGozc0NjQ2J2bUtXWlpNWDJXM3FxWHIxMU5yWU1ZcmtDblE?oc=5",
+          "dominio": "noticias.uol.com.br",
+          "data": "2027-01-01",
+          "trecho": "Número de imóveis sem luz dobra no Rio na virada e atinge 42 mil endereços",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Mais de 42 mil imóveis ficam sem luz no Rio na primeira manhã de 2027",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObDNoejJEUlFHZWVINWJDVXNYald3RDNJV2ppSDJNc2RKd3JETk04dlNibWE0a2tQUC1Va1RYQmt2b0RrUy1ybGI5OVlfdWtlcWUxVG0tYWFZVkczanRwbU5QYWNyVzhyZ0pYTkFHWGhDWTNwNWVzSG5HNFVHUndTZWV2ZjNlNmtiemZRWGFmeEs2Q21LcFBqV3RLQi1aY3Z0WEp0VmNPYnR5VXByY2Z4ZjFFWjU3NlZsM0RnQmIzWUpFTWZvcDZoSkhsQ0xGYjA?oc=5",
+          "dominio": "tribunadosertao.com.br",
+          "data": "2027-01-01",
+          "trecho": "Mais de 42 mil imóveis ficam sem luz no Rio na primeira manhã de 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Rio de Janeiro inicia 2027 com quase 40 mil casas sem luz",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSDkwX25FVmh0dkliLUxrdzZ0M1VhSC1iOV9ENDBuUXlLUmphajl1WmZsdk1rSlp0d3ZFTWF5U25BLXVCV2RNMHgtT0FLck1kc2k2UHNhS0lYZmQ0cW1LRFoxN0JVc3RSbzZlV0FDTkpPbnZUcmN3cXloUHI5ZGYtZ3Q3dGx6MDVrOGVPbFlfN05RWU15eUw2c2k5OEZ3ZnZfUmg0aFBtR3RoLUdneXdjeg?oc=5",
+          "dominio": "diariodorio.com",
+          "data": "2027-01-01",
+          "trecho": "Rio de Janeiro inicia 2027 com quase 40 mil casas sem luz",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Cartões de crédito terão novas regras a partir de janeiro",
+      "veiculo": "Agência Brasil",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQlRXQjF1NmlRdUlHbk42QUpXNW5NQlptMjBBQkU1NXhfSkM0c0FCU0k4RWFFejVKY1VoN1pWMXI1b3BUbWtGTVczcUNSSkRiQUE0dzRFZW5UbGl4b0ZZVnF2cXFTdHhpUzR0WUJ3TGo4ZXVITExWRXVJXy1QSS1KbEs3V2FrcmpJLUVTX054allPd2x3RUdNbWc0ZEhWeDRYSzAzRUZmbFdjZ2huU1FNY1ZLbw?oc=5",
+      "assunto": "Novas regras para cartões de crédito entram em vigor em janeiro",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Banco Central divulgou novas regras para empréstimos pelo Pix que estabelecem requisitos para ampliar a transparência e a proteção dos consumidores.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "Banco Central",
+              "jornaldaparaiba.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "As instituições financeiras só poderão apresentar ofertas de empréstimo durante um pagamento por Pix se o cliente tiver autorizado previamente e após um intervalo mínimo de 24 horas.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3
+            ],
+            "independentes": 2,
+            "oficial": true,
+            "veiculos": [
+              "Banco Central",
+              "jornaldaparaiba.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "As novas regras para a oferta de crédito no Pix e a utilização do Pix Automático em contas-salário deverão ser implementadas a partir de 1º de julho de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": true,
+            "veiculos": [
+              "Banco Central"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "As regras de coleta de dados para a redução gradual de limite de cartão no rotativo consideram operações a partir de janeiro de 2027, com a obrigação de redução entrando em vigor em 1º de julho de 2027.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "viagemblack.com.br",
+              "cartoeseviagens.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "Cartões de crédito terão novas regras a partir de janeiro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "independentes": 6,
+            "oficial": false,
+            "veiculos": [
+              "viagemblack.com.br",
+              "economicnewsbrasil.com.br",
+              "cartoeseviagens.com.br",
+              "Agência Brasil",
+              "portelaonline.com.br",
+              "goinfoco.com.br",
+              "gazetanewsguarulhos.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Novas regras do Banco Central para o crédito no Pix e dados sobre cartões de crédito passam a valer ou iniciar a contagem a partir de janeiro de 2027.",
+        "ressalvas": "A matéria do Jornal da Paraíba menciona incorretamente que as mudanças do Pix devem ser implantadas até 1º de janeiro, enquanto o documento oficial do BC e as demais fontes apontam julho de 2027 para a implementação dos requisitos de crédito no Pix.",
+        "lados": "",
+        "data_do_fato": "28/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado pelas fontes oficiais e matérias, com clara distinção sobre o início da contagem de dados em janeiro de 2027.",
+        "ajustes": [
+          "rebaixei \"As regras de coleta de dados para a redução gradua…\" (só 0 veículo reconhecido entre viagemblack.com.br, cartoeseviagens.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Febraban: crédito vai crescer menos em 2027. E seu cartão?",
+          "url": "https://viagemblack.com.br/2026/12/28/febraban-credito-2027-limite-cartao",
+          "dominio": "viagemblack.com.br",
+          "data": "Mon, 28 Dec 2026 19:27:53 GMT",
+          "trecho": "Febraban: crédito vai crescer menos em 2027. E seu cartão? A regra que começa em julho de 2027 Além do cenário mais apertado, há uma norma nova do Banco Central. A partir de 1º de julho de 2027, o banco terá de reduzir aos poucos o limite de quem financiar a fatura no rotativo em três ou mais meses dentro de seis. As informações passam a contar a partir de janeiro de 2027. Quem paga a fatura inteira não entra nessa regra. Veja os detalhes em Banco Central muda regras dos cartões. [...] O que fazer agora para proteger o seu limite 1. Atualize a renda no aplicativo, com holerite ou declaração do Imposto de Renda. 2. Pague a fatura inteira a partir de janeiro, quando os dados começam a contar para a nova regra. 3. Use os cartões que quer manter, mesmo que seja para uma conta pequena por mês. 4. Tenha cartão em mais de um banco, para não depender de um limite só. 5. Entenda o seu rating inte",
+          "completo": "Pesquisa Febraban: crescimento do crédito cai de 8% em 2026 para 6,9% em 2027 Febraban: crédito vai crescer menos em 2027. E seu cartão? Resposta rápida: o crédito vai continuar crescendo em 2027, só que menos. A pesquisa da Febraban divulgada em 28 de dezembro de 2026 projeta alta de 6,9% em 2027 , contra 8% em 2026. Para quem tem cartão, a nossa leitura é que os bancos devem escolher mais a quem dar limite. Leva vantagem quem paga a fatura inteira e está com a renda atualizada. A pesquisa ouviu 18 bancos entre 15 e 18 de dezembro. Ela trata do crédito em geral e não traz uma projeção separada para cartões. Por isso, mostramos primeiro os números e depois a nossa análise. O que diz a pesquisa da Febraban sobre 2027 Projeção dos bancos 2026 2027 2027 na pesquisa anterior --- --- --- --- Crédito total 8% 6,9% 7,1% Crédito livre (inclui o cartão) 5,6% 5,3% 5,7% Crédito livre para pessoas físicas 8,6% 6,9% 7,1% Inadimplência no crédito livre 6,7% 6,5% 6,3% Outros três pontos chamam atenção: - Quase todos esperam um freio: 66,7% preveem desaceleração moderada e 27,8%, desaceleração acentuada. São 17 dos 18 bancos. - Os juros demoram a cair: a Selic deve ficar em 13,75% no primeiro semestre, com os primeiros cortes em agosto. - O calote preocupa: só 44,4% dos bancos esperam estabilidade na inadimplência das famílias em 2027. Na pesquisa anterior, eram 63,2%. Os números foram publicados pelo InfoMoney e pelo Times Brasil. O limite do cartão vai cair em 2027? A pesquisa não diz isso. Crescer 6,9% ainda é crescer. O que muda é a disputa: com atraso alto, o banco tende a dar limite para quem oferece menos risco. Os atrasos ajudam a entender o motivo. Em novembro, 8,4% do crédito livre das pessoas físicas estava vencido havia mais de 90 dias, segundo o Banco Central. E o aperto já começou: - O Banco do Brasil cortou o limite de cerca de 1,6 milhão de clientes. - O Itaú reduziu limites e pediu atualização de renda no Personnalité. - Outros bancos seguiram o mesmo caminho, como mostramos em por que os bancos estão cortando limites. A regra que começa em julho de 2027 Além do cenário mais apertado, há uma norma nova do Banco Central. A partir de 1º de julho de 2027 , o banco terá de reduzir aos poucos o limite de quem financiar a fatura no rotativo em três ou mais meses dentro de seis. As informações passam a contar a partir de janeiro de 2027. Quem paga a fatura inteira não entra nessa regra. Veja os detalhes em Banco Central muda regras dos cartões. Quem deve ter mais facilidade e quem deve ter mais dificuldade Mais chance de manter ou ganhar limite Mais risco de perder limite --- --- Paga a fatura inteira todo mês Paga o mínimo ou parcela a fatura Está com a renda atualizada no banco Está com o cadastro antigo Usa o cartão com frequência Deixa o cartão parado Tem salário ou investimento no banco Tem dívidas em atraso em outros bancos Esta tabela é a leitura do Viagem Black, não um dado da pesquisa. Cada banco usa critérios próprios. O que fazer agora para proteger o seu limite 1. Atualize a renda no aplicativo, com holerite ou declaração do Imposto de Renda. 2. Pague a fatura inteira a partir de janeiro, quando os dados começam a contar para a nova regra. 3. Use os cartões que quer manter , mesmo que seja para uma conta pequena por mês. 4. Tenha cartão em mais de um banco , para não depender de um limite só. 5. Entenda o seu rating interno , a nota que cada banco dá ao cliente. Explicamos com o exemplo da Caixa em o que é o rating interno. E para quem junta pontos e milhas? Limite menor significa menos gasto no cartão e, portanto, menos pontos. Se você concentra as compras em um cartão só, um corte pode atrapalhar a meta de gasto que isenta a anuidade ou libera sala VIP. A nossa sugestão é ter um segundo cartão que pontue bem antes de precisar dele. Com o crédito mais disputado, pedir cartão na hora do aperto fica mais difícil. Perguntas frequentes Quanto o crédito vai crescer em 2027? Os bancos ouvidos pela Febraban projetam alta de 6,9% no crédito total. Para 2026, a projeção é de 8%. Vai ficar mais difícil conseguir cartão de crédito em 2027? A tendência é de mais seleção, na nossa avaliação. A pesquisa aponta desaceleração e atraso alto, mas não fala especificamente em aprovação de cartões. Quando a Selic deve começar a cair? Em agosto de 2027, pela mediana da pesquisa. Até lá, os bancos esperam juros parados em 13,75% ao ano. Quem paga a fatura em dia pode perder limite? Pode. A nova regra do rotativo não atinge quem paga a fatura inteira, mas o banco pode rever o limite por decisão própria. Em geral, ele precisa avisar com 30 dias de antecedência, salvo quando o risco do cliente piora. Atualizado em 28 de dezembro de 2026. As projeções são dos bancos ouvidos pela Febraban e podem mudar nas próximas pesquisas.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "BC estabelece novas regras para ampliar a transparência e a proteção dos usuários do Pix",
+          "url": "https://www.bcb.gov.br/detalhenoticia/21377/nota",
+          "dominio": "bcb.gov.br",
+          "data": "Mon, 28 Dec 2026 16:00:00 GMT",
+          "trecho": "detalhenoticia Embora essa possibilidade amplie as alternativas de pagamento disponíveis, é importante assegurar que o consumidor compreenda que está contratando um empréstimo, conheça seus custos e condições e possa avaliar adequadamente os compromissos financeiros assumidos. [...] - Transparência sobre custos e condições: antes da contratação, deverão ser apresentadas informações essenciais, como valor do crédito, condições de pagamento, valor das parcelas, custo total da operação em reais e Custo Efetivo Total (CET). - Liberdade de escolha: a oferta não poderá ser apresentada de maneira a induzir a contratação do crédito ou privilegiá-la em relação ao pagamento com recursos disponíveis em conta. [...] - Acompanhamento e gestão do crédito: os aplicativos deverão disponibilizar uma área específica, denominada \"Empréstimo no Pix\", com funcionalidades para simulação, consulta e acompanham",
+          "completo": "Filtrar por: detalhenoticia ​O Banco Central (BC) divulgou, nesta segunda-feira (28/12), uma nova versão do manual de Requisitos Mínimos para a Experiência do Usuário do Pix. A atualização estabelece regras para ampliar a transparência e a proteção dos consumidores na oferta de crédito durante transações Pix, além de aprimorar a segurança e a experiência dos usuários em funcionalidades como a cobrança híbrida e o Pix Automático em contas-salário. As mudanças buscam ampliar a transparência, a segurança e a clareza das informações apresentadas aos usuários, mantendo a experiência simples e eficiente que caracteriza o Pix. Os novos requisitos deverão ser implementados pelas instituições participantes a partir de 1º de julho de 2027. Oferta de crédito no Pix com mais transparência e proteção ao consumidor Algumas instituições financeiras já oferecem aos seus clientes a possibilidade de contratar crédito durante a iniciação de uma transação Pix. Nessa modalidade, o usuário contrata uma operação de crédito para realizar o pagamento, enquanto o recebedor recebe o valor integral da transação de forma instantânea. Embora essa possibilidade amplie as alternativas de pagamento disponíveis, é importante assegurar que o consumidor compreenda que está contratando um empréstimo, conheça seus custos e condições e possa avaliar adequadamente os compromissos financeiros assumidos. Nesse contexto, o BC estabeleceu requisitos mínimos para a experiência do usuário na oferta de crédito durante a iniciação de transações Pix. O objetivo é assegurar que a conveniência dessa modalidade seja acompanhada de salvaguardas que preservem a autonomia do consumidor e favoreçam decisões de crédito conscientes e bem-informadas. Entre as principais medidas, destacam-se: - ​Consentimento prévio: o usuário deverá habilitar expressamente o recebimento de ofertas de crédito durante a iniciação de transações Pix. A primeira oferta somente poderá ser apresentada após um intervalo mínimo de 24 horas da habilitação, evitando estímulos à contratação impulsiva. - Identificação clara da operação: as instituições deverão apresentar a oferta de forma que o usuário reconheça que está contratando um empréstimo, com custos e obrigações financeiras, e não apenas escolhendo outra forma de realizar um Pix. - Transparência sobre custos e condições: antes da contratação, deverão ser apresentadas informações essenciais, como valor do crédito, condições de pagamento, valor das parcelas, custo total da operação em reais e Custo Efetivo Total (CET). - Liberdade de escolha: a oferta não poderá ser apresentada de maneira a induzir a contratação do crédito ou privilegiá-la em relação ao pagamento com recursos disponíveis em conta. - Acompanhamento e gestão do crédito: os aplicativos deverão disponibilizar uma área específica, denominada \"Empréstimo no Pix\", com funcionalidades para simulação, consulta e acompanhamento das operações contratadas, além de orientações e alertas sobre os riscos do endividamento e as consequências do atraso no pagamento. As novas regras também buscam assegurar transparência sobre as situações de devolução de valores, inclusive quando o pagamento tiver sido realizado com recursos provenientes de uma operação de crédito. A contratação do empréstimo não afasta os mecanismos de proteção aplicáveis às transações Pix, que continuam sujeitos às regras e aos procedimentos de segurança e devolução previstos na regulamentação. Com essas medidas, o BC busca assegurar que a conveniência de contratar crédito durante uma transação Pix seja acompanhada de informações claras, mecanismos de controle e instrumentos de gestão financeira. A iniciativa integra a agenda de proteção do consumidor financeiro, voltada a promover decisões de crédito mais conscientes e a reduzir situações que possam favorecer o endividamento excessivo. Cobrança híbrida e Pix Automático a partir de contas-salário A nova versão também incorpora alterações relacionadas a novas funcionalidades e regras do Pix, com requisitos para tornar a experiência do usuário mais clara e segura. Entre as principais mudanças, destacam-se: Cobrança híbrida: mais segurança e prevenção de pagamentos indevidos A atualização do manual estabelece requisitos para a experiência do usuário nas cobranças híbridas, que permitem o pagamento por Pix ou boleto. As regras buscam reduzir o risco de pagamentos indevidos, especialmente em duplicidade, e garantir maior clareza sobre a situação da cobrança. Para isso, definem requisitos para a apresentação de informações e mensagens ao usuário, incluindo situações em que o pagamento por Pix não está mais disponível, além de orientações sobre devoluções e pagamentos agendados. Pix Automático em contas-salário: autorização e controle pelo usuário Outra mudança contempla a adaptação dos requisitos de experiência do usuário às regras que permitirão a utilização do Pix Automático em contas-salário. Os pagamentos por meio do Pix Automático dependerão de autorização prévia do titul",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Empréstimo pelo Pix: Banco Central divulga novas regras para proteger consumidor",
+          "url": "https://jornaldaparaiba.com.br/cotidiano/emprestimo-pelo-pix-banco-central-divulga-novas-regras-para-proteger-consumidor",
+          "dominio": "jornaldaparaiba.com.br",
+          "data": "Tue, 29 Dec 2026 12:22:27 GMT",
+          "trecho": "Empréstimo pelo Pix: Banco Central divulga novas regras para proteger consumidor Publicado em COTIDIANO Mudanças deverão ser implantadas até 1º de janeiro e abrangem também pagamento por Pix ou boleto e uso do Pix Automático. Empréstimo pelo Pix: Banco Central divulga novas regras para proteger consumidor O Banco Central divulgou, nesta terça-feira (28), novas regras para empréstimos pelo Pix com o objetivo de proteger o consumidor. [...] As instituições financeiras deverão informar de forma clara os custos e as condições do crédito, evitar estímulos à contratação por impulso e assegurar que o cliente saiba que está assumindo uma dívida. As mudanças deverão ser implantadas até 1º de janeiro. Elas também abrangem cobranças que permitem pagamento por Pix ou boleto e o uso do Pix Automático em contas-salário. [...] Antes da contratação, deverão ser informados o valor do crédito, as parcelas",
+          "completo": "COTIDIANO Empréstimo pelo Pix: Banco Central divulga novas regras para proteger consumidor Mudanças deverão ser implantadas até 1º de janeiro e abrangem também pagamento por Pix ou boleto e uso do Pix Automático. Publicado em Empréstimo pelo Pix: Banco Central divulga novas regras para proteger consumidor O Banco Central divulgou, nesta terça-feira (28), novas regras para empréstimos pelo Pix com o objetivo de proteger o consumidor. As instituições financeiras deverão informar de forma clara os custos e as condições do crédito, evitar estímulos à contratação por impulso e assegurar que o cliente saiba que está assumindo uma dívida. As mudanças deverão ser implantadas até 1º de janeiro. Elas também abrangem cobranças que permitem pagamento por Pix ou boleto e o uso do Pix Automático em contas-salário. Uma das principais novidades é que as instituições financeiras só poderão apresentar ofertas de empréstimo durante um pagamento por Pix se o cliente tiver autorizado previamente o recebimento dessas propostas. Mesmo após a autorização, será necessário esperar pelo menos 24 horas para apresentar a primeira oferta. Atualmente, algumas instituições já permitem contratar empréstimos no momento de fazer um Pix. Nesses casos, quem recebe a transferência tem acesso imediato ao valor integral do pagamento, enquanto o cliente assume uma dívida com a instituição financeira. Pelas novas regras, os aplicativos deverão deixar claro que o consumidor está contratando um empréstimo, e não apenas escolhendo outra forma de pagamento. Antes da contratação, deverão ser informados o valor do crédito, as parcelas, as condições de pagamento, o custo total da operação em reais e o custo efetivo total (CET), que inclui juros, tarifas e outros encargos. As instituições também não poderão induzir o consumidor a contratar crédito em vez de usar o dinheiro disponível na conta. Pagamentos em duplicidade Outra mudança envolve as cobranças híbridas, que permitem pagar uma mesma conta por Pix ou boleto bancário. Para evitar pagamentos em duplicidade, os aplicativos deverão apresentar informações mais claras sobre a situação da cobrança, inclusive quando o pagamento por Pix não estiver mais disponível. Também haverá orientações sobre devoluções e pagamentos agendados. Pix Automático em contas-salário A atualização também estabelece requisitos para permitir o uso do Pix Automático em contas-salário, modalidade destinada a pagamentos recorrentes. O serviço dependerá de autorização prévia do titular da conta, que poderá acompanhar e administrar as autorizações concedidas, os limites e os pagamentos realizados. Segundo o Banco Central, as mudanças buscam dar aos consumidores mais informações e controle sobre suas decisões financeiras.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Inadimplência das famílias brasileiras atinge recorde e crédito terá limites - Economic News Brasil",
+          "url": "https://economicnewsbrasil.com.br/2026/12/28/inadimplencia-das-familias-brasileiras-2027",
+          "dominio": "economicnewsbrasil.com.br",
+          "data": "Mon, 28 Dec 2026 14:46:01 GMT",
+          "trecho": "Utilização do rotativo supera volume de todo o ano anterior Entre janeiro e novembro de 2026, as contratações somaram R$ 425 bilhões, superando em 5,2% os R$ 404 bilhões registrados durante todo o ano anterior. A modalidade é acionada quando o consumidor paga apenas parte da fatura do cartão, financiando o saldo restante. A utilização recorrente desse recurso está entre as práticas que o Conselho Monetário Nacional (CMN). E, com isso, o Banco Central pretendem desestimular com as novas regras aprovadas em novembro. [...] Inadimplência das famílias brasileiras e as novas restrições ao crédito em 2027 Além de combater a inadimplência das famílias brasileiras, as novas regras buscam desestimular o uso recorrente do rotativo. Os bancos deverão reduzir gradualmente os limites dos cartões de clientes que utilizarem a modalidade em pelo menos três meses dentro de um período de seis meses. [...]",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Banco reduziu o limite do cartão de crédito: por que isso acontece e o que fazer? | Cartões e Viagens",
+          "url": "https://cartoeseviagens.com.br/banco-reduziu-limite-cartao-antes-viagem-o-que-fazer",
+          "dominio": "cartoeseviagens.com.br",
+          "data": "Tue, 29 Dec 2026 16:05:59 GMT",
+          "trecho": "Nova regra de 2027 para quem utiliza frequentemente o crédito rotativo A Resolução BCB nº 610, de 25 de novembro de 2026, alterou a Resolução BCB nº 96/2021 e criou uma regra específica para clientes que financiam repetidamente parte da fatura pelo crédito rotativo. [...] As medidas devem continuar até que o titular pague integralmente seis faturas consecutivas ou quite todo o saldo devedor financiado pelo rotativo. Os critérios e procedimentos precisam constar do instrumento contratual, e o cliente deve ser comunicado previamente. [...] Quando começa? A regra de coleta dos dados considera operações a partir da data-base de janeiro de 2027. A obrigação de redução gradual prevista no artigo 6º-B entra em vigor em 1º de julho de 2027. Portanto, em 29 de dezembro de 2026, essa obrigação específica ainda não está em vigor. Exemplo: se o cliente financiar parte de três faturas distintas pelo ",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Cartões de crédito terão novas regras a partir de janeiro",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQlRXQjF1NmlRdUlHbk42QUpXNW5NQlptMjBBQkU1NXhfSkM0c0FCU0k4RWFFejVKY1VoN1pWMXI1b3BUbWtGTVczcUNSSkRiQUE0dzRFZW5UbGl4b0ZZVnF2cXFTdHhpUzR0WUJ3TGo4ZXVITExWRXVJXy1QSS1KbEs3V2FrcmpJLUVTX054allPd2x3RUdNbWc0ZEhWeDRYSzAzRUZmbFdjZ2huU1FNY1ZLbw?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2027-01-01",
+          "trecho": "Cartões de crédito terão novas regras a partir de janeiro",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "CARTÕES DE CRÉDITO TÊM NOVAS REGRAS A PARTIR DE JANEIRO; ENTENDA O QUE MUDA NO ROTATIVO",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ2pzWFBiVkt3VER6dHh3MmtzQl9MMDh4YmRJX3ZTUGFWcVFRZS1aQmUyYllXa1Z1YWQ1V21TVDlZbHlVUnV1cEdIY3hlSnk3TzVKOFRYUV9keFp5LXJLLURveUZ6aTNWMWVTdFR5Y0JoNlg4ZFRCVElxcV9QSl9lTVlsNmNTQWFuYXg3X19mWFJTTTBycWF6b25ocWxKS1VCM3E3UzhUTG51X2h1UXFIT2FRMUdmbzZ2V1o5NWRsdm9SMGJWZ1Nz?oc=5",
+          "dominio": "portelaonline.com.br",
+          "data": "2027-01-01",
+          "trecho": "CARTÕES DE CRÉDITO TÊM NOVAS REGRAS A PARTIR DE JANEIRO; ENTENDA O QUE MUDA NO ROTATIVO",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Cartões de crédito terão novas regras em 2027; bancos vão cruzar dados e poderão reduzir limites",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaHBlVU4zN0czQ1E3Uy03VnlyRzkwaGpOQzBZYWl5NjlXbWhvVEF0TlJWWWdVVC0tS1JxN0ZLUVh6cWh0ZVFId2VyWXdzTml4M0dHbDMtYnpHTFBBVHhHTDIyNlV4YzJJMDBuMjZOS2xEUHpIOUh5cmJ3QnJtRVgzaFNQajNRVlZGWnE0RFJPVnRnOE1DUnJITVhNRFNNeGFPVEZrcUp5RlJZREpubFV5TFpaVzdSY0NPbHFpTg?oc=5",
+          "dominio": "goinfoco.com.br",
+          "data": "2027-01-01",
+          "trecho": "Cartões de crédito terão novas regras em 2027; bancos vão cruzar dados e poderão reduzir limites",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Cartões de crédito terão novas regras a partir de janeiro",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLWtFZnA3MEhMaEZPNW5EaE1mT1FubGNnZXUzOGJ2ZDJyQVBCMDI0S0ROaG95M002OGxvWG1jUEk1NXB0dGdZMGUyWDU5NEdVMUk2UE53UmhhSTVWQ0FGNFZROHJTMDdSbG5iMnRWeHdQZk5Sd2FMNGE1Tk5EUnhYTTZrajluYmkxaTlDeHF1Mkg2aTlfNjZhRg?oc=5",
+          "dominio": "gazetanewsguarulhos.com.br",
+          "data": "2027-01-01",
+          "trecho": "Cartões de crédito terão novas regras a partir de janeiro",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "Por que, a partir desta sexta, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido",
+      "veiculo": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1Z2JoMmNtOFFXV1ZDTHR0VWhMLXlOcW9MSW1welo2OFlXWXVpNzItbEpaQjR1XzdMekRqNWFEUUh5QVZGcTE1eGhEMno5WjFqZzl3UjBRV2RONDhJLXU1T01SVdIBaEFVX3lxTE5wd2FCcnRtSzd0bzJJMGRKUC00WHVodFZ2d3VpSzY3SXo3ZnpNWlVBRV8tdzRZYVJXYklhVmRGbDB3bkRqcllaNDZPdVR6TV9OUEtIVG45dXZWY3paUWtfQ1NkajZ2eVpi?oc=5",
+      "assunto": "Reino Unido proíbe venda de cigarros para quem completar 18 anos",
+      "editoria": "mundo",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A partir desta sexta-feira, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "BBC",
+              "CNN Brasil",
+              "g1",
+              "redeutv.com.br"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O Reino Unido é o primeiro país da Europa a proibir a venda de cigarros para as novas gerações.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1,
+            "fonte_unica_confiavel": "g1"
+          }
+        ],
+        "fato_central": "A partir desta sexta-feira, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido.",
+        "ressalvas": "Detalhes sobre a lei e sua implementação não foram fornecidos nas manchetes.",
+        "lados": "",
+        "data_do_fato": "01/01/2027",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas fontes e é recente.",
+        "ajustes": [
+          "aceitei \"O Reino Unido é o primeiro país da Europa a proibi…\" com fonte única confiável (g1)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Por que, a partir desta sexta, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1Z2JoMmNtOFFXV1ZDTHR0VWhMLXlOcW9MSW1welo2OFlXWXVpNzItbEpaQjR1XzdMekRqNWFEUUh5QVZGcTE1eGhEMno5WjFqZzl3UjBRV2RONDhJLXU1T01SVdIBaEFVX3lxTE5wd2FCcnRtSzd0bzJJMGRKUC00WHVodFZ2d3VpSzY3SXo3ZnpNWlVBRV8tdzRZYVJXYklhVmRGbDB3bkRqcllaNDZPdVR6TV9OUEtIVG45dXZWY3paUWtfQ1NkajZ2eVpi?oc=5",
+          "dominio": "bbc.com",
+          "data": "2027-01-01",
+          "trecho": "Por que, a partir desta sexta, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 2,
+          "titulo": "Vai completar 18 anos no Reino Unido em 2027? Você nunca poderá comprar cigarros",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVU1QUHFIMFIxNXh3b3lLNHh3TF9vOXlXMVdSLS1zTExGYVo5bEJWNVc3NjFIeGszTUtEcTd0Nk5pSGxiYkFCR1ZkVVFYWDBqQUd0S1dsaUNRRWRGblhNaEZwajhjcGtnaW9vM2ZUcGQ0YTc2R0tpSElTdUVENWZMZWJEYWVCa2RRc3lselNPWkZlZUZGSUVjTGx4RGo4SEJtTkRZcGFZejdSSzY3MVh1d3lzOTFFNzlNbk4wTS1LY1k?oc=5",
+          "dominio": "cnnbrasil.com.br",
+          "data": "2027-01-01",
+          "trecho": "Vai completar 18 anos no Reino Unido em 2027? Você nunca poderá comprar cigarros",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 3,
+          "titulo": "Reino Unido é o primeiro país da Europa a proibir venda de cigarros para as novas gerações",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM09xQk9aMEpZQnNhQTQ4MzF2VWV4RW9ISllaY3RQbmJ2TU1MV2NlNHlHWjhtcFV5eHUtY214UDdBbklZbWxGWUR2X2h4QjNzVnZ6dkVhOUduMHVEMFJWNExDNFVIMTBKSF9DZ2IwNjZ1TlY0ZTZWQmZ3XzM4QmcwTHZsaXBxT00wSi1adjQwNGl1QdIBoAFBVV95cUxPa29PQ0hxcVdaTVdRWFloR3NveHJIWWFRVEJTQ0JxUkZuLTRBUmpEVm15X1h4QlpwOEVTVFdncVJxZ00ydmpqTkdzcE1Lc0QwN2JHdk80LUVIQkVHWVlGMDhJQ3dSQXVydGFObFpmUElDZ3JkdDJhb0lnX1BfamdpNkpSNkxHTFNNd3RWUUlqMWZScnRuUzh6YUpJeUpra0Uw?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2027-01-01",
+          "trecho": "Reino Unido é o primeiro país da Europa a proibir venda de cigarros para as novas gerações",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 4,
+          "titulo": "Por que, a partir desta sexta, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOGJveHRiQUhaQmV0MDhMNnM0ZGk4QVk5eFJWN1RaeVlkNWM2MlBhakFqcWE4dW5JTk4yaFUzU2xnZVEyVUlTMHdHb280dXlabkpTNng2a3NlTXdhMUlHaGZGLWstZDUtaFhQZXFzSFlnR3UydDhya2pRcFhETjFlLThwcVMxYXgxQ3FnalI4OWZ0dUdfalFfTG0zdXdGakkxUjBfbmxPVDhCRlZIZlJWVV8xRU9xcXpaSURfZ0k5LWhKUQ?oc=5",
+          "dominio": "redeutv.com.br",
+          "data": "2027-01-01",
+          "trecho": "Por que, a partir desta sexta, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Petrobras reduz preço do querosene de aviação em 20,9%",
+      "veiculo": "Brasil 247",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN1pfem9STkU4NXpQdkhkVVBTcDR1QmlmTVczV0F2RVZ5VmZNRjNzQmhJc2VuVXRPdzJ4VU9JMWRXWkR6WC04X1l4NWE2ZWFaWnBvUmZPRktQV1FPaWYyNlBNQkREX09vWDJ0NTI3SEpPTkdxc2U0WFptYVh2Rk15N2hDLU94OEswTGhRdmVoSkItQQ?oc=5",
+      "assunto": "Petrobras reduz o preço do querosene de aviação em 20,9%",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Petrobras reduziu o preço do querosene de aviação em 20,9% a partir desta sexta-feira.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              6,
+              7,
+              8,
+              9
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "InfoMoney",
+              "Valor",
+              "jovempan.com.br",
+              "Estadão"
+            ],
+            "reconhecidos": 4
+          }
+        ],
+        "fato_central": "A Petrobras reduziu o preço médio do querosene de aviação em 20,9% a partir desta sexta-feira, segundo informações de portais de notícias.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "01/01/2027",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado por múltiplos títulos de fontes confiáveis (SÓ MANCHETE) que apontam a redução exata de 20,9% a partir desta sexta-feira.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Novo clculo para preos da Petrobras ter ajuste automtico - 28/10/2013 - Mercado - Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/mercado/2013/10/1363295-novo-calculo-para-precos-da-petrobras-tera-ajuste-automatico.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Tue, 29 Dec 2026 17:12:00 GMT",
+          "trecho": "Novo clculo para preos da Petrobras ter ajuste automtico Segundo o diretor financeiro da estatal, Almir Barbassa, o novo mtodo ser implantado assim que for aprovado pelo Conselho de Administrao da companhia, o que pode ocorrer no dia 22 de novembro, e que no h um \"plano B\" se a proposta for rejeitada. Ele explicou que at a aprovao da nova frmula, a atual metodologia est em vigncia, portanto no haveria obstculos para um eventual ajuste de preos nesse perodo. [...] Outros derivados produzidos pela companhia, como o querosene de aviao e a nafta, continuaro sendo ajustados como so atualmente. Editoria de arte/Folhapress A gasolina e o diesel correspondem a metade da receita da Petrobras. Os preos so controlados pelo governo, que teme a alta da inflao se os preos acompanharem o mercado internacional. Segundo a prpria presidente da Petrobras, Graa Foster, o preo da gasolina est defasado em 6,5",
+          "completo": "Novo clculo para preos da Petrobras ter ajuste automtico A nova metodologia que est sendo elaborada pela Petrobras para ajustar os seus principais combustveis (gasolina e diesel) trar um ajuste automtico de preos cada vez que eles ficarem abaixo do praticado no exterior. A perspectiva de alta no preos dos combustveis faz com que as aes da Petrobras disparem na Bolsa brasileira nesta tarde. s 15h52 (horrio de Braslia), o papel mais negociado da companhia subia 7,03%, a R$ 19,79, enquanto o ordinrio, com direito a voto, avanava 8,72%, a R$ 18,81. Ao vivo: acompanhe a disparada das aes da Petrobras e anlises de especialistas Segundo o diretor financeiro da estatal, Almir Barbassa, o novo mtodo ser implantado assim que for aprovado pelo Conselho de Administrao da companhia, o que pode ocorrer no dia 22 de novembro, e que no h um \"plano B\" se a proposta for rejeitada. Ele explicou que at a aprovao da nova frmula, a atual metodologia est em vigncia, portanto no haveria obstculos para um eventual ajuste de preos nesse perodo. Outros derivados produzidos pela companhia, como o querosene de aviao e a nafta, continuaro sendo ajustados como so atualmente. --- --- --- Editoria de arte/Folhapress A gasolina e o diesel correspondem a metade da receita da Petrobras. Os preos so controlados pelo governo, que teme a alta da inflao se os preos acompanharem o mercado internacional. Segundo a prpria presidente da Petrobras, Graa Foster, o preo da gasolina est defasado em 6,5% e o do diesel, 19%. O aumento de importaes dos dois produtos, principalmente diesel, fizeram o resultado do terceiro trimestre ficar abaixo do esperado pelo mercado, registrando uma queda de lucro de 39% em relao ao ano passado, para R$ 3,4 bilhes. De acordo com o diretor de Abastecimento da Petrobras, Jos Cosenza, no quarto trimestre a tendncia que a importao seja menor. \"No terceiro trimestre na safra demandou muito diesel, o que no vai acontecer no quarto trimestre\", informou Cosenza, que prev importaes entre 150 a 200 mil barris dirios dos dois derivados entre outubro e dezembro. MERCADO A Petrobras realiza nesta segunda-feira reunio com analistas de mercado para comentar o resultado financeiro da empresa no terceiro trimestre. Os analistas insistiram para que Barbassa explicasse melhor como funcionar a nova metodologia dos ajustes, mas o executivo argumentou que a divulgao somente ocorrer aps a reunio do Conselho, no dia 22 de novembro. Perguntado se haveria reduo de investimentos se a nova metodologia for rejeitada pelo Conselho, Barbassa disse \"que no hora para se discutir esse assunto\" (reduo de investimento). \"J foi aprovada por ns a previsibilidade da gerao de caixa, mas uma gerao de caixa que leve a uma reduo da alavancagem aos nveis confortveis que a companhia sempre apresentou\", disse. No terceiro trimestre, a Petrobras ultrapassou a prpria meta de alavancagem (35%), que mede a relao do endividamento sobre o capital da empresa. A taxa mdia ficou em 36% de julho a setembro. \"O que foi solicitado (pelo Conselho) foram os parmetros dessa poltica (de ajustes). Percentuais de reajustes, periodicidades desses reajustes. Nesse momento, no o momento de informao sobre reduo do Capex (investimento), o importante que est aprovada pela diretoria e contempla a previsibilidade de reduo de alavancagem\", afirmou. A Petrobras tem um plano de negcios para o perodo 2013-2017 da ordem de US$236,5 bilhes, que est em reviso para a formulao do plano 2014-2018. Livraria da Folha O Que os Donos do Poder No Querem Que Voc Saiba O Poder da Autorresponsabilidade Calculadoras Economize Carro, táxi, Uber ou Zazcar: veja o que vale a pena para o seu bolso Aplicativo Uber próximo a uma placa de taxi Kai Pfaffenbach - 15.set.2014/Reuters investimentos Calculadora da fortuna: confira quais aplicações financeiras rendem mais Cédulas de real Marcos Santos/USP Imagens O Brasil que dá certo Tecnologia Sensores deixam ruas amigáveis para idosos e pessoas com deficiência Maria Terezinha Sanches, 70, utiliza semáforo em Curitiba Theo Marques/Folhapress s.o.s. consumidor seus direitos Como solucionar problemas com banco e instituições financeiras Cartões de crédito Divulgação/Free images folhainvest Ao vivo: acompanhe a movimentação do mercado financeiro no liveblog Indicadores --- --- --- --- Atualizado em 29/12/2026 Fonte: CMA Bovespa +1,03% 168.726 (16h35) Dolar Com. -0,02% R$ 5,6771 (16h43) Euro +0,02% R$ 6,0546 (16h31) redes sociais http://estudio.folha.uol.com.br/cultura-inglesa/2017/08/1906822-falar-ingles-nao-e-mais-diferencial.shtml Língua Inglesa Saber falar inglês não é mais um opcional, é um requisito básico Envie sua notcia Siga a folha Carnaval de Ofertas + Livraria Livraria da Folha Giallo - Vol. 4 (DVD) As 7 Linguagens Do Dinheiro Trabalhe 4 Horas Por Semana Educando Seu Bolso Box Pink Floyd - Special Edition (DVD)",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Petrobras — últimas notícias | TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/entidade/petrobras",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "Sat, 26 Dec 2026 12:34:00 GMT",
+          "trecho": "Petróleo em 2027 deve cair, mas gasolina do Brasil não deve seguir Diesel e gasolina seguem abaixo do preço internacional, e Petrobras só reavalia os valores mês a mês até 2027 Quatro petroleiros pegam fogo no Golfo Pérsico na terça-feira (22 de dezembro) e elevam o petróleo ao maior preço em semanas. Petroleiro e graneleiro pegam fogo após serem atingidos por projéteis; Brent chega a US$ 90,50 na segunda-feira Preço do querosene de aviação da Petrobras já subiu 87,7% desde março e pesa mais de 45% nos custos das aéreas",
+          "completo": "Bomba de combustível mostra preços de gasolina comum e etanol em posto de combustível Economia Petróleo em 2027 deve cair, mas gasolina do Brasil não deve seguir IFI projeta Brent entre US$ 74 e US$ 108 em 2027, mas Petrobras já estica prazo para corrigir defasagem de preços. Instituição Estatal brasileira de petróleo e gás, de capital aberto e sob controle da União. Tarifas foram o maior impacto individual no IPCA-15 de dezembro, mas o efeito de dois meses é menor do que parece. Diesel e gasolina seguem abaixo do preço internacional, e Petrobras só reavalia os valores mês a mês até 2027 Quatro petroleiros pegam fogo no Golfo Pérsico na terça-feira (22 de dezembro) e elevam o petróleo ao maior preço em semanas. Petroleiro e graneleiro pegam fogo após serem atingidos por projéteis; Brent chega a US$ 90,50 na segunda-feira Preço do querosene de aviação da Petrobras já subiu 87,7% desde março e pesa mais de 45% nos custos das aéreas Seis das oito embarcações atingidas em 24 horas carregavam petróleo bruto, e o Brent fechou em alta de 4,04% Usina de 167,4 MW vai fornecer energia renovável à Transpetro a partir de 2029, em sociedade com a francesa EDF. Estatal estende até junho de 2027 o prazo para alinhar diesel e gasolina ao mercado internacional. FPSO vai revitalizar o campo de Albacora e produzir até 120 mil barris de petróleo por dia a partir de 2031 BP encerra 60 anos no Mar do Norte e negocia fatia de megadescoberta no Brasil com a Petrobras Nona plataforma do campo de Búzios chegou ao Brasil mesmo com a empresa de olho na Margem Equatorial para o futuro Negócio cria a 3ª maior empresa do mundo no setor e deve ampliar a oferta de sondas para Petrobras, Prio e Brava no Brasil. Secretário de Estado dos EUA chamou Cuba de 'Estado fracassado' em meio ao embargo sobre o petróleo da ilha. Risco de sanções à Petrobras pesa mais que a solidariedade, mesmo com apagões de até 30 horas na ilha. A Guarda Revolucionária afirma ter usado seis drones contra o radar de uma base aérea usada por tropas dos EUA no país do Golfo Declaração de Trump turbinou o Brent a US$ 95,82 e pressiona o subsídio aos combustíveis, e Lula pede paz com o Irã na COP31. Declaração de Trump sobre a guerra com o Irã veio no mesmo dia em que o Brent recuou 7,63%, a US$ 104,77 o barril. Lula vai a Antália formalizar a passagem de comando da conferência do clima que o Brasil presidiu desde Belém Decreto mantém PIS/Cofins e Cide zerados até 31 de dezembro, com redução de R$ 0,89 por litro na gasolina. Ameaça do Irã de destruir infraestrutura de todo o Oriente Médio mantém o barril perto da máxima em semanas. Sete países do cartel mantiveram as cotas atuais e só decidem o resto em junho de 2027, em meio à guerra no Oriente Médio. Petróleo derrubou o Ibovespa, enquanto o pacote fiscal ajudou o real a se valorizar Nasdaq e NYSE Arca passam a negociar ações 23 horas por dia, e ADRs de Petrobras, Vale e Itaú ganham pregão noturno. Drones ucranianos atingiram 16 refinarias em um mês, e Moscou já importa combustível para evitar desabastecimento. Brent avança pelo 2º dia seguido após minas atingirem três navios na saída do estreito Guarda Revolucionária do Irã atribui o episódio a petroleiros que tentavam passagem não autorizada no estreito",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Retrospectiva 2026: os nove fatos mais marcantes do ano no mundo - Tribuna do Planalto",
+          "url": "https://tribunadoplanalto.com.br/retrospectiva-2026-os-nove-fatos-mais-marcantes-do-ano-no-mundo",
+          "dominio": "tribunadoplanalto.com.br",
+          "data": "Tue, 29 Dec 2026 18:06:55 GMT",
+          "trecho": "3. Crise do petróleo pressiona a economia mundial No mercado brasileiro, o querosene de aviação comercializado pela Petrobras acumulou alta de 87,7% entre março e dezembro, exemplificando os impactos econômicos do conflito. Leia também: Querosene de aviação sobe para R$ 6,742 por litro após reajuste da Petrobras 4. Humanidade retorna às proximidades da Lua Mais de 50 anos depois da última missão tripulada do programa Apollo, a humanidade voltou a viajar em direção à Lua.",
+          "completo": "O mundo começou 2026 sob o impacto de uma intervenção militar norte-americana na Venezuela e chega aos últimos dias de dezembro diante de uma nova ofensiva dos Estados Unidos, desta vez contra Cuba. Entre esses dois episódios, uma guerra no Oriente Médio abalou a economia global, a inteligência artificial avançou sobre diferentes setores da sociedade e as mudanças climáticas produziram recordes preocupantes. O ano também reservou momentos históricos para a ciência e o esporte. Depois de mais de meio século, astronautas voltaram às proximidades da Lua, enquanto a maior Copa do Mundo da história consagrou a Espanha como bicampeã mundial. Nesta retrospectiva 2026 , o Tribuna do Planalto reúne nove acontecimentos que marcaram o noticiário internacional e cujas consequências devem continuar repercutindo em 2027. 1. Estados Unidos capturam Nicolás Maduro O ano começou com uma mudança significativa no cenário político da América Latina. Em janeiro, Nicolás Maduro e sua esposa, Cilia Flores, foram capturados em uma operação militar dos Estados Unidos na Venezuela e levados para Nova York. O casal passou a responder a acusações relacionadas ao narcotráfico perante a Justiça norte-americana, das quais ambos se declararam inocentes. O julgamento está previsto para junho de 2027. A saída de Maduro, entretanto, não representou o fim imediato do chavismo. Delcy Rodríguez, então vice-presidente, assumiu interinamente o comando do país, enquanto Washington passou a exercer maior influência sobre a política e a exploração das reservas petrolíferas venezuelanas. A operação também abriu uma discussão internacional sobre soberania territorial e os limites das intervenções militares. Leia também: Nicolás Maduro continua preso? Veja o que se sabe sobre o ex-presidente da Venezuela 2. Guerra entre Estados Unidos, Israel e Irã As tensões envolvendo o programa nuclear iraniano culminaram, em fevereiro, em uma guerra que colocou Estados Unidos e Israel em confronto direto com o Irã. O conflito provocou uma crise humanitária, mobilizou lideranças internacionais e ampliou a instabilidade política no Oriente Médio. Seus efeitos ultrapassaram as fronteiras da região, interferindo no comércio, nos mercados financeiros e até na organização da Copa do Mundo. Em junho, Washington e Teerã firmaram um memorando de entendimento para interromper as hostilidades e estabelecer novas negociações. Entretanto, divergências sobre sanções econômicas, atividades militares e o programa nuclear iraniano permaneceram sem resolução definitiva. Leia também: Crise entre EUA e Irã ameaça presença iraniana na Copa 2026 3. Crise do petróleo pressiona a economia mundial Uma das consequências mais significativas da guerra no Oriente Médio foi a interrupção do fluxo regular de embarcações pelo Estreito de Ormuz, passagem estratégica para o abastecimento energético mundial. Segundo a Agência Internacional de Energia (AIE), a crise representou o maior choque no fornecimento energético já enfrentado pelo mundo. Até novembro, as perdas acumuladas alcançavam 2,8 bilhões de barris de petróleo provenientes da região do Golfo. O encarecimento da energia pressionou a inflação, os custos de produção industrial, o transporte de mercadorias e os preços dos combustíveis em diversos países, incluindo o Brasil. No mercado brasileiro, o querosene de aviação comercializado pela Petrobras acumulou alta de 87,7% entre março e dezembro, exemplificando os impactos econômicos do conflito. Leia também: Querosene de aviação sobe para R$ 6,742 por litro após reajuste da Petrobras 4. Humanidade retorna às proximidades da Lua Mais de 50 anos depois da última missão tripulada do programa Apollo, a humanidade voltou a viajar em direção à Lua. Lançada em 1º de abril, a missão Artemis II levou os astronautas Reid Wiseman, Victor Glover, Christina Koch e Jeremy Hansen em uma viagem de quase dez dias pelo espaço. Embora não tenha realizado um pouso na superfície lunar, a missão estabeleceu um novo recorde de distância percorrida por seres humanos em relação à Terra. A tripulação retornou em segurança no dia 10 de abril. O feito representa uma etapa importante dos planos da Nasa para restabelecer a presença humana na Lua e desenvolver tecnologias necessárias para futuras expedições a Marte. Leia também: O espaço e a Lua influenciam o corpo humano? Médico esclarece o que é mito e o que é fato 5. Espanha conquista a maior Copa do Mundo da história Realizada nos Estados Unidos, no México e no Canadá, a Copa do Mundo de 2026 inaugurou um formato com 48 seleções e 104 partidas, tornando-se a maior edição da história da competição. Em 19 de julho, a Espanha derrotou a Argentina por 1 a 0 na prorrogação da final, com gol de Ferran Torres, conquistando seu segundo título mundial, 16 anos depois da primeira vitória. Além dos resultados esportivos, o torneio marcou uma transformação na organização do futebol internacional, ampliando o número de países participantes e o alcance comercial da competição. A pró",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Internacional - porta lrota153",
+          "url": "https://portalrota153.com.br/internacional",
+          "dominio": "portalrota153.com.br",
+          "data": "Tue, 29 Dec 2026 17:00:00 GMT",
+          "trecho": "investiga uma morte Geral Semana Santa altera funcionamento das repartições públicas estaduais Economia Petrobras eleva preço do querosene de aviação em 55%, com impacto na tarifa… Geral Ronaldo Caiado deixa Governo de Goiás e transfere cargo a Daniel Vilela Justiça Gilmar Mendes manda soltar delegado investigado no caso Gritzbach Cidade Internacional Justiça Economia Justiça Justiça Geral Economia Geral Economia Direitos Humanos Câmara Câmara Câmara Câmara Internacional Internacional [...] das repartições públicas estaduais Há 9 meses Mais de 20 pacientes têm complicações após tratamento oftalmológico em hospital na BA; polícia investiga uma morte Há 9 meses Petrobras eleva preço do querosene de aviação em 55%, com impacto na tarifa… Há 9 meses Ronaldo Caiado deixa Governo de Goiás e transfere cargo a Daniel Vilela Editorias Brasil Câmara dos Deputados Cidades Concursos Cultura Direitos",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Retrospectiva! Veja 44 acontecimentos que agitaram companhias aéreas, aeroportos e passageiros em 2026",
+          "url": "https://www.melhoresdestinos.com.br/retrospectiva-aviacao-2026.html",
+          "dominio": "melhoresdestinos.com.br",
+          "data": "Tue, 29 Dec 2026 08:00:16 GMT",
+          "trecho": "Retrospectiva! Veja 44 acontecimentos que agitaram companhias aéreas, aeroportos e passageiros em 2026 Abril: impactos da guerra sobre o QAV - Petrobras aumenta em 54,8% o preço do combustível de aviação — Um reajuste histórico da estatal de óleo e gás lançou preocupações imediatas com os preços das passagens. A alta incomum teve um motivo: a guerra no Oriente Médio, que já vinha impactando o preço do petróleo e seus derivados, como o querosene de aviação (QAV). [...] - Governo anuncia isenção de impostos sobre o combustível de aviação — Como socorro às companhias aéreas, o governo federal criou um pacote que incluía redução a zero do PIS/Cofins sobre o querosene de aviação e prorrogação do pagamento de tarifas.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Petrobras reduz em 20,9% preço médio do Querosene de Aviação a partir de hoje",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZGhyeEFtWDZrWkNPX2hyVU5XS0FxSEJGMVZLNllzWWgwMFNQdlBrRk8zei1MajNIVEVVNm1CWkIxV2JvSy12clV2MHZXMzUydjhxaXhac1hHclpmS2oteEsxUnVXUV8yWnZsdFgxS2t2TloxWDJpMUtNWlI1TU1HVjk4RXlwRkdYR08wQnF4cmxyb3kyVWlSVWdwaklSQThJU3BKT2UtYjNVU0RvbU1Vak9OLUfSAboBQVVfeXFMT1lZZUo4NTdNdnlGc01oMS00ZlowQ3JkM1VGbXA3MTFxOUdmN3hXd2FqbHdTSzZOVG9fNF9lUnE2blNtNUpFNElKNE9xeEtvS1B2NXRwODRMU3pFZ3NSdC1QV08zQzItbkpwekV1TTI3aHNPMmcwWTVrenZJa3BrZ3FrcWhnTkQweXdOekdKVzFVaXNIVUZWNW53MzdGT2NxRndMeDI1RnNjaGE3eGJoUl9RUVB1N1B1bHpB?oc=5",
+          "dominio": "infomoney.com.br",
+          "data": "2027-01-01",
+          "trecho": "Petrobras reduz em 20,9% preço médio do Querosene de Aviação a partir de hoje",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Petrobras reduz preços médios do querosene de aviação em 20,9% a partir desta sexta",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTlZlQWtHVmNwUHhpY0tJYlpKUUNhOWRWdUFhNnczMWxqNzRCb1FCOXU0azVuSjZXYlRzTXptQ08yaDZseFB5VE5yX2FWeUJESnJhVnpYOVJjeDlKSjJWc2Y5Q21TSjhHRHg3dFZSdzEyMkFrNzBJaElobUdiVGt0Z01DSWVxMHhmSXFOY1JFZ1RZQnZfODdrTmhEWnVESU9sbXgtTTN3S3U1ZHJ3MjlMaEp3Y0k1WWRaQS1JX1A5Y3JlN01kZUhUTjJuOTJmSV9UNmI2ZTRILUJVUEt10gHrAUFVX3lxTE9IeVAxYlBNUjJUbDBDOHJZOGx6RnE5TEZvN0JFY2pIaFFTQXRYcW1fa0RUM0xYVFZYZDl4dkU4SDZRSWNaMVpta3h3MXlINERvbEFZZURzZEd4UGhtb2g0RkxRbmMwaEFITXlMNm1ZbTFJQ1ExX1pacXBMTFZ3dkpkYjN6TVNieDJpM1Q1Q2Z4cXVTOVRad0tVNmVYdjBKQUJCa1ZuUjNHdUlfY0M1OVNjaFVYUHBKeFBFc182OU1hN2xjb2pNeEhKd2hTOWdOeDU2YkFxblo4Njh1a3RNbWQyNWwySkExTFV5b1k?oc=5",
+          "dominio": "valor.globo.com",
+          "data": "2027-01-01",
+          "trecho": "Petrobras reduz preços médios do querosene de aviação em 20,9% a partir desta sexta",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Petrobras reduz preço do querosene de aviação em 20,9% a partir desta sexta",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTzE4MkJkV0pnSG00WFFjUE13cXFkdV9tYklCTjlDUzJMa1FZRkVEQXZpTWVidHpQZi1JZmFkYWktU0RmamZwZXEtaGtxQVlTdmJaZGlLLUludnRTNHg0NHNlZWdRNU5wMEhBVkd0N29qZW9GVXBBSWcxcW8tWU9RNEwyUU9sNzhzbHp6SUFOXzZOeHo2VGlCS2RoZXZlcTZSWWMtSUgtVnlUc00?oc=5",
+          "dominio": "jovempan.com.br",
+          "data": "2027-01-01",
+          "trecho": "Petrobras reduz preço do querosene de aviação em 20,9% a partir desta sexta",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Petrobras anuncia redução do preço do querosene de aviação a partir desta sexta-feira",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbW5faWJnalBZUHFPUEVPR3UyblhjM1dPaExaX1ZTeUdBbmVEelBiTjEtclYzNGludktHeUF1SXh1OWZsZkhGSmZGaVBPTkRqNkROWEhQcGdqdVB3cElvM25kWmpFRGFEb2F3TGYxYkkzYXVlVjhtTjFVSUFHcUJ1QVV4UHl4bWl2UHg0QmhwSWhSZzRr?oc=5",
+          "dominio": "estadao.com.br",
+          "data": "2027-01-01",
+          "trecho": "Petrobras anuncia redução do preço do querosene de aviação a partir desta sexta-feira",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    },
+    {
+      "manchete": "Fiocruz alerta para riscos de queda de energia durante ondas de calor",
+      "veiculo": "Agência Brasil",
+      "link": "https://agenciabrasil.ebc.com.br/saude/noticia/2027-01/fiocruz-alerta-para-riscos-de-queda-de-energia-durante-ondas-de-calor",
+      "assunto": "Fiocruz alerta para riscos de queda de energia durante ondas de calor",
+      "editoria": "saúde e ciência",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A Fiocruz alerta para riscos de queda de energia durante ondas de calor.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              6,
+              7,
+              8,
+              9
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "Agência Brasil",
+              "gazetanewsguarulhos.com.br",
+              "rcwtv.com.br",
+              "portalnews.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O Ministério da Saúde alertou sobre os riscos para o armazenamento de insulina devido a quedas de energia provocadas por ondas de calor, orientando a busca por uma UBS em caso de interrupção elétrica.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              5
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "francesnews.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "A Fiocruz alerta para riscos de queda de energia durante ondas de calor, segundo veiculado por múltiplos órgãos de imprensa.",
+        "ressalvas": "O texto completo da notícia da Fiocruz não está detalhado nas matérias de base, apenas mencionado em manchetes e em relação indireta ao Ministério da Saúde.",
+        "lados": "",
+        "data_do_fato": "01/01/2027",
+        "veredito": "PASSA",
+        "motivo": "O fato central está confirmado pelas manchetes de diversas fontes coincidentes e há suporte em matéria específica sobre orientações de saúde relacionadas ao calor e energia.",
+        "ajustes": [
+          "rebaixei \"O Ministério da Saúde alertou sobre os riscos para…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Calor pode colocar 953 municípios em alerta na virada do ano, e Padilha mobiliza o SUS - EFA 2030",
+          "url": "https://efa2030.fiocruz.br/calor-pode-colocar-953-municipios-em-alerta-na-virada-do-ano-e-padilha-mobiliza-o-sus",
+          "dominio": "efa2030.fiocruz.br",
+          "data": "Mon, 28 Dec 2026 17:00:44 GMT",
+          "trecho": "Idosos acamados são prioridade absoluta Padilha destacou materiais de vigilância popular em saúde elaborados pelo Ministério da Saúde em parceria com a Fiocruz, com orientações adaptadas às realidades locais. Entre os cuidados domésticos mencionados pelo ministro estão abrir as janelas nos horários mais frescos e fechar as cortinas durante os períodos de maior incidência solar. [...] Fiocruz na Amazônia e atuação da Força Nacional do SUS Segundo Padilha, a qualidade do ar no município permanecia crítica, embora a gravidade da situação viesse diminuindo nos últimos dias. O ministro ressaltou a capacidade de monitoramento da qualidade do ar desenvolvida com a participação dos centros da Fiocruz na Amazônia brasileira, em articulação com outras instituições, como instrumento para acompanhar os riscos sanitários decorrentes das queimadas. [...] Outra frente de enfrentamento às emergências cl",
+          "completo": "Ministro cita estudos da Fiocruz que estimam até 120 mil mortes associadas ao aumento da temperatura média em duas décadas e orienta medidas para proteger as populações mais vulneráveis O Ministério da Saúde prevê que 953 municípios brasileiros estarão sob alerta por excesso de calor entre 28 e 31 de dezembro. Em coletiva nesta segunda-feira (28/12), o ministro Alexandre Padilha destacou os riscos de adoecimento e morte, sobretudo entre as populações vulneráveis, e orientou a rede do Sistema Único de Saúde (SUS) a reforçar sua preparação para a virada do ano. “Calor extremo não é apenas desconforto, é um problema de saúde pública”, afirmou Padilha. O ministro defendeu que a crise climática seja compreendida também como uma crise sanitária, cujas consequências já podem ser observadas na mortalidade, no agravamento de doenças crônicas e na interrupção do funcionamento de serviços de saúde. Fiocruz estima mortalidade associada ao calor Padilha citou estudos retrospectivos da Fundação Oswaldo Cruz (Fiocruz) que estimam até 120 mil mortes associadas ao aumento da temperatura média no Brasil nos últimos 20 anos, sobretudo entre idosos e pessoas com doenças crônicas. Mencionou ainda pesquisas da instituição sobre a maior ocorrência de nascimentos prematuros em contextos de elevação das temperaturas e outras vulnerabilidades. O secretário de Vigilância em Saúde e Ambiente, Fabiano Pimenta, informou que o Rio de Janeiro registrou mais de 4 mil atendimentos de urgência possivelmente relacionados ao calor em 2026. Padilha citou um aumento de 30% nas internações associadas à elevação da temperatura média. O ministro ressalvou que ainda não dispunha de dados consolidados equivalentes para todo o país. Número de municípios em alerta quase dobra Segundo Pimenta, o Painel de Excesso de Calor indicava 483 municípios em alerta nesta segunda-feira. A previsão para o período até 31 de dezembro representa um aumento de aproximadamente 97%: dos 953 municípios previstos, 10 estarão em nível extremo, 721 em nível severo e 222 em nível baixo. O painel combina informações sobre temperatura, duração do calor e vulnerabilidade populacional. Padilha destacou que a classificação municipal orienta os gestores, mas não elimina os riscos individuais em localidades sem alertas graves. As recomendações preventivas, portanto, devem alcançar toda a população, independentemente da classificação atribuída ao município. Unidades básicas como pontos de resfriamento Padilha orientou que as unidades básicas de saúde (UBS) funcionem como pontos de resfriamento e hidratação. A secretária de Atenção Primária à Saúde, Ana Luiza Caldas, explicou que as cerca de 45 mil UBS brasileiras podem acolher pessoas que busquem proteção contra o calor, mesmo que não estejam cadastradas naquele território. O ministro recomendou ainda a reorganização dos horários de atendimento, privilegiando o início da manhã e o fim da tarde para consultas programadas. Desde novembro, segundo Padilha, o Ministério da Saúde orienta as equipes de atenção primária a identificar e acompanhar idosos e outros moradores particularmente vulneráveis. Idosos acamados são prioridade absoluta “Esse idoso acamado descompensa muito rápido”, advertiu Padilha. O ministro recomendou mudar a posição da cama ou mesmo o cômodo, quando necessário, para evitar a exposição direta ao sol. Também orientou familiares e cuidadores a acompanhar a frequência urinária, as mucosas e possíveis alterações no nível de consciência. Instituições de longa permanência devem ter contatos do SAMU. Padilha destacou materiais de vigilância popular em saúde elaborados pelo Ministério da Saúde em parceria com a Fiocruz, com orientações adaptadas às realidades locais. Entre os cuidados domésticos mencionados pelo ministro estão abrir as janelas nos horários mais frescos e fechar as cortinas durante os períodos de maior incidência solar. Medidas para enfrentar o calor Ana Luiza Caldas recomendou beber água regularmente, mesmo sem sentir sede, sobretudo no caso dos idosos; usar roupas leves, claras e folgadas; refrescar o corpo com banhos; permanecer em ambientes ventilados e evitar exposição solar e esforços físicos intensos entre 10h e 16h. A secretária orientou manter o aleitamento materno exclusivo até os seis meses, mesmo durante ondas de calor. Para gestantes, reforçou a importância da hidratação e da procura imediata por atendimento diante de sinais como tontura, vômitos persistentes, contrações, perda de líquido ou diminuição dos movimentos fetais. Medicamentos e sinais de emergência “O Ministério da Saúde não recomenda suspensão por conta própria de nenhum medicamento”, enfatizou Ana Luiza. Pessoas com doenças crônicas devem consultar suas equipes de saúde sobre eventuais ajustes terapêuticos. A secretária chamou atenção para usuários de diuréticos e lítio, além dos cuidados com o armazenamento de insulina. Confusão mental, perda de consciência e temperatura corporal acima de 40°C são sinais de alerta para insolação gr",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Onda de calor eleva demanda por energia e água no país",
+          "url": "https://oespecialista.safra.com.br/onda-de-calor-eleva-consumo-de-energia-e-agua",
+          "dominio": "oespecialista.safra.com.br",
+          "data": "Mon, 28 Dec 2026 19:09:07 GMT",
+          "trecho": "Onda de calor eleva consumo de água e energia e dispara alerta vermelho Inmet emite alert vermelho para dez estados e o Distrito Federal; ONS projeta carga de energia 8,1% maior em janeiro de 2027 e companhia paulista entrega 6,7 bilhões de litros de água tratada em um único dia Onda de calor Temperaturas de até 7 °C acima da média histórica elevam a demanda por energia e água Foto: Getty Images [...] A onda de calor que atinge dez estados e o Distrito Federal deixou de ser apenas um alerta meteorológico e já aparece nos indicadores de infraestrutura. O consumo de água bateu recorde histórico na Região Metropolitana de São Paulo, e o Operador Nacional do Sistema Elétrico (ONS) prevê carga de energia mais alta em todo o país no início de 2027. Segundo o Instituto Nacional de Meteorologia (Inmet), tempestades e calor intenso devem persistir ao menos até a virada do ano. [...] Alerta vermel",
+          "completo": "Onda de calor eleva consumo de água e energia e dispara alerta vermelho Inmet emite alert vermelho para dez estados e o Distrito Federal; ONS projeta carga de energia 8,1% maior em janeiro de 2027 e companhia paulista entrega 6,7 bilhões de litros de água tratada em um único dia Onda de calor Temperaturas de até 7 °C acima da média histórica elevam a demanda por energia e água Foto: Getty Images A onda de calor que atinge dez estados e o Distrito Federal deixou de ser apenas um alerta meteorológico e já aparece nos indicadores de infraestrutura. O consumo de água bateu recorde histórico na Região Metropolitana de São Paulo, e o Operador Nacional do Sistema Elétrico (ONS) prevê carga de energia mais alta em todo o país no início de 2027. Segundo o Instituto Nacional de Meteorologia (Inmet), tempestades e calor intenso devem persistir ao menos até a virada do ano. Alerta vermelho: calor até 7 °C acima da média O Inmet emitiu alerta vermelho, categoria que indica grande perigo, para a onda de calor. As temperaturas podem ficar até 7 °C acima das médias históricas. O critério do alerta é de risco à saúde, com temperatura 5 °C acima da média por período superior a cinco dias. O aviso vale até as 23h59 de terça-feira (29). A partir de quarta-feira (30), os alertas de calor intenso e de tempo seco cessam, segundo o instituto. Energia: carga deve crescer 8,1% em janeiro O boletim do Programa Mensal de Operação (PMO) do ONS, referente à semana de 26 de dezembro de 2026 a 1º de janeiro de 2027, indica alta nas previsões de carga para o Sistema Interligado Nacional (SIN) e para todos os subsistemas ao fim do primeiro mês do ano novo. Os números comparam janeiro de 2027 com o mesmo período de 2026. Para o diretor-geral do ONS, Marcio Rea, o crescimento da carga está diretamente associado à elevação das temperaturas, com a chegada do verão e do calor. Ele afirma que o operador segue atuando de forma planejada, coordenando a operação do SIN, de modo a garantir a manutenção da segurança energética e o pleno atendimento à demanda da sociedade. O Norte lidera a expansão prevista (9,0%), seguido por Nordeste (8,8%) e Sudeste/Centro-Oeste (8,4%). O Sul, com 6,2%, tem o menor avanço entre os subsistemas. Água: Sabesp registra fornecimento recorde Em São Paulo, a onda de calor, com temperaturas acima de 35 °C nesta semana, elevou de forma significativa o consumo de água em todo o estado e exigiu esforço extra da operação da Sabesp. Na Região Metropolitana, a companhia alcançou a maior produção diária de água de sua história: 77,3 mil litros por segundo, o equivalente a cerca de 6,7 bilhões de litros de água tratada em um único dia. Ao longo de dezembro, a produção aumentou cerca de 938 milhões de litros por dia em comparação ao início do mês. A média diária também está acima da registrada em dezembro do ano passado. Tempestades e baixa umidade completam o quadro Toda a região Sul e a porção setentrional do Mato Grosso do Sul, em quase toda a região de Dourados, têm alertas amarelos, que indicam perigo potencial, para tempestades até a noite de terça-feira. A condição também afeta o oeste paulista, do Pontal do Paranapanema ao litoral sul, em Cananéia. O serviço meteorológico do Paraguai confirmou chuvas fortes e calor de até 39 °C entre segunda e terça. Na quarta-feira, apenas o centro-sul e o litoral gaúchos, de Porto Alegre até a Campanha, permanecem sob alerta, com ventos de até 60 km/h, chuva de até 50 mm/dia e possibilidade de granizo. A região central tem um alerta para tempestades, que inclui o sul do Pará, o norte do Mato Grosso, quase todo o Tocantins e áreas ao sul do Piauí e do Maranhão. Há ainda dois alertas para o Norte do país. Com as chuvas, São Paulo registrou uma morte, em enxurrada na capital, e dezenas de casas alagadas em Roseira e Sumaré. O serviço meteorológico da Bolívia mantém Beni e Santa Cruz, na fronteira com Acre e Mato Grosso, em alerta para chuvas intensas até segunda-feira (4). Umidade entre 20% e 30% no Norte e no Nordeste Um alerta amarelo para baixa umidade atinge 12 estados do Nordeste e do Norte, além de pequenas áreas de Tocantins, Minas Gerais e Espírito Santo. A umidade relativa do ar deve variar entre 20% e 30%, e o alerta vigora até as 21h desta segunda-feira (28). Dúvidas frequentes Este material foi preparado e distribuído pelo Banco Safra S.A. O conteúdo disponibilizado em O Especialista possui caráter meramente informativo e educacional, não constituindo oferta, solicitação, recomendação ou aconselhamento de investimento. Antes de investir, verifique seu perfil de investidor, os riscos envolvidos e consulte os documentos dos produtos. Leia também Estados vencem 70% das decisões sobre o imposto sobre imposto da reforma Confiança da indústria cai em dezembro, aponta FGV Créditos fiscais de bancos passam a ser reconhecidos pelo valor nominal",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Goiás entra em alerta vermelho de calor: entenda os riscos para câmaras frias e sistemas de refrigeração | Mega Refrigeração",
+          "url": "https://www.megarefrigeracaogo.com.br/goias-entra-em-alerta-vermelho-de-calor-entenda-os-riscos-para-camaras-frias-e-sistemas-de-refrigeracao",
+          "dominio": "megarefrigeracaogo.com.br",
+          "data": "Mon, 28 Dec 2026 13:03:04 GMT",
+          "trecho": "Goiás entra em alerta vermelho de calor: entenda os riscos para câmaras frias e sistemas de refrigeração Quais problemas podem aparecer durante uma onda de calor? As temperaturas elevadas podem evidenciar problemas que permaneciam menos perceptíveis em condições climáticas moderadas. Um condensador parcialmente obstruído, por exemplo, pode apresentar desempenho aparentemente suficiente durante períodos de menor temperatura externa, mas encontrar dificuldades para rejeitar calor quando o ambiente se aproxima dos limites de projeto. [...] - Pressão de condensação acima das condições esperadas para a aplicação. - Acionamentos recorrentes das proteções de alta pressão. - Maior tempo de funcionamento dos compressores. - Dificuldade para recuperar a temperatura de câmaras frias. - Aumento de alarmes relacionados à temperatura de conservação. - Redução da eficiência operacional e possível aumen",
+          "completo": "Goiás entra em alerta vermelho de calor: entenda os riscos para câmaras frias e sistemas de refrigeração Goiás entra em alerta vermelho de calor: entenda os riscos para câmaras frias e sistemas de refrigeração INMET confirma onda de calor nos 246 municípios goianos até 29 de dezembro. Temperaturas elevadas podem aumentar a pressão de condensação, comprometer a eficiência dos equipamentos e exigir maior atenção à manutenção de sistemas frigoríficos. O Instituto Nacional de Meteorologia (INMET) ampliou, no domingo, 27 de dezembro de 2026, o alerta vermelho de onda de calor para todos os 246 municípios de Goiás. O aviso, classificado como de grande perigo, permanece válido até as 23h59 de terça-feira, 29 de dezembro. Segundo o órgão, o fenômeno é caracterizado por temperaturas pelo menos 5 °C acima da média histórica durante um período superior a cinco dias consecutivos. Em Goiânia, a previsão atualizada para esta segunda-feira (28) indica máxima próxima de 36 °C, podendo alcançar aproximadamente 37 °C na terça-feira (29). Além dos riscos à saúde da população, as condições climáticas exigem atenção dos setores que dependem de sistemas de refrigeração e climatização, especialmente supermercados, frigoríficos, câmaras frias e centros de distribuição. Isso ocorre porque temperaturas externas elevadas podem aumentar a carga térmica das instalações e dificultar a rejeição de calor nos condensadores, afetando o desempenho dos equipamentos. Por que o calor intenso afeta os sistemas de refrigeração? O funcionamento de um sistema frigorífico depende da transferência de calor do ambiente refrigerado para o meio externo. Nos sistemas de compressão de vapor, o compressor eleva a pressão e a temperatura do refrigerante, permitindo que o calor seja rejeitado no condensador. Quando a temperatura externa aumenta, os sistemas com condensação a ar podem precisar operar com temperaturas e pressões de condensação mais elevadas para continuar rejeitando calor. Esse comportamento depende das características do equipamento, do fluido refrigerante, das condições de ventilação e do dimensionamento do condensador. Em condições mais exigentes, podem ocorrer aumento do trabalho de compressão, redução da eficiência energética e alterações na capacidade frigorífica disponível. Para instalações que já operam próximas de seus limites de projeto, o calor intenso pode ampliar o risco de dificuldades operacionais. Pressão de condensação elevada exige atenção dos refrigeristas Entre os principais efeitos das altas temperaturas externas está o aumento potencial da pressão de condensação. Em sistemas com condensação a ar, a transferência de calor depende da diferença de temperatura entre o refrigerante e o ar que atravessa o condensador. Quando o ar externo está mais quente, essa diferença pode diminuir, reduzindo a capacidade de rejeição de calor nas mesmas condições de funcionamento. O sistema pode responder com uma elevação da temperatura de condensação e, consequentemente, da pressão correspondente. Em situações críticas, isso pode favorecer o acionamento dos dispositivos de proteção por alta pressão. Entretanto, uma pressão elevada não deve ser atribuída automaticamente à temperatura ambiente. Problemas como condensadores sujos, falhas nos ventiladores, restrições à circulação de ar e condições inadequadas de carga de refrigerante também precisam ser considerados durante o diagnóstico. Por isso, a análise técnica deve comparar os parâmetros medidos com as condições de projeto e as recomendações dos fabricantes. Câmaras frias podem apresentar recuperação de temperatura mais lenta As altas temperaturas também podem afetar a operação das câmaras frias. Em frigoríficos, supermercados e centros de distribuição, a abertura frequente das portas permite a entrada de ar externo, aumentando a carga térmica que precisa ser removida pelo sistema. Durante períodos de calor intenso, a diferença entre as temperaturas interna e externa pode ser maior, aumentando as trocas de calor através das estruturas e dos acessos. Além disso, a movimentação de mercadorias pode acrescentar carga térmica, especialmente quando os produtos entram na instalação acima da temperatura de armazenamento. Se a capacidade frigorífica disponível estiver reduzida pelas condições de condensação, o equipamento poderá levar mais tempo para recuperar a temperatura após essas operações. Entre as consequências possíveis estão maior tempo de funcionamento dos compressores, aumento do consumo de energia e dificuldade de manter as condições de conservação. Esses efeitos não ocorrem necessariamente em todas as instalações. Sistemas corretamente dimensionados para as condições climáticas locais podem apresentar desempenho adequado mesmo durante dias de calor intenso. Supermercados e racks de refrigeração precisam de atenção especial Os sistemas centralizados de refrigeração, conhecidos como racks, são amplamente utilizados em supermercados e outras aplicações comerciais. Essas instalações podem ",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Onda de calor: Saúde reforça cuidados com idosos",
+          "url": "https://espacodopovo.com.br/alertas-inmet-calor-tempestade-baixa-umidade",
+          "dominio": "espacodopovo.com.br",
+          "data": "Mon, 28 Dec 2026 12:54:19 GMT",
+          "trecho": "Onda de calor: Saúde publica nota técnica para idosos e aciona Força Nacional do SUS no Rio Calor: aviso de grande perigo vale até 2 de janeiro O aviso de onda de calor em vigor (28999), reemitido na terça-feira (29), começou às 8h45 de domingo (27) e passou a valer até as 23h59 de 2 de janeiro de 2027. São 1.940 municípios em dez estados e no Distrito Federal. O Instituto Nacional de Meteorologia (Inmet) classifica a situação como “grande perigo” — o nível mais alto da escala — e prevê temperatura 5ºC acima da média por mais de cinco dias, com risco à saúde. A orientação é contatar a Defesa Civil pelo telefone 199. [...] Os alertas do Inmet para esta quarta (30) e para 31 de dezembro e 1º de janeiro Tempestade (perigo potencial, amarelo): 1.012 municípios do Rio Grande do Sul (497), de Santa Catarina (295), do Paraná (205) e do Mato Grosso do Sul (15), das 9h às 23h59 desta quarta-feira",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Calor extremo: Ministério da Saúde alerta para riscos de medicamentos e cuidados com grupos vulneráveis | Francês News",
+          "url": "https://francesnews.com.br/post/2026/12/30/51372-calor-extremo-ministerio-da-saude-alerta-para-riscos-de-medicamentos-e-cuidados-com-grupos-vulneraveis",
+          "dominio": "francesnews.com.br",
+          "data": "Wed, 30 Dec 2026 13:15:00 GMT",
+          "trecho": "Calor extremo: Ministério da Saúde alerta para riscos de medicamentos e cuidados com grupos vulneráveis Cuidados com o armazenamento da insulina Para pacientes com diabetes que utilizam insulina, o alerta envolve o risco de quedas de energia provocadas pelas ondas de calor. Caso haja interrupção no fornecimento elétrico, a orientação do ministério é levar o medicamento a uma Unidade Básica de Saúde (UBS) para acondicionamento adequado. De acordo com o endocrinologista Carlos Eduardo Barra Couri, em entrevista à revista VEJA, os cuidados de refrigeração variam conforme o estado do frasco:",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Fiocruz alerta para riscos de queda de energia durante ondas de calor",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ0ZqUjR2SWRUWERiWHJYbjRvOVR3MEJORU91YkdtRVRkRFV2SUlsdHFGel9FQ2h4cEtIeGR5eGMyVUl5elJWSFVjNnZQLXBwTks2aGFwUGRyLVVpTURaOHlGZGYtbHJ2WU8xejJLZnYtU1Q3bnFPVUFrQmY3N0NIam81NVFNRGlHMVk3WnVvMEVFZWFOZFY5bXhibTFPZ21DVFhoakxHUGR2ZVJ6VnZ6am1oUUtjVFMwVWNqUndudlFhdw?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2027-01-01",
+          "trecho": "Fiocruz alerta para riscos de queda de energia durante ondas de calor",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Fiocruz alerta para riscos de queda de energia durante ondas de calor",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWDgwNlI0eXZDLWd0cV9RbVkyN0VNdmdYS2FXc1N0WUdnNjhOTVNqaWp0TjZwdDIxbjdndnVUdW9VUVBOOFNwcy0weDZiUWVYbU9JSGd2bjBYZ19DN2doZ0I5ZGplbU9lSzc3WlBTZF81X3g5U0cyUU9kQVBWVjNucjZhZ2lJakhVNjNhMERiZ1M4dWlqSzk2OVowQmQzSVVWVWJ6S0M1X3U?oc=5",
+          "dominio": "gazetanewsguarulhos.com.br",
+          "data": "2027-01-01",
+          "trecho": "Fiocruz alerta para riscos de queda de energia durante ondas de calor",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Fiocruz alerta para riscos de quedas de energia e água em ondas de calor no Rio de Janeiro",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdlZRS2hNS1k5X3RkbmZ3VmVDNENsajFUSExBb2ZjaDNFMHA4NkRnaF9KNDc5X2RXa0Z1ek8yV3plb0lfcXUtclI3VF9TWlRSeDd6LXBHZ0MtOGFSZXdFeVdoQVFhc0lUb3g5djdiV1Z4d1NBRzRqbDExTFU5YU9YN3pKVjhGMGpkWEJTdkhCT05Oem9pRnlibVVOclFVQUtrZS16SUY5ZWhacVM0anc0NnRQLXdLRWpGbElrWWR1Z1c?oc=5",
+          "dominio": "rcwtv.com.br",
+          "data": "2027-01-01",
+          "trecho": "Fiocruz alerta para riscos de quedas de energia e água em ondas de calor no Rio de Janeiro",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Fiocruz alerta para riscos de queda de energia durante ondas de calor",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZWgtQU4tazBMTWJPZXBBOTlsY2RTaFRaT2R6XzFtMHhfY1lBbWE1SWZjTFc1NlBVSVNYRzdUckh6amRLVWdqenE5S3FrZ05vbnBtX0dLc1ZWS0VvbjhSUHlDTUE2WW1RSXlLbFc1REl6cmZVSE9VUmEwa1ZmNzQzRG1CNlZzWHIzWDI1dmFmOVhqc0hZRExidnFJakJnSkNIa3NYNW9zeGVFRjVSOFd5dTRyNVo1RHhoRHc?oc=5",
+          "dominio": "portalnews.com.br",
+          "data": "2027-01-01",
+          "trecho": "Fiocruz alerta para riscos de queda de energia durante ondas de calor",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Quarenta e dois mil imóveis sem luz no Rio.",
+    "gancho_tela": "42 mil imóveis sem luz",
+    "cenas": [
+      {
+        "noticia": 2,
+        "fala": "Quarenta e dois mil imóveis amanheceram sem luz no Rio de Janeiro neste primeiro de janeiro de dois mil e vinte e sete. A concessionária Light afirmou que o calor intenso e o uso excessivo de aparelhos de ar-condicionado sobrecarregaram a rede elétrica. Moradores protestam contra os apagões enquanto a Defensoria Pública cobra medidas judiciais.",
+        "tela": "Apagão no Rio no Ano Novo",
+        "editoria": "Brasil",
+        "destaque": "42 mil",
+        "imagens": [
+          "rio de janeiro street blackout",
+          "brazilian neighborhood without electricity",
+          "electric power lines rio de janeiro"
+        ],
+        "imagem_ia": "a dark city street in rio de janeiro at night with few streetlights working, residential buildings in the background, warm summer evening atmosphere",
+        "imagem_mostra": "rua do Rio de Janeiro com falta de energia elétrica, no Brasil, em dois mil e vinte e sete",
+        "imagem_evita": "São Paulo, protestos em outros países, apagão nos Estados Unidos",
+        "contexto": "imóveis sem luz no Rio",
+        "imagem_prompt": "rio de janeiro street blackout"
+      },
+      {
+        "noticia": 1,
+        "fala": "E tem mais: o Banco Central divulgou novas regras para crédito no Pix. As instituições financeiras só poderão oferecer empréstimos após autorização prévia e intervalo de vinte e quatro horas. As exigências entram em vigor a partir de primeiro de julho.",
+        "tela": "Novas regras para o crédito no Pix",
+        "editoria": "economia",
+        "destaque": "1º de julho",
+        "imagens": [
+          "smartphone with financial app pix",
+          "brazilian currency real banknotes",
+          "person using mobile banking app"
+        ],
+        "imagem_ia": "a close up of a smartphone displaying a banking app screen on a wooden table, soft indoor lighting, modern Brazilian setting",
+        "imagem_mostra": "celular com aplicativo de banco aberto no Brasil, nos dias de hoje",
+        "imagem_evita": "caixa eletrônico estrangeiro, dólares, notas de euro",
+        "contexto": "início das novas regras do Pix",
+        "imagem_prompt": "smartphone with financial app pix"
+      },
+      {
+        "noticia": 4,
+        "fala": "No mundo: quem completar dezoito anos a partir de agora nunca mais poderá comprar cigarros no Reino Unido. O país é o primeiro da Europa a proibir a venda de tabaco para as novas gerações.",
+        "tela": "Fim da venda de cigarros",
+        "editoria": "mundo",
+        "destaque": "18 anos",
+        "imagens": [
+          "london street view uk",
+          "tobacco shop exterior united kingdom",
+          "british flag blurred background"
+        ],
+        "imagem_ia": "a brick storefront in london with a blurred street in the background, overcast daylight, generic retail shop",
+        "imagem_mostra": "fachada de loja comercial no Reino Unido, nos dias de hoje",
+        "imagem_evita": "tabacaria no Brasil, maços de cigarro em close com marcas reais",
+        "contexto": "proibição de compra para novas gerações",
+        "imagem_prompt": "london street view uk"
+      }
+    ],
+    "titulo": "Apagão atinge 42 mil imóveis no Rio de Janeiro | Giro 60",
+    "descricao": "Mais de 42 mil imóveis ficaram sem luz no Rio de Janeiro no primeiro dia do ano. Confira as principais notícias do dia no Giro 60.",
+    "pergunta": "Você foi afetado pela falta de luz no Rio? 👇",
+    "hashtags": [
+      "riodejaneiro",
+      "noticias",
+      "brasil"
+    ],
+    "fechamento_fala": "Esse foi o resumo do dia do Giro 60. Amanhã cedo tem mais: segue o canal.",
+    "fechamento_tela": "Amanhã cedo tem *mais*",
+    "serie": "Resumo do dia"
+  },
+  "duracao_estimada": 64,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2027-01-01T18:37:15.321Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2027-01-01T18:39:39.915Z",
+      "acao": "revisor: aprovar"
+    },
+    {
+      "ts": "2027-01-01T18:39:39.918Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2027-01-01T18:39:39.918Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 0,
+    "passos": [
+      "aprovar"
+    ],
+    "em": "2027-01-01T18:39:39.915Z"
+  },
+  "redator": {
+    "corrigiu": [],
+    "recusou": [],
+    "barrou": [],
+    "avisos": [],
+    "em": "2027-01-01T18:39:39.915Z",
+    "vez": 1
+  },
+  "aprovada_em": "2027-01-01T18:39:39.918Z",
+  "producao_pedida": "2027-01-01T18:39:39.918Z"
+}
