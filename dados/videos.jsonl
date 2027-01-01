@@ -391,3 +391,4 @@
 {"video_id":"G261231-3","data":"2026-12-31T21:31:12.289Z","status":"publicado","rede":"youtube","url":"https://youtu.be/gGPNloqZ3A4","via":"youtube_api","titulo":"Mega da Virada muda horário e covid preocupa | Giro 60"}
 {"video_id":"G270101-1","data":"2027-01-01T08:49:21.319Z","status":"aguardando_aprovacao","categoria":"giro","duracao":45.333008,"gancho":"Salário mínimo sobe para mil setecentos e quarenta e três reais.","titulo":"Salário mínimo sobe para R$ 1.743 | Giro 60","cenas":3,"imagens":2,"minutos_producao":2.8,"trilha":"propria-documentario.mp3"}
 {"video_id":"G270101-1","data":"2027-01-01T08:49:21.323Z","status":"aprovado","titulo":"Salário mínimo sobe para R$ 1.743 | Giro 60","duracao":45.333008,"edicao":"manhã"}
+{"video_id":"G270101-1","data":"2027-01-01T08:50:27.688Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2027-01-01T10:30:00.000Z","titulo":"Salário mínimo sobe para R$ 1.743 | Giro 60"}
