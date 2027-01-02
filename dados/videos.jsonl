@@ -403,3 +403,4 @@
 {"video_id":"G270101-2","data":"2027-01-01T21:32:12.853Z","status":"publicado","rede":"youtube","url":"https://youtu.be/Nh8cNWFUnTE","via":"youtube_api","titulo":"Apagão atinge 42 mil imóveis no Rio de Janeiro | Giro 60"}
 {"video_id":"G270102-1","data":"2027-01-02T08:43:05.319Z","status":"aguardando_aprovacao","categoria":"giro","duracao":41.4,"gancho":"Licença-paternidade passa para dez dias a partir de janeiro.","titulo":"Licença-paternidade passa a dez dias no Brasil | Giro 60","cenas":3,"imagens":0,"minutos_producao":1.9,"trilha":"propria-documentario.mp3"}
 {"video_id":"G270102-1","data":"2027-01-02T08:43:05.322Z","status":"aprovado","titulo":"Licença-paternidade passa a dez dias no Brasil | Giro 60","duracao":41.4,"edicao":"manhã"}
+{"video_id":"G270102-1","data":"2027-01-02T08:43:29.801Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2027-01-02T10:30:00.000Z","titulo":"Licença-paternidade passa a dez dias no Brasil | Giro 60"}
