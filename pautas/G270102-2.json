@@ -1,0 +1,527 @@
+{
+  "id": "G270102-2",
+  "criada_em": "2027-01-02T13:37:15.005Z",
+  "status": "aprovada",
+  "categoria": "viral",
+  "edicao": {
+    "nome": "checagem do viral",
+    "texto": "12:30",
+    "publicar_em": "2027-01-02T15:30:00.000Z",
+    "formato": "viral",
+    "largada": "2027-01-02T13:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2027-01-02T22:37:15.005Z",
+  "tema": "O que muda na conta-salário, boletos e devolução contra golpes no Pix",
+  "noticias": [
+    {
+      "manchete": "Conta-salário, boletos e devolução contra golpes: o que muda no Pix em 2027",
+      "veiculo": "GZH",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSnRVbC1Gc210TXdncV9jVmpZTWh5aEQxZVFJVmh4ZWVvNDVDOXdvVElfdWNCMFFoYkJ4Q0VVNlhrMERzY3U0ZnEzZi1UdGVZR1Z1VVJ3bVlLY1A2bHJhN1RkOTN3LUQtMzViQ0lyMUZtelZnM2pnS2REV2VfNlRWbDgxb2dDZTQ4NHBnUTJ2S09BMlFacjNGWm9zc3B2ZkotMnM3RlR3REtBbEVYXzI0bTlSeldHUmdtREVUVkNqMW5vNk1EeF9WRGZJZXNwV2RwX0ZvN0RJaFU2Vl9wWmhYQWh4VlB3eGpIXzlqN292azRjbUU?oc=5",
+      "assunto": "O que muda na conta-salário, boletos e devolução contra golpes no Pix",
+      "editoria": "economia",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Banco Central programou uma série de mudanças no Pix para o ano de 2027, divididas em etapas que incluem novidades sobre boletos, contas-salário e regras contra golpes.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "independentes": 9,
+            "oficial": false,
+            "veiculos": [
+              "painelpolitico.com",
+              "UOL",
+              "rankia.com.br",
+              "paraibatotal.com.br",
+              "antihype.com.br",
+              "clicrbs.com.br",
+              "portalopiniaoenoticia.com.br",
+              "sonoticiaboa.com.br",
+              "transmissaopolitica.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "A partir de 1º de fevereiro de 2027, entra em vigor a cobrança híbrida, permitindo o pagamento de um mesmo documento por código de barras de boleto ou QR Code do Pix.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "painelpolitico.com",
+              "UOL",
+              "rankia.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Em 1º de julho de 2027, o Pix Automático poderá ser utilizado a partir de contas-salário para o pagamento de contas recorrentes, mantendo-se a proibição de transferências Pix comuns nessa modalidade.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "painelpolitico.com",
+              "UOL",
+              "rankia.com.br",
+              "paraibatotal.com.br",
+              "antihype.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A oferta de empréstimos durante a realização de um Pix passará a exigir autorização prévia do cliente a partir de julho de 2027, com intervalo mínimo de 24 horas para a primeira oferta.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "UOL",
+              "rankia.com.br",
+              "paraibatotal.com.br"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Banco Central estabeleceu um calendário de novas regras para o Pix em 2027, com alterações que afetam boletos, o uso de contas-salário e a prevenção a fraudes.",
+        "ressalvas": "Algumas regras dependem de implementação gradual pelos bancos ou de cronogramas específicos ao longo do ano de 2027.",
+        "lados": "",
+        "data_do_fato": "28/12/2026",
+        "veredito": "PASSA",
+        "motivo": "A notícia é recente, oficializada por normas do Banco Central detalhadas nas matérias e aborda mudanças estruturais reais programadas para 2027.",
+        "ajustes": []
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Pix muda em 2027: boleto com QR Code, contestação de golpe mais simples e Pix Automático na conta-salário | Painel Político",
+          "url": "https://painelpolitico.com/pix-muda-2027-boleto-qr-code-contestacao-golpe-pix-automatico-conta-salario",
+          "dominio": "painelpolitico.com",
+          "data": "Mon, 28 Dec 2026 20:59:07 GMT",
+          "trecho": "Pix muda em 2027: boleto com QR Code, contestação de golpe mais simples e Pix Automático na conta-salário 📋 Em resumo ▾ - Em 1º de julho, o Pix Automático poderá sair da conta-salário e o crédito oferecido na hora de fazer um Pix só poderá ser mostrado a quem autorizou antes, com efeito após 24 horas. - Ocultar mensagens ofensivas, facilitar a devolução de Pix enviado por engano e o indicador de probabilidade de fraude foram apresentados no Fórum Pix de 26 de novembro, mas ainda não têm data fechada. [...] Em fevereiro, boleto e QR Code do Pix passam a conviver no mesmo documento de Devolução ganha triagem guiada no aplicativo, o comprovante do Pix fica sem propaganda, oferta ou link e o limite noturno de sete mil reais passa a ser obrigatório; em 1º de julho o Pix Automático passa a poder sair da conta-salário e o crédito oferecido na hora do Pix passa a exigir autorização prévia do cl",
+          "completo": "Pix muda em 2027: boleto com QR Code, contestação de golpe mais simples e Pix Automático na conta-salário Boleto com QR Code em fevereiro, contestação de golpe guiada em março e Pix Automático na conta-salário em julho. Veja o que já é regra e o que ainda é plano. Pix muda em 2027: boleto com QR Code, contestação de golpe mais simples e Pix Automático na conta-salário 📋 Em resumo ▾ - O Pix muda ao longo de 2027 em etapas já previstas em normas do Banco Central, e não tudo de uma vez em janeiro. - Em 1º de fevereiro começa a cobrança híbrida: o mesmo documento poderá ser pago pelo código de barras do boleto ou pelo QR Code do Pix, com devolução em até 24 horas se houver pagamento em dobro por falha. - Na mesma data, o banco passa a ter de avisar o cliente marcado por fundada suspeita de fraude, que poderá pedir revisão com resposta em até sete dias. - Em 1º de março, a contestação de golpe pelo Mecanismo Especial de Devolução ganha triagem guiada no aplicativo e o comprovante do Pix fica sem propaganda, oferta ou link. - Em 1º de julho, o Pix Automático poderá sair da conta-salário e o crédito oferecido na hora de fazer um Pix só poderá ser mostrado a quem autorizou antes, com efeito após 24 horas. - Ocultar mensagens ofensivas, facilitar a devolução de Pix enviado por engano e o indicador de probabilidade de fraude foram apresentados no Fórum Pix de 26 de novembro, mas ainda não têm data fechada. WhatsApp Receba as manchetes no canal do Painel Quem usa Pix vai encontrar um sistema diferente ao longo de 2027, mas não tudo de uma vez em janeiro. Parte das mudanças já está em norma publicada pelo Banco Central (BC) , com data para entrar em vigor: boleto com QR Code do Pix em fevereiro, contestação de golpe com triagem guiada no aplicativo em março e Pix Automático a partir da conta-salário em julho . Outra parte — como ocultar mensagens ofensivas enviadas junto à transferência e facilitar a devolução de dinheiro mandado por engano — ainda é agenda apresentada pelo BC no Fórum Pix, sem data fechada. A Exame reuniu as novas regras; o Painel conferiu o calendário nas normas e notas do Banco Central e na cobertura da Agência Brasil. A primeira mudança a aparecer para o cliente é o aviso dos bancos, entre 1º de janeiro e 28 de fevereiro de 2027 , sobre o limite para usar dinheiro recebido à noite, nos fins de semana e nos feriados — regra que o Painel já detalhou quando o BC limitou o uso de dinheiro recebido à noite e no fim de semana para frear fraudes em pagamentos. Naquela norma, a Resolução BCB nº 639, de 18 de dezembro de 2026, o teto acumulado é de R$ 7 mil para pessoas físicas, inclusive empresários individuais, e de R$ 30 mil para empresas não autorizadas a funcionar pelo BC, com o excedente liberado a partir das 6h do primeiro dia útil seguinte. A observância passa a ser obrigatória em 1º de março de 2027 , segundo a nota do Banco Central sobre o reforço das regras de prevenção a fraudes. O Pix não para de funcionar à noite: o limite é sobre o uso do dinheiro que acabou de entrar nesses horários, e o saldo que já estava na conta não entra na conta. Em fevereiro, boleto e QR Code do Pix passam a conviver no mesmo documento A partir de 1º de fevereiro de 2027 entram em vigor as regras da chamada cobrança híbrida , previstas na Resolução BCB nº 587, de 18 de setembro de 2026. Na prática, uma mesma cobrança poderá ser paga pelo código de barras do boleto ou pelo QR Code do Pix Cobrança com vencimento, como resume a nota do Banco Central sobre as atualizações do regulamento do Pix. A oferta é facultativa para a instituição do recebedor, que precisa ser a mesma emissora do boleto, e vale só para boleto comum e boleto dinâmico sem vínculo com ativo financeiro; boleto de proposta, de depósito e de aporte ficam de fora. BC limita uso de dinheiro recebido à noite e no fim de semana para frear fraudes em pagamentos O ponto que protege quem paga é o tratamento do pagamento em dobro. Pago o boleto, o Pix Cobrança correspondente deve ser cancelado e uma tentativa posterior de pagar pelo QR Code deve ser rejeitada. Se, por falha operacional, o Pix for liquidado mesmo com o boleto já pago, a instituição do recebedor deve devolver o valor integral ao pagador, com recursos próprios, em até 24 horas. Ou seja: o documento com duas formas de pagamento não pode virar duas cobranças da mesma conta. Na mesma data, 1º de fevereiro, passa a valer a obrigação de avisar o cliente marcado por fundada suspeita de fraude no Diretório de Identificadores de Contas Transacionais, o DICT, o cadastro de chaves do Pix. Segundo a nota do BC, a instituição que registrar a marcação é a responsável por ela, deve informar a data do registro e a possibilidade de revisão, manter canal para o pedido e responder em até sete dias ; se, depois da análise, não subsistirem elementos que justifiquem a suspeita, a marcação deve ser cancelada. Assine e tenha acesso ao arquivo completo e a tudo que publicamos. Você sustenta um jornalismo que não se dobra a",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Pix não terá taxação em 2027, mas passa por três rodadas de mudanças · Economia Real",
+          "url": "https://economiareal.uol.com.br/noticia/economia/pix-nao-tera-taxacao-em-2027-mas-passa-por-tres-rodadas-de-mudancas-2374",
+          "dominio": "economiareal.uol.com.br",
+          "data": "Tue, 29 Dec 2026 08:00:00 GMT",
+          "trecho": "Pix não terá taxação em 2027, mas passa por três rodadas de mudanças O Pix vai passar por três rodadas de mudanças em 2027, mas nenhuma delas envolve taxação. Em 1º de fevereiro, entram em vigor regras para cobranças que aceitam Pix ou boleto, com devolução em até 24 horas para quem pagar duas vezes. Em 1º de março, os aplicativos dos bancos terão de mudar a contestação de golpes e tirar anúncios dos comprovantes. Em 1º de julho, chegam as regras para empréstimos oferecidos no meio de uma transferência e o Pix Automático em contas-salário. [...] - 1º de fevereiro de 2027: regras para a cobrança híbrida (Pix ou boleto), divulgação do Mecanismo Especial de Devolução e aviso ao cliente marcado por suspeita de fraude - 1º de março de 2027: contestação de golpes mais detalhada, comprovante sem publicidade e alerta quando uma chave salva mudar de dono",
+          "completo": "ENTENDA AS REGRAS Pix não terá taxação em 2027, mas passa por três rodadas de mudanças Bruno Peres/Agência Brasil Mão de mulher com unhas pintadas de vermelho segura um celular aberto na tela do Pix em um aplicativo de banco, com as opções \"Ler um QR Code\", \"Receber com Pix\" e \"Movimentações\". Ao fundo, desfocado, aparece o logotipo do Pix em uma tela Pix terá novas regras em 2027, com mudanças nos aplicativos dos bancos em março e em julho Publicado em 29/12/2026 - 5h00 O Pix vai passar por três rodadas de mudanças em 2027, mas nenhuma delas envolve taxação. Em 1º de fevereiro, entram em vigor regras para cobranças que aceitam Pix ou boleto, com devolução em até 24 horas para quem pagar duas vezes. Em 1º de março, os aplicativos dos bancos terão de mudar a contestação de golpes e tirar anúncios dos comprovantes. Em 1º de julho, chegam as regras para empréstimos oferecidos no meio de uma transferência e o Pix Automático em contas-salário. O ano também marca o começo gradual do split payment , mecanismo da reforma tributária que separa os novos impostos sobre consumo no momento em que uma empresa paga outra por Pix, boleto ou TED. Apesar do temor de empresários e dos boatos nas redes sociais, isso não é uma taxa sobre o Pix : não existe imposto novo sobre transferências, e o uso será opcional em 2027, somente entre empresas. As regras estão em duas resoluções do Banco Central e no manual de Requisitos Mínimos para a Experiência do Usuário, documento do Banco Central que define o que toda instituição precisa oferecer ao cliente no Pix. A versão 7.4, com as regras de março, foi oficializada pela Instrução Normativa BCB nº 774, publicada no Diário Oficial da União em 4 de setembro. A versão 8.0, com as de julho, foi divulgada nesta segunda-feira (28). SAIU O DECRETO Salário mínimo de 2027 é oficializado; valor da hora de trabalho muda sem 6x1 Close de um maço de cédulas de real dobradas, em leque, sobre fundo branco desfocado. Na frente aparecem notas de R$ 50, em tom amarelado, com o número 50 em laranja. Atrás há notas de R$ 100, em tom rosado, com a inscrição \"República Federativa do Brasil\" SEUS DIREITOS Fim da 6x1: quantos domingos de folga por mês sua empresa precisa dar Caixa de supermercado de uniforme cinza, sentada atrás do balcão, com uma maquininha de cartão à frente. Na esteira, há compras ensacadas, como bananas, verduras e pacotes. À direita, um monitor mostra o valor da compra. Ao fundo, aparecem outros caixas e O usuário não precisa fazer nada para as regras passarem a valer. A responsabilidade de adaptar os aplicativos é dos bancos, fintechs e demais instituições que oferecem o Pix. Veja o calendário: - 1º de fevereiro de 2027: regras para a cobrança híbrida (Pix ou boleto), divulgação do Mecanismo Especial de Devolução e aviso ao cliente marcado por suspeita de fraude - 1º de março de 2027: contestação de golpes mais detalhada, comprovante sem publicidade e alerta quando uma chave salva mudar de dono - 1º de julho de 2027: regras para empréstimo no Pix, Pix Automático em conta-salário e novas telas para a cobrança híbrida - Ao longo de 2027: início gradual e opcional do split payment da reforma tributária, só para pagamentos entre empresas O que muda em fevereiro A primeira rodada vem da Resolução BCB nº 587, de 18 de setembro, e trata da cobrança híbrida, em que a mesma conta pode ser paga por Pix ou por boleto. A modalidade vale só para cobranças com vencimento, e oferecê-la é opcional para os bancos. A instituição que recebe o Pix precisa ser a mesma que emitiu o boleto. Se a conta já tiver sido quitada pelo boleto, o Pix deve ser recusado. Se, mesmo assim, o cliente pagar duas vezes, o banco de quem recebeu terá de devolver o valor inteiro ao pagador, com recursos próprios, em até 24 horas. A partir de fevereiro, as instituições também terão de divulgar o MED (Mecanismo Especial de Devolução, usado para pedir de volta um Pix feito em golpe) em seus canais de publicidade e atendimento, com foco no público vulnerável. Pessoas físicas deverão ser avisadas de vazamentos de dados ligados ao Pix, mesmo quando o banco não for o responsável pelo incidente. Quem tiver o CPF ou CNPJ marcado por fundada suspeita de fraude terá de ser informado da data da marcação, da possibilidade de revisão e do canal para pedi-la. Pela mesma resolução, em vigor desde setembro, o banco tem até sete dias para analisar o pedido de cancelamento, e a marcação pode durar até cinco anos. O que muda em março Em março, a principal mudança está no próprio MED. Antes de abrir a contestação, o cliente vai passar por uma triagem no aplicativo, que separa os casos que podem seguir pelo MED dos que ficam de fora, como desentendimento comercial, transferência para a pessoa errada, perdas em apostas e arrependimento. Na mesma jornada, o usuário poderá descrever com mais detalhes o que aconteceu e anexar documentos e comprovantes. Isso ajuda na análise, mas não garante a devolução, que continua dependendo de haver dinheiro na conta",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Novas regras do Pix 2027: empréstimo só com autorização",
+          "url": "https://rankia.com.br/novas-regras-pix-2027-emprestimo-boleto",
+          "dominio": "rankia.com.br",
+          "data": "Wed, 30 Dec 2026 07:39:41 GMT",
+          "trecho": "Novas regras do Pix: empréstimo só com autorização e espera de 24 horas Boleto com Pix e conta-salário: o que muda e quando? Se mesmo assim alguém pagar pelo Pix uma cobrança já quitada no boleto, a instituição de quem cobra tem de devolver o valor do Pix em até 24 horas, com recursos próprios. Quem pagar em dobro uma conta de R$ 300, portanto, recebe os R$ 300 do Pix de volta em até um dia. Oferecer a cobrança híbrida é opcional para o banco que emite o boleto. [...] Em 1º de julho, a conta-salário, que recebe salário, aposentadoria ou pensão, passa a pagar contas recorrentes pelo Pix Automático, sempre com autorização prévia do titular. É o único tipo de Pix que poderá sair dela, e a conta continua sem receber outros Pix, exceto os do Tesouro Nacional e as devoluções. Antes disso, já em janeiro, começa a valer o aviso dos bancos sobre o novo teto para o dinheiro recebido à noite. [...]",
+          "completo": "Novas regras do Pix: empréstimo só com autorização e espera de 24 horas Mulher paga com Pix pelo celular no guichê de uma bilheteria de trem As novas regras do Pix só deixam o banco oferecer empréstimo na hora do pagamento a quem autorizar antes, e a primeira oferta só pode aparecer 24 horas depois dessa autorização. Criadas em outubro e detalhadas pelo Banco Central na segunda-feira (28), as regras valem a partir de 1º de julho de 2027 . Em 3 pontos - A partir de julho de 2027, a autorização pode ser retirada a qualquer momento, e o crédito oferecido não passa do valor do Pix. - Parcelar um Pix de R$ 1.000 em quatro vezes à taxa média do crédito pessoal não consignado, de 6,79% ao mês, custa R$ 175 de juros. - Antes de aceitar, compare o Custo Efetivo Total (CET) e o valor total em reais, que o aplicativo terá de mostrar antes da contratação. O que muda no empréstimo no Pix em julho de 2027? A partir de 1º de julho de 2027, o crédito oferecido durante um Pix passa a depender de uma autorização prévia do cliente , que só produz efeito 24 horas depois de dada, pela Resolução BCB 603, de outubro, e pelo manual do Pix divulgado pelo Banco Central na segunda-feira (28). Segundo o BC, algumas instituições já oferecem hoje esse tipo de crédito na hora de pagar. Com as regras novas, o aplicativo de quem oferecer o empréstimo no Pix terá de cumprir estes pontos. - Deixar claro que se trata de um empréstimo, com valor do crédito, parcelas, custo total em reais e CET antes da contratação. - Não induzir a contratação nem privilegiar o crédito em relação ao pagamento com o saldo da conta. - Ter uma área chamada “Empréstimo no Pix” para simular, consultar e acompanhar as operações. - Limitar o crédito ao valor do Pix, sem oferta em Pix agendado, Pix Saque ou Pix Troco. Quem recebe o Pix ganha o valor inteiro na hora, seja qual for o número de parcelas de quem pagou. A oferta aparece no aplicativo da instituição da sua conta, o crédito só pode ser concedido por instituição financeira autorizada pelo Banco Central, e cada instituição decide se oferece e para quais clientes. Se a compra for devolvida, inclusive pelo Mecanismo Especial de Devolução (MED), o dinheiro vai direto para abater ou quitar o empréstimo , sem que o cliente precise pedir. Pagar um Pix com o cheque especial continua permitido. Quanto custa parcelar um Pix de R$ 1.000? Pela taxa média do crédito pessoal não consignado , de 6,79% ao mês em novembro segundo o Banco Central, um Pix de R$ 1.000 parcelado em quatro vezes custa R$ 175 de juros . O BC não fixa uma taxa para o empréstimo no Pix, e cada banco cobra a sua conforme o perfil do cliente, por isso a conta abaixo serve de referência, não de preço. Pix de R$ 1.000 parcelado em Valor de cada parcela Total pago Juros --- --- --- --- 1 vez (30 dias) R$ 1.067,90 R$ 1.067,90 R$ 67,90 3 vezes R$ 379,59 R$ 1.138,77 R$ 138,77 4 vezes R$ 293,83 R$ 1.175,32 R$ 175,32 6 vezes R$ 208,44 R$ 1.250,63 R$ 250,63 Para quem tem o dinheiro na conta, pagar com o saldo sai mais barato. O crédito no Pix só faz sentido quando substitui uma linha mais cara. A comparação se faz pelo CET, que inclui o IOF, como explicamos em IOF: o que é e como calcular. O rotativo do cartão e o cheque especial cobram mais que o crédito pessoal, como mostra a comparação de quanto custam R$ 1.000 por 30 dias em cada tipo de empréstimo. Se as parcelas vierem na fatura de uma conta pós-paga, a dívida do Pix não pode ir para o rotativo, que também terá regras novas a partir de julho. Boleto com Pix e conta-salário: o que muda e quando? A cobrança híbrida , o boleto que traz também um QR Code do Pix, entra nas regras do Pix em 1º de fevereiro de 2027 , pela Resolução BCB 587. Quando a conta já foi paga pelo boleto, o Pix daquela cobrança é cancelado. Se mesmo assim alguém pagar pelo Pix uma cobrança já quitada no boleto, a instituição de quem cobra tem de devolver o valor do Pix em até 24 horas, com recursos próprios. Quem pagar em dobro uma conta de R$ 300, portanto, recebe os R$ 300 do Pix de volta em até um dia. Oferecer a cobrança híbrida é opcional para o banco que emite o boleto. Em 1º de julho, a conta-salário, que recebe salário, aposentadoria ou pensão, passa a pagar contas recorrentes pelo Pix Automático , sempre com autorização prévia do titular. É o único tipo de Pix que poderá sair dela, e a conta continua sem receber outros Pix, exceto os do Tesouro Nacional e as devoluções. Antes disso, já em janeiro, começa a valer o aviso dos bancos sobre o novo teto para o dinheiro recebido à noite. Data O que muda Norma --- --- --- 1º/1/2027 (sexta-feira) Bancos começam a informar o limite de R$ 7 mil para o dinheiro recebido à noite, nos fins de semana e nos feriados, e permitem a adesão antecipada Resolução BCB 639 1º/2/2027 (segunda-feira) Cobrança híbrida (boleto com QR Code do Pix) e devolução em até 24 horas do Pix pago sobre uma cobrança já quitada no boleto Resolução BCB 587 1º/3/2027 (segunda-feira) Limite de R$ 7 mil passa a ser obrigat",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Banco Central muda regras do Pix em 2027 com espera de 24h para empréstimo e uso em conta-salário",
+          "url": "https://paraibatotal.com.br/2026/12/29/banco-central-muda-regras-do-pix-em-2027-com-espera-de-24h-para-emprestimo-e-uso-em-conta-salario",
+          "dominio": "paraibatotal.com.br",
+          "data": "Tue, 29 Dec 2026 13:17:50 GMT",
+          "trecho": "pix Foto: Marcello Casal Jr/Agência Brasil Banco Central muda regras do Pix em 2027 com espera de 24h para empréstimo e uso em conta-salário Atualização do manual anunciada na segunda-feira (28) entra em vigor em 1º de julho e exige autorização prévia para crédito, alertas em boletos e controle de débitos 29 de dezembro de 2026 [...] O Banco Central (BC) anunciou na segunda-feira (28) uma atualização do Manual de Requisitos Mínimos para a Experiência do Usuário do Pix, com implementação prevista para 1º de julho de 2027. As mudanças condicionam ofertas de crédito durante transações a autorização expressa e intervalo mínimo de 24 horas, reforçam alertas contra pagamento em duplicidade de boletos e autorizam o Pix Automático em contas-salário. [...] O que muda nos aplicativos e cobranças - Boletos e cobrança híbrida: alertas quando o pagamento por Pix deixar de estar disponível e orientaçõ",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Pix 2027: o que muda em fevereiro, março e julho",
+          "url": "https://antihype.com.br/c/negocios/pix-2027-emprestimo-boleto-conta-salario-o-que-muda",
+          "dominio": "antihype.com.br",
+          "data": "Tue, 29 Dec 2026 18:37:12 GMT",
+          "trecho": "Começa a regra do boleto com QR Code e o aviso de CPF marcado e de vazamento de dados. Você não precisa fazer nada. 2. Comprovante sem propaganda e contestação refeita A contestação de golpe muda e aparece alerta em contato salvo. Basta ler os alertas. 3. Pix Automático na conta-salário e telas novas [...] O que muda no Pix em julho de 2027 A conta-salário, aquela aberta só para a empresa depositar o pagamento, passa a aceitar o Pix Automático, o débito automático do Pix. Serve para contas que se repetem, como mensalidade e energia. O Pix comum continua fora, e receber segue proibido, salvo repasses do Tesouro Nacional e devoluções. YouTube [...] O aviso na tela chega depois da regra do boleto A partir de julho, o app terá de dizer com clareza que a cobrança já foi paga por boleto, sempre que tiver essa informação. O aviso de devolução também vai citar o motivo, e quem agendou o Pix será",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Conta-salário, boletos e devolução contra golpes: o que muda no Pix em 2027",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSnRVbC1Gc210TXdncV9jVmpZTWh5aEQxZVFJVmh4ZWVvNDVDOXdvVElfdWNCMFFoYkJ4Q0VVNlhrMERzY3U0ZnEzZi1UdGVZR1Z1VVJ3bVlLY1A2bHJhN1RkOTN3LUQtMzViQ0lyMUZtelZnM2pnS2REV2VfNlRWbDgxb2dDZTQ4NHBnUTJ2S09BMlFacjNGWm9zc3B2ZkotMnM3RlR3REtBbEVYXzI0bTlSeldHUmdtREVUVkNqMW5vNk1EeF9WRGZJZXNwV2RwX0ZvN0RJaFU2Vl9wWmhYQWh4VlB3eGpIXzlqN292azRjbUU?oc=5",
+          "dominio": "gauchazh.clicrbs.com.br",
+          "data": "2027-01-02",
+          "trecho": "Conta-salário, boletos e devolução contra golpes: o que muda no Pix em 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Pix muda em 2027 em três etapas: boleto, golpe e crédito ganham regra nova",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcjJRdDZoTzBTcTBRbzc5WGY5SWJmZll6NVNiNFFqTE1jeWl6cXVRTFh3bUJIR3N6d1l1YzZITHJKSEd4Y0ZkQVA4UTdKa3M4Yzk3aERqcFcyVUNseUtnR01VT3dIWHotV2c2SWJ6WWJhQ3JrRm1SbVFpeTE2Y05CczVxRlRoMFpRbU9YbERxbUE1ZGl0NVVFbDVuekxjS3Z3MUY2NEd5TlFLbDdtTDRxazBVN0NzMDRTV0NSVGtHek5OdUY2Vm91bFQ0aWc2NTY1WU5SSFg2Rm5qN2pKUl9Hc0wtbjM?oc=5",
+          "dominio": "portalopiniaoenoticia.com.br",
+          "data": "2027-01-01",
+          "trecho": "Pix muda em 2027 em três etapas: boleto, golpe e crédito ganham regra nova",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Pix terá novas regras em 2027 para proteger contra golpes e prejuízos, veja quando começam",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYlV0U0JFUWd4RkJEYnJvLXB2U1FfSExIdGV1bi1NOTJhWTRJRUF1ZllkWDE2R29MT1piUmd0eTNTYnAwT196S202TFA3ZVZwRTc0bDZLOFBwUVBxRFQ0djZMVjViRjFQWGxEYms0SkV0SEJMdDR1cGZYZGdzZVNVVA?oc=5",
+          "dominio": "sonoticiaboa.com.br",
+          "data": "2027-01-02",
+          "trecho": "Pix terá novas regras em 2027 para proteger contra golpes e prejuízos, veja quando começam",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Pix terá novas regras em 2027; veja o que muda para os brasileiros",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON0R2c2tHeXNOVkZXdlVmbFpWMGl5ZmQyVkNnYjc4cW1tRG1QZWVDY2hOZk44T09UZFI5S1VVZzlSVzFYSGV3bkRiVXlZTVlmY2pDc0lXOEstWjdCUFZmUFZjVnhEcjRoTGFCTmFwNmpvMXM4OVdXVTJsQkVBUlM1ejlaSHJlRUY0ZXNTZ1RGbWVmRTlQZGJ0cllwUQ?oc=5",
+          "dominio": "transmissaopolitica.com.br",
+          "data": "2027-01-02",
+          "trecho": "Pix terá novas regras em 2027; veja o que muda para os brasileiros",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Ano novo, regras novas: o que muda para MEIs, pequenas empresas, autônomos e quem quer se aposentar",
+      "veiculo": "g1 Economia",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/01/o-que-muda-para-meis-pequenas-empresas-autonomos-e-quem-quer-se-aposentar.ghtml",
+      "assunto": "O que muda nas regras para MEIs, autônomos e aposentadoria",
+      "editoria": "economia",
+      "nota": 10,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A partir de 1º de janeiro de 2027, entram em vigor novas regras e valores para MEIs, pequenas empresas e o calendário de transição da aposentadoria do INSS.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "Folha",
+              "g1",
+              "tvsimbrasil.com.br",
+              "R7",
+              "abcdoabc.com.br"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O salário mínimo passa a ser de R$ 1.743 em 2027, elevando a contribuição básica do MEI para o INSS para R$ 87,15.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "g1",
+              "abcdoabc.com.br"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Na regra de transição da aposentadoria por idade mínima progressiva, a exigência para mulheres passa a ser de 60 anos e para homens de 65 anos em 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Folha",
+              "g1",
+              "tvsimbrasil.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "Na regra de transição por pontos, a soma da idade com o tempo de contribuição sobe para 94 pontos para as mulheres e 104 pontos para os homens em 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              4
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Folha",
+              "tvsimbrasil.com.br",
+              "R7"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O teto de faturamento anual do MEI sobe para R$ 110 mil em 2027, conforme nova lei sancionada em outubro.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "g1"
+            ],
+            "reconhecidos": 1,
+            "fonte_unica_confiavel": "g1"
+          }
+        ],
+        "fato_central": "Entram em vigor em 1º de janeiro de 2027 as novas regras de transição da aposentadoria do INSS, além de reajustes no salário mínimo e nas contribuições e limites do MEI.",
+        "ressalvas": "O simulador do Meu INSS pode não refletir imediatamente todas as regras atualizadas.",
+        "lados": "",
+        "data_do_fato": "01/01/2027",
+        "veredito": "PASSA",
+        "motivo": "O fato central e as principais alterações de regras e valores para 2027 estão amplamente confirmados por múltiplas fontes jornalísticas confiáveis.",
+        "ajustes": [
+          "aceitei \"O teto de faturamento anual do MEI sobe para R$ 11…\" com fonte única confiável (g1)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "INSS: veja quem tem direito à aposentadoria em 2027 - 01/01/2027 - Economia - Folha",
+          "url": "https://www1.folha.uol.com.br/mercado/2027/01/regras-da-aposentadoria-do-inss-mudam-a-partir-desta-sexta-1o-veja-quem-consegue-o-beneficio-em-2027.shtml",
+          "dominio": "folha.uol.com.br",
+          "data": "Fri, 01 Jan 2027 04:00:00 GMT",
+          "trecho": "Regras da aposentadoria do INSS mudam a partir desta sexta (1º); veja quem consegue o benefício em 2027 As novas normas são válidas para profissionais contratados pela CLT (Consolidação das Leis do Trabalho), MEIs (microempreendedores individuais), autônomos, trabalhadores rurais, donas de casa e professores, que se aposentam com menos tempo de contribuição e idade menor que os demais contribuintes.",
+          "completo": "Regras da aposentadoria do INSS mudam a partir desta sexta (1º); veja quem consegue o benefício em 2027 - Idade mínima na aposentadoria por tempo de contribuição dos homens chega a 65 anos e atinge o limite - Segurados devem conferir períodos de contribuição no aplicativo ou site Meu INSS São Paulo As regras da aposentadoria do INSS (Instituto Nacional do Seguro Social) mudam a partir desta sexta-feira, 1º de janeiro de 2027. A alteração atinge quem já estava no mercado de trabalho quando a reforma da Previdência foi publicada, em novembro de 2019. As novas normas são válidas para profissionais contratados pela CLT (Consolidação das Leis do Trabalho), MEIs (microempreendedores individuais), autônomos, trabalhadores rurais, donas de casa e professores, que se aposentam com menos tempo de contribuição e idade menor que os demais contribuintes. A mudança atinge o benefício por tempo de contribuição em duas das regras de transição: idade mínima e pontos. Na idade mínima, homens precisarão ter 65 anos e mulheres, 60. Na regra por pontos, será preciso somar, na idade e no tempo de contribuição, 104 para homens e 94 para mulheres. O advogado João Badari, especialista em Previdência do escritório Aith, Badari e Luchin, afirma que os trabalhadores precisam observar alguns pontos antes de pedir o benefício para não saírem no prejuízo. Um deles é conferir se atingiram, de fato, as condições mínimas para se aposentar em 2027. O outro ponto é saber se todos os períodos de contribuição estão no Cnis (Cadastro Nacional de Informações Sociais), que é a base da aposentadoria). O terceiro é checar se a documentação necessária para o pedido de benefício está completa. \"Em primeiro lugar, o segurado deve entrar no Meu INSS, verificar o Cnis e ver se todos os dados estão corretos. Se todos os períodos de trabalho estão no Cnis, se o que contribuiu como autônomo está lá ou se tem alguma situação que não consta ou algum salário de contribuição que não está correto, com valor menor, por exemplo. Faz toda essa checagem porque isso impacta na aposentadoria\", afirma. Direito adquirido e como aumentar o valor do benefício Badari afirma que há segurados que possuem o direito adquirido, que é o direito de se aposentar com regras mais vantajosas, caso tenham atingido as condições antes das mudanças nas normas. \"Se a pessoa já tinha direito a se aposentar antes, se aplica a ela as regras anteriores, então ela tem direito a adquirido aquela regra. Não é porque ela não pediu a aposentadoria que ela tem que se sujeitar à regra do momento\", diz. O advogado afirma que, por este motivo, é importante checar a documentação pessoal e não confiar 100% no que está registrado nos dados do INSS, pois pode haver erro. \"Pode ter períodos que não estão no simulador \\[de aposentadoria do INSS], que não estão no sistema, e você vai ter que retificar esse período\", explica. Com períodos maiores de contribuição ou com direito a regras antigas, o cidadão consegue um benefício maior. Isso porque, quanto mais tempo de contribuição ou mais idade um segurado tiver, maior tende a ser o valor de sua aposentadoria. Regras mudam todos os anos As condições da aposentadoria na transição são alteradas todos os anos desde que a emenda constitucional 103 passou a valer, em novembro de 2019. A meta era adiar o pedido de benefício de parte dos brasileiros para diminuir o déficit da Previdência. Os resultados ficaram acima das expectativas, com economia de R$ 156,1 bilhões até 2022, acima do esperado para o período. O envelhecimento acelerado da população brasileira, no entanto, tem colocado a Previdência no centro dos debates, com propostas de nova reforma por parte de alguns especialistas, que indicam idade mínima de 67 anos para homens e mulheres, elevação da alíquota do MEI (microempreendedor individual), aumento do tempo de contribuição das mulheres e criação de uma camada de capitalização. A meta da reforma era economizar R$ 1,2 trilhão até 2029. Com as modificações na Câmara dos Deputados e no Senado, a meta caiu para R$ 87,3 bilhões em três anos. Segurados que entraram no mercado de trabalho a partir de 13 de novembro de 2019 se aposentam pela regra da idade mínima. Homens conseguem o benefício aos 65 anos e, mulheres, aos 62 anos. É preciso ter, no mínimo, 20 anos de contribuição para os homens e 15 anos para as mulheres. INSS passou a limitar o número de pedidos de aposentadoria em 2026 Em abril de 2026, o INSS passou a limitar o número de pedidos de aposentadoria, pensões e BPC (Benefício por Incapacidade) por segurados ou seus representantes quando a solicitação for para o mesmo tipo de benefício. A regra não se aplica aos pedidos de revisão nem aos benefícios por incapacidade, como auxílio-doença, por exemplo. A regra passou a valer por meio da instrução normativa 203, que determinou não ser mais possível fazer múltiplas solicitações para um mesmo benefício enquanto ainda houver prazo para recorrer da resposta dada pelo órgão à solicitação inicial. Recursos —em ",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Ano novo, regras novas: o que muda para MEIs, pequenas empresas, autônomos e quem quer se aposentar | G1",
+          "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/01/o-que-muda-para-meis-pequenas-empresas-autonomos-e-quem-quer-se-aposentar.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Fri, 01 Jan 2027 06:00:00 GMT",
+          "trecho": "Agora no g1 Agora no g1 Adicione o g1 aos Favoritos do Google Adicionar A partir desta sexta-feira (1º), entram em vigor mudanças que afetam microempreendedores individuais, pequenas empresas, profissionais liberais e trabalhadores que planejam se aposentar. As alterações têm quatro origens: o avanço da reforma tributária, o reajuste do salário mínimo, uma nova lei para o MEI e o calendário gradual da Reforma da Previdência de 2019. [...] O que muda no faturamento, na contratação e nas dívidas do MEI Outra mudança é o perdão de dívidas previdenciárias federais do MEI com vencimento até 13 de outubro de 2026. O cancelamento será automático e inclui juros, multas e encargos. Para manter o benefício, porém, o microempreendedor terá de pagar em dia as contribuições de janeiro a junho de 2027. As dívidas de ICMS e ISS não entram no perdão e continuam sendo cobradas normalmente. O MEI deve faz",
+          "completo": "Agora no g1 Agora no g1 Adicione o g1 aos Favoritos do Google Adicionar A partir desta sexta-feira (1º), entram em vigor mudanças que afetam microempreendedores individuais, pequenas empresas, profissionais liberais e trabalhadores que planejam se aposentar. As alterações têm quatro origens: o avanço da reforma tributária, o reajuste do salário mínimo, uma nova lei para o MEI e o calendário gradual da Reforma da Previdência de 2019. O g1 explica o que muda em cada caso. Veja os detalhes de cada uma nos tópicos abaixo: Quanto será a contribuição MEI em 2027 O salário mínimo passa a ser de R$ 1.743 em 2027, e a contribuição do microempreendedor individual (MEI) é calculada com base nesse valor. A parcela destinada ao INSS corresponde a 5% do piso nacional para o MEI em geral e a 12% para o MEI caminhoneiro. Com o reajuste, essa contribuição passa de R$ 81,05 para R$ 87,15 no primeiro caso e de R$ 194,52 para R$ 209,16 no segundo. Além do INSS, a guia mensal, chamada DAS-MEI, inclui R$ 1 de ICMS para atividades de comércio e indústria e R$ 5 de ISS para prestação de serviços. Em 2027, será acrescentado R$ 1 referente aos tributos da reforma tributária: R$ 0,99 de CBS e R$ 0,01 de IBS. Com isso, a guia passa a custar R$ 89,15 para comércio e indústria, R$ 93,15 para serviços e R$ 94,15 para atividades mistas. Para o MEI caminhoneiro, o valor varia de R$ 211,16 a R$ 216,16, conforme o tipo de transporte. Os novos valores valem para a guia referente a janeiro, que deve ser paga até 22 de fevereiro. O documento pode ser emitido pelo Portal do Simples Nacional ou pelo aplicativo App MEI. Manter o pagamento em dia garante acesso a benefícios como aposentadoria por idade, auxílio-doença e salário-maternidade. O que muda no faturamento, na contratação e nas dívidas do MEI A nova lei do MEI, sancionada em outubro, amplia gradualmente o limite de faturamento anual da categoria. O teto, que está em R$ 80 mil desde 2018 e é considerado defasado pelo setor, sobe para R$ 110 mil em 2027 e R$ 140 mil em 2028. A legislação também permite que microempreendedores que atuam na industrialização, na comercialização e na prestação de serviços no meio rural contratem até dois empregados. Nas demais atividades, continua valendo o limite de um funcionário. Os contratados devem receber, no mínimo, um salário mínimo ou o piso da categoria. Outra mudança é o perdão de dívidas previdenciárias federais do MEI com vencimento até 13 de outubro de 2026. O cancelamento será automático e inclui juros, multas e encargos. Para manter o benefício, porém, o microempreendedor terá de pagar em dia as contribuições de janeiro a junho de 2027. As dívidas de ICMS e ISS não entram no perdão e continuam sendo cobradas normalmente. O MEI deve fazer a declaração Anual do Simples Nacional (DASN-SIMEI) — Foto: Divulgação/Sebrae Novas opções de recolhimento e prazos do Simples Nacional Com a reforma tributária, micro e pequenas empresas optantes pelo Simples Nacional passam a ter duas possibilidades para recolher o IBS e a CBS. A primeira é manter os dois tributos na guia única do regime. A segunda é optar pelo chamado regime regular, em que eles são calculados e pagos separadamente. Essa escolha não significa deixar o Simples Nacional. As empresas que fizeram a opção entre setembro e outubro de 2026 seguirão o modelo escolhido no primeiro semestre de 2027. Entre 1º e 31 de março, poderão definir como recolherão os tributos de julho a dezembro. Também mudou o prazo para entrar no Simples: as empresas que pretendiam aderir ao regime em 2027 tiveram de fazer o pedido até 15 de outubro de 2026, e não mais em janeiro. A mudança não vale para o MEI, que continua podendo solicitar a opção pelo Simei até 29 de janeiro. Segundo especialistas, a escolha entre as duas formas de recolhimento depende do perfil do negócio. O regime regular pode ser mais vantajoso para empresas que vendem a outras empresas, pois permite que seus clientes aproveitem mais créditos tributários. Em contrapartida, exige controles fiscais mais detalhados. As novas regras também fixam em R$ 3,6 milhões um limite específico de faturamento, chamado sublimite, para IBS, ICMS e ISS. Além disso, deixam de exigir a apresentação separada da Declaração de Informações Socioeconômicas e Fiscais (Defis). O que muda nas regras de aposentadoria em 2027? Quem já contribuía para o INSS antes da Reforma da Previdência, em novembro de 2019, e pretende se aposentar em 2027 terá de cumprir exigências maiores em algumas regras de transição. Os requisitos aumentam gradualmente a cada ano, conforme o calendário estabelecido pela reforma. Na regra que combina tempo de contribuição e idade mínima, a idade exigida sobe seis meses. Em 2027, passa a ser de 60 anos para as mulheres e de 65 anos para os homens. Também é necessário cumprir, respectivamente, 30 e 35 anos de contribuição. Para os homens, os 65 anos representam o limite final de idade dessa regra. Para as mulheres, a exigência continuará aumentando até chegar a 6",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "O que muda na aposentadoria do INSS a partir de 2027",
+          "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/29/o-que-muda-aposentadoria-inss-janeiro",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "Tue, 29 Dec 2026 18:00:18 GMT",
+          "trecho": "O que muda para quem ainda não tem direito adquirido Quem ainda não atingiu os requisitos em 2026 só poderá se aposentar nas condições de 2027, mais exigentes. O MEI com alíquota reduzida de 5% acessa a aposentadoria por idade, mas não garante, sozinho, a aposentadoria por tempo de contribuição. Publicidade A aposentadoria especial, para quem trabalha exposto a agentes nocivos, mudou neste ano após decisão do STF e segue com regras à parte das exigências gerais de 2027.",
+          "completo": "Entram em vigor em 1º de janeiro de 2027 novas exigências de idade e pontuação para quem vai se aposentar pelo INSS nas regras de transição. Quem completar todos os requisitos até 31 de dezembro de 2026 preserva o direito adquirido. Na regra de idade mínima progressiva, a mulher passa de 59 anos e meio para 60 anos , e o homem, de 64 anos e meio para 65 anos . O tempo de contribuição não muda: 30 anos para mulheres e 35 para homens. Fachada do prédio da Previdência Social, sede do INSS Na regra de pontos, a soma de idade e tempo de contribuição sobe de 93 para 94 pontos nas mulheres e de 103 para 104 pontos nos homens. A pontuação segue subindo até 105 para eles em 2028 e 100 para elas em 2033. Os pedágios de 50% e 100%, usados por quem já contribuía em 13 de novembro de 2019, não mudam em 2027. Em novembro, já se sabia que a aposentadoria do INSS ficaria mais exigente a partir de janeiro; agora o calendário chega. Quem já cumpriu todos os requisitos de qualquer regra até 31 de dezembro de 2026 mantém o direito de pedir a aposentadoria pelas condições antigas, mesmo protocolando o pedido só em 2027. \"Uma análise cuidadosa da documentação antes do pedido pode evitar perdas financeiras que vão acompanhar o aposentado por muitos anos\", alerta o advogado previdenciário David Mello, do escritório Mello e Furtado Advocacia. O que muda para quem ainda não tem direito adquirido Quem ainda não atingiu os requisitos em 2026 só poderá se aposentar nas condições de 2027, mais exigentes. O MEI com alíquota reduzida de 5% acessa a aposentadoria por idade, mas não garante, sozinho, a aposentadoria por tempo de contribuição. Publicidade A aposentadoria especial, para quem trabalha exposto a agentes nocivos, mudou neste ano após decisão do STF e segue com regras à parte das exigências gerais de 2027. A aposentadoria diferenciada dos agentes de saúde A Emenda Constitucional 140, de outubro de 2026, criou aposentadoria diferenciada para agentes comunitários de saúde e de combate a endemias, com idade mínima de 57 anos (mulheres) e 60 (homens) a partir de 2041, menor que a regra geral. A emenda também proíbe a contratação temporária ou terceirizada desses agentes, salvo em emergência de saúde pública. O ponto em aberto Nenhuma das fontes consultadas traz nota oficial do INSS ou do Ministério da Previdência com os números definitivos de 2027. Também não há data de quando o simulador do Meu INSS passa a refletir as novas regras. Até lá, quem está perto de se aposentar depende de cálculo próprio ou de orientação de terceiros para decidir se vale a pena esperar.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "INSS tem novas regras para aposentadoria a partir de agora; veja o que começa a valer – R7 Notícias",
+          "url": "https://noticias.r7.com/prisma/conta-em-dia/inss-tem-novas-regras-para-aposentadoria-a-partir-de-agora-veja-o-que-comeca-a-valer-01012027",
+          "dominio": "noticias.r7.com",
+          "data": "Fri, 01 Jan 2027 05:00:00 GMT",
+          "trecho": "Medidas de transição são um cronograma para segurados que já contribuíam antes da reforma previdenciária, em 2019 Veja Também Essas mudanças impactam trabalhadores com carteira assinada, MEIs (Microempreendedores Individuais), autônomos, trabalhadores rurais e professores, que têm regras diferentes. O que muda e passa a valer em 2027 • Regra de transição pelo sistema de pontos Nesse modelo, o trabalhador precisa somar sua idade ao tempo de contribuição para alcançar uma pontuação mínima. Os homens se aposentam ao atingir a somatória de 104 pontos e as mulheres, 94 pontos.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Salário mínimo, aposentadoria e MEI, o que muda a partir de 2027?",
+          "url": "https://www.abcdoabc.com.br/salario-minimo-aposentadoria-mei-o-muda-2027",
+          "dominio": "abcdoabc.com.br",
+          "data": "Fri, 01 Jan 2027 11:11:21 GMT",
+          "trecho": "Salário mínimo, aposentadoria e MEI, o que muda a partir de 2027? Salário mínimo sobe para R$ 1.743 - Valor diário: R$ 58,10 - Hora trabalhada: R$ 8,30 (divisor de 210 horas) - Contribuição previdenciária do MEI: sobe de R$ 81,05 para R$ 87,15 - BPC (Benefício de Prestação Continuada): passa a R$ 1.743, elevando o teto de renda familiar por pessoa (um quarto do piso) para R$ 435,75 [...] Licença-paternidade ampliada Nas empresas participantes do Programa Empresa Cidadã, o afastamento já pode chegar a 25 dias em 2027. A lei também cria o salário-paternidade — voltado a trabalhadores com carteira assinada, domésticos, autônomos e MEIs — e garante estabilidade no emprego até um mês após o fim da licença. Novas regras de aposentadoria no INSS Quem já contribuía antes da reforma da Previdência de 2019 e planeja se aposentar em 2027 precisa ficar atento ao endurecimento progressivo das regras ",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Pix vai mudar em dois mil e vinte e sete.",
+    "gancho_tela": "Pix vai mudar em *2027*?",
+    "titulo": "Pix vai mudar em 2027? O que é verdade | Giro 60",
+    "descricao": "O Banco Central programou mudanças no Pix para 2027. Veja o que é verdade sobre as novas regras.",
+    "pergunta": "Você vai usar o Pix Automático? 👇",
+    "hashtags": [
+      "pix",
+      "bancocentral",
+      "economia"
+    ],
+    "cenas": [
+      {
+        "fala": "O Banco Central programou novas regras para o Pix com um calendário de alterações para o ano de dois mil e vinte e sete. As novidades afetam boletos, contas-salário e a prevenção contra fraudes.",
+        "tela": "Novas regras do *Pix* em 2027",
+        "destaque": "Ano 2027",
+        "imagens": [
+          "smartphone banking app",
+          "digital payment screen",
+          "person looking at phone"
+        ],
+        "imagem_ia": "A close-up of a smartphone displaying a blurred banking app interface in a dimly lit room.",
+        "imagem_mostra": "Tela de celular desfocada com aplicativo de banco aberto, em ambiente interno moderno, Brasil, 2026.",
+        "imagem_evita": "Rosto de pessoas reais, cartões de crédito físicos, logotipos de bancos reais ou bandeiras.",
+        "contexto": "Calendário de mudanças programado",
+        "noticia": 1,
+        "editoria": "economia",
+        "capitulo": "O susto",
+        "imagem_prompt": "smartphone banking app"
+      },
+      {
+        "fala": "Segundo o Banco Central, a partir de um de fevereiro de dois mil e vinte e sete, entra em vigor a cobrança híbrida. Ela permite pagar o mesmo documento por código de barras de boleto ou QR Code.",
+        "tela": "Cobrança híbrida a partir de *fevereiro*",
+        "destaque": "1 de fevereiro",
+        "imagens": [
+          "qr code scanner",
+          "bar code reader",
+          "financial calendar"
+        ],
+        "imagem_ia": "A graphic representation of a digital calendar with glowing checkmarks on a dark background.",
+        "imagem_mostra": "Calendário digital minimalista com marcações de datas, em tom neutro, Brasil, 2026.",
+        "imagem_evita": "Pessoas comemorando, rostos visíveis, documentos de identidade reais.",
+        "contexto": "Início da cobrança híbrida",
+        "noticia": 1,
+        "editoria": "economia",
+        "capitulo": "A explicação",
+        "imagem_prompt": "qr code scanner"
+      },
+      {
+        "fala": "Em um de julho, o Pix Automático poderá ser usado a partir de contas-salário para contas recorrentes. A oferta de empréstimos durante um Pix também vai exigir autorização prévia e intervalo mínimo de vinte e quatro horas.",
+        "tela": "Pix automático e *empréstimos* com regras",
+        "destaque": "24 horas",
+        "imagens": [
+          "bank vault door",
+          "security shield graphic",
+          "loan agreement document"
+        ],
+        "imagem_ia": "An abstract digital lock icon floating above a glowing circuit board representing financial security.",
+        "imagem_mostra": "Ícone digital de segurança e cadeado sobre fundo tecnológico azul, Brasil, 2026.",
+        "imagem_evita": "Dinheiro em espécie, notas de real, rostos humanos, logotipos institucionais.",
+        "contexto": "Intervalo mínimo para oferta",
+        "noticia": 1,
+        "editoria": "economia",
+        "capitulo": "Até onde vai",
+        "imagem_prompt": "bank vault door"
+      },
+      {
+        "fala": "Algumas regras dependem de implementação gradual pelos bancos ou de cronogramas específicos ao longo do ano. O uso de transferências Pix comuns continua proibido nas contas-salário.",
+        "tela": "O que *muda* para quem usa",
+        "destaque": "Implementação gradual",
+        "imagens": [
+          "smartphone notification",
+          "secure connection icon",
+          "digital wallet app"
+        ],
+        "imagem_ia": "A smartphone screen showing a success checkmark notification with soft ambient lighting.",
+        "imagem_mostra": "Notificação de sucesso em tela de celular moderna, ambiente interno, Brasil, 2026.",
+        "imagem_evita": "Pessoas reais, cartões de crédito reais, marcas comerciais.",
+        "contexto": "Cronograma de adoção pelos bancos",
+        "noticia": 1,
+        "editoria": "economia",
+        "capitulo": "O que muda",
+        "imagem_prompt": "smartphone notification"
+      }
+    ],
+    "fechamento_fala": "Manda esse vídeo pra quem recebeu essa história. E segue o Giro 60.",
+    "fechamento_tela": "Manda pra quem *recebeu*",
+    "serie": "Checagem do viral",
+    "formato": "viral"
+  },
+  "duracao_estimada": 65,
+  "alertas": [
+    "duração estimada de 65 s, fora da faixa de 70 a 110 s"
+  ],
+  "historico": [
+    {
+      "ts": "2027-01-02T13:37:15.005Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2027-01-02T13:38:52.599Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- detalhe "
+    },
+    {
+      "ts": "2027-01-02T13:39:43.921Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- revisor:"
+    },
+    {
+      "ts": "2027-01-02T13:39:53.797Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2027-01-02T13:39:53.800Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2027-01-02T13:39:53.801Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: título: O título promete checagem de boato ao usar a expressão 'O que é verdade', mas os fatos trazem apenas regras oficiais confirmadas sem nenhum boato associado; remova a dúvida do título para refl"
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): duração estimada de 65 s, fora da faixa de 70 a 110 s",
+      "ficou assim (forma, não conteúdo): revisor: título: O título promete checagem de boato ao usar a expressão 'O que é verdade', mas os fatos trazem apenas regras oficiais confirmadas sem nenhum boato associado; remova a dúvida do título para refl"
+    ],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (4 problemas)",
+      "ajustar (2 problemas)",
+      "aprovar"
+    ],
+    "em": "2027-01-02T13:39:53.797Z"
+  },
+  "versao": 3,
+  "redator": {
+    "corrigiu": [],
+    "recusou": [],
+    "barrou": [],
+    "avisos": [],
+    "em": "2027-01-02T13:39:53.797Z",
+    "vez": 1
+  },
+  "aprovada_em": "2027-01-02T13:39:53.800Z",
+  "producao_pedida": "2027-01-02T13:39:53.800Z"
+}
