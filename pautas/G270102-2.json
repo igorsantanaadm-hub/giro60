@@ -491,6 +491,10 @@
     {
       "ts": "2027-01-02T13:39:53.801Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2027-01-02T13:57:12.154Z",
+      "acao": "revisor: refazer vídeo (curto demais: 53.9 s)"
     }
   ],
   "descartes_edicao": 0,
@@ -523,5 +527,16 @@
     "vez": 1
   },
   "aprovada_em": "2027-01-02T13:39:53.800Z",
-  "producao_pedida": "2027-01-02T13:39:53.800Z"
+  "producao_pedida": "2027-01-02T13:57:12.154Z",
+  "estilo": "pecas3d",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "curto demais: 53.9 s"
+    ],
+    "trocas": [],
+    "sem_imagem": []
+  },
+  "imagens_refazer": [],
+  "imagens_recusadas": []
 }
