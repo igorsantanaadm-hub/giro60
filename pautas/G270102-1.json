@@ -1,7 +1,7 @@
 {
   "id": "G270102-1",
   "criada_em": "2027-01-02T08:37:22.893Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "categoria": "giro",
   "edicao": {
     "nome": "manhã",
@@ -869,6 +869,18 @@
     {
       "ts": "2027-01-02T08:39:51.935Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2027-01-02T08:43:05.318Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2027-01-02T08:43:05.322Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2027-01-02T08:43:05.323Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "descartes_edicao": 0,
@@ -896,5 +908,51 @@
     "vez": 1
   },
   "aprovada_em": "2027-01-02T08:39:51.934Z",
-  "producao_pedida": "2027-01-02T08:39:51.934Z"
+  "producao_pedida": "2027-01-02T08:39:51.934Z",
+  "estilo": "natural",
+  "video": {
+    "produzido_em": "2027-01-02T08:43:05.318Z",
+    "duracao": 41.4,
+    "tamanho_mb": 3.5,
+    "file_id": "BAACAgEAAxkDAAIBkms4uJjykD5PZgzJ8zq4yMuwi2SNAAITCwACVYHIRSuYGuinTBbpPQQ",
+    "telegram_msg": 402,
+    "prompts": [],
+    "minutos_producao": 1.9,
+    "voz": "Gemini (Charon)",
+    "trilha": {
+      "arquivo": "propria-documentario.mp3",
+      "id": "propria-documentario",
+      "titulo": "Documentário — piano de feltro e cordas, sem bateria forte (80 bpm)",
+      "autor": "Robô Jararaca (ferramentas/compor.py)",
+      "licenca": "própria",
+      "fonte": "composta por código, sem amostras de terceiros; copiada do Jararaca (mesmo dono)",
+      "adicionada_em": "2026-11-24T00:00:00.000Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "versao": 1,
+    "imagens": [
+      [],
+      [],
+      [
+        {
+          "id": "tema:openverse:59486b7c-733d-41dc-b54f-231ba7914e6f",
+          "banco": "temas",
+          "credito": "Senado Federal / CC BY 2.0",
+          "ia": false,
+          "video": false,
+          "do_acervo": false
+        }
+      ]
+    ],
+    "creditos": [
+      "Senado Federal / CC BY 2.0"
+    ],
+    "aprovado_em": "2027-01-02T08:43:05.322Z"
+  },
+  "mensagens": [
+    402
+  ],
+  "revisor_agendar": "2027-01-02T08:43:05.323Z"
 }
