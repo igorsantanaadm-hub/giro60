@@ -409,3 +409,4 @@
 {"video_id":"G270102-1","data":"2027-01-02T10:30:57.054Z","status":"publicado","rede":"youtube","url":"https://youtu.be/MtrdQGjDd64","via":"youtube_api","titulo":"Licença-paternidade passa a dez dias no Brasil | Giro 60"}
 {"video_id":"G270102-2","data":"2027-01-02T13:59:44.265Z","status":"aguardando_aprovacao","categoria":"viral","duracao":52.958333,"gancho":"Pix vai mudar em dois mil e vinte e sete.","titulo":"Pix vai mudar em 2027? O que é verdade | Giro 60","cenas":4,"imagens":0,"minutos_producao":1.4,"trilha":"propria-pulso.mp3"}
 {"video_id":"G270102-2","data":"2027-01-02T13:59:44.267Z","status":"aprovado","titulo":"Pix vai mudar em 2027? O que é verdade | Giro 60","duracao":52.958333,"edicao":"checagem do viral"}
+{"video_id":"G270102-2","data":"2027-01-02T14:00:45.185Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2027-01-02T15:30:00.000Z","titulo":"Pix vai mudar em 2027? O que é verdade | Giro 60"}

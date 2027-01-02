@@ -507,6 +507,14 @@
     {
       "ts": "2027-01-02T13:59:44.268Z",
       "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2027-01-02T14:00:09.745Z",
+      "acao": "agendado para 2027-01-02T15:30:00.000Z"
+    },
+    {
+      "ts": "2027-01-02T14:00:45.185Z",
+      "acao": "tiktok agendado pelo Buffer"
     }
   ],
   "descartes_edicao": 0,
@@ -586,5 +594,16 @@
   "mensagens": [
     404
   ],
-  "revisor_agendar": "2027-01-02T13:59:44.268Z"
+  "agendado": "2027-01-02T15:30:00.000Z",
+  "youtube_pendente": {
+    "quando": "2027-01-02T15:30:00.000Z"
+  },
+  "buffer_auto": {
+    "tiktok": {
+      "id": "6b39030785d68a419cd060a1",
+      "quando": "2027-01-02T15:30:00.000Z",
+      "conta": "canalgiro60",
+      "criado_em": "2027-01-02T14:00:45.185Z"
+    }
+  }
 }
