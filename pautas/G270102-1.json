@@ -1,0 +1,900 @@
+{
+  "id": "G270102-1",
+  "criada_em": "2027-01-02T08:37:22.893Z",
+  "status": "aprovada",
+  "categoria": "giro",
+  "edicao": {
+    "nome": "manhã",
+    "texto": "07:30",
+    "publicar_em": "2027-01-02T10:30:00.000Z",
+    "largada": "2027-01-02T08:37:00.000Z",
+    "atrasada": false
+  },
+  "vence_em": "2027-01-02T17:37:22.893Z",
+  "tema": "Licença-paternidade passa de cinco para dez dias · Cidades globais preparam estratégias para enfrentar ondas de calor · Governo prevê incentivo financeiro via Pix para pequenos empreendedores · Congresso deixa pautas como inteligência artificial para este ano",
+  "noticias": [
+    {
+      "manchete": "Licença-paternidade passa de cinco para dez dias a partir desta sexta",
+      "veiculo": "G1",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWU5VaHdRM2FBelZXRzcxS240S2t1aWJPX2NKbTdDV0N6S01MVW5ieUdBeXAxXzVjeTloSFlvWll2NWZFQ3hQN3E0YXBmeXJFenppN2ZUd3d0NFVHZUlEYnFJNnNtbDBqTkdXdEJvLVBxT0IyRG1reXJESU4yZDc0VTNMUWstaHRicXFqbDNibzZ6S0ppUFdGZWUyZUZ3U3NLZXRSR1VRLS12UHhaeVBLRkNqTXZ2ZG5xZjJSdTNmc0V2cWJJSWRZeG9ZSdIB2gFBVV95cUxOX3dkRm5NSV9MLVR4Y2hqQk1uRjNfYXUtYWljUlJyZXpoTU5CaEViblZBME5oV1dEZENEVW14MDNUWnlLS2EySS1NMTNZNUxnWFpJZDc0bWh0aDRzYms5V2I5M1JQZWh4em5IcFV6QW5SbG1RcWVUS1BneTFKZjg3UkNHSC14ZlU4UWx6NWo4cWd1TURUYk90aERJZmZseUltRXRKRE5GT2haUkNDbUhqNWk2QURtZUhneVpUOGg3c1ZqeFhXckU1VU9ZYmFHRmduUy0tblRVNkN0UQ?oc=5",
+      "assunto": "Licença-paternidade passa de cinco para dez dias",
+      "editoria": "economia",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "A licença-paternidade passa de cinco para dez dias a partir de 1º de janeiro de 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "independentes": 8,
+            "oficial": false,
+            "veiculos": [
+              "amazoniaonline.com.br",
+              "furacaodenoticias.com",
+              "fabiolemosleite.com",
+              "modusconsultoria.com.br",
+              "revistacenarium.com.br",
+              "g1",
+              "Agência Brasil",
+              "R7",
+              "clicrbs.com.br"
+            ],
+            "reconhecidos": 4
+          },
+          {
+            "texto": "A ampliação foi estabelecida pela Lei nº 15.371/2026, prevendo novos aumentos para os anos seguintes.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "independentes": 5,
+            "oficial": false,
+            "veiculos": [
+              "amazoniaonline.com.br",
+              "furacaodenoticias.com",
+              "fabiolemosleite.com",
+              "modusconsultoria.com.br",
+              "revistacenarium.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "A licença-paternidade passa de cinco para dez dias a partir de 1º de janeiro de 2027, conforme estabelecido pela Lei nº 15.371/2026.",
+        "ressalvas": "",
+        "lados": "",
+        "data_do_fato": "01/01/2027",
+        "veredito": "PASSA",
+        "motivo": "Fato recente, confirmado por multiplas matérias e fontes oficiais citadas nos textos.",
+        "ajustes": [
+          "rebaixei \"A ampliação foi estabelecida pela Lei nº 15.371/20…\" (só 0 veículo reconhecido entre amazoniaonline.com.br, furacaodenoticias.com, fabiolemosleite.com, modusconsultoria.com.br, revistacenarium.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Licença-paternidade aumenta para 10 dias em 2027 e Justiça do Trabalho",
+          "url": "https://amazoniaonline.com.br/brasil/licenca-paternidade-2027-justica-trabalho",
+          "dominio": "amazoniaonline.com.br",
+          "data": "Wed, 30 Dec 2026 15:27:46 GMT",
+          "trecho": "Lei 15.371/2026 amplia período de afastamento e cria estabilidade, indenizações e regras para casais homoafetivos Lei nº 15.371/2026, regulamentada pelo Decreto nº 13.213/2026, entra em vigor em 1º de janeiro de 2027, ampliando a licença-paternidade. A medida eleva o período inicial de afastamento de cinco para dez dias, passando a ser obrigatório para trabalhadores regidos pela CLT. A partir de 2027, o período de afastamento passa de cinco para dez dias consecutivos; em 2028, aumenta para quinze dias; e em 2029, atinge vinte dias. A progressão será aplicada a partir de 1º de janeiro de cada ano.",
+          "completo": "Imagem de um bebê recém nascido, de pele clara, no braço de um homem, que não aparece o rosto, apenas uma camisa cinza Licença-paternidade passa a 10 dias em 2027 e Justiça do Trabalho assume fiscalização Lei 15.371/2026 amplia período de afastamento e cria estabilidade, indenizações e regras para casais homoafetivos Ouça esta notícia Preparando a leitura… Lei nº 15.371/2026 , regulamentada pelo Decreto nº 13.213/2026, entra em vigor em 1º de janeiro de 2027, ampliando a licença-paternidade. A medida eleva o período inicial de afastamento de cinco para dez dias, passando a ser obrigatório para trabalhadores regidos pela CLT. A partir de 2027, o período de afastamento passa de cinco para dez dias consecutivos; em 2028, aumenta para quinze dias; e em 2029, atinge vinte dias. A progressão será aplicada a partir de 1º de janeiro de cada ano. Em caso de falecimento da mãe, o pai tem direito à licença-maternidade integral de 120 dias, equiparada à da mãe. A norma garante igualdade de tratamento em situações de luto. Impactos diretos na Justiça do Trabalho A nova estabilidade provisória garante ao trabalhador proteção contra demissão arbitrária desde o início da licença até 30 dias após o retorno. Caso a demissão ocorra, o empregado pode pleitear reintegração ou indenização substitutiva. A demissão obstativa, praticada para impedir o gozo da licença, gera indenização em dobro equivalente à remuneração do período de afastamento. O cálculo inclui salários, benefícios e demais parcelas. Para empregados sob o regime CLT, o aviso prévio de 30 dias deve ser comunicado ao empregador; o trabalhador pode ainda emendar férias logo após a licença, respeitando o mesmo prazo. A regra exclui casos de parto prematuro, quando o afastamento é imediato. O exercício de atividade remunerada durante a licença suspende o benefício, e o direito pode ser revogado em casos comprovados de violência doméstica ou abandono material. Casais homoafetivos têm assegurado o direito de usufruir licença-maternidade de 120 dias e licença-paternidade, reduzindo a necessidade de judicialização para reconhecimento de paternidade. A medida também se aplica a pais adotivos e guardiões judiciais. Reação da comunidade médica A Sociedade Brasileira de Pediatria (SBP) enviou carta aberta pedindo que a licença-paternidade seja estendida a 30 a 60 dias, argumento baseado em evidências científicas que apontam benefícios à saúde infantil. Estudos citados pela SBP indicam que a presença paterna nas primeiras semanas favorece o aleitamento materno e o desenvolvimento neurocognitivo dos bebês. O documento também destaca que diversos países já adotam modelos de licença parental compartilhada, permitindo divisão flexível do tempo de cuidado entre mães e pais. Fonte / Com informações: trt8.jus.br O que você achou desta notícia? ✓ Obrigado por participar! Sua reação foi registrada. Não foi possível registrar sua reação. Tente novamente. 🔒 Privacidade: este recurso não solicita nem armazena dados pessoais. Registramos apenas totais agregados de reações. Sua escolha fica salva somente neste navegador para evitar votos repetidos. Avise a nossa equipe. Use este espaço apenas para comunicar erros nesta matéria.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Licença-paternidade passa a dez dias a partir de janeiro de 2027 - Portal Furacão de Notícias",
+          "url": "https://furacaodenoticias.com/licenca-paternidade-10-dias-2027",
+          "dominio": "furacaodenoticias.com",
+          "data": "Tue, 29 Dec 2026 15:17:58 GMT",
+          "trecho": "A licença-paternidade será ampliada de cinco para dez dias a partir de 1º de janeiro de 2027. A mudança vale para trabalhadores que se tornarem pais por nascimento, adoção ou obtenção de guarda judicial para fins de adoção, conforme a Lei nº 15.371/2026. A ampliação será gradual: o período de afastamento deverá chegar a 15 dias em 2028 e a até 20 dias em 2029, condicionado ao cumprimento da meta fiscal estabelecida pelo governo federal. [...] Veja o calendário de ampliação da licença-paternidade Ano Período de afastamento --- --- 2026 5 dias 2027 10 dias 2028 15 dias 2029 20 dias",
+          "completo": "A licença-paternidade será ampliada de cinco para dez dias a partir de 1º de janeiro de 2027. A mudança vale para trabalhadores que se tornarem pais por nascimento, adoção ou obtenção de guarda judicial para fins de adoção, conforme a Lei nº 15.371/2026. A ampliação será gradual: o período de afastamento deverá chegar a 15 dias em 2028 e a até 20 dias em 2029, condicionado ao cumprimento da meta fiscal estabelecida pelo governo federal. A legislação também institui o salário-paternidade, benefício previdenciário destinado a garantir renda durante o período de afastamento. As novas regras abrangem diferentes categorias de segurados da Previdência Social, não apenas trabalhadores com carteira assinada. Quem terá direito ao salário-paternidade? A nova legislação amplia a proteção previdenciária para diferentes categorias de trabalhadores. Segundo o INSS, poderão ter direito ao benefício: - Trabalhadores com carteira assinada; - Empregados domésticos; - Trabalhadores avulsos; - Autônomos e microempreendedores individuais (MEIs); - Trabalhadores rurais enquadrados como segurados especiais; - Segurados facultativos; - Desempregados que ainda mantenham a qualidade de segurado da Previdência Social. O benefício não exige período mínimo de contribuições, mas é necessário manter a qualidade de segurado do INSS. Como será feito o pagamento? Para trabalhadores com carteira assinada, o pagamento será realizado pela empresa, que poderá solicitar o reembolso à Previdência Social. Em outras categorias, o valor será pago diretamente pelo INSS. O cálculo varia conforme o tipo de segurado. Para empregados com carteira assinada, corresponde à remuneração integral, proporcional ao período de afastamento. Para autônomos, MEIs e segurados facultativos, o valor considera as contribuições previdenciárias. O pedido poderá ser feito pelo site ou aplicativo Meu INSS ou pela Central Telefônica 135. Entre os documentos exigidos estão a certidão de nascimento, o termo de adoção ou o documento de guarda judicial para fins de adoção. Trabalhador terá estabilidade após a licença A Lei nº 15.371/2026 também estabelece proteção contra demissão arbitrária ou sem justa causa desde o início da licença-paternidade até um mês depois do encerramento do afastamento. A legislação determina ainda que, nos casos de nascimento ou adoção de criança ou adolescente com deficiência, o período da licença será ampliado em um terço. Veja o calendário de ampliação da licença-paternidade Ano Período de afastamento --- --- 2026 5 dias 2027 10 dias 2028 15 dias 2029 20 dias \\ A ampliação para 20 dias depende do cumprimento da meta fiscal prevista na legislação. Caso a condição não seja alcançada, a implementação será adiada. A nova regra entra em vigor em 1º de janeiro de 2027 e representa uma mudança na legislação trabalhista e previdenciária brasileira, ampliando o período de afastamento e estabelecendo uma fonte de renda específica para os pais durante os primeiros dias de cuidado com os filhos.",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Licença-paternidade passa de 5 para 10 dias a partir de janeiro de 2027",
+          "url": "https://www.fabiolemosleite.com/2026/12/licenca-paternidade-passa-de-5-para-10.html",
+          "dominio": "fabiolemosleite.com",
+          "data": "Tue, 29 Dec 2026 18:15:00 GMT",
+          "trecho": "Foto: reprodução / A licença-paternidade passará de cinco para dez dias em todo o Brasil a partir da próxima sexta-feira (1º). A ampliação foi estabelecida pela Lei nº 15.371, sancionada em março de 2026, que prevê o aumento gradual do benefício até chegar a 20 dias em 2029. Com a mudança, os pais terão mais dias de afastamento remunerado para acompanhar os primeiros momentos de vida dos filhos, sem prejuízo da remuneração. [...] O direito também contempla casos de adoção e de obtenção de guarda judicial para fins de adoção. Outra novidade é a criação do chamado salário-paternidade, que incorpora o benefício às regras da Previdência Social e amplia o acesso dos trabalhadores ao afastamento remunerado. Quando a licença-paternidade chegará a 20 dias? O aumento será realizado em etapas, conforme o calendário previsto na nova legislação:",
+          "completo": "Foto: reprodução / A licença-paternidade passará de cinco para dez dias em todo o Brasil a partir da próxima sexta-feira (1º). A ampliação foi estabelecida pela Lei nº 15.371, sancionada em março de 2026, que prevê o aumento gradual do benefício até chegar a 20 dias em 2029. Com a mudança, os pais terão mais dias de afastamento remunerado para acompanhar os primeiros momentos de vida dos filhos, sem prejuízo da remuneração. O direito também contempla casos de adoção e de obtenção de guarda judicial para fins de adoção. Outra novidade é a criação do chamado salário-paternidade, que incorpora o benefício às regras da Previdência Social e amplia o acesso dos trabalhadores ao afastamento remunerado. Quando a licença-paternidade chegará a 20 dias? O aumento será realizado em etapas, conforme o calendário previsto na nova legislação: - 1º de janeiro de 2027: 10 dias de licença; - 1º de janeiro de 2028: 15 dias de licença; - 1º de janeiro de 2029: 20 dias de licença. A legislação estabelece, porém, que a ampliação para 20 dias está condicionada ao cumprimento das metas fiscais previstas na norma. Quem tem direito à licença-paternidade? A legislação assegura o afastamento aos trabalhadores em razão do nascimento de um filho, da adoção ou da obtenção de guarda judicial para fins de adoção de crianças e adolescentes. A nova lei também amplia o acesso ao benefício para trabalhadores que não atuam pelo regime de carteira assinada. Entre os contemplados estão: - Trabalhadores autônomos; - Empregados domésticos; - Microempreendedores individuais (MEIs); - Demais segurados do INSS. Outras mudanças previstas na legislação A nova lei estabelece garantias adicionais aos trabalhadores, incluindo estabilidade no emprego. A proteção proíbe a demissão sem justa causa desde o início da licença até um mês após o encerramento do afastamento. Outra regra determina que o empregado comunique à empresa, com pelo menos 30 dias de antecedência, a previsão do período de afastamento. Caso o parto seja antecipado, o afastamento deverá ocorrer imediatamente. Nos casos de nascimento ou adoção de crianças e adolescentes com deficiência, a licença terá acréscimo de um terço. A legislação também prevê a prorrogação do prazo de afastamento pelo período correspondente à internação quando a mãe ou o recém-nascido precisar permanecer hospitalizado por complicações relacionadas ao parto.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Licença-paternidade dobra para 10 dias em janeiro e cria salário-paternidade com reembolso do INSS | Modus",
+          "url": "https://www.modusconsultoria.com.br/blog/licenca-paternidade-10-dias-salario-paternidade-2027",
+          "dominio": "modusconsultoria.com.br",
+          "data": "Sun, 27 Dec 2026 00:00:00 GMT",
+          "trecho": "Licença-paternidade dobra para 10 dias em janeiro e cria salário-paternidade com reembolso do INSS A partir de 1º de janeiro de 2027, a licença-paternidade deixa de ser de cinco dias e passa para dez dias. A mudança está na Lei nº 15.371, de 31 de março de 2026, que também cria o salário-paternidade como benefício da Previdência Social. [...] Como funciona na folha e no INSS Até 31 de dezembro de 2026, os cinco dias de licença-paternidade saem do caixa do empregador, sem devolução pela Previdência. Com a Lei nº 15.371/2026, o salário-paternidade vira benefício previdenciário, equivalente à remuneração integral proporcional aos dias de afastamento.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Novas leis em 2027: veja o que muda nos direitos, impostos e serviços públicos",
+          "url": "https://revistacenarium.com.br/novas-leis-em-2027-veja-o-que-muda-nos-direitos-impostos-e-servicos-publicos",
+          "dominio": "revistacenarium.com.br",
+          "data": "Fri, 01 Jan 2027 11:00:00 GMT",
+          "trecho": "A licença-paternidade passa de cinco para dez dias a partir de 1º de janeiro, conforme a Lei nº 15.371/2026. O prazo sobe para 15 dias em 2028 e pode chegar a 20 dias em 2029, se a meta fiscal for cumprida. A lei também cria o salário-paternidade, benefício pago pelo INSS durante o afastamento, nos mesmos moldes do salário-maternidade.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Licença-paternidade passa de cinco para dez dias a partir desta sexta",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWU5VaHdRM2FBelZXRzcxS240S2t1aWJPX2NKbTdDV0N6S01MVW5ieUdBeXAxXzVjeTloSFlvWll2NWZFQ3hQN3E0YXBmeXJFenppN2ZUd3d0NFVHZUlEYnFJNnNtbDBqTkdXdEJvLVBxT0IyRG1reXJESU4yZDc0VTNMUWstaHRicXFqbDNibzZ6S0ppUFdGZWUyZUZ3U3NLZXRSR1VRLS12UHhaeVBLRkNqTXZ2ZG5xZjJSdTNmc0V2cWJJSWRZeG9ZSdIB2gFBVV95cUxOX3dkRm5NSV9MLVR4Y2hqQk1uRjNfYXUtYWljUlJyZXpoTU5CaEViblZBME5oV1dEZENEVW14MDNUWnlLS2EySS1NMTNZNUxnWFpJZDc0bWh0aDRzYms5V2I5M1JQZWh4em5IcFV6QW5SbG1RcWVUS1BneTFKZjg3UkNHSC14ZlU4UWx6NWo4cWd1TURUYk90aERJZmZseUltRXRKRE5GT2haUkNDbUhqNWk2QURtZUhneVpUOGg3c1ZqeFhXckU1VU9ZYmFHRmduUy0tblRVNkN0UQ?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2027-01-02",
+          "trecho": "Licença-paternidade passa de cinco para dez dias a partir desta sexta",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Licença-paternidade passa de cinco para dez dias em 2027",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQndsZmhPVW1acl96aGNzREotOVNxWDhfSHlLcmUzNmRiOWFRMDBac3JFNS1Edi02czl4Mnk3SlY2aFpTTlBTT0I3aWd5RjV2Slo3VXJCbWhFaGpMN21UNFdkdjN5SU94ckZ1T0NTM1F1dlRQUG1CUHdZRW1IbGYyaFZEZFBDMWxDMmpPTTV5aVoyTi1Zazd4a3FIUmpSc2dCWVVCZi1EOE5MTlFPNDNGLWVJSWhXX3FPQVhoQlNFaDJ6TWVZMUp0RkFUdEJhdG8?oc=5",
+          "dominio": "agenciabrasil.ebc.com.br",
+          "data": "2027-01-01",
+          "trecho": "Licença-paternidade passa de cinco para dez dias em 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Licença-paternidade passa de cinco para dez dias a partir desta sexta (1º)",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQS2dITGgyQTVnbXRsUkhCZFc3bkNLV0FyTl8yZ0NtbnBqNWYyXzBNRVB2QjVqYU1FaUtNRUtPTjVUbzY1OWJKZXBnNkdhM2VpVHhVVUNRS05VUHVqMk9iU2l6ZlQ3Ui1hQTc2SlU3RG1NQ21wQkJoalUzb0wxN1J2dXZBdHROMUV1clJKMXNORFBianNvUTFyVThibWxyejFvZERSVFh1MzZTNXMtbFNnUnA0RUJsMWk3aURFbFA2cU1rVVdvM2lNNXJqak1zQQ?oc=5",
+          "dominio": "noticias.r7.com",
+          "data": "2027-01-01",
+          "trecho": "Licença-paternidade passa de cinco para dez dias a partir desta sexta (1º)",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Licença-paternidade de 10 dias começa a valer nesta sexta-feira; veja quando chegará a 20",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOVEZNYXExUkVwM29menZOeDhrSVEwd3huUHBycFJHVnpJNHZjRnM0YjZPSUwtbmI1QnFxX21tRTNlQVlqSjNWQzBLQnU4U1RkV1dVTEpwaFNDQnRhWXFZbTg3Q0xTSHJEWldmbVFxWWN2MmJaQkt2djI0ZF9FdHVpQVpfNDE1dWFUWXQ4RWVseUR4eGJ0aUZiamdiODN0ajJoQ3hZQzBQS3ZnX1RUaW8xMEkwVC1PWjE2VkdTbzl6WlNEaEFXZG5Rdm9pdkNhcUF4NDd6WDV0ZjczTHJmRVJ3d195bWtUY0xEM0pSSkJmYXVjUFQwYk5HenNrMmtlb1hUcy1EYzVaNS1fcjQwR3c?oc=5",
+          "dominio": "gauchazh.clicrbs.com.br",
+          "data": "2027-01-01",
+          "trecho": "Licença-paternidade de 10 dias começa a valer nesta sexta-feira; veja quando chegará a 20",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 4
+    },
+    {
+      "manchete": "Pix MEI: governo prevê incentivo de até R$ 5 mil para pequenos empreendedores",
+      "veiculo": "ICL Notícias",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nN1R6NGZ3dUR4aGJqcWYzdGo2ai1hUUNqMWtnc1h1ZjFOa3Vidk5yTHhGRDh1UG1HYmRkTVVtOXJhT3E3NXJrRXRERW1FUV9hTS1ranN2TDlMYy1PVHVMcE9CVnlLLU51Qy0zYzRvbUdiX1Qt?oc=5",
+      "assunto": "Governo prevê incentivo financeiro via Pix para pequenos empreendedores",
+      "editoria": "economia",
+      "nota": 9,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O governo federal prepara o programa Pix MEI, que prevê um incentivo financeiro de até R$ 5 mil para pequenos empreendedores a fundo perdido.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "independentes": 9,
+            "oficial": false,
+            "veiculos": [
+              "aciara.com.br",
+              "g1",
+              "xvcuritiba.com.br",
+              "abcdoabc.com.br",
+              "radardareformatributaria.com",
+              "iclnoticias.com.br",
+              "guairanews.com",
+              "bntonline.com.br",
+              "plantaobrasil.net"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "O programa Pix MEI ainda está em fase de elaboração e estruturação, dependendo de orçamento e definições do governo.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              1,
+              3
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "aciara.com.br",
+              "xvcuritiba.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "A iniciativa pretende atender no máximo 1 milhão de pessoas no período de 2027 a 2030, com prioridade para mulheres e MEIs com faturamento de até R$ 40.500.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "xvcuritiba.com.br",
+              "radardareformatributaria.com"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O governo federal prepara o programa Pix MEI, que prevê um incentivo financeiro de até R$ 5 mil a fundo perdido para pequenos empreendedores.",
+        "ressalvas": "O programa ainda está em fase de elaboração, dependendo de orçamento e estruturação, sem data definida para início de pagamentos ou inscrições.",
+        "lados": "",
+        "data_do_fato": "30/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado por várias fontes confiáveis e matérias recentes, cumprindo os critérios exigidos.",
+        "ajustes": [
+          "rebaixei \"O programa Pix MEI ainda está em fase de elaboraçã…\" (só 0 veículo reconhecido entre aciara.com.br, xvcuritiba.com.br)",
+          "rebaixei \"A iniciativa pretende atender no máximo 1 milhão d…\" (só 0 veículo reconhecido entre xvcuritiba.com.br, radardareformatributaria.com)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "MEI passa a ter novas regras e perdão de dívidas a partir de 2027 - Associação Comercial e Industrial de Araçatuba",
+          "url": "https://aciara.com.br/mei-passa-ter-novas-regras-perdao-de-dividas-partir-de-2027",
+          "dominio": "aciara.com.br",
+          "data": "Wed, 30 Dec 2026 09:15:14 GMT",
+          "trecho": "MEI passa a ter novas regras e perdão de dívidas a partir de 2027 PixMEI prevê recursos de até R$ 5 mil Além das mudanças previstas em lei, o governo prepara um programa de incentivo financeiro que poderá oferecer até R$ 5 mil aos microempreendedores para investir em seus negócios. Chamado PixMEI, o programa prevê a concessão de recursos que não precisarão ser devolvidos. A iniciativa, porém, ainda está em fase de elaboração, de modo que seu formato final depende de definições futuras do governo federal.",
+          "completo": "MEI passa a ter novas regras e perdão de dívidas a partir de 2027 MEI terá novas regras e perdão de dívidas a partir de 2027 Crédito: G1 Os microempreendedores individuais (MEIs) passam a ter novas regras a partir de 1º de janeiro de 2027, com aumento do limite anual de faturamento, possibilidade de contratar mais funcionários em determinadas atividades e perdão de algumas dívidas com o governo federal. As mudanças integram o Prospera MEI, pacote lançado pelo governo federal para reduzir o endividamento e estimular o crescimento dos pequenos negócios. Novas regras começam em 1º de janeiro As alterações entram em vigor no primeiro dia de 2027 e alcançam três frentes. A primeira é a elevação do limite anual de faturamento da categoria. A segunda autoriza a contratação de mais funcionários em determinadas atividades. A terceira prevê o perdão de algumas dívidas com o governo federal. O Prospera MEI foi lançado com três objetivos: reduzir o endividamento, estimular o crescimento dos pequenos negócios e ampliar as oportunidades de venda de produtos e serviços ao poder público. O pacote reúne, assim, ações voltadas ao passivo dos empreendedores, à expansão das empresas e ao acesso a compradores públicos. Para o comércio e os prestadores de serviços de menor porte, trata-se de um conjunto de medidas que mexe tanto com o caixa quanto com a estrutura do negócio. Quantos MEIs podem ser beneficiados Segundo o Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte, o Brasil tem cerca de 17,6 milhões de MEIs cadastrados. Desse universo, o perdão das dívidas poderá beneficiar mais de 3,6 milhões de microempreendedores, de acordo com estimativas do governo federal. Os números mostram que a medida de alívio financeiro atinge uma parcela da categoria, enquanto as demais mudanças valem para o conjunto dos microempreendedores. Como funciona o perdão das dívidas Uma das principais medidas do pacote é o perdão de dívidas federais dos microempreendedores individuais. Pelas regras da nova lei, as dívidas do MEI referentes às contribuições ao INSS, com vencimento até 13 de outubro de 2026, serão integralmente perdoadas. O critério, portanto, é a data de vencimento do débito. O perdão inclui o valor original da dívida, os juros, as multas e os encargos legais. Ou seja, não se limita ao principal, mas abrange também os acréscimos que costumam elevar o saldo devedor ao longo do tempo. A medida vale tanto para débitos inscritos na Dívida Ativa da União, cobrados pela Procuradoria-Geral da Fazenda Nacional (PGFN), quanto para aqueles ainda administrados pela Receita Federal. O benefício também vale para as dívidas previstas na lei que já tenham sido parceladas ou negociadas. Dessa forma, o empreendedor que firmou acordo para quitar o débito em prestações não fica excluído da regra apenas por ter renegociado a pendência. Tributos estaduais e municipais seguem cobrados O perdão, porém, não abrange todos os tributos pagos pelo MEI. Os débitos referentes ao Imposto sobre Circulação de Mercadorias e Serviços (ICMS), de competência estadual, e ao Imposto sobre Serviços (ISS), de competência municipal, continuarão sendo cobrados normalmente. Na prática, o alívio se restringe às contribuições ao INSS descritas na lei, e pendências com os fiscos estadual e municipal permanecem sujeitas à cobrança. PixMEI prevê recursos de até R$ 5 mil Além das mudanças previstas em lei, o governo prepara um programa de incentivo financeiro que poderá oferecer até R$ 5 mil aos microempreendedores para investir em seus negócios. Chamado PixMEI, o programa prevê a concessão de recursos que não precisarão ser devolvidos. A iniciativa, porém, ainda está em fase de elaboração, de modo que seu formato final depende de definições futuras do governo federal. Datas e condições a observar Para o microempreendedor, o calendário se resume a dois marcos já definidos. O primeiro é 1º de janeiro de 2027, quando as novas regras sobre limite de faturamento, contratação de funcionários e perdão de dívidas passam a valer. O segundo é 13 de outubro de 2026, data-limite de vencimento das contribuições ao INSS contempladas pelo perdão. Quanto ao PixMEI, o programa segue em elaboração e, por enquanto, não faz parte das regras em vigor.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "MEI em 2027: veja o que muda no faturamento, dívidas e mais | G1",
+          "url": "https://g1.globo.com/empreendedorismo/noticia/2026/12/30/tudo-o-que-muda-para-o-mei-em-2027.ghtml",
+          "dominio": "g1.globo.com",
+          "data": "Wed, 30 Dec 2026 06:00:00 GMT",
+          "trecho": "O perdão das dívidas poderá beneficiar mais de 3,6 milhões de microempreendedores, segundo estimativas do governo federal. Além das mudanças previstas em lei, o governo prepara um programa de incentivo financeiro que poderá oferecer até R$ 5 mil aos microempreendedores para investir em seus negócios. Chamado PixMEI, o programa prevê a concessão de recursos que não precisarão ser devolvidos. A iniciativa, porém, ainda está em fase de elaboração. [...] 4. PIX de até R$ 5 mil Entre as iniciativas anunciadas pelo governo federal está o PixMEI, programa que prevê a concessão de até R$ 5 mil aos microempreendedores individuais para investir em seus negócios. A proposta prevê a concessão dos recursos a fundo perdido, ou seja, o empreendedor não precisará devolver o dinheiro nem pagar juros. O valor deverá ser investido em melhorias que ajudem a aumentar a capacidade produtiva do negócio. O dinh",
+          "completo": "O MEI deve fazer a declaração Anual do Simples Nacional (DASN-SIMEI) — Foto: Divulgação/Sebrae Adicione o g1 aos Favoritos do Google Adicionar O ano de 2027 trará mudanças para os microempreendedores individuais (MEIs). A partir de 1º de janeiro, entram em vigor novas regras que aumentam o limite anual de faturamento da categoria, permitem a contratação de mais funcionários em determinadas atividades e preveem o perdão de algumas dívidas com o governo federal. As medidas fazem parte do Prospera MEI, pacote lançado pelo governo federal para reduzir o endividamento, estimular o crescimento dos pequenos negócios e ampliar as oportunidades de venda de produtos e serviços ao poder público. Segundo o Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte, o Brasil tem cerca de 17,6 milhões de MEIs cadastrados. Entre as principais mudanças estão: - 🤝 Perdão de dívidas: cancelamento de débitos previdenciários federais com vencimento até 13 de outubro de 2026; - 💸 Aumento do limite de faturamento: o teto anual passa de R$ 81 mil para R$ 110 mil em 2027 e R$ 140 mil em 2028; - 👷🏼 Contratação de funcionários: possibilidade de manter até dois empregados em determinadas atividades previstas em lei; - ✅ Compras públicas: ampliação das oportunidades de participação em licitações exclusivas. O perdão das dívidas poderá beneficiar mais de 3,6 milhões de microempreendedores, segundo estimativas do governo federal. Além das mudanças previstas em lei, o governo prepara um programa de incentivo financeiro que poderá oferecer até R$ 5 mil aos microempreendedores para investir em seus negócios. Chamado PixMEI , o programa prevê a concessão de recursos que não precisarão ser devolvidos. A iniciativa, porém, ainda está em fase de elaboração. A seguir, o g1 explica o que muda para os microempreendedores individuais em 2027. Agora no g1 Agora no g1 1. Perdão de dívidas Uma das principais medidas do pacote é o perdão de dívidas federais dos microempreendedores individuais. Pelas regras da nova lei, as dívidas do MEI referentes às contribuições ao INSS, com vencimento até 13 de outubro de 2026, serão integralmente perdoadas . O perdão inclui o valor original da dívida, os juros, as multas e os encargos legais. A medida vale tanto para débitos inscritos na Dívida Ativa da União, cobrados pela Procuradoria-Geral da Fazenda Nacional (PGFN), quanto para aqueles ainda administrados pela Receita Federal. O benefício também vale para as dívidas previstas na lei que já tenham sido parceladas ou negociadas. O perdão, porém, não abrange todos os tributos pagos pelo MEI. Os débitos referentes ao Imposto sobre Circulação de Mercadorias e Serviços (ICMS), de competência estadual, e ao Imposto sobre Serviços (ISS), de competência municipal, continuarão sendo cobrados normalmente. Para manter o benefício, o empreendedor deverá cumprir algumas condições: - Manter em dia as contribuições previdenciárias pagas pelo Documento de Arrecadação do Simples Nacional (DAS), referentes aos meses de janeiro a junho de 2027, com vencimentos entre fevereiro e julho; - Desistir de eventuais ações judiciais que questionem as dívidas abrangidas pelo perdão e renunciar às reivindicações relacionadas a esses débitos. A Receita Federal informou que as dívidas serão canceladas automaticamente, sem que o empreendedor precise solicitar o benefício. A exceção são os casos em que a dívida é questionada na Justiça. Nessas situações, será necessário solicitar o cancelamento da dívida e comprovar a desistência da ação judicial. Valores já pagos não serão devolvidos . A lei também estabelece que o encerramento de processos judiciais relacionados exclusivamente às dívidas perdoadas não resultará na cobrança de honorários advocatícios do beneficiário. Se o MEI deixar de pagar em dia as contribuições previdenciárias nos seis primeiros meses de vigência da lei, poderá perder o benefício. Nesse caso, a dívida voltará a ser cobrada, descontados os valores eventualmente pagos. Segundo a Receita Federal, a exigência de manter as contribuições em dia não vale para quem já encerrou o MEI ou deixou de se enquadrar na categoria. 2. Como vai funcionar o aumento do teto de faturamento Atualmente, para permanecer enquadrado como MEI, o empreendedor pode faturar até R$ 81 mil por ano. Com a nova lei, o limite aumentará em duas etapas: - R$ 110 mil em 2027; - R$ 140 mil em 2028. Já em 2027, o limite de faturamento será cerca de 35,8% maior que o atual. Para quem abrir um MEI durante 2027, o limite será proporcional ao número de meses de atividade, considerando R$ 9.166,67 por mês. O teto se refere ao faturamento bruto do negócio, e não ao lucro do empreendedor. O limite atual está em vigor desde 2018 e é considerado defasado por representantes do setor. Segundo eles, muitos empreendedores acabam restringindo as próprias vendas para evitar a saída do regime do MEI. A mudança permitirá que pequenos negócios aumentem o faturamento sem precisar migrar tão rapidamente para o",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Brasileiros podem ter apoio de até R$ 5 mil para negócios; veja a previsão",
+          "url": "https://xvcuritiba.com.br/pix-mei-5-mil-regras",
+          "dominio": "xvcuritiba.com.br",
+          "data": "Sat, 26 Dec 2026 19:30:27 GMT",
+          "trecho": "Prefira o XV Curitiba no GoogleAdicione aos favoritos e veja nossas notícias primeiro nas buscas. ★ Adicionar aos favoritos O Pix MEI prevê apoio de até R$ 5 mil para microempreendedores individuais, mas depende de orçamento e de estruturação pelo governo federal. Em informação divulgada em 29 de outubro de 2026, o Ministério do Empreendedorismo alertou que ainda não havia liberação de recursos nem cobrança de taxa para participar. [...] Quais valores e datas foram informados? O ministério também alertou para informações falsas sobre o valor do Pix MEI. A previsão divulgada é de até R$ 5 mil, e não de um pagamento fixo de R$ 400. Para os microempreendedores interessados, a definição do orçamento, das regras de seleção e do início dos pedidos permanece necessária para esclarecer como o apoio chegará aos beneficiários. Com informações de Ministério do Empreendedorismo, Ministério do Empree",
+          "completo": "Prefira o XV Curitiba no Google Adicione aos favoritos e veja nossas notícias primeiro nas buscas. ★ Adicionar aos favoritos O Pix MEI prevê apoio de até R$ 5 mil para microempreendedores individuais, mas depende de orçamento e de estruturação pelo governo federal. Em informação divulgada em 29 de outubro de 2026, o Ministério do Empreendedorismo alertou que ainda não havia liberação de recursos nem cobrança de taxa para participar. O planejamento apresentado pelo ministério prevê atender, no máximo, 1 milhão de pessoas no período de 2027 a 2030. O material não informa uma data de depósito nem confirma que a solicitação será feita por aplicativo. Mulheres empreendedoras estão entre os públicos que devem receber atenção prioritária. O dinheiro deverá ser usado para fortalecer a atividade produtiva dos pequenos negócios. O Pix MEI já está disponível? Na publicação de 29 de outubro, o ministério informou que os recursos ainda não estavam liberados e que o programa precisava ser estruturado. A pasta também destacou a necessidade de previsão orçamentária. O material disponível não traz uma atualização posterior sobre abertura de pedidos ou calendário de pagamentos. Por isso, não é possível afirmar que os depósitos começarão em janeiro. Quem deve ter prioridade no apoio? De acordo com informações do Ministério do Empreendedorismo publicadas em 17 de outubro, a seleção prevê prioridade para mulheres empreendedoras e MEIs com faturamento de até R$ 40.500. A publicação não detalha todos os requisitos de participação. Em 29 de outubro, o ministro Paulo Pereira reforçou que haverá atenção especial a pedidos de até R$ 5 mil apresentados por mulheres empreendedoras e microempreendedoras individuais. O dinheiro terá de ser devolvido? Segundo a apresentação do programa divulgada em 17 de outubro, o apoio será concedido a fundo perdido. Isso significa que, conforme a proposta descrita pelo ministério, o valor não será um empréstimo e não precisará ser devolvido. O recurso deverá ser aplicado em bens para desenvolver a atividade produtiva. Entre os exemplos citados estão máquinas, ferramentas profissionais, bancadas e adaptação de veículos usados no negócio. Quais valores e datas foram informados? As publicações do ministério apresentam uma previsão de atendimento e explicam a finalidade do apoio, mas não estabelecem uma data para os depósitos. Confira os pontos informados: - Valor: apoio de até R$ 5 mil, conforme a estruturação do programa. - Alcance: atendimento previsto para, no máximo, 1 milhão de pessoas ao longo de 2027 a 2030. - Prioridade: mulheres empreendedoras e MEIs com faturamento de até R$ 40.500, segundo a apresentação de 17 de outubro. - Recursos: em 29 de outubro, o ministério informou que ainda não havia liberação e que não era cobrada taxa para participar. O ministério também alertou para informações falsas sobre o valor do Pix MEI. A previsão divulgada é de até R$ 5 mil, e não de um pagamento fixo de R$ 400. Para os microempreendedores interessados, a definição do orçamento, das regras de seleção e do início dos pedidos permanece necessária para esclarecer como o apoio chegará aos beneficiários. Com informações de Ministério do Empreendedorismo, Ministério do Empreendedorismo.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "MEI terá novo teto de R$ 110 mil e perdão de dívidas em 2027",
+          "url": "https://www.abcdoabc.com.br/mei-2027-veja-o-que-muda-microempreendedores",
+          "dominio": "abcdoabc.com.br",
+          "data": "Wed, 30 Dec 2026 11:16:05 GMT",
+          "trecho": "MEI terá novo teto de R$ 110 mil e perdão de dívidas em 2027 Levantamento do Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte aponta que o país reúne cerca de 17,6 milhões de microempreendedores cadastrados. Em paralelo às normas já sancionadas em lei, o Executivo prepara o PixMEI, programa de incentivo financeiro que prevê repasses de até R$ 5 mil sem exigência de devolução. [...] PixMEI prevê auxílio de até R$ 5 mil sem devolução Em estágio de formulação pelo Executivo, o PixMEI projeta conceder até R$ 5 mil a fundo perdido para fortalecer a estrutura produtiva dos pequenos empreendimentos. Por operar nessa modalidade, o recurso não gera juros e não precisa ser devolvido ao cofre público. A verba deverá financiar melhorias diretas na atividade econômica do MEI, como: [...] - Compra de máquinas, equipamentos e ferramentas profissionais; - Aquisição de insumo",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "É MEI? Veja 8 mudanças que você precisa conhecer antes de 2027",
+          "url": "https://radardareformatributaria.com/mei-2027-8-mudancas-que-voce-precisa-conhecer",
+          "dominio": "radardareformatributaria.com",
+          "data": "Wed, 30 Dec 2026 19:45:00 GMT",
+          "trecho": "8. Pix MEI de até R$ 5 mil: o que está previsto O governo federal anunciou o Pix MEI, iniciativa que prevê apoio financeiro de até R$ 5 mil, sem necessidade de devolução, destinado ao investimento no próprio negócio. O Ministério do Empreendedorismo prevê a execução do programa a partir de 2027, com atendimento de até um milhão de empreendedores entre 2027 e 2030. Entretanto, isso não significa que todos os MEIs receberão R$ 5 mil em janeiro.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Pix MEI: governo prevê incentivo de até R$ 5 mil para pequenos empreendedores",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nN1R6NGZ3dUR4aGJqcWYzdGo2ai1hUUNqMWtnc1h1ZjFOa3Vidk5yTHhGRDh1UG1HYmRkTVVtOXJhT3E3NXJrRXRERW1FUV9hTS1ranN2TDlMYy1PVHVMcE9CVnlLLU51Qy0zYzRvbUdiX1Qt?oc=5",
+          "dominio": "iclnoticias.com.br",
+          "data": "2027-01-01",
+          "trecho": "Pix MEI: governo prevê incentivo de até R$ 5 mil para pequenos empreendedores",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Pix MEI de até R$ 5 mil: inscrições e alerta de golpe",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX0xVR0JEaE1hNEpCaE9CbEJVaGgyZ05oQi02Q0xHOW5Ec19XbFhTbWVsRHdlSi1PZkN2Y0hHYmFRM0VFcWxwT1BRZjJFcnZVMnNtSThaWG1oR0pLdHc2c2FoYTdXMEtxNzNxcURoNlBxQWwtLXNwVlhFQjAyRTlFSQ?oc=5",
+          "dominio": "guairanews.com",
+          "data": "2027-01-02",
+          "trecho": "Pix MEI de até R$ 5 mil: inscrições e alerta de golpe",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Golpe do falso Pix MEI: Sebrae alerta empreendedores sobre fraude",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVFRjQ29zdkR5cVhBTk5DUHFwVGh4QXdDU0s5X0FBX2N3N3l4WFpHRloxdEI5bTIzZUVuR2NPeWhDeUE0aG5CZlpOYnNrSmRmd2taczJkekpJTGZHSW16eFA5c2huM29RSkFGQzJrdHhFYmJuYXNYNmJFOEc2MEVUQlNVaEdVXzdoZkFTY1ZWV3c2ZXRR?oc=5",
+          "dominio": "bntonline.com.br",
+          "data": "2027-01-02",
+          "trecho": "Golpe do falso Pix MEI: Sebrae alerta empreendedores sobre fraude",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Governo prepara Pix MEI com repasse de até R$ 5 mil para impulsionar pequenos negócios",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZDhLOVlhamFsWmhsMjgzc0JnQTRxTHlqaVAxOE1LSjFFSWpvY3NneUZBTWFLUGRIdHdueF93MzV5cTFTVzJxRnR0Q0V2SUMwalF1UDNXRDMyUnhWSDhNZ19ZT2ZCb0VtdDJfS2F6RWxqZXpoQThHZ2ZwR2lCVnBxNFhRSWg5enFHaUNjWEN1cDhwTEhrYkFFcEVrT3N5b3g0RWVycUZIanhtcmYxVTdlc282alJnVGdVVE9Rd3ZnUTZYSFJxQmNDaGhWMA?oc=5",
+          "dominio": "plantaobrasil.net",
+          "data": "2027-01-01",
+          "trecho": "Governo prepara Pix MEI com repasse de até R$ 5 mil para impulsionar pequenos negócios",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 1
+    },
+    {
+      "manchete": "IA, maioridade, misoginia e reeleição: o que o Congresso deixou para 2027",
+      "veiculo": "UOL Notícias",
+      "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2027/01/02/ia-maioridade-misoginia-e-reeleicao-o-que-o-congresso-deixou-para-2027.htm",
+      "assunto": "Congresso deixa pautas como inteligência artificial para este ano",
+      "editoria": "política",
+      "nota": 7,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Congresso Nacional deixou pautas polêmicas, como a regulamentação da inteligência artificial e a redução da maioridade penal, para serem votadas em 2027.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              3,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "Veja",
+              "Metrópoles",
+              "boainformacao.com.br"
+            ],
+            "reconhecidos": 2
+          },
+          {
+            "texto": "O presidente do Senado, Davi Alcolumbre, autorizou senadores a gastar até R$ 9,1 mil por mês da cota parlamentar com IA e computação em nuvem.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Metrópoles"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "O Congresso Nacional adiou para 2027 a votação de pautas polêmicas e importantes, a exemplo do Marco Regulatório da Inteligência Artificial e da redução da maioridade penal.",
+        "ressalvas": "A data exata de votação das pautas na volta do recesso em fevereiro de 2027 depende de novos acordos entre os parlamentares.",
+        "lados": "",
+        "data_do_fato": "02/01/2027",
+        "veredito": "PASSA",
+        "motivo": "A notícia possui fatos recentes e confirmados pelas fontes fornecidas sobre as pautas adiadas pelo Congresso para o ano de 2027.",
+        "ajustes": [
+          "rebaixei \"O presidente do Senado, Davi Alcolumbre, autorizou…\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Dez pautas polêmicas que estarão à espera do novo Congresso em 2027 | VEJA",
+          "url": "https://veja.abril.com.br/brasil/dez-pautas-polemicas-que-estarao-a-espera-do-novo-congresso-em-2027",
+          "dominio": "veja.abril.com.br",
+          "data": "Sat, 26 Dec 2026 17:11:13 GMT",
+          "trecho": "Dez pautas polêmicas que estarão à espera do novo Congresso em 2027 Regulação da IA O Marco Regulatório da Inteligência Artificial quase foi votado pelo plenário da Câmara na segunda-feira, 21, como parte de um acordo costurado entre o Planalto e lideranças do Centrão no Congresso, com o aval de ministros do Supremo Tribunal Federal. Contudo, os esforços colidiram com uma ofensiva aberta do setor privado contra a medida — a pressão motivou um acordo entre líderes partidários para retomar a discussão apenas em fevereiro de 2027. [...] O texto atual do PL nº 2.338/2023, originalmente apresentado pelo ex-presidente do Senado Rodrigo Pacheco (PSB-MG), passou por uma comissão de juristas e tramitou por quase dois anos em uma comissão na Câmara comandada por Luísa Canziani (União-PR) e Aguinaldo Ribeiro (PP-PB). [...] No esforço de impor diretrizes rígidas sobre segurança, ética e remuneração ",
+          "completo": "Dez pautas polêmicas que estarão à espera do novo Congresso em 2027 Regulação da IA, fim das bets e redução da maioridade penal estão entre os desafios que aguardam parlamentares no governo Lula 4 Fachada do Congresso Nacional em Brasília sob céu com nuvens carregadas de chuva, destacando o espelho dágua em primeiro plano, a rampa de acesso, as cúpulas da Câmara e do Senado e as duas torres gêmeas ao centro No apagar das luzes do terceiro governo Lula , o Congresso Nacional chegou a fazer o chamado “esforço concentrado” para aprovar uma série de propostas, mas várias pautas controversas, que despertaram forte repercussão ao longo de 2026, precisaram ser empurradas para a próxima legislatura, quando novos deputados e senadores chegam a Brasília. Os principais projetos adiados abordam questões de segurança pública , economia e legislação eleitoral , temas que predominaram nas campanhas políticas deste ano e que, por interesses partidários ou falta de acordo, tiveram a tramitação travada até que os parlamentares construam consenso para avançar. Confira, a seguir, dez propostas que devem ocupar o debate político já no início de 2027. Redução da maioridade penal Reivindicação de longa data da direita, a redução da maioridade penal de 18 para 16 anos ocupou o centro do debate eleitoral em 2026 e ganhou novo fôlego após Lula e seu governo, historicamente contrários à pauta, admitirem a possibilidade de alterar a idade mínima para prisão em casos de crimes hediondos. Com apoio pluripartidário e forte apoio popular — de 80% a 92% do eleitorado, segundo recentes pesquisas Datafolha e Quaest —, a iniciativa chegou a tramitar nas duas Casas do Parlamento ao mesmo tempo. Em outubro, a oposição liderada pelo senador Rogério Marinho (PL-RN) apresentou uma emenda à PEC da Segurança Pública reduzindo a idade penal de 18 para 16 anos em todos os crimes, o que levou a um contragolpe da bancada governista: Camilo Santana, líder do PT no Senado, apresentou outra emenda, aceitando a redução, mas apenas no caso de crimes hediondos. Com o impasse, o presidente da Casa, Davi Alcolumbre (União-AP), decidiu retirar a discussão da PEC da Segurança e deixar a tramitação progredir primeiro na Câmara, onde também há uma PEC em andamento desde 2015. Em 8 de dezembro, o relator da proposta na Câmara, Mendonça Filho (PL-PE), conseguiu aprovar na comissão especial o seu relatório, que prevê a redução de 18 para 16 anos para todos os crimes, mas fixa que os menores de idade só podem ser detidos em unidades prisionais específicas para jovens. O tema não encontrou consenso, no entanto, para ir à votação no plenário e acabou, no dia 16 de dezembro, adiado para 2027 pelo presidente Hugo Motta (Republicanos-PB). Regulação da IA O Marco Regulatório da Inteligência Artificial quase foi votado pelo plenário da Câmara na segunda-feira, 21, como parte de um acordo costurado entre o Planalto e lideranças do Centrão no Congresso, com o aval de ministros do Supremo Tribunal Federal. Contudo, os esforços colidiram com uma ofensiva aberta do setor privado contra a medida — a pressão motivou um acordo entre líderes partidários para retomar a discussão apenas em fevereiro de 2027. O texto atual do PL nº 2.338/2023, originalmente apresentado pelo ex-presidente do Senado Rodrigo Pacheco (PSB-MG) , passou por uma comissão de juristas e tramitou por quase dois anos em uma comissão na Câmara comandada por Luísa Canziani (União-PR) e Aguinaldo Ribeiro (PP-PB) . No esforço de impor diretrizes rígidas sobre segurança, ética e remuneração justa pelo uso da IA, o texto entrou em rota de colisão com interesses das big techs e setores do agronegócio, mineração e economia digital — o setor privado alega que o projeto impõe barreiras à inovação tecnológica e traz insegurança jurídica a desenvolvedores, fornecedores e contratantes dos serviços. Proibição das bets Após passar metade do mandato elaborando regulações para as apostas online e arrecadar mais de 20 bilhões de reais com impostos e outorgas, o governo Lula decretou a proibição total das bets em setembro de 2026 , em meio à campanha presidencial. O banimento da atividade veio com a Medida Provisória (MP) nº 1.394/2026, que precisa ser analisada por uma comissão especial de deputados e senadores. O presidente do Congresso, Davi Alcolumbre (União-AP) , ainda não sinalizou quando o colegiado será formado. A MP, que já foi prorrogada uma vez (e não pode ser prorrogada de novo), perde a validade em 4 de março de 2027. O Planalto argumenta que as apostas online desafiam o controle estatal e viciam os usuários, alegando que a jogatina seria o principal gargalo por trás do alto endividamento da população — que chegou a quase 82% das famílias brasileiras em novembro, segundo a Confederação Nacional do Comércio (CNC). As bets, por sua vez, afirmam que o setor vinha cumprindo as obrigações impostas pelo governo Lula e contestam a narrativa de que o consumo nos supermercados cresceu em decorrência da proibição. PL da Misoginia ",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Rali ou montanha-russa? O que pode impulsionar ou derrubar as bolsas em 2027",
+          "url": "https://www.infomoney.com.br/business/global/rali-ou-montanha-russa-o-que-pode-impulsionar-ou-derrubar-as-bolsas-em-2027",
+          "dominio": "infomoney.com.br",
+          "data": "Tue, 29 Dec 2026 14:54:58 GMT",
+          "trecho": "As ações para ter e para evitar em 2027: as apostas de bancos e corretoras para Bolsa Segundo ela, os investidores não precisarão esperar muito para descobrir qual desses cenários começará a se desenhar. Continua depois da publicidade Se a temporada de balanços de janeiro começar com resultados decepcionantes e o Congresso, então controlado pelos democratas, apresentar propostas para endurecer a fiscalização sobre a inteligência artificial, as ações poderão enfrentar pressão logo no início do ano, afirmou.",
+          "completo": "Publicidade As previsões de Wall Street não conseguiram antecipar, em grande parte, a volatilidade dos mercados em 2026. Veja o que os estrategistas esperam para o próximo ano. Até mesmo os investidores mais experientes estão divididos neste momento. As ações para ter e para evitar em 2027: as apostas de bancos e corretoras para Bolsa Ponto de convergência está na necessidade de escolher empresas capazes de sustentar o crescimento dos lucros em um ambiente de juros elevados, desaceleração econômica e incertezas fiscais As ações conseguiram registrar ganhos sólidos neste mês, mas analistas de mercado veem poucos motivos para tranquilidade nessa recuperação. O S&P 500, principal índice de referência da bolsa americana, passou por uma montanha-russa em 2026, pressionado pela guerra no Oriente Médio, pelo escândalo de contrabando de chips da Nvidia e pela inflação persistentemente elevada. O índice acumula queda de 5,1% desde seu último recorde, registrado em 6 de outubro. E os investidores se preparam para mais turbulências. Wall Street também está dividida sobre as perspectivas para o próximo ano, informa Bernhard Warner. Por um lado, há motivos para otimismo: analistas consultados pela FactSet projetam, em conjunto, que o S&P 500 encerrará 2027 aos 9.006,76 pontos. Isso representaria uma valorização de 21,4% em relação ao fechamento de segunda-feira, de 7.418,97 pontos. Por outro lado, as projeções otimistas feitas no ano passado não se confirmaram. O S&P 500 acumula alta de aproximadamente 8% em 2026, bem abaixo do que Wall Street esperava. Veja as projeções de alguns dos maiores bancos de Wall Street: Continua depois da publicidade Uma análise mais detalhada desses números, porém, revela motivos de preocupação. Nos últimos meses, os investidores vêm reduzindo sua exposição aos mercados de maneira generalizada. Tanto os títulos considerados ativos de proteção quanto as criptomoedas, vistas como investimentos de maior risco, tiveram um ano difícil. Além disso, Alphabet, Microsoft e Nvidia, empresas de referência no setor de inteligência artificial (IA) que ajudaram a impulsionar as altas das bolsas nos últimos anos, caminham para encerrar 2026 no vermelho. Em outras palavras, 2026 não seguiu o mesmo roteiro de euforia dos três anos anteriores, quando o S&P 500 registrou retorno médio anual de 21%, sem considerar os dividendos. Continua depois da publicidade “Tenho a sensação de que todos nós mudamos completamente de opinião sobre tudo”, disse Savita Subramanian, chefe de estratégia de ações americanas e análise quantitativa do Bank of America, ao DealBook. “Foi um ano completamente maluco.” A equipe de Subramanian está entre as mais pessimistas de Wall Street. Seu cenário-base prevê que o S&P 500 termine 2027 aos 7.800 pontos. No cenário otimista, o índice chegaria aos 8.500 pontos. Segundo ela, os investidores não precisarão esperar muito para descobrir qual desses cenários começará a se desenhar. Continua depois da publicidade Se a temporada de balanços de janeiro começar com resultados decepcionantes e o Congresso, então controlado pelos democratas, apresentar propostas para endurecer a fiscalização sobre a inteligência artificial, as ações poderão enfrentar pressão logo no início do ano, afirmou. Mas Subramanian também enxerga a possibilidade de um cenário quase ideal para “a economia e as ações”. E ela não está sozinha. O cenário otimista Como o S&P 500 poderia alcançar os 9.006,76 pontos projetados pelo levantamento da FactSet? Segundo analistas de Wall Street, quatro condições fundamentais precisariam se concretizar: Continua depois da publicidade - A economia americana crescer entre 2% e 2,5%; - A inflação perder força, ajudada pela expectativa de queda nos preços do petróleo; - Os investimentos em infraestrutura de inteligência artificial continuarem em ritmo acelerado; - Os gastos dos consumidores permanecerem resilientes no próximo ano, apesar do crescimento modesto dos salários e da disposição das empresas de continuar elevando os preços. A combinação desses fatores contribuiria significativamente para fortalecer os lucros das empresas e prolongar a valorização das bolsas ao longo de 2027. Segundo Subramanian, um crescimento econômico próximo ao ritmo histórico, inflação sob controle e continuidade dos investimentos em infraestrutura de IA ajudariam a criar um cenário conhecido como Goldilocks , ou “Cachinhos Dourados”, expressão usada no mercado para descrever uma economia que cresce sem aquecer demais nem entrar em recessão. Nesse ambiente, o mercado acionário poderia registrar mais um ano de ganhos consistentes. Há fatores positivos. Apesar da recente volatilidade das ações de tecnologia, algumas instituições de Wall Street, incluindo Goldman Sachs e Morgan Stanley, acreditam que a onda de investimentos em inteligência artificial ainda tem espaço para avançar. Por isso, continuam otimistas em relação às chamadas hyperscalers , grandes empresas de tecnologia que investem pesadamente em centros ",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Senado libera uso do \"cotão\" para gastos com inteligência artificial",
+          "url": "https://www.metropoles.com/brasil/senado-libera-uso-do-cotao-para-gastos-com-inteligencia-artificial",
+          "dominio": "metropoles.com",
+          "data": "Tue, 29 Dec 2026 07:30:00 GMT",
+          "trecho": "Senado libera uso do \"cotão\" para gastos com inteligência artificial O valor deverá se aproximar de R$ 10 mil a partir de fevereiro de 2027, quando o chamado “cotão” será reajustado. Os parlamentares poderão utilizar a verba para pagar, por exemplo, assinaturas de ferramentas como o ChatGPT. Também poderão contratar serviços de computação em nuvem, que permitem armazenar arquivos, processar dados e executar programas em computadores de outras empresas, acessados pela internet. [...] IA no Congresso Neste mês, o Congresso também aprovou a criação de uma comissão permanente de 11 deputados e 11 senadores para analisar projetos e fiscalizar as políticas públicas nas áreas de inteligência artificial, proteção de dados e segurança cibernética. [...] A regulamentação da IA no Brasil é uma das votações previstas na Câmara para a volta do recesso parlamentar, em fevereiro. O projeto já foi aprov",
+          "completo": "Brasil Senado libera uso do \"cotão\" para gastos com inteligência artificial Senadores poderão contratar ferramentas como o ChatGPT e serviços de computação em nuvem. O teto será de cerca de R$ 9 mil Davi Alcolumbre O presidente do Senado, Davi Alcolumbre (União-AP), autorizou os senadores a gastar até R$ 9,1 mil por mês da cota parlamentar com a contratação de serviços de inteligência artificial (IA) e de computação em nuvem. O valor deverá se aproximar de R$ 10 mil a partir de fevereiro de 2027 , quando o chamado “cotão” será reajustado. Os parlamentares poderão utilizar a verba para pagar, por exemplo, assinaturas de ferramentas como o ChatGPT. Também poderão contratar serviços de computação em nuvem, que permitem armazenar arquivos, processar dados e executar programas em computadores de outras empresas, acessados pela internet. Os gastos serão descontados do cotão, que os senadores utilizam para pagar despesas do mandato, como passagens aéreas, aluguel de escritórios nos estados e contratação de consultorias. Davi Alcolumbre definiu que o teto para essas contratações será equivalente a 25% da menor cota parlamentar da Casa, a dos senadores pelo Distrito Federal , hoje de R$ 36,6 mil por mês. Entre no canal de WhatsApp do Metrópoles A quantia aumentará em fevereiro, quando a cota parlamentar será corrigida pela inflação acumulada de março de 2025 a dezembro de 2026. Com o reajuste, os senadores deverão ter até R$ 9,8 mil por mês à disposição para essas contratações. Receba no seu email as notícias de Boletim Metrópoles Frequência de envio: Diário Ver todas Ver todas as newsletters Pelas regras estabelecidas pelo amapaense, os parlamentares poderão contratar os serviços de empresas brasileiras ou estrangeiras , por assinatura ou mediante pagamento conforme o uso das ferramentas. Os senadores terão de comprovar as despesas para receber o reembolso. Davi Alcolumbre estabeleceu, porém, uma regra mais flexível para os serviços contratados de empresas estrangeiras. Nesses casos, bastará apresentar a fatura emitida pela empresa e o comprovante de pagamento, sem a necessidade de nota fiscal. IA no Congresso Os gabinetes dos senadores já têm à disposição ferramentas de inteligência artificial desenvolvidas pela própria Casa. Uma delas é o Copiloto Alice, assistente virtual criado em 2025 para ajudar os parlamentares a elaborar emendas ao Orçamento da União e a consultar informações sobre os gastos do governo federal. Neste mês, o Congresso também aprovou a criação de uma comissão permanente de 11 deputados e 11 senadores para analisar projetos e fiscalizar as políticas públicas nas áreas de inteligência artificial, proteção de dados e segurança cibernética. A regulamentação da IA no Brasil é uma das votações previstas na Câmara para a volta do recesso parlamentar, em fevereiro. O projeto já foi aprovado pelo Senado e chegou a entrar na pauta dos deputados neste mês, mas a falta de acordo adiou a votação para 2027. O texto prevê regras mais rigorosas para sistemas de inteligência artificial considerados de alto risco, como os utilizados para tomar decisões sobre a contratação ou a demissão de trabalhadores.",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Senadores poderão usar até R$ 9,1 mil do cotão para contratar inteligência artificial | Rádio Manchete Rio",
+          "url": "https://mancheterio.com.br/senadores-poderao-usar-ate-r-91-mil-do-cotao-para-contratar-inteligencia-artificial",
+          "dominio": "mancheterio.com.br",
+          "data": "Tue, 29 Dec 2026 11:41:09 GMT",
+          "trecho": "Neste mês, o Congresso também aprovou a criação de uma comissão permanente formada por 11 deputados e 11 senadores. O grupo será responsável por analisar projetos e acompanhar políticas públicas relacionadas à inteligência artificial, à proteção de dados e à segurança cibernética. [...] A regulamentação da inteligência artificial no Brasil também está na agenda do Congresso para 2027. O projeto já foi aprovado pelo Senado, mas a votação na Câmara dos Deputados foi adiada por falta de acordo. A proposta prevê regras mais rigorosas para sistemas considerados de alto risco, como os usados em decisões sobre contratação e demissão de trabalhadores.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Câmara inicia 2027 com projetos de maioridade penal",
+          "url": "https://boainformacao.com.br/2026/12/camara-inicia-2027-com-projetos-de-maioridade-penal-e-reforma-administrativa",
+          "dominio": "boainformacao.com.br",
+          "data": "Thu, 31 Dec 2026 17:25:04 GMT",
+          "trecho": "Câmara dos Deputados inicia 2027 com agenda polêmica e desafios institucionais A nova legislatura do Congresso Nacional abre em 1º de fevereiro de 2027, sob um cenário marcado por uma série de propostas legislativas pendentes que aguardam a retomada dos trabalhos. Entre as principais pautas aguardadas estão a redução da maioridade penal, a reforma administrativa, a regulamentação da inteligência artificial e a atualização do Simples Nacional.",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 5
+    }
+  ],
+  "noticias_fora": [
+    {
+      "manchete": "Como cidades globais se preparam para era de calor extremo",
+      "veiculo": "g1 – Principais",
+      "link": "https://g1.globo.com/meio-ambiente/noticia/2027/01/02/cidades-globais-se-preparam-para-era-de-calor-extremo.ghtml",
+      "assunto": "Cidades globais preparam estratégias para enfrentar ondas de calor",
+      "editoria": "saúde e ciência",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "Cidades globais adotam estratégias para enfrentar a era de calor extremo e eventos climáticos adversos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              3,
+              5
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil",
+              "Globo",
+              "euronews.com",
+              "diariodorio.com"
+            ],
+            "reconhecidos": 3
+          },
+          {
+            "texto": "O Instituto Nacional de Meteorologia (Inmet) emitiu um alerta vermelho de grande perigo para a onda de calor que atinge boa parte do Brasil, afetando mais de duas mil cidades.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil"
+            ],
+            "reconhecidos": 1,
+            "fonte_unica_confiavel": "CNN Brasil"
+          },
+          {
+            "texto": "O governo federal lançou o Plano Nacional de Ação pelo Resfriamento e Combate ao Calor Extremo (Pnar), estruturado em seis eixos principais.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "CNN Brasil"
+            ],
+            "reconhecidos": 1,
+            "fonte_unica_confiavel": "CNN Brasil"
+          },
+          {
+            "texto": "O número médio de episódios de ondas de calor registrados anualmente no Brasil passou de aproximadamente sete (entre 1980 e 2000) para 15 (entre 2011 e 2025), segundo estudo publicado na Scientific Reports.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "Globo"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "Cidades europeias como Barcelona, Paris, Atenas e Milão implementam planos de adaptação climática com plantio de árvores, redes de arrefecimento com água de rios e conceito de cidade-esponja.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3
+            ],
+            "independentes": 1,
+            "oficial": false,
+            "veiculos": [
+              "euronews.com"
+            ],
+            "reconhecidos": 1
+          }
+        ],
+        "fato_central": "Diante de ondas de calor extremo que afetam o Brasil e cidades globais, municípios e governos adotam estratégias de adaptação urbana e planos de combate ao calor.",
+        "ressalvas": "Alguns projetos internacionais e planos locais possuem cronogramas de conclusão estendidos para os próximos anos (como 2027 e 2035).",
+        "lados": "",
+        "data_do_fato": "29/12/2026",
+        "veredito": "PASSA",
+        "motivo": "O fato central está amplamente confirmado pelas matérias recentes de dezembro de 2026, com dados consistentes sobre o enfrentamento das ondas de calor no Brasil e no exterior.",
+        "ajustes": [
+          "rebaixei \"O número médio de episódios de ondas de calor regi…\" (só 1 veículo independente, sem fonte oficial)",
+          "rebaixei \"Cidades europeias como Barcelona, Paris, Atenas e …\" (só 1 veículo independente, sem fonte oficial)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Análise: Cidades têm dificuldade para enfrentar calor extremo | CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/nacional/brasil/analise-cidades-tem-dificuldade-para-enfrentar-calor-extremo",
+          "dominio": "cnnbrasil.com.br",
+          "data": "Tue, 29 Dec 2026 16:29:33 GMT",
+          "trecho": "Análise: Cidades têm dificuldade para enfrentar calor extremo Plano nacional e seus seis eixos Cidades como o Rio de Janeiro já adotaram protocolos de atendimento, com pontos de climatização e hidratação. No entanto, Pedro Côrtes destacou que essas medidas, por si só, não são suficientes. Em resposta ao cenário, o governo federal lançou o Plano Nacional de Ação pelo Resfriamento e Combate ao Calor Extremo (Pnar), estruturado em seis eixos principais: [...] - Proteção das pessoas, com protocolos para o calor em escolas adaptadas; - Cidades e moradias, com incentivo ao plantio de árvores e áreas com sombreamento; - Eficiência energética, com aparelhos mais eficientes e planejamento elétrico; - Troca de gases de refrigeração por opções de menor impacto climático; - Preservação de alimentos e vacinas; - Dados e alertas, com envio de notificações por SMS à população. [...] Calendário de imple",
+          "completo": "Análise: Cidades têm dificuldade para enfrentar calor extremo Falta de recursos, infraestrutura e equipes especializadas limitam respostas dos municípios ao calor; análise é de Pedro Côrtes ao Live CNN O Instituto Nacional de Meteorologia (Inmet) emitiu um novo alerta vermelho de \"grande perigo\" para a onda de calor que atinge boa parte do Brasil. Mais de duas mil cidades estão sob alerta, e as prefeituras têm encontrado sérias dificuldades para lidar com os impactos do calor extremo que persiste há cerca de três semanas. Em participação no Live CNN , o analista de Clima e Meio Ambiente Pedro Côrtes avaliou o cenário e explicou quais medidas têm sido adotadas durante esse período. \"O que a gente tem visto é que as cidades têm tido uma dificuldade muito grande, não só de lidar com o calor, mas com os eventos extremos \", afirmou Pedro Côrtes, citando os casos recentes de São Paulo e do Rio de Janeiro. Plano nacional e seus seis eixos Cidades como o Rio de Janeiro já adotaram protocolos de atendimento, com pontos de climatização e hidratação. No entanto, Pedro Côrtes destacou que essas medidas, por si só, não são suficientes. Em resposta ao cenário, o governo federal lançou o Plano Nacional de Ação pelo Resfriamento e Combate ao Calor Extremo (Pnar) , estruturado em seis eixos principais: - Proteção das pessoas , com protocolos para o calor em escolas adaptadas; - Cidades e moradias, com incentivo ao plantio de árvores e áreas com sombreamento; - Eficiência energética , com aparelhos mais eficientes e planejamento elétrico; - Troca de gases de refrigeração por opções de menor impacto climático; - Preservação de alimentos e vacina s; - Dados e alertas , com envio de notificações por SMS à população. Pedro Côrtes ressaltou que um dos principais gargalos está na distribuição de energia elétrica. \"A gente não tem dificuldade em gerar energia e nem fazer a transmissão em grandes linhas. O principal gargalo está sendo na distribuição em muitas cidades, onde, muitas vezes, a infraestrutura não dá conta dessa sobrecarga devido ao calor e ao maior uso de aparelhos de ar-condicionado e ventiladores\", explicou. Calendário de implementação e falta de recursos O plano prevê um calendário escalonado: até 2027, os alertas devem estar disponíveis para todo o país ; até 2031, protocolos locais nas áreas prioritárias; e até 2035, a maior parte das metas deve estar cumprida. Apesar das previsões, Pedro Côrtes chamou atenção para o grave problema de financiamento. No edital federal Arboriza Cidades, 388 municípios apresentaram 402 propostas solicitando R$ 676 milhões para o plantio de árvores . No entanto, apenas R$ 19 milhões foram disponibilizados , e somente 10 das 402 propostas foram contempladas. O analista também apontou que uma linha de financiamento do BNDES exige que os municípios tenham uma receita mínima de arrecadação e uma boa nota no Tesouro Nacional, o que exclui grande parte das prefeituras. Uma pesquisa com 53 municípios revelou que 85% deles declararam dependência do financiamento federal para desenvolver ações de adaptação climática . Além da escassez de recursos, Pedro Côrtes destacou que pequenos municípios também carecem de equipes técnicas para a formatação dos planos necessários. \"Há planos. O que falta é dinheiro\", pontuou o analista.",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Ondas de calor mais que dobram no Brasil e exigem adaptação das cidades, alerta pesquisador do Cemaden",
+          "url": "https://cbn.globo.com/podcasts/cbn-entrevistas/entrevista/2026/12/29/ondas-de-calor-mais-que-dobram-no-brasil-e-exigem-adaptacao-das-cidades-alerta-pesquisador-do-cemaden.ghtml",
+          "dominio": "cbn.globo.com",
+          "data": "Tue, 29 Dec 2026 19:54:54 GMT",
+          "trecho": "Ondas de calor mais que dobram no Brasil e exigem adaptação das cidades, alerta pesquisador do Cemaden Para enfrentar esse novo normal, o pesquisador aponta que não basta apenas reagir às emergências: é preciso adaptar a infraestrutura urbana e os hábitos cotidianos. Além de cobrar do poder público medidas básicas como drenagem urbana, obras de proteção e arborização, Marengo alerta que a conscientização da população sobre os novos riscos é decisiva para evitar tragédias. [...] “O mais importante é a educação ambiental. Muitas pessoas morrem em São Paulo porque as pessoas veem que a correnteza aumenta e ainda assim cruzam a avenida e vem uma correnteza que leva elas. A pessoa não deveria ter cruzado isso, não era necessário. Ou seja, temos que reduzir, colocar na cabeça das pessoas que existem riscos que já estão sendo cada vez maiores”, exemplificou. Mais recente",
+          "completo": "Ondas de calor mais que dobram no Brasil e exigem adaptação das cidades, alerta pesquisador do Cemaden Em entrevista ao Estúdio CBN, José Marengo detalha como o bloqueio atmosférico e o El Niño potencializam o calor neste fim de ano. Atualizado Onda de calor tem afetado todas as regiões do país Capa do áudio - CBN Entrevistas O mês de dezembro de 2026 está sendo marcado por uma forte onda de calor que tem atingido diversas regiões do Brasil. O aquecimento das temperaturas tem sido potencializado pela ação do fenômeno climático El Niño, o que coloca em estado de alerta algumas cidades do país. Para analisar o impacto desse cenário e as adaptações necessárias diante das previsões de eventos climáticos cada vez mais extremos, o Estúdio CBN desta terça-feira (29) conversou com o climatologista José Marengo , coordenador-geral de Pesquisa e Desenvolvimento do Centro Nacional de Monitoramento e Alertas de Desastres Naturais (Cemaden). Um estudo publicado na revista científica Scientific Reports aponta que o número médio de episódios registrados anualmente no país passou de aproximadamente sete, entre 1980 e 2000, para 15, entre 2011 e 2025. A pesquisa, liderada por Marengo, também identificou um aumento expressivo na quantidade de dias submetidos a temperaturas extremas. \"Uma das características do clima, não só aqui na América do Sul e no Brasil, mas em todo o mundo, é que, como consequência do aumento gradativo das temperaturas, ou seja, do aquecimento global, os fenômenos extremos estão mais extremos\", explicou o climatologista. Ao contrário do senso comum, que associa a origem da onda de calor diretamente ao El Niño, Marengo ressaltou que o episódio atual foi provocado por um bloqueio atmosférico — uma espécie de bolha de ar quente que impede a entrada de nuvens, umidade e frentes frias. \"O El Niño não gera as ondas de calor. As ondas de calor acontecem sempre. O que o El Niño faz é amplificar o impacto da onda de calor: ela fica mais longa, mais intensa”, explicou. Para enfrentar esse novo normal, o pesquisador aponta que não basta apenas reagir às emergências: é preciso adaptar a infraestrutura urbana e os hábitos cotidianos. Além de cobrar do poder público medidas básicas como drenagem urbana, obras de proteção e arborização, Marengo alerta que a conscientização da população sobre os novos riscos é decisiva para evitar tragédias. “O mais importante é a educação ambiental. Muitas pessoas morrem em São Paulo porque as pessoas veem que a correnteza aumenta e ainda assim cruzam a avenida e vem uma correnteza que leva elas. A pessoa não deveria ter cruzado isso, não era necessário. Ou seja, temos que reduzir, colocar na cabeça das pessoas que existem riscos que já estão sendo cada vez maiores”, exemplificou. Mais recente Próxima Ampliação da licença-paternidade vai além da família e vira diferencial para empresas, diz especialista",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Cidades-esponja e rios que arrefecem: como cinco cidades europeias se adaptaram às alterações climáticas | Euronews",
+          "url": "https://pt.euronews.com/2026/12/31/europa-adapta-5-cidades-ao-clima-extremo-com-cidades-esponja-e-arrefecimento-por-rios",
+          "dominio": "pt.euronews.com",
+          "data": "Thu, 31 Dec 2026 06:02:23 GMT",
+          "trecho": "Craig Sauers Em vez de aguardarem pelos governos nacionais, líderes locais tomam a iniciativa para proteger as suas cidades. Cheias e incêndios mortais, ondas de calor recorde e tempestades destrutivas puseram à prova a resistência da Europa em 2026. À medida que as cidades lidam com o impacto das alterações climáticas, responsáveis locais por toda a Europa estão a encontrar formas cada vez mais inovadoras de proteger os residentes do clima extremo. [...] Espanha: Barcelona adapta litoral à subida do mar O projeto de 150 milhões de euros prevê incorporar cerca de 17 000 toneladas de materiais reciclados e mais de 2 700 árvores, plantadas para garantirem sombra durante as ondas de calor. A cidade está também a substituir o betão por zonas verdes capazes de absorver a água da chuva, chegando mesmo a deslocar um campo de futebol para alargar as praias e melhorar a capacidade de amortecer as",
+          "completo": "Craig Sauers Em vez de aguardarem pelos governos nacionais, líderes locais tomam a iniciativa para proteger as suas cidades. Cheias e incêndios mortais, ondas de calor recorde e tempestades destrutivas puseram à prova a resistência da Europa em 2026. À medida que as cidades lidam com o impacto das alterações climáticas, responsáveis locais por toda a Europa estão a encontrar formas cada vez mais inovadoras de proteger os residentes do clima extremo. Foi o ano em que ideias inovadoras e criativas se tornaram realidade, desde um jardim em Londres capaz de absorver 1,4 milhões de litros de água da chuva até às primeiras escolas em Paris arrefecidas pelo Sena. Espanha: Barcelona adapta litoral à subida do mar Parte do plano de dez anos de adaptação às alterações climáticas ‘Pla Litoral’ da cidade, Barcelona está a transformar 22 hectares de espaço público ao longo da frente marítima de Sant Martí. O projeto de 150 milhões de euros prevê incorporar cerca de 17 000 toneladas de materiais reciclados e mais de 2 700 árvores, plantadas para garantirem sombra durante as ondas de calor. A cidade está também a substituir o betão por zonas verdes capazes de absorver a água da chuva, chegando mesmo a deslocar um campo de futebol para alargar as praias e melhorar a capacidade de amortecer as ondas. O projeto, finalista do Prémio Earthshot este ano, já está a ter impacto em terra e no mar. Um habitat de fundo marinho restaurado no Port Olímpic sustenta agora mais de 100 espécies marinhas e um antigo parque de estacionamento foi transformado em jardins, zonas de descanso com sombra e campos de voleibol de praia. Toda a marginal da Mar Bella deverá abrir na primavera de 2027. França: Paris arrefece edifícios com água do rio Enquanto políticos franceses e utilizadores das redes sociais do outro lado do Atlântico se confrontavam este verão sobre o ar condicionado, centenas de edifícios em Paris mantiveram-se frescos graças ao Sena. Em 1991, a capital francesa começou a construir uma rede subterrânea de arrefecimento, que tem vindo a ser ampliada desde então. Sob as ruas, 120 quilómetros de tubagens levam hoje água arrefecida a cerca de 850 edifícios, incluindo o Louvre. À medida que a água absorve o calor dos edifícios, aquece e é devolvida a uma central de arrefecimento para voltar a ser refrigerada. Segundo a Comissão Europeia, o sistema consome menos 35 por cento de eletricidade do que o ar condicionado convencional. Três escolas de Paris foram ligadas à rede este ano. Até ao próximo verão, 29 escolas e o hospital Pitié-Salpêtrière poderão manter-se frescos da mesma forma. Grécia: Atenas planta milhares de árvores para combater calor extremo No bairro de Rizoupoli, em Atenas, em março, um terreno abandonado transformou-se num parque público de 3 800 metros quadrados, preenchido com ciprestes, pinheiros e oliveiras e mais de 500 arbustos, desde alecrim perfumado até belos loendros rosa e brancos. O novo parque é apenas uma parte de um plano para refrescar uma das capitais mais quentes da Europa. Nos últimos anos, as temperaturas de verão em Atenas têm frequentemente ultrapassado os 40°C, obrigando ao encerramento de escolas e a limitar o acesso de turistas à Acrópole. Para mitigar o calor, Atenas comprometeu-se a plantar 5 000 árvores por ano nos locais onde são mais necessárias. Recorrendo a um mapa de calor, Atenas está a dar prioridade aos bairros onde os extremos de temperatura representam maior risco para a saúde pública. Em Elaionas, um antigo bairro industrial, a cidade está também a desenvolver um parque de 21,5 hectares, ainda maior do que o seu Jardim Nacional. As cidades da Europa aprendem a aproveitar a água da chuva Um conceito desenvolvido na China há várias décadas começa agora a ganhar terreno na Europa. O modelo de planeamento urbano de ‘cidade esponja’ consiste em redesenhar os espaços urbanos para recolher e armazenar a água da chuva em vez de a deixar perder-se. A área metropolitana de Milão (fonte em inglês) concluiu 88 projetos este ano no âmbito do programa ‘Spugna’ (esponja). Ruas, praças e parques de estacionamento anteriormente asfaltados passam a incluir jardins e superfícies porosas que permitem à água da chuva infiltrar-se no solo. Em Londres, os Grosvenor Square Gardens (fonte em inglês) reabriram em julho após uma grande remodelação. Sob os plátanos centenários, o parque conta agora com duas zonas húmidas, jardins de bosque e mais de 70 000 novas plantas. Segundo os seus criadores, o solo pode também absorver até 1,4 milhões de litros de água da chuva. Nos Países Baixos, o recente projeto habitacional De Kuil (fonte em inglês) , em Roterdão, inclui 232 casas construídas em torno de um jardim rebaixado que recolhe a água da chuva, permitindo que se infiltre no solo. Em dias de calor, as pessoas podem ainda refrescar-se sob jatos de névoa em duas praças públicas. Portugal: capital verde europeia traz natureza de volta à cidade Poucas cidades receberam este ano tanto reconhecimento pelos seus esfo",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Ondas de calor: entenda os impactos na saúde e saiba como se proteger | Band",
+          "url": "https://www.band.com.br/nacional/sp/ondas-de-calor-entenda-os-impactos-na-saude-e-saiba-como-se-proteger",
+          "dominio": "band.com.br",
+          "data": "Wed, 30 Dec 2026 16:00:00 GMT",
+          "trecho": "Ondas de calor: entenda os impactos na saúde e saiba como se proteger Como reduzir os impactos do calor? - Manter a hidratação ao longo do dia, bebendo água mesmo sem sentir sede; - Evitar bebidas alcoólicas; - Reduzir o consumo de bebidas com cafeína; - Procurar ambientes frescos e ventilados, utilizando ventiladores ou ar-condicionado quando disponíveis; - Permanecer em locais protegidos do sol; [...] - Evitar atividades físicas ou esforços intensos ao ar livre; - O uso de roupas leves, folgadas e de cores claras também ajuda a diminuir a retenção de calor pelo corpo; - Na alimentação, a preferência deve ser por refeições leves, com frutas, verduras e alimentos de fácil digestão. [...] Quando procurar atendimento médico? A prevenção continua sendo a principal forma de reduzir os impactos das ondas de calor. Manter a hidratação, adaptar a rotina e observar os sinais do organismo são ati",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "O que o Rio de Janeiro precisa fazer para lidar com o calor extremo - Diário do Rio",
+          "url": "https://diariodorio.com/meio-ambiente/2026/12/28/o-que-o-rio-de-janeiro-precisa-fazer-para-lidar-com-o-calor-extremo.html",
+          "dominio": "diariodorio.com",
+          "data": "Mon, 28 Dec 2026 17:05:07 GMT",
+          "trecho": "Significa transformar a cidade, incorporando o verde, a água, a ventilação natural, o sombreamento e a arquitetura adequada ao clima como infraestrutura urbana permanente\". Caixa-d&rsquo;&aacute;gua aparece deformada em meio a calor extremo no Rio de Janeiro O arquiteto e urbanista Roberto Anderson observa que \"a maioria das experiências em cidades que tentam se adaptar à questão das ondas de calor estão conectadas à intensificação do plantio de árvores. Nesse aspecto, o Rio não vai bem. [...] Como outras cidades estão enfrentando o calor extremo Em junho de 2025, a Presidência brasileira da 30ª Conferência das Nações Unidas sobre Mudança Climática (COP30), em parceria com a Cool Coalition do Programa das Nações Unidas para o Meio Ambiente (PNUMA), lançou o Mutirão Global contra o Calor Extremo — uma mobilização internacional para transformar preocupação em ação concreta. [...] A iniciat",
+          "completo": "",
+          "manchete": false
+        }
+      ],
+      "n": 2
+    },
+    {
+      "manchete": "Concursos públicos no Amazonas: veja editais previstos e vagas para 2027",
+      "veiculo": "g1 – Principais",
+      "link": "https://g1.globo.com/am/amazonas/noticia/2027/01/02/concursos-publicos-no-amazonas-veja-editais-previstos-e-vagas-para-2027.ghtml",
+      "assunto": "Concursos públicos no Amazonas preveem vagas para 2027",
+      "editoria": "Brasil",
+      "nota": 8,
+      "violencia": false,
+      "checagem": {
+        "afirmacoes": [
+          {
+            "texto": "O Amazonas registra uma agenda movimentada de concursos públicos na virada para 2027, com editais abertos, seleções publicadas e certames previstos.",
+            "status": "CONFIRMADO",
+            "fontes": [
+              1,
+              2,
+              4,
+              6
+            ],
+            "independentes": 4,
+            "oficial": false,
+            "veiculos": [
+              "estrategia.com",
+              "redacaoamazonia.com.br",
+              "diaadianoticia.com.br",
+              "g1"
+            ],
+            "reconhecidos": 1
+          },
+          {
+            "texto": "A Secretaria de Educação do Amazonas (Seduc AM) publicou edital com 7.862 vagas imediatas para níveis fundamental, médio e superior.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              3,
+              5
+            ],
+            "independentes": 2,
+            "oficial": false,
+            "veiculos": [
+              "estrategia.com",
+              "tvsimbrasil.com.br"
+            ],
+            "reconhecidos": 0
+          },
+          {
+            "texto": "O concurso da Defensoria Pública do Estado do Amazonas (DPE-AM), organizado pela FCC, oferece cinco vagas imediatas e cadastro de reserva, com inscrições até 4 de janeiro de 2027 e provas em 7 de março.",
+            "status": "FONTE ÚNICA",
+            "fontes": [
+              2,
+              4,
+              5
+            ],
+            "independentes": 3,
+            "oficial": false,
+            "veiculos": [
+              "redacaoamazonia.com.br",
+              "diaadianoticia.com.br",
+              "tvsimbrasil.com.br"
+            ],
+            "reconhecidos": 0
+          }
+        ],
+        "fato_central": "O Amazonas registra um calendário movimentado de concursos públicos para 2027, destacando-se a publicação do edital da Seduc AM com 7.862 vagas e o andamento da seleção da DPE-AM.",
+        "ressalvas": "Alguns certames citados estão apenas previstos, com comissões formadas ou estudos em andamento, sem editais publicados.",
+        "lados": "",
+        "data_do_fato": "02/01/2027",
+        "veredito": "PASSA",
+        "motivo": "A notícia principal é atual, amplamente respaldada por fontes primárias e notícias de editais publicados de forma oficial para o início de 2027.",
+        "ajustes": [
+          "rebaixei \"A Secretaria de Educação do Amazonas (Seduc AM) pu…\" (só 0 veículo reconhecido entre estrategia.com, tvsimbrasil.com.br)",
+          "rebaixei \"O concurso da Defensoria Pública do Estado do Amaz…\" (só 0 veículo reconhecido entre redacaoamazonia.com.br, diaadianoticia.com.br, tvsimbrasil.com.br)"
+        ]
+      },
+      "fontes": [
+        {
+          "n": 1,
+          "titulo": "Concursos Amazonas: ATUALIZADO! Vagas previstas para 2027",
+          "url": "https://concursos.estrategia.com/portal/concursos-am",
+          "dominio": "concursos.estrategia.com",
+          "data": "Mon, 28 Dec 2026 12:31:01 GMT",
+          "trecho": "Concursos Amazonas: ATUALIZADO! Vagas previstas para 2027 Concursos AM – Tribunais, Ministério Público e Defensorias Perspectivas: O Tribunal de Justiça do Amazonas (TJ AM) deve realizar um concurso no próximo ano. A informação foi confirmada pelo presidente do órgão, desembargador, Jomar Fernandes, durante sessão do Pleno. A expectativa é de que sejam ofertadas 400 vagas para o quadro de servidores do tribunal. Vagas/Cargos e salário inicial - Cargo: a definir - Formação: a definir - Vagas: 400 - Salário: R$ 4.558,34 e R$ 8.936,96 \\[último edital] - Curso: TJ AM [...] Concursos AM – Legislativo e Controle Status: Comissão formada Perspectivas: O primeiro concurso público da Controladoria Geral do Estado do Amazonas deve ocorrer ainda neste ano! A CGE AM esclareceu que existe um processo administrativo tramitando internamento visando à realização do certame. Vagas/Cargos e salário inicia",
+          "completo": "Concursos Amazonas: ATUALIZADO! Vagas previstas para 2027 Oportunidades na área de segurança, legislativa, tribunal, educação, saúde, controle e mais… Veja as oportunidades previstas de concursos no Amazonas! Mora no Estado do Amazonas, ou deseja morar no Estado, e quer ser servidor público? Então este artigo é para você! Este é um apanhado dos concursos AM esperados para o próximo ano! Aqui você confere todos os concursos previstos para 2027. Os concursos serão separados por área junto a um resumo da situação de cada um. A estabilidade e as boas remunerações são os maiores atrativos para quem decide prestar Concurso Público! No entanto, alguns candidatos não querem mudar de Estado por causa do trabalho. Concursos AM – Carreiras Jurídicas Concursos AM – Tribunais, Ministério Público e Defensorias Status: anunciado Perspectivas: O Tribunal de Justiça do Amazonas (TJ AM) deve realizar um concurso no próximo ano. A informação foi confirmada pelo presidente do órgão, desembargador, Jomar Fernandes, durante sessão do Pleno. A expectativa é de que sejam ofertadas 400 vagas para o quadro de servidores do tribunal. Vagas/Cargos e salário inicial - Cargo: a definir - Formação: a definir - Vagas: 400 - Salário: R$ 4.558,34 e R$ 8.936,96 \\[último edital] - Curso: TJ AM Concursos AM – Legislativo e Controle Status: autorizada abertura de concurso Perspectivas: foi autorizada a abertura novo concurso público para o Tribunal de Contas e Ministério Público de Contas. Vagas/Cargos e salário inicial: - Cargo: Auditor de Controle Externo e TI - Vagas: a definir - Formação: Nível superior - Salário: R$ 11.534,07 Status: Comissão formada Perspectivas: O primeiro concurso público da Controladoria Geral do Estado do Amazonas deve ocorrer ainda neste ano! A CGE AM esclareceu que existe um processo administrativo tramitando internamento visando à realização do certame. Vagas/Cargos e salário inicial: - Cargo: Auditor de Controle Interno - Vagas: 50 previstas - Formação: Nível superior - Salário: R$ 13.700,00 Concursos AM – outras oportunidades Perspectivas: publicação do edital é iminente após a definição da banca organizadora. Vagas/ Cargos e salário inicial - Status: banca definida (ACCESS) - Cargo: diversos - Formação: médio e superior - Vagas: 19 - Salário: R$ 1.496,16 a R$ 4.812,13 (último edital) Perspectivas: o governador eleito, Omar Aziz, confirmou a realização de um novo concurso para o PC e a PM AM Vagas/ Cargos e salário inicial - Cargo: a definir - Formação: a definir - Vagas: 5.000 (junto ao PC AM) - Salário: R$ 2.744,97 e R$ 7.417,30 Perspectivas: o governador eleito, Omar Aziz, confirmou a realização de um novo concurso para o PC e a PM AM Vagas/ Cargos e salário inicial - Cargo: a definir - Formação: a definir - Vagas: 5.000 (junto ao PM AM) - Salário: R$ 14.855,22 a R$ 24.417,49 Perspectivas: A Universidade do Estado do Amazonas (UEA) formou a comissão que ficará responsável pelos estudos que antecedem o seu novo edital de concurso público. Vagas/ Cargos e salário inicial - Cargo: a definir - Formação: a definir - Vagas: a definir - Salário: de R$ 7.559,65 até R$ 9.682,52 Status: comissão formada Perspectivas : em breve, um novo edital poderá ser publicado, visto que a comissão já está formada. Vagas/ Cargos e salário inicial - Cargo: a definir - Formação: a definir - Vagas: a definir - Salário: a definir - Curso: SEAS AM Status : Comissão formada Perspectivas : grupo de trabalho avança nos estudos preliminares e edital segue previsto. Vagas/Cargos e salário inicial - Cargo: Analista e Assistente Previdenciário - Formação: níveis médio e superior - Vagas: a definir - Salário: a definir Status : recomendado Perspectivas : Tribunal de Contas do Amazonas (TCE AM) recomenda a realização de um novo concurso para o Departamento Estadual de Trânsito (Detran AM). Vagas/Cargos e salário inicial - Cargo: a definir - Formação: a definir - Vagas: a definir - Salário: R$ 2,3 mil a R$ 5,5 mil \\[último edital] - Curso: Detran AM Status: banca definida (Instituto Consulplan) Perspectivas : O Conselho Regional de Fisioterapia e Terapia Ocupacional da 12° Região, que abrande os Estados do Amapá, Tocantins, Amazonas, Para e Roraima, definiu o Instituto Consulplan como banca do novo concurso público. Vagas/ Cargos e salário inicial - Cargo: a definir - Formação: a definir - Vagas: a definir - Salário: a definir - Curso: CREFITO 12 Status : solicitado Perspectiva : Foi publicada no Diário Oficial a portaria que estabelece Comissão Especial para o concurso da Secretaria de Estado de Saúde do Amazonas Vagas/Cargos e salário inicial - Cargo: a definir - Formação: a definir - Vagas: a definir - Salário: R$ 1.294,57 a R$ 7.691,45 \\[último edital] - Curso: SES AM Status: grupo de trabalho formado Perspectivas : novo grupo responsável por viabilizar um concurso público para a Sejusc AM foi formado. Vagas/Cargos e salário inicial - Cargos: a definir - Formação: a definir - Vagas: a definir - Salário: a definir Concurso Ageman (Agência Regula",
+          "manchete": false
+        },
+        {
+          "n": 2,
+          "titulo": "Concursos no Amazonas: DPE, Ufam, Banco Central e ANPD movimentam a virada para 2027",
+          "url": "https://redacaoamazonia.com.br/concursos-no-amazonas-dpe-ufam-banco-central-e-anpd-movimentam-a-virada-para-2027",
+          "dominio": "redacaoamazonia.com.br",
+          "data": "Mon, 28 Dec 2026 18:48:34 GMT",
+          "trecho": "Perfumes Árabes Quem estuda para concurso no Amazonas fecha 2026 com a agenda cheia. A virada para 2027 reúne editais com inscrições abertas, seleções recém-publicadas e certames federais com prova em Manaus, com vagas para os níveis médio, técnico e superior na capital e no interior. [...] Na Defensoria Pública do Estado (DPE-AM), o concurso organizado pela Fundação Carlos Chagas (FCC) oferece cinco vagas imediatas e cadastro de reserva para cargos de níveis médio, técnico e superior, com remuneração inicial de até R$ 8.006,38. As inscrições vão até 4 de janeiro de 2027 e as provas estão marcadas para 7 de março. [...] As vagas de auditor são para Brasília, São Paulo e Rio de Janeiro, mas o cargo de técnico prevê lotação em unidades pelo país, e Manaus está entre as capitais que aplicarão as provas, em 11 de abril. A Agência Nacional de Proteção de Dados (ANPD) também abriu nesta segund",
+          "completo": "Perfumes Árabes Quem estuda para concurso no Amazonas fecha 2026 com a agenda cheia. A virada para 2027 reúne editais com inscrições abertas, seleções recém-publicadas e certames federais com prova em Manaus, com vagas para os níveis médio, técnico e superior na capital e no interior. Na Defensoria Pública do Estado (DPE-AM), o concurso organizado pela Fundação Carlos Chagas (FCC) oferece cinco vagas imediatas e cadastro de reserva para cargos de níveis médio, técnico e superior, com remuneração inicial de até R$ 8.006,38. As inscrições vão até 4 de janeiro de 2027 e as provas estão marcadas para 7 de março. Na Universidade Federal do Amazonas (Ufam), o edital nº 020/2026 abriu processo seletivo com 10 vagas temporárias para técnico especializado em linguagem de sinais, de nível superior: oito para Manaus e duas para Humaitá, com salário de R$ 5.215,39, além de auxílios. No Banco Central, dois editais publicados nesta segunda-feira (28) somam 150 vagas imediatas: 100 para auditor, de nível superior em qualquer área, com salário inicial de R$ 20 mil, e 50 para técnico, de nível médio, com inicial de R$ 8,3 mil. As inscrições, organizadas pela FGV, vão de 4 de janeiro a 4 de fevereiro de 2027. As vagas de auditor são para Brasília, São Paulo e Rio de Janeiro, mas o cargo de técnico prevê lotação em unidades pelo país, e Manaus está entre as capitais que aplicarão as provas, em 11 de abril. A Agência Nacional de Proteção de Dados (ANPD) também abriu nesta segunda-feira as inscrições do primeiro concurso da sua história, organizado pelo Cebraspe. São 50 vagas imediatas para especialista em regulação de proteção de dados, de nível superior, nas especialidades de Dados e Regulação, Direito, Geral e Tecnologia da Informação. As inscrições vão até 25 de janeiro de 2027, com taxa de R$ 160. As provas objetiva e discursiva serão em 18 de abril de 2027, em todas as capitais, seguidas de avaliação de títulos e curso de formação presencial em Brasília. A remuneração inicial é de R$ 17.726,42, e o concurso vale por dois anos, prorrogável por mais dois. Com informações do Dia a Dia Notícia. Fonte: Dia a Dia Notícia Siga o editor do RDA",
+          "manchete": false
+        },
+        {
+          "n": 3,
+          "titulo": "Edital Seduc AM SAIU; 7,8 mil vagas e até R$ 5,8 mil",
+          "url": "https://concursos.estrategia.com/portal/concurso-seduc-am-2027-edital-publicado",
+          "dominio": "concursos.estrategia.com",
+          "data": "Tue, 29 Dec 2026 04:05:00 GMT",
+          "trecho": "Edital Seduc AM SAIU; 7,8 mil vagas e até R$ 5,8 mil Concurso Seduc AM 2027 – inscrições abertas! Foi oficialmente publicado um novo edital de Concurso SEDUC AM (Secretaria de Estado de Educação do Amazonas). Segundo o documento, são contempladas 7.862 vagas imediatas para cargos de níveis fundamental, médio e superior, com oportunidades distribuídas entre a capital amazonense e o interior estadual.",
+          "completo": "Edital Seduc AM SAIU; 7,8 mil vagas e até R$ 5,8 mil Concurso Seduc AM 2027 – inscrições abertas! Foi oficialmente publicado um novo edital de Concurso SEDUC AM ( Secretaria de Estado de Educação do Amazonas ). Segundo o documento, são contempladas 7.862 vagas imediatas para cargos de níveis fundamental, médio e superior, com oportunidades distribuídas entre a capital amazonense e o interior estadual. Aos interessados, as inscrições já estão abertas e podem ser realizadas até 25 de janeiro, através do site da banca, a Fundação Cesgranrio, ao custo de R$ 38,89 a R$ 146,60. Ademais, os futuros candidatos terão de enfrentar provas objetivas, discursivas e de títulos. As duas primeiras estão previstas para o dia 21 de março de 2027. Chegou a hora de intensificar os estudos! Utilize os melhores materiais do Brasil e conquiste a sua aprovação! Prepare-se com o melhor material e com quem mais aprova em Concursos Públicos em todo o país. Quais são as principais datas do edital SEDUC AM 2027? Principais datas - Inscrições: 29 de dezembro a 25 de janeiro de 2027 - Isenção da taxa: 29 de dezembro a 8 de janeiro de 2027 - Pagamento do boleto: até 27 de janeiro de 2027 - Provas objetivas e redação: 21 de março de 2027 (das 8h às 12h para nível superior e das 13h às 16h30 para níveis médio e fundamental, no horário de Manaus) - Provas práticas: 29 e 30 de maio de 2027 (para Professor Intérprete de Libras no Edital nº 01/2026 e Merendeiro nos dois editais) Cargos, vagas e salários iniciais - Professor 20h: 2.146 vagas (Capital) e 3.028 (Interior) — R$ 2.932,18 - Professor 20h Indígena: 1.148 (Interior) — R$ 2.932,18 - Professor 40h: 70 (Capital) e 30 (Interior) — R$ 5.864,31 - Pedagogo 20h: 100 (Capital) e 266 (Interior) — R$ 2.932,18 - Pedagogo 20h Indígena: 37 (Interior) — R$ 2.932,18 - Pedagogo 40h: 20 (Capital) e 10 (Interior) — R$ 5.864,31 - Assistente Social: 2 (Capital) e 8 (Interior) — R$ 4.398,30 (R$ 2.482,00 + R$ 1.916,30 de GRATEDUC) - Bibliotecário: 7 (Capital) e 88 (Interior) — R$ 4.398,30 (R$ 2.482,00 + R$ 1.916,30 de GRATEDUC) - Contador: 6 (Capital) — R$ 4.398,30 (R$ 2.482,00 + R$ 1.916,30 de GRATEDUC) - Engenheiro Civil: 5 (Capital) — R$ 4.398,30 (R$ 2.482,00 + R$ 1.916,30 de GRATEDUC) - Engenheiro Eletricista: 2 (Capital) — R$ 4.398,30 (R$ 2.482,00 + R$ 1.916,30 de GRATEDUC) - Estatístico: 3 (Capital) — R$ 4.398,30 (R$ 2.482,00 + R$ 1.916,30 de GRATEDUC) - Nutricionista: 2 (Capital) e 25 (Interior) — R$ 4.398,30 (R$ 2.482,00 + R$ 1.916,30 de GRATEDUC) - Psicólogo: 2 (Capital) e 11 (Interior) — R$ 4.398,30 (R$ 2.482,00 + R$ 1.916,30 de GRATEDUC) - Assistente Técnico: 135 (Capital) e 347 (Interior) — R$ 2.512,38 (R$ 2.020,22 + R$ 492,16 de GRATEDUC) - Assistente Técnico Indígena: 33 (Interior) — R$ 2.512,38 (R$ 2.020,22 + R$ 492,16 de GRATEDUC) - Merendeiro: 122 (Capital) e 173 (Interior) — R$ 2.153,45 (R$ 1.555,71 + R$ 597,74 de GRATEDUC) - Merendeiro Indígena: 36 (Interior) — R$ 2.153,45 (R$ 1.555,71 + R$ 597,74 de GRATEDUC) Além da remuneração inicial acima, os servidores podem fazer jus a auxílio-alimentação (R$ 500,00), auxílio-transporte em Manaus (R$ 220,00) e auxílio-localidade (R$ 80,00 na sede do município ou R$ 120,00 na zona rural), além de gratificação específica para professores e pedagogos em exercício em unidade escolar indígena. Etapas e provas - Prova objetiva (todos os cargos dos dois editais): de caráter eliminatório e classificatório. - Prova discursiva (redação): de caráter eliminatório, aplicada para Professor, Pedagogo (nos dois editais) e cargos de apoio de nível superior (Edital nº 01/2026). - Prova prática: de caráter eliminatório e classificatório, apenas para Professor Intérprete de Libras (Edital nº 01/2026) e Merendeiro (nos dois editais). - Avaliação de títulos: de caráter classificatório, apenas para Professor e Pedagogo (nos dois editais). - Verificação da condição de indígena e da Ata/Carta de Anuência: de caráter eliminatório, para todos os cargos do Edital nº 02/2026. - Avaliação biopsicossocial: de caráter eliminatório (para fins de reserva de vaga), apenas para candidatos às vagas reservadas a pessoas com deficiência. - Exame médico e investigação social: de caráter eliminatório, realizados após a nomeação para todos os cargos dos dois editais. Quer saber mais detalhes sobre o Concurso SEDUC AM, além do edital publicado? Então, confira o nosso artigo completo: Saiba mais: Concurso SEDUC AM 2027 Quer estudar para o edital Seduc AM? Prepare-se com o melhor material e com quem mais aprova em Concursos Públicos em todo o país. Quer saber tudo sobre concursos previstos? Confira nossos artigos! Ficha técnica do edital Seduc AM",
+          "manchete": false
+        },
+        {
+          "n": 4,
+          "titulo": "Concursos no AM: veja os editais abertos na virada para 2027 e as seleções previstas · Dia a Dia Notícia",
+          "url": "https://diaadianoticia.com.br/concursos-no-am-veja-os-editais-abertos-na-virada-para-2027-e-as-selecoes-previstas",
+          "dominio": "diaadianoticia.com.br",
+          "data": "Mon, 28 Dec 2026 16:56:12 GMT",
+          "trecho": "\\Da Redação Dia a Dia Notícia Os concurseiros do Amazonas encerram 2026 e entram em 2027 com um calendário movimentado de oportunidades. Entre editais com inscrições abertas, seleções recém-publicadas e grandes certames em fase final de preparação, o estado reúne vagas imediatas para todos os níveis de escolaridade na capital e no interior, além de seleções federais com aplicação de provas em Manaus. [...] O destaque imediato é o concurso da Defensoria Pública do Estado do Amazonas (DPE-AM), organizado pela Fundação Carlos Chagas (FCC). O edital oferece cinco vagas imediatas e formação de cadastro de reserva para cargos de níveis médio, técnico e superior, com remuneração inicial de até R$ 8.006,38. As inscrições seguem abertas até o dia 04 de janeiro de 2027, e as provas estão marcadas para 07 de março. [...] Embora as vagas de auditor sejam voltadas a Brasília, São Paulo e Rio de Janei",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 5,
+          "titulo": "Concurso da Defensoria do Amazonas tem inscrições até 4 de janeiro | TV Sim Brasil",
+          "url": "https://tvsimbrasil.com.br/am/amazonas/concursos/noticia/2026/12/30/concurso-defensoria-amazonas-inscricoes-ate-4-janeiro",
+          "dominio": "tvsimbrasil.com.br",
+          "data": "Wed, 30 Dec 2026 13:24:05 GMT",
+          "trecho": "O que muda para quem vai se inscrever O edital de convocação para as provas e o Cartão Informativo saem em 5 de fevereiro de 2027. As provas objetivas acontecem em 7 de março, simultaneamente em 13 municípios do Amazonas. O resultado final tem previsão para 23 de julho de 2027, e o concurso vale por dois anos, prorrogáveis uma única vez. Enquanto isso, outros processos seguem abertos no estado: a prefeitura de Parintins abriu 301 vagas e a Secretaria de Educação do Amazonas oferece 7.862 vagas.",
+          "completo": "",
+          "manchete": false
+        },
+        {
+          "n": 6,
+          "titulo": "Concursos públicos no Amazonas: veja editais previstos e vagas para 2027",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNHNqNmpWX2tRazZEUktSbDhFOUVKWEJmNWlsWjFQREpmbF9xVDluYTh4WjlhTWV4T1RzLXJCVUhLc21oSENxTGlzdlliQ1psM2NpUEtSVGpjNlpuckVSM0tiMnMtci1XdUJXOUlVNHFNTTZuNktJNmxQNmVWU3VmM1N6RnBaeHFhSEZRWTg3Y0hnVm1fNnpfeXhJUXk5SnYwclYzX3FuYUdXLU56Z1RqZmRyanpua25fN0xtTkQwZGY2cnE2OFMwY9IB1wFBVV95cUxORTlncmhZdXRtTXdkaUdxZ202VFhuUldHNzQ3bXkwQ2ZFUFpsRlloemtlSEVoTXI4dmRQWVhNY0RGVVBEcktyTkJuMFUyMTcwMTRSRFRpTDd4b0hDLWtBU3pLVjBQZVVLa3FjalpJTzNsSThHZ29lVVlRdWt1blVWMnB6ZWU2VmNKWDJja0wwMEFXb1VqQVRjSWk0b1NaS3ltbmlONEhCMGZ0UzZVQ1FUbFNLaHJZUUpCVXVYTlNxTDRaYzZGWnV3Q1hpQ1k5UHFSeWFPaDZuRQ?oc=5",
+          "dominio": "g1.globo.com",
+          "data": "2027-01-02",
+          "trecho": "Concursos públicos no Amazonas: veja editais previstos e vagas para 2027",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 7,
+          "titulo": "Concursos para contadores em 2027: veja oportunidades previstas com salários que podem superar R$ 30 mil",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUXNPbEdxQUlqWUNVV0VJUjRjek9DSVJfTUYyeWltNUpMdFplWHNHQTZySFhEdjZjMGRrdEN6ajRidTloS2VXSWlWSmRmVUpseGRsQjV3TU9CS0RxcENtdGNBZ281WjZlQ09RZ1J2MC1RZ0NQVElLNi1Wek94MjROS3FRUjBJWFBLbnhZRExFUHRIenppMW5KUThsanR3dw?oc=5",
+          "dominio": "contabeis.com.br",
+          "data": "2026-12-31",
+          "trecho": "Concursos para contadores em 2027: veja oportunidades previstas com salários que podem superar R$ 30 mil",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 8,
+          "titulo": "Concursos Gestão Pública 2027: confira as oportunidades!",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sV3kzNTJZcDJ3YmFVZmw4ZUdVdXd2djZyemVkYUdSZnRjeFAwbDBQOGJ4eTNYQks0TnNjcHNPT0Ffb3hYalZoUjI0R0xkWWpseU9ZLW9IRERMWXA2TmlrTUowYUpmdklWYi1WbWFsOA?oc=5",
+          "dominio": "blog.grancursosonline.com.br",
+          "data": "2026-12-31",
+          "trecho": "Concursos Gestão Pública 2027: confira as oportunidades!",
+          "completo": "",
+          "manchete": true
+        },
+        {
+          "n": 9,
+          "titulo": "Concurso Ufopa: 47 vagas de professor até 10 de janeiro",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWnFhbjhoT0tfRWx2Ym9sdVVDUGlTRXg4X3cyMWhTUEJaM1ljZE5JRlIwaTBac0R2Y0tnM1g4NkltMVZMR0RiQlFaMXRyY2cyb0c3N0c4eWdCWF94Q2tpel95WVBWVEFmY1VQN3FFUnZNMEJvZVB4T0FrR2dXWkt2Um00cld3NDJiMXhBMmhOOVZNdw?oc=5",
+          "dominio": "imprensa24h.com.br",
+          "data": "2027-01-01",
+          "trecho": "Concurso Ufopa: 47 vagas de professor até 10 de janeiro",
+          "completo": "",
+          "manchete": true
+        }
+      ],
+      "n": 3
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Licença-paternidade passa para dez dias a partir de janeiro.",
+    "gancho_tela": "Licença de 10 dias",
+    "cenas": [
+      {
+        "noticia": 4,
+        "fala": "A licença-paternidade passa de cinco para dez dias a partir de primeiro de janeiro de dois mil e vinte e sete, conforme estabelecido pela Lei número quinze mil trezentos e setenta e um de dois mil e vinte e seis.",
+        "tela": "Nova licença-paternidade de 10 dias",
+        "editoria": "economia",
+        "destaque": "10 dias",
+        "imagens": [
+          "father holding a newborn baby in hospital",
+          "happy brazilian father with baby"
+        ],
+        "imagem_ia": "a proud brazilian father holding a newborn baby in a hospital room, soft natural light, daylight",
+        "imagem_mostra": "pai brasileiro segurando um recém-nascido em um hospital no Brasil, nos dias de hoje",
+        "imagem_evita": "outro país, protestos, documentos oficiais, tribunal",
+        "contexto": "de duração da nova licença-paternidade",
+        "imagem_prompt": "father holding a newborn baby in hospital"
+      },
+      {
+        "noticia": 1,
+        "fala": "O governo federal prepara o programa Pix MEI. A proposta prevê um incentivo financeiro de até cinco mil reais a fundo perdido para pequenos empreendedores.",
+        "tela": "Governo prepara o Pix MEI",
+        "editoria": "economia",
+        "destaque": "R$ 5 mil",
+        "imagens": [
+          "small business owner using smartphone in Brazil",
+          "brazilian local store owner smiling"
+        ],
+        "imagem_ia": "a small business owner using a smartphone inside a small shop in Brazil, daytime lighting",
+        "imagem_mostra": "pequeno empreendedor brasileiro usando celular em sua loja, nos dias de hoje",
+        "imagem_evita": "grandes corporações, bolsas de valores internacionais, notas de dólar",
+        "contexto": "de incentivo financeiro para pequenos empreendedores",
+        "imagem_prompt": "small business owner using smartphone in Brazil"
+      },
+      {
+        "noticia": 5,
+        "fala": "Para fechar, o Congresso Nacional adiou para dois mil e vinte e sete a votação de pautas importantes, como o Marco Regulatório da Inteligência Artificial e a redução da maioridade penal.",
+        "tela": "Congresso adia votações para 2027",
+        "editoria": "política",
+        "destaque": "Pautas adiadas",
+        "imagens": [
+          "brazilian national congress building in brasilia",
+          "brasilia federal architecture"
+        ],
+        "imagem_ia": "the national congress building in brasilia under clear blue sky, architecture photography, daytime",
+        "imagem_mostra": "prédio do Congresso Nacional em Brasília, nos dias de hoje",
+        "imagem_evita": "Casa Branca, Capitólio dos Estados Unidos, protestos violentos",
+        "contexto": "de votações importantes transferidas para o ano",
+        "imagem_prompt": "brazilian national congress building in brasilia"
+      }
+    ],
+    "titulo": "Licença-paternidade passa a dez dias no Brasil | Giro 60",
+    "descricao": "Nova lei amplia a licença-paternidade para dez dias, enquanto o governo prepara o Pix MEI e o Congresso adia pautas para 2027.",
+    "pergunta": "O que você achou da nova licença-paternidade? 👇",
+    "hashtags": [
+      "licencapaternidade",
+      "economia",
+      "brasil",
+      "noticias"
+    ],
+    "fechamento_fala": "Esse foi o Giro 60 da manhã. À noite tem o resumo do dia: segue o canal.",
+    "fechamento_tela": "À noite tem o *resumo do dia*",
+    "serie": "Giro da manhã"
+  },
+  "duracao_estimada": 50,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2027-01-02T08:37:22.893Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2027-01-02T08:39:27.956Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- duração "
+    },
+    {
+      "ts": "2027-01-02T08:39:42.942Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (os fatos e as fontes não mudam):\n- detalhe "
+    },
+    {
+      "ts": "2027-01-02T08:39:51.931Z",
+      "acao": "revisor: aprovar depois de 2 correção(ões)"
+    },
+    {
+      "ts": "2027-01-02T08:39:51.934Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2027-01-02T08:39:51.935Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "descartes_edicao": 0,
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "tentativas": 2,
+    "passos": [
+      "ajustar (3 problemas)",
+      "ajustar (3 problemas)",
+      "aprovar"
+    ],
+    "em": "2027-01-02T08:39:51.931Z"
+  },
+  "versao": 3,
+  "redator": {
+    "corrigiu": [],
+    "recusou": [],
+    "barrou": [],
+    "avisos": [],
+    "em": "2027-01-02T08:39:51.931Z",
+    "vez": 1
+  },
+  "aprovada_em": "2027-01-02T08:39:51.934Z",
+  "producao_pedida": "2027-01-02T08:39:51.934Z"
+}
